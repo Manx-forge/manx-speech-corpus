@@ -1,16 +1,20 @@
-# Data CI: every exported work is well-formed (schema, times inside their line, manifest fields)
+# Data CI: the corpus commands' tests, and every exported work is well-formed (schema, times inside their line, manifest
+# fields) with no published segment lost or recut (D61)
 name: data-ci
 on:
   push:
-    paths: [OpenData/**, scripts/export.py, .github/workflows/data-ci.yml]
+    paths: [OpenData/**, scripts/**, tests/**, .github/workflows/data-ci.yml]
   pull_request:
-    paths: [OpenData/**, scripts/export.py, .github/workflows/data-ci.yml]
+    paths: [OpenData/**, scripts/**, tests/**, .github/workflows/data-ci.yml]
 jobs:
   check:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0 # check compares with the published version
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: python scripts/export.py check
+      - run: python -m unittest discover tests
+      - run: python scripts/export.py check ${{ github.ref == 'refs/heads/main' && github.event.before || 'origin/main' }}

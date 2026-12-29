@@ -1,10 +1,11 @@
 """P5 export: one OpenData work per recording (D24) from the P4 alignments, human over ASR (D17).
 
   python scripts/export.py          writes OpenData/<source>/<collection>/<id>/{manifest.json.txt,document.csv,words.csv}
-  python scripts/export.py check    data CI: schema, times monotonic and inside their line, manifest fields
+  python scripts/export.py check [REF]   data CI: schema, times monotonic and inside their line, manifest fields, and no
+                                    segment of the published version (the commit REF, default HEAD) lost or recut (D61)
 
-document.csv: Speaker, Manx, [English], SubStart, SubEnd, Origin, Confidence (English only where a ground-truth source
-has it, D7; Confidence on ASR lines only). words.csv: line, idx, word, start, end, status (times empty if unaligned).
+document.csv: Segment, Speaker, Manx, [English], SubStart, SubEnd, Origin, Confidence, CutStart, CutEnd (English only
+where a ground-truth source has it, D7; Confidence on ASR lines only; the cut is the segment's original one, D76). words.csv: line, idx, word, start, end, status (times empty if unaligned).
 Normalised human text and ASR text are lowercased (D6). Lines are the transcript's own lines, Loayr utterances where the
 recording has Loayr English, the segments for ASR, and pause-split chunks of any human line longer than MAXW words.
 """
@@ -12,9 +13,11 @@ import csv
 import collections
 import difflib
 import functools
+import io
 import itertools
 import json
 import re
+import subprocess
 import sys
 from pathlib import Path
 from urllib.parse import unquote
@@ -160,9 +163,10 @@ def export():
             lines = [(spk, en, idx, "human", "") for spk, en, idx in human_lines(r, transcript(r), words, eng.get(rid))]
             lo, hi = 0.0, float(r["duration_s"] or 0) or max((w["end"] or 0) for w in words)
             spans = fill([span(idx, words) for *_, idx, _, _ in lines], lo, hi)
+            cuts = [(f"{rid}-{k:03d}", a, b) for k, (a, b) in enumerate(spans, 1)]
         elif rid in segs:
             origin, words = "asr", read_words(ALIGN / "asr" / rid / f"{rid}_words.csv")
-            lines, spans, i = [], [], 0
+            lines, spans, cuts, i = [], [], [], 0
             for s in sorted(segs[rid], key=lambda s: float(s["start"])):
                 k = len(s["text"].split())
                 idx = list(range(i, i + k))
@@ -171,6 +175,7 @@ def export():
                     a, b = span(idx, words)
                     lines.append(("", "", idx, "asr", str(round(float(s["confidence"])))))
                     spans.append((a, b) if a is not None else (float(s["start"]), float(s["end"])))
+                    cuts.append((s["segment"], float(s["start"]), float(s["end"])))
             assert i == len(words), f"{rid}: {i} segment tokens, {len(words)} aligned words"
         else:
             continue
@@ -182,11 +187,11 @@ def export():
         d.mkdir(parents=True, exist_ok=True)
         with open(d / "document.csv", "w", encoding="utf-8", newline="") as f:
             w = csv.writer(f, lineterminator="\n")
-            w.writerow(["Speaker", "Manx"] + ["English"] * has_en + ["SubStart", "SubEnd", "Origin", "Confidence"])
-            for (spk, en, idx, org, conf), (a, b) in zip(lines, spans):
+            w.writerow(["Segment", "Speaker", "Manx"] + ["English"] * has_en + ["SubStart", "SubEnd", "Origin", "Confidence", "CutStart", "CutEnd"])
+            for (spk, en, idx, org, conf), (a, b), (seg, cut_a, cut_b) in zip(lines, spans, cuts):
                 manx = " ".join(words[i]["word"] for i in idx)
-                w.writerow([spk, manx.lower() if lower else manx] + [" ".join(en.lower().split() if en.isupper() else en.split())] * has_en
-                           + [f"{a:.2f}", f"{b:.2f}", org, conf])
+                w.writerow([seg, spk, manx.lower() if lower else manx] + [" ".join(en.lower().split() if en.isupper() else en.split())] * has_en
+                           + [f"{a:.2f}", f"{b:.2f}", org, conf, f"{cut_a:.2f}", f"{cut_b:.2f}"])
         with open(d / "words.csv", "w", encoding="utf-8", newline="") as f:
             w = csv.writer(f, lineterminator="\n")
             w.writerow(["line", "idx", "word", "start", "end", "status"])
@@ -217,9 +222,23 @@ def export():
     print(f"export: {n['human']} human + {n['asr']} asr works, {n['lines']} lines, {n['words']} words -> {OUT}")
 
 
-def check():
+def published(ref):
+    """{recording: [(segment, cut start, cut end)]} at commit REF, for the recordings whose document.csv has changed since"""
+    def git(*args, **kw):
+        return subprocess.run(["git", "-C", str(REPO), *args], capture_output=True, text=True, encoding="utf-8", check=True, **kw).stdout
+    out = {}
+    for f in git("-c", "core.quotepath=off", "diff", "--name-only", "--no-renames", "--diff-filter=MD", ref, "--", "OpenData").splitlines():
+        if f.endswith("/document.csv"):
+            rows = list(csv.DictReader(io.StringIO(git("show", f"{ref}:{f}"))))
+            if rows and "Segment" in rows[0]:
+                out[Path(f).parent.name] = [(r["Segment"], r["CutStart"], r["CutEnd"]) for r in rows]
+    return out
+
+
+def check(ref="HEAD"):
     """Data CI over OpenData: fails (exit 1) on the first 20 problems."""
     errs = []
+    before, segments = published(ref), set()
     need = {"ident", "name", "source", "platform", "resource_id", "origin", "aligner", "deep_link", "alt_urls", "link_status"}
     idents = set()
     works = sorted(OUT.rglob("manifest.json.txt"))
@@ -234,8 +253,7 @@ def check():
         idents.add(m.get("ident"))
         doc = list(csv.DictReader(open(d / "document.csv", encoding="utf-8")))
         cols = list(doc[0].keys()) if doc else []
-        if cols not in (["Speaker", "Manx", "SubStart", "SubEnd", "Origin", "Confidence"],
-                        ["Speaker", "Manx", "English", "SubStart", "SubEnd", "Origin", "Confidence"]):
+        if [c for c in cols if c != "English"] != ["Segment", "Speaker", "Manx", "SubStart", "SubEnd", "Origin", "Confidence", "CutStart", "CutEnd"]:
             bad(f"document.csv columns {cols}")
             continue
         for i, l in enumerate(doc):
@@ -243,6 +261,15 @@ def check():
             if not 0 <= a <= b or not l["Manx"] or l["Origin"] not in ("human", "asr") \
                     or (l["Confidence"] != "" if l["Origin"] == "human" else not 0 <= int(l["Confidence"]) <= 100):
                 bad(f"line {i}: {l}")
+            if not l["Segment"] or l["Segment"] in segments:
+                bad(f"line {i}: missing or repeated segment ID {l['Segment']!r}")
+            segments.add(l["Segment"])
+        old = before.pop(m["resource_id"], [])
+        ids = {s for s, *_ in old}
+        now = [(l["Segment"], l["CutStart"], l["CutEnd"]) for l in doc if l["Segment"] in ids]
+        if now != old:
+            changed = [o[0] for o in old if o not in now]
+            bad(f"published segments lost or recut: {', '.join(changed[:5])}" if changed else "published segments reordered")
         prev = -1.0
         for x in csv.DictReader(open(d / "words.csv", encoding="utf-8")):
             li = int(x["line"])
@@ -257,9 +284,11 @@ def check():
                 prev = s
         if len(errs) >= 20:
             break
+    else:
+        errs += [f"{rid}: published recording lost" for rid in before]
     print("\n".join(errs) or f"check: {len(works)} works OK")
     sys.exit(1 if errs else 0)
 
 
 if __name__ == "__main__":
-    check() if sys.argv[1:] == ["check"] else export()
+    check(*sys.argv[2:]) if sys.argv[1:2] == ["check"] else export()
