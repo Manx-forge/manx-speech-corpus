@@ -196,6 +196,15 @@ phrase). The site hosts no audio, because of storage and licensing.
 | D74 | Credit (Chris, 2026-12-29) | Nicknames stay blank unless the contributor asks to be named. |
 | D75 | Removed podcast episodes (Chris, 2026-12-29) | Their register row stays, with only ID, date and feed ID, or the monthly job would download them again under a new ID. An exception to D66. |
 | D76 | Original cut (Chris, 2026-12-29) | Published as two columns in `document.csv`, separate from the displayed times, so the check in D61 compares the right thing. |
+| D96 | Gold set: sample (Chris, 2026-12-29) | 400 AI segments, random within groups, with each group's true share recorded so results can stand for the whole corpus: Manx Radio 200, Learn Manx 110, YouTube 50, SaySomething 40; within each, about equal green, amber and red, half trained on by Whisper and half not. No Common Voice, and nothing over 30 s. Refines D50. (D77–D95 are Step 2's.) |
+| D97 | Gold set: spread (Chris, 2026-12-29) | At most one segment per recording, two for SaySomething (29 recordings). |
+| D98 | Gold set: punctuation test (Chris, 2026-12-29) | 100 of the 400, picked at random at the start. Only their IDs are published, so that Step 2 can avoid them. They still count for confidence. |
+| D99 | Gold set: context (Chris, 2026-12-29) | The transcriber can play the audio either side, but writes only the segment, with no full stop if the sentence carries on. |
+| D100 | Fillers and repeats (Chris, 2026-12-29) | Typed in brackets, "(quoi) quoi ren". They are dropped from the final text, and count as neither right nor wrong. |
+| D101 | Unclear words (Chris, 2026-12-29) | Written `[?]`, and left out of the scoring with whatever the ASR put there. A word cut off at the edge is written if it can be recognised. |
+| D102 | English, music, overlap (Chris, 2026-12-29) | English is typed as English, a segment without speech is marked "Nothing said", and overlapping speakers are written in the order they start. All stay in the results. |
+| D103 | Standard spelling (Chris, 2026-12-29) | Phil Kelly's dictionary, then Cregeen, then the commonest form in the text corpus. Any spelling a dictionary gives counts as right. |
+| D104 | Gold set: transcriber (Chris, 2026-12-29) | Chris does all 400, then repeats 40 random ones at least a week later without seeing the first answers. |
 
 ## Design
 
