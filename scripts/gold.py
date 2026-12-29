@@ -47,14 +47,14 @@ def plain(word):
 
 def draw(folder, seed=20261229):
     from asr import WTRAIN  # the list of segments Whisper trained on
-    from export import withdrawn
+    from export import wrong_audio
     from remove import removed
     from urllib.parse import unquote
     if (folder / "draw.tsv").exists():
         sys.exit(f"{folder}/draw.tsv exists: a second draw would not match the answers")
     rng = random.Random(seed)
     trained = {line.split(",", 1)[0].split("__")[-1] for line in open(WTRAIN, encoding="utf-8")}
-    recs, gone = {}, removed() | withdrawn()
+    recs, gone = {}, removed() | set(wrong_audio())
     for r in rows(REPO / "registers/recordings.tsv"):
         recs.setdefault(r["id"], r)
     groups = defaultdict(list)

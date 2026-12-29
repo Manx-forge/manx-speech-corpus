@@ -5,8 +5,8 @@
                                     segment of the published version (the commit REF, default HEAD) lost or recut (D61),
                                     and nothing left of a removed recording (D66)
 
-registers/wrong_audio.tsv lists the recordings whose AI text is of another recording (D112). They stay in OpenData without
-lines, until the text is made again from the right audio and their row is taken out.
+registers/wrong_audio.tsv lists recordings whose AI segments, up to last_segment, are of another recording (D112). Those are
+never used. Segments made since from the right audio are numbered on from there; until then the recording has no lines.
 
 document.csv: Segment, Speaker, Manx, [English], SubStart, SubEnd, Origin, Confidence, CutStart, CutEnd (English only
 where a ground-truth source has it, D7; Confidence on ASR lines only; the cut is the segment's original one, D76).
@@ -38,8 +38,14 @@ MAXW = 20
 YT = "https://www.youtube.com/watch?v={video_id}&t={t}s"
 
 
-def withdrawn():
-    return {r["id"] for r in table(REPO / "registers/wrong_audio.tsv")}
+def wrong_audio():
+    """{recording: the number of its last segment that is of another recording}"""
+    return {r["id"]: int(r["last_segment"]) for r in table(REPO / "registers/wrong_audio.tsv")}
+
+
+def is_wrong(segment, wrong):
+    rid, _, k = segment.rpartition("-")
+    return rid in wrong and int(k) <= wrong[rid]
 
 
 def norm(w):
@@ -163,11 +169,12 @@ def export():
                 if r["status"] != "fixed"]
     issues = {r["id"]: r["issue"] for r in register}
     archived = {r["id"]: r["archive_url"] for r in register if r["archive_url"]}  # D12: check_links.py
-    segs = collections.defaultdict(list)
+    segs, wrong = collections.defaultdict(list), wrong_audio()
     for s in csv.DictReader(open(ASR, encoding="utf-8"), delimiter="\t"):
-        segs[s["recording"]].append(s)
+        if not is_wrong(s["segment"], wrong):
+            segs[s["recording"]].append(s)
     eng = english({r["id"] for r in recs.values()})
-    n, wrong = collections.Counter(), withdrawn()
+    n = collections.Counter()
     for rid, r in recs.items():
         if (ALIGN / "human" / rid / f"{rid}_words.csv").exists():
             origin, words = "human", read_words(ALIGN / "human" / rid / f"{rid}_words.csv")
@@ -175,7 +182,7 @@ def export():
             lo, hi = 0.0, float(r["duration_s"] or 0) or max((w["end"] or 0) for w in words)
             spans = fill([span(idx, words) for *_, idx, _, _ in lines], lo, hi)
             cuts = [(f"{rid}-{k:03d}", a, b) for k, (a, b) in enumerate(spans, 1)]
-        elif rid in wrong:
+        elif rid in wrong and rid not in segs:
             origin, words, lines, spans, cuts = "asr", [], [], [], []
         elif rid in segs:
             origin, words = "asr", read_words(ALIGN / "asr" / rid / f"{rid}_words.csv")
@@ -252,7 +259,7 @@ def published(ref):
 def check(ref="HEAD"):
     """Data CI over OpenData: fails (exit 1) on the first 20 problems."""
     errs = []
-    before, segments, wrong = published(ref), set(), withdrawn()
+    before, segments, wrong = published(ref), set(), wrong_audio()
     if gone := removed():
         paths, tables, episodes = traces(gone)
         errs += [f"{p.relative_to(REPO)}: of a removed recording" for p in paths]
@@ -272,9 +279,10 @@ def check(ref="HEAD"):
         idents.add(m.get("ident"))
         reader = csv.DictReader(open(d / "document.csv", encoding="utf-8"))
         doc, cols = list(reader), reader.fieldnames or []
-        off = m["resource_id"] in wrong and m["origin"] == "asr"
-        if off != (not doc):
-            bad("has the AI text of another recording (registers/wrong_audio.tsv)" if off else "no lines")
+        if not doc and m["resource_id"] not in wrong:
+            bad("no lines")
+        if m["origin"] == "asr" and any(is_wrong(l["Segment"], wrong) for l in doc):
+            bad("has the AI text of another recording (registers/wrong_audio.tsv)")
         if [c for c in cols if c != "English"] != ["Segment", "Speaker", "Manx", "SubStart", "SubEnd", "Origin", "Confidence", "CutStart", "CutEnd"]:
             bad(f"document.csv columns {cols}")
             continue
@@ -289,7 +297,8 @@ def check(ref="HEAD"):
         old = before.pop(m["resource_id"], [])
         ids = {s for s, *_ in old}
         now = [(l["Segment"], l["CutStart"], l["CutEnd"]) for l in doc if l["Segment"] in ids]
-        if now != old and not off:
+        old = [o for o in old if m["origin"] != "asr" or not is_wrong(o[0], wrong)]
+        if now != old:
             changed = [o[0] for o in old if o not in now]
             bad(f"published segments lost or recut: {', '.join(changed[:5])}" if changed else "published segments reordered")
         prev = -1.0
