@@ -1,7 +1,5 @@
 # Writing down spoken Manx
 
-**Draft by Claude, not yet corrected by Chris.** Points marked ❓ need a Manx speaker's decision.
-
 The aim is what the speaker actually said, in standard spelling. Change how a word is spelled, never which word was said.
 
 ## What to write
@@ -9,12 +7,13 @@ The aim is what the speaker actually said, in standard spelling. Change how a wo
 | What you hear | What you write |
 |---|---|
 | A short or a full form | The one that was said: *t'eh* or *ta eh*, *cre'n* or *cre yn* |
-| Dialect, or grammar a textbook would correct | As said, mutations included |
+| Dialect, or grammar a textbook would correct | As said, mutations included: *Mannin* or *Vannin*, *gynsagh* or *gynsaghey* |
+| A mutation you cannot quite hear | The form the grammar expects |
 | A filler, a repeat or a false start | In brackets: *(um) (ta) ta mee goll* |
 | A word you cannot make out | `[?]`, one for each stretch, however long |
 | A word cut off at the start or end | The word if you can recognise it, otherwise `[?]` |
 | English | English: *v'eh well very good* |
-| *Well*, *so*, *right* and similar, used as part of the sentence ❓ | As words, not in brackets |
+| *Well*, *so*, *right* and similar, used as part of the sentence | As words, not in brackets |
 | A number | In words: *nane-jeig*, not *11* |
 | A name | Its usual spelling. If you cannot tell which name it is, `[?]` |
 | Two people at once | Both, in the order they start |
@@ -41,16 +40,9 @@ If the dictionary gives more than one spelling, use any of them.
 | *Rhumsaa* | *Rumsaa* | The dictionary's usual form |
 | *t'eh*, *cre'n*, *c'red*, *s'mie* | *teh*, *cren*, *cred*, *smie* | The apostrophe marks a missing sound |
 
-*Çheet* and *cheet* are both accepted ❓. The dictionary has both, and mostly writes *cheet*.
+*Çheet* and *cheet* are both accepted, so *ç* is optional. The dictionary has both, and mostly writes *cheet*.
 
-## Questions for Chris ❓
-
-1. Are *well*, *so* and similar words, or fillers? The recogniser wrote *well* about 3,000 times, so this affects the results.
-2. *gynsagh* and *gynsaghey* are both common. Are they two forms to tell apart by ear, or two spellings of one?
-3. Should *ç* be required, preferred or optional?
-4. Is there a list to follow for place names? *Kionedroghad* and *Ballabeg* are not in the dictionary.
-5. When a mutation is hard to hear, should you write the expected form or `[?]`?
-6. Is *Mannin* or *Vannin* written as heard, even where the grammar expects the other?
+Many place names, such as *Kionedroghad*, are not in the dictionary. Use the commonest form in the text corpus.
 
 ## How it is scored
 

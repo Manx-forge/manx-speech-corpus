@@ -36,7 +36,7 @@ before, apart from the badge and ranking of checked lines; removal works everywh
 (pushed and merged once its author and Culture Vannin have agreed to the licence).
 
 ## Gold set (between Steps 1 and 2)
-Details are in D96–D110.
+Details are in D96–D112. The segments and the page are made by `scripts/gold.py`.
 - 400 AI segments, transcribed by Chris, words only. Random within groups by source, agreement, and whether Whisper trained on
   them, with each group's true share recorded.
 - Transcribed on a prototype of the Step 4 page, starting from a **blank** box. Showing the machine text would hide errors.
@@ -147,6 +147,6 @@ Contributing recordings or whole transcripts, learner pages, user accounts, and 
 - [ ] Reply to PR #3
 - [ ] Ask the university about ethics (`/mattpocock-skills:to-questionnaire`)
 - [ ] Ask Culture Vannin about CC BY 4.0 for transcripts and corrections
-- [ ] Write the spelling and dialect rules (before the gold set)
+- [x] Write the spelling and dialect rules (before the gold set)
 - [ ] Transcribe the gold set, or find someone to (anyone else waits for the ethics answer)
 - [ ] Name a second reviewer (before launch)
