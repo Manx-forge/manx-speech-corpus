@@ -13,7 +13,8 @@ from it as OUT/browse/ (the collections) and OUT/browse/<collection>/ (each one'
 OUT/data/works.json        [[ident, name, platform, origin, source, deep_link, link_status, date, alt_urls, duration]]
 OUT/data/lines/<w>.json    {meta: {...}, lines: [[start, end, manx, english, confidence, speaker, [word start cs]]]}
 OUT/data/<gv|en>/<k>.json  {term: [work, line, position, confidence, ...]}: the postings of every term whose first two
-                           characters are k (confidence -1 for human lines, -2 for AI lines a person has checked), so a query fetches a few small files
+                           characters are k (confidence -1 for human lines, -2 for AI lines a person has
+                           checked), so a query fetches a few small files
 Terms are normalised as speech-api.js normalises queries: lowercase, accents off, apostrophes kept inside a word.
 """
 import collections

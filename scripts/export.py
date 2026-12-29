@@ -6,7 +6,8 @@
                                     and nothing left of a removed recording (D66)
 
 document.csv: Segment, Speaker, Manx, [English], SubStart, SubEnd, Origin, Confidence, CutStart, CutEnd (English only
-where a ground-truth source has it, D7; Confidence on ASR lines only; the cut is the segment's original one, D76). words.csv: line, idx, word, start, end, status (times empty if unaligned).
+where a ground-truth source has it, D7; Confidence on ASR lines only; the cut is the segment's original one, D76).
+words.csv: line, idx, word, start, end, status (times empty if unaligned).
 Normalised human text and ASR text are lowercased (D6). Lines are the transcript's own lines, Loayr utterances where the
 recording has Loayr English, the segments for ASR, and pause-split chunks of any human line longer than MAXW words.
 """
