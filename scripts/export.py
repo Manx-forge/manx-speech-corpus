@@ -185,7 +185,7 @@ def export():
         elif rid in wrong and rid not in segs:
             origin, words, lines, spans, cuts = "asr", [], [], [], []
         elif rid in segs:
-            origin, words = "asr", read_words(ALIGN / "asr" / rid / f"{rid}_words.csv")
+            origin, words = "asr", read_words(ALIGN / ("asr_again" if rid in wrong else "asr") / rid / f"{rid}_words.csv")
             lines, spans, cuts, i = [], [], [], 0
             for s in sorted(segs[rid], key=lambda s: float(s["start"])):
                 k = len(s["text"].split())

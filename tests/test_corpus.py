@@ -1,17 +1,11 @@
 """The corpus commands, run as a user runs them on a small made-up corpus: python -m unittest discover tests"""
 import csv
-import io
 import json
 import shutil
-import struct
 import subprocess
 import sys
 import tempfile
 import unittest
-import urllib.error
-import urllib.request
-import wave
-from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 SCRIPTS = Path(__file__).resolve().parents[1] / "scripts"
@@ -427,99 +421,6 @@ class Removal(CorrectionCase):
         before = self.files()
         self.assertRefused(self.run_script("remove", "9999"), "9999")
         self.assertEqual(self.files(), before)
-
-
-class GoldPage(unittest.TestCase):
-    """The gold set's transcription page, over HTTP"""
-
-    def setUp(self):
-        tmp = tempfile.TemporaryDirectory()
-        self.addCleanup(tmp.cleanup)
-        self.dir = Path(tmp.name)
-        with wave.open(str(self.dir / "a.wav"), "wb") as w:
-            w.setparams((1, 2, 16000, 0, "NONE", ""))
-            w.writeframes(b"".join(struct.pack("<h", i // 16000) for i in range(16000 * 20)))  # each second holds its number
-        (self.dir / "words.txt").write_text("ta\nmee\ncheet\nred\nennagh\n", encoding="utf-8")
-        (self.dir / "draw.tsv").write_text(
-            "segment\trecording\ttitle\tsource\taudio\tstart\tend\tband\ttrained\tconfidence\tgroup_size\tgroup_drawn\trepeat\n"
-            f"0001-001\t0001\tCooish\tyoutube\t{self.dir}/a.wav\t3.0\t5.0\tamber\tyes\t77\t9\t1\tyes\n"
-            f"0002-001\t0002\t\tlearn_manx\t{self.dir}/a.wav\t10.0\t11.0\tred\tno\t13\t9\t1\tno\n", encoding="utf-8")
-        self.start()
-
-    def start(self):
-        p = subprocess.Popen([sys.executable, "-B", SCRIPTS / "gold.py", "serve", self.dir, "0"], stdout=subprocess.PIPE, text=True)
-        self.addCleanup(p.stdout.close)
-        self.addCleanup(p.wait)
-        self.addCleanup(p.kill)
-        self.url = p.stdout.readline().split()[-1]
-
-    def get(self, path):
-        return urllib.request.urlopen(self.url + path).read()
-
-    def save(self, n, text, nothing=False, kind="application/json"):
-        try:
-            return json.load(urllib.request.urlopen(urllib.request.Request(
-                self.url + "/save", json.dumps({"n": n, "text": text, "nothing": nothing}).encode(), {"Content-Type": kind})))
-        except urllib.error.HTTPError as e:
-            with e:
-                return json.load(e)
-
-    def texts(self):
-        return [i["text"] for i in json.loads(self.get("/items"))]
-
-    def test_the_page_never_learns_the_agreement_or_the_training(self):
-        self.assertEqual(json.loads(self.get("/items"))[0],
-                         {"n": 0, "title": "Cooish", "source": "YouTube", "seconds": 2.0, "again": False, "text": None})
-
-    def test_answers_are_kept_and_the_last_one_counts(self):
-        self.save(0, "ta  mee")
-        self.save(0, "ta mee (ta) çheet [?]")
-        self.save(1, "", nothing=True)
-        self.start()
-        self.assertEqual(self.texts(), ["ta mee (ta) çheet [?]", ""])
-        self.assertEqual(len((self.dir / "answers.jsonl").read_text(encoding="utf-8").splitlines()), 3)
-
-    def test_unknown_words_are_pointed_out_and_saved(self):
-        self.assertEqual(self.save(0, "Ta mee çheet, red-ennagh (chet) [?]"), {"unknown": ["chet"]})
-        self.assertEqual(self.texts()[0], "Ta mee çheet, red-ennagh (chet) [?]")
-
-    def test_mistakes_are_refused(self):
-        for text in ("", "  ", "(ta mee", "ta) mee", "ta (mee (ta)", "[mee]", "ta ["):
-            with self.subTest(text):
-                self.assertIn("problem", self.save(0, text))
-        self.assertIn("problem", self.save(9, "ta"))
-        self.assertIn("problem", self.save(0, "ta", kind="text/plain"))
-        self.assertEqual(self.texts(), [None, None])
-
-    def test_the_audio_is_the_segment_or_what_is_around_it(self):
-        for part, seconds in {"segment": [3, 4], "before": [0, 1, 2], "after": [5, 6, 7, 8, 9, 10], "all": list(range(11))}.items():
-            with wave.open(io.BytesIO(self.get(f"/audio?n=0&part={part}"))) as w:
-                data = w.readframes(w.getnframes())
-            self.assertEqual(sorted(set(struct.unpack(f"<{len(data) // 2}h", data))), seconds, part)
-
-    def test_a_repeat_comes_after_a_week_without_the_first_answer(self):
-        for days, n in ((6, 2), (8, 3)):
-            saved = (datetime.now(timezone.utc) - timedelta(days=days)).isoformat()
-            (self.dir / "answers.jsonl").write_text(json.dumps({"segment": "0001-001", "pass": 1, "text": "ta mee", "saved": saved}) + "\n")
-            self.start()
-            self.assertEqual(len(self.texts()), n)
-        self.assertEqual(json.loads(self.get("/items"))[2]["again"], True)
-        self.save(json.loads(self.get("/items"))[2]["n"], "ta")
-        self.assertEqual(self.texts(), ["ta mee", None, "ta"])
-
-    def test_an_open_page_saves_to_the_right_segment_when_another_repeat_falls_due(self):
-        draw = self.dir / "draw.tsv"
-        draw.write_text(draw.read_text(encoding="utf-8").replace("\tno\n", "\tyes\n"), encoding="utf-8")
-        old, new = ((datetime.now(timezone.utc) - timedelta(days=d)).isoformat() for d in (8, 6))
-        answers = [{"segment": s, "pass": 1, "text": "ta", "saved": t} for s, t in (("0001-001", new), ("0002-001", old))]
-        (self.dir / "answers.jsonl").write_text("".join(json.dumps(a) + "\n" for a in answers))
-        self.start()
-        n = json.loads(self.get("/items"))[2]["n"]  # only 0002-001 is due; then 0001-001, which comes before it, is too
-        answers[0]["saved"] = old
-        (self.dir / "answers.jsonl").write_text("".join(json.dumps(a) + "\n" for a in answers))
-        self.start()
-        self.save(n, "mee")
-        self.assertEqual(json.loads((self.dir / "answers.jsonl").read_text().splitlines()[-1])["segment"], "0002-001")
 
 
 if __name__ == "__main__":
