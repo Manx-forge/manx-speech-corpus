@@ -63,6 +63,3 @@ _Avoid_: Score, certainty
 
 **Random check**:
 Checking randomly chosen segments in full, with nothing highlighted, so the results are a fair measure of confidence.
-
-### Test data
-
