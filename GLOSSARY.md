@@ -66,6 +66,3 @@ Checking randomly chosen segments in full, with nothing highlighted, so the resu
 
 ### Test data
 
-**Gold set**:
-The randomly chosen segments transcribed from the audio alone, without seeing the machine text. It holds words only, and is used for fitting and testing confidence.
-_Avoid_: Dev data
