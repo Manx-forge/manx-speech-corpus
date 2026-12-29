@@ -5,6 +5,9 @@
                                     segment of the published version (the commit REF, default HEAD) lost or recut (D61),
                                     and nothing left of a removed recording (D66)
 
+registers/wrong_audio.tsv lists the recordings whose AI text is of another recording (D112). They stay in OpenData without
+lines, until the text is made again from the right audio and their row is taken out.
+
 document.csv: Segment, Speaker, Manx, [English], SubStart, SubEnd, Origin, Confidence, CutStart, CutEnd (English only
 where a ground-truth source has it, D7; Confidence on ASR lines only; the cut is the segment's original one, D76).
 words.csv: line, idx, word, start, end, status (times empty if unaligned).
@@ -24,7 +27,7 @@ import sys
 from pathlib import Path
 from urllib.parse import unquote
 
-from remove import PODCAST, removed, traces
+from remove import PODCAST, removed, table, traces
 
 REPO = Path(__file__).resolve().parents[1]
 OUT = REPO / "OpenData"
@@ -33,6 +36,10 @@ ENGLISH = REPO / "loayr/full_eng_translations.tsv"
 ASR_MODEL = "Whisper large-v3 fine-tuned (unfreeze_top12), n-best rescored with TDNN + KenLM (P3b)"
 MAXW = 20
 YT = "https://www.youtube.com/watch?v={video_id}&t={t}s"
+
+
+def withdrawn():
+    return {r["id"] for r in table(REPO / "registers/wrong_audio.tsv")}
 
 
 def norm(w):
@@ -160,7 +167,7 @@ def export():
     for s in csv.DictReader(open(ASR, encoding="utf-8"), delimiter="\t"):
         segs[s["recording"]].append(s)
     eng = english({r["id"] for r in recs.values()})
-    n = collections.Counter()
+    n, wrong = collections.Counter(), withdrawn()
     for rid, r in recs.items():
         if (ALIGN / "human" / rid / f"{rid}_words.csv").exists():
             origin, words = "human", read_words(ALIGN / "human" / rid / f"{rid}_words.csv")
@@ -168,6 +175,8 @@ def export():
             lo, hi = 0.0, float(r["duration_s"] or 0) or max((w["end"] or 0) for w in words)
             spans = fill([span(idx, words) for *_, idx, _, _ in lines], lo, hi)
             cuts = [(f"{rid}-{k:03d}", a, b) for k, (a, b) in enumerate(spans, 1)]
+        elif rid in wrong:
+            origin, words, lines, spans, cuts = "asr", [], [], [], []
         elif rid in segs:
             origin, words = "asr", read_words(ALIGN / "asr" / rid / f"{rid}_words.csv")
             lines, spans, cuts, i = [], [], [], 0
@@ -183,7 +192,7 @@ def export():
             assert i == len(words), f"{rid}: {i} segment tokens, {len(words)} aligned words"
         else:
             continue
-        if not lines:  # an empty transcript
+        if not lines and rid not in wrong:  # an empty transcript
             continue
         lower = origin == "asr" or r["transcript_form"] == "normalised"
         has_en = any(en for _, en, *_ in lines)
@@ -206,10 +215,11 @@ def export():
                     w.writerow([li, k, x["word"].lower() if lower else x["word"], f"{x['start']:.2f}" if al else "",
                                 f"{x['end']:.2f}" if al else "", "aligned" if al else "unaligned"])
         cw = corpus_manifests().get(r["corpus_work"], {})
-        opening = " ".join(" ".join(words[i]["word"] for i in lines[0][2]).split()[:6])  # untitled: its first words
+        opening = " ".join(" ".join(words[i]["word"] for i in (lines[0][2] if lines else [])).split()[:6])  # untitled: its first words
         m = {"ident": f"speech-{rid}", "name": cw.get("name") or unquote(r["title"]).strip()
              or f"“{opening}…” ({'Learn Manx app' if r['source'] == 'learn_manx' else r['source']})",
              **{k: cw[k] for k in ("createdCircaStart", "createdCircaEnd", "author", "notes", "translated") if k in cw},
+             **({"notes": "This recording had the AI transcript of another recording by mistake. It was taken off."} if not lines else {}),
              **({"createdCircaStart": r["date"], "createdCircaEnd": r["date"]} if len(r["date"]) > 4  # a day
                 else {"createdCircaStart": f"{r['date']}-01-01", "createdCircaEnd": f"{r['date']}-12-31"} if r["date"] else {}),
              "source": r["url"] if r["link_class"] in ("youtube_video", "web_page") else None,
@@ -242,7 +252,7 @@ def published(ref):
 def check(ref="HEAD"):
     """Data CI over OpenData: fails (exit 1) on the first 20 problems."""
     errs = []
-    before, segments = published(ref), set()
+    before, segments, wrong = published(ref), set(), withdrawn()
     if gone := removed():
         paths, tables, episodes = traces(gone)
         errs += [f"{p.relative_to(REPO)}: of a removed recording" for p in paths]
@@ -260,8 +270,11 @@ def check(ref="HEAD"):
         if m.get("ident") in idents:
             bad("duplicate ident")
         idents.add(m.get("ident"))
-        doc = list(csv.DictReader(open(d / "document.csv", encoding="utf-8")))
-        cols = list(doc[0].keys()) if doc else []
+        reader = csv.DictReader(open(d / "document.csv", encoding="utf-8"))
+        doc, cols = list(reader), reader.fieldnames or []
+        off = m["resource_id"] in wrong and m["origin"] == "asr"
+        if off != (not doc):
+            bad("has the AI text of another recording (registers/wrong_audio.tsv)" if off else "no lines")
         if [c for c in cols if c != "English"] != ["Segment", "Speaker", "Manx", "SubStart", "SubEnd", "Origin", "Confidence", "CutStart", "CutEnd"]:
             bad(f"document.csv columns {cols}")
             continue
@@ -276,7 +289,7 @@ def check(ref="HEAD"):
         old = before.pop(m["resource_id"], [])
         ids = {s for s, *_ in old}
         now = [(l["Segment"], l["CutStart"], l["CutEnd"]) for l in doc if l["Segment"] in ids]
-        if now != old:
+        if now != old and not off:
             changed = [o[0] for o in old if o not in now]
             bad(f"published segments lost or recut: {', '.join(changed[:5])}" if changed else "published segments reordered")
         prev = -1.0

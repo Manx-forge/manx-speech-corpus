@@ -6,7 +6,7 @@
 **Gold set (D96–D112):** 400 segments are drawn, and Chris transcribes them at `localhost:5182` on titan. If the page is down:
 `python scripts/gold.py serve` (log `work/logs/gold_page.log`). The draw and the answers are in `work/gold/` in the data folder;
 never redraw. Step 2 is with another agent.
-**To decide:** 38 recordings show another recording's transcript (D112).
+**To do:** transcribe again the 38 recordings that had another recording's transcript (D112).
 **Waiting on the licence:** PR #3's converted corrections are in `work/step1/corrections/` in the data folder. They stay out of
 Git until its author and Culture Vannin agree (D73). To publish them then, copy the file to `corrections/` and push.
 **Leave this checkout on `main`:** the monthly job runs from it.
@@ -215,7 +215,7 @@ phrase). The site hosts no audio, because of storage and licensing.
 | D109 | Gold set: publishing (Chris, 2026-12-29) | Out of Git until Step 3 is finished. Then the punctuation tool adds the marks, and the segments go in as corrections marked as random checks. |
 | D110 | Spelling guide (Chris, 2026-12-29) | `docs/SPELLING.md`, drafted by Claude and corrected by Chris before the gold set starts. Contributors see it in Step 4. |
 | D111 | Spelling guide: open points (Chris, 2026-12-29) | *Well*, *so* and similar are words, not fillers. *Gynsagh* and *gynsaghey*, *Mannin* and *Vannin*: write the one heard. *Ç* is optional. Place names not in the dictionary follow the text corpus. A mutation that is hard to hear gets the form the grammar expects. |
-| D112 | Recordings with another recording's transcript (found 2026-12-29) | In 38 recordings, all or some of the 642 segments cut before October (0.4% of the ASR segments) are of a different recording: the shared dataset `all_long` has another recording under the same ID. The IDs are `WRONG_AUDIO` in `scripts/gold.py`. They are left out of the gold set. **Not yet fixed in the corpus or on the site: Chris to decide.** |
+| D112 | Recordings with another recording's transcript (found 2026-12-29) | In 38 recordings, all or some of the 642 segments cut before October (0.4% of the ASR segments) are of a different recording: the shared dataset `all_long` has another recording under the same ID. The IDs are in `registers/wrong_audio.tsv`. They are left out of the gold set. All their AI text was taken off on 2026-12-29 (Chris), and they stay listed as having no transcript. Next: transcribe them from the right audio (GPU, needs Chris's go-ahead), give the new segments IDs not used before (D61), and take their rows out of the register. |
 
 ## Design
 

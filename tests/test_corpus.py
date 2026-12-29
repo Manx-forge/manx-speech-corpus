@@ -137,6 +137,31 @@ class SegmentIds(CorpusCase):
         self.assertRefused(self.check(), "0001")
 
 
+class WrongAudio(CorpusCase):
+    """A recording listed as having another recording's AI text keeps its place without lines"""
+
+    def setUp(self):
+        super().setUp()
+        (self.root / "registers").mkdir(exist_ok=True)
+        (self.root / "registers/wrong_audio.tsv").write_text("id\tfound\n0001\t2026-12-29\n", encoding="utf-8")
+
+    def empty(self, work):
+        for name in ("document.csv", "words.csv"):
+            f = work / name
+            f.write_text(f.read_text(encoding="utf-8").splitlines()[0] + "\n", encoding="utf-8")
+
+    def test_the_wrong_text_fails_and_its_removal_passes(self):
+        self.assertRefused(self.run_script("export", "check"), "0001", "text of another recording")
+        self.empty(self.asr)
+        code, out = self.run_script("export", "check")
+        self.assertEqual(code, 0, out)
+
+    def test_another_recording_without_lines_fails(self):
+        self.empty(self.asr)
+        self.empty(self.root / "OpenData/manx_radio/show/0002")
+        self.assertRefused(self.run_script("export", "check"), "0002", "no lines")
+
+
 class CorrectionCase(CorpusCase):
     SEEN = "ta mee cummal ayns doolish"
 

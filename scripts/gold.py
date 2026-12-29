@@ -29,12 +29,6 @@ DICTIONARY = Path("/store/store3/data/Manx_Resources/text/dictionaries/P Kelly.d
 GOLD = DATA / "work/gold"
 SHARES = {"manx_radio": 200, "learn_manx": 110, "youtube": 50, "saysomething": 40}
 PER_RECORDING = {"saysomething": 2}
-# Their transcripts are of other recordings, which have the same IDs in the shared dataset (D112)
-WRONG_AUDIO = set("""
-    016424 022845 027164 027374 081236 081385 081413 082325 082460 082712 082855 083624 083778 083846 083858 084150
-    084655 084806 084824 085216 085424 085535 085583 085803 085994 086055 086102 086350 086356 086484 086529 086614
-    086941 08770 087976 088105 088140 088147
-""".split())
 REPEATS, WAIT, LONGEST, CONTEXT = 40, timedelta(days=7), 30.0, 6.0
 COLS = ["segment", "recording", "title", "source", "audio", "start", "end", "band", "trained", "confidence", "group_size",
         "group_drawn", "repeat"]
@@ -53,19 +47,20 @@ def plain(word):
 
 def draw(folder, seed=20261229):
     from asr import WTRAIN  # the list of segments Whisper trained on
+    from export import withdrawn
     from remove import removed
     from urllib.parse import unquote
     if (folder / "draw.tsv").exists():
         sys.exit(f"{folder}/draw.tsv exists: a second draw would not match the answers")
     rng = random.Random(seed)
     trained = {line.split(",", 1)[0].split("__")[-1] for line in open(WTRAIN, encoding="utf-8")}
-    recs, gone = {}, removed()
+    recs, gone = {}, removed() | withdrawn()
     for r in rows(REPO / "registers/recordings.tsv"):
         recs.setdefault(r["id"], r)
     groups = defaultdict(list)
     for s in rows(DATA / "asr/asr_segments.tsv"):
         r = recs.get(s["recording"])
-        if r and r["source"] in SHARES and s["recording"] not in gone | WRONG_AUDIO and not (r["dup_of"] and not r["dup_of"].startswith("disk:")) \
+        if r and r["source"] in SHARES and s["recording"] not in gone and not (r["dup_of"] and not r["dup_of"].startswith("disk:")) \
                 and s["text"].strip() and float(s["end"]) - float(s["start"]) <= LONGEST:
             c = float(s["confidence"])
             groups[r["source"], "green" if c >= 90 else "amber" if c >= 60 else "red",
