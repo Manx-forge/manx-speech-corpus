@@ -18,6 +18,10 @@ _Avoid_: Line, utterance, clip
 The words the speech recogniser produced for a segment. It is kept even when a person has corrected the segment.
 _Avoid_: Raw text, pseudo-label, hypothesis
 
+**Punctuated text**:
+A segment's words with punctuation and capitals added by a machine. The words are the same as in the text it was made from, which is kept.
+_Avoid_: Restored text, clean text
+
 **Origin**:
 Who first wrote a segment's words: `human` or `asr`. It never changes, whatever happens to the segment later.
 _Avoid_: Source (that is where the audio comes from), type
@@ -65,6 +69,10 @@ _Avoid_: Score, certainty
 Checking randomly chosen segments in full, with nothing highlighted, so the results are a fair measure of confidence.
 
 ### Test data
+
+**Held-out recordings**:
+Punctuated human recordings kept out of training, used to choose between punctuation models.
+_Avoid_: Test set (the gold set gives the final test), dev data
 
 **Gold set**:
 The randomly chosen segments transcribed from the audio alone, without seeing the machine text. It is used for fitting and testing confidence, and part of it for testing punctuation.

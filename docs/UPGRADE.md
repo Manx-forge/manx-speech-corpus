@@ -45,11 +45,15 @@ before, apart from the badge and ranking of checked lines; removal works everywh
 labels, so agreement there may flatter it. The Loayr-v2 test set is clean but has no Manx Radio, which is 64% of the ASR hours.
 
 ## Step 2: Punctuation
+Details are in D77–D95. The tool is designed and built alongside Step 1 (Chris, 2026-12-29). Nothing is applied to the corpus until
+Step 1 is accepted and the tool passes D89.
 - A reusable tool in its own public repo under Manx-forge: unpunctuated Manx in, punctuated and capitalised Manx out. Pause
   timings are optional input. It runs from the command line and as a library.
-- Trained mainly on Manx that is already punctuated: 16,570 human lines here, and the text corpus (about 2.1M words). Check
+- Trained mainly on Manx that is already punctuated: 16,570 human lines here, and the text corpus (about 1.0M words, much of it before 1900). Check
   the terms of those texts before publishing a model.
 - Compare a pause-based baseline, a small trained model, and Claude (as a comparison only, never over the whole corpus).
+- 13 punctuated YouTube recordings are also in the text corpus almost word for word, and 8 more overlap by over 30%. Remove
+  held-out passages from the training texts (D90).
 - Apostrophes and hyphens inside words are spelling: leave them alone, and keep *ç*.
 - Apply it to ASR segments and the 11,696 normalised human lines. Leave the other human lines as written.
 

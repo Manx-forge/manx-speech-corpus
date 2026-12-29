@@ -72,7 +72,7 @@ phrase). The site hosts no audio, because of storage and licensing.
   time (`OPERATIONS.md`).
 
 ### Corpus data (`external/manx-search-data/`, shallow clone)
-- 821 works, about 2.1 M Manx words. One folder per work holds `document.csv`, `manifest.json.txt` and `license.txt`.
+- 821 works, about 1.0 M Manx words (recounted 2026-12-29; the earlier 2.1 M is about the Manx and English together). One folder per work holds `document.csv`, `manifest.json.txt` and `license.txt`.
 - **23 works are already audio-linked** (`OpenData/Video/YouTube/...`: Skeealyn Vannin 1948, UOSH, Possan Ronsee Gaelgagh).
   Their schema is `Speaker, Manx, English, SubStart, SubEnd`, and they are timed by hand, only partly.
 
@@ -199,6 +199,25 @@ phrase). The site hosts no audio, because of storage and licensing.
 | D74 | Credit (Chris, 2026-12-29) | Nicknames stay blank unless the contributor asks to be named. |
 | D75 | Removed podcast episodes (Chris, 2026-12-29) | Their register row stays, with only ID, date and feed ID, or the monthly job would download them again under a new ID. An exception to D66. |
 | D76 | Original cut (Chris, 2026-12-29) | Published as two columns in `document.csv`, separate from the displayed times, so the check in D61 compares the right thing. |
+| D77 | Punctuation: training text (Chris, 2026-12-29) | Punctuated human speech lines plus 20th-century and later texts. Older texts are added only if they improve results on held-out recordings. |
+| D78 | Punctuation: terms (Chris, 2026-12-29) | The published model uses only texts whose terms clearly allow it. *Carn* and the works marked TODO stay out unless permission comes. Publishing it also waits for Culture Vannin's answer; experiments do not. |
+| D79 | Sentences across segments (Chris, 2026-12-29) | The tool reads the neighbouring segments, so a segment may end with no mark and the next may start in lower case. IDs and cuts are unchanged. |
+| D80 | Which marks (Chris, 2026-12-29) | Full stop, comma and question mark only. Exclamation marks are learned as full stops; semicolons and colons as commas or full stops. No quotation marks, brackets or dashes. |
+| D81 | Capitals (Chris, 2026-12-29) | Sentence starts and names, reported separately. |
+| D82 | When the tool is unsure (Chris, 2026-12-29) | Leave the comma out. For full stops and question marks, a missing mark and a wrong one count equally. |
+| D83 | Choosing between models (Chris, 2026-12-29) | On held-out speech recordings with their punctuation removed. The 100 gold segments are for one final test. |
+| D84 | Type of model (Chris, 2026-12-29) | A labeller that gives each word its following mark and its capital, starting from XLM-RoBERTa base. It cannot change, add or drop a word. |
+| D85 | Where it runs (Chris, 2026-12-29) | It must work on an ordinary computer without a GPU. Training uses one. |
+| D86 | Pauses (Chris, 2026-12-29) | Text-only model first. Pauses are then added as an optional input, and kept only if they improve held-out speech. |
+| D87 | Claude comparison (Chris, 2026-12-29) | Only on the held-out recordings, and on the 100 gold segments once our final model is fixed. Its output never goes into training or the corpus. Refines D47. |
+| D88 | Punctuation repo (Chris, 2026-12-29) | `Manx-forge/manx-punctuation`: MIT for code, CC BY 4.0 for the model. Private until Culture Vannin replies and Chris says to publish. |
+| D89 | Good enough to use (Chris, 2026-12-29) | It beats the pause-only baseline on held-out speech for sentence ends and for commas, and Chris finds the punctuated version easier or no worse to read in at least 45 of 50 random ASR passages. |
+| D90 | Held-out recordings (Chris, 2026-12-29) | About 20% of the continuous punctuated speech, as whole recordings from each large collection. Matching passages are removed from the training texts, and recordings that share passages stay on one side. The list is fixed before training. |
+| D91 | Where punctuated text goes (Chris, 2026-12-29) | A new column beside the machine text in `document.csv`; the existing text is unchanged. The site shows the new column where there is one. Search still ignores punctuation. |
+| D92 | Labelling punctuation (Chris, 2026-12-29) | One line on each recording's page says that punctuation was added automatically. No badge per segment. |
+| D93 | Punctuation and checked segments (Chris, 2026-12-29) | The tool never alters a checked segment, but reads it as context. A confirmation stores the punctuated text the person saw. |
+| D94 | Who builds Step 2's tool (Chris, 2026-12-29) | Claude in an interactive session, from a spec Chris approves. No Linear tickets, an exception to D46. |
+| D95 | Step 2 GPU jobs (Chris, 2026-12-29) | Claude may submit the training runs listed in the approved spec, through `gpusched` only, after a CPU test and a disk check. Extends D52. |
 
 ## Design
 
