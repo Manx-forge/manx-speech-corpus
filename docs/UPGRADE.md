@@ -35,16 +35,9 @@ before, apart from the badge and ranking of checked lines; removal works everywh
 [PR #3](https://github.com/Manx-forge/manx-speech-corpus/pull/3) is converted to corrections and shown on the local site
 (pushed and merged once its author and Culture Vannin have agreed to the licence).
 
-## Gold set (between Steps 1 and 2)
-Details are in D96–D112. The segments and the page are made by `scripts/gold.py`.
-- 400 AI segments, transcribed by Chris, words only. Random within groups by source, agreement, and whether Whisper trained on
-  them, with each group's true share recorded.
-- Transcribed on a prototype of the Step 4 page, starting from a **blank** box. Showing the machine text would hide errors.
-- The spelling and dialect rules (`SPELLING.md`) are written first, because they define a wrong word.
-- 40 are repeated at least a week later, to show how consistent the human text is.
-
-**Why it is needed:** about 70% of the ASR segments (75% for Manx Radio) were in Whisper's training data with machine-made
-labels, so agreement there may flatter it. The Loayr-v2 test set is clean but has no Manx Radio, which is 64% of the ASR hours.
+## No gold set
+Nobody can transcribe one by hand (D113). Step 3 uses human transcripts that already exist and that Whisper was not trained on.
+None of them is Manx Radio, which is 64% of the ASR hours.
 
 ## Step 2: Punctuation
 - A reusable tool in its own public repo under Manx-forge: unpunctuated Manx in, punctuated and capitalised Manx out. Pause
@@ -59,7 +52,7 @@ labels, so agreement there may flatter it. The Loayr-v2 test set is clean but ha
 which are never used for training or tuning; the corpus is punctuated.
 
 ## Step 3: Confidence
-- Mark each ASR word in the gold set right or wrong, with the same normalisation on both sides.
+- Run the ASR on the audio of human transcripts Whisper was not trained on (D113), and mark each ASR word right or wrong, with the same normalisation on both sides.
 - Fit piecewise linear and isotonic mappings on agreement, then on agreement with the ASR word scores. Keep the simplest
   that does best on held-out **recordings** (there are no speaker labels, D14).
 - Compare audio Whisper trained on with audio it did not.
@@ -148,5 +141,4 @@ Contributing recordings or whole transcripts, learner pages, user accounts, and 
 - [ ] Ask the university about ethics (`/mattpocock-skills:to-questionnaire`)
 - [ ] Ask Culture Vannin about CC BY 4.0 for transcripts and corrections
 - [x] Write the spelling and dialect rules (before the gold set)
-- [ ] Transcribe the gold set, or find someone to (anyone else waits for the ethics answer)
 - [ ] Name a second reviewer (before launch)
