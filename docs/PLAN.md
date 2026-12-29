@@ -218,6 +218,7 @@ phrase). The site hosts no audio, because of storage and licensing.
 | D93 | Punctuation and checked segments (Chris, 2026-12-29) | The tool never alters a checked segment, but reads it as context. A confirmation stores the punctuated text the person saw. |
 | D94 | Who builds Step 2's tool (Chris, 2026-12-29) | Claude in an interactive session, from a spec Chris approves. No Linear tickets, an exception to D46. |
 | D95 | Step 2 GPU jobs (Chris, 2026-12-29) | Claude may submit the training runs listed in the approved spec, through `gpusched` only, after a CPU test and a disk check. Extends D52. |
+| D96 | Punctuation: terms, revised (Chris, 2026-12-29) | Train on *Carn* and the other works whose terms are unclear or disagree with their date, without asking first. Works with no terms at all (TODO), verse, and copies of the speech transcripts stay out. Replaces the first part of D78. |
 
 ## Design
 
