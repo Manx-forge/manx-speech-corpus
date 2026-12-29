@@ -2,8 +2,10 @@
 with demo/speech-api.js answering its api/Speech calls from a static index of OpenData, so it needs no server.
 Deployed by .github/workflows/demo.yml.
 
-  python scripts/demo.py OUT CLIENT_BUILD BASE [SERVER]
-      e.g. _site site/CorpusSearch/ClientApp/build /manx-speech-corpus/ http://localhost:5000
+  python scripts/demo.py OUT CLIENT_BUILD BASE DATA [SERVER]
+      e.g. _site site/CorpusSearch/ClientApp/build /manx-speech-corpus/ corrected http://localhost:5000
+
+DATA is the corpus to serve: OpenData with the corrections applied (corrections.py apply).
 
 With SERVER (the site running on the speech corpus), Browse All's speech side, a page the server renders, is saved
 from it as OUT/browse/ (the collections) and OUT/browse/<collection>/ (each one's recordings), links made local.
@@ -11,7 +13,7 @@ from it as OUT/browse/ (the collections) and OUT/browse/<collection>/ (each one'
 OUT/data/works.json        [[ident, name, platform, origin, source, deep_link, link_status, date, alt_urls, duration]]
 OUT/data/lines/<w>.json    {meta: {...}, lines: [[start, end, manx, english, confidence, speaker, [word start cs]]]}
 OUT/data/<gv|en>/<k>.json  {term: [work, line, position, confidence, ...]}: the postings of every term whose first two
-                           characters are k (confidence -1 for human lines), so a query fetches a few small files
+                           characters are k (confidence -1 for human lines, -2 for AI lines a person has checked), so a query fetches a few small files
 Terms are normalised as speech-api.js normalises queries: lowercase, accents off, apostrophes kept inside a word.
 """
 import collections
@@ -76,8 +78,8 @@ def browse(server, out, base):
     print(f"demo: Browse All saved, {len(keys)} collections")
 
 
-def main(out, client, base, server=None):
-    out = Path(out)
+def main(out, client, base, data, server=None):
+    out, data = Path(out), Path(data)
     shutil.copytree(client, out, dirs_exist_ok=True)
     shutil.copy(REPO / "demo/speech-api.js", out)
     # the API script runs first (module scripts are deferred); deep links and the two pages load the same shell
@@ -89,7 +91,7 @@ def main(out, client, base, server=None):
 
     (out / "data/lines").mkdir(parents=True, exist_ok=True)
     works, index = [], {"gv": collections.defaultdict(list), "en": collections.defaultdict(list)}
-    for m in sorted((REPO / "OpenData").rglob("manifest.json.txt")):
+    for m in sorted(data.rglob("manifest.json.txt")):
         meta = json.loads(m.read_text(encoding="utf-8"))
         doc = list(csv.DictReader(open(m.parent / "document.csv", encoding="utf-8")))
         starts = collections.defaultdict(list)
@@ -101,7 +103,7 @@ def main(out, client, base, server=None):
                       meta.get("duration")])
         lines = []
         for li, row in enumerate(doc):
-            conf = int(row["Confidence"]) if row["Confidence"] else -1
+            conf = int(row["Confidence"]) if row["Confidence"] else -1 if row["Origin"] == "human" else -2
             lines.append([float(row["SubStart"]), float(row["SubEnd"]), row["Manx"], row.get("English") or "", conf,
                           row["Speaker"], starts[li]])
             for lang, text in (("gv", row["Manx"]), ("en", row.get("English") or "")):
@@ -110,7 +112,7 @@ def main(out, client, base, server=None):
                         index[lang][term] += [w, li, pos, conf]
         keep = ["createdCircaEnd", "notes", "author", "translated", "asr_model", "corpus_work"]
         dump(out / f"data/lines/{w}.json", {"meta": {**{k: meta[k] for k in keep if k in meta},
-                                                     "folder": m.parent.relative_to(REPO / "OpenData").as_posix()},
+                                                     "folder": m.parent.relative_to(data).as_posix()},
                                             "lines": lines})
     dump(out / "data/works.json", works)
     for lang, terms in index.items():

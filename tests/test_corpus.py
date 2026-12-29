@@ -35,6 +35,7 @@ def write_work(root, folder, origin, lines, **manifest):
 def made_up_corpus(root):
     """An AI recording, a human one and the scripts, committed as the published version."""
     shutil.copytree(SCRIPTS, root / "scripts", ignore=shutil.ignore_patterns("__pycache__"))
+    shutil.copytree(SCRIPTS.parent / "demo", root / "demo")
     write_work(root, "youtube/demo/0001", "asr", [
         ("ta mee cummal ayns doolish", [1.0, 1.5, 2.0, 2.5, 3.0], 40),
         ("va moddey mooar echey", [6.0, 6.5, None, 7.5], 95),
@@ -130,7 +131,7 @@ class SegmentIds(CorpusCase):
         self.assertRefused(self.check(), "0001")
 
 
-class Corrections(CorpusCase):
+class CorrectionCase(CorpusCase):
     SEEN = "ta mee cummal ayns doolish"
 
     def correct(self, *rows, rid="0001", head="segment\tkind\ttext\tseen\tnickname\tdate\trandom_check"):
@@ -140,6 +141,8 @@ class Corrections(CorpusCase):
     def row(self, segment="0001-001", kind="edit", text="Ta mee cummal, ayns Rumsaa", seen=SEEN, nickname="", date="2026-12-29", random="no"):
         return "\t".join([segment, kind, text, seen, nickname, date, random])
 
+
+class Corrections(CorrectionCase):
     def apply(self, out="built"):
         code, message = self.run_script("corrections", "apply", self.root / out)
         self.assertEqual(code, 0, message)
@@ -233,6 +236,56 @@ class Corrections(CorpusCase):
         (self.root / "corrections/9999.tsv").unlink()
         self.correct(self.row(), head="segment\ttext")
         self.assertRefused(self.run_script("corrections", "check"), "0001.tsv")
+
+
+class StaticSite(CorrectionCase):
+    """speech.gaelg.im: demo.py's index, searched by the page's own code"""
+
+    def ask(self, *paths):
+        client, built, site = (self.root / d for d in ("client", "built", "site"))
+        client.mkdir()
+        (client / "index.html").write_text('<script type="module" src="x.js"></script>', encoding="utf-8")
+        for script, *args in (("corrections", "apply", built), ("demo", site, client, "/", built)):
+            code, out = self.run_script(script, *args)
+            self.assertEqual(code, 0, out)
+        r = subprocess.run(["node", Path(__file__).with_name("speech_api.mjs"), site, *paths], capture_output=True, text=True)
+        self.assertEqual(r.returncode, 0, r.stderr)
+        return json.loads(r.stdout)
+
+    def idents(self, result):
+        return [r["ident"] for r in result["recordings"]]
+
+    def test_uncorrected_lines_are_as_before(self):
+        found, floor, human = self.ask("Search/moddey", "Search/moddey?minConfidence=96", "Search/moddey?origin=human")
+        self.assertEqual(self.idents(found), ["speech-0002", "speech-0001"])  # human first
+        self.assertEqual([r["hits"][0].get("confidence") for r in found["recordings"]], [None, 95])
+        self.assertEqual(self.idents(floor), ["speech-0002"])
+        self.assertEqual(self.idents(human), ["speech-0002"])
+
+    def test_a_checked_line_is_found_by_its_new_words_only(self):
+        self.correct(self.row(text="Ta mee cummal ayns Rumsaa"))
+        new, old, work = self.ask("Search/rumsaa", "Search/doolish", "Work/speech-0001")
+        hit = new["recordings"][0]["hits"][0]
+        self.assertEqual((hit["manx"], hit["origin"], hit["status"], hit["time"]), ("Ta mee cummal ayns Rumsaa", "asr", "checked", 1))
+        self.assertNotIn("confidence", hit)
+        self.assertEqual(old["recordings"], [])
+        self.assertEqual([x.get("status") for x in work["lines"]], ["checked", None, None])
+
+    def test_a_checked_line_ranks_as_human_and_is_still_ai(self):
+        write_work(self.root, "youtube/demo/0005", "asr", [("cummal cummal", [1.0, 1.5], 99)])
+        self.correct(self.row(text="Ta mee cummal ayns Rumsaa"))
+        found, floor, ai, human = self.ask("Search/cummal", "Search/cummal?minConfidence=100", "Search/cummal?origin=asr",
+                                           "Search/cummal?origin=human")
+        self.assertEqual(self.idents(found), ["speech-0001", "speech-0005"])
+        self.assertEqual(self.idents(floor), ["speech-0001"])
+        self.assertEqual(self.idents(ai), ["speech-0001", "speech-0005"])
+        self.assertEqual(self.idents(human), [])
+
+    def test_a_hidden_segment_is_gone(self):
+        self.correct(self.row(segment="0001-003", text="", seen="kiaull kiaull"))
+        found, work = self.ask("Search/kiaull", "Work/speech-0001")
+        self.assertEqual(found["recordings"], [])
+        self.assertEqual(len(work["lines"]), 2)
 
 
 if __name__ == "__main__":

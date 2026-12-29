@@ -5,7 +5,7 @@ name: demo
 on:
   push:
     branches: [main]
-    paths: [OpenData/**, demo/**, scripts/demo.py, .github/workflows/demo.yml]
+    paths: [OpenData/**, corrections/**, registers/removed.tsv, demo/**, scripts/demo.py, scripts/corrections.py, .github/workflows/demo.yml]
   workflow_dispatch:
 permissions:
   contents: read
@@ -42,6 +42,7 @@ jobs:
       - uses: actions/setup-dotnet@v4
         with:
           dotnet-version: "10.0.x"
+      - run: python scripts/corrections.py apply "$RUNNER_TEMP/corrected"
       # the server, on the speech corpus alone, renders Browse All for demo.py to save
       - name: Start the site
         run: |
@@ -50,10 +51,10 @@ jobs:
           printf 'Manx,English\nnone,none\n' > "$RUNNER_TEMP/text/none/document.csv"
           cd "$RUNNER_TEMP/server"
           ASPNETCORE_ENVIRONMENT=Production ASPNETCORE_URLS=http://localhost:5000 Loading__OpenDataPath="$RUNNER_TEMP/text" \
-            Speech__OpenDataPath="$GITHUB_WORKSPACE/OpenData" nohup dotnet CorpusSearch.dll > "$RUNNER_TEMP/server.log" 2>&1 &
+            Speech__OpenDataPath="$RUNNER_TEMP/corrected" nohup dotnet CorpusSearch.dll > "$RUNNER_TEMP/server.log" 2>&1 &
           for i in $(seq 100); do curl -sf -o /dev/null "http://localhost:5000/Browse?corpus=speech" && exit 0; sleep 5; done
           tail -n 30 "$RUNNER_TEMP/server.log"; exit 1
-      - run: python scripts/demo.py _site site/CorpusSearch/ClientApp/build ${{ steps.pages.outputs.base_path }}/ http://localhost:5000
+      - run: python scripts/demo.py _site site/CorpusSearch/ClientApp/build ${{ steps.pages.outputs.base_path }}/ "$RUNNER_TEMP/corrected" http://localhost:5000
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site

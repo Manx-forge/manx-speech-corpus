@@ -3,9 +3,9 @@
 name: data-ci
 on:
   push:
-    paths: [OpenData/**, corrections/**, scripts/**, tests/**, .github/workflows/data-ci.yml]
+    paths: [OpenData/**, corrections/**, scripts/**, tests/**, demo/**, .github/workflows/data-ci.yml]
   pull_request:
-    paths: [OpenData/**, corrections/**, scripts/**, tests/**, .github/workflows/data-ci.yml]
+    paths: [OpenData/**, corrections/**, scripts/**, tests/**, demo/**, .github/workflows/data-ci.yml]
 jobs:
   check:
     runs-on: ubuntu-latest
@@ -16,6 +16,9 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
       - run: python -m unittest discover tests
       - run: python scripts/corrections.py check
       - run: python scripts/export.py check ${{ github.ref == 'refs/heads/main' && github.event.before || 'origin/main' }}
