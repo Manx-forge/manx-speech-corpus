@@ -2,8 +2,8 @@
 
 ## Current state (handover, 2026-12-29)
 **Done:** P0–P7. speech.gaelg.im is live, and corpus.gaelg.im links to it (deployed 2026-10-08).
-**Next:** the upgrade in [UPGRADE.md](UPGRADE.md) (D41–D58). Nothing in it is built yet. Start with Step 1's grilling
-(`/mattpocock-skills:grill-with-docs`), and work through its two checklists.
+**Next:** the upgrade in [UPGRADE.md](UPGRADE.md) (D41–D58). Nothing in it is built yet. Step 1's grilling is
+done (D59–D74); its spec and tickets are next (`/mattpocock-skills:to-spec`). Work through the two checklists too.
 **Check on 1 January:** the monthly job runs at 03:00 and should add episodes 09369–09376. Its GitHub issue will not list
 them as new, because the failed runs had already downloaded them.
 **Waiting:** [PR #3](https://github.com/Manx-forge/manx-speech-corpus/pull/3), an outside correction from 2026-10-08, stays
@@ -177,6 +177,22 @@ phrase). The site hosts no audio, because of storage and licensing.
 | D56 | Ethics (Chris, 2026-12-29) | The university's answer is needed before the volunteer test, not just before launch. |
 | D57 | Reviewers (Chris, 2026-12-29) | A second reviewer who can merge corrections, before launch. |
 | D58 | Removal (Chris, 2026-12-29) | Takes a recording off the site, search and exports. History is rewritten only for a legal or serious personal request, and we say so plainly. |
+| D59 | Where corrections are applied (Chris, 2026-12-29) | When the site is built. `OpenData/` on `main` stays generated and never contains a correction, so nothing pushes corrected files back and the original text is always kept. The README says so and gives the command that applies them. Refines D43. |
+| D60 | Words outside a segment (Chris, 2026-12-29) | An edit may include words spoken in the gap up to the neighbouring segments. ID, order and original cut stay frozen; displayed times follow the words. Refines D45. |
+| D61 | Segment IDs (Chris, 2026-12-29) | In `document.csv`. ASR segments keep theirs; human lines are numbered in order. IDs are plain text. The export fails if a published ID would disappear or its cut change, compared with the last published version. |
+| D62 | No speech (Chris, 2026-12-29) | An edit with empty text. The segment keeps its ID and counts as checked, but is hidden from the site and search. |
+| D63 | Correction record (Chris, 2026-12-29) | One row per segment, the latest accepted one replacing the last; Git keeps the history. Segment ID, edit or confirmation, new text, text the contributor saw, optional nickname, date, random check or not. |
+| D64 | Corrected text (Chris, 2026-12-29) | Shown exactly as typed, capitals and punctuation included. |
+| D65 | Checked badge (Chris, 2026-12-29) | "AI · checked", with no percentage. Otherwise the site is unchanged in Step 1. |
+| D66 | Reach of a removal (Chris, 2026-12-29) | Every current file in this repo, and the monthly job must not bring the recording back. The public list holds only ID and date. The archived repos and Titan's files are a manual checklist. Refines D58. |
+| D67 | Word times after an edit (Chris, 2026-12-29) | Unchanged words keep their times; new or changed words have none until Step 4 builds realignment. |
+| D68 | Checked lines in search (Chris, 2026-12-29) | A checked AI line ranks with human lines and passes any confidence filter, but still counts as AI under "Transcribed by". |
+| D69 | Confirmations (Chris, 2026-12-29) | A confirmation stores the exact words confirmed, so a later ASR model cannot change them. |
+| D70 | English beside corrected Manx (Chris, 2026-12-29) | Human English stays as it is. Step 1 corrections are Manx only. |
+| D71 | How a removal is done (Chris, 2026-12-29) | One command, run by Chris: adds the ID to `registers/removed.tsv` and deletes the recording's text, titles and corrections from this repo, known copies included. Every rebuild skips those IDs. |
+| D72 | Links to a removed recording (Chris, 2026-12-29) | The site's ordinary "not found" page. |
+| D73 | Accepting Step 1 (Chris, 2026-12-29) | Does not wait for the licence. PR #3 is converted and shown on the local site; its rows are neither pushed nor merged until its author and Culture Vannin agree. |
+| D74 | Credit (Chris, 2026-12-29) | Nicknames stay blank unless the contributor asks to be named. |
 
 ## Design
 

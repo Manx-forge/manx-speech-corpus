@@ -11,7 +11,7 @@ One piece of audio at one source, with one ID. Each recording has one transcript
 _Avoid_: Work, file, episode
 
 **Segment**:
-A stretch of one recording with a fixed start, end and ID. It is the smallest thing a person can check. Its boundaries never change.
+A stretch of one recording with a permanent ID, place in the order, and **original cut** (the start and end it was first given). None of these ever change. It is the smallest thing a person can check. The times shown to readers follow its words, so they can differ from the original cut.
 _Avoid_: Line, utterance, clip
 
 **Machine text**:
@@ -33,7 +33,7 @@ A person compared the segment with its audio, and a reviewer accepted the result
 _Avoid_: Approved, corrected
 
 **Correction**:
-A contributor's submission for one segment: either an **edit** (new words) or a **confirmation** (the words are already right). It has no effect until a reviewer accepts it.
+A contributor's submission for one segment: either an **edit** (new words) or a **confirmation** (the words are already right). An edit may add words spoken in the gap between the segment and its neighbours, and an empty edit means nothing is said there. It has no effect until a reviewer accepts it.
 _Avoid_: Contribution (that is offering a new recording), fix
 
 **Correct**:

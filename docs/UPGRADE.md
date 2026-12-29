@@ -16,19 +16,24 @@ step gets its own grilling, spec and tickets, so details such as file formats ar
 - Any new model output is labelled as machine-made.
 
 ## Step 1: IDs, status, corrections store, removal switch
-- Every segment gets a permanent ID. ASR segments keep the IDs they have (`0101829-001`), and human lines get matching
-  ones. Boundaries are frozen: no splitting or merging.
+Details are in D59–D74.
+- Every segment gets a permanent ID, in `document.csv`. ASR segments keep the IDs they have (`0101829-001`), and human lines
+  are numbered in order. The order and original cut are frozen: no splitting or merging. The export fails if a published ID
+  would disappear or its cut change.
 - Origin and status become separate fields.
 - Corrections live in one file per recording, keyed by segment ID, recording whether each was an edit or a confirmation.
-  `OpenData/` stays generated.
-- One "apply corrections" stage puts them on top of the export. It uses only the repo, so it runs both in GitHub Actions
-  when a correction is merged and on Titan after the monthly export.
-- A later ASR model replaces the text of unchecked segments only. For checked ones, its text is stored underneath.
-- One flag per recording removes it from the site, search and every export.
+  `OpenData/` stays generated, and never contains a correction.
+- One "apply corrections" stage puts them on top of the export when the site is built, in GitHub Actions or on Titan. It uses
+  only the repo.
+- A later ASR model updates `OpenData/`, but what readers see changes for unchecked segments only.
+- An edit may include words from the gaps beside its segment. An empty edit hides a segment where nothing is said.
+- Checked AI lines show "AI · checked", and rank with human lines.
+- One command removes a recording from this repo, and every rebuild skips it.
 
 **Done when:** IDs are unique and the same after two rebuilds; a correction survives a full export; the site works as
-before; removal works everywhere; [PR #3](https://github.com/Manx-forge/manx-speech-corpus/pull/3) can be carried over
-as corrections (merged once its author has agreed to the licence).
+before, apart from the badge and ranking of checked lines; removal works everywhere in this repo;
+[PR #3](https://github.com/Manx-forge/manx-speech-corpus/pull/3) is converted to corrections and shown on the local site
+(pushed and merged once its author and Culture Vannin have agreed to the licence).
 
 ## Gold set (between Steps 1 and 2)
 - About 400 random segments, roughly 35 minutes, transcribed by Chris or another fluent speaker, with punctuation.
