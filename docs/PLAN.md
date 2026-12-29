@@ -1,17 +1,14 @@
 # Manx Speech Corpus: plan
 
 ## Current state (handover, 2026-12-29)
-**Done:** P0–P7. speech.gaelg.im is live, and corpus.gaelg.im links to it (deployed 2026-10-08).
-**Next:** the upgrade in [UPGRADE.md](UPGRADE.md) (D41–D76). Step 1 (spec CHR-159) is built on `claude/step-1-corrections`,
-here and in the site fork, with CHR-160 to CHR-164 in review. Left: CHR-165, Chris's acceptance on titan. Merge the fork
-first, then this repo. Before that, merge `main` in and export again, because the 1 January episodes lack the new columns.
-PR #3's converted corrections are in `work/step1/corrections/` in the data folder. They stay out of Git until its author and
-Culture Vannin agree to the licence (D73).
+**Done:** P0–P7, and Step 1 of the upgrade. speech.gaelg.im is live, and corpus.gaelg.im links to it (deployed 2026-10-08).
+**Next:** the upgrade in [UPGRADE.md](UPGRADE.md) (D41–D76). Step 1 (CHR-159) was accepted, merged and published on 2026-12-29.
+Next come the gold set, which needs Chris's spelling and dialect rules first, and Step 2's grilling.
+**Waiting on the licence:** PR #3's converted corrections are in `work/step1/corrections/` in the data folder. They stay out of
+Git until its author and Culture Vannin agree (D73). To publish them then, copy the file to `corrections/` and push.
 **Leave this checkout on `main`:** the monthly job runs from it.
 **Check on 1 January:** the monthly job runs at 03:00 and should add episodes 09369–09376. Its GitHub issue will not list
 them as new, because the failed runs had already downloaded them.
-**Waiting:** [PR #3](https://github.com/Manx-forge/manx-speech-corpus/pull/3), an outside correction from 2026-10-08, stays
-open until Step 1 can store it.
 A local site, now Step 1 with PR #3's corrections, runs on titan at `localhost:5181` (Chris views it with `ssh -N -L 5181:localhost:5181
 acp24csb@titan.dcs.shef.ac.uk`).
 
