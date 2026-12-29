@@ -36,10 +36,12 @@ before, apart from the badge and ranking of checked lines; removal works everywh
 (pushed and merged once its author and Culture Vannin have agreed to the licence).
 
 ## Gold set (between Steps 1 and 2)
-- About 400 random segments, roughly 35 minutes, transcribed by Chris or another fluent speaker, with punctuation.
-- Spread over sources, agreement levels, and audio Whisper did and did not train on.
+Details are in D96–D110.
+- 400 AI segments, transcribed by Chris, words only. Random within groups by source, agreement, and whether Whisper trained on
+  them, with each group's true share recorded.
 - Transcribed on a prototype of the Step 4 page, starting from a **blank** box. Showing the machine text would hide errors.
-- The spelling and dialect rules are written first, because they define a wrong word.
+- The spelling and dialect rules (`SPELLING.md`) are written first, because they define a wrong word.
+- 40 are repeated at least a week later, to show how consistent the human text is.
 
 **Why it is needed:** about 70% of the ASR segments (75% for Manx Radio) were in Whisper's training data with machine-made
 labels, so agreement there may flatter it. The Loayr-v2 test set is clean but has no Manx Radio, which is 64% of the ASR hours.
