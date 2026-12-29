@@ -2,7 +2,8 @@
 
   python scripts/export.py          writes OpenData/<source>/<collection>/<id>/{manifest.json.txt,document.csv,words.csv}
   python scripts/export.py check [REF]   data CI: schema, times monotonic and inside their line, manifest fields, and no
-                                    segment of the published version (the commit REF, default HEAD) lost or recut (D61)
+                                    segment of the published version (the commit REF, default HEAD) lost or recut (D61),
+                                    and nothing left of a removed recording (D66)
 
 document.csv: Segment, Speaker, Manx, [English], SubStart, SubEnd, Origin, Confidence, CutStart, CutEnd (English only
 where a ground-truth source has it, D7; Confidence on ASR lines only; the cut is the segment's original one, D76). words.csv: line, idx, word, start, end, status (times empty if unaligned).
@@ -21,6 +22,8 @@ import subprocess
 import sys
 from pathlib import Path
 from urllib.parse import unquote
+
+from remove import PODCAST, removed, traces
 
 REPO = Path(__file__).resolve().parents[1]
 OUT = REPO / "OpenData"
@@ -239,6 +242,11 @@ def check(ref="HEAD"):
     """Data CI over OpenData: fails (exit 1) on the first 20 problems."""
     errs = []
     before, segments = published(ref), set()
+    if gone := removed():
+        paths, tables, episodes = traces(gone)
+        errs += [f"{p.relative_to(REPO)}: of a removed recording" for p in paths]
+        errs += [f"{f.relative_to(REPO)}: rows of removed recordings: {', '.join(sorted(set(found))[:5])}" for f, found in tables]
+        errs += [f"registers/{PODCAST.name}: {rid} was removed but has its title or summary" for rid in episodes]
     need = {"ident", "name", "source", "platform", "resource_id", "origin", "aligner", "deep_link", "alt_urls", "link_status"}
     idents = set()
     works = sorted(OUT.rglob("manifest.json.txt"))
@@ -285,7 +293,7 @@ def check(ref="HEAD"):
         if len(errs) >= 20:
             break
     else:
-        errs += [f"{rid}: published recording lost" for rid in before]
+        errs += [f"{rid}: published recording lost" for rid in before if rid not in gone]
     print("\n".join(errs) or f"check: {len(works)} works OK")
     sys.exit(1 if errs else 0)
 

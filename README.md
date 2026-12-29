@@ -25,6 +25,11 @@ python scripts/corrections.py apply corrected/
 In a corrected recording, `document.csv` has a `Status` column: `checked` means a person compared the line with its audio.
 The format of a correction file is at the top of `scripts/corrections.py`.
 
+## Removing a recording
+`python scripts/remove.py ID` takes a recording and its known copies out of this repository, and lists them in
+`registers/removed.tsv` so that no rebuild brings them back. It also prints what has to be done by hand. The repository's
+history still holds the old text.
+
 ## Layout
 | Path | Contents |
 |---|---|

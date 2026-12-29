@@ -3,9 +3,9 @@
 name: data-ci
 on:
   push:
-    paths: [OpenData/**, corrections/**, scripts/**, tests/**, demo/**, .github/workflows/data-ci.yml]
+    paths: [OpenData/**, corrections/**, registers/**, loayr/**, automatic_transcriptions/**, scripts/**, tests/**, demo/**, .github/workflows/data-ci.yml]
   pull_request:
-    paths: [OpenData/**, corrections/**, scripts/**, tests/**, demo/**, .github/workflows/data-ci.yml]
+    paths: [OpenData/**, corrections/**, registers/**, loayr/**, automatic_transcriptions/**, scripts/**, tests/**, demo/**, .github/workflows/data-ci.yml]
 jobs:
   check:
     runs-on: ubuntu-latest
