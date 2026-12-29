@@ -1,22 +1,22 @@
-Speaker,Manx,SubStart,SubEnd,Origin,Confidence
-,cuin vees oo ayns doolish mysh jees,0.58,2.59,asr,89
-,cuin vees oo erash ayns colby mysh queig,3.25,5.59,asr,100
-,cuin v'ou ayns doolish jea ayns doolish ec tree braew va mee,6.52,10.78,asr,80
-,hee'm oo ayns doolish c'raad t'ou goll ta mee goll dys doolish c'raad ta jamys goll cha nel mee shickyr,11.41,18.76,asr,100
-,c'raad v'eh jea v'eh ayns doolish c'raad nee oo goll mairagh neeym goll dys balley beg cha jeanym goll dys balley beg,19.45,26.65,asr,98
-,c'red t'ou jannoo c'red v'ou jannoo jea,28.99,31.75,asr,91
-,c'red vees oo jannoo mairagh veg litcheragh dagh laa,33.10,36.85,asr,100
-,c'red t'ou jannoo veg cre'n traa t'eh nish kerroo dys jees,37.93,44.68,asr,93
-,cre'n traa vees oo ayns doolish mairagh er y kiare as queig,45.43,48.58,asr,95
-,v'ou ayns doolish jea cha row mee ayns doolish nagh row bee'm ayns doolish mairagh s'mie shen,49.78,55.69,asr,88
-,quoi ta cheet cha s'ayms quoi v'eh cheet nagh vel juan cheet cha nel eh cur yn cheet jea ren bob cheet,58.30,65.53,asr,97
-,quoi vees cheet mairagh cha nel mee shickyr quoi vees ayns shoh mairagh,66.10,69.97,asr,96
-,cre nee oo mairagh neeym goll dys rhumsaa,71.32,73.78,asr,100
-,cre'n traa nee oo goll nee'm goll mysh tree,74.47,76.99,asr,98
-,hie mee goll mayrt thom c'raad nee oo goll jesarn neeym goll dys colby cre'n fa,77.86,84.01,asr,82
-,kys t'ou mie dy liooar as uss hene braew braew kys ta juan,86.89,91.15,asr,100
-,t'eh beggan skee kys ta voghree t'ee feer vie,91.81,95.35,asr,100
-,kys vees oo mairagh beeym tarroogh c'raad vees oo noght ayns doolish,95.98,102.28,asr,100
-,cre'n traa vees oo ayns doolish nuy,103.48,105.64,asr,100
-,cre nee oo ayns doolish neeym loayrt gaelg,106.60,108.94,asr,100
-,quoi vees ayns doolish mayrt cha nel mee shickyr,109.81,112.21,asr,100
+Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+084043-001,,cuin vees oo ayns doolish mysh jees,0.58,2.59,asr,89,0.34,2.81
+084043-002,,cuin vees oo erash ayns colby mysh queig,3.25,5.59,asr,100,3.04,5.78
+084043-003,,cuin v'ou ayns doolish jea ayns doolish ec tree braew va mee,6.52,10.78,asr,80,6.28,11.00
+084043-004,,hee'm oo ayns doolish c'raad t'ou goll ta mee goll dys doolish c'raad ta jamys goll cha nel mee shickyr,11.41,18.76,asr,100,11.17,19.04
+084043-005,,c'raad v'eh jea v'eh ayns doolish c'raad nee oo goll mairagh neeym goll dys balley beg cha jeanym goll dys balley beg,19.45,26.65,asr,98,19.21,26.87
+084043-006,,c'red t'ou jannoo c'red v'ou jannoo jea,28.99,31.75,asr,91,28.75,32.00
+084043-007,,c'red vees oo jannoo mairagh veg litcheragh dagh laa,33.10,36.85,asr,100,32.86,37.04
+084043-008,,c'red t'ou jannoo veg cre'n traa t'eh nish kerroo dys jees,37.93,44.68,asr,93,37.72,44.87
+084043-009,,cre'n traa vees oo ayns doolish mairagh er y kiare as queig,45.43,48.58,asr,95,45.22,48.77
+084043-010,,v'ou ayns doolish jea cha row mee ayns doolish nagh row bee'm ayns doolish mairagh s'mie shen,49.78,55.69,asr,88,49.72,55.91
+084043-011,,quoi ta cheet cha s'ayms quoi v'eh cheet nagh vel juan cheet cha nel eh cur yn cheet jea ren bob cheet,58.30,65.53,asr,97,58.06,65.75
+084043-012,,quoi vees cheet mairagh cha nel mee shickyr quoi vees ayns shoh mairagh,66.10,69.97,asr,96,65.86,70.16
+084043-013,,cre nee oo mairagh neeym goll dys rhumsaa,71.32,73.78,asr,100,71.08,73.97
+084043-014,,cre'n traa nee oo goll nee'm goll mysh tree,74.47,76.99,asr,98,74.23,77.21
+084043-015,,hie mee goll mayrt thom c'raad nee oo goll jesarn neeym goll dys colby cre'n fa,77.86,84.01,asr,82,77.83,84.20
+084043-016,,kys t'ou mie dy liooar as uss hene braew braew kys ta juan,86.89,91.15,asr,100,86.65,91.43
+084043-017,,t'eh beggan skee kys ta voghree t'ee feer vie,91.81,95.35,asr,100,91.57,95.54
+084043-018,,kys vees oo mairagh beeym tarroogh c'raad vees oo noght ayns doolish,95.98,102.28,asr,100,95.77,102.47
+084043-019,,cre'n traa vees oo ayns doolish nuy,103.48,105.64,asr,100,103.24,105.89
+084043-020,,cre nee oo ayns doolish neeym loayrt gaelg,106.60,108.94,asr,100,106.36,109.16
+084043-021,,quoi vees ayns doolish mayrt cha nel mee shickyr,109.81,112.21,asr,100,109.57,112.43

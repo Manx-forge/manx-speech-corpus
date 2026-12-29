@@ -1,36 +1,36 @@
-Speaker,Manx,SubStart,SubEnd,Origin,Confidence
-,unnid shey-jeig c'red by vie lhiat,0.70,4.09,asr,100
-,by vie lhiam jough by vie lhiat goll,6.01,9.55,asr,100
-,by vie lesh bee by vie lhee bainney,10.48,13.87,asr,100
-,cheet by vie lhiu gynsaghey,15.55,18.13,asr,86
-,by vie lhieu bonnag by vie lesh cart ushtey bea,19.12,23.38,asr,100
-,by vie lhiam jough by vie lhiat goll,24.94,28.06,asr,100
-,lesh bee by vie lhee bainney,29.50,32.47,asr,86
-,cheet by vie lhieu gynsaghey,34.12,36.76,asr,86
-,bonnag by vie lesh africa caashey,38.26,41.17,asr,56
-,cha by vie lhiam jough cha by vie lhiat goll,42.07,45.49,asr,100
-,cha by vie lesh bee cha by vie lhee bainney,46.30,49.75,asr,100
-,cha by vie cheet cha by vie lhiu gynsaghey,50.44,54.01,asr,100
-,cha by vie lhieu bonnag cha by vie lesh cart ushtey bea,54.97,59.17,asr,100
-,nagh by vie lhiam jough nagh by vie lhiat goll,61.45,65.17,asr,100
-,nagh by vie lesh bee nagh by vie lhee bainney,66.13,69.82,asr,100
-,nagh by vie lhien cheet nagh by vie lhieu gynsaghey,70.63,74.38,asr,100
-,nagh by vie lhieu bonnag agh by vie lesh africa caashey,75.34,79.42,asr,98
-,bare lhiat ushtey,83.47,84.49,asr,82
-,bare lesh gimman bare lhee spollagyn,85.57,88.93,asr,97
-,bare lhien shooyl bare lhieu roie,90.01,93.16,asr,87
-,bare lhieu cadley bare lesh moirrey caayl,93.97,97.39,asr,63
-,bare lhiam ushtey bare lhiat caffee,98.62,101.59,asr,100
-,bare lesh gimman bare lhee spollagyn,102.67,105.52,asr,84
-,bare lhien shooyl bare lhieu cloie cammag,106.42,109.39,asr,93
-,bare lhieu cadley bare lesh moirrey feill vart,110.32,113.77,asr,88
-,bare lesh yn moddey conneeyn cha bare lhiam ushtey,114.82,118.48,asr,87
-,cha bare lhiat caffee cha bare lesh gimman,119.35,122.80,asr,100
-,cha bare lhee spollagyn cha bare lhien shooyl,123.79,127.27,asr,100
-,cha bare lhieu cloie keayrtyn cha bare lhieu cadley cha bare lesh moirrey feill vuc,127.99,134.08,asr,91
-,cha bare lesh yn moddey conneeyn nagh bare lhiam oo,135.19,140.68,asr,94
-,nagh bare lhiat caffee nagh bare lesh eeym,141.97,145.48,asr,100
-,nagh bare lhee spollagyn nagh bare lhien shooyl,146.14,149.50,asr,100
-,nagh bailliu cloie stubbin nagh bare lhieu cadley,150.67,154.54,asr,90
-,nagh bare lesh moirrey feill vart,155.41,157.42,asr,100
-,nagh bare lesh yn moddey bagoon,158.29,160.12,asr,100
+Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+082742-001,,unnid shey-jeig c'red by vie lhiat,0.70,4.09,asr,100,0.49,4.31
+082742-002,,by vie lhiam jough by vie lhiat goll,6.01,9.55,asr,100,5.77,9.83
+082742-003,,by vie lesh bee by vie lhee bainney,10.48,13.87,asr,100,10.24,14.09
+082742-004,,cheet by vie lhiu gynsaghey,15.55,18.13,asr,86,15.31,18.35
+082742-005,,by vie lhieu bonnag by vie lesh cart ushtey bea,19.12,23.38,asr,100,18.88,23.63
+082742-006,,by vie lhiam jough by vie lhiat goll,24.94,28.06,asr,100,24.73,28.28
+082742-007,,lesh bee by vie lhee bainney,29.50,32.47,asr,86,29.32,32.66
+082742-008,,cheet by vie lhieu gynsaghey,34.12,36.76,asr,86,33.91,36.98
+082742-009,,bonnag by vie lesh africa caashey,38.26,41.17,asr,56,38.05,41.42
+082742-010,,cha by vie lhiam jough cha by vie lhiat goll,42.07,45.49,asr,100,41.83,45.71
+082742-011,,cha by vie lesh bee cha by vie lhee bainney,46.30,49.75,asr,100,46.09,49.97
+082742-012,,cha by vie cheet cha by vie lhiu gynsaghey,50.44,54.01,asr,100,50.23,54.23
+082742-013,,cha by vie lhieu bonnag cha by vie lesh cart ushtey bea,54.97,59.17,asr,100,54.76,59.39
+082742-014,,nagh by vie lhiam jough nagh by vie lhiat goll,61.45,65.17,asr,100,61.24,65.42
+082742-015,,nagh by vie lesh bee nagh by vie lhee bainney,66.13,69.82,asr,100,65.92,70.01
+082742-016,,nagh by vie lhien cheet nagh by vie lhieu gynsaghey,70.63,74.38,asr,100,70.42,74.63
+082742-017,,nagh by vie lhieu bonnag agh by vie lesh africa caashey,75.34,79.42,asr,98,75.10,79.61
+082742-018,,bare lhiat ushtey,83.47,84.49,asr,82,81.88,84.71
+082742-019,,bare lesh gimman bare lhee spollagyn,85.57,88.93,asr,97,85.36,89.15
+082742-020,,bare lhien shooyl bare lhieu roie,90.01,93.16,asr,87,89.80,93.38
+082742-021,,bare lhieu cadley bare lesh moirrey caayl,93.97,97.39,asr,63,93.76,97.61
+082742-022,,bare lhiam ushtey bare lhiat caffee,98.62,101.59,asr,100,98.38,101.78
+082742-023,,bare lesh gimman bare lhee spollagyn,102.67,105.52,asr,84,102.67,105.71
+082742-024,,bare lhien shooyl bare lhieu cloie cammag,106.42,109.39,asr,93,106.21,109.61
+082742-025,,bare lhieu cadley bare lesh moirrey feill vart,110.32,113.77,asr,88,110.08,113.96
+082742-026,,bare lesh yn moddey conneeyn cha bare lhiam ushtey,114.82,118.48,asr,87,114.82,118.67
+082742-027,,cha bare lhiat caffee cha bare lesh gimman,119.35,122.80,asr,100,119.14,123.02
+082742-028,,cha bare lhee spollagyn cha bare lhien shooyl,123.79,127.27,asr,100,123.58,127.52
+082742-029,,cha bare lhieu cloie keayrtyn cha bare lhieu cadley cha bare lesh moirrey feill vuc,127.99,134.08,asr,91,127.78,134.27
+082742-030,,cha bare lesh yn moddey conneeyn nagh bare lhiam oo,135.19,140.68,asr,94,134.98,140.69
+082742-031,,nagh bare lhiat caffee nagh bare lesh eeym,141.97,145.48,asr,100,141.73,145.70
+082742-032,,nagh bare lhee spollagyn nagh bare lhien shooyl,146.14,149.50,asr,100,145.90,149.72
+082742-033,,nagh bailliu cloie stubbin nagh bare lhieu cadley,150.67,154.54,asr,90,150.43,154.73
+082742-034,,nagh bare lesh moirrey feill vart,155.41,157.42,asr,100,155.20,157.64
+082742-035,,nagh bare lesh yn moddey bagoon,158.29,160.12,asr,100,158.08,160.40

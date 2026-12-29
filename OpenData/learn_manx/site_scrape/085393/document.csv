@@ -1,8 +1,8 @@
-Speaker,Manx,SubStart,SubEnd,Origin,Confidence
-,ta mee skee ta mee skee,0.58,7.15,asr,100
-,tra v'ou goll dy valley,9.31,11.05,asr,74
-,time traa dy gholl dy valley,12.37,16.33,asr,78
-,cre'n traa t'eh,23.47,24.52,asr,33
-,as nane sy voghrey neearree,27.25,30.61,asr,73
-,the morning bunnys nane sy voghrey,31.27,34.99,asr,71
-,ta mee anmagh late,37.03,39.88,asr,100
+Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+085393-001,,ta mee skee ta mee skee,0.58,7.15,asr,100,0.37,7.37
+085393-002,,tra v'ou goll dy valley,9.31,11.05,asr,74,9.07,11.54
+085393-003,,time traa dy gholl dy valley,12.37,16.33,asr,78,12.13,16.58
+085393-004,,cre'n traa t'eh,23.47,24.52,asr,33,21.10,24.74
+085393-005,,as nane sy voghrey neearree,27.25,30.61,asr,73,27.25,30.83
+085393-006,,the morning bunnys nane sy voghrey,31.27,34.99,asr,71,31.27,35.21
+085393-007,,ta mee anmagh late,37.03,39.88,asr,100,36.82,40.10

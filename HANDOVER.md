@@ -28,14 +28,15 @@ Two commits on top of upstream master: the speech corpus, and the Codespaces dem
 |---|---|
 | New | `Service/SpeechService.cs` (its own `LuceneIndex` + `Searcher`), `Controllers/SpeechController.cs` (`api/Speech/{Search,Work,Lookup,Statistics}`), `Model/SpeechDocument.cs`; client `routes/{Speech,SpeechWork,Contribute}.tsx`, `components/SpeechLine.tsx`, `api/SpeechApi.ts`, `routes/Speech.css` |
 | Changed | `LuceneIndex`: three optional line fields (`origin`, `confidence`, `word_starts`) and `ScanLines`, a per-line `Scan`. `Searcher.ScanLines`. `DocumentLine`: `Origin`, `Confidence`, `WordStarts`. `DocumentLineMap`: English optional. `SpaRouteGuard`: the three pages. `Startup`: load the speech corpus. `NavMenu`, `App.tsx`. `LineText`: `markChunks` exported. Mobile nav wraps |
-| Deploy | `tools/init.sh` shallow-clones this repo into a new volume `/var/corpus-search/speech-data` and sets `Speech__OpenDataPath`. Nothing is copied into the image |
+| Deploy | `tools/init.sh` shallow-clones this repo into a new volume `/var/corpus-search/speech-data` and sets `Speech__OpenDataPath`. Nothing is copied into the image. **To do before it is deployed:** it serves `OpenData/` as it is, so it must run `corrections.py apply` first and point there |
 | Tests | NUnit `SpeechServiceTest` (16, against a 3-recording fixture); vitest `SpeechLine.test.tsx` (11). All existing tests pass |
 
 - **Why a separate index:** AI transcripts must never feed the word statistics, frequency lists or dictionary
   attestations. A second index guarantees that with no filtering anywhere else.
 - **Memory**, measured on 2 cores: today's site settles at 437 MB; with speech, 775 MB (910 MB peak while loading).
   The speech corpus takes about 70 s to load. This fits the 2 GB droplet.
-- **Run it locally:** `Loading__OpenDataPath=<manx-search-data>/OpenData Speech__OpenDataPath=<this repo>/OpenData`.
+- **Run it locally:** `Loading__OpenDataPath=<manx-search-data>/OpenData Speech__OpenDataPath=<corrected>`, where `<corrected>` is written by
+  this repo's `python scripts/corrections.py apply <corrected>`.
 
 ## This repo
 | Path | |

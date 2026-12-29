@@ -1,28 +1,28 @@
-Speaker,Manx,SubStart,SubEnd,Origin,Confidence
-,cur gaelg er ny raaghyn shoh nane,1.42,4.60,asr,100
-,well s'mie lhiam ooyllyn,5.44,12.04,asr,42
-,agh share lhiam oohyn jees,12.58,15.85,asr,87
-,share lesh yn voddey echey goll magh ayns forsdal,23.77,26.47,asr,88
-,tree praaseyn cheh,28.27,38.32,asr,49
-,as yn fer nagh,50.62,62.86,asr,0
-,nhare lhieu goll er y varroose t'eh,62.89,68.08,asr,62
-,goll er y varroose agh quoi,77.32,89.29,asr,38
-,share lesh corranyn bwee hoght,89.32,92.86,asr,46
-,c'raad share lhiat gobbragh mwyllin doo mychione droghad,103.57,107.71,asr,83
-,nuy like cheese we prefer lesh,109.00,112.72,asr,0
-,yn caashey share geaishtagh rish kiaull,118.48,121.72,asr,69
-,jeih dys,123.49,125.53,asr,73
-,yn oie,126.55,133.39,asr,0
-,ny cassaghtee nane-jeig,134.14,137.17,asr,100
-,er lhiam dy nhare daa-yeig,145.09,149.23,asr,70
-,nhare lhiat gee ny giu,156.04,157.54,asr,60
-,tree-jeig share lhiam ceau mooar ayns y,159.19,169.66,asr,50
-,phremmee gura mie ayd kiare-jeig,169.69,172.66,asr,94
-,foddee dy nhare lhee queig-jeig,180.67,184.57,asr,26
-,cre share lhiat jannoo shey-jeig,191.59,195.04,asr,100
-,cha mie lhiam smooinaght,204.16,205.57,asr,68
-,share lhiam gee as giu shiaght-jeig,206.35,210.58,asr,100
-,hie like tarroo ayns towse broddey,211.93,214.00,asr,0
-,s'mie lhiam ny rolling stones agh share lhiam,220.09,223.33,asr,75
-,hoght-jeig davy nobles as,226.15,228.76,asr,89
-,she yn arrane agh share ayns mannin,234.91,237.55,asr,76
+Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+083934-001,,cur gaelg er ny raaghyn shoh nane,1.42,4.60,asr,100,1.18,4.82
+083934-002,,well s'mie lhiam ooyllyn,5.44,12.04,asr,42,5.35,12.26
+083934-003,,agh share lhiam oohyn jees,12.58,15.85,asr,87,12.40,16.04
+083934-004,,share lesh yn voddey echey goll magh ayns forsdal,23.77,26.47,asr,88,23.56,26.69
+083934-005,,tree praaseyn cheh,28.27,38.32,asr,49,28.03,38.57
+083934-006,,as yn fer nagh,50.62,62.86,asr,0,50.62,63.08
+083934-007,,nhare lhieu goll er y varroose t'eh,62.89,68.08,asr,62,62.68,68.27
+083934-008,,goll er y varroose agh quoi,77.32,89.29,asr,38,77.11,89.45
+083934-009,,share lesh corranyn bwee hoght,89.32,92.86,asr,46,89.05,93.08
+083934-010,,c'raad share lhiat gobbragh mwyllin doo mychione droghad,103.57,107.71,asr,83,103.33,107.90
+083934-011,,nuy like cheese we prefer lesh,109.00,112.72,asr,0,108.79,112.91
+083934-012,,yn caashey share geaishtagh rish kiaull,118.48,121.72,asr,69,118.24,121.94
+083934-013,,jeih dys,123.49,125.53,asr,73,123.28,125.69
+083934-014,,yn oie,126.55,133.39,asr,0,126.31,133.61
+083934-015,,ny cassaghtee nane-jeig,134.14,137.17,asr,100,133.93,137.36
+083934-016,,er lhiam dy nhare daa-yeig,145.09,149.23,asr,70,144.85,149.45
+083934-017,,nhare lhiat gee ny giu,156.04,157.54,asr,60,151.03,157.79
+083934-018,,tree-jeig share lhiam ceau mooar ayns y,159.19,169.66,asr,50,158.95,169.79
+083934-019,,phremmee gura mie ayd kiare-jeig,169.69,172.66,asr,94,169.39,172.85
+083934-020,,foddee dy nhare lhee queig-jeig,180.67,184.57,asr,26,180.37,184.76
+083934-021,,cre share lhiat jannoo shey-jeig,191.59,195.04,asr,100,191.35,195.26
+083934-022,,cha mie lhiam smooinaght,204.16,205.57,asr,68,198.22,205.76
+083934-023,,share lhiam gee as giu shiaght-jeig,206.35,210.58,asr,100,206.14,210.77
+083934-024,,hie like tarroo ayns towse broddey,211.93,214.00,asr,0,211.72,214.16
+083934-025,,s'mie lhiam ny rolling stones agh share lhiam,220.09,223.33,asr,75,219.88,223.55
+083934-026,,hoght-jeig davy nobles as,226.15,228.76,asr,89,225.91,228.95
+083934-027,,she yn arrane agh share ayns mannin,234.91,237.55,asr,76,234.70,237.74

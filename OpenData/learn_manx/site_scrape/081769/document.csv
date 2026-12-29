@@ -1,15 +1,15 @@
-Speaker,Manx,SubStart,SubEnd,Origin,Confidence
-,gow kiarail jough noght,1.57,4.60,asr,60
-,bee lhied gow kiarail er yn jough noa,7.24,11.35,asr,65
-,gura mie ayd agh ta mee giu ushtey bea,13.39,17.41,asr,100
-,drinking whiskey,20.50,21.40,asr,48
-,gura mie ayd ta mee giu ushtey bea,22.75,26.17,asr,100
-,share lhiam ushtey bea,28.45,30.37,asr,100
-,share lhiam ushtey bea share lhiam,33.94,38.56,asr,100
-,bainney ny baa doo agh cha mie lesh,39.10,43.75,asr,63
-,ny baa dhoo aye,45.79,48.52,asr,73
-,cha genmys but my stomach,48.97,51.64,asr,22
-,share lhiam bainney ny baa doo agh cha mie lesh,54.52,58.54,asr,87
-,hug bainney ny baa doo ta mee toiggal,59.14,63.28,asr,88
-,as ny oie shen reesht,64.12,66.76,asr,11
-,understand ta mee toiggal as ny oie,68.02,73.63,asr,72
+Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+081769-001,,gow kiarail jough noght,1.57,4.60,asr,60,1.33,4.82
+081769-002,,bee lhied gow kiarail er yn jough noa,7.24,11.35,asr,65,7.03,11.57
+081769-003,,gura mie ayd agh ta mee giu ushtey bea,13.39,17.41,asr,100,13.15,17.63
+081769-004,,drinking whiskey,20.50,21.40,asr,48,18.58,21.62
+081769-005,,gura mie ayd ta mee giu ushtey bea,22.75,26.17,asr,100,22.51,26.39
+081769-006,,share lhiam ushtey bea,28.45,30.37,asr,100,28.21,30.62
+081769-007,,share lhiam ushtey bea share lhiam,33.94,38.56,asr,100,33.73,38.78
+081769-008,,bainney ny baa doo agh cha mie lesh,39.10,43.75,asr,63,38.89,43.94
+081769-009,,ny baa dhoo aye,45.79,48.52,asr,73,45.58,48.71
+081769-010,,cha genmys but my stomach,48.97,51.64,asr,22,48.97,51.86
+081769-011,,share lhiam bainney ny baa doo agh cha mie lesh,54.52,58.54,asr,87,52.60,58.73
+081769-012,,hug bainney ny baa doo ta mee toiggal,59.14,63.28,asr,88,59.14,63.56
+081769-013,,as ny oie shen reesht,64.12,66.76,asr,11,63.94,66.98
+081769-014,,understand ta mee toiggal as ny oie,68.02,73.63,asr,72,67.78,73.82

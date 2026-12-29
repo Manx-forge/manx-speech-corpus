@@ -1,15 +1,15 @@
-Speaker,Manx,SubStart,SubEnd,Origin,Confidence
-,no comparison between gaase operations,0.43,3.37,asr,47
-,dyn cosoylagh eddyr colughtyn gaase,3.97,6.49,asr,100
-,prowal dy chosoylaghey priosyn gass vannin roosyn echey cholught bree,7.45,12.67,asr,94
-,t'eh dy bollagh neuphersoonagh reirey stiureyder as reireyder-jeshaghtys dan cholught manninagh,13.81,20.92,asr,96
-,robert ec jerrey yn chiaghtin shoh chaie dooyrt lughtee,21.49,26.50,asr,87
-,dy beagh ad giarrey coontys gass cliaghtagh son custom-marym thieoil sy reeriaght unnaneysit liorish queig sy cheead,27.22,35.68,asr,92
-,veih'n chiaghtoo laa toshiaght arree ny lurg tuittym mooar ayns priosyn gass slane eck kyndagh rish yn emshyr vlaa,36.37,44.53,asr,92
-,ta loayrt gass vannin gra nagh vod ad giarrey ny priosyn oc ec y traa t'ayn,45.67,50.62,asr,91
-,er-yn-oyr dy vel ad kionnaghey gass laccal son y gheurey,51.28,54.55,asr,98
-,dy phrowal stiurey bishaghey'n preis as shickyraghey costyssyn son ymmydeyryn-gass,55.24,61.33,asr,95
-,ta mainshter gra dy hrog gass vannin y treisht jeh gass na dooragh liorish jees queig sy cheead,62.56,70.54,asr,92
-,as y treisht-jee gass ushlagh liorish hoght cheead mee luanistyn shoh chaie,71.23,76.99,asr,88
-,tra hie priosyn meanagh seose liorish queig jeig sy cheead sy reeriaght unnaneysit,77.74,83.23,asr,96
-,as t'ee gra nagh vel eh resoonagh dy chosoylaghey price son y daa cholught cheu ry heu,84.01,90.70,asr,99
+Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+082283-001,,no comparison between gaase operations,0.43,3.37,asr,47,0.22,3.38
+082283-002,,dyn cosoylagh eddyr colughtyn gaase,3.97,6.49,asr,100,3.73,6.68
+082283-003,,prowal dy chosoylaghey priosyn gass vannin roosyn echey cholught bree,7.45,12.67,asr,94,7.21,12.86
+082283-004,,t'eh dy bollagh neuphersoonagh reirey stiureyder as reireyder-jeshaghtys dan cholught manninagh,13.81,20.92,asr,96,13.63,21.11
+082283-005,,robert ec jerrey yn chiaghtin shoh chaie dooyrt lughtee,21.49,26.50,asr,87,21.28,26.69
+082283-006,,dy beagh ad giarrey coontys gass cliaghtagh son custom-marym thieoil sy reeriaght unnaneysit liorish queig sy cheead,27.22,35.68,asr,92,26.98,35.87
+082283-007,,veih'n chiaghtoo laa toshiaght arree ny lurg tuittym mooar ayns priosyn gass slane eck kyndagh rish yn emshyr vlaa,36.37,44.53,asr,92,36.13,44.69
+082283-008,,ta loayrt gass vannin gra nagh vod ad giarrey ny priosyn oc ec y traa t'ayn,45.67,50.62,asr,91,45.43,50.81
+082283-009,,er-yn-oyr dy vel ad kionnaghey gass laccal son y gheurey,51.28,54.55,asr,98,51.07,54.77
+082283-010,,dy phrowal stiurey bishaghey'n preis as shickyraghey costyssyn son ymmydeyryn-gass,55.24,61.33,asr,95,55.03,61.55
+082283-011,,ta mainshter gra dy hrog gass vannin y treisht jeh gass na dooragh liorish jees queig sy cheead,62.56,70.54,asr,92,62.35,70.73
+082283-012,,as y treisht-jee gass ushlagh liorish hoght cheead mee luanistyn shoh chaie,71.23,76.99,asr,88,71.05,77.21
+082283-013,,tra hie priosyn meanagh seose liorish queig jeig sy cheead sy reeriaght unnaneysit,77.74,83.23,asr,96,77.50,83.42
+082283-014,,as t'ee gra nagh vel eh resoonagh dy chosoylaghey price son y daa cholught cheu ry heu,84.01,90.70,asr,99,83.80,90.95

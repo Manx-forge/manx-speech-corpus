@@ -1,4 +1,4 @@
-Speaker,Manx,SubStart,SubEnd,Origin,Confidence
-,jees tree,12.04,13.39,asr,100
-,blein vie noa,20.65,21.91,asr,0
-,son ayns slaynt vie glion,24.31,31.78,asr,52
+Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+084277-001,,jees tree,12.04,13.39,asr,100,11.02,13.55
+084277-002,,blein vie noa,20.65,21.91,asr,0,14.02,22.07
+084277-003,,son ayns slaynt vie glion,24.31,31.78,asr,52,23.77,31.79

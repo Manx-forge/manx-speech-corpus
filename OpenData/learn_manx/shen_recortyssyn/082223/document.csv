@@ -1,28 +1,28 @@
-Speaker,Manx,SubStart,SubEnd,Origin,Confidence
-,cur gaelg er ny raaghyn shoh nane,2.17,6.70,asr,100
-,like peetsey'n cheet s'mie lhiam,7.99,13.45,asr,0
-,turrys spollagyn jees,13.78,16.99,asr,50
-,nagh mie lhiat yn cree,25.60,29.14,asr,68
-,cha mie lesh y ven gobbragh mie,37.90,43.66,asr,71
-,mie lhiat eh now braew like as kiart,49.27,54.97,asr,0
-,cha mie lhiam yn kayt echey,59.77,62.50,asr,100
-,she dys yn jurby,64.12,67.12,asr,35
-,mie lhee cummal ayns jurby quoi,71.83,84.28,asr,0
-,bwooise s'mie lesh shooyl er y twoaie c'raad,84.04,96.01,asr,58
-,giu cloie kiaull nagh,96.49,107.83,asr,25
-,nagh mie lhiat yn gleashtan gorrym jeih,107.65,112.54,asr,85
-,bio lesh yn voddey echey roie feer tappee,122.83,125.32,asr,20
-,nane-jeig mie,126.94,129.07,asr,100
-,lane echey daa-yeig she dys yn mike mary,139.78,144.31,asr,68
-,cha mie as cha mie yn folt quaagh eck,153.58,157.15,asr,67
-,tree-jeig s'mie,158.35,169.15,asr,71
-,s'mie lhiam gimman dy valley oie jeheiney kiare-jeig,168.97,174.01,asr,87
-,vees va'n dooinney shoh diu,176.05,186.10,asr,34
-,giu ayns y thie bane queig-jeig,185.95,189.55,asr,45
-,s'mie lhiat gee corranyn-bwee mie lhiat,196.57,198.85,asr,97
-,shey-jeig cha mie lhiam oo phurt,200.44,212.98,asr,62
-,as cha mie lhiam yn kayt doo as bayrnid,213.58,215.77,asr,82
-,shiaght-jeig s'mie lhiam yn folt ayd,217.87,226.72,asr,100
-,hoght-jeig nagh mie lhiat gee ayns y ghleashtan ayd,230.08,239.56,asr,89
-,nuy-jeig cha mie lhiam geaishtagh,241.09,251.50,asr,87
-,t'ad rish yn voddey eh geearree,251.29,261.28,asr,50
+Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+082223-001,,cur gaelg er ny raaghyn shoh nane,2.17,6.70,asr,100,1.93,6.92
+082223-002,,like peetsey'n cheet s'mie lhiam,7.99,13.45,asr,0,7.78,13.67
+082223-003,,turrys spollagyn jees,13.78,16.99,asr,50,13.78,17.21
+082223-004,,nagh mie lhiat yn cree,25.60,29.14,asr,68,25.36,29.36
+082223-005,,cha mie lesh y ven gobbragh mie,37.90,43.66,asr,71,37.66,49.64
+082223-006,,mie lhiat eh now braew like as kiart,49.27,54.97,asr,0,49.24,55.16
+082223-007,,cha mie lhiam yn kayt echey,59.77,62.50,asr,100,59.77,62.72
+082223-008,,she dys yn jurby,64.12,67.12,asr,35,63.88,67.34
+082223-009,,mie lhee cummal ayns jurby quoi,71.83,84.28,asr,0,71.62,84.44
+082223-010,,bwooise s'mie lesh shooyl er y twoaie c'raad,84.04,96.01,asr,58,84.04,96.17
+082223-011,,giu cloie kiaull nagh,96.49,107.83,asr,25,96.43,108.02
+082223-012,,nagh mie lhiat yn gleashtan gorrym jeih,107.65,112.54,asr,85,107.62,112.79
+082223-013,,bio lesh yn voddey echey roie feer tappee,122.83,125.32,asr,20,122.83,125.54
+082223-014,,nane-jeig mie,126.94,129.07,asr,100,126.73,129.26
+082223-015,,lane echey daa-yeig she dys yn mike mary,139.78,144.31,asr,68,139.75,144.53
+082223-016,,cha mie as cha mie yn folt quaagh eck,153.58,157.15,asr,67,153.37,157.34
+082223-017,,tree-jeig s'mie,158.35,169.15,asr,71,158.11,169.37
+082223-018,,s'mie lhiam gimman dy valley oie jeheiney kiare-jeig,168.97,174.01,asr,87,168.97,174.20
+082223-019,,vees va'n dooinney shoh diu,176.05,186.10,asr,34,175.81,186.29
+082223-020,,giu ayns y thie bane queig-jeig,185.95,189.55,asr,45,185.89,189.77
+082223-021,,s'mie lhiat gee corranyn-bwee mie lhiat,196.57,198.85,asr,97,196.36,199.07
+082223-022,,shey-jeig cha mie lhiam oo phurt,200.44,212.98,asr,62,200.44,213.20
+082223-023,,as cha mie lhiam yn kayt doo as bayrnid,213.58,215.77,asr,82,213.40,215.96
+082223-024,,shiaght-jeig s'mie lhiam yn folt ayd,217.87,226.72,asr,100,217.66,226.91
+082223-025,,hoght-jeig nagh mie lhiat gee ayns y ghleashtan ayd,230.08,239.56,asr,89,229.87,239.75
+082223-026,,nuy-jeig cha mie lhiam geaishtagh,241.09,251.50,asr,87,240.85,251.69
+082223-027,,t'ad rish yn voddey eh geearree,251.29,261.28,asr,50,251.29,261.47
