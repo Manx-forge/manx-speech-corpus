@@ -32,7 +32,7 @@ CALIB_REF = MR / "Loayr-v2/test.tsv"
 K = Path("/exp/exp5/acp24csb/kaldi/egs/manx-p4-refine_asr/s5")  # read-only: model, graph, extractor, recipe scripts
 CALIB_TDNN = K / "exp/chain_nn2/tdnn_1d_sp"
 MAKE_SEGMENTS = MR / "all_long/make_segments_unsup.py"  # defaults (0.5 s pause, 2-10 s, 0.2 s pad) made SEGMENTS
-WORK = Path("/store/store3/data/manx_speech_corpus/asr")
+WORK = Path("/store/store3/data/Manx_Resources/manx_speech_corpus/asr")
 KWORK = WORK / "kaldi"  # our Kaldi work dir: links to the recipe and model, our own data/ and decode dirs
 REPO = Path(__file__).resolve().parents[1]
 

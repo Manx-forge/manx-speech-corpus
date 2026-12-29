@@ -21,7 +21,7 @@ from urllib.parse import unquote
 
 REPO = Path(__file__).resolve().parents[1]
 OUT = REPO / "OpenData"
-ASR = Path("/store/store3/data/manx_speech_corpus/asr/asr_segments.tsv")
+ASR = Path("/store/store3/data/Manx_Resources/manx_speech_corpus/asr/asr_segments.tsv")
 ENGLISH = REPO / "loayr/full_eng_translations.tsv"
 ASR_MODEL = "Whisper large-v3 fine-tuned (unfreeze_top12), n-best rescored with TDNN + KenLM (P3b)"
 MAXW = 20

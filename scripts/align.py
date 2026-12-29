@@ -25,7 +25,7 @@ from ctm_to_outputs import write_outputs  # noqa: E402
 from normalise_text import normalise_token, split_phrases  # noqa: E402
 
 REPO = Path(__file__).resolve().parents[1]
-ALIGN = Path("/store/store3/data/manx_speech_corpus/align")
+ALIGN = Path("/store/store3/data/Manx_Resources/manx_speech_corpus/align")
 MODEL = TS / "model"
 LONG = 30.0  # seconds: from here on timestamp.sh finds the phrases itself
 
@@ -182,7 +182,7 @@ def human(parallel=8, limit=None):
 
 
 def asr(limit=None):
-    work = Path("/store/store3/data/manx_speech_corpus/asr")
+    work = Path("/store/store3/data/Manx_Resources/manx_speech_corpus/asr")
     wav = {Path(r["path"]).stem: r["path"] for sh in sorted(work.glob("segments_*.infer_partial.csv"))
            for r in csv.DictReader(open(sh, encoding="utf-8"))}
     out = ALIGN / "asr"

@@ -8,10 +8,10 @@ set -euo pipefail
 export PYTHONUNBUFFERED=1 HF_HOME=/store/store3/data/hf_cache/hub PATH="$HOME/.local/bin:$PATH"
 REPO=$(cd "$(dirname "$0")/.." && pwd)
 PY=/store/store3/software/bin/anaconda3/envs/speechbrain/bin/python
-ASR=/store/store3/data/manx_speech_corpus/asr
+ASR=/store/store3/data/Manx_Resources/manx_speech_corpus/asr
 GPUSCHED=~/gpu-scheduler/gpusched
 FT=/exp/exp3/acp24csb/whisper-ft/ASR/transformer
-LOG=/store/store3/data/manx_speech_corpus/work/logs/monthly_$(date -u +%F).log
+LOG=/store/store3/data/Manx_Resources/manx_speech_corpus/work/logs/monthly_$(date -u +%F).log
 NEW=$LOG.new  # the episodes downloaded this run
 cd "$REPO"
 exec > >(tee -a "$LOG") 2>&1

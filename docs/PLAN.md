@@ -32,7 +32,9 @@ the demo); corpus.gaelg.im's footer keeps MLRG until `speech` merges (Chris: no 
 redirected (David's Cloudflare "Always Use HTTPS", optional). Chris to take on hosting long term.
 
 **Monthly job** (`scripts/monthly.sh`, Claude's crontab, 03:00 on the 1st): first run 2026-10-05 added episode 09368
-and opened issue #2. To fix: `asr.py tdnn` re-decodes the 12 recordings with no segments every run.
+and opened issue #2. The 1 November and 1 December runs failed (issues #4, #6): the data folder had moved to
+`Manx_Resources/manx_speech_corpus/`. Paths fixed 2026-12-29; episodes 09369–09376 are fetched and go through on
+1 January. To fix: `asr.py tdnn` re-decodes the 12 recordings with no segments every run.
 
 **Fix later (Chris, 2026-10-05; not blocking):**
 - URLs for the 11 bad YouTube links and the open rows in `registers/link_register.tsv`.
@@ -163,7 +165,7 @@ phrase). The site hosts no audio, because of storage and licensing.
 | `david-allison/manx-search-data` | Unchanged, except that the 23 existing audio works point to their speech-repo counterpart (D17). Proposed to David, not done unilaterally. |
 
 The local working copy is `/exp/exp5/acp24csb/manx_speech_corpus/`. Large intermediates (decodes, alignments, wav caches) go
-in `/store/store3/data/manx_speech_corpus/`, never in the git repo or `$HOME`.
+in `/store/store3/data/Manx_Resources/manx_speech_corpus/`, never in the git repo or `$HOME`.
 
 ### Data layout (speech repo). It mirrors `manx-search-data` so the existing loader can be extended rather than replaced.
 ```
