@@ -1,29 +1,29 @@
-Speaker,Manx,SubStart,SubEnd,Origin,Confidence
-,unnid hoght hie mee dys doolish riyr,1.03,4.84,asr,100
-,hie oo dys purt chiarn hie eh dy valley,6.37,9.64,asr,100
-,hie ee dys sostyn hie shin dys yn thie-lhionney,11.02,14.95,asr,100
-,hie shiu dys shoprite hie ad dys y cholloo,16.09,19.75,asr,100
-,cha jagh mee dys doolish riyr cha jagh oo dys purt chiarn,21.10,24.88,asr,100
-,cha jagh eh dy valley cha jagh oo dys sostyn,25.90,29.23,asr,100
-,cha jagh shin dys yn thie-lhionney cha jagh shiu dys shoprite,30.19,33.76,asr,100
-,cha jagh ad dys y cholloo jagh mee dys doolish riyr,34.51,38.92,asr,100
-,jagh oo dys purt chiarn jagh eh dy valley,40.18,43.51,asr,98
-,dys sostyn shiaghtin dys yn thie-lhionney,45.37,48.73,asr,78
-,jagh shiu dys shoprite jagh ad dys y cholloo,49.69,53.08,asr,90
-,nagh jagh mee dys doolish riyr nagh jagh oo dys purt chiarn,55.39,59.59,asr,100
-,nagh jagh eh dy valley nagh jagh oo dys sostyn,60.58,63.97,asr,91
-,nagh jagh shin dys yn thie-lhionney nagh jagh shiu dys shoprite,64.78,68.53,asr,93
-,nagh jagh ad dys y cholloo honnick mee yn fillym riyr,69.40,72.82,asr,100
-,honnick oo yn gamman honnick eh ushag sy gharey,74.20,77.89,asr,100
-,honnick ee yn honnick shin juan ayns doolish,79.12,83.32,asr,91
-,honnick shiu ad ayns shoprite honnick ad ny paitchyn cloie,84.79,89.11,asr,100
-,cha vaik mee yn fillym riyr cha vaik oo yn gamman,89.62,93.34,asr,100
-,cha vaik eh ushag sy gharey cha va,94.99,98.02,asr,0
-,cha vaik shin juan ayns doolish cha vaik shiu ad ayns shoprite,99.94,103.87,asr,100
-,cha vaik ad ny paitchyn cloie vaik mee yn fillym riyr,104.92,109.30,asr,100
-,yn gamman ushag sy gharey,110.53,112.99,asr,72
-,veagh shin juan ayns doolish ayns shoprite,116.59,120.61,asr,72
-,ny paitchyn cloie nagh vaik mee yn fillym riyr,122.08,126.19,asr,89
-,nagh vaik oo yn gamman nagh vaik eh ushag sy gharey,127.66,131.68,asr,88
-,nagh vaik eh nagh vaik shin juan ayns doolish,133.15,137.74,asr,88
-,nagh vaik shiu ad ayns shoprite nagh vaik ad ny paitchyn cloie,138.79,143.08,asr,100
+Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+083562-001,,unnid hoght hie mee dys doolish riyr,1.03,4.84,asr,100,0.79,5.03
+083562-002,,hie oo dys purt chiarn hie eh dy valley,6.37,9.64,asr,100,6.16,9.86
+083562-003,,hie ee dys sostyn hie shin dys yn thie-lhionney,11.02,14.95,asr,100,10.81,15.17
+083562-004,,hie shiu dys shoprite hie ad dys y cholloo,16.09,19.75,asr,100,15.85,20.00
+083562-005,,cha jagh mee dys doolish riyr cha jagh oo dys purt chiarn,21.10,24.88,asr,100,20.86,25.16
+083562-006,,cha jagh eh dy valley cha jagh oo dys sostyn,25.90,29.23,asr,100,25.69,29.45
+083562-007,,cha jagh shin dys yn thie-lhionney cha jagh shiu dys shoprite,30.19,33.76,asr,100,29.98,33.98
+083562-008,,cha jagh ad dys y cholloo jagh mee dys doolish riyr,34.51,38.92,asr,100,34.30,39.14
+083562-009,,jagh oo dys purt chiarn jagh eh dy valley,40.18,43.51,asr,98,39.97,43.73
+083562-010,,dys sostyn shiaghtin dys yn thie-lhionney,45.37,48.73,asr,78,45.10,48.98
+083562-011,,jagh shiu dys shoprite jagh ad dys y cholloo,49.69,53.08,asr,90,49.48,53.33
+083562-012,,nagh jagh mee dys doolish riyr nagh jagh oo dys purt chiarn,55.39,59.59,asr,100,55.15,59.78
+083562-013,,nagh jagh eh dy valley nagh jagh oo dys sostyn,60.58,63.97,asr,91,60.37,64.19
+083562-014,,nagh jagh shin dys yn thie-lhionney nagh jagh shiu dys shoprite,64.78,68.53,asr,93,64.54,68.75
+083562-015,,nagh jagh ad dys y cholloo honnick mee yn fillym riyr,69.40,72.82,asr,100,69.16,73.04
+083562-016,,honnick oo yn gamman honnick eh ushag sy gharey,74.20,77.89,asr,100,73.96,78.11
+083562-017,,honnick ee yn honnick shin juan ayns doolish,79.12,83.32,asr,91,78.88,83.51
+083562-018,,honnick shiu ad ayns shoprite honnick ad ny paitchyn cloie,84.79,89.11,asr,100,84.55,89.30
+083562-019,,cha vaik mee yn fillym riyr cha vaik oo yn gamman,89.62,93.34,asr,100,89.41,93.59
+083562-020,,cha vaik eh ushag sy gharey cha va,94.99,98.02,asr,0,94.78,98.12
+083562-021,,cha vaik shin juan ayns doolish cha vaik shiu ad ayns shoprite,99.94,103.87,asr,100,99.73,104.09
+083562-022,,cha vaik ad ny paitchyn cloie vaik mee yn fillym riyr,104.92,109.30,asr,100,104.71,109.52
+083562-023,,yn gamman ushag sy gharey,110.53,112.99,asr,72,110.32,113.21
+083562-024,,veagh shin juan ayns doolish ayns shoprite,116.59,120.61,asr,72,116.35,120.86
+083562-025,,ny paitchyn cloie nagh vaik mee yn fillym riyr,122.08,126.19,asr,89,121.87,126.41
+083562-026,,nagh vaik oo yn gamman nagh vaik eh ushag sy gharey,127.66,131.68,asr,88,127.45,131.93
+083562-027,,nagh vaik eh nagh vaik shin juan ayns doolish,133.15,137.74,asr,88,132.91,137.93
+083562-028,,nagh vaik shiu ad ayns shoprite nagh vaik ad ny paitchyn cloie,138.79,143.08,asr,100,138.58,143.30

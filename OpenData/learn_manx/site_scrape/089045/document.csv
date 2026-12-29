@@ -1,18 +1,18 @@
-Speaker,Manx,SubStart,SubEnd,Origin,Confidence
-,lessoon queig-jeig,0.46,2.50,asr,100
-,lesson fifteen nagh vel eh,3.49,9.31,asr,39
-,c'raad t'eh skyn,10.78,14.35,asr,55
-,yn yn cappan,18.85,22.27,asr,22
-,yn spein yn,24.16,26.89,asr,62
-,c'red ta'n skynn c'red ta'n spein,30.37,38.17,asr,63
-,c'raad ta'n claare c'raad ta'n cappan,40.27,44.59,asr,73
-,c'raad ta'n schoill erskyn eddyr'n voayrd nagh vel yn aile glen,46.93,56.53,asr,48
-,kishtey ta cappan as schoill sollagh,57.40,62.23,asr,27
-,er yn voayrd sy,62.89,73.33,asr,48
-,sy chassan shen nagh vel bainney,73.12,77.29,asr,57
-,sy theihll shen shen,78.25,81.07,asr,74
-,inneen vie sy chappan,81.88,84.64,asr,100
-,guilley mie gow my leshtal,85.87,88.72,asr,100
-,yuan ta'n spaain sy chabbane o ta gow my leshtal,91.15,96.25,asr,43
-,illiam mie nagh row mish mie neesht vummig,96.94,100.81,asr,93
-,yindys cha c'raad ta'n skyn shen oie er yn voayrd,102.01,108.34,asr,0
+Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+089045-001,,lessoon queig-jeig,0.46,2.50,asr,100,0.25,2.72
+089045-002,,lesson fifteen nagh vel eh,3.49,9.31,asr,39,3.25,9.53
+089045-003,,c'raad t'eh skyn,10.78,14.35,asr,55,10.57,14.54
+089045-004,,yn yn cappan,18.85,22.27,asr,22,18.61,22.46
+089045-005,,yn spein yn,24.16,26.89,asr,62,23.95,27.08
+089045-006,,c'red ta'n skynn c'red ta'n spein,30.37,38.17,asr,63,30.16,38.33
+089045-007,,c'raad ta'n claare c'raad ta'n cappan,40.27,44.59,asr,73,40.06,44.63
+089045-008,,c'raad ta'n schoill erskyn eddyr'n voayrd nagh vel yn aile glen,46.93,56.53,asr,48,46.72,56.81
+089045-009,,kishtey ta cappan as schoill sollagh,57.40,62.23,asr,27,57.16,62.42
+089045-010,,er yn voayrd sy,62.89,73.33,asr,48,62.68,73.52
+089045-011,,sy chassan shen nagh vel bainney,73.12,77.29,asr,57,73.12,77.51
+089045-012,,sy theihll shen shen,78.25,81.07,asr,74,78.04,81.26
+089045-013,,inneen vie sy chappan,81.88,84.64,asr,100,81.67,84.89
+089045-014,,guilley mie gow my leshtal,85.87,88.72,asr,100,85.63,88.94
+089045-015,,yuan ta'n spaain sy chabbane o ta gow my leshtal,91.15,96.25,asr,43,90.94,96.47
+089045-016,,illiam mie nagh row mish mie neesht vummig,96.94,100.81,asr,93,96.73,101.03
+089045-017,,yindys cha c'raad ta'n skyn shen oie er yn voayrd,102.01,108.34,asr,0,101.83,108.56

@@ -1,51 +1,51 @@
-Speaker,Manx,SubStart,SubEnd,Origin,Confidence
-,bob bob cuin honnick oo bob,1.15,7.72,asr,85
-,cuin honnick oo bob as,8.32,10.42,asr,79
-,honnick mee eh er y gherrid honnick mee eh er y gerrid,20.11,23.32,asr,96
-,ramsey ram,25.33,31.03,asr,0
-,cuin hie oo dys rhumsaa cuin hie oo dys rhumsaa,31.90,35.02,asr,76
-,ramsey ramsey,36.07,41.50,asr,28
-,hie mee dys rhumsaa mysh mee er dy henney hie mee dys rhumsaa mysh mee er dy henney,42.97,47.83,asr,100
-,doo last night doo last night cre ren oo riyr,49.63,59.80,asr,32
-,cre ren oo riyr cha ren,60.28,70.30,asr,85
-,cha ren mee veg riyr cha ren mee veg riyr,70.09,72.82,asr,76
-,last cre ren oo riyr cre ren oo,81.91,85.21,asr,35
-,hie mee,95.89,96.31,asr,18
-,hie mee dys yn gaiety riyr hie mee dys yn,95.95,98.86,asr,86
-,vel oo er ve ayns sostyn vel oo er ve ayns sostyn,107.83,110.95,asr,88
-,va mee ayns sostyn nurree va mee ayns sostyn nurree,122.41,125.68,asr,100
-,c'raad t'ou goll mleeaney c'raad t'ou,135.70,137.77,asr,0
-,c'raad t'ou goll mleeaney france,137.38,140.98,asr,59
-,sy mleeaney ta mee goll dys y rank mleeaney ta mee goll dys y rank,146.62,150.46,asr,95
-,row oo rieau ayns nherin row oo rieau ayns nherin,159.07,162.31,asr,91
-,va mee ayns nherin daa vlein er dy henney va mee ayns nherin daa vlein er dy henney,170.56,175.12,asr,100
-,never in scotland r'ou rieau ayns nalbin r'ou rieau ayns nalbin,181.57,185.98,asr,55
-,va mee ayns nalbin bleeantyn er dy henney va mee ayns nalbin bleeantyn er dy henney,194.08,198.43,asr,100
-,row oo rieau ayns bretin row oo rieau ayns bretin,206.32,209.35,asr,100
-,as cha nel mee er ve ayns bretin rish ymmodee bleeantyn cha nel mee er ve ayns bretin,211.60,221.83,asr,86
-,rish ymmodee bleeantyn row ayns,221.95,232.03,asr,57
-,ayns paris er y gherrid row ayns paris er y gerrid,231.85,235.36,asr,64
-,va mee ayns paris tammylt beg er dy henney va mee ayns paris tammylt beg er dy henney,244.48,249.07,asr,100
-,cuin hee'm oo reesht cuin hee'm oo reesht,258.55,261.31,asr,95
-,hee oo mish ayns kegeesh hee oo mish ayns kegeesh,270.40,273.70,asr,59
-,bwoaill oo yn dooghys last week in douglas last week,274.03,278.86,asr,33
-,row oo ayns doolish yn chiaghtin shoh chaie,279.73,281.86,asr,100
-,row oo ayns doolish yn shiaghtin shoh chaie,282.40,284.56,asr,100
-,the in douglas last week in douglas,285.88,293.32,asr,0
-,cha row mee ayns doolish yn chiaghtin shoh chaie cha row mee ayns doolish yn chiaghtin shoh chaie,294.34,299.17,asr,100
-,drank drunk row oo rieau scooyrit r'ou rieau scooyrit,300.79,310.03,asr,91
-,three times drunk,311.62,318.43,asr,0
-,ta mee er ve scooyrit three keayrtyn ta mee er ve scooyrit three keayrtyn,319.99,324.40,asr,100
-,phil illiam illiam,325.69,331.57,asr,62
-,vel oo er nakin illiam vel oo er nakin illiam,332.17,335.23,asr,100
-,illiam illiam,337.00,343.12,asr,54
-,cha nel mee er nakin illiam rish shiaghtin ny ghaa cha nel mee er nakin illiam rish shiaghtin ny ghaa,344.35,349.63,asr,91
-,cha vel oo clashtyn yn naight vel oo clashtyn yn naight,355.18,360.07,asr,85
-,cha nel mee er chlashtyn naight edyr,368.38,370.00,asr,73
-,cha nel mee er chlashtyn yn naight edyr have you spoke to tony brown already,370.57,375.07,asr,72
-,gys y tony brown already vel oo loayrt rish tony brown hannah,377.26,380.59,asr,82
-,brown hannah cha nel mee er loayrt rish,382.09,391.90,asr,86
-,foast cha nel mee loayrt rish foast,391.96,394.21,asr,59
-,cha bee with a meter meter,395.23,401.08,asr,38
-,vel oo rieau er veeiteil ree vel oo rieau er veeiteil ree,401.68,405.10,asr,100
-,cha nel mee rieau y vaateil ree cha nel mee rieau y vaateil ree,411.58,415.15,asr,66
+Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+085933-001,,bob bob cuin honnick oo bob,1.15,7.72,asr,85,0.97,7.91
+085933-002,,cuin honnick oo bob as,8.32,10.42,asr,79,8.11,10.64
+085933-003,,honnick mee eh er y gherrid honnick mee eh er y gerrid,20.11,23.32,asr,96,19.90,23.57
+085933-004,,ramsey ram,25.33,31.03,asr,0,25.09,31.22
+085933-005,,cuin hie oo dys rhumsaa cuin hie oo dys rhumsaa,31.90,35.02,asr,76,31.66,35.21
+085933-006,,ramsey ramsey,36.07,41.50,asr,28,35.86,41.69
+085933-007,,hie mee dys rhumsaa mysh mee er dy henney hie mee dys rhumsaa mysh mee er dy henney,42.97,47.83,asr,100,42.73,48.02
+085933-008,,doo last night doo last night cre ren oo riyr,49.63,59.80,asr,32,49.39,59.99
+085933-009,,cre ren oo riyr cha ren,60.28,70.30,asr,85,60.04,70.49
+085933-010,,cha ren mee veg riyr cha ren mee veg riyr,70.09,72.82,asr,76,70.09,73.04
+085933-011,,last cre ren oo riyr cre ren oo,81.91,85.21,asr,35,81.70,85.43
+085933-012,,hie mee,95.89,96.31,asr,18,85.69,96.32
+085933-013,,hie mee dys yn gaiety riyr hie mee dys yn,95.95,98.86,asr,86,95.92,99.05
+085933-014,,vel oo er ve ayns sostyn vel oo er ve ayns sostyn,107.83,110.95,asr,88,106.06,111.17
+085933-015,,va mee ayns sostyn nurree va mee ayns sostyn nurree,122.41,125.68,asr,100,121.54,125.90
+085933-016,,c'raad t'ou goll mleeaney c'raad t'ou,135.70,137.77,asr,0,127.21,137.78
+085933-017,,c'raad t'ou goll mleeaney france,137.38,140.98,asr,59,137.38,141.26
+085933-018,,sy mleeaney ta mee goll dys y rank mleeaney ta mee goll dys y rank,146.62,150.46,asr,95,146.62,150.65
+085933-019,,row oo rieau ayns nherin row oo rieau ayns nherin,159.07,162.31,asr,91,158.86,162.53
+085933-020,,va mee ayns nherin daa vlein er dy henney va mee ayns nherin daa vlein er dy henney,170.56,175.12,asr,100,170.32,175.34
+085933-021,,never in scotland r'ou rieau ayns nalbin r'ou rieau ayns nalbin,181.57,185.98,asr,55,181.57,186.20
+085933-022,,va mee ayns nalbin bleeantyn er dy henney va mee ayns nalbin bleeantyn er dy henney,194.08,198.43,asr,100,193.84,198.65
+085933-023,,row oo rieau ayns bretin row oo rieau ayns bretin,206.32,209.35,asr,100,206.08,209.60
+085933-024,,as cha nel mee er ve ayns bretin rish ymmodee bleeantyn cha nel mee er ve ayns bretin,211.60,221.83,asr,86,211.42,222.02
+085933-025,,rish ymmodee bleeantyn row ayns,221.95,232.03,asr,57,221.74,232.22
+085933-026,,ayns paris er y gherrid row ayns paris er y gerrid,231.85,235.36,asr,64,231.85,235.55
+085933-027,,va mee ayns paris tammylt beg er dy henney va mee ayns paris tammylt beg er dy henney,244.48,249.07,asr,100,244.27,249.26
+085933-028,,cuin hee'm oo reesht cuin hee'm oo reesht,258.55,261.31,asr,95,258.34,261.50
+085933-029,,hee oo mish ayns kegeesh hee oo mish ayns kegeesh,270.40,273.70,asr,59,270.19,273.89
+085933-030,,bwoaill oo yn dooghys last week in douglas last week,274.03,278.86,asr,33,274.03,279.08
+085933-031,,row oo ayns doolish yn chiaghtin shoh chaie,279.73,281.86,asr,100,279.52,282.05
+085933-032,,row oo ayns doolish yn shiaghtin shoh chaie,282.40,284.56,asr,100,282.16,284.78
+085933-033,,the in douglas last week in douglas,285.88,293.32,asr,0,285.88,293.45
+085933-034,,cha row mee ayns doolish yn chiaghtin shoh chaie cha row mee ayns doolish yn chiaghtin shoh chaie,294.34,299.17,asr,100,294.13,299.39
+085933-035,,drank drunk row oo rieau scooyrit r'ou rieau scooyrit,300.79,310.03,asr,91,300.58,310.25
+085933-036,,three times drunk,311.62,318.43,asr,0,310.96,318.62
+085933-037,,ta mee er ve scooyrit three keayrtyn ta mee er ve scooyrit three keayrtyn,319.99,324.40,asr,100,319.78,324.62
+085933-038,,phil illiam illiam,325.69,331.57,asr,62,325.69,331.76
+085933-039,,vel oo er nakin illiam vel oo er nakin illiam,332.17,335.23,asr,100,331.93,335.48
+085933-040,,illiam illiam,337.00,343.12,asr,54,336.79,343.34
+085933-041,,cha nel mee er nakin illiam rish shiaghtin ny ghaa cha nel mee er nakin illiam rish shiaghtin ny ghaa,344.35,349.63,asr,91,343.60,349.82
+085933-042,,cha vel oo clashtyn yn naight vel oo clashtyn yn naight,355.18,360.07,asr,85,354.94,360.29
+085933-043,,cha nel mee er chlashtyn naight edyr,368.38,370.00,asr,73,361.81,370.22
+085933-044,,cha nel mee er chlashtyn yn naight edyr have you spoke to tony brown already,370.57,375.07,asr,72,370.33,375.29
+085933-045,,gys y tony brown already vel oo loayrt rish tony brown hannah,377.26,380.59,asr,82,377.20,380.78
+085933-046,,brown hannah cha nel mee er loayrt rish,382.09,391.90,asr,86,381.55,392.09
+085933-047,,foast cha nel mee loayrt rish foast,391.96,394.21,asr,59,391.69,394.40
+085933-048,,cha bee with a meter meter,395.23,401.08,asr,38,395.02,401.27
+085933-049,,vel oo rieau er veeiteil ree vel oo rieau er veeiteil ree,401.68,405.10,asr,100,401.47,405.32
+085933-050,,cha nel mee rieau y vaateil ree cha nel mee rieau y vaateil ree,411.58,415.15,asr,66,406.36,415.37

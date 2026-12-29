@@ -1,17 +1,17 @@
-Speaker,Manx,SubStart,SubEnd,Origin,Confidence
-,as eisht va mee goll gys,0.64,2.95,asr,100
-,ronnag gys soilshey,4.33,7.42,asr,10
-,veg as va mee jannoo recortys,8.47,11.23,asr,11
-,joan daah ny hene dooinney shen ta foast bio ec y traa shen v'eh,15.19,19.78,asr,57
-,clashtyn beg bee bee'n hoie ec yn aile ny cheayrtyn goaill,22.57,26.71,asr,0
-,yn bee as v'eh as,27.34,29.80,asr,0
-,ta cooinaghtyn aym un traa va mee shen marish breagagh,32.80,37.06,asr,4
-,as va shin cur lesh s'aidj dys thie,37.66,40.63,asr,23
-,shen lectragh ayn son kishtey ain big,42.22,46.00,asr,72
-,gobbraghey lectragh as cha row lectragh ayns y thie,46.57,49.33,asr,18
-,hene as v'eh beaghey ansherbee,51.13,55.75,asr,27
-,dooyrt eh hene,57.88,59.83,asr,100
-,as va mish gra va mee geearreeagh ayns yn cleaysh,69.49,71.86,asr,0
-,recortys ayns gaelg ayns gaelg dooyrt eh amen ayns gaelg,73.27,79.96,asr,0
-,thie kitty tommy ish goll,81.76,85.57,asr,80
-,ta dooyrt mish nish jannoo brock jeh,86.14,90.91,asr,82
+Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+087602-001,,as eisht va mee goll gys,0.64,2.95,asr,100,0.43,3.20
+087602-002,,ronnag gys soilshey,4.33,7.42,asr,10,4.12,7.64
+087602-003,,veg as va mee jannoo recortys,8.47,11.23,asr,11,8.26,11.42
+087602-004,,joan daah ny hene dooinney shen ta foast bio ec y traa shen v'eh,15.19,19.78,asr,57,14.98,19.97
+087602-005,,clashtyn beg bee bee'n hoie ec yn aile ny cheayrtyn goaill,22.57,26.71,asr,0,22.33,26.93
+087602-006,,yn bee as v'eh as,27.34,29.80,asr,0,27.28,30.02
+087602-007,,ta cooinaghtyn aym un traa va mee shen marish breagagh,32.80,37.06,asr,4,32.80,37.25
+087602-008,,as va shin cur lesh s'aidj dys thie,37.66,40.63,asr,23,37.45,40.88
+087602-009,,shen lectragh ayn son kishtey ain big,42.22,46.00,asr,72,41.98,46.16
+087602-010,,gobbraghey lectragh as cha row lectragh ayns y thie,46.57,49.33,asr,18,46.36,49.52
+087602-011,,hene as v'eh beaghey ansherbee,51.13,55.75,asr,27,50.95,55.94
+087602-012,,dooyrt eh hene,57.88,59.83,asr,100,57.64,60.05
+087602-013,,as va mish gra va mee geearreeagh ayns yn cleaysh,69.49,71.86,asr,0,69.28,72.05
+087602-014,,recortys ayns gaelg ayns gaelg dooyrt eh amen ayns gaelg,73.27,79.96,asr,0,73.27,80.15
+087602-015,,thie kitty tommy ish goll,81.76,85.57,asr,80,81.01,85.79
+087602-016,,ta dooyrt mish nish jannoo brock jeh,86.14,90.91,asr,82,86.14,91.13

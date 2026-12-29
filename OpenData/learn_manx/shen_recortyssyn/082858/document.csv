@@ -1,15 +1,15 @@
-Speaker,Manx,SubStart,SubEnd,Origin,Confidence
-,lessoon daa-yeig yn dooinney smoo,1.57,5.41,asr,100
-,yn ven sloo ta'n gleashtan smoo aym,7.60,13.93,asr,100
-,ta'n thie sloo echey she yn dooinney smoo ayns mannin eshyn,17.38,23.50,asr,100
-,yn dooinney smoo tappee yn ven smoo niartal,31.72,37.09,asr,100
-,ta'n moddey smoo tappee ayns y thie,42.37,44.35,asr,100
-,ren yn kied smoo ching peetsey,47.38,49.57,asr,46
-,s'mie lhiam yn smoo jiarg,52.66,54.67,asr,83
-,vel oo geearree yn vollag smoo te ny smoo,57.40,63.34,asr,89
-,ny sloo nish ta'n gleashtan aym ny smoo tappee jiu,65.56,71.86,asr,90
-,ta'n thie ny smoo cheh moghrey jiu ta ny smoo na mish,74.65,81.97,asr,96
-,t'ee ny sloo na eshyn t'ad ny smoo feayr na shinyn,84.70,90.34,asr,100
-,row ny smoo skee na jea ta mee ny smoo ching dooinney,93.52,100.78,asr,95
-,te ny smoo na eshyn yn laa sfeayr,105.34,112.12,asr,75
-,t'eh ny stoyr na jea te ny share,114.52,119.14,asr,62
+Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+082858-001,,lessoon daa-yeig yn dooinney smoo,1.57,5.41,asr,100,1.36,5.63
+082858-002,,yn ven sloo ta'n gleashtan smoo aym,7.60,13.93,asr,100,7.39,14.15
+082858-003,,ta'n thie sloo echey she yn dooinney smoo ayns mannin eshyn,17.38,23.50,asr,100,17.17,23.69
+082858-004,,yn dooinney smoo tappee yn ven smoo niartal,31.72,37.09,asr,100,31.48,37.28
+082858-005,,ta'n moddey smoo tappee ayns y thie,42.37,44.35,asr,100,42.16,44.57
+082858-006,,ren yn kied smoo ching peetsey,47.38,49.57,asr,46,47.14,49.79
+082858-007,,s'mie lhiam yn smoo jiarg,52.66,54.67,asr,83,52.45,54.89
+082858-008,,vel oo geearree yn vollag smoo te ny smoo,57.40,63.34,asr,89,57.16,63.56
+082858-009,,ny sloo nish ta'n gleashtan aym ny smoo tappee jiu,65.56,71.86,asr,90,65.35,72.11
+082858-010,,ta'n thie ny smoo cheh moghrey jiu ta ny smoo na mish,74.65,81.97,asr,96,74.44,82.19
+082858-011,,t'ee ny sloo na eshyn t'ad ny smoo feayr na shinyn,84.70,90.34,asr,100,84.46,90.56
+082858-012,,row ny smoo skee na jea ta mee ny smoo ching dooinney,93.52,100.78,asr,95,93.28,100.97
+082858-013,,te ny smoo na eshyn yn laa sfeayr,105.34,112.12,asr,75,105.10,112.46
+082858-014,,t'eh ny stoyr na jea te ny share,114.52,119.14,asr,62,114.52,119.36

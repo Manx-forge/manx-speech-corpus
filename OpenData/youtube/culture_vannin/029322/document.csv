@@ -1,44 +1,44 @@
-Speaker,Manx,SubStart,SubEnd,Origin,Confidence
-,blein hoght keead jeig er yeig as,0.61,4.51,asr,0
-,va'n atchim shoh skeeal trimshagh,5.74,10.96,asr,100
-,agh ta skeeal firrinys va ayns,11.83,14.65,asr,10
-,mee ny nollick ayns y vlein hoght keead jeig daa-yeig as daeed,15.31,21.16,asr,95
-,ec y traa shen va feer sterrymagh as earish,22.39,26.14,asr,91
-,mooar ayn as haink ve skeeal mychione yn,26.77,31.15,asr,57
-,brig lily shen voish lerphoyll,32.08,35.26,asr,45
-,dys africa thom vel,36.58,39.07,asr,12
-,as stoo er y vaatey,40.27,42.79,asr,38
-,ro gennaghtyn as,44.14,47.44,asr,42
-,cha nel yn emshyr feer vie va faggys dys y colloo,50.11,54.76,asr,83
-,as lurg tammylt shiaulley trooid yn cheyllys as,55.48,61.48,asr,88
-,yn ellan kitterland honnick peiagh erbee,62.29,67.15,asr,0
-,ayns cre nee shiu yn baatey tannaghtyn,68.11,71.20,asr,38
-,yn ellan as roie dy geddyn cooney,71.80,74.86,asr,75
-,as hie yn dooinney voish voish shen,75.46,80.71,asr,100
-,dys purt le moirrey er yn oyr cha row bayr mooar dy liooar,81.55,86.20,asr,66
-,ec y cheyllys so t'eh geddyn y yoal ec tommy tommy cregeen as yn cur,87.04,94.93,asr,40
-,kiart ec sleih,96.01,98.02,asr,21
-,as kuse dy liooar geearree cooney,98.56,100.84,asr,79
-,so hie eh voish purt le moirrey howse y raad gys y cheyllys as hie eh stiagh,101.50,107.62,asr,72
-,voish yn cheyllys dys yn kitterland,108.55,110.95,asr,67
-,daa skimmee voish,113.53,115.63,asr,94
-,cur eh erash dys yn ellan as,118.39,121.48,asr,100
-,yn skimmee bea at ec shen er-yn-oyr,123.67,127.93,asr,75
-,er tonnyn mooarey harrishyn,128.29,130.60,asr,62
-,hie yn turneyr harrish yn ellan ny keayrtyn as v'eh goll as shooyl ayns y cheayn,131.41,136.45,asr,67
-,er noa paart jeh'n skeeal er-yn-oyr ve stoo er y vaatey colught urryssag noi skeeree voish,138.22,146.47,asr,61
-,so va deiney goll er y fa t'eh geddyn yn stoo,148.30,154.21,asr,40
-,as as currit erash dys yn ellan er ve feeu argid ram argid,154.81,159.97,asr,78
-,as mysh kerroo roo shoh sy voghrey as,160.66,165.19,asr,67
-,yn clane just goll as v'eh poltagh feer vooar,166.87,171.61,asr,67
-,v'eh jeig,172.72,176.05,asr,0
-,as feed,177.91,180.07,asr,0
-,ayns shen as va ooilley ny deiney,181.30,184.39,asr,71
-,geddyn baase agh erlhimmey jeh nane va eshyn just er y chrackan,185.83,191.11,asr,85
-,huitt eh sheese tra vees shen taghyrt cha row eh toiggal purt,191.68,194.92,asr,80
-,as v'eh doal as,195.82,199.48,asr,100
-,bouyr va dooinney shen anmyssit james kelly,200.11,204.67,asr,62
-,the deiney hooar yn deiney baase,207.04,211.57,asr,30
-,feed coayl yn,216.19,218.20,asr,0
-,deiney ocsyn as shiaght,219.07,222.49,asr,74
-,shiaght-jeig paitchyn as,223.27,225.61,asr,100
+Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+029322-001,,blein hoght keead jeig er yeig as,0.61,4.51,asr,0,0.40,4.55
+029322-002,,va'n atchim shoh skeeal trimshagh,5.74,10.96,asr,100,5.47,11.15
+029322-003,,agh ta skeeal firrinys va ayns,11.83,14.65,asr,10,11.62,14.84
+029322-004,,mee ny nollick ayns y vlein hoght keead jeig daa-yeig as daeed,15.31,21.16,asr,95,15.07,21.35
+029322-005,,ec y traa shen va feer sterrymagh as earish,22.39,26.14,asr,91,22.18,26.33
+029322-006,,mooar ayn as haink ve skeeal mychione yn,26.77,31.15,asr,57,26.56,31.34
+029322-007,,brig lily shen voish lerphoyll,32.08,35.26,asr,45,31.87,35.42
+029322-008,,dys africa thom vel,36.58,39.07,asr,12,36.34,39.26
+029322-009,,as stoo er y vaatey,40.27,42.79,asr,38,40.03,42.95
+029322-010,,ro gennaghtyn as,44.14,47.44,asr,42,43.90,47.60
+029322-011,,cha nel yn emshyr feer vie va faggys dys y colloo,50.11,54.76,asr,83,50.11,54.95
+029322-012,,as lurg tammylt shiaulley trooid yn cheyllys as,55.48,61.48,asr,88,55.27,61.67
+029322-013,,yn ellan kitterland honnick peiagh erbee,62.29,67.15,asr,0,62.05,67.34
+029322-014,,ayns cre nee shiu yn baatey tannaghtyn,68.11,71.20,asr,38,67.87,71.36
+029322-015,,yn ellan as roie dy geddyn cooney,71.80,74.86,asr,75,71.77,75.05
+029322-016,,as hie yn dooinney voish voish shen,75.46,80.71,asr,100,75.25,80.90
+029322-017,,dys purt le moirrey er yn oyr cha row bayr mooar dy liooar,81.55,86.20,asr,66,81.31,86.30
+029322-018,,ec y cheyllys so t'eh geddyn y yoal ec tommy tommy cregeen as yn cur,87.04,94.93,asr,40,86.83,95.30
+029322-019,,kiart ec sleih,96.01,98.02,asr,21,95.74,98.18
+029322-020,,as kuse dy liooar geearree cooney,98.56,100.84,asr,79,98.35,101.03
+029322-021,,so hie eh voish purt le moirrey howse y raad gys y cheyllys as hie eh stiagh,101.50,107.62,asr,72,101.26,107.84
+029322-022,,voish yn cheyllys dys yn kitterland,108.55,110.95,asr,67,108.28,111.11
+029322-023,,daa skimmee voish,113.53,115.63,asr,94,113.29,115.91
+029322-024,,cur eh erash dys yn ellan as,118.39,121.48,asr,100,117.94,121.70
+029322-025,,yn skimmee bea at ec shen er-yn-oyr,123.67,127.93,asr,75,123.64,128.12
+029322-026,,er tonnyn mooarey harrishyn,128.29,130.60,asr,62,128.29,130.79
+029322-027,,hie yn turneyr harrish yn ellan ny keayrtyn as v'eh goll as shooyl ayns y cheayn,131.41,136.45,asr,67,131.17,136.64
+029322-028,,er noa paart jeh'n skeeal er-yn-oyr ve stoo er y vaatey colught urryssag noi skeeree voish,138.22,146.47,asr,61,138.22,146.66
+029322-029,,so va deiney goll er y fa t'eh geddyn yn stoo,148.30,154.21,asr,40,148.09,154.40
+029322-030,,as as currit erash dys yn ellan er ve feeu argid ram argid,154.81,159.97,asr,78,154.60,160.16
+029322-031,,as mysh kerroo roo shoh sy voghrey as,160.66,165.19,asr,67,160.42,165.38
+029322-032,,yn clane just goll as v'eh poltagh feer vooar,166.87,171.61,asr,67,166.63,171.80
+029322-033,,v'eh jeig,172.72,176.05,asr,0,172.45,176.24
+029322-034,,as feed,177.91,180.07,asr,0,177.70,180.26
+029322-035,,ayns shen as va ooilley ny deiney,181.30,184.39,asr,71,180.58,184.58
+029322-036,,geddyn baase agh erlhimmey jeh nane va eshyn just er y chrackan,185.83,191.11,asr,85,185.59,191.27
+029322-037,,huitt eh sheese tra vees shen taghyrt cha row eh toiggal purt,191.68,194.92,asr,80,191.47,195.11
+029322-038,,as v'eh doal as,195.82,199.48,asr,100,195.61,199.70
+029322-039,,bouyr va dooinney shen anmyssit james kelly,200.11,204.67,asr,62,199.90,204.86
+029322-040,,the deiney hooar yn deiney baase,207.04,211.57,asr,30,207.04,211.76
+029322-041,,feed coayl yn,216.19,218.20,asr,0,215.98,218.39
+029322-042,,deiney ocsyn as shiaght,219.07,222.49,asr,74,218.83,222.50
+029322-043,,shiaght-jeig paitchyn as,223.27,225.61,asr,100,223.03,225.77

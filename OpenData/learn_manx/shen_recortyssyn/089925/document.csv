@@ -1,13 +1,13 @@
-Speaker,Manx,SubStart,SubEnd,Origin,Confidence
-,vel gleashtan ayd vel gleashtan ayd,6.82,8.92,asr,68
-,ta ram argid aym ta ram argid aym,16.66,19.66,asr,100
-,cha nel moddey eck cha nel moddey eck,26.38,28.81,asr,100
-,gys yn juan chouds dys yn juan chouds nagh vel thie ec juan nagh vel thie ec juan,29.77,39.58,asr,73
-,row thie ayd row thie ayd,47.86,50.20,asr,81
-,nagh row fys ayd nagh row fys ayd,57.40,60.04,asr,100
-,cha row thie mooar oc row thie mooar oc,66.22,70.69,asr,51
-,hee has a son ta mac echey,72.13,78.01,asr,67
-,ta mac echey shee speaks manx,78.67,81.55,asr,90
-,shee speak manx ta gaelg eck ta gaelg eck,84.16,88.78,asr,89
-,juan dys yn speak manx juan dys yn speak manx,89.83,95.05,asr,74
-,cha nel gaelg ec juan cha nel gaelg ec juan,95.59,98.68,asr,100
+Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+089925-001,,vel gleashtan ayd vel gleashtan ayd,6.82,8.92,asr,68,0.55,9.11
+089925-002,,ta ram argid aym ta ram argid aym,16.66,19.66,asr,100,16.45,19.91
+089925-003,,cha nel moddey eck cha nel moddey eck,26.38,28.81,asr,100,26.17,29.00
+089925-004,,gys yn juan chouds dys yn juan chouds nagh vel thie ec juan nagh vel thie ec juan,29.77,39.58,asr,73,29.74,39.80
+089925-005,,row thie ayd row thie ayd,47.86,50.20,asr,81,47.65,50.42
+089925-006,,nagh row fys ayd nagh row fys ayd,57.40,60.04,asr,100,57.19,60.26
+089925-007,,cha row thie mooar oc row thie mooar oc,66.22,70.69,asr,51,65.62,70.88
+089925-008,,hee has a son ta mac echey,72.13,78.01,asr,67,71.89,78.20
+089925-009,,ta mac echey shee speaks manx,78.67,81.55,asr,90,78.46,81.74
+089925-010,,shee speak manx ta gaelg eck ta gaelg eck,84.16,88.78,asr,89,84.16,89.00
+089925-011,,juan dys yn speak manx juan dys yn speak manx,89.83,95.05,asr,74,89.62,95.27
+089925-012,,cha nel gaelg ec juan cha nel gaelg ec juan,95.59,98.68,asr,100,95.38,98.90

@@ -1,10 +1,10 @@
-Speaker,Manx,SubStart,SubEnd,Origin,Confidence
-,vel biggin ayd do you have a paart,1.18,4.84,asr,62
-,vel biggin ayd ta muc,5.95,10.30,asr,0
-,yes i have a pig shen quaagh whooinney,11.68,20.11,asr,44
-,shen quaagh whooinney beggan quaagh,23.53,27.58,asr,100
-,beggan quaagh c'raad t'ee cummal,30.79,34.87,asr,22
-,c'raad t'ee cummal ayns muc,38.50,41.92,asr,50
-,ayns muclagh cho maynrey as muc ayns muclagh,45.76,54.01,asr,42
-,understand as happy as cha,55.21,57.46,asr,32
-,ta mee toiggal cho maynrey as muc ayns muclagh,60.25,63.88,asr,100
+Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+08932-001,,vel biggin ayd do you have a paart,1.18,4.84,asr,62,0.97,5.03
+08932-002,,vel biggin ayd ta muc,5.95,10.30,asr,0,5.92,10.52
+08932-003,,yes i have a pig shen quaagh whooinney,11.68,20.11,asr,44,11.47,20.33
+08932-004,,shen quaagh whooinney beggan quaagh,23.53,27.58,asr,100,23.29,27.71
+08932-005,,beggan quaagh c'raad t'ee cummal,30.79,34.87,asr,22,30.58,35.12
+08932-006,,c'raad t'ee cummal ayns muc,38.50,41.92,asr,50,38.29,42.14
+08932-007,,ayns muclagh cho maynrey as muc ayns muclagh,45.76,54.01,asr,42,45.52,54.26
+08932-008,,understand as happy as cha,55.21,57.46,asr,32,55.00,57.65
+08932-009,,ta mee toiggal cho maynrey as muc ayns muclagh,60.25,63.88,asr,100,60.07,64.07

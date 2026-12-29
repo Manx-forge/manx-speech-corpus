@@ -1,18 +1,18 @@
-Speaker,Manx,SubStart,SubEnd,Origin,Confidence
-,lessoon chiare as feed,0.52,2.92,asr,90
-,lesson twenty cha jagh eh,4.09,10.75,asr,71
-,cha daink cha roie eh,13.12,16.96,asr,65
-,cha jagh anmagh cha daink kimmagh,19.27,23.71,asr,82
-,cha roie eh magh cha hooyl eh magh cha lheim,25.72,32.41,asr,0
-,chemmagh cha lheimmey,35.14,41.86,asr,36
-,cha jagh eh stiagh cha daink eh dys y scoill,47.56,53.26,asr,79
-,dys yn chenn ghuilley by vie lhiam,57.82,62.32,asr,94
-,yn moddey stiagh syn ushtey glen,64.99,68.80,asr,100
-,t'eh er jeet cha nel eh er jeet,76.12,79.33,asr,89
-,vel eh er jeet nagh vel eh er jeet,81.28,85.18,asr,73
-,hie eh dy lhie,87.67,90.91,asr,58
-,ching skee,93.34,99.07,asr,0
-,loght nagh vel juan,100.96,104.68,asr,74
-,dy valley foast ta,105.31,107.77,asr,67
-,vel eh ching cha nel dy jarroo agh v'eh skee,110.56,114.73,asr,81
-,as c'raad ta monney hie eisht dy laghyn nish,115.51,118.81,asr,0
+Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+085768-001,,lessoon chiare as feed,0.52,2.92,asr,90,0.28,3.11
+085768-002,,lesson twenty cha jagh eh,4.09,10.75,asr,71,3.88,11.06
+085768-003,,cha daink cha roie eh,13.12,16.96,asr,65,12.88,17.18
+085768-004,,cha jagh anmagh cha daink kimmagh,19.27,23.71,asr,82,19.06,23.90
+085768-005,,cha roie eh magh cha hooyl eh magh cha lheim,25.72,32.41,asr,0,25.51,32.63
+085768-006,,chemmagh cha lheimmey,35.14,41.86,asr,36,34.93,42.05
+085768-007,,cha jagh eh stiagh cha daink eh dys y scoill,47.56,53.26,asr,79,47.35,53.39
+085768-008,,dys yn chenn ghuilley by vie lhiam,57.82,62.32,asr,94,57.58,62.63
+085768-009,,yn moddey stiagh syn ushtey glen,64.99,68.80,asr,100,64.84,69.05
+085768-010,,t'eh er jeet cha nel eh er jeet,76.12,79.33,asr,89,75.88,79.52
+085768-011,,vel eh er jeet nagh vel eh er jeet,81.28,85.18,asr,73,81.04,85.37
+085768-012,,hie eh dy lhie,87.67,90.91,asr,58,87.46,91.13
+085768-013,,ching skee,93.34,99.07,asr,0,93.10,99.32
+085768-014,,loght nagh vel juan,100.96,104.68,asr,74,100.75,104.87
+085768-015,,dy valley foast ta,105.31,107.77,asr,67,105.10,107.96
+085768-016,,vel eh ching cha nel dy jarroo agh v'eh skee,110.56,114.73,asr,81,110.32,114.95
+085768-017,,as c'raad ta monney hie eisht dy laghyn nish,115.51,118.81,asr,0,115.30,119.03

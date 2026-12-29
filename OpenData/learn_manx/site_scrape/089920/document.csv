@@ -1,14 +1,14 @@
-Speaker,Manx,SubStart,SubEnd,Origin,Confidence
-,jedoonee sunday,1.12,3.46,asr,100
-,jedoonee jelune,4.57,8.23,asr,50
-,monday jelune,8.98,11.47,asr,100
-,jemayrt july jemayrt jecrean,13.48,19.93,asr,62
-,jecrean jerdein,22.18,25.99,asr,100
-,jeheiney friday jeheiney jesarn,30.88,37.39,asr,63
-,saturday jesarn,37.99,40.24,asr,100
-,moghrey morning,42.43,44.59,asr,100
-,moghrey fastyr agh,45.52,49.96,asr,0
-,fastyr mairagh,51.40,59.80,asr,0
-,tomorrow mairagh,60.73,63.28,asr,60
-,jiu jiu,65.02,69.19,asr,58
-,jea yesterday,71.20,73.27,asr,100
+Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+089920-001,,jedoonee sunday,1.12,3.46,asr,100,0.88,3.68
+089920-002,,jedoonee jelune,4.57,8.23,asr,50,4.36,8.45
+089920-003,,monday jelune,8.98,11.47,asr,100,8.77,11.69
+089920-004,,jemayrt july jemayrt jecrean,13.48,19.93,asr,62,13.24,20.18
+089920-005,,jecrean jerdein,22.18,25.99,asr,100,21.97,26.21
+089920-006,,jeheiney friday jeheiney jesarn,30.88,37.39,asr,63,30.64,37.61
+089920-007,,saturday jesarn,37.99,40.24,asr,100,37.75,40.46
+089920-008,,moghrey morning,42.43,44.59,asr,100,42.22,44.78
+089920-009,,moghrey fastyr agh,45.52,49.96,asr,0,45.28,50.09
+089920-010,,fastyr mairagh,51.40,59.80,asr,0,51.16,60.02
+089920-011,,tomorrow mairagh,60.73,63.28,asr,60,60.52,63.53
+089920-012,,jiu jiu,65.02,69.19,asr,58,64.81,69.44
+089920-013,,jea yesterday,71.20,73.27,asr,100,70.99,73.49

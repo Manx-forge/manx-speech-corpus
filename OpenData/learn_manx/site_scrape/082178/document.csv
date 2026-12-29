@@ -1,15 +1,15 @@
-Speaker,Manx,SubStart,SubEnd,Origin,Confidence
-,va'n startey aym well she boalleyder cloie as ta mee,0.37,3.79,asr,87
-,dy hroggal son chooid smoo boallaghyn ny cleighyn,4.51,8.05,asr,93
-,tradishoonagh ta sorch dy cloie manninagh t'ayn jeant ass,9.31,14.11,asr,72
-,claghyn as oor as foaidyn,16.00,19.21,asr,53
-,as va mee jannoo shen creneash rish bleeantyn t'eh jeant as harrish nish agh rish ny smoo na jeih bleeaney va mee jannoo shen marish,20.02,28.45,asr,80
-,grig joughin son shen,28.99,31.09,asr,50
-,as ec y traa t'ayn ta mee foast jannoo paart va shen y hroggal boalley,31.78,37.72,asr,90
-,boallaghyn cloie as agh nish red ennagh noa rish daa ny tree bleeaney nish ta mee,38.26,44.35,asr,98
-,hyndaa ta mee chyndaa stoo son y chooid smoo,45.52,49.78,asr,100
-,baarle gys gaelg ta mee gobbragh,51.58,53.92,asr,100
-,son y greinneyder obbyr nagh vel traa echey dy yannoo t'eh geddyn ram,54.52,58.87,asr,96
-,yeearreeyn son chyndaayssyn as,59.47,61.75,asr,100
-,dy yannoo chyndaaysyn as ta'n t'eh cur ad er oaie gys,62.35,65.14,asr,100
-,as ta mee jannoo shen rish laa ny ghaa dagh shiaghtin,67.24,70.84,asr,90
+Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+082178-001,,va'n startey aym well she boalleyder cloie as ta mee,0.37,3.79,asr,87,0.16,3.98
+082178-002,,dy hroggal son chooid smoo boallaghyn ny cleighyn,4.51,8.05,asr,93,4.27,8.27
+082178-003,,tradishoonagh ta sorch dy cloie manninagh t'ayn jeant ass,9.31,14.11,asr,72,9.10,14.30
+082178-004,,claghyn as oor as foaidyn,16.00,19.21,asr,53,15.79,19.40
+082178-005,,as va mee jannoo shen creneash rish bleeantyn t'eh jeant as harrish nish agh rish ny smoo na jeih bleeaney va mee jannoo shen marish,20.02,28.45,asr,80,19.84,28.64
+082178-006,,grig joughin son shen,28.99,31.09,asr,50,28.75,31.31
+082178-007,,as ec y traa t'ayn ta mee foast jannoo paart va shen y hroggal boalley,31.78,37.72,asr,90,31.57,37.94
+082178-008,,boallaghyn cloie as agh nish red ennagh noa rish daa ny tree bleeaney nish ta mee,38.26,44.35,asr,98,38.05,44.60
+082178-009,,hyndaa ta mee chyndaa stoo son y chooid smoo,45.52,49.78,asr,100,45.28,50.00
+082178-010,,baarle gys gaelg ta mee gobbragh,51.58,53.92,asr,100,51.37,54.11
+082178-011,,son y greinneyder obbyr nagh vel traa echey dy yannoo t'eh geddyn ram,54.52,58.87,asr,96,54.31,59.09
+082178-012,,yeearreeyn son chyndaayssyn as,59.47,61.75,asr,100,59.26,62.00
+082178-013,,dy yannoo chyndaaysyn as ta'n t'eh cur ad er oaie gys,62.35,65.14,asr,100,62.14,65.33
+082178-014,,as ta mee jannoo shen rish laa ny ghaa dagh shiaghtin,67.24,70.84,asr,90,67.03,71.06
