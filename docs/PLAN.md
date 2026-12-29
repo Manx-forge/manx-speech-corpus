@@ -1,8 +1,13 @@
 # Manx Speech Corpus: plan
 
-## Current state (handover, 2026-10-08)
+## Current state (handover, 2026-12-29)
 **Done:** P0–P7. speech.gaelg.im is live, and corpus.gaelg.im links to it (deployed 2026-10-08).
-**Next:** Chris gathers feedback (people he knows, social media); changes come from that, localhost first.
+**Next:** the upgrade in [UPGRADE.md](UPGRADE.md) (D41–D58). Nothing in it is built yet. Start with Step 1's grilling
+(`/mattpocock-skills:grill-with-docs`), and work through its two checklists.
+**Check on 1 January:** the monthly job runs at 03:00 and should add episodes 09369–09376. Its GitHub issue will not list
+them as new, because the failed runs had already downloaded them.
+**Waiting:** [PR #3](https://github.com/Manx-forge/manx-speech-corpus/pull/3), an outside correction from 2026-10-08, stays
+open until Step 1 can store it.
 A local site runs on titan at `localhost:5181` (Chris views it with `ssh -N -L 5181:localhost:5181
 acp24csb@titan.dcs.shef.ac.uk`).
 
@@ -115,12 +120,12 @@ phrase). The site hosts no audio, because of storage and licensing.
 | # | Topic | Decision |
 |---|---|---|
 | D1 | Deliverable | A working implementation of our design proposal, handed to David. Chris may own the site later. |
-| D2 | Repo | Speech gets its own git repo, maintained separately from text. No Linear or Symphony. |
+| D2 | Repo | Speech gets its own git repo, maintained separately from text. ~~No Linear or Symphony.~~ Reversed by D46. |
 | D3 | Write-up | No paper. It will become an impact case study later. |
 | D4 | Pseudo-labels shown | ASR transcripts are included by default. Every hit is flagged **human** or **AI-generated**, with a toggle to filter. ASR text is excluded from word statistics and dictionary attestations. |
 | D5 | Confidence | Use TDNN vs Whisper-FT agreement as the confidence signal. WER is about 15–20% on revived Manx. |
-| D6 | ASR text display | Show it as it is, lowercased. Punctuation restoration may come later. |
-| D7 | English | Include English only from a ground-truth source. No machine translation. No English column when there is none. |
+| D6 | ASR text display | Show it as it is, lowercased. Punctuation restoration may come later. Now planned: D47. |
+| D7 | English | Include English only from a ground-truth source. ~~No machine translation.~~ Reversed by D48. No English column when there is none. |
 | D8 | Timing | Word-level timestamps from CTMs. |
 | D9 | Offsets | Long-form files are untrimmed, so timestamps should match the source. Spot-check before relying on this. Short utterances (e.g. the spoken dictionary) were trimmed. |
 | D10 | Deep links | YouTube is confirmed. Other sources get a check procedure, run by Chris. |
@@ -154,6 +159,24 @@ phrase). The site hosts no audio, because of storage and licensing.
 | D38 | Red segments | ~~Show the TDNN text instead of Whisper's.~~ Superseded 2026-10-04 (Chris): rescoring (P3b) picks every segment's text. |
 | D39 | Embargoed audio | `Manx_Resources/embargoed/` (e.g. the Triskelion documentary tracks) is **never** included, whatever D16 says, until Chris lifts the embargo. |
 | D40 | Hosting (David + Chris, 2026-10-06) | **Now:** speech at `speech.gaelg.im` on GitHub Pages (the demo, built at the domain's root); David adds a Cloudflare CNAME to `manx-forge.github.io`. Text and speech sites link to each other. His droplet (2 GB, nearly full) takes nothing. **Not manx-ai** (Chris, 2026-10-06): it is gaelgai.im's nginx front (1 CPU, 1.9 GB, no Docker; the work runs on cassini), so the real server would have to run on cassini behind it. It could be done, but it would be built now and again after the PhD, on hardware only Chris can reach (against David's bus-factor aim). Pages costs no migration. Its limits, accepted for a first draft: phrase search only (not the site's query language), no date filters, the search logic duplicated in `demo/speech-api.js`, and Browse All a snapshot. Bring the real server forward only if full search is needed soon. **Later** (when gaelgai.im leaves university hardware at the end of Chris's PhD): Chris hosts both on one VPS (4–8 GB RAM; the corpus keeps its index in RAM), the merged `speech` branch serves text and speech at corpus.gaelg.im, and `OPERATIONS.md` passes to Chris with David as backup. Links on corpus.gaelg.im are a PR upstream plus David's `deploy-image.yml` run (Chris has read access only). |
+| D41 | Upgrade order (Chris, 2026-12-29) | IDs → punctuation → confidence → correction tool → volunteer test and launch → translation. Confidence stays before corrections (Chris). See `UPGRADE.md`. |
+| D42 | Data folder (Chris, 2026-12-29) | It stays at `Manx_Resources/manx_speech_corpus/`, because `gv-mt` and `manx_tts` read from it there. |
+| D43 | Corrections store (Chris, 2026-12-29) | One file per recording in this repo, applied on top of the export by a stage that runs in GitHub Actions and on Titan. `OpenData/` stays generated, so the monthly export cannot overwrite a correction. |
+| D44 | Origin and status (Chris, 2026-12-29) | Two fields: origin (`human` or `asr`) never changes; status is `unchecked` or `checked`. No `approved`, since every correction is reviewed before merging. Human lines can be corrected too. |
+| D45 | Segments (Chris, 2026-12-29) | IDs and boundaries are frozen, with no splitting or merging. A later ASR model replaces the text of unchecked segments only. |
+| D46 | Linear and Symphony (Chris, 2026-12-29) | Used for the upgrade, one agent at a time. No release script: Chris moves tickets to Todo. Reverses part of D2. |
+| D47 | Punctuation (Chris, 2026-12-29) | A model trained mainly on existing punctuated Manx, in its own public repo. Claude is a comparison only, never run over the whole corpus. Also applied to the normalised human lines. |
+| D48 | Machine translation (Chris, 2026-12-29) | Allowed with `gv-mt` R7, always labelled, never replacing human English. Reverses part of D7. |
+| D49 | Correction service (Chris, 2026-12-29) | A Cloudflare Worker, not a university VM: it outlives the PhD and needs no VM approval. |
+| D50 | Gold set (Chris, 2026-12-29) | About 400 random segments transcribed from blank, for confidence and punctuation. Needed because Whisper trained on about 70% of the ASR segments, and Loayr-v2 has no Manx Radio. |
+| D51 | What counts as correct (Chris, 2026-12-29) | What was actually said, in standard spelling. Keep dialect, the speaker's grammar and English; drop fillers and false starts. |
+| D52 | Agents and GPU jobs (Chris, 2026-12-29) | Agents may submit jobs named in an approved ticket, through `gpusched` only. Everything else is still launched by Chris. |
+| D53 | Agent access (Chris, 2026-12-29) | A separate GitHub account without admin rights. `main` is protected, and the link checker opens a pull request. |
+| D54 | Site branches (Chris, 2026-12-29) | Each step gets a branch in the site fork too. `speech` changes only when Chris accepts a step, because every data update publishes it. |
+| D55 | Licence (Chris, 2026-12-29) | CC BY 4.0 for transcripts and corrections, **if Culture Vannin agrees**. Settle before merging any outside correction. |
+| D56 | Ethics (Chris, 2026-12-29) | The university's answer is needed before the volunteer test, not just before launch. |
+| D57 | Reviewers (Chris, 2026-12-29) | A second reviewer who can merge corrections, before launch. |
+| D58 | Removal (Chris, 2026-12-29) | Takes a recording off the site, search and exports. History is rewritten only for a legal or serious personal request, and we say so plainly. |
 
 ## Design
 
@@ -269,5 +292,4 @@ CPU jobs are given to Chris as commands to run, not launched by Claude, unless C
 - **Upstream drift.** The site is pushed often (last push 2026-09-28), so rebase the `speech` branch before handover.
 
 ## Open items
-- **Punctuation restoration** for ASR text (Chris, 2026-10-04): later, as a trained model. Not Claude in-session at
-  corpus scale (1.68M words).
+- None beyond the checklists in [UPGRADE.md](UPGRADE.md).

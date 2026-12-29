@@ -1,12 +1,13 @@
 # Claude working agreement: manx_speech_corpus
 
 **Start every session by reading the "Current state" section at the top of `docs/PLAN.md`.** It lists running jobs,
-next steps and open items. The decisions (D1…) and phases are below it. Keep that section current: rewrite it at the end
+next steps and open items. The upgrade in progress is `docs/UPGRADE.md`, and the project's terms are in `GLOSSARY.md`. The decisions (D1…) and phases are below it. Keep that section current: rewrite it at the end
 of every session.
 
 ## Hard rules
 - **GPU jobs and long CPU jobs are user-launched.** Present them as commands (what the command does, duration, log path,
-  what healthy output looks like). Use `nohup` and `export PYTHONUNBUFFERED=1`.
+  what healthy output looks like). Use `nohup` and `export PYTHONUNBUFFERED=1`. Exception (D52): an agent may submit a GPU
+  job named in a ticket Chris has approved, through `gpusched` only.
 - **Source data is read-only:** `/store/store3/data/Manx_Resources/`, `/exp/exp5/acp24csb/kaldi/egs/manx*`,
   `/exp/exp5/acp24csb/timestamper/`, `/exp/exp3/acp24csb/whisper-ft/`. Copy before patching. Never delete anything.
   The one exception is our own `Manx_Resources/manx_speech_corpus/` (below), which is writable. Don't move it: `gv-mt` and
