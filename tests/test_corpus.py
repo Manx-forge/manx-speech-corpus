@@ -130,5 +130,110 @@ class SegmentIds(CorpusCase):
         self.assertRefused(self.check(), "0001")
 
 
+class Corrections(CorpusCase):
+    SEEN = "ta mee cummal ayns doolish"
+
+    def correct(self, *rows, rid="0001", head="segment\tkind\ttext\tseen\tnickname\tdate\trandom_check"):
+        (self.root / "corrections").mkdir(exist_ok=True)
+        (self.root / f"corrections/{rid}.tsv").write_text("".join(r + "\n" for r in (head, *rows)), encoding="utf-8")
+
+    def row(self, segment="0001-001", kind="edit", text="Ta mee cummal, ayns Rumsaa", seen=SEEN, nickname="", date="2026-12-29", random="no"):
+        return "\t".join([segment, kind, text, seen, nickname, date, random])
+
+    def apply(self, out="built"):
+        code, message = self.run_script("corrections", "apply", self.root / out)
+        self.assertEqual(code, 0, message)
+        d = self.root / out / "youtube/demo/0001"
+        return read(d / "document.csv"), read(d / "words.csv")
+
+    def tree(self, name):
+        return {f.relative_to(self.root / name): f.read_bytes() for f in (self.root / name).rglob("*") if f.is_file()}
+
+    def test_an_edit_replaces_the_text_and_is_checked(self):
+        self.correct(self.row())
+        doc, words = self.apply()
+        self.assertEqual((doc[0]["Manx"], doc[0]["Origin"], doc[0]["Status"], doc[0]["Confidence"]),
+                         ("Ta mee cummal, ayns Rumsaa", "asr", "checked", ""))
+        self.assertEqual((doc[1]["Status"], doc[1]["Confidence"]), ("unchecked", "95"))
+        self.assertEqual((doc[0]["SubStart"], doc[0]["CutStart"]), ("1.00", "0.90"))
+        first = [(w["word"], w["start"], w["status"]) for w in words if w["line"] == "0"]
+        self.assertEqual(first, [("Ta", "1.00", "aligned"), ("mee", "1.50", "aligned"), ("cummal,", "2.00", "aligned"),
+                                 ("ayns", "2.50", "aligned"), ("Rumsaa", "", "unaligned")])
+
+    def test_words_from_the_gap_have_no_time(self):
+        self.correct(self.row(text="mish Juan " + self.SEEN))
+        _, words = self.apply()
+        self.assertEqual([w["start"] for w in words if w["line"] == "0"], ["", "", "1.00", "1.50", "2.00", "2.50", "3.00"])
+
+    def test_a_confirmation_keeps_its_words_when_the_asr_text_changes(self):
+        self.correct(self.row(kind="confirmation", text=self.SEEN))
+        rewrite(self.asr / "document.csv", lambda rows: rows[0].update(Manx="ta mee goll dys doolish"))
+        doc, _ = self.apply()
+        self.assertEqual((doc[0]["Manx"], doc[0]["Status"]), (self.SEEN, "checked"))
+
+    def test_an_empty_edit_hides_the_segment(self):
+        self.correct(self.row(segment="0001-001", text="", seen=self.SEEN))
+        doc, words = self.apply()
+        self.assertEqual([r["Segment"] for r in doc], ["0001-002", "0001-003"])
+        self.assertEqual([w["word"] for w in words if w["line"] == "0"], ["va", "moddey", "mooar", "echey"])
+
+    def test_a_human_line_keeps_its_english(self):
+        write_work(self.root, "youtube/demo/0004", "human", [("Moddey doo", [1.0, 1.5], "")])
+        doc = self.root / "OpenData/youtube/demo/0004/document.csv"
+        doc.write_text("Segment,Speaker,Manx,English,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd\n"
+                       "0004-001,HB,Moddey doo,A black dog,1.00,1.90,human,,1.00,1.90\n", encoding="utf-8")
+        self.correct(self.row(segment="0004-001", text="Moddey dhoo", seen="Moddey doo"), rid="0004")
+        self.apply()
+        line, = read(self.root / "built/youtube/demo/0004/document.csv")
+        self.assertEqual((line["Manx"], line["English"], line["Speaker"], line["Origin"], line["Status"]),
+                         ("Moddey dhoo", "A black dog", "HB", "human", "checked"))
+
+    def test_the_generated_corpus_is_untouched_and_repeat_runs_agree(self):
+        self.correct(self.row())
+        before = self.tree("OpenData")
+        self.apply()
+        self.apply("again")
+        self.assertEqual(self.tree("OpenData"), before)
+        self.assertEqual(self.tree("built"), self.tree("again"))
+        self.assertRefused(self.run_script("corrections", "apply", self.root / "built"), "built")
+
+    def test_without_corrections_the_copy_is_the_corpus(self):
+        self.apply()
+        self.assertEqual(self.tree("built"), self.tree("OpenData"))
+
+    def test_good_corrections_pass_the_check(self):
+        self.correct(self.row(nickname="Juan", random="yes"), self.row(segment="0001-003", text="", seen="kiaull kiaull"))
+        code, out = self.run_script("corrections", "check")
+        self.assertEqual(code, 0, out)
+
+    def test_bad_corrections_are_refused(self):
+        good = self.row()
+        for name, rows in {
+            "unknown segment": [self.row(segment="0001-009")],
+            "another recording's segment": [self.row(segment="0002-001")],
+            "repeated segment": [good, good],
+            "unknown kind": [self.row(kind="fix")],
+            "invalid date": [self.row(date="29/12/2026")],
+            "invalid random check": [self.row(random="maybe")],
+            "altered confirmation": [self.row(kind="confirmation")],
+            "empty confirmation": [self.row(kind="confirmation", text="", seen="")],
+            "tab in the text": [self.row(text="ta\tmee")],
+            "control character": [self.row(text="ta\x07mee")],
+            "line separator": [self.row(text="ta\u2028mee")],
+        }.items():
+            with self.subTest(name):
+                self.correct(*rows)
+                self.assertRefused(self.run_script("corrections", "check"), "0001.tsv", f"row {len(rows)}")
+                self.assertRefused(self.run_script("corrections", "apply", self.root / "refused"), "0001.tsv")
+                self.assertFalse((self.root / "refused").exists())
+
+    def test_an_unknown_recording_or_header_is_refused(self):
+        self.correct(self.row(), rid="9999")
+        self.assertRefused(self.run_script("corrections", "check"), "9999.tsv")
+        (self.root / "corrections/9999.tsv").unlink()
+        self.correct(self.row(), head="segment\ttext")
+        self.assertRefused(self.run_script("corrections", "check"), "0001.tsv")
+
+
 if __name__ == "__main__":
     unittest.main()
