@@ -3,7 +3,7 @@
 ## Current state (handover, 2026-12-29)
 **Done:** P0–P7. speech.gaelg.im is live, and corpus.gaelg.im links to it (deployed 2026-10-08).
 **Next:** the upgrade in [UPGRADE.md](UPGRADE.md) (D41–D58). Nothing in it is built yet. Step 1's grilling is
-done (D59–D74); its spec and tickets are next (`/mattpocock-skills:to-spec`). Work through the two checklists too.
+done (D59–D76); its spec and tickets are next (`/mattpocock-skills:to-spec`). Work through the two checklists too.
 **Check on 1 January:** the monthly job runs at 03:00 and should add episodes 09369–09376. Its GitHub issue will not list
 them as new, because the failed runs had already downloaded them.
 **Waiting:** [PR #3](https://github.com/Manx-forge/manx-speech-corpus/pull/3), an outside correction from 2026-10-08, stays
@@ -193,6 +193,8 @@ phrase). The site hosts no audio, because of storage and licensing.
 | D72 | Links to a removed recording (Chris, 2026-12-29) | The site's ordinary "not found" page. |
 | D73 | Accepting Step 1 (Chris, 2026-12-29) | Does not wait for the licence. PR #3 is converted and shown on the local site; its rows are neither pushed nor merged until its author and Culture Vannin agree. |
 | D74 | Credit (Chris, 2026-12-29) | Nicknames stay blank unless the contributor asks to be named. |
+| D75 | Removed podcast episodes (Chris, 2026-12-29) | Their register row stays, with only ID, date and feed ID, or the monthly job would download them again under a new ID. An exception to D66. |
+| D76 | Original cut (Chris, 2026-12-29) | Published as two columns in `document.csv`, separate from the displayed times, so the check in D61 compares the right thing. |
 
 ## Design
 

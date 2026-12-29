@@ -16,7 +16,7 @@ step gets its own grilling, spec and tickets, so details such as file formats ar
 - Any new model output is labelled as machine-made.
 
 ## Step 1: IDs, status, corrections store, removal switch
-Details are in D59–D74.
+Details are in D59–D76.
 - Every segment gets a permanent ID, in `document.csv`. ASR segments keep the IDs they have (`0101829-001`), and human lines
   are numbered in order. The order and original cut are frozen: no splitting or merging. The export fails if a published ID
   would disappear or its cut change.
