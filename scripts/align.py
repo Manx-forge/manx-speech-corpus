@@ -91,11 +91,12 @@ def kaldi(cmd, cwd):
     subprocess.run(["bash", "-c", f". ./path.sh; set -euo pipefail; {cmd}"], cwd=cwd, check=True)
 
 
-def spans(units, name, out, nj=32):
+def spans(units, name, out, nj=32, whole=False):
     """Force-align each unit's text inside its own audio, all units in one Kaldi run.
 
     units: (recording, unit id, 16 kHz wav, offset of the wav in the recording, duration, text). Writes one words/phrases
-    pair per recording; unaligned words keep no time, phrases with no aligned word are interpolated inside their unit."""
+    pair per recording. With `whole`, the wav is the whole recording and the unit is its stretch from the offset on.
+    Unaligned words keep no time, phrases with no aligned word are interpolated inside their unit."""
     work = ALIGN / "work" / f"{name}_{datetime.now():%Y%m%d%H%M%S}"  # a fresh Kaldi dir per run: no stale splits
     data = work / "data"
     data.mkdir(parents=True, exist_ok=True)
@@ -109,7 +110,13 @@ def spans(units, name, out, nj=32):
     wavs = {u[1]: u[2] for u in units}
     (work / "text").write_text("".join(f"{u} {' '.join(n for _, n, _ in toks[u] if n)}\n" for u in keep), encoding="utf-8")
     (data / "text").write_text((work / "text").read_text(encoding="utf-8"), encoding="utf-8")
-    (data / "wav.scp").write_text("".join(f"{u} {wavs[u]}\n" for u in keep))
+    if whole:
+        names = {w: f"w{i:06d}" for i, w in enumerate(sorted({wavs[u] for u in keep}))}
+        at = {u[1]: (u[3], u[3] + u[4]) for u in units}
+        (data / "wav.scp").write_text("".join(f"{n} {w}\n" for w, n in names.items()))
+        (data / "segments").write_text("".join(f"{u} {names[wavs[u]]} {at[u][0]:.3f} {at[u][1]:.3f}\n" for u in keep))
+    else:
+        (data / "wav.scp").write_text("".join(f"{u} {wavs[u]}\n" for u in keep))
     (data / "utt2spk").write_text("".join(f"{u} {u}\n" for u in keep))
     nj = min(nj, len(keep))
     print(f"{name}: aligning {len(keep)} units (nj={nj})", flush=True)
@@ -123,7 +130,7 @@ def spans(units, name, out, nj=32):
           f"steps/nnet3/align.sh --cmd run.pl --nj {nj} --use-gpu false "
           f"--scale-opts '--transition-scale=1.0 --acoustic-scale=1.0 --self-loop-scale=1.0' --beam 10 --retry-beam 60 "
           f"--frames-per-chunk 150 --online-ivector-dir ivectors data lang {MODEL}/am ali; "
-          f"steps/get_train_ctm.sh --cmd run.pl --frame-shift 0.03 data lang ali ali", work)
+          f"steps/get_train_ctm.sh --cmd run.pl --frame-shift 0.03 --use-segments false data lang ali ali", work)
     ctm = collections.defaultdict(list)
     for l in open(work / "ali/ctm", encoding="utf-8"):
         u, _, beg, d, w = l.split()[:5]

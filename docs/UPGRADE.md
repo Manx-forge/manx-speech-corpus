@@ -74,7 +74,7 @@ Only that job's code is reused, never its audio or text (D39).
 - Split each recording into speaker turns. Recognise whole turns, with second decodes of very short and long ones, and rescore as now.
 - Write spoken English as English, from the standard Whisper. It can turn Manx into fluent English, so a second check has to agree.
   When it is unclear, keep the Manx and mark the segment mixed.
-- Punctuate each turn, align its words, then cut it into segments at sentence ends and long pauses.
+- Align each turn's words, punctuate (the model uses pauses), then cut it into segments at sentence ends and long pauses.
 - All AI segments get new cuts and IDs, once. They are then frozen again. PR #3's corrections are carried over by hand.
 - Human words never change. The 474 human recordings with more than one line get speakers and better lines, except those with
   English beside each line.
