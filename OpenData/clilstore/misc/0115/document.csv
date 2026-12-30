@@ -1,20 +1,20 @@
-Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-0115-001,,laa nollick yn sushtal ean,0.52,4.39,human,,0.52,4.39
-0115-002,,ayns y toshiaght van goo as van goo marish jee as yn goo va jee,7.24,13.12,human,,7.24,13.12
-0115-003,,as van goo keddin ayns y toshiaght marish jee,13.72,17.35,human,,13.72,17.35
-0115-004,,va dy chooilley red er ny yannoo liorish as ny egooish cha row veg er ny yannoo dy row jeant,18.37,25.81,human,,18.37,25.81
-0115-005,,ayns shen van vea as yn vea shen va soilshey deiney,27.95,32.45,human,,27.95,32.45
-0115-006,,as tan soilshey soilshey ayns y dorraghys as cha ren yn dorraghys y ghoaill eh,33.32,38.42,human,,33.32,38.42
-0115-007,,va dooinney er ny chur veih jee va ennym enmyssit ean,39.89,43.97,human,,39.89,43.97
-0115-008,,haink eh shen myr feanish dy ymmyrkey feanish dyn toilshey gy voddagh gy chooilley ghooinney ny hrooidsyn credjue credjal,45.65,53.39,human,,45.65,53.39
-0115-009,,cha nee eshyn van soilshey shen agh veh er ny chur dy ymmyrkey feanish dyn toilshey,55.23,61.35,human,,55.23,61.35
-0115-010,,yn soilshey shen van soilshey firrinagh ta soilshaghey dy chun ghooinney ta cheet stiagh ayns y theihll,62.70,69.84,human,,62.70,69.84
-0115-011,,veshyn ayns y theihll as van seihll er ny yannoo liorish as cha boayll dyn theihll eh,70.92,76.89,human,,70.92,76.89
-0115-012,,haink eh maskey e vooinjer hene as cha ren e vooinjer hene y ghoaill eh,78.30,82.41,human,,78.30,82.41
-0115-013,,agh whilleen myr as ghow eh,83.86,86.14,human,,83.86,86.14
-0115-014,,ghauesyn hug eh pooar dy ve er yn yannoo nyn mec dy yee,87.01,92.11,human,,87.01,92.11
-0115-015,,gy jarroo adsyn ren credjal er yn ennym echeysyn,92.74,97.39,human,,92.74,97.39
-0115-016,,va er nyn mreh cha nee dy uill ny daigney ny foalley ny foast jeh aigney dooinney agh jeh jee,99.62,109.61,human,,99.62,109.61
-0115-017,,as haink yn goo keddin dy ve er ny n eill as ren eh vaghey nyn maskey shinyn,110.72,116.99,human,,110.72,116.99
-0115-018,,as chonnick shin yn ghloyr echey,117.77,120.02,human,,117.77,120.02
-0115-019,,myr gloyr yn ynrycan mac er ny gheddyn dyn ayr lane dy ghrayse as dirriney,120.77,127.01,human,,120.77,127.01
+Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+0115-001,,laa nollick yn sushtal ean,Laa Nollick Yn Sushtal Ean,0.52,4.39,human,,0.52,4.39
+0115-002,,ayns y toshiaght van goo as van goo marish jee as yn goo va jee,"ayns y toshiaght van goo as van goo marish Jee. As yn goo va Jee,",7.24,13.12,human,,7.24,13.12
+0115-003,,as van goo keddin ayns y toshiaght marish jee,as van goo keddin Ayns y toshiaght marish Jee.,13.72,17.35,human,,13.72,17.35
+0115-004,,va dy chooilley red er ny yannoo liorish as ny egooish cha row veg er ny yannoo dy row jeant,Va dy chooilley red er ny yannoo liorish as ny egooish. Cha row veg er ny yannoo dy row jeant,18.37,25.81,human,,18.37,25.81
+0115-005,,ayns shen van vea as yn vea shen va soilshey deiney,"ayns shen. Van vea, as yn vea shen va soilshey deiney,",27.95,32.45,human,,27.95,32.45
+0115-006,,as tan soilshey soilshey ayns y dorraghys as cha ren yn dorraghys y ghoaill eh,"as tan soilshey soilshey ayns y dorraghys, as cha ren yn dorraghys y ghoaill eh.",33.32,38.42,human,,33.32,38.42
+0115-007,,va dooinney er ny chur veih jee va ennym enmyssit ean,Va dooinney er ny chur veih Jee va ennym enmyssit Ean.,39.89,43.97,human,,39.89,43.97
+0115-008,,haink eh shen myr feanish dy ymmyrkey feanish dyn toilshey gy voddagh gy chooilley ghooinney ny hrooidsyn credjue credjal,Haink eh shen myr feanish dy ymmyrkey feanish dyn toilshey. Gy voddagh gy chooilley ghooinney ny hrooidsyn credjue credjal.,45.65,53.39,human,,45.65,53.39
+0115-009,,cha nee eshyn van soilshey shen agh veh er ny chur dy ymmyrkey feanish dyn toilshey,"Cha nee eshyn van soilshey shen, agh veh er ny chur dy ymmyrkey feanish dyn toilshey.",55.23,61.35,human,,55.23,61.35
+0115-010,,yn soilshey shen van soilshey firrinagh ta soilshaghey dy chun ghooinney ta cheet stiagh ayns y theihll,"Yn soilshey shen. Van soilshey firrinagh ta soilshaghey dy chun ghooinney ta cheet stiagh ayns y theihll,",62.70,69.84,human,,62.70,69.84
+0115-011,,veshyn ayns y theihll as van seihll er ny yannoo liorish as cha boayll dyn theihll eh,"veshyn ayns y theihll. As van seihll er ny yannoo liorish, as cha boayll dyn theihll eh.",70.92,76.89,human,,70.92,76.89
+0115-012,,haink eh maskey e vooinjer hene as cha ren e vooinjer hene y ghoaill eh,"Haink eh maskey e vooinjer hene, as cha ren e vooinjer hene y ghoaill eh.",78.30,82.41,human,,78.30,82.41
+0115-013,,agh whilleen myr as ghow eh,Agh whilleen myr as ghow eh,83.86,86.14,human,,83.86,86.14
+0115-014,,ghauesyn hug eh pooar dy ve er yn yannoo nyn mec dy yee,"ghauesyn, hug eh pooar dy ve er yn yannoo nyn mec dy Yee.",87.01,92.11,human,,87.01,92.11
+0115-015,,gy jarroo adsyn ren credjal er yn ennym echeysyn,"Gy jarroo, adsyn ren credjal er yn ennym echeysyn",92.74,97.39,human,,92.74,97.39
+0115-016,,va er nyn mreh cha nee dy uill ny daigney ny foalley ny foast jeh aigney dooinney agh jeh jee,"va er nyn mreh. Cha nee dy uill, ny daigney, ny foalley, Ny foast jeh aigney dooinney agh jeh Jee.",99.62,109.61,human,,99.62,109.61
+0115-017,,as haink yn goo keddin dy ve er ny n eill as ren eh vaghey nyn maskey shinyn,"As haink yn goo keddin dy ve er ny n eill. As ren eh vaghey nyn maskey shinyn,",110.72,116.99,human,,110.72,116.99
+0115-018,,as chonnick shin yn ghloyr echey,as chonnick shin yn ghloyr echey.,117.77,120.02,human,,117.77,120.02
+0115-019,,myr gloyr yn ynrycan mac er ny gheddyn dyn ayr lane dy ghrayse as dirriney,"Myr gloyr yn ynrycan Mac er ny gheddyn dyn Ayr. Lane dy ghrayse, as dirriney.",120.77,127.01,human,,120.77,127.01

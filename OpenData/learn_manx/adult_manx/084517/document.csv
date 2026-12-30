@@ -1,21 +1,21 @@
-Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-084517-001,,jees lessoon nuy,1.54,3.67,asr,47,1.36,4.01
-084517-002,,lhaih queig reading,4.69,6.94,asr,67,4.45,7.16
-084517-003,,mannanan beg as enn vagher ayrn tree,8.83,11.74,asr,91,8.59,11.96
-084517-004,,myr shen ren mannin roie dys ny magheryn raad va mainshter gobbragh,13.30,18.31,asr,89,13.06,18.53
-084517-005,,moghrey mie ren eh gyllagh tra ren eh roshtyn dys shen,19.42,22.81,asr,100,19.18,23.03
-084517-006,,vel fys ayd c'raad ta er vainshter,23.80,26.11,asr,61,23.53,26.33
-084517-007,,cha row ayns y stabyl echey moghrey jiu,27.19,29.17,asr,74,26.95,29.39
-084517-008,,ren yn eirinagh jeeaghyn seose dy moal,30.34,32.86,asr,84,30.10,33.08
-084517-009,,quoi yn bayr yn table aym,35.38,38.44,asr,43,35.17,38.66
-084517-010,,cooney lhiat ayns ny magheryn ayd nish as reesht,39.13,41.53,asr,90,38.92,41.75
-084517-011,,ren yn eirinagh gra dy vel ad doo as beg as vel famman giare,43.60,49.90,asr,90,43.39,50.21
-084517-012,,cha nel t'eh mooar as cha bane as sniaghtey as ta famman liauyr er,51.28,56.59,asr,100,51.07,56.81
-084517-013,,ren yn eirinagh gra dy vel ny sooillyn echey cha bwee as yn ghrian,59.05,64.57,asr,100,58.84,64.79
-084517-014,,cha nel ren yn guilley freggyrt,65.56,67.69,asr,100,65.32,67.88
-084517-015,,ta ny sooillyn echey glass ren yn eirinagh gra dy moal,68.26,74.02,asr,100,68.02,74.27
-084517-016,,cha nel fys aym c'raad t'eh eisht,74.65,76.99,asr,91,74.44,77.21
-084517-017,,agh cha nee ren mannanan gyllagh,77.89,80.65,asr,100,77.68,80.84
-084517-018,,foddee dy vel fys ec yn arraneyder benainshter bing,81.79,85.78,asr,100,81.52,86.00
-084517-019,,ta goaill arrane mysh imbagh nish as reesht,86.44,88.96,asr,77,86.20,89.15
-084517-020,,myr shen ren mannin roie dys shamyr yn arraneyder benainshter bing as ren eh crankal er y dorrys,90.49,97.60,asr,96,90.25,97.79
+Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+084517-001,,jees lessoon nuy,jees lessoon nuy,1.54,3.67,asr,47,1.36,4.01
+084517-002,,lhaih queig reading,lhaih queig reading,4.69,6.94,asr,67,4.45,7.16
+084517-003,,mannanan beg as enn vagher ayrn tree,Mannanan beg as enn vagher. Ayrn tree.,8.83,11.74,asr,91,8.59,11.96
+084517-004,,myr shen ren mannin roie dys ny magheryn raad va mainshter gobbragh,Myr shen ren Mannin roie dys ny magheryn raad va Mainshter gobbragh.,13.30,18.31,asr,89,13.06,18.53
+084517-005,,moghrey mie ren eh gyllagh tra ren eh roshtyn dys shen,"Moghrey mie, ren eh gyllagh tra ren eh roshtyn dys shen.",19.42,22.81,asr,100,19.18,23.03
+084517-006,,vel fys ayd c'raad ta er vainshter,Vel fys ayd c'raad ta er? Vainshter?,23.80,26.11,asr,61,23.53,26.33
+084517-007,,cha row ayns y stabyl echey moghrey jiu,Cha row ayns y stabyl echey. Moghrey jiu.,27.19,29.17,asr,74,26.95,29.39
+084517-008,,ren yn eirinagh jeeaghyn seose dy moal,Ren yn eirinagh jeeaghyn seose dy moal.,30.34,32.86,asr,84,30.10,33.08
+084517-009,,quoi yn bayr yn table aym,Quoi yn bayr yn table aym,35.38,38.44,asr,43,35.17,38.66
+084517-010,,cooney lhiat ayns ny magheryn ayd nish as reesht,"cooney lhiat ayns ny magheryn ayd? Nish as reesht,",39.13,41.53,asr,90,38.92,41.75
+084517-011,,ren yn eirinagh gra dy vel ad doo as beg as vel famman giare,ren yn eirinagh gra dy vel ad doo as beg. As vel famman giare?,43.60,49.90,asr,90,43.39,50.21
+084517-012,,cha nel t'eh mooar as cha bane as sniaghtey as ta famman liauyr er,"Cha nel, t'eh mooar, as cha bane as sniaghtey as ta famman liauyr er.",51.28,56.59,asr,100,51.07,56.81
+084517-013,,ren yn eirinagh gra dy vel ny sooillyn echey cha bwee as yn ghrian,Ren yn eirinagh gra dy vel ny sooillyn echey cha bwee as yn ghrian.,59.05,64.57,asr,100,58.84,64.79
+084517-014,,cha nel ren yn guilley freggyrt,"Cha nel, Ren yn guilley freggyrt",65.56,67.69,asr,100,65.32,67.88
+084517-015,,ta ny sooillyn echey glass ren yn eirinagh gra dy moal,ta ny sooillyn echey glass. Ren yn eirinagh gra dy moal.,68.26,74.02,asr,100,68.02,74.27
+084517-016,,cha nel fys aym c'raad t'eh eisht,"Cha nel fys aym c'raad t'eh eisht,",74.65,76.99,asr,91,74.44,77.21
+084517-017,,agh cha nee ren mannanan gyllagh,"agh cha nee, ren mannanan gyllagh.",77.89,80.65,asr,100,77.68,80.84
+084517-018,,foddee dy vel fys ec yn arraneyder benainshter bing,Foddee dy vel fys ec yn Arraneyder Benainshter Bing,81.79,85.78,asr,100,81.52,86.00
+084517-019,,ta goaill arrane mysh imbagh nish as reesht,ta goaill arrane mysh imbagh nish as reesht.,86.44,88.96,asr,77,86.20,89.15
+084517-020,,myr shen ren mannin roie dys shamyr yn arraneyder benainshter bing as ren eh crankal er y dorrys,Myr shen ren Mannin roie dys shamyr yn Arraneyder Benainshter Bing as ren eh crankal er y dorrys,90.49,97.60,asr,96,90.25,97.79

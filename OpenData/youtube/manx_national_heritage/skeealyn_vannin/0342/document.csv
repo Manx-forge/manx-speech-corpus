@@ -1,16 +1,16 @@
-Segment,Speaker,Manx,English,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-0342-001,,ta'n magher glass cha nel yn billey glass foast,the field is green the tree is not green yet,5.47,9.82,human,,5.47,9.82
-0342-002,,cha nel yn cassan chirrym ta'n cassan bog foast,the path is not dry the path is soft still,11.38,15.70,human,,11.38,15.70
-0342-003,,ta'n cabbyl goll dys yn chibbyr ta'n cabbyl aeg er y raad,the horse is going to the well the young horse is on the road,17.35,22.54,human,,17.35,22.54
-0342-004,,ny jean moylley cabbyl lhiastey,do not praise a sluggish horse,24.13,26.05,human,,24.13,26.05
-0342-005,,cha nel ollan er yn eayn beg foast,there is not wool on the little lamb yet,27.83,30.47,human,,27.83,30.47
-0342-006,,ny faag yn geayl ec y dorrys,do not leave the coal at the door,32.09,34.13,human,,32.09,34.13
-0342-007,,cha nel yn geayl glen t'eh trome as creoi,the coal is not clean it is heavy and hard,35.27,39.17,human,,35.27,39.17
-0342-008,,faag yn oard er yn ingan,leave the hammer on the anvil,40.79,42.74,human,,40.79,42.74
-0342-009,,faag yn cabbyl as y laair ec y lheeanee ta'n faiyr liauyr as trome ayns shen,leave the horse and mare at the meadow the grass is long and heavy there,44.24,51.92,human,,44.24,51.92
-0342-010,,ta'n dooinney goll gys doolish lesh y chabbyl aeg,the man is going to douglas with the young horse,53.81,57.00,human,,53.81,57.00
-0342-011,,cha nel shiaull mooar ec baatey beg,there is not a big sail at a small boat,58.71,61.35,human,,58.71,61.35
-0342-012,,ta'n arranoarn oor as cheh ta'n arrancorkey millish as brishlagh ta'n arrancurnaght bane as follan,the barley bread is fresh and hot the oat bread is sweet and crumbly the wheat bread is white and wholesome,62.97,74.73,human,,62.97,74.73
-0342-013,,tra hig yn laa hig y choyrle lesh',when the day comes its counsel comes with it',76.56,79.47,human,,76.56,79.47
-0342-014,,moyll y laa mie fastyr',praise the good day evening',80.91,82.95,human,,80.91,82.95
-0342-015,,oie mooie as oie elley sthie olk son cabbyl agh son kirree mie',a night out and another night in bad for a horse but good for sheep',84.84,91.08,human,,84.84,91.08
+Segment,Speaker,Manx,Punctuated,English,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+0342-001,,ta'n magher glass cha nel yn billey glass foast,ta'n magher glass. Cha nel yn billey glass foast.,the field is green the tree is not green yet,5.47,9.82,human,,5.47,9.82
+0342-002,,cha nel yn cassan chirrym ta'n cassan bog foast,"Cha nel yn cassan chirrym, ta'n cassan bog foast.",the path is not dry the path is soft still,11.38,15.70,human,,11.38,15.70
+0342-003,,ta'n cabbyl goll dys yn chibbyr ta'n cabbyl aeg er y raad,Ta'n cabbyl goll dys yn chibbyr. Ta'n cabbyl aeg er y raad.,the horse is going to the well the young horse is on the road,17.35,22.54,human,,17.35,22.54
+0342-004,,ny jean moylley cabbyl lhiastey,Ny jean moylley cabbyl lhiastey.,do not praise a sluggish horse,24.13,26.05,human,,24.13,26.05
+0342-005,,cha nel ollan er yn eayn beg foast,Cha nel ollan er yn eayn beg foast.,there is not wool on the little lamb yet,27.83,30.47,human,,27.83,30.47
+0342-006,,ny faag yn geayl ec y dorrys,Ny faag yn geayl ec y dorrys.,do not leave the coal at the door,32.09,34.13,human,,32.09,34.13
+0342-007,,cha nel yn geayl glen t'eh trome as creoi,Cha nel yn geayl glen. T'eh trome as creoi.,the coal is not clean it is heavy and hard,35.27,39.17,human,,35.27,39.17
+0342-008,,faag yn oard er yn ingan,Faag yn oard er yn Ingan.,leave the hammer on the anvil,40.79,42.74,human,,40.79,42.74
+0342-009,,faag yn cabbyl as y laair ec y lheeanee ta'n faiyr liauyr as trome ayns shen,Faag yn cabbyl as y laair ec y Lheeanee. Ta'n faiyr liauyr as trome ayns shen.,leave the horse and mare at the meadow the grass is long and heavy there,44.24,51.92,human,,44.24,51.92
+0342-010,,ta'n dooinney goll gys doolish lesh y chabbyl aeg,Ta'n dooinney goll gys Doolish lesh y chabbyl aeg.,the man is going to douglas with the young horse,53.81,57.00,human,,53.81,57.00
+0342-011,,cha nel shiaull mooar ec baatey beg,Cha nel shiaull mooar ec baatey beg.,there is not a big sail at a small boat,58.71,61.35,human,,58.71,61.35
+0342-012,,ta'n arranoarn oor as cheh ta'n arrancorkey millish as brishlagh ta'n arrancurnaght bane as follan,"Ta'n arranoarn oor as cheh, Ta'n arrancorkey millish as brishlagh. Ta'n arrancurnaght bane as follan.",the barley bread is fresh and hot the oat bread is sweet and crumbly the wheat bread is white and wholesome,62.97,74.73,human,,62.97,74.73
+0342-013,,tra hig yn laa hig y choyrle lesh',Tra hig yn laa hig y choyrle lesh',when the day comes its counsel comes with it',76.56,79.47,human,,76.56,79.47
+0342-014,,moyll y laa mie fastyr',moyll y laa mie. Fastyr'.,praise the good day evening',80.91,82.95,human,,80.91,82.95
+0342-015,,oie mooie as oie elley sthie olk son cabbyl agh son kirree mie',"Oie mooie, as oie elley sthie olk son cabbyl, agh son kirree mie'.",a night out and another night in bad for a horse but good for sheep',84.84,91.08,human,,84.84,91.08

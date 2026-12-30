@@ -1,19 +1,19 @@
-Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-088538-001,,cur gaelg er ny raaghyn shoh nane,1.93,5.38,asr,100,1.69,5.60
-088538-002,,ta daa vaatey aym jees,11.92,15.04,asr,100,11.68,15.26
-088538-003,,mie ta my voddey,16.09,23.05,asr,8,15.85,23.21
-088538-004,,three sister,25.75,28.87,asr,73,25.54,29.09
-088538-005,,ta mee fakin e huyr ny second house,33.76,39.76,asr,36,33.76,39.95
-088538-006,,t'ad beaghey ayns yn nah hie queig,45.46,49.51,asr,91,45.25,49.58
-088538-007,,ta juan c'raad ta dty warree yuan,52.24,58.66,asr,73,52.03,58.91
-088538-008,,kys c'red ta jannoo ort varkys,62.20,69.19,asr,68,61.96,69.41
-088538-009,,shiaght where is tom,70.84,73.36,asr,0,70.63,73.58
-088538-010,,c'raad ta tom ta,77.68,88.03,asr,78,77.47,88.22
-088538-011,,ta my charrey ro veg raad,87.82,93.97,asr,48,87.82,94.19
-088538-012,,ta'n eddin eck ro ghiarn vel oo,99.58,112.00,asr,64,99.34,112.19
-088538-013,,vel oo ro hing dy gholl shallid nane-jeig,111.82,115.57,asr,0,111.79,115.76
-088538-014,,daa-yeig tree-jeig,126.16,138.22,asr,100,125.95,138.44
-088538-015,,cre'n fa my charrey kiare-jeig,144.97,149.26,asr,53,144.73,149.45
-088538-016,,the second shoh ta'n kayt echey,150.88,159.73,asr,0,150.88,159.92
-088538-017,,queig-jeig shey-jeig,162.07,175.78,asr,43,161.86,175.97
-088538-018,,shiaght-jeig towse,186.67,190.84,asr,47,186.46,191.06
+Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+088538-001,,cur gaelg er ny raaghyn shoh nane,cur Gaelg er ny raaghyn shoh. Nane,1.93,5.38,asr,100,1.69,5.60
+088538-002,,ta daa vaatey aym jees,"ta daa vaatey aym, Jees",11.92,15.04,asr,100,11.68,15.26
+088538-003,,mie ta my voddey,mie. Ta my voddey.,16.09,23.05,asr,8,15.85,23.21
+088538-004,,three sister,Three sister.,25.75,28.87,asr,73,25.54,29.09
+088538-005,,ta mee fakin e huyr ny second house,Ta mee fakin e huyr ny second house.,33.76,39.76,asr,36,33.76,39.95
+088538-006,,t'ad beaghey ayns yn nah hie queig,T'ad beaghey ayns yn nah hie. Queig.,45.46,49.51,asr,91,45.25,49.58
+088538-007,,ta juan c'raad ta dty warree yuan,Ta Juan. C'raad ta dty warree? Yuan?,52.24,58.66,asr,73,52.03,58.91
+088538-008,,kys c'red ta jannoo ort varkys,Kys c'red ta jannoo ort Varkys?,62.20,69.19,asr,68,61.96,69.41
+088538-009,,shiaght where is tom,Shiaght? Where is Tom?,70.84,73.36,asr,0,70.63,73.58
+088538-010,,c'raad ta tom ta,"C'raad ta Tom? Ta,",77.68,88.03,asr,78,77.47,88.22
+088538-011,,ta my charrey ro veg raad,"Ta my charrey ro veg, raad",87.82,93.97,asr,48,87.82,94.19
+088538-012,,ta'n eddin eck ro ghiarn vel oo,ta'n eddin eck ro ghiarn. Vel oo?,99.58,112.00,asr,64,99.34,112.19
+088538-013,,vel oo ro hing dy gholl shallid nane-jeig,"Vel oo ro hing dy gholl shallid? Nane-jeig,",111.82,115.57,asr,0,111.79,115.76
+088538-014,,daa-yeig tree-jeig,"daa-yeig, tree-jeig,",126.16,138.22,asr,100,125.95,138.44
+088538-015,,cre'n fa my charrey kiare-jeig,Cre'n fa my charrey kiare-jeig?,144.97,149.26,asr,53,144.73,149.45
+088538-016,,the second shoh ta'n kayt echey,The second shoh. Ta'n kayt echey.,150.88,159.73,asr,0,150.88,159.92
+088538-017,,queig-jeig shey-jeig,"Queig-jeig, shey-jeig,",162.07,175.78,asr,43,161.86,175.97
+088538-018,,shiaght-jeig towse,"shiaght-jeig, towse.",186.67,190.84,asr,47,186.46,191.06

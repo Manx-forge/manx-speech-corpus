@@ -1,35 +1,35 @@
-Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-0119-001,,hymn daayeig as feed ynsee dou towse my laghyn giare,0.27,8.83,human,,0.27,8.83
-0119-002,,uss my ercroo graysoil baillym goaill tastey jeu ny share cha siyragh as tad goll,9.58,16.45,human,,9.58,16.45
-0119-003,,she lhiurid reaish ta er nyn son cha giare shen ta nyn draa,17.62,22.84,human,,17.62,22.84
-0119-004,,ta dooinney eisht fardail as joan ayns aalid as e vlaa,23.53,28.66,human,,23.53,28.66
-0119-005,,jeeagh er sheelnaue son red neufeeu sy choan shoh wass rouail tooilleil as boirey,29.63,36.59,human,,29.63,36.59
-0119-006,,geam as streeu as tooilleyn sheean fardail,37.10,40.97,human,,37.10,40.97
-0119-007,,paart geearree ooashley seihltagh ta paart elley berchys reih,41.87,46.13,human,,41.87,46.13
-0119-008,,cour eiraghyn gyn fys quoi da ad hene dy leah goit veih,46.70,52.07,human,,46.70,52.07
-0119-009,,cre er neems soiagh eisht mimnea yn seihll ny cooney sleih,53.15,57.57,human,,53.15,57.57
-0119-010,,yn jerkal ain tad giarey jeh as molley shin dy treih,57.96,61.29,human,,57.96,61.29
-0119-011,,sy theihll cha jeanin cur my hreisht ny soiagh er my chree,61.95,65.67,human,,61.95,65.67
-0119-012,,agh cur my yerkal seihltagh seose as credjal ayns my yee,66.18,70.89,human,,66.18,70.89
-0119-013,,hymn treejeig as feed kys veagh shin keayney choud dy hraa ec baase persoonyn mie,73.92,81.85,human,,73.92,81.85
-0119-014,,nagh nee nyn jiarn tayn coyrt coraa dy eam ad huggey thie,82.54,87.13,human,,82.54,87.13
-0119-015,,nagh vel shin huggey neesht scapail cha chion as traa ta roie,87.97,92.62,human,,87.97,92.62
-0119-016,,chamoo tain yeearree dy chumrail ny sodjey voish nyn ghraih,93.46,97.96,human,,93.46,97.96
-0119-017,,kys ghoghe shin aggle dy chur sheese nyn girp syn oaie gys fea,99.22,104.74,human,,99.22,104.74
-0119-018,,raad lhie corp ooasle yeesey creest s ter yannoo manyrey jeh,105.56,110.21,human,,105.56,110.21
-0119-019,,ta bannaght yee er deiney mie nyn gadley ayns y joan,111.11,114.92,human,,111.11,114.92
-0119-020,,cre beagh ny oltyn booiagh lhie ayns baase agh raad van kione,115.67,120.17,human,,115.67,120.17
-0119-021,,agh ta nyn jiarn er nirreereesht ginsh dooin yn raad gys gloyr,121.22,125.75,human,,121.22,125.75
-0119-022,,neen eill ain getlagh seose gys creest ec laa yn irreevooar,126.53,131.43,human,,126.53,131.43
-0119-023,,hymn kiarejeig as feed tra irreems veih yn lhiabbeevaaish laadit lesh atchim mooar sumnit kionfenish my ercroo,133.71,145.39,human,,133.71,145.39
-0119-024,,o kys neem eisht gansoor,145.88,147.68,human,,145.88,147.68
-0119-025,,nish chouds ta myghin as pardoon daue ter e hon chyndaa,148.65,152.97,human,,148.65,152.97
-0119-026,,dy vel my annym eer ercreau ec smooinaght er y traa,153.81,158.05,human,,153.81,158.05
-0119-027,,tra neoo o hiarn gyn coodagh cheet ayns ooashley ard as pooar,159.16,164.05,human,,159.16,164.05
-0119-028,,er mannyms soie ayns briwnys geyre o kys neems eisht gansoor,164.56,169.78,human,,164.56,169.78
-0119-029,,o lhig dou lesh cree imlee brisht keayney my pheccah traa,170.50,174.64,human,,170.50,174.64
-0119-030,,moghey ve arryssagh ayns jeir scapail yn treihys vr,175.42,179.14,human,,175.42,179.14
-0119-031,,roish te roanmagh curmyner my hrimshey laa as oie as eaisht rish accan baaish my hiarn,180.44,187.31,human,,180.44,187.31
-0119-032,,dy chur dan trimmid cooie,187.76,189.65,human,,187.76,189.65
-0119-033,,cha beems ayns dooyt dy gheddyn nish pardoon son loght my vea,191.06,195.44,human,,191.06,195.44
-0119-034,,fys taym dy hur dty vac hene baase dy yannoo shickyr jeh,196.07,200.69,human,,196.07,200.69
+Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+0119-001,,hymn daayeig as feed ynsee dou towse my laghyn giare,"hymn daayeig as feed ynsee dou. Towse my laghyn giare,",0.27,8.83,human,,0.27,8.83
+0119-002,,uss my ercroo graysoil baillym goaill tastey jeu ny share cha siyragh as tad goll,Uss my ercroo graysoil. Baillym goaill tastey jeu. Ny share cha siyragh as tad goll.,9.58,16.45,human,,9.58,16.45
+0119-003,,she lhiurid reaish ta er nyn son cha giare shen ta nyn draa,She lhiurid reaish ta er nyn son cha giare shen ta nyn draa.,17.62,22.84,human,,17.62,22.84
+0119-004,,ta dooinney eisht fardail as joan ayns aalid as e vlaa,Ta dooinney eisht fardail as joan Ayns aalid as e vlaa.,23.53,28.66,human,,23.53,28.66
+0119-005,,jeeagh er sheelnaue son red neufeeu sy choan shoh wass rouail tooilleil as boirey,"Jeeagh er sheelnaue son red neufeeu Sy choan shoh wass. Rouail tooilleil as boirey,",29.63,36.59,human,,29.63,36.59
+0119-006,,geam as streeu as tooilleyn sheean fardail,"geam as streeu, as tooilleyn sheean fardail.",37.10,40.97,human,,37.10,40.97
+0119-007,,paart geearree ooashley seihltagh ta paart elley berchys reih,Paart geearree ooashley seihltagh ta paart elley berchys reih,41.87,46.13,human,,41.87,46.13
+0119-008,,cour eiraghyn gyn fys quoi da ad hene dy leah goit veih,cour eiraghyn. Gyn fys quoi da ad hene dy leah goit veih.,46.70,52.07,human,,46.70,52.07
+0119-009,,cre er neems soiagh eisht mimnea yn seihll ny cooney sleih,Cre er neems soiagh? Eisht mimnea yn seihll ny cooney sleih.,53.15,57.57,human,,53.15,57.57
+0119-010,,yn jerkal ain tad giarey jeh as molley shin dy treih,Yn jerkal ain tad giarey jeh. As molley shin dy treih,57.96,61.29,human,,57.96,61.29
+0119-011,,sy theihll cha jeanin cur my hreisht ny soiagh er my chree,"sy theihll. Cha jeanin cur my hreisht ny soiagh er my chree,",61.95,65.67,human,,61.95,65.67
+0119-012,,agh cur my yerkal seihltagh seose as credjal ayns my yee,agh cur my yerkal seihltagh seose. As credjal ayns my Yee.,66.18,70.89,human,,66.18,70.89
+0119-013,,hymn treejeig as feed kys veagh shin keayney choud dy hraa ec baase persoonyn mie,Hymn treejeig as feed. Kys veagh shin keayney choud dy hraa ec baase persoonyn mie?,73.92,81.85,human,,73.92,81.85
+0119-014,,nagh nee nyn jiarn tayn coyrt coraa dy eam ad huggey thie,Nagh nee nyn jiarn tayn coyrt coraa dy eam ad huggey thie.,82.54,87.13,human,,82.54,87.13
+0119-015,,nagh vel shin huggey neesht scapail cha chion as traa ta roie,Nagh vel shin huggey neesht Scapail cha chion as traa ta roie.,87.97,92.62,human,,87.97,92.62
+0119-016,,chamoo tain yeearree dy chumrail ny sodjey voish nyn ghraih,Chamoo tain yeearree dy chumrail ny sodjey voish nyn ghraih.,93.46,97.96,human,,93.46,97.96
+0119-017,,kys ghoghe shin aggle dy chur sheese nyn girp syn oaie gys fea,Kys ghoghe shin aggle dy chur sheese nyn girp syn oaie gys fea?,99.22,104.74,human,,99.22,104.74
+0119-018,,raad lhie corp ooasle yeesey creest s ter yannoo manyrey jeh,Raad lhie corp ooasle Yeesey Creest s ter yannoo manyrey jeh.,105.56,110.21,human,,105.56,110.21
+0119-019,,ta bannaght yee er deiney mie nyn gadley ayns y joan,Ta bannaght Yee er deiney mie nyn gadley ayns y joan.,111.11,114.92,human,,111.11,114.92
+0119-020,,cre beagh ny oltyn booiagh lhie ayns baase agh raad van kione,Cre beagh ny oltyn booiagh lhie ayns baase? Agh raad van kione?,115.67,120.17,human,,115.67,120.17
+0119-021,,agh ta nyn jiarn er nirreereesht ginsh dooin yn raad gys gloyr,Agh ta nyn Jiarn er nirreereesht. Ginsh dooin yn raad gys gloyr.,121.22,125.75,human,,121.22,125.75
+0119-022,,neen eill ain getlagh seose gys creest ec laa yn irreevooar,"Neen eill ain getlagh seose gys Creest. Ec laa yn Irreevooar,",126.53,131.43,human,,126.53,131.43
+0119-023,,hymn kiarejeig as feed tra irreems veih yn lhiabbeevaaish laadit lesh atchim mooar sumnit kionfenish my ercroo,Hymn kiarejeig as feed. Tra irreems veih yn lhiabbeevaaish laadit lesh atchim mooar sumnit kionfenish my ercroo.,133.71,145.39,human,,133.71,145.39
+0119-024,,o kys neem eisht gansoor,"O, kys neem eisht gansoor",145.88,147.68,human,,145.88,147.68
+0119-025,,nish chouds ta myghin as pardoon daue ter e hon chyndaa,"nish chouds ta myghin, as pardoon daue ter e hon. Chyndaa",148.65,152.97,human,,148.65,152.97
+0119-026,,dy vel my annym eer ercreau ec smooinaght er y traa,dy vel my annym eer ercreau ec smooinaght er y traa,153.81,158.05,human,,153.81,158.05
+0119-027,,tra neoo o hiarn gyn coodagh cheet ayns ooashley ard as pooar,"tra neoo. O Hiarn, gyn coodagh cheet ayns ooashley ard as pooar",159.16,164.05,human,,159.16,164.05
+0119-028,,er mannyms soie ayns briwnys geyre o kys neems eisht gansoor,"er Mannyms soie ayns briwnys geyre. O, kys neems eisht gansoor?",164.56,169.78,human,,164.56,169.78
+0119-029,,o lhig dou lesh cree imlee brisht keayney my pheccah traa,O lhig dou lesh cree imlee brisht keayney my pheccah. Traa,170.50,174.64,human,,170.50,174.64
+0119-030,,moghey ve arryssagh ayns jeir scapail yn treihys vr,moghey ve arryssagh ayns jeir. Scapail yn treihys vr.,175.42,179.14,human,,175.42,179.14
+0119-031,,roish te roanmagh curmyner my hrimshey laa as oie as eaisht rish accan baaish my hiarn,"Roish te roanmagh, curmyner my hrimshey, laa as oie. As eaisht rish accan baaish my hiarn.",180.44,187.31,human,,180.44,187.31
+0119-032,,dy chur dan trimmid cooie,Dy chur dan trimmid cooie.,187.76,189.65,human,,187.76,189.65
+0119-033,,cha beems ayns dooyt dy gheddyn nish pardoon son loght my vea,Cha beems ayns dooyt dy gheddyn nish. Pardoon son loght my vea.,191.06,195.44,human,,191.06,195.44
+0119-034,,fys taym dy hur dty vac hene baase dy yannoo shickyr jeh,Fys taym dy hur dty vac hene baase dy yannoo shickyr jeh.,196.07,200.69,human,,196.07,200.69

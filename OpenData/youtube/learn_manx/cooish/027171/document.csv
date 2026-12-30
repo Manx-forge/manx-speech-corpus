@@ -1,28 +1,28 @@
-Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-027171-001,,ta mee cummal ayns floddey as s'mie lhiam mannin mish nishtyn ta mee cummal ayns doolish ta gaelg yindyssagh,43.57,49.57,asr,16,43.36,49.76
-027171-002,,ta mee cummal ayns purt le moirrey as gaelg aboo mish,50.92,54.13,asr,29,50.71,54.32
-027171-003,,as ta mee cummal ayns purt ny hinshey s'mie lhiam gaelg,54.43,57.82,asr,94,54.43,58.04
-027171-004,,ben yindyssagh mish joarree ta mee cummal ayns ballafess,60.64,64.27,asr,56,60.64,64.28
-027171-005,,mish jane ta mee cummal ayns sulby as s'mie lhiam yn twoaie moghrey mie s'mie lhien doolish mish billy ta mee toiggal,65.20,73.87,asr,60,64.96,74.06
-027171-006,,gaelg yindyssagh,75.16,76.12,asr,0,74.95,86.72
-027171-007,,mish tom ta mee cummal ayns purt ny hinshey s'mie lhiam purt ny hinshey,86.32,90.94,asr,85,86.32,91.13
-027171-008,,t'eh yindyssagh ta mee cummal ayns purt le moirrey,91.42,94.69,asr,77,91.42,94.88
-027171-009,,yindyssagh ta mee cummal ayns purt chiarn as s'mie lhiam,95.86,102.16,asr,0,95.65,102.38
-027171-010,,v'eh yindyssagh ta mee cummal ayns,103.27,106.36,asr,59,103.27,106.55
-027171-011,,jamys ta mee cummal ayns purt le moirrey as erlhiams purt le moirrey yn boayl share sy theihll,109.09,114.61,asr,83,108.88,114.80
-027171-012,,ta mish mageyr ta mee cummal ayns purt ny hinshey ta mee my gobbragh well she bob mish as ta mee skee agh ta mee,115.48,127.66,asr,0,115.24,127.88
-027171-013,,t'ou toiggal she,131.17,135.25,asr,0,131.17,135.50
-027171-014,,ta mee cummal ayns africa as s'mie lhiam africa,137.08,139.90,asr,90,136.87,140.09
-027171-015,,gura mie ayd ennym orrym y boayl as ta mee cummal ayns fistard,140.50,144.64,asr,85,140.29,144.74
-027171-016,,t'eh gynsaghey gaelg rish blein ny ghaa agh t'eh cheet,149.41,153.94,asr,20,149.41,153.95
-027171-017,,ta mish,167.47,167.83,asr,100,155.11,168.02
-027171-018,,nish maralyn crellin ta mee cummal ayns mleeaney,167.68,170.32,asr,74,167.62,170.51
-027171-019,,as ta mee gee scoill mish sorrey ta mee,171.07,174.64,asr,22,170.86,174.86
-027171-020,,cummal ayns purt ny hinshey purt ny hinshey yindyssagh,178.90,183.55,asr,0,178.69,183.65
-027171-021,,mie my shellee ta mee cummal ayns doolish,187.24,189.55,asr,0,187.00,189.74
-027171-022,,mum ayns doolish ta shen cummal ayns mannin as ta shin goll dys y vunscoill kiare queig shey shiaght hoght nuy jeih fastyr mie,190.42,219.19,asr,0,190.42,219.20
-027171-023,,fastyr mie mish aym ta mee gobbraghey ayns peter mish,218.80,221.95,asr,0,218.80,222.14
-027171-024,,ta mee cummal ayns mannin s'mie lhiam mannin,222.49,225.13,asr,24,222.28,225.29
-027171-025,,mish rob as ta mee cummal ayns doolish s'mie lhiam shappal ayns doolish,263.20,272.05,asr,0,262.99,272.42
-027171-026,,ta mee cummal ayns purt ny hinshey shalister ayns shoh,273.73,276.82,asr,0,273.49,277.04
-027171-027,,ta mee toiggal,281.68,282.19,asr,0,278.86,282.38
+Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+027171-001,,ta mee cummal ayns floddey as s'mie lhiam mannin mish nishtyn ta mee cummal ayns doolish ta gaelg yindyssagh,Ta mee cummal ayns Floddey as s'mie lhiam Mannin. Mish Nishtyn. Ta mee cummal ayns Doolish. Ta Gaelg yindyssagh.,43.57,49.57,asr,16,43.36,49.76
+027171-002,,ta mee cummal ayns purt le moirrey as gaelg aboo mish,Ta mee cummal ayns Purt le Moirrey as Gaelg aboo. Mish,50.92,54.13,asr,29,50.71,54.32
+027171-003,,as ta mee cummal ayns purt ny hinshey s'mie lhiam gaelg,as ta mee cummal ayns Purt ny Hinshey. S'mie lhiam Gaelg,54.43,57.82,asr,94,54.43,58.04
+027171-004,,ben yindyssagh mish joarree ta mee cummal ayns ballafess,ben yindyssagh. Mish joarree. Ta mee cummal ayns Ballafess.,60.64,64.27,asr,56,60.64,64.28
+027171-005,,mish jane ta mee cummal ayns sulby as s'mie lhiam yn twoaie moghrey mie s'mie lhien doolish mish billy ta mee toiggal,"Mish Jane. Ta mee cummal ayns Sulby, as s'mie lhiam yn Twoaie. Moghrey mie, S'mie lhien Doolish. Mish Billy. Ta mee toiggal",65.20,73.87,asr,60,64.96,74.06
+027171-006,,gaelg yindyssagh,Gaelg yindyssagh.,75.16,76.12,asr,0,74.95,86.72
+027171-007,,mish tom ta mee cummal ayns purt ny hinshey s'mie lhiam purt ny hinshey,Mish Tom. Ta mee cummal ayns Purt ny Hinshey. S'mie lhiam Purt ny Hinshey.,86.32,90.94,asr,85,86.32,91.13
+027171-008,,t'eh yindyssagh ta mee cummal ayns purt le moirrey,T'eh yindyssagh. Ta mee cummal ayns Purt le Moirrey,91.42,94.69,asr,77,91.42,94.88
+027171-009,,yindyssagh ta mee cummal ayns purt chiarn as s'mie lhiam,Yindyssagh. Ta mee cummal ayns Purt Chiarn as s'mie lhiam.,95.86,102.16,asr,0,95.65,102.38
+027171-010,,v'eh yindyssagh ta mee cummal ayns,V'eh yindyssagh. Ta mee cummal ayns,103.27,106.36,asr,59,103.27,106.55
+027171-011,,jamys ta mee cummal ayns purt le moirrey as erlhiams purt le moirrey yn boayl share sy theihll,Jamys. Ta mee cummal ayns Purt le Moirrey as erlhiams Purt le Moirrey yn boayl share sy theihll.,109.09,114.61,asr,83,108.88,114.80
+027171-012,,ta mish mageyr ta mee cummal ayns purt ny hinshey ta mee my gobbragh well she bob mish as ta mee skee agh ta mee,"Ta mish Mageyr. Ta mee cummal ayns Purt ny Hinshey. Ta mee my gobbragh. Well, she Bob mish, as ta mee skee, agh ta mee",115.48,127.66,asr,0,115.24,127.88
+027171-013,,t'ou toiggal she,"t'ou toiggal. She,",131.17,135.25,asr,0,131.17,135.50
+027171-014,,ta mee cummal ayns africa as s'mie lhiam africa,"ta mee cummal ayns Africa, as s'mie lhiam Africa.",137.08,139.90,asr,90,136.87,140.09
+027171-015,,gura mie ayd ennym orrym y boayl as ta mee cummal ayns fistard,Gura mie ayd. Ennym orrym y boayl as ta mee cummal ayns Fistard.,140.50,144.64,asr,85,140.29,144.74
+027171-016,,t'eh gynsaghey gaelg rish blein ny ghaa agh t'eh cheet,"T'eh gynsaghey Gaelg rish blein ny ghaa, agh t'eh cheet.",149.41,153.94,asr,20,149.41,153.95
+027171-017,,ta mish,Ta mish,167.47,167.83,asr,100,155.11,168.02
+027171-018,,nish maralyn crellin ta mee cummal ayns mleeaney,nish. Maralyn Crellin. Ta mee cummal ayns mleeaney,167.68,170.32,asr,74,167.62,170.51
+027171-019,,as ta mee gee scoill mish sorrey ta mee,as ta mee gee scoill. Mish sorrey ta mee,171.07,174.64,asr,22,170.86,174.86
+027171-020,,cummal ayns purt ny hinshey purt ny hinshey yindyssagh,"cummal ayns Purt ny Hinshey, Purt ny Hinshey yindyssagh.",178.90,183.55,asr,0,178.69,183.65
+027171-021,,mie my shellee ta mee cummal ayns doolish,Mie my shellee. Ta mee cummal ayns Doolish.,187.24,189.55,asr,0,187.00,189.74
+027171-022,,mum ayns doolish ta shen cummal ayns mannin as ta shin goll dys y vunscoill kiare queig shey shiaght hoght nuy jeih fastyr mie,"Mum ayns Doolish. Ta shen cummal ayns Mannin as ta shin goll dys y Vunscoill Kiare queig. Shey shiaght hoght, nuy jeih. Fastyr mie,",190.42,219.19,asr,0,190.42,219.20
+027171-023,,fastyr mie mish aym ta mee gobbraghey ayns peter mish,"Fastyr mie, Mish aym. Ta mee gobbraghey ayns Peter. Mish",218.80,221.95,asr,0,218.80,222.14
+027171-024,,ta mee cummal ayns mannin s'mie lhiam mannin,ta mee cummal ayns Mannin. S'mie lhiam Mannin.,222.49,225.13,asr,24,222.28,225.29
+027171-025,,mish rob as ta mee cummal ayns doolish s'mie lhiam shappal ayns doolish,"Mish. Rob, as ta mee cummal ayns Doolish. S'mie lhiam shappal ayns Doolish.",263.20,272.05,asr,0,262.99,272.42
+027171-026,,ta mee cummal ayns purt ny hinshey shalister ayns shoh,Ta mee cummal ayns Purt ny Hinshey Shalister. Ayns shoh,273.73,276.82,asr,0,273.49,277.04
+027171-027,,ta mee toiggal,ta mee toiggal,281.68,282.19,asr,0,278.86,282.38

@@ -1,23 +1,23 @@
-Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-085033-001,,lessoon nane-jeig as daeed illiam,1.15,4.60,asr,100,0.91,4.82
-085033-002,,cha nel eh cheet er-lhiam nagh vel eh cheet,5.71,9.22,asr,100,5.50,9.44
-085033-003,,ta mee clashtyn ta mee gra,11.17,14.20,asr,100,10.96,14.39
-085033-004,,cheet goll,16.06,18.16,asr,100,15.85,18.38
-085033-005,,tannaghtyn geaishtagh,19.27,22.51,asr,100,19.27,22.73
-085033-006,,gobbraghey jeeaghyn,23.89,26.29,asr,100,23.68,26.48
-085033-007,,er lhiam nagh vel eh cheet er lhiam nagh vel eh goll,28.27,32.44,asr,96,28.06,32.66
-085033-008,,er lhiam nagh vel eh tannaghtyn er lhiam nagh vel eh geaishtagh,33.85,38.62,asr,98,33.64,38.81
-085033-009,,er lhiam nagh vel eh gobbraghey er lhiam nagh vel eh jeeaghyn,40.15,44.17,asr,87,39.94,44.42
-085033-010,,ta mee clashtyn nagh vel ad shen cheet,46.60,49.21,asr,84,46.36,49.40
-085033-011,,ta mee gra nagh vel oo geaishtagh ta mee clashtyn nagh vel dty ayr gobbraghey er chor erbee,50.80,57.43,asr,94,50.59,57.65
-085033-012,,erlhiam nagh nhione fer post ersooyl foast,59.17,61.66,asr,74,58.96,61.88
-085033-013,,ta mee credjal nagh vel peiagh erbee elley tannaghtyn,63.49,66.43,asr,100,63.25,66.68
-085033-014,,nagh vel oo credjal dy vel yn meoir-shee cheet,67.39,69.67,asr,81,67.18,69.89
-085033-015,,cha nel mee er nakin rish tammylt foddey,72.55,76.36,asr,100,72.34,76.58
-085033-016,,ny laghyn shoh ny lhie,78.07,81.28,asr,100,77.86,81.50
-085033-017,,mughane sy lhiabbee,82.78,85.63,asr,100,82.57,85.85
-085033-018,,cha nel mee er nakin peddyr rish tammylt foddey,90.22,92.71,asr,77,88.12,92.93
-085033-019,,va mughane echey shiaghtin er dy henney as v'eh ny lhie,94.57,98.14,asr,94,94.48,98.36
-085033-020,,ta mee clashtyn nagh vel eh gobbraghey ny laghyn shoh,99.58,102.43,asr,89,99.37,102.65
-085033-021,,ellan mccane ersooyl s'cosoylagh row eh,104.35,109.36,asr,71,104.35,109.52
-085033-022,,agh s'mie lesh sy lhiabbee erlhiam dy vel oo kiart,112.69,117.34,asr,86,112.48,117.53
+Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+085033-001,,lessoon nane-jeig as daeed illiam,lessoon nane-jeig as daeed. Illiam.,1.15,4.60,asr,100,0.91,4.82
+085033-002,,cha nel eh cheet er-lhiam nagh vel eh cheet,Cha nel eh cheet. Er-lhiam nagh vel eh cheet.,5.71,9.22,asr,100,5.50,9.44
+085033-003,,ta mee clashtyn ta mee gra,"Ta mee clashtyn. Ta mee gra,",11.17,14.20,asr,100,10.96,14.39
+085033-004,,cheet goll,cheet. Goll.,16.06,18.16,asr,100,15.85,18.38
+085033-005,,tannaghtyn geaishtagh,"Tannaghtyn, geaishtagh.",19.27,22.51,asr,100,19.27,22.73
+085033-006,,gobbraghey jeeaghyn,Gobbraghey. Jeeaghyn.,23.89,26.29,asr,100,23.68,26.48
+085033-007,,er lhiam nagh vel eh cheet er lhiam nagh vel eh goll,Er lhiam nagh vel eh cheet. Er lhiam nagh vel eh goll.,28.27,32.44,asr,96,28.06,32.66
+085033-008,,er lhiam nagh vel eh tannaghtyn er lhiam nagh vel eh geaishtagh,Er lhiam nagh vel eh tannaghtyn. Er lhiam nagh vel eh geaishtagh.,33.85,38.62,asr,98,33.64,38.81
+085033-009,,er lhiam nagh vel eh gobbraghey er lhiam nagh vel eh jeeaghyn,Er lhiam nagh vel eh gobbraghey. Er lhiam nagh vel eh jeeaghyn.,40.15,44.17,asr,87,39.94,44.42
+085033-010,,ta mee clashtyn nagh vel ad shen cheet,Ta mee clashtyn Nagh vel ad shen cheet?,46.60,49.21,asr,84,46.36,49.40
+085033-011,,ta mee gra nagh vel oo geaishtagh ta mee clashtyn nagh vel dty ayr gobbraghey er chor erbee,"Ta mee gra, nagh vel oo geaishtagh? Ta mee clashtyn nagh vel dty ayr gobbraghey er chor erbee.",50.80,57.43,asr,94,50.59,57.65
+085033-012,,erlhiam nagh nhione fer post ersooyl foast,Erlhiam nagh nhione fer post ersooyl foast.,59.17,61.66,asr,74,58.96,61.88
+085033-013,,ta mee credjal nagh vel peiagh erbee elley tannaghtyn,Ta mee credjal nagh vel peiagh erbee elley tannaghtyn.,63.49,66.43,asr,100,63.25,66.68
+085033-014,,nagh vel oo credjal dy vel yn meoir-shee cheet,Nagh vel oo credjal dy vel yn meoir-shee cheet?,67.39,69.67,asr,81,67.18,69.89
+085033-015,,cha nel mee er nakin rish tammylt foddey,Cha nel mee er nakin rish tammylt foddey,72.55,76.36,asr,100,72.34,76.58
+085033-016,,ny laghyn shoh ny lhie,"ny laghyn shoh, Ny lhie,",78.07,81.28,asr,100,77.86,81.50
+085033-017,,mughane sy lhiabbee,Mughane sy lhiabbee.,82.78,85.63,asr,100,82.57,85.85
+085033-018,,cha nel mee er nakin peddyr rish tammylt foddey,Cha nel mee er nakin peddyr rish tammylt foddey.,90.22,92.71,asr,77,88.12,92.93
+085033-019,,va mughane echey shiaghtin er dy henney as v'eh ny lhie,"Va mughane echey shiaghtin er dy henney, as v'eh ny lhie.",94.57,98.14,asr,94,94.48,98.36
+085033-020,,ta mee clashtyn nagh vel eh gobbraghey ny laghyn shoh,"Ta mee clashtyn nagh vel eh gobbraghey ny laghyn shoh,",99.58,102.43,asr,89,99.37,102.65
+085033-021,,ellan mccane ersooyl s'cosoylagh row eh,"Ellan Mccane ersooyl. S'cosoylagh row eh,",104.35,109.36,asr,71,104.35,109.52
+085033-022,,agh s'mie lesh sy lhiabbee erlhiam dy vel oo kiart,agh s'mie lesh sy lhiabbee. Erlhiam dy vel oo kiart,112.69,117.34,asr,86,112.48,117.53

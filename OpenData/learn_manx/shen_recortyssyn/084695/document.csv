@@ -1,20 +1,20 @@
-Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-084695-001,,lessoon hoght beeym braew,0.70,5.35,asr,100,0.49,5.60
-084695-002,,braew er y varroose bee ayns y thie,6.88,10.48,asr,78,6.64,10.70
-084695-003,,billy ayns colby beemayd cheh,12.07,15.58,asr,100,11.86,16.07
-084695-004,,bee shiu er y vaatey bee ad ec y thie-fillym,17.11,20.92,asr,84,16.87,21.11
-084695-005,,bee juan ayns sulby bee'n ven ayns y thie-lhionney,22.18,26.71,asr,100,21.97,26.93
-084695-006,,cha bee'm ayns doolish ching,28.72,31.96,asr,74,28.51,32.18
-084695-007,,cha bee eh er y vaatey scooyrit,33.46,36.79,asr,76,33.25,36.98
-084695-008,,beeym ayns y thie-lhionney skee eh,39.22,43.39,asr,78,39.01,43.58
-084695-009,,bee eh er y varroose mairagh billy as,45.01,48.46,asr,95,44.80,48.65
-084695-010,,nagh bee'm ec yn thie fillym nagh vou er y vaatey,51.73,55.54,asr,98,51.52,55.73
-084695-011,,nagh bee eh ayns y thie nagh bee yn ven scarrit,57.10,61.12,asr,74,56.89,61.34
-084695-012,,bouyr varroose cha bee,64.54,67.00,asr,100,64.33,67.22
-084695-013,,beemayd er y vaatey cooie vees er y vaatey,71.14,76.06,asr,93,70.90,76.25
-084695-014,,quoi vees scooyrit cuin vees johnny thie,77.11,81.19,asr,79,76.87,81.41
-084695-015,,cuin vees oo c'raad veeym oie jesarn,82.57,86.29,asr,81,82.33,86.48
-084695-016,,c'raad vees oo fastyr mairagh c'raad vees ayns moghrey mairagh,88.12,93.67,asr,89,87.88,93.86
-084695-017,,c'raad vees juan c'raad vees oo oie jesarn,95.11,99.85,asr,100,94.90,100.07
-084695-018,,fo eshyn yn chiaghtin yiagh,102.40,105.91,asr,50,102.19,106.10
-084695-019,,noght ayns shoh,107.50,110.05,asr,33,107.29,110.33
+Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+084695-001,,lessoon hoght beeym braew,lessoon hoght. Beeym braew,0.70,5.35,asr,100,0.49,5.60
+084695-002,,braew er y varroose bee ayns y thie,braew er y varroose. Bee ayns y thie.,6.88,10.48,asr,78,6.64,10.70
+084695-003,,billy ayns colby beemayd cheh,Billy ayns Colby. Beemayd cheh.,12.07,15.58,asr,100,11.86,16.07
+084695-004,,bee shiu er y vaatey bee ad ec y thie-fillym,Bee shiu er y vaatey. Bee ad ec y thie-fillym.,17.11,20.92,asr,84,16.87,21.11
+084695-005,,bee juan ayns sulby bee'n ven ayns y thie-lhionney,Bee Juan ayns Sulby. Bee'n ven ayns y thie-lhionney.,22.18,26.71,asr,100,21.97,26.93
+084695-006,,cha bee'm ayns doolish ching,Cha bee'm ayns Doolish ching.,28.72,31.96,asr,74,28.51,32.18
+084695-007,,cha bee eh er y vaatey scooyrit,Cha bee eh er y vaatey scooyrit.,33.46,36.79,asr,76,33.25,36.98
+084695-008,,beeym ayns y thie-lhionney skee eh,"Beeym ayns y thie-lhionney, skee eh.",39.22,43.39,asr,78,39.01,43.58
+084695-009,,bee eh er y varroose mairagh billy as,Bee eh er y varroose mairagh. Billy. As,45.01,48.46,asr,95,44.80,48.65
+084695-010,,nagh bee'm ec yn thie fillym nagh vou er y vaatey,"nagh bee'm ec yn thie fillym, Nagh vou er y vaatey.",51.73,55.54,asr,98,51.52,55.73
+084695-011,,nagh bee eh ayns y thie nagh bee yn ven scarrit,Nagh bee eh ayns y thie. Nagh bee yn ven scarrit,57.10,61.12,asr,74,56.89,61.34
+084695-012,,bouyr varroose cha bee,bouyr varroose. Cha bee,64.54,67.00,asr,100,64.33,67.22
+084695-013,,beemayd er y vaatey cooie vees er y vaatey,beemayd er y vaatey. Cooie vees er y vaatey.,71.14,76.06,asr,93,70.90,76.25
+084695-014,,quoi vees scooyrit cuin vees johnny thie,Quoi vees scooyrit? Cuin vees Johnny thie?,77.11,81.19,asr,79,76.87,81.41
+084695-015,,cuin vees oo c'raad veeym oie jesarn,Cuin vees oo? C'raad veeym? Oie Jesarn.,82.57,86.29,asr,81,82.33,86.48
+084695-016,,c'raad vees oo fastyr mairagh c'raad vees ayns moghrey mairagh,C'raad vees oo fastyr mairagh? C'raad vees ayns moghrey mairagh?,88.12,93.67,asr,89,87.88,93.86
+084695-017,,c'raad vees juan c'raad vees oo oie jesarn,C'raad vees Juan? C'raad vees oo? Oie Jesarn?,95.11,99.85,asr,100,94.90,100.07
+084695-018,,fo eshyn yn chiaghtin yiagh,Fo eshyn yn chiaghtin yiagh,102.40,105.91,asr,50,102.19,106.10
+084695-019,,noght ayns shoh,noght ayns shoh.,107.50,110.05,asr,33,107.29,110.33

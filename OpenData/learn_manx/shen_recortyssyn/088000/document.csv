@@ -1,22 +1,22 @@
-Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-088000-001,,ta mee my vanninagh vanninagh,4.39,7.84,asr,91,4.15,8.12
-088000-002,,t'eh ny vanninagh t'ee ny manninagh,9.13,12.61,asr,100,8.92,12.80
-088000-003,,t'ee ny eirinagh ta shin nyn manninee,13.99,17.32,asr,89,13.78,17.54
-088000-004,,ta shiu nyn manninee t'ad nyn manninee,18.49,21.52,asr,100,18.25,21.74
-088000-005,,she kiaulleyder mish she raanagh ish,25.12,29.41,asr,89,24.91,29.63
-088000-006,,she yernee adsyn cadley,30.25,34.21,asr,100,30.04,34.43
-088000-007,,ta mee my chadley soie,35.20,38.14,asr,100,34.96,38.36
-088000-008,,ny hoie shassoo,39.43,42.07,asr,37,39.19,42.32
-088000-009,,t'ee ny shassoo ta shin nyn,42.85,46.84,asr,100,42.61,47.03
-088000-010,,cha nel eh ny host t'eh ny,50.98,55.12,asr,0,50.98,55.34
-088000-011,,lomarcan vel oo dty lomarcan,57.16,59.59,asr,53,56.92,59.81
-088000-012,,quoi ta ny va mee my hassoo,61.78,66.70,asr,86,61.54,66.92
-088000-013,,bee ad nyn daaue veagh eh ny,68.50,72.01,asr,67,68.26,72.17
-088000-014,,ta mee er ve my baatey,74.56,80.20,asr,53,74.32,80.42
-088000-015,,nyn garrey dewilys nyn ghorrys,85.36,90.04,asr,87,85.18,90.23
-088000-016,,folt ny'n garey,91.72,95.83,asr,0,91.39,96.02
-088000-017,,ny nearey jouyl,96.40,99.37,asr,100,96.19,99.59
-088000-018,,myn-yalloo keayrt ny,99.91,103.48,asr,85,99.70,103.67
-088000-019,,pairkyn nyn birkin,106.51,108.49,asr,30,106.27,108.68
-088000-020,,nyn guaiyl thie,111.28,113.86,asr,93,111.07,114.08
-088000-021,,chellvane nyn jeu va,116.41,118.72,asr,67,116.17,118.94
+Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+088000-001,,ta mee my vanninagh vanninagh,Ta mee my Vanninagh. Vanninagh.,4.39,7.84,asr,91,4.15,8.12
+088000-002,,t'eh ny vanninagh t'ee ny manninagh,"T'eh ny Vanninagh. T'ee ny Manninagh,",9.13,12.61,asr,100,8.92,12.80
+088000-003,,t'ee ny eirinagh ta shin nyn manninee,t'ee ny eirinagh. Ta shin nyn Manninee.,13.99,17.32,asr,89,13.78,17.54
+088000-004,,ta shiu nyn manninee t'ad nyn manninee,Ta shiu nyn Manninee. T'ad nyn Manninee.,18.49,21.52,asr,100,18.25,21.74
+088000-005,,she kiaulleyder mish she raanagh ish,She kiaulleyder mish. She raanagh ish.,25.12,29.41,asr,89,24.91,29.63
+088000-006,,she yernee adsyn cadley,She Yernee adsyn cadley.,30.25,34.21,asr,100,30.04,34.43
+088000-007,,ta mee my chadley soie,Ta mee my chadley Soie,35.20,38.14,asr,100,34.96,38.36
+088000-008,,ny hoie shassoo,ny hoie. Shassoo.,39.43,42.07,asr,37,39.19,42.32
+088000-009,,t'ee ny shassoo ta shin nyn,T'ee ny shassoo. Ta shin nyn.,42.85,46.84,asr,100,42.61,47.03
+088000-010,,cha nel eh ny host t'eh ny,Cha nel eh ny host. T'eh ny,50.98,55.12,asr,0,50.98,55.34
+088000-011,,lomarcan vel oo dty lomarcan,lomarcan. Vel oo dty lomarcan?,57.16,59.59,asr,53,56.92,59.81
+088000-012,,quoi ta ny va mee my hassoo,Quoi ta ny va mee my hassoo?,61.78,66.70,asr,86,61.54,66.92
+088000-013,,bee ad nyn daaue veagh eh ny,Bee ad nyn daaue. Veagh eh ny,68.50,72.01,asr,67,68.26,72.17
+088000-014,,ta mee er ve my baatey,ta mee er ve my baatey.,74.56,80.20,asr,53,74.32,80.42
+088000-015,,nyn garrey dewilys nyn ghorrys,Nyn garrey. Dewilys. Nyn ghorrys.,85.36,90.04,asr,87,85.18,90.23
+088000-016,,folt ny'n garey,"Folt ny'n garey,",91.72,95.83,asr,0,91.39,96.02
+088000-017,,ny nearey jouyl,ny nearey. Jouyl,96.40,99.37,asr,100,96.19,99.59
+088000-018,,myn-yalloo keayrt ny,Myn-yalloo. Keayrt ny,99.91,103.48,asr,85,99.70,103.67
+088000-019,,pairkyn nyn birkin,pairkyn. Nyn birkin.,106.51,108.49,asr,30,106.27,108.68
+088000-020,,nyn guaiyl thie,Nyn guaiyl thie,111.28,113.86,asr,93,111.07,114.08
+088000-021,,chellvane nyn jeu va,chellvane Nyn jeu Va,116.41,118.72,asr,67,116.17,118.94

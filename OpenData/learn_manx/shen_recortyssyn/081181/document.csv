@@ -1,20 +1,20 @@
-Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-081181-001,,jagh oo dys doolish riyr cha jagh c'raad hie mee hie mee dys rhumsaa hie mee dys sulby riyr jagh hie nagh jagh oo dys rhumsaa cha jagh,0.70,10.00,asr,95,0.49,10.22
-081181-002,,hie juan dys y thie beg jea hie nagh jagh eh dys yn mainshter cha jagh c'raad hie oo,12.67,19.69,asr,98,12.46,19.91
-081181-003,,hie mee dys y touree s'mie shen shen eh cha jagh mee dys y thie-bane,20.38,24.97,asr,97,20.14,25.22
-081181-004,,jagh oo dys cha jagh,28.03,30.07,asr,100,27.82,30.29
-081181-005,,nagh jagh oo dys shoprite shen eh hie mee dys shoprite,30.64,34.60,asr,86,30.43,34.82
-081181-006,,jagh oo dys shoprite ayns purt chiarn cha jagh hie mee dys shoprite ayns balley chashtal feer vie hie mee dys shoprite jea s'mie shen,35.29,43.81,asr,100,35.05,44.06
-081181-007,,voirrey dys ms jesarn hie,46.63,49.12,asr,38,46.57,49.34
-081181-008,,jagh oo cha jagh jagh oo dys innis jeheiney hie mee jeheiney s'mie shen hie mee fastyr jea,49.63,56.80,asr,90,49.60,57.02
-081181-009,,c'raad hie oo riyr hie mee dys rhumsaa,57.49,59.92,asr,97,57.25,60.20
-081181-010,,vel oo juan riyr cha vaik quoi oddagh oo riyr honnick mee bob c'raad honnick oo eh honnick mee ayns doolish c'raad ayns doolish honnick mee ayns,62.56,72.73,asr,85,62.50,72.92
-081181-011,,ayns shoprite ayns doolish honnick mee bee y prentit oie jecrean vaik oo honnick nagh vaik oo eh cha vaik mee eh,72.52,81.07,asr,84,72.52,81.29
-081181-012,,jesarn cha vaik mee,82.60,84.10,asr,68,81.82,84.29
-081181-013,,nagh vaik oo eh cha vaik shen quaagh,84.61,87.16,asr,100,84.40,87.35
-081181-014,,honnick mee jea honnick c'raad,89.35,92.89,asr,67,89.14,93.08
-081181-015,,honnick mee ayns colby jagh oo dys colby jea hie mee,94.24,98.29,asr,100,94.03,98.51
-081181-016,,well cha jagh mee dys colby as cha vaik mee voirrey,99.13,102.04,asr,100,98.92,102.26
-081181-017,,quoi honnick oo ec yn ablet riyr honnick mee bob as tom,103.06,107.05,asr,89,102.82,107.30
-081181-018,,nagh vaik oo voghree cha vaik honnick mee orry ayns doolish riyr,107.86,111.58,asr,95,107.65,111.80
-081181-019,,cre honnick oo eh honnick mee orry ayns straid athol s'mie shen,112.24,116.71,asr,95,112.03,116.93
+Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+081181-001,,jagh oo dys doolish riyr cha jagh c'raad hie mee hie mee dys rhumsaa hie mee dys sulby riyr jagh hie nagh jagh oo dys rhumsaa cha jagh,"jagh oo dys Doolish riyr. Cha jagh, c'raad hie mee. Hie mee dys Rhumsaa. Hie mee dys Sulby Riyr jagh hie, nagh jagh oo dys Rhumsaa. Cha jagh.",0.70,10.00,asr,95,0.49,10.22
+081181-002,,hie juan dys y thie beg jea hie nagh jagh eh dys yn mainshter cha jagh c'raad hie oo,"Hie Juan dys y thie beg jea. Hie nagh jagh eh dys yn Mainshter. Cha jagh, c'raad hie oo?",12.67,19.69,asr,98,12.46,19.91
+081181-003,,hie mee dys y touree s'mie shen shen eh cha jagh mee dys y thie-bane,"Hie mee dys y touree. S'mie shen, Shen eh. Cha jagh mee dys y thie-bane.",20.38,24.97,asr,97,20.14,25.22
+081181-004,,jagh oo dys cha jagh,"Jagh oo dys, cha jagh,",28.03,30.07,asr,100,27.82,30.29
+081181-005,,nagh jagh oo dys shoprite shen eh hie mee dys shoprite,nagh jagh oo dys Shoprite. Shen eh. Hie mee dys Shoprite.,30.64,34.60,asr,86,30.43,34.82
+081181-006,,jagh oo dys shoprite ayns purt chiarn cha jagh hie mee dys shoprite ayns balley chashtal feer vie hie mee dys shoprite jea s'mie shen,"Jagh oo dys Shoprite ayns Purt Chiarn. Cha jagh. Hie mee dys Shoprite ayns Balley Chashtal feer vie. Hie mee dys Shoprite jea. S'mie shen,",35.29,43.81,asr,100,35.05,44.06
+081181-007,,voirrey dys ms jesarn hie,Voirrey dys Ms Jesarn. Hie,46.63,49.12,asr,38,46.57,49.34
+081181-008,,jagh oo cha jagh jagh oo dys innis jeheiney hie mee jeheiney s'mie shen hie mee fastyr jea,"jagh oo, cha jagh jagh oo dys Innis Jeheiney. Hie mee Jeheiney. S'mie shen. Hie mee fastyr jea.",49.63,56.80,asr,90,49.60,57.02
+081181-009,,c'raad hie oo riyr hie mee dys rhumsaa,C'raad hie oo riyr? Hie mee dys Rhumsaa.,57.49,59.92,asr,97,57.25,60.20
+081181-010,,vel oo juan riyr cha vaik quoi oddagh oo riyr honnick mee bob c'raad honnick oo eh honnick mee ayns doolish c'raad ayns doolish honnick mee ayns,"Vel oo Juan riyr? Cha vaik. Quoi oddagh oo riyr? Honnick mee Bob. C'raad honnick oo eh? Honnick mee ayns Doolish. C'raad ayns Doolish? Honnick mee, ayns,",62.56,72.73,asr,85,62.50,72.92
+081181-011,,ayns shoprite ayns doolish honnick mee bee y prentit oie jecrean vaik oo honnick nagh vaik oo eh cha vaik mee eh,"ayns Shoprite. Ayns Doolish. Honnick mee. Bee y prentit Oie Jecrean. Vaik oo, honnick, Nagh vaik oo eh. Cha vaik mee eh.",72.52,81.07,asr,84,72.52,81.29
+081181-012,,jesarn cha vaik mee,"Jesarn. Cha vaik mee,",82.60,84.10,asr,68,81.82,84.29
+081181-013,,nagh vaik oo eh cha vaik shen quaagh,Nagh vaik oo eh. Cha vaik shen quaagh.,84.61,87.16,asr,100,84.40,87.35
+081181-014,,honnick mee jea honnick c'raad,Honnick mee jea. Honnick. C'raad,89.35,92.89,asr,67,89.14,93.08
+081181-015,,honnick mee ayns colby jagh oo dys colby jea hie mee,honnick mee ayns Colby? Jagh oo dys Colby jea? Hie mee.,94.24,98.29,asr,100,94.03,98.51
+081181-016,,well cha jagh mee dys colby as cha vaik mee voirrey,"Well, cha jagh mee dys Colby as cha vaik mee Voirrey.",99.13,102.04,asr,100,98.92,102.26
+081181-017,,quoi honnick oo ec yn ablet riyr honnick mee bob as tom,Quoi honnick oo ec yn Ablet riyr? Honnick mee Bob as Tom.,103.06,107.05,asr,89,102.82,107.30
+081181-018,,nagh vaik oo voghree cha vaik honnick mee orry ayns doolish riyr,Nagh vaik oo voghree? Cha vaik. Honnick mee Orry ayns Doolish Riyr.,107.86,111.58,asr,95,107.65,111.80
+081181-019,,cre honnick oo eh honnick mee orry ayns straid athol s'mie shen,Cre honnick oo eh? Honnick mee Orry ayns Straid Athol. S'mie shen.,112.24,116.71,asr,95,112.03,116.93

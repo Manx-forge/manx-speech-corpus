@@ -1,32 +1,32 @@
-Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-084820-001,,tree ta mee braew,1.27,3.88,asr,76,1.06,4.10
-084820-002,,t'ou ching t'eh mie,4.90,7.39,asr,100,4.66,7.61
-084820-003,,t'ee skee ta shin chea,8.14,10.48,asr,100,7.93,10.76
-084820-004,,ta shiu feayr t'ad scooyrit,11.23,13.60,asr,100,11.02,13.82
-084820-005,,ta juan aarloo ta'n dooinney ayns doolish,14.23,17.14,asr,98,13.99,17.33
-084820-006,,ta mee goll dys doolish t'ou shooyl dys creneash,19.54,22.87,asr,100,19.30,23.09
-084820-007,,t'eh jeeaghyn er y chellveeish t'ee goll dys forsdal,23.59,26.86,asr,89,23.59,27.11
-084820-008,,ta shin gobbraghey ta shiu giu bainney ny baa doo t'ad gee ayns y thie ta juan jannoo bonnag,27.70,34.96,asr,100,27.49,35.21
-084820-009,,yn moddey giu ushtey va mee ayns doolish vel oo scooyrit,35.89,42.22,asr,91,35.83,42.44
-084820-010,,vel eh feayr vel ee skee,42.94,45.13,asr,100,42.70,45.35
-084820-011,,vel shin aarloo vel shiu ching vel ad feer tarroogh vel yn dooinney mie dy liooar,45.70,51.13,asr,91,45.46,51.35
-084820-012,,vel mee cummal ayns purt chiarn vel oo goll dys kiondroghad,52.48,56.02,asr,97,52.24,56.21
-084820-013,,vel eh giu bainney vel ee gobbraghey jiu,56.92,59.89,asr,100,56.68,60.14
-084820-014,,vel shin jannoo bonnag vel shiu shooyl dys shen,60.55,63.49,asr,91,60.31,63.68
-084820-015,,vel eh jeeaghyn er y chellveeish vel kerrin gee berreenyn,64.24,67.84,asr,100,64.00,68.06
-084820-016,,vel yn ven goll dys y tayrn cha nel mee feayr cha nel oo chea cha nel eh mie cha nel eh scooyrit cha nel shin skee,68.44,79.00,asr,100,68.17,79.19
-084820-017,,cha nel shiu tarroogh cha nel ad cheh dy liooar,79.36,82.39,asr,100,79.15,82.61
-084820-018,,cha nel kerrin skee cha nel yn eeast ayns y vaatey,83.23,86.44,asr,96,83.02,86.66
-084820-019,,cha nel mee giu yn ushtey cha nel oo gobbraghey er y chronk,88.30,91.54,asr,100,88.06,91.73
-084820-020,,cha nel eh jeeaghyn feer vie cha nel eh cummal er y chronk cha nel shin jannoo bonnag,92.14,97.15,asr,99,91.93,97.34
-084820-021,,cha nel shiu shooyl dys purt chiarn cha nel ad goll dys y chronk cha nel kerron gee arran,97.78,102.79,asr,100,97.57,103.01
-084820-022,,cha nel yn ven giu ushtey vea nagh vel mee feayr,103.51,106.93,asr,100,103.27,107.15
-084820-023,,nagh vel oo skee nagh vel eh chea,107.77,110.44,asr,100,107.56,110.69
-084820-024,,nagh vel eh beggan ching nagh vel shin beggan tarroogh,111.10,114.28,asr,100,110.89,114.50
-084820-025,,nagh vel shiu feer scooyrit nagh vel ad mie dy liooar,115.09,118.39,asr,100,114.88,118.61
-084820-026,,nagh vel oo nagh vel yn moddey scooyrit,118.93,122.17,asr,61,118.72,122.36
-084820-027,,nagh vel mee shooyl dys y thie nagh vel oo jeeaghyn er y chellveeish,123.37,127.36,asr,94,123.16,127.55
-084820-028,,nagh vel eh jannoo bonnag nagh vel ee gee caashey,127.99,131.23,asr,100,127.78,131.45
-084820-029,,nagh vel shin goll jiu nagh vel shiu gobbragh jiu,131.80,135.19,asr,100,131.59,135.44
-084820-030,,nagh vel ad shooyl dys doolish nagh vel kerron cummal ayns forsdal,135.79,139.57,asr,98,135.58,139.82
-084820-031,,nagh vel yn moddey jeeaghyn braew,140.17,141.91,asr,100,139.96,142.13
+Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+084820-001,,tree ta mee braew,tree. Ta mee braew.,1.27,3.88,asr,76,1.06,4.10
+084820-002,,t'ou ching t'eh mie,"T'ou ching. T'eh mie,",4.90,7.39,asr,100,4.66,7.61
+084820-003,,t'ee skee ta shin chea,T'ee skee. Ta shin chea.,8.14,10.48,asr,100,7.93,10.76
+084820-004,,ta shiu feayr t'ad scooyrit,"Ta shiu feayr, T'ad scooyrit.",11.23,13.60,asr,100,11.02,13.82
+084820-005,,ta juan aarloo ta'n dooinney ayns doolish,Ta Juan aarloo. Ta'n dooinney ayns Doolish.,14.23,17.14,asr,98,13.99,17.33
+084820-006,,ta mee goll dys doolish t'ou shooyl dys creneash,Ta mee goll dys Doolish. T'ou shooyl dys Creneash.,19.54,22.87,asr,100,19.30,23.09
+084820-007,,t'eh jeeaghyn er y chellveeish t'ee goll dys forsdal,T'eh jeeaghyn er y chellveeish. T'ee goll dys Forsdal.,23.59,26.86,asr,89,23.59,27.11
+084820-008,,ta shin gobbraghey ta shiu giu bainney ny baa doo t'ad gee ayns y thie ta juan jannoo bonnag,Ta shin gobbraghey. Ta shiu giu bainney ny baa doo. T'ad gee ayns y thie. Ta Juan jannoo bonnag,27.70,34.96,asr,100,27.49,35.21
+084820-009,,yn moddey giu ushtey va mee ayns doolish vel oo scooyrit,Yn moddey giu ushtey. Va mee ayns Doolish. Vel oo scooyrit?,35.89,42.22,asr,91,35.83,42.44
+084820-010,,vel eh feayr vel ee skee,Vel eh feayr? Vel ee skee?,42.94,45.13,asr,100,42.70,45.35
+084820-011,,vel shin aarloo vel shiu ching vel ad feer tarroogh vel yn dooinney mie dy liooar,Vel shin aarloo? Vel shiu ching? Vel ad feer tarroogh? Vel yn dooinney mie dy liooar?,45.70,51.13,asr,91,45.46,51.35
+084820-012,,vel mee cummal ayns purt chiarn vel oo goll dys kiondroghad,Vel mee cummal ayns Purt Chiarn? Vel oo goll dys Kiondroghad?,52.48,56.02,asr,97,52.24,56.21
+084820-013,,vel eh giu bainney vel ee gobbraghey jiu,Vel eh giu bainney? Vel ee gobbraghey jiu?,56.92,59.89,asr,100,56.68,60.14
+084820-014,,vel shin jannoo bonnag vel shiu shooyl dys shen,Vel shin jannoo bonnag? Vel shiu shooyl dys shen?,60.55,63.49,asr,91,60.31,63.68
+084820-015,,vel eh jeeaghyn er y chellveeish vel kerrin gee berreenyn,Vel eh jeeaghyn er y chellveeish? Vel kerrin gee berreenyn?,64.24,67.84,asr,100,64.00,68.06
+084820-016,,vel yn ven goll dys y tayrn cha nel mee feayr cha nel oo chea cha nel eh mie cha nel eh scooyrit cha nel shin skee,"Vel yn ven goll dys y tayrn? Cha nel mee feayr, Cha nel oo chea, Cha nel eh mie, cha nel eh scooyrit. Cha nel shin skee.",68.44,79.00,asr,100,68.17,79.19
+084820-017,,cha nel shiu tarroogh cha nel ad cheh dy liooar,Cha nel shiu tarroogh. Cha nel ad cheh dy liooar.,79.36,82.39,asr,100,79.15,82.61
+084820-018,,cha nel kerrin skee cha nel yn eeast ayns y vaatey,Cha nel Kerrin skee. Cha nel yn eeast ayns y vaatey.,83.23,86.44,asr,96,83.02,86.66
+084820-019,,cha nel mee giu yn ushtey cha nel oo gobbraghey er y chronk,Cha nel mee giu yn ushtey. Cha nel oo gobbraghey er y chronk.,88.30,91.54,asr,100,88.06,91.73
+084820-020,,cha nel eh jeeaghyn feer vie cha nel eh cummal er y chronk cha nel shin jannoo bonnag,Cha nel eh jeeaghyn feer vie. Cha nel eh cummal er y chronk. Cha nel shin jannoo bonnag.,92.14,97.15,asr,99,91.93,97.34
+084820-021,,cha nel shiu shooyl dys purt chiarn cha nel ad goll dys y chronk cha nel kerron gee arran,Cha nel shiu shooyl dys Purt Chiarn. Cha nel ad goll dys y chronk. Cha nel kerron gee Arran.,97.78,102.79,asr,100,97.57,103.01
+084820-022,,cha nel yn ven giu ushtey vea nagh vel mee feayr,Cha nel yn ven giu ushtey vea. Nagh vel mee feayr?,103.51,106.93,asr,100,103.27,107.15
+084820-023,,nagh vel oo skee nagh vel eh chea,Nagh vel oo skee? Nagh vel eh chea?,107.77,110.44,asr,100,107.56,110.69
+084820-024,,nagh vel eh beggan ching nagh vel shin beggan tarroogh,Nagh vel eh beggan ching? Nagh vel shin beggan tarroogh?,111.10,114.28,asr,100,110.89,114.50
+084820-025,,nagh vel shiu feer scooyrit nagh vel ad mie dy liooar,Nagh vel shiu feer scooyrit? Nagh vel ad mie dy liooar?,115.09,118.39,asr,100,114.88,118.61
+084820-026,,nagh vel oo nagh vel yn moddey scooyrit,Nagh vel oo? Nagh vel yn moddey scooyrit?,118.93,122.17,asr,61,118.72,122.36
+084820-027,,nagh vel mee shooyl dys y thie nagh vel oo jeeaghyn er y chellveeish,Nagh vel mee shooyl dys y thie? Nagh vel oo jeeaghyn er y chellveeish?,123.37,127.36,asr,94,123.16,127.55
+084820-028,,nagh vel eh jannoo bonnag nagh vel ee gee caashey,Nagh vel eh jannoo bonnag? Nagh vel ee gee caashey?,127.99,131.23,asr,100,127.78,131.45
+084820-029,,nagh vel shin goll jiu nagh vel shiu gobbragh jiu,Nagh vel shin goll jiu? Nagh vel shiu gobbragh jiu?,131.80,135.19,asr,100,131.59,135.44
+084820-030,,nagh vel ad shooyl dys doolish nagh vel kerron cummal ayns forsdal,Nagh vel ad shooyl dys Doolish? Nagh vel kerron cummal ayns Forsdal?,135.79,139.57,asr,98,135.58,139.82
+084820-031,,nagh vel yn moddey jeeaghyn braew,Nagh vel yn moddey jeeaghyn braew,140.17,141.91,asr,100,139.96,142.13

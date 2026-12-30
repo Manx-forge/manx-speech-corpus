@@ -1,21 +1,21 @@
-Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-08683-001,,lessoon nane-jeig as feed leslie,0.31,3.19,asr,76,0.10,3.71
-08683-002,,cha jagh eh hie ad,7.78,11.08,asr,56,7.54,11.30
-08683-003,,seose sheese,12.97,15.67,asr,38,12.76,15.98
-08683-004,,magh stiagh,17.50,20.44,asr,100,17.29,20.66
-08683-005,,dys scoill dys y cheeill,22.03,25.15,asr,100,21.82,25.37
-08683-006,,hie ad seose hie ad sheese,27.49,31.15,asr,83,27.28,31.37
-08683-007,,hie ad magh hie ad stiagh,32.77,36.31,asr,100,32.56,36.59
-08683-008,,hie ad dys scoill hie ad dys y cheeill,38.05,42.19,asr,100,37.84,42.41
-08683-009,,jagh jishag dys y cheeill honnick mee perick goll dys scoill,44.50,49.99,asr,97,44.29,50.24
-08683-010,,hie ny guillyn dy-valley lurg shey er y chlag,52.03,55.24,asr,88,51.82,55.43
-08683-011,,cha jagh peiagh erbee stiagh,57.43,59.38,asr,100,57.19,59.60
-08683-012,,jagh yn moddey maghey raad hie ny guillyn sheese shin garey,61.84,67.42,asr,95,61.63,67.70
-08683-013,,cowrey post yn fer post,72.64,76.27,asr,62,72.43,76.34
-08683-014,,breeshey cowraghyn,77.65,80.26,asr,100,77.44,80.45
-08683-015,,queig pingyn jeig cowrey queig pingyn,81.91,86.26,asr,100,81.67,86.51
-08683-016,,jeih pingyn nuy pingyn dy vrishey,88.45,92.38,asr,88,88.21,92.60
-08683-017,,vel yn traa post ersooyl cha nel cha nel eh,95.11,100.03,asr,85,95.05,100.22
-08683-018,,feer vie three cowraghyn queig pingyn my saillt,102.52,106.27,asr,98,102.28,106.46
-08683-019,,queig pingyn jeig my sailt shoh feed ping,107.17,111.04,asr,88,106.93,111.23
-08683-020,,queig pingyn dy vrishey gura mie ayd,111.82,114.55,asr,100,111.58,114.74
+Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+08683-001,,lessoon nane-jeig as feed leslie,lessoon nane-jeig as feed. Leslie.,0.31,3.19,asr,76,0.10,3.71
+08683-002,,cha jagh eh hie ad,Cha jagh eh. Hie ad,7.78,11.08,asr,56,7.54,11.30
+08683-003,,seose sheese,seose sheese,12.97,15.67,asr,38,12.76,15.98
+08683-004,,magh stiagh,magh stiagh,17.50,20.44,asr,100,17.29,20.66
+08683-005,,dys scoill dys y cheeill,dys scoill dys y cheeill.,22.03,25.15,asr,100,21.82,25.37
+08683-006,,hie ad seose hie ad sheese,"Hie ad seose, hie ad sheese,",27.49,31.15,asr,83,27.28,31.37
+08683-007,,hie ad magh hie ad stiagh,"Hie ad magh, Hie ad stiagh.",32.77,36.31,asr,100,32.56,36.59
+08683-008,,hie ad dys scoill hie ad dys y cheeill,Hie ad dys scoill. Hie ad dys y cheeill.,38.05,42.19,asr,100,37.84,42.41
+08683-009,,jagh jishag dys y cheeill honnick mee perick goll dys scoill,Jagh jishag dys y cheeill. Honnick mee perick goll dys scoill.,44.50,49.99,asr,97,44.29,50.24
+08683-010,,hie ny guillyn dy-valley lurg shey er y chlag,"Hie ny guillyn dy-valley. Lurg shey er y chlag,",52.03,55.24,asr,88,51.82,55.43
+08683-011,,cha jagh peiagh erbee stiagh,cha jagh peiagh erbee stiagh,57.43,59.38,asr,100,57.19,59.60
+08683-012,,jagh yn moddey maghey raad hie ny guillyn sheese shin garey,jagh yn moddey maghey raad. Hie ny guillyn sheese shin garey.,61.84,67.42,asr,95,61.63,67.70
+08683-013,,cowrey post yn fer post,Cowrey post. Yn fer post.,72.64,76.27,asr,62,72.43,76.34
+08683-014,,breeshey cowraghyn,Breeshey. Cowraghyn.,77.65,80.26,asr,100,77.44,80.45
+08683-015,,queig pingyn jeig cowrey queig pingyn,Queig pingyn jeig. Cowrey Queig pingyn.,81.91,86.26,asr,100,81.67,86.51
+08683-016,,jeih pingyn nuy pingyn dy vrishey,Jeih pingyn. Nuy pingyn dy vrishey.,88.45,92.38,asr,88,88.21,92.60
+08683-017,,vel yn traa post ersooyl cha nel cha nel eh,"Vel yn traa post ersooyl? Cha nel, Cha nel eh",95.11,100.03,asr,85,95.05,100.22
+08683-018,,feer vie three cowraghyn queig pingyn my saillt,"feer vie. Three cowraghyn. Queig pingyn, my saillt.",102.52,106.27,asr,98,102.28,106.46
+08683-019,,queig pingyn jeig my sailt shoh feed ping,"Queig pingyn, jeig my sailt. Shoh feed ping.",107.17,111.04,asr,88,106.93,111.23
+08683-020,,queig pingyn dy vrishey gura mie ayd,Queig pingyn dy vrishey. Gura mie ayd.,111.82,114.55,asr,100,111.58,114.74

@@ -1,13 +1,13 @@
-Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-087352-001,,lessoon nane-jeig t'eh jeeaghyn orrym,2.53,6.31,asr,97,2.29,6.53
-087352-002,,t'eh jeeaghyn ort t'eh jeeaghyn,8.26,12.25,asr,76,8.26,12.50
-087352-003,,te jeeaghyn urree t'eh jeeaghyn orrin,15.55,20.41,asr,97,15.34,20.63
-087352-004,,t'eh jeeaghyn erriu t'eh jeeaghyn orroo,23.14,27.79,asr,100,22.93,27.98
-087352-005,,t'eh jeeaghyn er moirrey t'eh orrym,30.28,35.62,asr,100,30.07,35.81
-087352-006,,gobbragh cha row urree roie reesht,39.34,44.59,asr,89,39.13,44.81
-087352-007,,t'ee cur shilley orrym shilley orrin,47.59,53.29,asr,90,47.35,53.51
-087352-008,,ren shin cur shilley orroo ta accyrys orrym,56.65,63.19,asr,100,56.41,63.41
-087352-009,,row corree erriu nagh vel dreeys urree,70.24,75.46,asr,100,70.03,75.68
-087352-010,,ken driss tort ta'n vuc orroo,78.49,87.52,asr,60,78.25,87.71
-087352-011,,ta enney aym urree cha nel enney echey orrym,91.27,96.16,asr,100,91.06,96.38
-087352-012,,my my erriu ooilley,98.38,102.10,asr,54,98.17,102.32
+Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+087352-001,,lessoon nane-jeig t'eh jeeaghyn orrym,"lessoon nane-jeig. T'eh jeeaghyn orrym,",2.53,6.31,asr,97,2.29,6.53
+087352-002,,t'eh jeeaghyn ort t'eh jeeaghyn,"t'eh jeeaghyn ort, T'eh jeeaghyn",8.26,12.25,asr,76,8.26,12.50
+087352-003,,te jeeaghyn urree t'eh jeeaghyn orrin,"te jeeaghyn urree. T'eh jeeaghyn orrin,",15.55,20.41,asr,97,15.34,20.63
+087352-004,,t'eh jeeaghyn erriu t'eh jeeaghyn orroo,"t'eh jeeaghyn erriu. T'eh jeeaghyn orroo,",23.14,27.79,asr,100,22.93,27.98
+087352-005,,t'eh jeeaghyn er moirrey t'eh orrym,T'eh jeeaghyn er Moirrey. T'eh orrym,30.28,35.62,asr,100,30.07,35.81
+087352-006,,gobbragh cha row urree roie reesht,gobbragh. Cha row urree roie reesht.,39.34,44.59,asr,89,39.13,44.81
+087352-007,,t'ee cur shilley orrym shilley orrin,"T'ee cur shilley orrym, shilley orrin.",47.59,53.29,asr,90,47.35,53.51
+087352-008,,ren shin cur shilley orroo ta accyrys orrym,Ren shin cur shilley orroo. Ta accyrys orrym.,56.65,63.19,asr,100,56.41,63.41
+087352-009,,row corree erriu nagh vel dreeys urree,Row corree erriu? Nagh vel dreeys urree?,70.24,75.46,asr,100,70.03,75.68
+087352-010,,ken driss tort ta'n vuc orroo,"Ken driss tort, ta'n vuc orroo?",78.49,87.52,asr,60,78.25,87.71
+087352-011,,ta enney aym urree cha nel enney echey orrym,Ta enney aym urree. Cha nel enney echey orrym.,91.27,96.16,asr,100,91.06,96.38
+087352-012,,my my erriu ooilley,My my erriu. Ooilley,98.38,102.10,asr,54,98.17,102.32

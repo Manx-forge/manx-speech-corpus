@@ -1,44 +1,44 @@
-Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-010527-001,,t'ee v'ayl foddey er dy henney va dooinney stoamey,1.87,9.94,asr,73,1.57,10.16
-010527-002,,well as aeg ayns y reeoil lhien nerin,10.51,13.51,asr,10,10.48,13.70
-010527-003,,v'eh enmyssit conchobah congobah,14.11,16.99,asr,55,13.81,17.21
-010527-004,,agh cha row red erbee echey agh she,19.48,21.43,asr,64,19.21,22.01
-010527-005,,myr shen hie eh cur shilley er drogh cloghey dy,23.44,27.07,asr,90,23.17,27.23
-010527-006,,v'eh jannoo immee dys dooyrt y droghad,28.51,32.53,asr,47,28.48,32.69
-010527-007,,as fow croo sleih as,33.13,35.44,asr,0,32.89,35.66
-010527-008,,voish cooylyn gow ny jee,36.82,39.10,asr,0,36.82,39.26
-010527-009,,ayns shen myr shen cha hooar,39.97,43.18,asr,21,39.97,43.43
-010527-010,,harrish y cheayn dys mannin as ren eh briaght son ny reddyn shoh veih'n,44.05,48.79,asr,94,43.81,48.95
-010527-011,,singley shoh dy liooar er,50.47,53.26,asr,0,50.20,53.42
-010527-012,,fa s'cummey dooyrt,54.97,57.31,asr,27,54.70,57.47
-010527-013,,as ren eh myr shen t'ou goll mygeayrt yn ellan,60.22,64.12,asr,81,59.98,64.28
-010527-014,,myr v'eh shooyl er y traie ec irree ny greiney tra,66.10,70.27,asr,74,65.86,70.43
-010527-015,,va ny cadley eirag ennagh v'ee,72.34,74.89,asr,65,72.07,75.05
-010527-016,,aalin y folt nyn lieh,75.43,77.83,asr,50,75.19,77.99
-010527-017,,as ny meillyn dy,78.67,81.07,asr,33,78.43,81.26
-010527-018,,feer red mychione it graih y chorree ayns y cree echey,81.49,87.25,asr,54,81.49,87.44
-010527-019,,va fys echey er yn cheer as shooyl dys y keayn,87.88,90.79,asr,44,87.58,90.98
-010527-020,,bee doostey as v'eh trimshagh agglagh smooinit er shen,91.66,96.16,asr,63,91.66,96.35
-010527-021,,myr shen ren eh lesh tead,96.79,100.78,asr,68,96.52,100.94
-010527-022,,as cha row ee abyl dy roie ersooyl,101.38,103.45,asr,67,101.14,103.61
-010527-023,,myr shen,106.87,107.32,asr,35,104.74,107.48
-010527-024,,lurg tammylt ren eh doostey as dooyrt eh,109.21,111.49,asr,95,108.94,111.68
-010527-025,,myr shen,112.81,116.32,asr,0,112.06,116.51
-010527-026,,gow my leshtal lesh stoyl lhig y raad dou quoi uss,117.52,123.10,asr,91,117.25,123.23
-010527-027,,mish ben-phrinse,123.70,126.01,asr,42,123.43,126.14
-010527-028,,water lhig y bayr dou dooyrt eh,127.72,131.32,asr,28,127.27,131.51
-010527-029,,kiart dy liooar shen son ta shin orrin,134.38,139.99,asr,49,134.05,140.15
-010527-030,,t'ou giarrey yn gied dou rish ren mee goll magh er y daa,141.46,150.70,asr,38,141.46,150.86
-010527-031,,immee as insh da my ennym as jalloo jeem,151.36,156.64,asr,57,151.12,156.80
-010527-032,,dy dooyrt oo kiart dy liooar,158.41,160.75,asr,64,158.14,160.91
-010527-033,,as shen ooilley ny caggaghyn ayd,161.53,165.52,asr,48,161.29,165.68
-010527-034,,yindyssagh ren oo,166.33,169.27,asr,71,166.03,169.40
-010527-035,,row stiagh sy cheayn as hie thom cur,169.81,173.11,asr,66,169.54,173.18
-010527-036,,phil gawne dy ennym y ven,175.12,177.79,asr,27,175.03,177.98
-010527-037,,as tra ve jeant v'eh jeeaghyn,178.90,183.58,asr,62,178.69,183.77
-010527-038,,but mie y bashtal as eisht shoh,184.63,188.11,asr,21,184.63,188.30
-010527-039,,dys nherin ayns shen as dyllee eh magh,190.00,196.39,asr,0,189.73,196.52
-010527-040,,shoh,199.36,199.78,asr,0,196.75,199.94
-010527-041,,ayns shoh ren eh,206.74,207.88,asr,4,201.67,208.07
-010527-042,,as hooar eh reiragh shoh bwooise da'n gioot,209.53,217.39,asr,80,209.29,217.55
-010527-043,,ben prince ny moghrey da jee,218.32,221.74,asr,55,218.32,223.34
+Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+010527-001,,t'ee v'ayl foddey er dy henney va dooinney stoamey,"t'ee v'ayl. Foddey er dy henney, va dooinney stoamey,",1.87,9.94,asr,73,1.57,10.16
+010527-002,,well as aeg ayns y reeoil lhien nerin,"Well, as aeg, ayns y reeoil lhien Nerin.",10.51,13.51,asr,10,10.48,13.70
+010527-003,,v'eh enmyssit conchobah congobah,"V'eh enmyssit Conchobah Congobah,",14.11,16.99,asr,55,13.81,17.21
+010527-004,,agh cha row red erbee echey agh she,"agh cha row red erbee echey, agh she,",19.48,21.43,asr,64,19.21,22.01
+010527-005,,myr shen hie eh cur shilley er drogh cloghey dy,"myr shen, hie eh cur shilley er drogh cloghey dy",23.44,27.07,asr,90,23.17,27.23
+010527-006,,v'eh jannoo immee dys dooyrt y droghad,"v'eh jannoo Immee dys, dooyrt y droghad,",28.51,32.53,asr,47,28.48,32.69
+010527-007,,as fow croo sleih as,As fow croo sleih as,33.13,35.44,asr,0,32.89,35.66
+010527-008,,voish cooylyn gow ny jee,voish cooylyn. Gow ny Jee,36.82,39.10,asr,0,36.82,39.26
+010527-009,,ayns shen myr shen cha hooar,"ayns shen. Myr shen, cha hooar",39.97,43.18,asr,21,39.97,43.43
+010527-010,,harrish y cheayn dys mannin as ren eh briaght son ny reddyn shoh veih'n,harrish y cheayn dys Mannin as ren eh briaght son ny reddyn shoh veih'n,44.05,48.79,asr,94,43.81,48.95
+010527-011,,singley shoh dy liooar er,singley shoh dy liooar. Er,50.47,53.26,asr,0,50.20,53.42
+010527-012,,fa s'cummey dooyrt,"fa, s'cummey, dooyrt",54.97,57.31,asr,27,54.70,57.47
+010527-013,,as ren eh myr shen t'ou goll mygeayrt yn ellan,"as ren eh myr shen, t'ou goll mygeayrt yn Ellan",60.22,64.12,asr,81,59.98,64.28
+010527-014,,myr v'eh shooyl er y traie ec irree ny greiney tra,myr v'eh shooyl er y traie ec irree ny greiney tra,66.10,70.27,asr,74,65.86,70.43
+010527-015,,va ny cadley eirag ennagh v'ee,"va ny cadley eirag ennagh, v'ee",72.34,74.89,asr,65,72.07,75.05
+010527-016,,aalin y folt nyn lieh,"aalin y folt nyn lieh,",75.43,77.83,asr,50,75.19,77.99
+010527-017,,as ny meillyn dy,as ny meillyn dy,78.67,81.07,asr,33,78.43,81.26
+010527-018,,feer red mychione it graih y chorree ayns y cree echey,feer red mychione it. Graih y chorree ayns y cree echey.,81.49,87.25,asr,54,81.49,87.44
+010527-019,,va fys echey er yn cheer as shooyl dys y keayn,"Va fys echey er yn cheer as shooyl dys y keayn,",87.88,90.79,asr,44,87.58,90.98
+010527-020,,bee doostey as v'eh trimshagh agglagh smooinit er shen,Bee doostey as v'eh trimshagh agglagh smooinit er shen.,91.66,96.16,asr,63,91.66,96.35
+010527-021,,myr shen ren eh lesh tead,"Myr shen, ren eh lesh tead,",96.79,100.78,asr,68,96.52,100.94
+010527-022,,as cha row ee abyl dy roie ersooyl,as cha row ee abyl dy roie ersooyl.,101.38,103.45,asr,67,101.14,103.61
+010527-023,,myr shen,Myr shen.,106.87,107.32,asr,35,104.74,107.48
+010527-024,,lurg tammylt ren eh doostey as dooyrt eh,"Lurg tammylt ren eh doostey as dooyrt eh,",109.21,111.49,asr,95,108.94,111.68
+010527-025,,myr shen,"Myr shen,",112.81,116.32,asr,0,112.06,116.51
+010527-026,,gow my leshtal lesh stoyl lhig y raad dou quoi uss,"gow my leshtal lesh stoyl. Lhig y raad dou, Quoi uss?",117.52,123.10,asr,91,117.25,123.23
+010527-027,,mish ben-phrinse,Mish? Ben-phrinse.,123.70,126.01,asr,42,123.43,126.14
+010527-028,,water lhig y bayr dou dooyrt eh,"Water. Lhig y bayr dou, dooyrt eh,",127.72,131.32,asr,28,127.27,131.51
+010527-029,,kiart dy liooar shen son ta shin orrin,"Kiart dy liooar, shen, son ta shin orrin.",134.38,139.99,asr,49,134.05,140.15
+010527-030,,t'ou giarrey yn gied dou rish ren mee goll magh er y daa,T'ou giarrey yn gied dou rish. Ren mee goll magh er y daa,141.46,150.70,asr,38,141.46,150.86
+010527-031,,immee as insh da my ennym as jalloo jeem,immee as insh da my ennym as jalloo jeem,151.36,156.64,asr,57,151.12,156.80
+010527-032,,dy dooyrt oo kiart dy liooar,"dy dooyrt oo, kiart dy liooar,",158.41,160.75,asr,64,158.14,160.91
+010527-033,,as shen ooilley ny caggaghyn ayd,as shen ooilley ny caggaghyn ayd,161.53,165.52,asr,48,161.29,165.68
+010527-034,,yindyssagh ren oo,yindyssagh. Ren oo,166.33,169.27,asr,71,166.03,169.40
+010527-035,,row stiagh sy cheayn as hie thom cur,row stiagh sy cheayn? As hie Thom cur,169.81,173.11,asr,66,169.54,173.18
+010527-036,,phil gawne dy ennym y ven,"Phil Gawne dy ennym y ven,",175.12,177.79,asr,27,175.03,177.98
+010527-037,,as tra ve jeant v'eh jeeaghyn,as tra ve jeant v'eh jeeaghyn,178.90,183.58,asr,62,178.69,183.77
+010527-038,,but mie y bashtal as eisht shoh,but mie y bashtal. As eisht shoh,184.63,188.11,asr,21,184.63,188.30
+010527-039,,dys nherin ayns shen as dyllee eh magh,dys Nherin ayns shen. As dyllee eh magh,190.00,196.39,asr,0,189.73,196.52
+010527-040,,shoh,shoh,199.36,199.78,asr,0,196.75,199.94
+010527-041,,ayns shoh ren eh,"ayns shoh, ren eh",206.74,207.88,asr,4,201.67,208.07
+010527-042,,as hooar eh reiragh shoh bwooise da'n gioot,"as hooar eh reiragh shoh, bwooise da'n gioot",209.53,217.39,asr,80,209.29,217.55
+010527-043,,ben prince ny moghrey da jee,ben prince ny moghrey da Jee.,218.32,221.74,asr,55,218.32,223.34

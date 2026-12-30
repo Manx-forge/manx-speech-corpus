@@ -1,18 +1,18 @@
-Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-087621-001,,lessoon tree lessoon tree,0.73,3.43,asr,68,0.52,3.71
-087621-002,,cha nel eh mooar,6.88,10.15,asr,100,6.67,10.34
-087621-003,,aeg beg,11.86,14.77,asr,100,11.68,14.96
-087621-004,,dy mie shenn,16.42,19.30,asr,75,16.21,19.58
-087621-005,,ching t'eh mooar,20.68,24.52,asr,0,20.47,24.71
-087621-006,,cha nel eh beg beg,25.12,28.57,asr,78,24.91,28.79
-087621-007,,cha nel eh mooar te shenn,29.20,32.65,asr,92,28.99,32.87
-087621-008,,cha nel eh aeg aeg,33.25,36.34,asr,78,33.04,36.62
-087621-009,,cha nel eh shenn te dy mie,37.06,40.54,asr,96,36.85,40.76
-087621-010,,cha nel eh ching t'eh ching,41.50,44.77,asr,57,41.29,44.99
-087621-011,,cha nel eh dy mie t'eh feer vooar,45.73,50.17,asr,91,45.52,50.39
-087621-012,,t'eh feer veg t'eh feer shenn,51.85,55.57,asr,97,51.64,55.79
-087621-013,,t'eh feer aeg t'eh feer vie,57.04,60.34,asr,90,56.83,60.59
-087621-014,,t'eh feer ching shen,61.69,65.59,asr,100,61.45,65.78
-087621-015,,s'mie shen cha nel,72.25,76.66,asr,100,72.04,76.85
-087621-016,,cha nel t'eh ching cha nel eh feer ching,79.36,83.41,asr,100,79.15,83.60
-087621-017,,cha nel eh olk nish edyr s'mie shen,84.64,88.15,asr,65,84.43,88.34
+Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+087621-001,,lessoon tree lessoon tree,"Lessoon tree, Lessoon tree.",0.73,3.43,asr,68,0.52,3.71
+087621-002,,cha nel eh mooar,Cha nel eh mooar,6.88,10.15,asr,100,6.67,10.34
+087621-003,,aeg beg,aeg beg,11.86,14.77,asr,100,11.68,14.96
+087621-004,,dy mie shenn,dy mie. Shenn,16.42,19.30,asr,75,16.21,19.58
+087621-005,,ching t'eh mooar,"ching. T'eh mooar,",20.68,24.52,asr,0,20.47,24.71
+087621-006,,cha nel eh beg beg,Cha nel eh beg beg.,25.12,28.57,asr,78,24.91,28.79
+087621-007,,cha nel eh mooar te shenn,"Cha nel eh mooar, Te shenn.",29.20,32.65,asr,92,28.99,32.87
+087621-008,,cha nel eh aeg aeg,"Cha nel eh aeg aeg,",33.25,36.34,asr,78,33.04,36.62
+087621-009,,cha nel eh shenn te dy mie,"Cha nel eh shenn, te dy mie.",37.06,40.54,asr,96,36.85,40.76
+087621-010,,cha nel eh ching t'eh ching,Cha nel eh ching. T'eh ching.,41.50,44.77,asr,57,41.29,44.99
+087621-011,,cha nel eh dy mie t'eh feer vooar,"Cha nel eh dy mie. T'eh feer vooar,",45.73,50.17,asr,91,45.52,50.39
+087621-012,,t'eh feer veg t'eh feer shenn,"t'eh feer veg. T'eh feer shenn,",51.85,55.57,asr,97,51.64,55.79
+087621-013,,t'eh feer aeg t'eh feer vie,"T'eh feer aeg, T'eh feer vie.",57.04,60.34,asr,90,56.83,60.59
+087621-014,,t'eh feer ching shen,T'eh feer ching. Shen.,61.69,65.59,asr,100,61.45,65.78
+087621-015,,s'mie shen cha nel,"S'mie shen. Cha nel,",72.25,76.66,asr,100,72.04,76.85
+087621-016,,cha nel t'eh ching cha nel eh feer ching,"Cha nel, t'eh ching. Cha nel eh feer ching.",79.36,83.41,asr,100,79.15,83.60
+087621-017,,cha nel eh olk nish edyr s'mie shen,Cha nel eh olk nish edyr. S'mie shen.,84.64,88.15,asr,65,84.43,88.34

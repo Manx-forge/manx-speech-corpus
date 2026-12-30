@@ -1,37 +1,37 @@
-Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-085522-001,,unnid queig-jeig s'mie lhiam,0.40,3.61,asr,100,0.16,3.77
-085522-002,,s'mie lhiat gimman s'mie lesh bluckan-coshey,5.53,9.64,asr,100,5.29,9.86
-085522-003,,s'mie lhee gobbraghey s'mie lhiam gee,10.93,14.56,asr,100,10.72,14.78
-085522-004,,s'mie lhiam shooyl s'mie lhieu ushtey vea,15.64,19.48,asr,95,15.43,19.70
-085522-005,,s'mie lesh kerrin caashey s'mie lesh yn dooinney,20.53,24.49,asr,100,20.29,24.68
-085522-006,,mie lhiam gobbraghey mie lhiat shugyr,28.63,31.69,asr,97,28.39,31.91
-085522-007,,mie lesh soo mie lhee beaghey ayns y twoaie,33.19,36.94,asr,100,32.98,37.16
-085522-008,,mie lhiem eeast mie lhiat bainney,38.11,41.17,asr,91,37.90,41.36
-085522-009,,mie lhieu ushtey bea mie lhiat yuan gimman,42.34,46.36,asr,90,42.13,46.61
-085522-010,,mie lesh yn ven gee feill cha mie lhiam lhune,47.86,53.35,asr,100,47.62,53.60
-085522-011,,cha mie lhiat tey cha mie lesh berreen,54.52,57.97,asr,85,54.31,58.19
-085522-012,,cha mie lhee giu caffee cha mie lhiam shappal,58.99,62.77,asr,93,58.78,62.99
-085522-013,,cha mie dy iu feeyn gial cha mie lhieu feeyn jiarg,63.67,67.66,asr,100,63.46,67.88
-085522-014,,cha mie lesh jonee gobbraghey cha mie lesh yn moddey giu,68.56,72.85,asr,100,68.35,73.13
-085522-015,,nagh mie lhiam snaue nagh mie lhiat gimman,74.20,77.95,asr,100,73.99,78.17
-085522-016,,nagh mie lhiam shugyr nagh mie lhee arran,78.85,82.21,asr,90,78.64,82.46
-085522-017,,nagh mie lhiam yees nagh mie lhiat bainney,83.14,86.59,asr,100,82.93,86.78
-085522-018,,nagh mie lhieu lhune nagh mie lesh eli pronnagyn,87.31,91.09,asr,100,87.10,91.31
-085522-019,,share lhiam eeym share lhiat ushtey,94.60,97.72,asr,100,94.36,97.91
-085522-020,,share lesh gimman share lhee spollagyn,98.41,101.53,asr,100,98.20,101.78
-085522-021,,share lhien shooyl share lhieu roie,102.55,105.34,asr,83,102.34,105.59
-085522-022,,share lhieu cadley share lesh moirrey cairle,106.03,109.39,asr,37,105.82,109.64
-085522-023,,nhare lhiam ushtey nhare lhiat caffee,111.52,114.85,asr,100,111.31,115.07
-085522-024,,nhare lesh gimman nhare lhee spollagyn,116.23,119.65,asr,83,116.02,119.93
-085522-025,,nhare lhien shooyl nhare lhieu cloie cammag,120.91,124.60,asr,100,120.70,124.82
-085522-026,,nhare lhieu cadley nhare lesh moirrey feill vart,125.71,129.70,asr,89,125.50,129.89
-085522-027,,nhare lesh y moddey conneeyn cha nhare lhiam ushtey,131.08,136.66,asr,85,131.05,136.88
-085522-028,,cha nhare lhiat caffee cha nhare lesh gimman,137.50,141.07,asr,90,137.32,141.29
-085522-029,,cha nhare lhee spollagyn cha nhare lhien shooyl,141.94,145.48,asr,91,141.73,145.73
-085522-030,,cha nhare lhieu cloie cairtyn cha nhare lhieu cadley,146.35,150.34,asr,100,146.14,150.53
-085522-031,,cha nhare lesh moirrey feill vuc cha nhare lesh yn moddey conneeyn,151.36,156.04,asr,100,151.15,156.26
-085522-032,,nagh nhare lhiam oohyn nagh nhare lhiat caffee,158.14,161.53,asr,85,157.93,161.75
-085522-033,,nagh nhare lesh hene nagh nhare lhee spollagyn,162.34,165.85,asr,100,162.13,166.10
-085522-034,,nagh nhare lhien shooyl nagh nhare lhieu cloie stubbin,166.60,170.14,asr,100,166.36,170.36
-085522-035,,nagh nhare lhieu cadley nagh nhare lesh moirrey feill vart,171.25,175.81,asr,89,171.04,176.00
-085522-036,,nagh nhare lesh yn moddey bagoon,176.74,178.72,asr,100,176.53,178.94
+Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+085522-001,,unnid queig-jeig s'mie lhiam,"unnid queig-jeig. S'mie lhiam,",0.40,3.61,asr,100,0.16,3.77
+085522-002,,s'mie lhiat gimman s'mie lesh bluckan-coshey,"S'mie lhiat. Gimman. S'mie lesh bluckan-coshey,",5.53,9.64,asr,100,5.29,9.86
+085522-003,,s'mie lhee gobbraghey s'mie lhiam gee,S'mie lhee gobbraghey. S'mie lhiam gee.,10.93,14.56,asr,100,10.72,14.78
+085522-004,,s'mie lhiam shooyl s'mie lhieu ushtey vea,S'mie lhiam shooyl. S'mie lhieu. Ushtey vea.,15.64,19.48,asr,95,15.43,19.70
+085522-005,,s'mie lesh kerrin caashey s'mie lesh yn dooinney,S'mie lesh Kerrin caashey. S'mie lesh yn dooinney.,20.53,24.49,asr,100,20.29,24.68
+085522-006,,mie lhiam gobbraghey mie lhiat shugyr,Mie lhiam gobbraghey. Mie lhiat. Shugyr.,28.63,31.69,asr,97,28.39,31.91
+085522-007,,mie lesh soo mie lhee beaghey ayns y twoaie,"Mie lesh soo, Mie lhee beaghey ayns y twoaie.",33.19,36.94,asr,100,32.98,37.16
+085522-008,,mie lhiem eeast mie lhiat bainney,"Mie lhiem eeast. Mie lhiat, bainney.",38.11,41.17,asr,91,37.90,41.36
+085522-009,,mie lhieu ushtey bea mie lhiat yuan gimman,Mie lhieu. Ushtey. Bea. Mie lhiat. Yuan. Gimman.,42.34,46.36,asr,90,42.13,46.61
+085522-010,,mie lesh yn ven gee feill cha mie lhiam lhune,Mie lesh yn ven gee feill. Cha mie lhiam lhune.,47.86,53.35,asr,100,47.62,53.60
+085522-011,,cha mie lhiat tey cha mie lesh berreen,Cha mie lhiat tey. Cha mie lesh berreen.,54.52,57.97,asr,85,54.31,58.19
+085522-012,,cha mie lhee giu caffee cha mie lhiam shappal,Cha mie lhee giu. Caffee. Cha mie lhiam shappal.,58.99,62.77,asr,93,58.78,62.99
+085522-013,,cha mie dy iu feeyn gial cha mie lhieu feeyn jiarg,Cha mie dy iu feeyn gial. Cha mie lhieu. Feeyn jiarg.,63.67,67.66,asr,100,63.46,67.88
+085522-014,,cha mie lesh jonee gobbraghey cha mie lesh yn moddey giu,Cha mie lesh Jonee gobbraghey. Cha mie lesh yn moddey giu.,68.56,72.85,asr,100,68.35,73.13
+085522-015,,nagh mie lhiam snaue nagh mie lhiat gimman,Nagh mie lhiam snaue? Nagh mie lhiat gimman?,74.20,77.95,asr,100,73.99,78.17
+085522-016,,nagh mie lhiam shugyr nagh mie lhee arran,Nagh mie lhiam shugyr. Nagh mie lhee arran.,78.85,82.21,asr,90,78.64,82.46
+085522-017,,nagh mie lhiam yees nagh mie lhiat bainney,Nagh mie lhiam Yees. Nagh mie lhiat bainney?,83.14,86.59,asr,100,82.93,86.78
+085522-018,,nagh mie lhieu lhune nagh mie lesh eli pronnagyn,"Nagh mie lhieu lhune, Nagh mie lesh eli. Pronnagyn.",87.31,91.09,asr,100,87.10,91.31
+085522-019,,share lhiam eeym share lhiat ushtey,"Share lhiam eeym, Share lhiat ushtey.",94.60,97.72,asr,100,94.36,97.91
+085522-020,,share lesh gimman share lhee spollagyn,"Share lesh gimman, Share lhee spollagyn.",98.41,101.53,asr,100,98.20,101.78
+085522-021,,share lhien shooyl share lhieu roie,Share lhien shooyl. Share lhieu roie.,102.55,105.34,asr,83,102.34,105.59
+085522-022,,share lhieu cadley share lesh moirrey cairle,Share lhieu cadley. Share lesh Moirrey Cairle.,106.03,109.39,asr,37,105.82,109.64
+085522-023,,nhare lhiam ushtey nhare lhiat caffee,Nhare lhiam ushtey. Nhare lhiat caffee?,111.52,114.85,asr,100,111.31,115.07
+085522-024,,nhare lesh gimman nhare lhee spollagyn,Nhare lesh gimman. Nhare lhee spollagyn?,116.23,119.65,asr,83,116.02,119.93
+085522-025,,nhare lhien shooyl nhare lhieu cloie cammag,"Nhare lhien shooyl. Nhare lhieu, cloie. Cammag.",120.91,124.60,asr,100,120.70,124.82
+085522-026,,nhare lhieu cadley nhare lesh moirrey feill vart,Nhare lhieu cadley. Nhare lesh Moirrey feill vart.,125.71,129.70,asr,89,125.50,129.89
+085522-027,,nhare lesh y moddey conneeyn cha nhare lhiam ushtey,Nhare lesh y moddey conneeyn. Cha nhare lhiam ushtey.,131.08,136.66,asr,85,131.05,136.88
+085522-028,,cha nhare lhiat caffee cha nhare lesh gimman,Cha nhare lhiat caffee. Cha nhare lesh gimman.,137.50,141.07,asr,90,137.32,141.29
+085522-029,,cha nhare lhee spollagyn cha nhare lhien shooyl,Cha nhare lhee spollagyn. Cha nhare lhien shooyl.,141.94,145.48,asr,91,141.73,145.73
+085522-030,,cha nhare lhieu cloie cairtyn cha nhare lhieu cadley,"Cha nhare lhieu, cloie cairtyn. Cha nhare lhieu cadley.",146.35,150.34,asr,100,146.14,150.53
+085522-031,,cha nhare lesh moirrey feill vuc cha nhare lesh yn moddey conneeyn,Cha nhare lesh Moirrey feill vuc. Cha nhare lesh yn moddey conneeyn.,151.36,156.04,asr,100,151.15,156.26
+085522-032,,nagh nhare lhiam oohyn nagh nhare lhiat caffee,"Nagh nhare lhiam oohyn, Nagh nhare lhiat caffee,",158.14,161.53,asr,85,157.93,161.75
+085522-033,,nagh nhare lesh hene nagh nhare lhee spollagyn,"Nagh nhare lesh hene, Nagh nhare lhee spollagyn?",162.34,165.85,asr,100,162.13,166.10
+085522-034,,nagh nhare lhien shooyl nagh nhare lhieu cloie stubbin,"Nagh nhare lhien shooyl, Nagh nhare lhieu cloie stubbin.",166.60,170.14,asr,100,166.36,170.36
+085522-035,,nagh nhare lhieu cadley nagh nhare lesh moirrey feill vart,Nagh nhare lhieu cadley. Nagh nhare lesh Moirrey feill vart.,171.25,175.81,asr,89,171.04,176.00
+085522-036,,nagh nhare lesh yn moddey bagoon,Nagh nhare lesh yn moddey bagoon?,176.74,178.72,asr,100,176.53,178.94

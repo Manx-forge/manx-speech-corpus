@@ -1,24 +1,24 @@
-Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-085006-001,,lessoon tree c'raad,3.49,8.11,asr,19,3.22,8.21
-085006-002,,tra ta jonee gobbragh cooie ta geearree caffee,10.69,15.67,asr,91,10.48,15.86
-085006-003,,quoi ta geearree cloie bluckan coshey,18.22,20.20,asr,86,17.95,20.39
-085006-004,,c'red t'ou jannoo c'red t'eh jannoo,22.36,27.01,asr,72,22.15,27.23
-085006-005,,t'ee giu c'red t'ou cloie,29.23,32.77,asr,70,29.23,32.99
-085006-006,,ta moddey doo aym t'ad c'raad,36.58,40.60,asr,29,36.37,40.85
-085006-007,,ta thie gorrym echey ta gleashtan greiney eck,43.30,47.59,asr,94,43.09,47.78
-085006-008,,ta gaelg ain ta ram argid eu,49.36,53.80,asr,100,49.12,54.02
-085006-009,,ta folt oc ta dooinney beg ec moirrey,55.63,60.25,asr,84,55.42,60.47
-085006-010,,ta ben vooar ec y dooinney cha nel shiu dy row,62.02,66.97,asr,93,62.02,67.19
-085006-011,,cha nel caffee echey fo fys eck,68.56,72.76,asr,45,68.35,72.95
-085006-012,,vel fys ayd c'raad ta juan nagh vel fys echey c'red t'eh jannoo,74.29,80.56,asr,100,74.05,80.78
-085006-013,,nagh vel fys ayd quoi ta gobbragh argid,82.81,89.14,asr,85,82.57,89.36
-085006-014,,ta'n argid aym ta gleashtan tappee echey,91.42,96.04,asr,100,91.21,96.23
-085006-015,,ta'n gleashtan echey cha nel moddey eck,97.72,102.55,asr,89,97.51,102.77
-085006-016,,cha nel yn moddey eck fo moddey mooar ayd,103.63,107.62,asr,100,103.42,107.81
-085006-017,,vel yn moddey mooar ayd nagh vel,110.89,114.61,asr,76,110.65,114.80
-085006-018,,nagh vel yn thie oc yn thie,116.68,120.43,asr,93,116.44,120.59
-085006-019,,yn moddey ayd yn argid echey,122.20,125.95,asr,28,121.99,126.17
-085006-020,,ta'n dooinney gee ta'n ven aym ayns doolish,128.35,132.52,asr,93,128.11,132.71
-085006-021,,ta'n moddey echey cloie ta,133.90,138.04,asr,87,133.69,138.23
-085006-022,,ta moddey doo aym ta'n moddey gee,140.92,145.24,asr,83,140.92,145.43
-085006-023,,c'raad ta'n moddey echey c'red ta'n moddey gee,147.64,152.14,asr,84,147.43,152.36
+Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+085006-001,,lessoon tree c'raad,lessoon tree. C'raad,3.49,8.11,asr,19,3.22,8.21
+085006-002,,tra ta jonee gobbragh cooie ta geearree caffee,tra ta Jonee gobbragh cooie ta geearree caffee?,10.69,15.67,asr,91,10.48,15.86
+085006-003,,quoi ta geearree cloie bluckan coshey,Quoi ta geearree cloie? Bluckan coshey?,18.22,20.20,asr,86,17.95,20.39
+085006-004,,c'red t'ou jannoo c'red t'eh jannoo,C'red t'ou jannoo? C'red t'eh jannoo?,22.36,27.01,asr,72,22.15,27.23
+085006-005,,t'ee giu c'red t'ou cloie,T'ee giu. C'red t'ou cloie?,29.23,32.77,asr,70,29.23,32.99
+085006-006,,ta moddey doo aym t'ad c'raad,"Ta moddey doo aym, t'ad. C'raad",36.58,40.60,asr,29,36.37,40.85
+085006-007,,ta thie gorrym echey ta gleashtan greiney eck,ta thie gorrym echey? Ta gleashtan greiney eck.,43.30,47.59,asr,94,43.09,47.78
+085006-008,,ta gaelg ain ta ram argid eu,Ta Gaelg ain. Ta ram argid eu.,49.36,53.80,asr,100,49.12,54.02
+085006-009,,ta folt oc ta dooinney beg ec moirrey,"Ta folt oc. Ta dooinney beg ec Moirrey,",55.63,60.25,asr,84,55.42,60.47
+085006-010,,ta ben vooar ec y dooinney cha nel shiu dy row,Ta ben vooar ec y dooinney. Cha nel shiu dy row.,62.02,66.97,asr,93,62.02,67.19
+085006-011,,cha nel caffee echey fo fys eck,Cha nel caffee echey fo fys eck.,68.56,72.76,asr,45,68.35,72.95
+085006-012,,vel fys ayd c'raad ta juan nagh vel fys echey c'red t'eh jannoo,Vel fys ayd C'raad ta Juan? Nagh vel fys echey c'red t'eh jannoo?,74.29,80.56,asr,100,74.05,80.78
+085006-013,,nagh vel fys ayd quoi ta gobbragh argid,Nagh vel fys ayd quoi ta gobbragh argid?,82.81,89.14,asr,85,82.57,89.36
+085006-014,,ta'n argid aym ta gleashtan tappee echey,Ta'n argid aym ta gleashtan tappee echey.,91.42,96.04,asr,100,91.21,96.23
+085006-015,,ta'n gleashtan echey cha nel moddey eck,Ta'n gleashtan echey. Cha nel moddey eck.,97.72,102.55,asr,89,97.51,102.77
+085006-016,,cha nel yn moddey eck fo moddey mooar ayd,Cha nel yn moddey eck fo moddey mooar ayd.,103.63,107.62,asr,100,103.42,107.81
+085006-017,,vel yn moddey mooar ayd nagh vel,Vel yn moddey mooar ayd? Nagh vel?,110.89,114.61,asr,76,110.65,114.80
+085006-018,,nagh vel yn thie oc yn thie,Nagh vel yn thie oc? Yn thie,116.68,120.43,asr,93,116.44,120.59
+085006-019,,yn moddey ayd yn argid echey,yn moddey ayd? Yn argid echey.,122.20,125.95,asr,28,121.99,126.17
+085006-020,,ta'n dooinney gee ta'n ven aym ayns doolish,Ta'n dooinney gee. Ta'n ven aym ayns Doolish.,128.35,132.52,asr,93,128.11,132.71
+085006-021,,ta'n moddey echey cloie ta,Ta'n moddey echey cloie. Ta.,133.90,138.04,asr,87,133.69,138.23
+085006-022,,ta moddey doo aym ta'n moddey gee,"Ta moddey doo aym, ta'n moddey gee.",140.92,145.24,asr,83,140.92,145.43
+085006-023,,c'raad ta'n moddey echey c'red ta'n moddey gee,C'raad ta'n moddey echey? C'red ta'n moddey gee?,147.64,152.14,asr,84,147.43,152.36

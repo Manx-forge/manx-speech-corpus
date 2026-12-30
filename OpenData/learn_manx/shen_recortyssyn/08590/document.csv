@@ -1,24 +1,24 @@
-Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-08590-001,,cur gaelg er ny raaghyn shoh nane,1.93,5.89,asr,100,1.72,6.11
-08590-002,,yinnin goll agh ta my huyr ching,13.09,15.37,asr,100,12.88,15.59
-08590-003,,jees she went with,17.20,19.51,asr,41,16.99,20.30
-08590-004,,cha jinnagh ee gimman er y fa nagh vel gleashtan eck,25.39,28.51,asr,100,25.18,28.73
-08590-005,,tree jinnagh oo gee shen,30.07,37.75,asr,100,29.83,37.97
-08590-006,,walkal shoh nagh jinnagh ad shooyl dys y chapp,41.35,48.46,asr,94,41.14,48.65
-08590-007,,queig cre yinnagh shin,50.50,59.35,asr,55,50.26,59.51
-08590-008,,quoi yinnagh cooinaght yinnagh,68.47,80.95,asr,75,68.23,81.17
-08590-009,,yn ven roie agh t'ee ro skee,80.98,83.77,asr,61,80.77,83.99
-08590-010,,nagh jinnagh ad geddyn baase er y clieau nuy,93.31,97.96,asr,100,93.10,98.18
-08590-011,,t'eh fastyr mie cha jinnagh ad shooyl ny smoo tappee na mish,99.34,107.41,asr,95,99.10,107.63
-08590-012,,jea cha jinnin,109.00,119.11,asr,60,108.79,119.30
-08590-013,,goll ansherbee share lhiam smookal,119.11,122.32,asr,89,118.90,122.54
-08590-014,,nane-jeig yinnagh oo,124.54,133.33,asr,83,124.33,133.52
-08590-015,,daa-yeig,137.23,137.77,asr,64,134.65,137.96
-08590-016,,cha jinnagh ee roie,145.84,146.80,asr,74,139.15,147.02
-08590-017,,as cha beagh ee skee tree-jeig,147.37,151.24,asr,100,147.16,151.43
-08590-018,,as daeed as veagh ee er n'gheddyn baase,153.85,163.51,asr,80,153.67,163.73
-08590-019,,kiare-jeig shee,165.22,167.74,asr,81,165.01,169.37
-08590-020,,as yinnagh ee geddyn baase queig-jeig,176.02,180.43,asr,100,175.84,180.62
-08590-021,,nagh beagh oo ching shey-jeig,190.48,195.10,asr,59,190.27,195.29
-08590-022,,shiaght-jeig depressed,206.62,211.15,asr,57,206.41,211.34
-08590-023,,feed nearey nearey agh va'n vuc ghoo orrym,215.23,218.11,asr,25,214.99,218.30
+Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+08590-001,,cur gaelg er ny raaghyn shoh nane,cur Gaelg er ny raaghyn shoh. Nane,1.93,5.89,asr,100,1.72,6.11
+08590-002,,yinnin goll agh ta my huyr ching,"yinnin goll, agh ta my huyr ching",13.09,15.37,asr,100,12.88,15.59
+08590-003,,jees she went with,jees. She went with.,17.20,19.51,asr,41,16.99,20.30
+08590-004,,cha jinnagh ee gimman er y fa nagh vel gleashtan eck,Cha jinnagh ee gimman er y fa nagh vel gleashtan eck,25.39,28.51,asr,100,25.18,28.73
+08590-005,,tree jinnagh oo gee shen,tree. Jinnagh oo gee shen?,30.07,37.75,asr,100,29.83,37.97
+08590-006,,walkal shoh nagh jinnagh ad shooyl dys y chapp,"Walkal shoh, nagh jinnagh ad shooyl dys y chapp",41.35,48.46,asr,94,41.14,48.65
+08590-007,,queig cre yinnagh shin,queig. Cre yinnagh shin?,50.50,59.35,asr,55,50.26,59.51
+08590-008,,quoi yinnagh cooinaght yinnagh,Quoi yinnagh cooinaght? Yinnagh,68.47,80.95,asr,75,68.23,81.17
+08590-009,,yn ven roie agh t'ee ro skee,yn ven roie? Agh t'ee ro skee,80.98,83.77,asr,61,80.77,83.99
+08590-010,,nagh jinnagh ad geddyn baase er y clieau nuy,nagh jinnagh ad geddyn baase er y clieau nuy.,93.31,97.96,asr,100,93.10,98.18
+08590-011,,t'eh fastyr mie cha jinnagh ad shooyl ny smoo tappee na mish,"T'eh fastyr mie, Cha jinnagh ad shooyl ny smoo tappee na mish",99.34,107.41,asr,95,99.10,107.63
+08590-012,,jea cha jinnin,jea. Cha jinnin,109.00,119.11,asr,60,108.79,119.30
+08590-013,,goll ansherbee share lhiam smookal,"goll. Ansherbee, share lhiam smookal",119.11,122.32,asr,89,118.90,122.54
+08590-014,,nane-jeig yinnagh oo,"nane-jeig, Yinnagh oo",124.54,133.33,asr,83,124.33,133.52
+08590-015,,daa-yeig,daa-yeig.,137.23,137.77,asr,64,134.65,137.96
+08590-016,,cha jinnagh ee roie,"Cha jinnagh ee roie,",145.84,146.80,asr,74,139.15,147.02
+08590-017,,as cha beagh ee skee tree-jeig,as cha beagh ee skee tree-jeig,147.37,151.24,asr,100,147.16,151.43
+08590-018,,as daeed as veagh ee er n'gheddyn baase,"as daeed, As veagh ee er n'gheddyn baase",153.85,163.51,asr,80,153.67,163.73
+08590-019,,kiare-jeig shee,"kiare-jeig shee,",165.22,167.74,asr,81,165.01,169.37
+08590-020,,as yinnagh ee geddyn baase queig-jeig,"as yinnagh ee geddyn baase. Queig-jeig,",176.02,180.43,asr,100,175.84,180.62
+08590-021,,nagh beagh oo ching shey-jeig,"Nagh beagh oo ching? Shey-jeig,",190.48,195.10,asr,59,190.27,195.29
+08590-022,,shiaght-jeig depressed,"shiaght-jeig, depressed",206.62,211.15,asr,57,206.41,211.34
+08590-023,,feed nearey nearey agh va'n vuc ghoo orrym,"feed nearey, nearey, agh va'n vuc ghoo orrym.",215.23,218.11,asr,25,214.99,218.30

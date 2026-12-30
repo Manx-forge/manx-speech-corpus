@@ -1,19 +1,19 @@
-Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-087279-001,,quoi uss mish david ayns doolish jea,0.21,2.97,asr,80,0.00,3.20
-087279-002,,shoprite cha row mee nagh row ayns aym's as cha row mee ayns rhumsaa as va mee ayns doolish jea agh cha row mee ayns shoprite,4.18,12.28,asr,86,3.94,12.47
-087279-003,,kys t'ou feer vie gura mie ayd row juan ayns doolish jea cha row,14.20,18.76,asr,84,13.96,19.01
-087279-004,,v'eh ayns colby nagh row eh ayns doolish cha row agh v'eh ayns colby shen quaagh,20.47,26.08,asr,100,20.32,26.27
-087279-005,,kys t'ou mie dy liooar gura mie ayd,28.15,30.16,asr,100,27.91,30.35
-087279-006,,cha row agh va mee skee row oo skee moghrey jea cha row,32.11,36.43,asr,84,30.91,36.65
-087279-007,,row oo skee riyr va mee skee agglagh riyr as mish va mee skee riyr,37.15,42.25,asr,88,37.15,42.47
-087279-008,,quoi uss mish voirrey row oo,44.56,46.75,asr,55,44.35,46.91
-087279-009,,va mee scooyrit agglagh row ayns y thie-bane cha row,47.98,51.94,asr,70,47.89,52.19
-087279-010,,cha row mee ayns y tourey as cha row mee scooyrit,54.22,56.83,asr,76,52.87,57.02
-087279-011,,kys t'ou castreycair gura mie ayd,59.53,61.72,asr,100,59.29,61.94
-087279-012,,row oo maynrey jea va mee maynrey jeih r'ou tarroogh va mee tarroogh agglagh,62.29,67.42,asr,85,62.05,67.61
-087279-013,,nagh row oo skee riyr va mee tarroogh jea agh cha row mee skee riyr,67.99,72.25,asr,100,67.78,72.50
-087279-014,,cha row jamys maynrey jeh nagh row cha row v'eh corree,73.48,77.59,asr,100,73.24,77.81
-087279-015,,oo corree cha row mee corree agh va jamys corree row jamys tarroogh jea v'eh tarroogh agglagh as uss hene,78.07,85.18,asr,94,78.07,85.40
-087279-016,,va mee beggan tarroogh va ayns purt le moirrey jea va mee ro bog cha row eh,86.44,93.07,asr,92,86.20,93.29
-087279-017,,cha row mee chrauee cha row ee ayns purt chiarn moghrey jea cha row eh ayns purt le moirrey,94.27,99.64,asr,89,94.03,99.89
-087279-018,,hie jea cha row mee voghree v'ee juan cha row juan tarroogh jea atreih nagh row er y traie moghrey jea agh cha row mee fastyr,101.17,111.67,asr,83,101.14,111.86
+Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+087279-001,,quoi uss mish david ayns doolish jea,Quoi uss? Mish David ayns Doolish jea?,0.21,2.97,asr,80,0.00,3.20
+087279-002,,shoprite cha row mee nagh row ayns aym's as cha row mee ayns rhumsaa as va mee ayns doolish jea agh cha row mee ayns shoprite,"Shoprite? Cha row mee, Nagh row ayns aym's, As cha row mee ayns Rhumsaa. As va mee ayns Doolish jea, agh cha row mee ayns Shoprite.",4.18,12.28,asr,86,3.94,12.47
+087279-003,,kys t'ou feer vie gura mie ayd row juan ayns doolish jea cha row,"Kys t'ou feer vie? Gura mie ayd. Row Juan ayns Doolish jea? Cha row,",14.20,18.76,asr,84,13.96,19.01
+087279-004,,v'eh ayns colby nagh row eh ayns doolish cha row agh v'eh ayns colby shen quaagh,"V'eh ayns Colby, Nagh row eh ayns Doolish. Cha row, agh v'eh ayns Colby shen quaagh.",20.47,26.08,asr,100,20.32,26.27
+087279-005,,kys t'ou mie dy liooar gura mie ayd,Kys t'ou mie dy liooar? Gura mie ayd?,28.15,30.16,asr,100,27.91,30.35
+087279-006,,cha row agh va mee skee row oo skee moghrey jea cha row,"Cha row, agh va mee skee. Row oo skee moghrey jea? Cha row.",32.11,36.43,asr,84,30.91,36.65
+087279-007,,row oo skee riyr va mee skee agglagh riyr as mish va mee skee riyr,Row oo skee riyr? Va mee skee agglagh riyr. As mish. Va mee skee riyr.,37.15,42.25,asr,88,37.15,42.47
+087279-008,,quoi uss mish voirrey row oo,Quoi uss? Mish? Voirrey? Row oo?,44.56,46.75,asr,55,44.35,46.91
+087279-009,,va mee scooyrit agglagh row ayns y thie-bane cha row,Va mee scooyrit agglagh. Row ayns y thie-bane? Cha row.,47.98,51.94,asr,70,47.89,52.19
+087279-010,,cha row mee ayns y tourey as cha row mee scooyrit,"Cha row mee ayns y tourey, as cha row mee scooyrit.",54.22,56.83,asr,76,52.87,57.02
+087279-011,,kys t'ou castreycair gura mie ayd,Kys t'ou castreycair? Gura mie ayd.,59.53,61.72,asr,100,59.29,61.94
+087279-012,,row oo maynrey jea va mee maynrey jeih r'ou tarroogh va mee tarroogh agglagh,Row oo maynrey jea? Va mee maynrey jeih. R'ou tarroogh. Va mee tarroogh agglagh.,62.29,67.42,asr,85,62.05,67.61
+087279-013,,nagh row oo skee riyr va mee tarroogh jea agh cha row mee skee riyr,"Nagh row oo skee riyr? Va mee tarroogh jea, agh cha row mee skee riyr.",67.99,72.25,asr,100,67.78,72.50
+087279-014,,cha row jamys maynrey jeh nagh row cha row v'eh corree,"Cha row Jamys maynrey jeh. Nagh row? Cha row, v'eh corree,",73.48,77.59,asr,100,73.24,77.81
+087279-015,,oo corree cha row mee corree agh va jamys corree row jamys tarroogh jea v'eh tarroogh agglagh as uss hene,"oo corree. Cha row mee corree, agh va Jamys corree. Row Jamys tarroogh jea? V'eh tarroogh agglagh as uss hene.",78.07,85.18,asr,94,78.07,85.40
+087279-016,,va mee beggan tarroogh va ayns purt le moirrey jea va mee ro bog cha row eh,Va mee beggan tarroogh. Va ayns Purt le Moirrey jea. Va mee ro bog. Cha row eh.,86.44,93.07,asr,92,86.20,93.29
+087279-017,,cha row mee chrauee cha row ee ayns purt chiarn moghrey jea cha row eh ayns purt le moirrey,"Cha row mee chrauee. Cha row ee ayns Purt Chiarn, moghrey jea. Cha row eh ayns Purt le Moirrey",94.27,99.64,asr,89,94.03,99.89
+087279-018,,hie jea cha row mee voghree v'ee juan cha row juan tarroogh jea atreih nagh row er y traie moghrey jea agh cha row mee fastyr,hie jea. Cha row mee voghree. V'ee Juan. Cha row Juan tarroogh jea. Atreih. Nagh row? Er y traie. Moghrey jea. Agh cha row mee fastyr.,101.17,111.67,asr,83,101.14,111.86

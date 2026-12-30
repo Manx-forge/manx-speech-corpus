@@ -1,8 +1,8 @@
-Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-081203-001,,yn sterrym mooar jemayrt shoh chaie va mannin goit seose ayns yn sterrym mooar,0.91,7.33,asr,86,0.67,7.55
-081203-002,,voish ooilley ny ellanyn britaanagh er mullagh sniaul ec nuy er y chlag lurg munlaa,9.16,15.76,asr,63,9.16,15.98
-081203-003,,ram bleeantyn roshtyn keead,16.39,18.73,asr,56,16.18,18.89
-081203-004,,eh sheese,19.66,22.30,asr,0,19.45,22.52
-081203-005,,lord ny hellanyn as va'n baatey bree voish sostyn,23.23,26.65,asr,81,23.20,26.87
-081203-006,,cha nee ayns ymmodee boallyn,28.99,31.54,asr,68,27.52,31.73
-081203-007,,saggyrt jeh ny thieyn as va kuse dy leih gortit,32.53,36.67,asr,72,32.26,37.01
+Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+081203-001,,yn sterrym mooar jemayrt shoh chaie va mannin goit seose ayns yn sterrym mooar,"yn sterrym mooar Jemayrt shoh chaie, Va Mannin goit seose ayns yn sterrym mooar",0.91,7.33,asr,86,0.67,7.55
+081203-002,,voish ooilley ny ellanyn britaanagh er mullagh sniaul ec nuy er y chlag lurg munlaa,voish ooilley ny ellanyn Britaanagh er mullagh Sniaul ec nuy er y chlag. Lurg munlaa,9.16,15.76,asr,63,9.16,15.98
+081203-003,,ram bleeantyn roshtyn keead,ram bleeantyn roshtyn keead,16.39,18.73,asr,56,16.18,18.89
+081203-004,,eh sheese,eh sheese,19.66,22.30,asr,0,19.45,22.52
+081203-005,,lord ny hellanyn as va'n baatey bree voish sostyn,"Lord ny Hellanyn, as va'n baatey bree voish Sostyn.",23.23,26.65,asr,81,23.20,26.87
+081203-006,,cha nee ayns ymmodee boallyn,Cha nee ayns ymmodee boallyn,28.99,31.54,asr,68,27.52,31.73
+081203-007,,saggyrt jeh ny thieyn as va kuse dy leih gortit,saggyrt jeh ny thieyn. As va kuse dy leih gortit,32.53,36.67,asr,72,32.26,37.01

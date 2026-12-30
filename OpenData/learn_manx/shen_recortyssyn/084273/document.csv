@@ -1,13 +1,13 @@
-Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-084273-001,,cur gaelg er ny raaghyn shoh nane,1.78,5.38,asr,100,1.57,5.60
-084273-002,,jees ta'n ven fo'n ghleashtan tree,14.23,25.18,asr,82,13.99,25.37
-084273-003,,ta mee jeeaghyn er yn chuyr echey dy howse,32.80,38.89,asr,82,32.56,39.08
-084273-004,,t'ad ec y thie shoh,43.12,48.76,asr,95,42.88,48.77
-084273-005,,gys y chiarn shey,53.74,56.29,asr,35,53.53,56.54
-084273-006,,dy howse t'eh er mullagh y thie,58.39,65.02,asr,36,58.15,65.24
-084273-007,,the pig is on the telephone ta'n vuc er y chellvane,68.62,77.14,asr,62,68.41,77.36
-084273-008,,hoght ta mee ec bun yn wheeyl nuy,78.73,91.21,asr,100,78.52,91.43
-084273-009,,jeih nane-jeig,101.41,113.92,asr,100,101.20,114.11
-084273-010,,daa-yeig house,125.35,128.71,asr,67,125.11,128.90
-084273-011,,tree-jeig cha mie lesh yn ven da,135.94,145.78,asr,57,135.73,145.79
-084273-012,,kiare-jeig queig-jeig,148.09,159.82,asr,94,147.85,160.04
+Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+084273-001,,cur gaelg er ny raaghyn shoh nane,cur Gaelg er ny raaghyn shoh. Nane,1.78,5.38,asr,100,1.57,5.60
+084273-002,,jees ta'n ven fo'n ghleashtan tree,jees ta'n ven fo'n ghleashtan tree.,14.23,25.18,asr,82,13.99,25.37
+084273-003,,ta mee jeeaghyn er yn chuyr echey dy howse,Ta mee jeeaghyn er yn chuyr echey dy howse,32.80,38.89,asr,82,32.56,39.08
+084273-004,,t'ad ec y thie shoh,T'ad ec y thie shoh,43.12,48.76,asr,95,42.88,48.77
+084273-005,,gys y chiarn shey,gys y Chiarn. Shey,53.74,56.29,asr,35,53.53,56.54
+084273-006,,dy howse t'eh er mullagh y thie,dy howse. T'eh er mullagh y thie.,58.39,65.02,asr,36,58.15,65.24
+084273-007,,the pig is on the telephone ta'n vuc er y chellvane,The pig is on the telephone. Ta'n vuc er y chellvane,68.62,77.14,asr,62,68.41,77.36
+084273-008,,hoght ta mee ec bun yn wheeyl nuy,"hoght. Ta mee ec bun yn Wheeyl, nuy",78.73,91.21,asr,100,78.52,91.43
+084273-009,,jeih nane-jeig,jeih nane-jeig,101.41,113.92,asr,100,101.20,114.11
+084273-010,,daa-yeig house,"daa-yeig, house,",125.35,128.71,asr,67,125.11,128.90
+084273-011,,tree-jeig cha mie lesh yn ven da,tree-jeig cha mie lesh yn ven da.,135.94,145.78,asr,57,135.73,145.79
+084273-012,,kiare-jeig queig-jeig,"Kiare-jeig, queig-jeig,",148.09,159.82,asr,94,147.85,160.04

@@ -1,19 +1,19 @@
-Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-085088-001,,lessoon shey s'mie lhiam,2.29,6.40,asr,100,2.05,6.41
-085088-002,,at ooyllyn s'mie lesh caashey,8.71,11.65,asr,50,8.71,11.84
-085088-003,,yee praaseyn s'mie lhiam spollagyn,13.36,16.78,asr,74,13.21,16.97
-085088-004,,iu shalmaneyn eu corranyn bwee,18.49,22.78,asr,87,18.28,23.00
-085088-005,,lesh juan bainney lesh yn ven bainney ny baa doo,24.55,29.62,asr,77,24.34,29.84
-085088-006,,cha mie lhiam goll magh ayns doolish,32.53,34.69,asr,100,32.32,34.88
-085088-007,,cha mie lhiat gee peetsey cha mie lesh y ven,36.34,40.87,asr,98,36.10,41.09
-085088-008,,cha mie cha mie yn moddey echey,41.47,46.12,asr,100,41.47,46.34
-085088-009,,cha mie eshyn voddey echey shen mie lhiam yn folt ayd,48.22,54.76,asr,95,48.22,54.95
-085088-010,,mie lhiat gimman mie lesh gee moghrey jedoonee,56.80,61.51,asr,100,56.59,61.73
-085088-011,,mie lhee yn carrey ayd mie lesh yn chied echey gee ram yee,63.04,68.56,asr,67,62.83,68.57
-085088-012,,nagh mie lhiam yn thie shoh nagh mie lhiat ny clane echey,72.82,77.95,asr,93,72.61,78.14
-085088-013,,nagh mie lesh praaseyn yn chiaghtin shoh,79.96,82.27,asr,100,79.75,82.49
-085088-014,,nagh mie lhee cloie bluckan-coshey nagh mie lesh moirrey kiaull,84.28,89.35,asr,100,84.07,89.57
-085088-015,,c'red s'mie lhiat c'red s'mie lhee cloie,91.69,95.56,asr,57,91.69,95.78
-085088-016,,c'raad s'mie lesh gee c'raad s'mie lhiu taggloo,97.51,101.80,asr,100,97.27,102.02
-085088-017,,quoi s'mie lesh praaseyn quoi s'mie lesh geaishtagh rish abba,103.63,109.03,asr,84,103.39,109.04
-085088-018,,cuin s'mie lhiat goll magh,110.77,112.39,asr,76,110.53,112.61
+Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+085088-001,,lessoon shey s'mie lhiam,lessoon shey. S'mie lhiam,2.29,6.40,asr,100,2.05,6.41
+085088-002,,at ooyllyn s'mie lesh caashey,at ooyllyn. S'mie lesh caashey,8.71,11.65,asr,50,8.71,11.84
+085088-003,,yee praaseyn s'mie lhiam spollagyn,Yee praaseyn. S'mie lhiam spollagyn.,13.36,16.78,asr,74,13.21,16.97
+085088-004,,iu shalmaneyn eu corranyn bwee,Iu shalmaneyn eu corranyn bwee.,18.49,22.78,asr,87,18.28,23.00
+085088-005,,lesh juan bainney lesh yn ven bainney ny baa doo,"Lesh Juan Bainney, lesh yn ven bainney ny baa doo.",24.55,29.62,asr,77,24.34,29.84
+085088-006,,cha mie lhiam goll magh ayns doolish,Cha mie lhiam goll magh ayns Doolish.,32.53,34.69,asr,100,32.32,34.88
+085088-007,,cha mie lhiat gee peetsey cha mie lesh y ven,"Cha mie lhiat gee peetsey. Cha mie lesh y ven,",36.34,40.87,asr,98,36.10,41.09
+085088-008,,cha mie cha mie yn moddey echey,Cha mie cha mie yn moddey echey.,41.47,46.12,asr,100,41.47,46.34
+085088-009,,cha mie eshyn voddey echey shen mie lhiam yn folt ayd,Cha mie. Eshyn Voddey echey. Shen. Mie lhiam yn folt ayd.,48.22,54.76,asr,95,48.22,54.95
+085088-010,,mie lhiat gimman mie lesh gee moghrey jedoonee,"Mie lhiat. Gimman. Mie lesh gee, Moghrey Jedoonee.",56.80,61.51,asr,100,56.59,61.73
+085088-011,,mie lhee yn carrey ayd mie lesh yn chied echey gee ram yee,Mie lhee yn carrey ayd. Mie lesh yn chied echey. Gee ram Yee.,63.04,68.56,asr,67,62.83,68.57
+085088-012,,nagh mie lhiam yn thie shoh nagh mie lhiat ny clane echey,Nagh mie lhiam yn thie shoh. Nagh mie lhiat ny clane echey?,72.82,77.95,asr,93,72.61,78.14
+085088-013,,nagh mie lesh praaseyn yn chiaghtin shoh,Nagh mie lesh praaseyn yn chiaghtin shoh?,79.96,82.27,asr,100,79.75,82.49
+085088-014,,nagh mie lhee cloie bluckan-coshey nagh mie lesh moirrey kiaull,Nagh mie lhee cloie. Bluckan-coshey? Nagh mie lesh Moirrey Kiaull?,84.28,89.35,asr,100,84.07,89.57
+085088-015,,c'red s'mie lhiat c'red s'mie lhee cloie,C'red s'mie lhiat? C'red s'mie lhee cloie?,91.69,95.56,asr,57,91.69,95.78
+085088-016,,c'raad s'mie lesh gee c'raad s'mie lhiu taggloo,C'raad s'mie lesh gee? C'raad s'mie lhiu taggloo?,97.51,101.80,asr,100,97.27,102.02
+085088-017,,quoi s'mie lesh praaseyn quoi s'mie lesh geaishtagh rish abba,Quoi s'mie lesh praaseyn? Quoi s'mie lesh geaishtagh rish? Abba?,103.63,109.03,asr,84,103.39,109.04
+085088-018,,cuin s'mie lhiat goll magh,Cuin s'mie lhiat? Goll magh?,110.77,112.39,asr,76,110.53,112.61

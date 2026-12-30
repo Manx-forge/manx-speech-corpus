@@ -1,18 +1,18 @@
-Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-081385-000018,,jees fastyr mie eu vainshter quilliam,2.08,5.83,asr,92,1.90,6.05
-081385-000019,,fastyr mie yuan bhoy nagh vel oo goll dy scoill,8.26,12.34,asr,96,8.05,12.56
-081385-000020,,cha nel ta laa feailley ain,13.12,15.19,asr,12,12.88,15.38
-081385-000021,,s'mie shen as ta,15.94,18.07,asr,94,15.73,18.26
-081385-000022,,row ayn ta laa braew grianagh,19.93,22.96,asr,55,19.93,23.15
-081385-000023,,cre shen t'ou gra cha nel mee clashtyn,24.13,27.34,asr,95,23.92,27.53
-081385-000024,,eh ta mee gra dy vel eh braew grianagh ayn ta,27.64,32.08,asr,76,27.64,32.27
-081385-000025,,ta feayr c'raad ta'n ish,33.58,36.58,asr,45,33.58,36.59
-081385-000026,,juan t'eh ersooyl ayns liverpool,36.94,39.73,asr,52,36.79,39.95
-081385-000027,,c'red t'ou jannoo shen ta kionnaghey cabbyl,40.75,43.90,asr,82,40.54,44.12
-081385-000028,,agh nagh vel daa chabbyl echey ta agh ta'n cabbyl doo gaase shen,45.49,51.31,asr,55,45.28,51.53
-081385-000029,,ta mee clashtyn dy vel cabbil noa ec y valley skeg neesht,53.02,57.37,asr,97,52.78,57.59
-081385-000030,,va mee clashtyn jeh dy row cabbyl mooar glass echey,58.42,61.93,asr,83,58.21,62.12
-081385-000031,,quoi shen er y clieau she tom pherick,63.85,68.50,asr,66,63.61,68.75
-081385-000032,,t'ou fakin ta cur shilley er ny kirree echey,69.58,73.42,asr,94,69.40,73.67
-081385-000033,,cha nel monney kirree echey cha nel monney,74.38,78.04,asr,76,74.38,78.26
-081385-000034,,va ram caillt ayns y sniaghtey,79.09,81.49,asr,100,78.85,81.68
+Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+081385-000018,,jees fastyr mie eu vainshter quilliam,"jees. Fastyr mie eu, Vainshter Quilliam,",2.08,5.83,asr,92,1.90,6.05
+081385-000019,,fastyr mie yuan bhoy nagh vel oo goll dy scoill,"Fastyr mie, Yuan bhoy. Nagh vel oo goll dy scoill?",8.26,12.34,asr,96,8.05,12.56
+081385-000020,,cha nel ta laa feailley ain,"Cha nel. Ta laa feailley ain,",13.12,15.19,asr,12,12.88,15.38
+081385-000021,,s'mie shen as ta,S'mie shen. As ta,15.94,18.07,asr,94,15.73,18.26
+081385-000022,,row ayn ta laa braew grianagh,row ayn. Ta laa braew grianagh.,19.93,22.96,asr,55,19.93,23.15
+081385-000023,,cre shen t'ou gra cha nel mee clashtyn,Cre shen t'ou gra? Cha nel mee clashtyn,24.13,27.34,asr,95,23.92,27.53
+081385-000024,,eh ta mee gra dy vel eh braew grianagh ayn ta,"eh. Ta mee gra dy vel eh braew grianagh ayn. Ta,",27.64,32.08,asr,76,27.64,32.27
+081385-000025,,ta feayr c'raad ta'n ish,ta feayr. C'raad ta'n ish?,33.58,36.58,asr,45,33.58,36.59
+081385-000026,,juan t'eh ersooyl ayns liverpool,Juan. T'eh ersooyl ayns Liverpool.,36.94,39.73,asr,52,36.79,39.95
+081385-000027,,c'red t'ou jannoo shen ta kionnaghey cabbyl,C'red t'ou jannoo shen? Ta kionnaghey cabbyl?,40.75,43.90,asr,82,40.54,44.12
+081385-000028,,agh nagh vel daa chabbyl echey ta agh ta'n cabbyl doo gaase shen,Agh nagh vel daa chabbyl echey? Ta. Agh ta'n cabbyl doo gaase shen.,45.49,51.31,asr,55,45.28,51.53
+081385-000029,,ta mee clashtyn dy vel cabbil noa ec y valley skeg neesht,Ta mee clashtyn dy vel cabbil noa ec y valley skeg neesht.,53.02,57.37,asr,97,52.78,57.59
+081385-000030,,va mee clashtyn jeh dy row cabbyl mooar glass echey,Va mee clashtyn jeh dy row cabbyl mooar glass echey.,58.42,61.93,asr,83,58.21,62.12
+081385-000031,,quoi shen er y clieau she tom pherick,Quoi shen er y clieau? She Tom Pherick,63.85,68.50,asr,66,63.61,68.75
+081385-000032,,t'ou fakin ta cur shilley er ny kirree echey,t'ou fakin ta cur shilley er ny kirree echey.,69.58,73.42,asr,94,69.40,73.67
+081385-000033,,cha nel monney kirree echey cha nel monney,"Cha nel monney kirree echey, Cha nel monney.",74.38,78.04,asr,76,74.38,78.26
+081385-000034,,va ram caillt ayns y sniaghtey,Va ram caillt ayns y sniaghtey,79.09,81.49,asr,100,78.85,81.68

@@ -1,28 +1,28 @@
-Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-02731-001,,so vaik oo peiagh erbee roie ghooinney honnick mee robert dy,5.59,9.94,asr,73,5.32,10.04
-02731-002,,vac dy jarroo honnick c'raad honnick oo reddyn,11.20,14.38,asr,65,10.93,14.63
-02731-003,,dys y thie-fillym mie dy liooar nish ta mee toiggal nish ta mee toiggal,15.34,19.15,asr,90,15.22,19.34
-02731-004,,quoi elley honnick oo riyr cha naik mee peiagh erbee elley,19.87,24.19,asr,95,19.60,24.35
-02731-005,,shen ooilley ooilley mie dy liooar as cre mychione jesarn quoi oddagh oo jus ayn,24.73,29.35,asr,76,24.73,29.51
-02731-006,,honnick mee ram sleih ayns doolish jesarn mie dy liooar as oie jesarn back oo monney sleih oie jesarn,30.43,37.33,asr,93,30.16,37.52
-02731-007,,er y fa nagh ren mee goll magh moghree ren oo tannaghtyn sthie,38.53,42.13,asr,85,38.29,42.29
-02731-008,,feer vie as vaik oo fillym erbee dvd ec yn jerrey shiaghtin,42.73,47.41,asr,93,42.46,47.57
-02731-009,,honnick honnick mee fillym mie ec y jerrey shiaghtin mie dy liooar cre honnick oo,49.21,53.92,asr,100,48.97,53.93
-02731-010,,honnick mee ta'n ennym jarroodit aym agh v'eh,55.18,58.27,asr,100,54.91,58.43
-02731-011,,well by vie lhiam jeeaghyn er tra v'eh,59.95,62.08,asr,42,59.68,62.18
-02731-012,,mie dy liooar as jagh oo dys purt ny hinshey jesarn ghooinney,63.46,67.93,asr,93,63.19,68.09
-02731-013,,hie mee er y varroose as vaik oo yn moddey doo ayns,68.53,73.24,asr,78,68.26,73.40
-02731-014,,purt ny hinshey cha naik agh cheayll mee eh,74.08,77.53,asr,100,73.81,77.54
-02731-015,,feer vie feer vie mie dy liooar as cre mychione oie oie jedoonee gow my leshtal,79.06,85.09,asr,92,78.79,85.25
-02731-016,,jeheiney vaik oo peiagh erbee oie jeheiney,85.78,88.24,asr,0,85.51,88.46
-02731-017,,cha naik mee peiagh erbee symoil oie jeheiney,90.25,92.44,asr,85,90.04,92.60
-02731-018,,mie dy liooar feer vie s'mie shen,93.37,95.68,asr,100,93.10,95.87
-02731-019,,cre honnick oo jeh jea honnick mee,96.76,99.31,asr,97,96.52,99.47
-02731-020,,feer vie as c'raad honnick oo phil honnick mee phil ec thie phillie ayns limo as v'eh,100.27,105.49,asr,60,100.00,105.62
-02731-021,,feer vie as nagh row peiagh erbee elley ayns,106.18,110.14,asr,100,105.91,110.30
-02731-022,,honnick honnick honnick mee annie so ren mee loayrt rish annie as ren mee loayrt rish,112.15,117.13,asr,100,111.31,117.29
-02731-023,,philie ayns gaelg s'mie shen as nagh oo monney sleih ec y jerrey shiaghtin cha vaik cha vaik mee peiagh erbee dy jarroo ren mee tannaghtyn sthie honnick,117.64,128.29,asr,84,117.58,128.48
-02731-024,,honnick mee my lught-thie t'ou toiggal ta mee toiggal my ven as honnick mee my vac but shen ooilley ren mee tannaghtyn sthie honnick mee yn chellveeish shen honnick mee,128.08,137.74,asr,90,128.08,137.87
-02731-025,,shen ghooinney moylley quoi honnick oo er y chellveeish,138.79,141.82,asr,81,138.55,141.83
-02731-026,,well honnick mee gynnys,142.39,144.49,asr,57,142.12,144.65
-02731-027,,vie as v'eh yindyssagh shen v'eh,147.04,149.83,asr,26,146.80,149.99
+Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+02731-001,,so vaik oo peiagh erbee roie ghooinney honnick mee robert dy,So vaik oo peiagh erbee roie ghooinney? Honnick mee Robert dy,5.59,9.94,asr,73,5.32,10.04
+02731-002,,vac dy jarroo honnick c'raad honnick oo reddyn,"vac, dy jarroo. Honnick, C'raad honnick oo reddyn",11.20,14.38,asr,65,10.93,14.63
+02731-003,,dys y thie-fillym mie dy liooar nish ta mee toiggal nish ta mee toiggal,"dys y thie-fillym? Mie dy liooar. Nish ta mee toiggal, Nish ta mee toiggal.",15.34,19.15,asr,90,15.22,19.34
+02731-004,,quoi elley honnick oo riyr cha naik mee peiagh erbee elley,Quoi elley honnick oo riyr? Cha naik mee peiagh erbee elley.,19.87,24.19,asr,95,19.60,24.35
+02731-005,,shen ooilley ooilley mie dy liooar as cre mychione jesarn quoi oddagh oo jus ayn,"Shen ooilley ooilley, mie dy liooar. As cre mychione Jesarn? Quoi oddagh oo jus ayn?",24.73,29.35,asr,76,24.73,29.51
+02731-006,,honnick mee ram sleih ayns doolish jesarn mie dy liooar as oie jesarn back oo monney sleih oie jesarn,"Honnick mee ram sleih ayns Doolish Jesarn. Mie dy liooar. As oie Jesarn. Back oo monney sleih. Oie Jesarn,",30.43,37.33,asr,93,30.16,37.52
+02731-007,,er y fa nagh ren mee goll magh moghree ren oo tannaghtyn sthie,er y fa nagh ren mee goll magh moghree. Ren oo tannaghtyn sthie,38.53,42.13,asr,85,38.29,42.29
+02731-008,,feer vie as vaik oo fillym erbee dvd ec yn jerrey shiaghtin,feer vie? As vaik oo fillym erbee. Dvd ec yn jerrey shiaghtin,42.73,47.41,asr,93,42.46,47.57
+02731-009,,honnick honnick mee fillym mie ec y jerrey shiaghtin mie dy liooar cre honnick oo,Honnick. Honnick mee fillym mie ec y jerrey shiaghtin. Mie dy liooar. Cre honnick oo?,49.21,53.92,asr,100,48.97,53.93
+02731-010,,honnick mee ta'n ennym jarroodit aym agh v'eh,"Honnick mee? Ta'n ennym jarroodit aym, agh v'eh.",55.18,58.27,asr,100,54.91,58.43
+02731-011,,well by vie lhiam jeeaghyn er tra v'eh,Well by vie lhiam jeeaghyn er tra v'eh,59.95,62.08,asr,42,59.68,62.18
+02731-012,,mie dy liooar as jagh oo dys purt ny hinshey jesarn ghooinney,mie dy liooar. As jagh oo dys Purt ny Hinshey Jesarn ghooinney.,63.46,67.93,asr,93,63.19,68.09
+02731-013,,hie mee er y varroose as vaik oo yn moddey doo ayns,Hie mee er y varroose. As vaik oo yn moddey doo ayns,68.53,73.24,asr,78,68.26,73.40
+02731-014,,purt ny hinshey cha naik agh cheayll mee eh,Purt ny Hinshey? Cha naik agh cheayll mee eh.,74.08,77.53,asr,100,73.81,77.54
+02731-015,,feer vie feer vie mie dy liooar as cre mychione oie oie jedoonee gow my leshtal,"Feer vie, feer vie, mie dy liooar. As cre mychione Oie Oie Jedoonee. Gow my leshtal.",79.06,85.09,asr,92,78.79,85.25
+02731-016,,jeheiney vaik oo peiagh erbee oie jeheiney,Jeheiney. Vaik oo peiagh erbee? Oie Jeheiney.,85.78,88.24,asr,0,85.51,88.46
+02731-017,,cha naik mee peiagh erbee symoil oie jeheiney,Cha naik mee peiagh erbee symoil. Oie Jeheiney.,90.25,92.44,asr,85,90.04,92.60
+02731-018,,mie dy liooar feer vie s'mie shen,"Mie dy liooar, Feer vie. S'mie shen.",93.37,95.68,asr,100,93.10,95.87
+02731-019,,cre honnick oo jeh jea honnick mee,"Cre honnick oo jeh jea? Honnick mee,",96.76,99.31,asr,97,96.52,99.47
+02731-020,,feer vie as c'raad honnick oo phil honnick mee phil ec thie phillie ayns limo as v'eh,feer vie. As c'raad honnick oo Phil? Honnick mee Phil ec thie Phillie ayns Limo as v'eh,100.27,105.49,asr,60,100.00,105.62
+02731-021,,feer vie as nagh row peiagh erbee elley ayns,feer vie as nagh row peiagh erbee elley ayns,106.18,110.14,asr,100,105.91,110.30
+02731-022,,honnick honnick honnick mee annie so ren mee loayrt rish annie as ren mee loayrt rish,"honnick, Honnick, honnick mee Annie. So ren mee loayrt rish Annie, As ren mee loayrt rish",112.15,117.13,asr,100,111.31,117.29
+02731-023,,philie ayns gaelg s'mie shen as nagh oo monney sleih ec y jerrey shiaghtin cha vaik cha vaik mee peiagh erbee dy jarroo ren mee tannaghtyn sthie honnick,"Philie ayns Gaelg. S'mie shen, as nagh oo monney sleih ec y jerrey shiaghtin? Cha vaik, cha vaik mee peiagh erbee. Dy jarroo, ren mee tannaghtyn sthie. Honnick.",117.64,128.29,asr,84,117.58,128.48
+02731-024,,honnick mee my lught-thie t'ou toiggal ta mee toiggal my ven as honnick mee my vac but shen ooilley ren mee tannaghtyn sthie honnick mee yn chellveeish shen honnick mee,"Honnick mee my lught-thie. T'ou toiggal, ta mee toiggal my ven, As honnick mee my vac, but shen ooilley ren mee tannaghtyn sthie. Honnick mee yn chellveeish. Shen honnick mee",128.08,137.74,asr,90,128.08,137.87
+02731-025,,shen ghooinney moylley quoi honnick oo er y chellveeish,shen ghooinney. Moylley. Quoi honnick oo er y chellveeish?,138.79,141.82,asr,81,138.55,141.83
+02731-026,,well honnick mee gynnys,"Well, honnick mee, gynnys",142.39,144.49,asr,57,142.12,144.65
+02731-027,,vie as v'eh yindyssagh shen v'eh,"vie, as v'eh yindyssagh shen v'eh",147.04,149.83,asr,26,146.80,149.99

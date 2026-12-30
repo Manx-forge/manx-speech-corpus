@@ -1,22 +1,22 @@
-Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-087878-001,,lesson lessoon queig-jeig as daeed,0.40,3.94,asr,70,0.19,4.13
-087878-002,,jee cur,5.35,7.69,asr,0,5.26,7.91
-087878-003,,ny cur t'eh cur eh,9.04,11.77,asr,8,8.83,11.99
-087878-004,,nagh dug eh cha dug eh,17.92,20.44,asr,100,17.71,20.63
-087878-005,,huggey yn argid,21.91,25.15,asr,87,21.70,25.34
-087878-006,,yn fer yn check,26.71,29.26,asr,36,26.47,29.33
-087878-007,,yn brishey yn coontey,30.43,33.10,asr,76,30.19,33.29
-087878-008,,yn mail nagh dug eh yn argid jee,34.60,39.52,asr,91,34.39,39.71
-087878-009,,nagh dug eh yn feill jee nagh dug eh yn check jee,41.14,46.06,asr,98,40.93,46.25
-087878-010,,nagh dug eh yn brishey-jee nagh dug eh yn coontey-jee,47.65,52.30,asr,94,47.44,52.52
-087878-011,,nagh dug eh yn mail jee cur argid da juan,54.01,60.64,asr,85,53.77,60.83
-087878-012,,ny cur yn mail da foast ren eh magh yn coontey dou ish,66.70,72.94,asr,86,66.49,73.13
-087878-013,,pooar brishey veih'n aash nagh ren,75.52,79.96,asr,62,75.52,80.15
-087878-014,,rieau cheet veih juan hom,80.62,83.71,asr,100,80.41,83.96
-087878-015,,cha nel oo er chur c'red t'ou gra,85.30,88.66,asr,61,85.09,88.91
-087878-016,,yn argid thie t'ou laccal,90.22,93.52,asr,100,90.01,93.74
-087878-017,,choud's geearree mee cha nel oo yn argid thie dou fo surree,96.79,102.34,asr,77,96.61,102.56
-087878-018,,nagh dug mee eh dooyrt riyr nagh vel fys ayd nagh dug,103.99,108.58,asr,76,103.78,108.89
-087878-019,,va mee shickyr dy dug shoh eh reesht,110.53,113.20,asr,84,110.29,113.42
-087878-020,,reesht c'red t'ou gra t'eh ayd nish ansherbee,114.58,120.73,asr,73,114.34,120.98
-087878-021,,ta brishey erbee cheet brishey t'ou laccal brishey,121.99,126.73,asr,90,121.75,126.95
+Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+087878-001,,lesson lessoon queig-jeig as daeed,"Lesson, lessoon, queig-jeig as daeed",0.40,3.94,asr,70,0.19,4.13
+087878-002,,jee cur,Jee Cur,5.35,7.69,asr,0,5.26,7.91
+087878-003,,ny cur t'eh cur eh,"ny cur, t'eh cur eh",9.04,11.77,asr,8,8.83,11.99
+087878-004,,nagh dug eh cha dug eh,nagh dug eh. Cha dug eh,17.92,20.44,asr,100,17.71,20.63
+087878-005,,huggey yn argid,huggey yn argid,21.91,25.15,asr,87,21.70,25.34
+087878-006,,yn fer yn check,yn fer yn check.,26.71,29.26,asr,36,26.47,29.33
+087878-007,,yn brishey yn coontey,Yn brishey yn coontey,30.43,33.10,asr,76,30.19,33.29
+087878-008,,yn mail nagh dug eh yn argid jee,"yn mail. Nagh dug eh yn argid Jee,",34.60,39.52,asr,91,34.39,39.71
+087878-009,,nagh dug eh yn feill jee nagh dug eh yn check jee,"nagh dug eh yn feill Jee, nagh dug eh yn check Jee",41.14,46.06,asr,98,40.93,46.25
+087878-010,,nagh dug eh yn brishey-jee nagh dug eh yn coontey-jee,"nagh dug eh yn. Brishey-jee, nagh dug eh yn, coontey-jee,",47.65,52.30,asr,94,47.44,52.52
+087878-011,,nagh dug eh yn mail jee cur argid da juan,nagh dug eh yn mail Jee. Cur argid da Juan,54.01,60.64,asr,85,53.77,60.83
+087878-012,,ny cur yn mail da foast ren eh magh yn coontey dou ish,"ny cur yn mail da. Foast, ren eh magh yn coontey dou ish",66.70,72.94,asr,86,66.49,73.13
+087878-013,,pooar brishey veih'n aash nagh ren,pooar brishey veih'n aash. Nagh ren,75.52,79.96,asr,62,75.52,80.15
+087878-014,,rieau cheet veih juan hom,rieau cheet veih Juan Hom.,80.62,83.71,asr,100,80.41,83.96
+087878-015,,cha nel oo er chur c'red t'ou gra,"Cha nel oo er chur, c'red t'ou gra?",85.30,88.66,asr,61,85.09,88.91
+087878-016,,yn argid thie t'ou laccal,Yn argid thie t'ou laccal,90.22,93.52,asr,100,90.01,93.74
+087878-017,,choud's geearree mee cha nel oo yn argid thie dou fo surree,choud's geearree mee. Cha nel oo yn argid thie dou fo Surree.,96.79,102.34,asr,77,96.61,102.56
+087878-018,,nagh dug mee eh dooyrt riyr nagh vel fys ayd nagh dug,"Nagh dug mee eh, dooyrt riyr, Nagh vel fys ayd nagh dug?",103.99,108.58,asr,76,103.78,108.89
+087878-019,,va mee shickyr dy dug shoh eh reesht,Va mee shickyr dy dug Shoh eh reesht,110.53,113.20,asr,84,110.29,113.42
+087878-020,,reesht c'red t'ou gra t'eh ayd nish ansherbee,"reesht. C'red t'ou gra? T'eh ayd nish. Ansherbee,",114.58,120.73,asr,73,114.34,120.98
+087878-021,,ta brishey erbee cheet brishey t'ou laccal brishey,"ta brishey erbee cheet brishey, t'ou laccal. Brishey",121.99,126.73,asr,90,121.75,126.95

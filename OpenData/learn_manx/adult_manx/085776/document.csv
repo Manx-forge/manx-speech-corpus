@@ -1,20 +1,20 @@
-Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-085776-001,,keim kiare coloayrtys nane-jeig,1.96,4.42,asr,100,1.75,4.64
-085776-002,,lessoon ghaa-yeig nyn gadley,5.20,9.40,asr,86,4.99,9.62
-085776-003,,erlhiam dy vel ta mee clashtyn strinnoogh,10.15,13.21,asr,93,9.94,13.40
-085776-004,,feer vie yuan,14.56,16.63,asr,100,14.35,16.85
-085776-005,,yamys gow-jee seose as jean doostey maayl as,17.20,21.49,asr,87,16.99,21.65
-085776-006,,nee mayd jeh noght s'mie shen cre nee oo hene,22.87,26.83,asr,100,22.66,27.08
-085776-007,,neem's fosley yn hooley kiart dy liooar,28.51,31.90,asr,92,28.30,32.15
-085776-008,,neemayd geddyn yn londeyryn neesht bee eh dorraghey ayns y tunnel,32.50,36.19,asr,83,32.29,36.38
-085776-009,,fuirree erriu cre shen,37.48,39.58,asr,100,37.24,39.77
-085776-010,,er lhiam dy ren mee clashtyn peiagh ennagh shooyl mygeayrt er nyn skyn,41.32,45.10,asr,96,41.14,45.32
-085776-011,,foddee nagh vel maayl as paayl nyn gadley foast,45.94,48.67,asr,100,45.70,48.86
-085776-012,,foddee agh v'eh sheeanal myr doo,49.33,51.76,asr,81,49.09,52.01
-085776-013,,er y pheiagh gow-jee seose as jean-jee jeeaghyn,52.99,57.46,asr,87,52.75,57.68
-085776-014,,as gowjee kiarail nagh jean peiagh erbee fakin shiu,58.27,62.08,asr,98,58.06,62.36
-085776-015,,ta shin nyn jengaghyn ghooinney beemayd cha feagh as lughee as cha tappee as conneeyn,62.95,68.29,asr,96,62.74,68.51
-085776-016,,dy beagh shiu nyn jengaghyn woieaghyn cha beagh shiu ayns y voayl custey shoh ayns y chied ynnyd,69.49,75.43,asr,100,69.25,75.71
-085776-017,,va shin neuluckee ghooinney ren jamys jarrood yn balley,76.96,81.31,asr,100,76.75,81.53
-085776-018,,as ren uss tuittym yn kied-imman ayd ayns y rank,82.72,85.84,asr,91,82.51,86.09
-085776-019,,cha nee drogh lurg shen woieaghyn,86.50,88.93,asr,83,86.32,89.18
+Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+085776-001,,keim kiare coloayrtys nane-jeig,keim kiare coloayrtys nane-jeig,1.96,4.42,asr,100,1.75,4.64
+085776-002,,lessoon ghaa-yeig nyn gadley,lessoon ghaa-yeig nyn gadley.,5.20,9.40,asr,86,4.99,9.62
+085776-003,,erlhiam dy vel ta mee clashtyn strinnoogh,"Erlhiam dy vel, Ta mee clashtyn strinnoogh",10.15,13.21,asr,93,9.94,13.40
+085776-004,,feer vie yuan,feer vie. Yuan,14.56,16.63,asr,100,14.35,16.85
+085776-005,,yamys gow-jee seose as jean doostey maayl as,"Yamys. Gow-jee seose, as jean doostey maayl, as",17.20,21.49,asr,87,16.99,21.65
+085776-006,,nee mayd jeh noght s'mie shen cre nee oo hene,nee mayd jeh noght s'mie shen. Cre nee oo hene?,22.87,26.83,asr,100,22.66,27.08
+085776-007,,neem's fosley yn hooley kiart dy liooar,"Neem's fosley yn hooley. Kiart dy liooar,",28.51,31.90,asr,92,28.30,32.15
+085776-008,,neemayd geddyn yn londeyryn neesht bee eh dorraghey ayns y tunnel,Neemayd geddyn yn londeyryn neesht. Bee eh dorraghey ayns y tunnel.,32.50,36.19,asr,83,32.29,36.38
+085776-009,,fuirree erriu cre shen,Fuirree erriu. Cre shen?,37.48,39.58,asr,100,37.24,39.77
+085776-010,,er lhiam dy ren mee clashtyn peiagh ennagh shooyl mygeayrt er nyn skyn,Er lhiam dy ren mee clashtyn peiagh ennagh shooyl mygeayrt er nyn skyn.,41.32,45.10,asr,96,41.14,45.32
+085776-011,,foddee nagh vel maayl as paayl nyn gadley foast,Foddee nagh vel maayl as paayl nyn gadley foast.,45.94,48.67,asr,100,45.70,48.86
+085776-012,,foddee agh v'eh sheeanal myr doo,"Foddee, agh v'eh sheeanal myr doo",49.33,51.76,asr,81,49.09,52.01
+085776-013,,er y pheiagh gow-jee seose as jean-jee jeeaghyn,"er y pheiagh. Gow-jee seose, as jean-jee jeeaghyn,",52.99,57.46,asr,87,52.75,57.68
+085776-014,,as gowjee kiarail nagh jean peiagh erbee fakin shiu,as gowjee kiarail nagh jean peiagh erbee fakin shiu,58.27,62.08,asr,98,58.06,62.36
+085776-015,,ta shin nyn jengaghyn ghooinney beemayd cha feagh as lughee as cha tappee as conneeyn,"ta shin nyn jengaghyn ghooinney. Beemayd cha feagh as lughee, as cha tappee as conneeyn.",62.95,68.29,asr,96,62.74,68.51
+085776-016,,dy beagh shiu nyn jengaghyn woieaghyn cha beagh shiu ayns y voayl custey shoh ayns y chied ynnyd,"Dy beagh shiu nyn jengaghyn woieaghyn, cha beagh shiu ayns y voayl custey shoh. Ayns y chied ynnyd",69.49,75.43,asr,100,69.25,75.71
+085776-017,,va shin neuluckee ghooinney ren jamys jarrood yn balley,"va shin neuluckee ghooinney. Ren Jamys jarrood yn Balley,",76.96,81.31,asr,100,76.75,81.53
+085776-018,,as ren uss tuittym yn kied-imman ayd ayns y rank,As ren uss tuittym yn kied-imman ayd ayns y Rank.,82.72,85.84,asr,91,82.51,86.09
+085776-019,,cha nee drogh lurg shen woieaghyn,Cha nee drogh lurg shen woieaghyn,86.50,88.93,asr,83,86.32,89.18

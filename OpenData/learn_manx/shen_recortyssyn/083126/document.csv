@@ -1,19 +1,19 @@
-Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-083126-001,,lessoon jees ta mee cummal ayns doolish,1.60,6.04,asr,100,1.36,6.23
-083126-002,,tou goll magh ayns colby t'eh gee peetsey ayns balley chashtal,7.81,13.27,asr,100,7.57,13.49
-083126-003,,t'ee giu caffee ayns balley keeill eoin,16.24,18.46,asr,100,16.00,18.65
-083126-004,,ta cummal ayns doardee ta'n dooinney gobbragh,20.77,25.54,asr,96,20.53,25.76
-083126-005,,cha nel mee jeeaghyn er fillymyn cha nel oo cloie bluckan coshey ayns laksaa,29.02,35.23,asr,100,28.81,35.45
-083126-006,,cha nel ad gobbragh ayns purt ny hinshey,36.85,39.13,asr,100,36.85,39.29
-083126-007,,cha nel ee gynsagh gaelg cha nel moghrey cloie,40.99,45.61,asr,96,40.78,45.83
-083126-008,,cha nel yn dooinney gee bonnag churmee cloie er y choearrooder,47.71,54.85,asr,94,47.50,55.04
-083126-009,,vel oo cummal ayns rhumsaa vel eh gee peetsey,57.94,62.89,asr,73,57.61,63.11
-083126-010,,vel eh giu tey jonee gynsagh gaelg,65.05,70.18,asr,86,64.81,70.37
-083126-011,,un dooinney gynsagh gaelg nagh vel mee cloie ayns purt le moirrey,72.55,79.90,asr,90,72.52,80.12
-083126-012,,nagh vel oo gobbragh ayns purt chiarn nagh gynsagh gaelg,82.57,88.30,asr,91,82.36,88.49
-083126-013,,nagh vel eh gee bonnag nagh,90.79,94.87,asr,68,90.58,95.03
-083126-014,,giu ushtey nagh vod dooinney gee bonnag,95.20,99.85,asr,50,95.17,100.04
-083126-015,,c'raad t'ou cummal c'raad t'eh gobbragh,103.03,107.68,asr,100,102.82,107.87
-083126-016,,c'raad t'ee goll magh c'raad ta juan gee,109.60,114.58,asr,100,109.36,114.89
-083126-017,,c'raad ta'n dooinney giu quoi ta gee peetsey,116.26,122.53,asr,93,116.05,122.75
-083126-018,,quoi ta cummal ayns balley keeill eoin,124.27,126.19,asr,100,124.00,126.41
+Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+083126-001,,lessoon jees ta mee cummal ayns doolish,Lessoon jees. Ta mee cummal ayns Doolish,1.60,6.04,asr,100,1.36,6.23
+083126-002,,tou goll magh ayns colby t'eh gee peetsey ayns balley chashtal,tou goll magh ayns Colby. T'eh gee peetsey ayns Balley Chashtal.,7.81,13.27,asr,100,7.57,13.49
+083126-003,,t'ee giu caffee ayns balley keeill eoin,T'ee giu caffee ayns Balley Keeill Eoin,16.24,18.46,asr,100,16.00,18.65
+083126-004,,ta cummal ayns doardee ta'n dooinney gobbragh,ta cummal ayns Doardee. Ta'n dooinney gobbragh.,20.77,25.54,asr,96,20.53,25.76
+083126-005,,cha nel mee jeeaghyn er fillymyn cha nel oo cloie bluckan coshey ayns laksaa,Cha nel mee jeeaghyn er fillymyn. Cha nel oo cloie bluckan coshey ayns Laksaa.,29.02,35.23,asr,100,28.81,35.45
+083126-006,,cha nel ad gobbragh ayns purt ny hinshey,Cha nel ad gobbragh ayns Purt ny Hinshey.,36.85,39.13,asr,100,36.85,39.29
+083126-007,,cha nel ee gynsagh gaelg cha nel moghrey cloie,Cha nel ee gynsagh Gaelg. Cha nel moghrey cloie.,40.99,45.61,asr,96,40.78,45.83
+083126-008,,cha nel yn dooinney gee bonnag churmee cloie er y choearrooder,Cha nel yn dooinney gee bonnag. Churmee cloie er y choearrooder.,47.71,54.85,asr,94,47.50,55.04
+083126-009,,vel oo cummal ayns rhumsaa vel eh gee peetsey,Vel oo cummal ayns Rhumsaa? Vel eh gee peetsey?,57.94,62.89,asr,73,57.61,63.11
+083126-010,,vel eh giu tey jonee gynsagh gaelg,Vel eh giu tey Jonee gynsagh Gaelg?,65.05,70.18,asr,86,64.81,70.37
+083126-011,,un dooinney gynsagh gaelg nagh vel mee cloie ayns purt le moirrey,Un dooinney gynsagh Gaelg? Nagh vel mee cloie ayns Purt le Moirrey?,72.55,79.90,asr,90,72.52,80.12
+083126-012,,nagh vel oo gobbragh ayns purt chiarn nagh gynsagh gaelg,Nagh vel oo gobbragh ayns Purt Chiarn? Nagh gynsagh Gaelg?,82.57,88.30,asr,91,82.36,88.49
+083126-013,,nagh vel eh gee bonnag nagh,Nagh vel eh gee bonnag? Nagh,90.79,94.87,asr,68,90.58,95.03
+083126-014,,giu ushtey nagh vod dooinney gee bonnag,giu ushtey? Nagh vod dooinney gee bonnag?,95.20,99.85,asr,50,95.17,100.04
+083126-015,,c'raad t'ou cummal c'raad t'eh gobbragh,C'raad t'ou cummal? C'raad t'eh gobbragh?,103.03,107.68,asr,100,102.82,107.87
+083126-016,,c'raad t'ee goll magh c'raad ta juan gee,C'raad t'ee goll magh? C'raad ta Juan gee?,109.60,114.58,asr,100,109.36,114.89
+083126-017,,c'raad ta'n dooinney giu quoi ta gee peetsey,C'raad ta'n dooinney giu? Quoi ta gee peetsey?,116.26,122.53,asr,93,116.05,122.75
+083126-018,,quoi ta cummal ayns balley keeill eoin,Quoi ta cummal ayns Balley Keeill Eoin?,124.27,126.19,asr,100,124.00,126.41

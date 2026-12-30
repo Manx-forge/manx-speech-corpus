@@ -1,10 +1,10 @@
-Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-088263-001,,keim jees lessoon nane,0.55,3.04,asr,100,0.31,3.26
-088263-002,,lhaih nane reading,3.61,6.10,asr,62,3.40,6.32
-088263-003,,as nish yn emshyr marish maayl mylrea,8.53,11.71,asr,100,8.32,11.90
-088263-004,,moghrey mie gow shiu my leshtal,13.66,15.88,asr,100,13.45,16.10
-088263-005,,ta mee red beg ching jiu well t'eh feayr as feer gheayagh ayns mannin moghrey jiu magher ve jeh as arroo y jea t'eh fliugh as,16.57,27.07,asr,100,16.33,27.11
-088263-006,,dorraghey ayns doolish ec y traa t'ayn as t'eh licklee dy bee eh fliugh as dorraghey feiy'n laa mairagh,27.22,33.37,asr,97,26.71,33.56
-088263-007,,bee eh geayagh fastyr jiu as erlhiam dy bee sniaghtey er ny crink noght,34.30,39.07,asr,99,34.06,39.29
-088263-008,,foddee dy bee rio er ny raaidyn moghrey mairagh as bee eh sterrymagh as bodjallagh jelhein jemayrt as jecrean,40.21,47.89,asr,100,39.88,48.11
-088263-009,,cha laik lhiam yn emshyr ayns mannin ta mee laccal beaghey ayns thailand raad t'eh grianagh as cheh,48.64,54.85,asr,95,48.43,55.04
+Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+088263-001,,keim jees lessoon nane,keim jees lessoon nane,0.55,3.04,asr,100,0.31,3.26
+088263-002,,lhaih nane reading,"lhaih, nane reading.",3.61,6.10,asr,62,3.40,6.32
+088263-003,,as nish yn emshyr marish maayl mylrea,As nish yn emshyr marish Maayl mylrea.,8.53,11.71,asr,100,8.32,11.90
+088263-004,,moghrey mie gow shiu my leshtal,"Moghrey mie. Gow shiu my leshtal,",13.66,15.88,asr,100,13.45,16.10
+088263-005,,ta mee red beg ching jiu well t'eh feayr as feer gheayagh ayns mannin moghrey jiu magher ve jeh as arroo y jea t'eh fliugh as,"Ta mee red beg ching jiu. Well, t'eh feayr as feer gheayagh ayns Mannin. Moghrey jiu, magher ve jeh as arroo y jea. T'eh fliugh as",16.57,27.07,asr,100,16.33,27.11
+088263-006,,dorraghey ayns doolish ec y traa t'ayn as t'eh licklee dy bee eh fliugh as dorraghey feiy'n laa mairagh,"dorraghey ayns Doolish ec y traa t'ayn, as t'eh licklee dy bee eh fliugh as dorraghey feiy'n laa mairagh.",27.22,33.37,asr,97,26.71,33.56
+088263-007,,bee eh geayagh fastyr jiu as erlhiam dy bee sniaghtey er ny crink noght,"Bee eh geayagh fastyr jiu, as erlhiam dy bee sniaghtey er ny crink noght.",34.30,39.07,asr,99,34.06,39.29
+088263-008,,foddee dy bee rio er ny raaidyn moghrey mairagh as bee eh sterrymagh as bodjallagh jelhein jemayrt as jecrean,"Foddee dy bee rio er ny raaidyn moghrey mairagh, as bee eh sterrymagh as bodjallagh Jelhein, Jemayrt as Jecrean.",40.21,47.89,asr,100,39.88,48.11
+088263-009,,cha laik lhiam yn emshyr ayns mannin ta mee laccal beaghey ayns thailand raad t'eh grianagh as cheh,Cha laik lhiam yn emshyr ayns Mannin. Ta mee laccal beaghey ayns Thailand raad t'eh grianagh as cheh.,48.64,54.85,asr,95,48.43,55.04

@@ -1,20 +1,20 @@
-Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-085792-001,,queig cre mee geaishtagh rish kiaull,4.78,10.69,asr,86,4.57,10.91
-085792-002,,ren oo taggloo rish juan ren ee shooyl,12.58,18.16,asr,71,12.34,18.41
-085792-003,,ren jamys skee peetsey ren yn moddey giu tey,19.39,23.32,asr,85,19.39,23.57
-085792-004,,cha ren mee goll dy valley cha ren ee jeeaghyn er filmyn,25.69,29.80,asr,97,25.48,30.02
-085792-005,,cha ren eh gimman dy valley cha ren ee goll magh,31.45,35.53,asr,88,31.24,35.72
-085792-006,,cha ren yn baatey goll ren mee giu ram,36.88,41.89,asr,100,36.64,42.11
-085792-007,,ren oo cummal ayns doolish ren eh cloie er y choearrooder,42.97,46.90,asr,86,42.97,47.09
-085792-008,,nagh ren mee gynsagh chronnee cloie kiaull,50.95,54.88,asr,95,50.74,55.10
-085792-009,,ny cruinney gobbragh c'raad ren eh goll,56.35,62.11,asr,67,56.14,62.33
-085792-010,,quoi ren gee yn pizza shen c'red ren ee jiu,65.80,71.02,asr,100,65.59,71.24
-085792-011,,ren oo gee gimman dy valley,74.20,78.58,asr,81,74.02,78.77
-085792-012,,c'red ren eu ren shen,81.76,85.00,asr,50,81.52,85.22
-085792-013,,ren mee goll ren ee toiggal,88.33,91.09,asr,100,88.09,91.10
-085792-014,,va mee ayns doolish va mee skee,94.72,97.78,asr,100,94.60,98.42
-085792-015,,moghrey jesarn fastyr jelune,100.21,104.05,asr,100,99.97,104.27
-085792-016,,oie jemayrt fastyr jiu,105.43,108.73,asr,100,105.22,108.98
-085792-017,,moghrey jiu fastyr jea,110.29,113.23,asr,100,110.08,113.45
-085792-018,,moghrey jeh yn chiaghtin shoh,114.34,117.85,asr,100,114.13,118.07
-085792-019,,yn dooinney shoh ren mee roie dys doolish,118.99,122.65,asr,100,118.78,122.84
+Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+085792-001,,queig cre mee geaishtagh rish kiaull,queig. Cre mee geaishtagh rish Kiaull?,4.78,10.69,asr,86,4.57,10.91
+085792-002,,ren oo taggloo rish juan ren ee shooyl,Ren oo taggloo rish Juan? Ren ee shooyl.,12.58,18.16,asr,71,12.34,18.41
+085792-003,,ren jamys skee peetsey ren yn moddey giu tey,Ren Jamys skee peetsey. Ren yn moddey giu tey.,19.39,23.32,asr,85,19.39,23.57
+085792-004,,cha ren mee goll dy valley cha ren ee jeeaghyn er filmyn,Cha ren mee goll dy valley. Cha ren ee jeeaghyn er filmyn.,25.69,29.80,asr,97,25.48,30.02
+085792-005,,cha ren eh gimman dy valley cha ren ee goll magh,Cha ren eh gimman dy valley. Cha ren ee goll magh.,31.45,35.53,asr,88,31.24,35.72
+085792-006,,cha ren yn baatey goll ren mee giu ram,"Cha ren yn baatey goll. Ren mee giu, Ram.",36.88,41.89,asr,100,36.64,42.11
+085792-007,,ren oo cummal ayns doolish ren eh cloie er y choearrooder,Ren oo cummal ayns Doolish. Ren eh cloie er y choearrooder?,42.97,46.90,asr,86,42.97,47.09
+085792-008,,nagh ren mee gynsagh chronnee cloie kiaull,Nagh ren mee gynsagh? Chronnee cloie Kiaull.,50.95,54.88,asr,95,50.74,55.10
+085792-009,,ny cruinney gobbragh c'raad ren eh goll,Ny cruinney gobbragh. C'raad ren eh goll?,56.35,62.11,asr,67,56.14,62.33
+085792-010,,quoi ren gee yn pizza shen c'red ren ee jiu,Quoi ren gee yn pizza shen? C'red ren ee jiu?,65.80,71.02,asr,100,65.59,71.24
+085792-011,,ren oo gee gimman dy valley,Ren oo gee gimman dy valley?,74.20,78.58,asr,81,74.02,78.77
+085792-012,,c'red ren eu ren shen,C'red ren eu? Ren shen,81.76,85.00,asr,50,81.52,85.22
+085792-013,,ren mee goll ren ee toiggal,"ren mee goll, Ren ee toiggal.",88.33,91.09,asr,100,88.09,91.10
+085792-014,,va mee ayns doolish va mee skee,Va mee ayns Doolish. Va mee skee.,94.72,97.78,asr,100,94.60,98.42
+085792-015,,moghrey jesarn fastyr jelune,Moghrey Jesarn. Fastyr Jelune.,100.21,104.05,asr,100,99.97,104.27
+085792-016,,oie jemayrt fastyr jiu,"Oie Jemayrt. Fastyr jiu,",105.43,108.73,asr,100,105.22,108.98
+085792-017,,moghrey jiu fastyr jea,Moghrey jiu. Fastyr jea.,110.29,113.23,asr,100,110.08,113.45
+085792-018,,moghrey jeh yn chiaghtin shoh,Moghrey jeh yn chiaghtin shoh.,114.34,117.85,asr,100,114.13,118.07
+085792-019,,yn dooinney shoh ren mee roie dys doolish,Yn dooinney shoh ren mee roie dys Doolish.,118.99,122.65,asr,100,118.78,122.84

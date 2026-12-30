@@ -1,20 +1,20 @@
-Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-013763-001,,c'raad ta shin goaill aggle roish bee,40.15,87.70,asr,0,39.94,87.92
-013763-002,,shiu coontey jiu s'treih,89.44,190.84,asr,25,89.20,191.03
-013763-003,,cre lhiam dy jarroo vainshtyr guee shoh,190.63,194.08,asr,18,190.63,194.24
-013763-004,,ve jeant noi'n ven ayd son jannoo spotch shoh,200.14,204.64,asr,14,200.08,204.83
-013763-005,,gyn dooinney roostey magher as obbee as er ny baatyn,211.99,214.87,asr,0,211.96,215.09
-013763-006,,cre'n shoh aspick vannin as ny,217.09,220.78,asr,67,217.09,220.97
-013763-007,,ny hene illiam,221.26,229.24,asr,56,221.20,229.43
-013763-008,,moment shoh va shenn vannin honnick,230.14,250.60,asr,27,230.14,250.82
-013763-009,,honnick mish honnick mish o roostey shee tra v'ee gioot liorish jee,250.45,256.60,asr,0,250.42,256.82
-013763-010,,cantal shenn fishigyn quaagh myr shen lhig da'n briwnys y yannoo geayney seyrey skylley meayll,262.87,273.94,asr,29,262.69,273.95
-013763-011,,skylley maayl ta mee credjal dy,275.20,277.54,asr,32,273.55,277.64
-013763-012,,shoh kyndagh rish buitch er,278.08,280.75,asr,59,277.87,289.16
-013763-013,,cha nel mee shickyr jeeagh shiu urree,290.53,293.95,asr,52,290.53,294.11
-013763-014,,firrinagh eddyn buitch ta'n grian,295.00,307.03,asr,0,294.82,307.25
-013763-015,,bee'n goll dy lhie as lieh skeeraghyn y jiass ta mee credjal dy vel ven shoh kyndagh rish,306.85,315.61,asr,70,306.85,315.83
-013763-016,,boght,368.95,369.22,asr,0,368.95,394.82
-013763-017,,huinys y veaink dy vel shiu gyn dagh,398.05,400.54,asr,0,397.93,400.55
-013763-018,,loc noi shee eh er y fa shen ta shin,408.34,411.22,asr,0,408.13,411.77
-013763-019,,lesh joan as mish grian y tourey ceau trillioin er ny tonnyn mee ayns,552.58,572.23,asr,47,552.55,572.42
+Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+013763-001,,c'raad ta shin goaill aggle roish bee,C'raad ta shin goaill aggle roish? Bee,40.15,87.70,asr,0,39.94,87.92
+013763-002,,shiu coontey jiu s'treih,shiu coontey jiu? S'treih,89.44,190.84,asr,25,89.20,191.03
+013763-003,,cre lhiam dy jarroo vainshtyr guee shoh,"cre lhiam. Dy jarroo, Vainshtyr guee. Shoh",190.63,194.08,asr,18,190.63,194.24
+013763-004,,ve jeant noi'n ven ayd son jannoo spotch shoh,"ve jeant noi'n ven ayd, son jannoo spotch shoh",200.14,204.64,asr,14,200.08,204.83
+013763-005,,gyn dooinney roostey magher as obbee as er ny baatyn,"gyn dooinney roostey, magher as obbee, as er ny baatyn.",211.99,214.87,asr,0,211.96,215.09
+013763-006,,cre'n shoh aspick vannin as ny,Cre'n shoh? Aspick Vannin as ny,217.09,220.78,asr,67,217.09,220.97
+013763-007,,ny hene illiam,ny hene? Illiam?,221.26,229.24,asr,56,221.20,229.43
+013763-008,,moment shoh va shenn vannin honnick,"Moment shoh va shenn Vannin. Honnick,",230.14,250.60,asr,27,230.14,250.82
+013763-009,,honnick mish honnick mish o roostey shee tra v'ee gioot liorish jee,honnick mish. Honnick mish. O roostey shee tra v'ee gioot liorish Jee,250.45,256.60,asr,0,250.42,256.82
+013763-010,,cantal shenn fishigyn quaagh myr shen lhig da'n briwnys y yannoo geayney seyrey skylley meayll,"Cantal shenn fishigyn quaagh. Myr shen lhig da'n briwnys y yannoo geayney seyrey. Skylley Meayll,",262.87,273.94,asr,29,262.69,273.95
+013763-011,,skylley maayl ta mee credjal dy,Skylley Maayl. Ta mee credjal dy,275.20,277.54,asr,32,273.55,277.64
+013763-012,,shoh kyndagh rish buitch er,shoh kyndagh rish buitch er.,278.08,280.75,asr,59,277.87,289.16
+013763-013,,cha nel mee shickyr jeeagh shiu urree,Cha nel mee shickyr. Jeeagh shiu urree,290.53,293.95,asr,52,290.53,294.11
+013763-014,,firrinagh eddyn buitch ta'n grian,firrinagh eddyn buitch. Ta'n grian,295.00,307.03,asr,0,294.82,307.25
+013763-015,,bee'n goll dy lhie as lieh skeeraghyn y jiass ta mee credjal dy vel ven shoh kyndagh rish,bee'n goll dy lhie. As lieh skeeraghyn y jiass. Ta mee credjal dy vel ven shoh kyndagh rish,306.85,315.61,asr,70,306.85,315.83
+013763-016,,boght,boght.,368.95,369.22,asr,0,368.95,394.82
+013763-017,,huinys y veaink dy vel shiu gyn dagh,Huinys y veaink. Dy vel shiu gyn dagh,398.05,400.54,asr,0,397.93,400.55
+013763-018,,loc noi shee eh er y fa shen ta shin,loc noi. Shee eh. Er y fa shen ta shin,408.34,411.22,asr,0,408.13,411.77
+013763-019,,lesh joan as mish grian y tourey ceau trillioin er ny tonnyn mee ayns,lesh joan as mish grian y tourey. Ceau trillioin er ny tonnyn mee ayns,552.58,572.23,asr,47,552.55,572.42

@@ -1,43 +1,43 @@
-Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-021982-001,,nee douglas butty eisht ghooinney well va mee ruggit ayns doolish,3.88,8.02,asr,97,3.67,8.21
-021982-002,,tammylt beg er dy henney ayns boayl v'ad gra,9.22,12.58,asr,86,8.98,12.77
-021982-003,,vus rish credjal shen,13.12,15.40,asr,40,13.09,15.62
-021982-004,,heese faggys da'n awin ayns,16.24,19.54,asr,59,16.03,19.73
-021982-005,,cha goll harrish yn awin my ta goll t'ad yn awin as er yn,23.68,29.74,asr,0,23.68,29.93
-021982-006,,cheu elley as yn awin ayns shoh,35.23,38.92,asr,74,35.02,39.11
-021982-007,,as earroo shiaght,40.45,43.60,asr,100,40.24,43.79
-021982-008,,shen y thie va ec my vummig as my yishag,45.37,47.98,asr,92,45.16,48.17
-021982-009,,as v'ad beaghey ayns shen rish tammylt,48.91,52.51,asr,100,48.70,52.73
-021982-010,,ta mee smooinaghtyn as,55.00,56.65,asr,47,54.22,56.87
-021982-011,,cha nel mee shickyr mychione my vraar shinney,58.57,61.36,asr,95,58.36,61.58
-021982-012,,v'ad ayns shen ny dyn agh va my vraar aladdin,64.42,67.84,asr,30,64.39,68.06
-021982-013,,charles annym as mee hene ruggit ayns shen,69.40,72.58,asr,90,69.16,72.77
-021982-014,,as va shen va mish sy ven nuy cheead jeig,73.63,77.98,asr,42,73.42,78.17
-021982-015,,queig-jeig as feed,79.18,80.47,asr,63,78.94,82.25
-021982-016,,laa'l dy liooar red oddys shen crankal,82.96,85.96,asr,0,82.75,86.21
-021982-017,,ta dooinney gobbraghey er y thie shen s'mie shen,86.44,89.17,asr,61,86.44,89.42
-021982-018,,ec y traa shen va my ven mennick dy liooar,91.78,97.39,asr,83,91.57,97.61
-021982-019,,tannaghtyn syn thie keayn,100.78,104.38,asr,85,100.54,104.60
-021982-020,,tra v'ad cur lesh mooar y theihll,106.06,109.75,asr,70,105.85,109.97
-021982-021,,son y theihll t'ad gra foddee as shen y fa,110.92,114.67,asr,78,110.71,114.83
-021982-022,,va mish foast ayns shen,116.32,118.33,asr,65,116.05,118.55
-021982-023,,agh yn chied vac,119.14,122.56,asr,40,118.93,122.78
-021982-024,,shen dy ghra my vraar,124.15,126.19,asr,0,123.91,126.38
-021982-025,,v'eshyn ruggit ayns y ghrian jamys,127.81,130.99,asr,33,127.57,131.24
-021982-026,,she as shen,132.19,136.72,asr,38,132.01,136.97
-021982-027,,agh cha nel mee shickyr mychione y livrey shinney jim roish,138.52,141.88,asr,85,138.31,142.07
-021982-028,,shen ny dyn cha nel mee shickyr,142.45,144.79,asr,84,142.18,145.01
-021982-029,,agh va thie quaagh,145.69,149.68,asr,89,145.51,149.87
-021982-030,,quaagh agh ta'n raad shen,151.33,155.80,asr,65,150.52,156.02
-021982-031,,giarrit as yn ennym cheet neese ayns shen,158.56,163.21,asr,82,158.32,163.46
-021982-032,,as er lhiam dy row ad giarrey,164.47,166.84,asr,100,164.26,167.06
-021982-033,,claghyn veih cheu heear ny thieyn,168.67,172.45,asr,76,168.43,172.67
-021982-034,,t'ou toiggal ta mee toiggal as er yn aght shen cheu heear yn thie va boayl beg,174.04,181.60,asr,62,174.04,181.79
-021982-035,,ayn as,182.11,184.27,asr,0,181.90,184.52
-021982-036,,va ada ayns shen,185.62,187.87,asr,67,185.44,188.06
-021982-037,,as va nearey cummit y vessyl,189.76,193.93,asr,78,189.55,194.24
-021982-038,,ec y vullagh nuy mannin,195.43,198.16,asr,100,195.25,198.44
-021982-039,,as dy beagh oo laccal goll seose gys y gharaght,199.42,202.12,asr,83,199.21,202.37
-021982-040,,vel red beg jeant jeh fuygh as three,203.56,208.21,asr,83,203.32,208.40
-021982-041,,son eshyn buddee fo yn eaddagh dy chummal eh,210.10,214.18,asr,18,209.89,214.40
-021982-042,,as eisht v'ou drappal seose gys y,214.96,217.48,asr,97,214.75,217.70
+Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+021982-001,,nee douglas butty eisht ghooinney well va mee ruggit ayns doolish,"Nee Douglas butty eisht ghooinney? Well, va mee ruggit ayns Doolish",3.88,8.02,asr,97,3.67,8.21
+021982-002,,tammylt beg er dy henney ayns boayl v'ad gra,"tammylt beg er dy henney, ayns boayl v'ad gra",9.22,12.58,asr,86,8.98,12.77
+021982-003,,vus rish credjal shen,vus rish credjal shen,13.12,15.40,asr,40,13.09,15.62
+021982-004,,heese faggys da'n awin ayns,heese faggys da'n awin ayns,16.24,19.54,asr,59,16.03,19.73
+021982-005,,cha goll harrish yn awin my ta goll t'ad yn awin as er yn,"cha goll harrish yn awin. My ta goll, t'ad yn awin as er yn",23.68,29.74,asr,0,23.68,29.93
+021982-006,,cheu elley as yn awin ayns shoh,cheu elley as yn awin ayns shoh.,35.23,38.92,asr,74,35.02,39.11
+021982-007,,as earroo shiaght,As earroo shiaght,40.45,43.60,asr,100,40.24,43.79
+021982-008,,shen y thie va ec my vummig as my yishag,shen y thie va ec my vummig as my Yishag.,45.37,47.98,asr,92,45.16,48.17
+021982-009,,as v'ad beaghey ayns shen rish tammylt,"As v'ad beaghey ayns shen rish tammylt,",48.91,52.51,asr,100,48.70,52.73
+021982-010,,ta mee smooinaghtyn as,ta mee smooinaghtyn as,55.00,56.65,asr,47,54.22,56.87
+021982-011,,cha nel mee shickyr mychione my vraar shinney,cha nel mee shickyr mychione my vraar shinney,58.57,61.36,asr,95,58.36,61.58
+021982-012,,v'ad ayns shen ny dyn agh va my vraar aladdin,"v'ad ayns shen ny dyn, agh va my vraar Aladdin",64.42,67.84,asr,30,64.39,68.06
+021982-013,,charles annym as mee hene ruggit ayns shen,Charles annym as mee hene ruggit ayns shen.,69.40,72.58,asr,90,69.16,72.77
+021982-014,,as va shen va mish sy ven nuy cheead jeig,"As va shen, va mish sy ven nuy cheead jeig,",73.63,77.98,asr,42,73.42,78.17
+021982-015,,queig-jeig as feed,queig-jeig as feed.,79.18,80.47,asr,63,78.94,82.25
+021982-016,,laa'l dy liooar red oddys shen crankal,Laa'l dy liooar. Red oddys shen crankal,82.96,85.96,asr,0,82.75,86.21
+021982-017,,ta dooinney gobbraghey er y thie shen s'mie shen,ta dooinney gobbraghey er y thie shen. S'mie shen.,86.44,89.17,asr,61,86.44,89.42
+021982-018,,ec y traa shen va my ven mennick dy liooar,"Ec y traa shen, va my ven mennick dy liooar",91.78,97.39,asr,83,91.57,97.61
+021982-019,,tannaghtyn syn thie keayn,tannaghtyn syn thie keayn,100.78,104.38,asr,85,100.54,104.60
+021982-020,,tra v'ad cur lesh mooar y theihll,tra v'ad cur lesh mooar y theihll,106.06,109.75,asr,70,105.85,109.97
+021982-021,,son y theihll t'ad gra foddee as shen y fa,"son y theihll, t'ad gra, foddee. As shen y fa",110.92,114.67,asr,78,110.71,114.83
+021982-022,,va mish foast ayns shen,"va mish foast ayns shen,",116.32,118.33,asr,65,116.05,118.55
+021982-023,,agh yn chied vac,"agh yn chied vac,",119.14,122.56,asr,40,118.93,122.78
+021982-024,,shen dy ghra my vraar,"shen dy ghra, my vraar,",124.15,126.19,asr,0,123.91,126.38
+021982-025,,v'eshyn ruggit ayns y ghrian jamys,v'eshyn ruggit ayns y ghrian Jamys.,127.81,130.99,asr,33,127.57,131.24
+021982-026,,she as shen,"She, as shen.",132.19,136.72,asr,38,132.01,136.97
+021982-027,,agh cha nel mee shickyr mychione y livrey shinney jim roish,Agh cha nel mee shickyr mychione y livrey shinney Jim roish,138.52,141.88,asr,85,138.31,142.07
+021982-028,,shen ny dyn cha nel mee shickyr,"shen ny dyn. Cha nel mee shickyr,",142.45,144.79,asr,84,142.18,145.01
+021982-029,,agh va thie quaagh,agh va thie quaagh,145.69,149.68,asr,89,145.51,149.87
+021982-030,,quaagh agh ta'n raad shen,"quaagh, agh ta'n raad shen",151.33,155.80,asr,65,150.52,156.02
+021982-031,,giarrit as yn ennym cheet neese ayns shen,giarrit as yn ennym cheet neese ayns shen.,158.56,163.21,asr,82,158.32,163.46
+021982-032,,as er lhiam dy row ad giarrey,As er lhiam dy row ad giarrey,164.47,166.84,asr,100,164.26,167.06
+021982-033,,claghyn veih cheu heear ny thieyn,claghyn veih cheu heear ny thieyn.,168.67,172.45,asr,76,168.43,172.67
+021982-034,,t'ou toiggal ta mee toiggal as er yn aght shen cheu heear yn thie va boayl beg,"T'ou toiggal, ta mee toiggal. As er yn aght shen cheu heear yn thie va boayl beg",174.04,181.60,asr,62,174.04,181.79
+021982-035,,ayn as,"ayn, as",182.11,184.27,asr,0,181.90,184.52
+021982-036,,va ada ayns shen,"va ada ayns shen,",185.62,187.87,asr,67,185.44,188.06
+021982-037,,as va nearey cummit y vessyl,As va nearey cummit y vessyl,189.76,193.93,asr,78,189.55,194.24
+021982-038,,ec y vullagh nuy mannin,ec y vullagh nuy Mannin.,195.43,198.16,asr,100,195.25,198.44
+021982-039,,as dy beagh oo laccal goll seose gys y gharaght,As dy beagh oo laccal goll seose gys y gharaght.,199.42,202.12,asr,83,199.21,202.37
+021982-040,,vel red beg jeant jeh fuygh as three,Vel red beg jeant jeh fuygh as three,203.56,208.21,asr,83,203.32,208.40
+021982-041,,son eshyn buddee fo yn eaddagh dy chummal eh,son eshyn. Buddee fo yn eaddagh dy chummal eh.,210.10,214.18,asr,18,209.89,214.40
+021982-042,,as eisht v'ou drappal seose gys y,As eisht v'ou drappal seose gys y,214.96,217.48,asr,97,214.75,217.70

@@ -1,21 +1,21 @@
-Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-081872-001,,lessoon shey as daeed shegin dou,0.43,5.80,asr,82,0.19,6.02
-081872-002,,shegin dhyt shegin da,6.52,8.77,asr,62,6.31,8.96
-081872-003,,shegin jee shegin da'n dooinney,9.43,12.10,asr,71,9.43,12.29
-081872-004,,shegin dou lhaih,12.91,15.01,asr,100,12.67,15.23
-081872-005,,screeu shegin dhyt jannoo eh nish,15.64,20.05,asr,97,15.43,20.24
-081872-006,,shegin dhyt geddyn eh nish shegin dhyt eer nish,21.19,25.36,asr,98,20.98,25.37
-081872-007,,shegin dhyt yuan nish shegin dhyt lhaih eh nish,25.90,30.01,asr,98,25.69,30.02
-081872-008,,shegin dhyt screeu eh nish shegin dou geddyn yn argid,30.61,36.04,asr,85,30.40,36.26
-081872-009,,nhegin dou ve ayns shen cha nhegin dhyt cheet dys yn stashoon,38.08,43.00,asr,100,37.87,43.22
-081872-010,,shegin dou goll dys y stashoon nagh nhegin da juan cheet marym vummig,44.83,50.50,asr,100,44.62,50.72
-081872-011,,shegin da cur er e chooat nurree,52.27,56.62,asr,84,52.06,56.81
-081872-012,,rish daa vlein t'eh er ve aym,58.00,61.27,asr,100,57.79,61.49
-081872-013,,er dy henney hie shiar,63.19,66.07,asr,100,62.95,66.26
-081872-014,,dy tappee dy gerrid,67.30,69.49,asr,100,67.06,69.68
-081872-015,,yn shegin dou geddyn cooat noa,73.24,78.40,asr,75,73.03,78.62
-081872-016,,noa ta'n fer shen feer vie cha nel dy jarroo t'eh er ve ayn rish daa vlein nish,79.54,85.48,asr,91,79.36,85.67
-081872-017,,daa vlein nurree chionnee oo eh nee,86.35,88.96,asr,97,86.14,89.18
-081872-018,,cha nee daa vlein er dy henney,89.83,91.81,asr,100,89.62,92.03
-081872-019,,hie yn daa vlein shen shoh dy tappee,93.16,95.26,asr,92,92.95,95.48
-081872-020,,nagh jagh shegin dou geddyn fer noa dy gerrid,96.19,99.16,asr,100,95.98,99.38
+Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+081872-001,,lessoon shey as daeed shegin dou,"lessoon shey as daeed. Shegin dou,",0.43,5.80,asr,82,0.19,6.02
+081872-002,,shegin dhyt shegin da,"shegin dhyt, Shegin da,",6.52,8.77,asr,62,6.31,8.96
+081872-003,,shegin jee shegin da'n dooinney,"Shegin jee, Shegin da'n dooinney.",9.43,12.10,asr,71,9.43,12.29
+081872-004,,shegin dou lhaih,"Shegin dou lhaih,",12.91,15.01,asr,100,12.67,15.23
+081872-005,,screeu shegin dhyt jannoo eh nish,screeu. Shegin dhyt jannoo eh nish.,15.64,20.05,asr,97,15.43,20.24
+081872-006,,shegin dhyt geddyn eh nish shegin dhyt eer nish,Shegin dhyt geddyn eh nish. Shegin dhyt eer nish.,21.19,25.36,asr,98,20.98,25.37
+081872-007,,shegin dhyt yuan nish shegin dhyt lhaih eh nish,Shegin dhyt Yuan nish. Shegin dhyt lhaih eh nish.,25.90,30.01,asr,98,25.69,30.02
+081872-008,,shegin dhyt screeu eh nish shegin dou geddyn yn argid,Shegin dhyt screeu eh nish. Shegin dou geddyn yn argid.,30.61,36.04,asr,85,30.40,36.26
+081872-009,,nhegin dou ve ayns shen cha nhegin dhyt cheet dys yn stashoon,Nhegin dou ve ayns shen. Cha nhegin dhyt cheet dys yn stashoon.,38.08,43.00,asr,100,37.87,43.22
+081872-010,,shegin dou goll dys y stashoon nagh nhegin da juan cheet marym vummig,Shegin dou goll dys y stashoon. Nagh nhegin da Juan cheet. Marym Vummig.,44.83,50.50,asr,100,44.62,50.72
+081872-011,,shegin da cur er e chooat nurree,Shegin da cur er e chooat nurree,52.27,56.62,asr,84,52.06,56.81
+081872-012,,rish daa vlein t'eh er ve aym,rish daa vlein. T'eh er ve aym,58.00,61.27,asr,100,57.79,61.49
+081872-013,,er dy henney hie shiar,er dy henney. Hie shiar,63.19,66.07,asr,100,62.95,66.26
+081872-014,,dy tappee dy gerrid,dy tappee dy gerrid.,67.30,69.49,asr,100,67.06,69.68
+081872-015,,yn shegin dou geddyn cooat noa,Yn shegin dou geddyn cooat noa,73.24,78.40,asr,75,73.03,78.62
+081872-016,,noa ta'n fer shen feer vie cha nel dy jarroo t'eh er ve ayn rish daa vlein nish,"noa. Ta'n fer shen feer vie. Cha nel, dy jarroo. T'eh er ve ayn rish daa vlein nish.",79.54,85.48,asr,91,79.36,85.67
+081872-017,,daa vlein nurree chionnee oo eh nee,"Daa vlein Nurree, chionnee oo eh, Nee,",86.35,88.96,asr,97,86.14,89.18
+081872-018,,cha nee daa vlein er dy henney,"cha nee, daa vlein er dy henney.",89.83,91.81,asr,100,89.62,92.03
+081872-019,,hie yn daa vlein shen shoh dy tappee,"Hie yn daa vlein shen shoh dy tappee,",93.16,95.26,asr,92,92.95,95.48
+081872-020,,nagh jagh shegin dou geddyn fer noa dy gerrid,"Nagh jagh, shegin dou geddyn fer noa dy gerrid.",96.19,99.16,asr,100,95.98,99.38

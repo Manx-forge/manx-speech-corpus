@@ -1,14 +1,14 @@
-Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-084965-001,,keim nane coloayrtys nane-jeig,1.00,3.25,asr,100,0.76,3.50
-084965-002,,conversational heaven moghrey mie pheddyr,3.85,8.41,asr,51,3.64,8.66
-084965-003,,kys t'ou jiu laa cha nel mee feer vie,9.19,12.37,asr,88,8.98,12.59
-084965-004,,nagh vel cha nel edyr,13.33,15.97,asr,25,13.12,16.13
-084965-005,,ta mee feer feayr ren mee cadley ayns rhullick riyr,16.87,20.26,asr,100,16.66,20.54
-084965-006,,cre'n oyr ren oo shen va mee shooyl dy valley tra ren mee fakin buggane er y traie v'eh feer vooar as v'eh jeeaghyn accryssagh,21.37,31.54,asr,96,21.13,31.73
-084965-007,,myr shen ren mee roie ersooyl as follaghey ayns yn rullick shee,31.99,35.56,asr,98,31.75,35.75
-084965-008,,cha nel shen feer vie ghooinney cre,37.21,40.84,asr,90,37.00,41.03
-084965-009,,shen va mee laccal goll thie agh ren mee fakin scaanjoon as y rullick v'eh bane as agglagh as ren mee goll neeal,42.16,51.73,asr,96,42.16,51.95
-084965-010,,row oo scooyrit va mee red beg scooyrit agh cha row mee scooyrit as ta fys aym dy nee scaanjoon ren mee fakin son va ectoplasm er y yannoo,54.22,64.48,asr,89,53.98,64.70
-084965-011,,ansee aym tra ren mee doostey moghrey jiu mie dy liooar vel oo laccal goll dys y thie-lheihys,64.30,71.80,asr,88,64.30,72.05
-084965-012,,er-lhiam nagh vel bare lhiam goll dys thie-bee ta mee paagh agglagh,72.49,77.17,asr,99,72.28,77.39
-084965-013,,s'mie shen hooin roin,77.98,79.96,asr,73,77.77,80.30
+Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+084965-001,,keim nane coloayrtys nane-jeig,"keim, nane, coloayrtys, nane-jeig",1.00,3.25,asr,100,0.76,3.50
+084965-002,,conversational heaven moghrey mie pheddyr,conversational Heaven. Moghrey mie pheddyr.,3.85,8.41,asr,51,3.64,8.66
+084965-003,,kys t'ou jiu laa cha nel mee feer vie,"Kys t'ou jiu laa? Cha nel mee feer vie,",9.19,12.37,asr,88,8.98,12.59
+084965-004,,nagh vel cha nel edyr,nagh vel? Cha nel edyr.,13.33,15.97,asr,25,13.12,16.13
+084965-005,,ta mee feer feayr ren mee cadley ayns rhullick riyr,Ta mee feer feayr. Ren mee cadley ayns rhullick riyr.,16.87,20.26,asr,100,16.66,20.54
+084965-006,,cre'n oyr ren oo shen va mee shooyl dy valley tra ren mee fakin buggane er y traie v'eh feer vooar as v'eh jeeaghyn accryssagh,"Cre'n oyr ren oo shen? Va mee shooyl dy valley tra ren mee fakin buggane er y traie, v'eh feer vooar as v'eh jeeaghyn accryssagh.",21.37,31.54,asr,96,21.13,31.73
+084965-007,,myr shen ren mee roie ersooyl as follaghey ayns yn rullick shee,Myr shen ren mee roie ersooyl as follaghey ayns yn rullick shee.,31.99,35.56,asr,98,31.75,35.75
+084965-008,,cha nel shen feer vie ghooinney cre,Cha nel shen feer vie. Ghooinney. Cre,37.21,40.84,asr,90,37.00,41.03
+084965-009,,shen va mee laccal goll thie agh ren mee fakin scaanjoon as y rullick v'eh bane as agglagh as ren mee goll neeal,"shen va mee laccal goll thie? Agh ren mee fakin scaanjoon as y rullick. V'eh bane as agglagh, as ren mee goll neeal.",42.16,51.73,asr,96,42.16,51.95
+084965-010,,row oo scooyrit va mee red beg scooyrit agh cha row mee scooyrit as ta fys aym dy nee scaanjoon ren mee fakin son va ectoplasm er y yannoo,"Row oo scooyrit? Va mee red beg scooyrit, agh cha row mee scooyrit. As ta fys aym dy nee scaanjoon ren mee fakin, son va ectoplasm er y yannoo",54.22,64.48,asr,89,53.98,64.70
+084965-011,,ansee aym tra ren mee doostey moghrey jiu mie dy liooar vel oo laccal goll dys y thie-lheihys,"ansee aym tra ren mee doostey Moghrey jiu, Mie dy liooar. Vel oo laccal goll dys y thie-lheihys?",64.30,71.80,asr,88,64.30,72.05
+084965-012,,er-lhiam nagh vel bare lhiam goll dys thie-bee ta mee paagh agglagh,"Er-lhiam nagh vel, Bare lhiam goll dys thie-bee. Ta mee paagh agglagh.",72.49,77.17,asr,99,72.28,77.39
+084965-013,,s'mie shen hooin roin,S'mie shen. Hooin roin.,77.98,79.96,asr,73,77.77,80.30

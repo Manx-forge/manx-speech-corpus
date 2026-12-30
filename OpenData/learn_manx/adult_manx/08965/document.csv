@@ -1,35 +1,35 @@
-Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-08965-001,,keim jees lessoon jeh,0.88,4.03,asr,62,0.64,4.22
-08965-002,,lhaih shey reading seeks,4.72,8.02,asr,74,4.51,8.24
-08965-003,,mannanan beg as enn ayrn kiare,9.07,12.76,asr,71,8.83,12.98
-08965-004,,moghrey mie quoi shen,14.29,16.69,asr,76,14.08,16.91
-08965-005,,ren ee gyllagh lesh coraa bing,17.29,19.45,asr,100,17.08,19.64
-08965-006,,mannanan ren mannanan freggyrt dy trimshagh,20.29,23.62,asr,85,20.08,23.84
-08965-007,,ta mee jeeaghyn son aym agh cha nel fys aym c'raad te va fys ayds,24.52,29.65,asr,93,24.28,29.84
-08965-008,,cha nel fys aym c'raad t'eh nish,30.52,33.04,asr,100,30.34,33.23
-08965-009,,agh ta fys aym c'raad v'eh ec kerroo lurg shey moghrey jiu,33.55,37.66,asr,95,33.37,37.88
-08965-010,,ren mee fakin eh v'eh snaue ayns yn awin,38.23,41.44,asr,100,37.99,41.63
-08965-011,,ren mee screeu arrane mysh vel oo laccal geaishtagh rish,41.98,46.12,asr,100,41.77,46.31
-08965-012,,cha nel gura mie ayd ny sanmee foddee,47.02,49.72,asr,95,46.81,49.94
-08965-013,,ta orrym feddyn embark nish well foddee dy vel fys ec yn ta mainshter yindyssagh,50.38,58.75,asr,94,50.17,58.97
-08965-014,,er lhiam dy vel eh chymsagh fuygh er broogh yn awin nish hene,59.32,63.52,asr,95,59.11,63.74
-08965-015,,gura mie ayd ren yn guilley gra as ren eh roie magh ass y dorrys,64.87,69.46,asr,100,64.66,69.65
-08965-016,,hee'm oo ny sanmey vannanan ren benainshter bing gyllagh lesh coraa bing,70.39,75.43,asr,91,70.21,75.68
-08965-017,,myr shen ren mannanan beg roie sheese dys yn awin raad va'n seyr mainshter yindyssagh chymsaghey veih,77.08,84.64,asr,92,76.84,84.89
-08965-018,,kys t'ou ren mainshter yindyssagh briaght,85.93,89.23,asr,86,85.69,89.45
-08965-019,,ta mee red beg trimshagh ren yn guilley freggyrt,90.34,93.64,asr,100,90.13,93.86
-08965-020,,erlhiam dy vel caillt,94.33,96.55,asr,78,94.09,96.74
-08965-021,,vel fys ayd c'raad te v'eh ayns shoh moghrey jiu,97.18,100.96,asr,100,96.94,101.18
-08965-022,,ren mee fakin eh snaue ayns yn awin,101.50,103.60,asr,100,101.29,103.82
-08965-023,,ren mainshter yindyssagh freggyrt cha nel fys aym c'raad t'eh nish,104.29,108.94,asr,100,104.05,108.95
-08965-024,,er shen ren mainshter yindyssagh jeeaghyn er y thalloo,110.53,114.13,asr,98,110.32,114.35
-08965-025,,as ren eh feddyn ynnydyn coshey ayns y laagh,114.67,117.55,asr,100,114.46,117.74
-08965-026,,ren ad geiyrt er ny hynnydyn coshey son feed minnid,118.57,121.72,asr,88,118.36,121.94
-08965-027,,as eisht ren ad enn,122.32,125.47,asr,81,122.11,125.69
-08965-028,,ren mannanan gyllagh va'n cabbyl roie mygeayrt ayns magher mooar marish cabbyl elley,126.55,132.97,asr,96,126.31,133.16
-08965-029,,gura mie ayd vainshter yindyssagh ren mannanan gra,134.17,137.77,asr,100,133.90,137.96
-08965-030,,yn magher cre t'ou jannoo ayns shoh as quoi yn carrey noa ayd,138.40,143.08,asr,80,138.13,143.27
-08965-031,,shoh jonee ren yn cabbyl freggyrt,144.07,147.19,asr,100,143.83,147.41
-08965-032,,ta shin roie mygeayrt as goll er mooin y cheilley,147.88,150.97,asr,100,147.67,151.16
-08965-033,,oh oh ren mannanan gra,151.78,154.27,asr,70,151.57,154.46
-08965-034,,nee ren yn vagher freggyrt,154.93,157.69,asr,60,154.69,157.91
+Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+08965-001,,keim jees lessoon jeh,"keim jees, lessoon jeh",0.88,4.03,asr,62,0.64,4.22
+08965-002,,lhaih shey reading seeks,lhaih shey reading seeks.,4.72,8.02,asr,74,4.51,8.24
+08965-003,,mannanan beg as enn ayrn kiare,"Mannanan Beg as enn. Ayrn kiare,",9.07,12.76,asr,71,8.83,12.98
+08965-004,,moghrey mie quoi shen,Moghrey mie. Quoi shen?,14.29,16.69,asr,76,14.08,16.91
+08965-005,,ren ee gyllagh lesh coraa bing,Ren ee gyllagh lesh coraa bing?,17.29,19.45,asr,100,17.08,19.64
+08965-006,,mannanan ren mannanan freggyrt dy trimshagh,Mannanan? Ren Mannanan freggyrt dy trimshagh.,20.29,23.62,asr,85,20.08,23.84
+08965-007,,ta mee jeeaghyn son aym agh cha nel fys aym c'raad te va fys ayds,"Ta mee jeeaghyn son aym, agh cha nel fys aym c'raad te, va fys ayds.",24.52,29.65,asr,93,24.28,29.84
+08965-008,,cha nel fys aym c'raad t'eh nish,"Cha nel fys aym c'raad t'eh nish,",30.52,33.04,asr,100,30.34,33.23
+08965-009,,agh ta fys aym c'raad v'eh ec kerroo lurg shey moghrey jiu,"agh ta fys aym c'raad v'eh ec kerroo. Lurg shey moghrey jiu,",33.55,37.66,asr,95,33.37,37.88
+08965-010,,ren mee fakin eh v'eh snaue ayns yn awin,ren mee fakin eh. V'eh snaue ayns yn awin.,38.23,41.44,asr,100,37.99,41.63
+08965-011,,ren mee screeu arrane mysh vel oo laccal geaishtagh rish,Ren mee screeu arrane mysh. Vel oo laccal geaishtagh rish?,41.98,46.12,asr,100,41.77,46.31
+08965-012,,cha nel gura mie ayd ny sanmee foddee,"Cha nel, Gura mie ayd, Ny sanmee, foddee",47.02,49.72,asr,95,46.81,49.94
+08965-013,,ta orrym feddyn embark nish well foddee dy vel fys ec yn ta mainshter yindyssagh,"ta orrym feddyn embark nish. Well, foddee dy vel fys ec yn, ta Mainshter yindyssagh.",50.38,58.75,asr,94,50.17,58.97
+08965-014,,er lhiam dy vel eh chymsagh fuygh er broogh yn awin nish hene,Er lhiam dy vel eh chymsagh fuygh er broogh yn awin nish hene.,59.32,63.52,asr,95,59.11,63.74
+08965-015,,gura mie ayd ren yn guilley gra as ren eh roie magh ass y dorrys,"Gura mie ayd. Ren yn guilley gra, as ren eh roie magh ass y dorrys.",64.87,69.46,asr,100,64.66,69.65
+08965-016,,hee'm oo ny sanmey vannanan ren benainshter bing gyllagh lesh coraa bing,Hee'm oo ny sanmey. Vannanan. Ren Benainshter Bing gyllagh lesh coraa bing.,70.39,75.43,asr,91,70.21,75.68
+08965-017,,myr shen ren mannanan beg roie sheese dys yn awin raad va'n seyr mainshter yindyssagh chymsaghey veih,Myr shen ren Mannanan beg roie sheese dys yn awin raad va'n seyr. Mainshter yindyssagh chymsaghey veih.,77.08,84.64,asr,92,76.84,84.89
+08965-018,,kys t'ou ren mainshter yindyssagh briaght,Kys t'ou? Ren Mainshter yindyssagh briaght.,85.93,89.23,asr,86,85.69,89.45
+08965-019,,ta mee red beg trimshagh ren yn guilley freggyrt,"Ta mee red beg trimshagh, ren yn guilley freggyrt.",90.34,93.64,asr,100,90.13,93.86
+08965-020,,erlhiam dy vel caillt,Erlhiam dy vel caillt.,94.33,96.55,asr,78,94.09,96.74
+08965-021,,vel fys ayd c'raad te v'eh ayns shoh moghrey jiu,"Vel fys ayd c'raad te? V'eh ayns shoh? Moghrey jiu,",97.18,100.96,asr,100,96.94,101.18
+08965-022,,ren mee fakin eh snaue ayns yn awin,Ren mee fakin eh snaue ayns yn awin.,101.50,103.60,asr,100,101.29,103.82
+08965-023,,ren mainshter yindyssagh freggyrt cha nel fys aym c'raad t'eh nish,Ren Mainshter yindyssagh freggyrt. Cha nel fys aym c'raad t'eh nish.,104.29,108.94,asr,100,104.05,108.95
+08965-024,,er shen ren mainshter yindyssagh jeeaghyn er y thalloo,"Er shen, ren Mainshter yindyssagh jeeaghyn er y thalloo,",110.53,114.13,asr,98,110.32,114.35
+08965-025,,as ren eh feddyn ynnydyn coshey ayns y laagh,as ren eh feddyn ynnydyn coshey ayns y laagh.,114.67,117.55,asr,100,114.46,117.74
+08965-026,,ren ad geiyrt er ny hynnydyn coshey son feed minnid,Ren ad geiyrt er ny hynnydyn coshey son feed minnid.,118.57,121.72,asr,88,118.36,121.94
+08965-027,,as eisht ren ad enn,As eisht ren ad enn.,122.32,125.47,asr,81,122.11,125.69
+08965-028,,ren mannanan gyllagh va'n cabbyl roie mygeayrt ayns magher mooar marish cabbyl elley,Ren mannanan gyllagh. Va'n cabbyl roie mygeayrt ayns magher mooar marish cabbyl elley.,126.55,132.97,asr,96,126.31,133.16
+08965-029,,gura mie ayd vainshter yindyssagh ren mannanan gra,"Gura mie ayd. Vainshter yindyssagh. Ren mannanan gra,",134.17,137.77,asr,100,133.90,137.96
+08965-030,,yn magher cre t'ou jannoo ayns shoh as quoi yn carrey noa ayd,Yn magher. Cre t'ou jannoo ayns shoh? As quoi yn carrey noa ayd?,138.40,143.08,asr,80,138.13,143.27
+08965-031,,shoh jonee ren yn cabbyl freggyrt,Shoh Jonee. Ren yn cabbyl freggyrt.,144.07,147.19,asr,100,143.83,147.41
+08965-032,,ta shin roie mygeayrt as goll er mooin y cheilley,Ta shin roie mygeayrt as goll er mooin y cheilley.,147.88,150.97,asr,100,147.67,151.16
+08965-033,,oh oh ren mannanan gra,"Oh, Oh, ren Mannanan gra,",151.78,154.27,asr,70,151.57,154.46
+08965-034,,nee ren yn vagher freggyrt,Nee? Ren yn vagher freggyrt,154.93,157.69,asr,60,154.69,157.91

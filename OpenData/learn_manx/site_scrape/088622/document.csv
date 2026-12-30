@@ -1,14 +1,14 @@
-Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-088622-001,,quoi uss hooar mee oo,0.55,3.64,asr,7,0.31,3.86
-088622-002,,quoi uss mish ta,4.78,8.23,asr,77,4.54,8.54
-088622-003,,mish quoi shoh,11.92,15.73,asr,93,11.71,15.89
-088622-004,,hooar what is this quoi shoh,17.23,19.87,asr,48,16.99,20.06
-088622-005,,shoh my charrey bob this is my,20.86,24.28,asr,83,20.65,24.47
-088622-006,,shoh my charrey bob shoh my voddey juan,26.68,32.17,asr,85,26.47,32.45
-088622-007,,this is my dog juan shoh my voddey juan,33.22,37.69,asr,76,32.98,37.91
-088622-008,,cren ennym tort cren ennym tort,39.58,45.55,asr,91,39.37,45.77
-088622-009,,ta'n ennym orrym my name is,47.29,52.03,asr,62,47.08,52.22
-088622-010,,ta'n ennym orrym cre ta'n ennym orrym,53.62,58.69,asr,92,53.41,58.91
-088622-011,,as shoh my voddey tappee,59.92,61.99,asr,92,59.71,62.21
-088622-012,,mie neeym as greim and this is mie dob terree,63.13,66.79,asr,62,62.92,67.01
-088622-013,,ta'n ennym orrym grian as shoh my voddey tarroie,67.75,71.38,asr,86,67.54,71.60
+Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+088622-001,,quoi uss hooar mee oo,Quoi uss? Hooar mee oo?,0.55,3.64,asr,7,0.31,3.86
+088622-002,,quoi uss mish ta,Quoi uss? Mish ta,4.78,8.23,asr,77,4.54,8.54
+088622-003,,mish quoi shoh,mish. Quoi shoh?,11.92,15.73,asr,93,11.71,15.89
+088622-004,,hooar what is this quoi shoh,Hooar? What is this? Quoi shoh?,17.23,19.87,asr,48,16.99,20.06
+088622-005,,shoh my charrey bob this is my,Shoh my charrey Bob. This is my,20.86,24.28,asr,83,20.65,24.47
+088622-006,,shoh my charrey bob shoh my voddey juan,"shoh, my charrey Bob. Shoh my voddey Juan.",26.68,32.17,asr,85,26.47,32.45
+088622-007,,this is my dog juan shoh my voddey juan,This is my dog Juan. Shoh my voddey Juan.,33.22,37.69,asr,76,32.98,37.91
+088622-008,,cren ennym tort cren ennym tort,Cren ennym Tort. Cren ennym tort.,39.58,45.55,asr,91,39.37,45.77
+088622-009,,ta'n ennym orrym my name is,Ta'n ennym orrym. My name is,47.29,52.03,asr,62,47.08,52.22
+088622-010,,ta'n ennym orrym cre ta'n ennym orrym,ta'n ennym orrym. Cre ta'n ennym orrym?,53.62,58.69,asr,92,53.41,58.91
+088622-011,,as shoh my voddey tappee,As shoh my voddey tappee.,59.92,61.99,asr,92,59.71,62.21
+088622-012,,mie neeym as greim and this is mie dob terree,"Mie neeym as greim, And this is mie, dob terree.",63.13,66.79,asr,62,62.92,67.01
+088622-013,,ta'n ennym orrym grian as shoh my voddey tarroie,Ta'n ennym orrym Grian. As shoh my voddey tarroie.,67.75,71.38,asr,86,67.54,71.60

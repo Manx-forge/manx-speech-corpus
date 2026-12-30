@@ -1,25 +1,25 @@
-Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-083436-001,,keim jees lessoon queig-jeig,0.88,4.36,asr,100,0.67,4.61
-083436-002,,lhaih jeh reading ten,5.29,9.19,asr,63,5.08,9.41
-083436-003,,mannanan beg as y laa fliugh,10.51,13.24,asr,100,10.30,13.46
-083436-004,,ayrn kiare myr shen ren mannin as,14.35,19.90,asr,71,14.14,20.06
-083436-005,,paart gimmeeaght reesht lurg mysh lieh oor ren ad roshtyn dys y droghad,20.41,25.87,asr,91,20.35,26.09
-083436-006,,agh cha row droghad ayns shen agh cha nee ren mannanan gyllagh c'raad ta'n droghad,26.83,33.79,asr,83,26.62,34.01
-083436-007,,ren yn magher gra erlhiam dy vel oo kiart aym magher,36.70,41.44,asr,91,36.46,41.66
-083436-008,,ren yn ushtey skeabey eh ersooyl ayns yn oie cha laik lhiam yn fliaghey,42.04,46.96,asr,100,41.83,47.18
-083436-009,,er shen ren mannin as aym va fakin yn arraneyder benainshter bing,48.13,53.32,asr,83,47.89,53.54
-083436-010,,myr shen ren ad shooyl sheese dys yn awin dy loayrt ree,54.10,57.43,asr,98,53.86,57.65
-083436-011,,moghrey mie venainshter ving ren yn guilley gra,59.26,62.59,asr,100,59.02,62.78
-083436-012,,c'raad ta'n droghad moghrey mie,63.49,66.79,asr,100,63.25,67.01
-083436-013,,veg ren benainshter bing freggyrt lesh coraa bing,67.42,71.65,asr,82,67.18,71.90
-083436-014,,erlhiam dy ren yn awin skeabey eh ersooyl ayns yn oie,72.76,76.69,asr,98,72.55,76.94
-083436-015,,cha nel shen feer vie ren mannanan gyllagh,77.74,81.10,asr,75,77.50,81.29
-083436-016,,ta mish as goll dys y valley,82.12,84.46,asr,96,81.88,84.65
-083436-017,,nagh nod oo snaue foddym snaue son shickyrys agh ta'n awin vooar venainshter,85.90,92.80,asr,94,85.69,92.99
-083436-018,,ren ee jeeaghyn er yn ushtey o ta,93.70,97.09,asr,82,93.46,97.28
-083436-019,,thie cho mooar as colby nish,97.81,99.88,asr,58,97.57,100.07
-083436-020,,ta mee er ve screeu arrane mychione eck,100.66,102.94,asr,100,100.42,103.16
-083436-021,,vel oo laccal geaishtagh rish oh cha nel venainshter gura mie ayd ta orrym feddyn mainshter yindyssagh nish son ta towl ayns mullagh y toor as ta,103.66,114.10,asr,91,103.42,114.17
-083436-022,,as ta ushtey roie stiagh ayns y chashtal cha nel mainshter yindyssagh ayns y valley vannanan,113.77,120.34,asr,93,113.77,120.56
-083436-023,,ren benainshter bing gra lesh coraa bing,120.94,123.76,asr,100,120.73,124.01
-083436-024,,te er broogh yn awin as t'eh licklee dy vel plan echey,124.48,129.01,asr,96,124.24,129.23
+Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+083436-001,,keim jees lessoon queig-jeig,keim jees lessoon queig-jeig,0.88,4.36,asr,100,0.67,4.61
+083436-002,,lhaih jeh reading ten,lhaih jeh Reading ten,5.29,9.19,asr,63,5.08,9.41
+083436-003,,mannanan beg as y laa fliugh,Mannanan beg as y laa fliugh.,10.51,13.24,asr,100,10.30,13.46
+083436-004,,ayrn kiare myr shen ren mannin as,"Ayrn kiare. Myr shen, ren Mannin as",14.35,19.90,asr,71,14.14,20.06
+083436-005,,paart gimmeeaght reesht lurg mysh lieh oor ren ad roshtyn dys y droghad,"paart gimmeeaght reesht. Lurg mysh lieh oor ren ad roshtyn dys y droghad,",20.41,25.87,asr,91,20.35,26.09
+083436-006,,agh cha row droghad ayns shen agh cha nee ren mannanan gyllagh c'raad ta'n droghad,"Agh cha row droghad ayns shen, agh cha nee. Ren Mannanan gyllagh c'raad ta'n droghad?",26.83,33.79,asr,83,26.62,34.01
+083436-007,,ren yn magher gra erlhiam dy vel oo kiart aym magher,"Ren yn magher gra, Erlhiam dy vel oo kiart aym magher,",36.70,41.44,asr,91,36.46,41.66
+083436-008,,ren yn ushtey skeabey eh ersooyl ayns yn oie cha laik lhiam yn fliaghey,ren yn ushtey skeabey eh ersooyl ayns yn oie. Cha laik lhiam yn fliaghey.,42.04,46.96,asr,100,41.83,47.18
+083436-009,,er shen ren mannin as aym va fakin yn arraneyder benainshter bing,"Er shen, ren Mannin as aym va fakin yn arraneyder Benainshter Bing.",48.13,53.32,asr,83,47.89,53.54
+083436-010,,myr shen ren ad shooyl sheese dys yn awin dy loayrt ree,Myr shen ren ad shooyl sheese dys yn awin dy loayrt ree.,54.10,57.43,asr,98,53.86,57.65
+083436-011,,moghrey mie venainshter ving ren yn guilley gra,"Moghrey mie, Venainshter Ving. Ren yn guilley gra",59.26,62.59,asr,100,59.02,62.78
+083436-012,,c'raad ta'n droghad moghrey mie,c'raad ta'n droghad? Moghrey mie,63.49,66.79,asr,100,63.25,67.01
+083436-013,,veg ren benainshter bing freggyrt lesh coraa bing,veg. Ren Benainshter Bing freggyrt lesh coraa Bing.,67.42,71.65,asr,82,67.18,71.90
+083436-014,,erlhiam dy ren yn awin skeabey eh ersooyl ayns yn oie,Erlhiam dy ren yn awin skeabey eh ersooyl ayns yn oie.,72.76,76.69,asr,98,72.55,76.94
+083436-015,,cha nel shen feer vie ren mannanan gyllagh,Cha nel shen feer vie. Ren mannanan gyllagh.,77.74,81.10,asr,75,77.50,81.29
+083436-016,,ta mish as goll dys y valley,Ta mish as goll dys y valley.,82.12,84.46,asr,96,81.88,84.65
+083436-017,,nagh nod oo snaue foddym snaue son shickyrys agh ta'n awin vooar venainshter,Nagh nod oo snaue? Foddym snaue son shickyrys. Agh ta'n awin vooar venainshter.,85.90,92.80,asr,94,85.69,92.99
+083436-018,,ren ee jeeaghyn er yn ushtey o ta,"Ren ee jeeaghyn er yn ushtey. O, ta",93.70,97.09,asr,82,93.46,97.28
+083436-019,,thie cho mooar as colby nish,"thie cho mooar as Colby. Nish,",97.81,99.88,asr,58,97.57,100.07
+083436-020,,ta mee er ve screeu arrane mychione eck,ta mee er ve screeu arrane mychione eck.,100.66,102.94,asr,100,100.42,103.16
+083436-021,,vel oo laccal geaishtagh rish oh cha nel venainshter gura mie ayd ta orrym feddyn mainshter yindyssagh nish son ta towl ayns mullagh y toor as ta,"Vel oo laccal geaishtagh rish? Oh cha nel, Venainshter. Gura mie ayd. Ta orrym feddyn Mainshter yindyssagh nish, son ta towl ayns mullagh y toor. As ta.",103.66,114.10,asr,91,103.42,114.17
+083436-022,,as ta ushtey roie stiagh ayns y chashtal cha nel mainshter yindyssagh ayns y valley vannanan,As ta ushtey roie stiagh ayns y Chashtal. Cha nel Mainshter yindyssagh ayns y valley Vannanan.,113.77,120.34,asr,93,113.77,120.56
+083436-023,,ren benainshter bing gra lesh coraa bing,Ren Benainshter Bing gra lesh coraa bing.,120.94,123.76,asr,100,120.73,124.01
+083436-024,,te er broogh yn awin as t'eh licklee dy vel plan echey,Te er broogh yn awin as t'eh licklee dy vel plan echey.,124.48,129.01,asr,96,124.24,129.23

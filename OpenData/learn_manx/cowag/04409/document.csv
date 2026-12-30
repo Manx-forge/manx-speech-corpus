@@ -1,16 +1,16 @@
-Segment,Speaker,Manx,English,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-04409-001,,c'red t'ou lhiah,what are you reading,1.18,2.05,human,,1.18,2.05
-04409-002,,ta mee lhiah lioar mychione spoar,i am reading a book about space,2.41,4.21,human,,2.41,4.21
-04409-003,,vel eh mie,is it good,4.75,5.32,human,,4.75,5.32
-04409-004,,t'eh yindyssagh ta fys aym dy nee geek mish agh s'mie lhiam ny skeealyn mychione ny shiaulteyryn rollageagh,it's wonderful i know i'm a geek but i like stories about astronauts,5.65,12.13,human,,5.65,12.13
-04409-005,,cha nel mee toiggal monney mychione yn chooish shen agh ta fys aym dy nee neil armstrong yn chied dooinney ren shooyl er yn eayst,i don't understand much about that but i know neil armstrong was the first man to walk on the moon,13.12,19.47,human,,13.12,19.47
-04409-006,,ta shen kiart as she buzz aldrin va yn nah ghooinney ren ad roshtyn yn eayst yn 'eedoo laa jerrey souree nuy jeig tree feed as nuy,that's right buzz aldrin was the second man they reached the moon on the 20th of july 1969,19.71,28.93,human,,19.71,28.93
-04409-007,,feer symoil quoi va'n trass as yn chiarroo gheiney,very interesting who were the third and fourth men,28.93,34.28,human,,28.93,34.28
-04409-008,,pete conrad as alan bean ayns apollo daayeig,pete conrad and alan bean in apollo 12,34.94,38.33,human,,34.94,38.33
-04409-009,,nagh row tom hanks ayns apollo treejeig,wasn't tom hanks in apollo 13,38.54,40.88,human,,38.54,40.88
-04409-010,,nish t'ou jannoo spotch spotchal bhoy va tom hanks ayns yn fillym enmyssit apollo treejeig she jim lovell va'n mainshter apollo treejeig,now you're joking boy tom hanks was in the film apollo 13 jim lovell was apollo 13's captain,41.75,50.18,human,,41.75,50.18
-04409-011,,gow my leshtal cre mychione yuri gagarin nagh nee eshyn yn chied dooinney hie stiagh ayns spoar,excuse me what about yuri gagarin wasn't he the first man to go into space,50.81,57.63,human,,50.81,57.63
-04409-012,,ta shen kiart er yn nah laa yeig mee averil nuy jeig tree feed as nane,that's right on the 12th of april 1961,58.08,63.81,human,,58.08,63.81
-04409-013,,t'ou uss kiart ghooinney she geek uss,you're right yessir you are a geek,64.89,66.99,human,,64.89,66.99
-04409-014,,nagh vel oo geearee feddyn magh tooilley,don't you want to find out more,67.83,69.66,human,,67.83,69.66
-04409-015,,cha nelcha nel mee cho trimshagh as uss,noi am not as sad as you,70.41,72.96,human,,70.41,72.96
+Segment,Speaker,Manx,Punctuated,English,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+04409-001,,c'red t'ou lhiah,C'red t'ou lhiah?,what are you reading,1.18,2.05,human,,1.18,2.05
+04409-002,,ta mee lhiah lioar mychione spoar,Ta mee lhiah lioar mychione Spoar.,i am reading a book about space,2.41,4.21,human,,2.41,4.21
+04409-003,,vel eh mie,Vel eh mie?,is it good,4.75,5.32,human,,4.75,5.32
+04409-004,,t'eh yindyssagh ta fys aym dy nee geek mish agh s'mie lhiam ny skeealyn mychione ny shiaulteyryn rollageagh,"T'eh yindyssagh. Ta fys aym dy nee geek mish, agh s'mie lhiam ny skeealyn mychione ny shiaulteyryn Rollageagh.",it's wonderful i know i'm a geek but i like stories about astronauts,5.65,12.13,human,,5.65,12.13
+04409-005,,cha nel mee toiggal monney mychione yn chooish shen agh ta fys aym dy nee neil armstrong yn chied dooinney ren shooyl er yn eayst,Cha nel mee toiggal monney mychione yn chooish shen. Agh ta fys aym dy nee Neil Armstrong yn chied dooinney ren shooyl er yn eayst,i don't understand much about that but i know neil armstrong was the first man to walk on the moon,13.12,19.47,human,,13.12,19.47
+04409-006,,ta shen kiart as she buzz aldrin va yn nah ghooinney ren ad roshtyn yn eayst yn 'eedoo laa jerrey souree nuy jeig tree feed as nuy,"ta shen kiart, as she buzz aldrin va yn nah ghooinney. Ren ad roshtyn yn eayst. Yn 'eedoo laa Jerrey Souree, Nuy jeig tree feed as nuy",that's right buzz aldrin was the second man they reached the moon on the 20th of july 1969,19.71,28.93,human,,19.71,28.93
+04409-007,,feer symoil quoi va'n trass as yn chiarroo gheiney,feer symoil. Quoi va'n trass as yn chiarroo gheiney?,very interesting who were the third and fourth men,28.93,34.28,human,,28.93,34.28
+04409-008,,pete conrad as alan bean ayns apollo daayeig,Pete Conrad as Alan Bean ayns Apollo Daayeig.,pete conrad and alan bean in apollo 12,34.94,38.33,human,,34.94,38.33
+04409-009,,nagh row tom hanks ayns apollo treejeig,Nagh row Tom Hanks ayns Apollo Treejeig?,wasn't tom hanks in apollo 13,38.54,40.88,human,,38.54,40.88
+04409-010,,nish t'ou jannoo spotch spotchal bhoy va tom hanks ayns yn fillym enmyssit apollo treejeig she jim lovell va'n mainshter apollo treejeig,Nish t'ou jannoo spotch? Spotchal bhoy? Va Tom Hanks ayns yn fillym enmyssit Apollo Treejeig. She Jim Lovell. Va'n mainshter Apollo Treejeig.,now you're joking boy tom hanks was in the film apollo 13 jim lovell was apollo 13's captain,41.75,50.18,human,,41.75,50.18
+04409-011,,gow my leshtal cre mychione yuri gagarin nagh nee eshyn yn chied dooinney hie stiagh ayns spoar,"Gow my leshtal, Cre mychione Yuri Gagarin? Nagh nee eshyn? Yn chied dooinney hie stiagh ayns spoar.",excuse me what about yuri gagarin wasn't he the first man to go into space,50.81,57.63,human,,50.81,57.63
+04409-012,,ta shen kiart er yn nah laa yeig mee averil nuy jeig tree feed as nane,"Ta shen kiart er yn nah laa yeig Mee Averil, nuy jeig tree feed as nane.",that's right on the 12th of april 1961,58.08,63.81,human,,58.08,63.81
+04409-013,,t'ou uss kiart ghooinney she geek uss,T'ou uss kiart ghooinney. She geek uss.,you're right yessir you are a geek,64.89,66.99,human,,64.89,66.99
+04409-014,,nagh vel oo geearee feddyn magh tooilley,Nagh vel oo geearee feddyn magh tooilley?,don't you want to find out more,67.83,69.66,human,,67.83,69.66
+04409-015,,cha nelcha nel mee cho trimshagh as uss,"Cha nelcha, nel mee cho trimshagh as uss",noi am not as sad as you,70.41,72.96,human,,70.41,72.96

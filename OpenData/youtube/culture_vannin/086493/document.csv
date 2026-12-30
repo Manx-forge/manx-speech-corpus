@@ -1,39 +1,39 @@
-Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-086493-001,,ta mee jannoo aym crosh kearn ta mee jannoo,1.48,7.12,asr,0,1.48,7.28
-086493-002,,shen ayns baarle ta shen,11.20,14.14,asr,17,11.20,14.30
-086493-003,,as peesh dy ollyn goit fo,15.13,17.80,asr,25,14.89,17.96
-086493-004,,thammagyn ayns ynnyd jeh,19.78,21.79,asr,100,19.54,21.95
-086493-005,,harrish lesh yiarn cha nel eh yn eie mie dy jarroo lesh yiarn,22.12,25.84,asr,40,22.12,26.03
-086493-006,,ta shoh yn tradishoon,26.38,28.93,asr,0,26.14,29.09
-086493-007,,cheet magh ass yn stoo shenn stoo caeaghyn as ny creesteyryn,29.65,33.85,asr,87,29.38,34.01
-086493-008,,cur shoh harrish yn stoo caarjyn so bentyn rish ny yiarn ayns,34.18,38.17,asr,64,34.18,38.33
-086493-009,,aym's dooyrt yeesey er y chrosh cha nel ad geearree jannoo ymmyd jeh shen son y chrosh shoh so t'ad just jeant magh ass,38.83,45.67,asr,63,38.83,45.83
-086493-010,,cha nel oo gerrey cur-my-ner skyn,46.93,49.54,asr,0,46.69,49.70
-086493-011,,ayns shenn laghyn va ny manninee jannoo eh dy freayll ersooyl ny spyrrydyn,51.49,56.83,asr,81,51.25,56.99
-086493-012,,ny buitchyn as,58.33,60.64,asr,73,58.12,60.92
-086493-013,,ny deiney beggey as va shen son aigh vie neesht,62.08,67.99,asr,44,61.84,68.15
-086493-014,,so va cur eh veih,68.59,70.99,asr,0,68.35,71.12
-086493-015,,lught-thie son y clane blein dy yannoo shoh,72.10,76.42,asr,8,72.04,76.61
-086493-016,,chymsaghey peeshyn feie,78.25,81.07,asr,88,77.98,81.23
-086493-017,,bee eh stoo noa ny jean goaill stoo shenn ta shen,83.77,86.41,asr,0,83.77,86.66
-086493-018,,shen stoo shen doillee dy gobbraghey lesh agh aym,87.25,90.70,asr,24,86.98,90.83
-086493-019,,yn stoo noa brishey sheese lesh dty laueyn,91.30,94.15,asr,90,91.06,94.31
-086493-020,,ollan voish ny,95.47,98.71,asr,47,95.20,98.87
-086493-021,,thammagyn ayns y cheer as eisht t'ou jannoo towl lesh,99.61,104.71,asr,80,99.37,104.87
-086493-022,,nane jeh ny peeshyn as eisht,106.96,109.03,asr,68,106.72,109.19
-086493-023,,peesh elley ta brishey daa pheesh as er chur trooid nane,110.74,114.88,asr,59,110.47,115.04
-086493-024,,cur peesh elley trooid as eisht lesh yn albym ta jannoo peesh dy yiarn,115.69,119.83,asr,100,115.45,119.96
-086493-025,,eh mygeayrt ayns sambyl crosh,123.07,126.73,asr,88,122.59,126.86
-086493-026,,tou er jannoo croshyn dagh,129.70,132.07,asr,58,129.46,132.23
-086493-027,,laa boaldyn well yn oie roish shen as ta cur ad ayns dagh dorrys ayns y thie so aym ta shen,134.32,141.70,asr,65,134.05,141.86
-086493-028,,sheese voish yn blein shoh chaie as cre'n fa,142.51,144.64,asr,0,142.24,144.80
-086493-029,,as bee shen gobbraghey trooid yn blein gys yn traa,145.30,149.38,asr,21,145.30,149.57
-086493-030,,t'eh jannoo fer noa well ta shinyn jannoo eh ayns y thie ain,149.95,155.74,asr,85,149.68,155.90
-086493-031,,tra va ny paitchyn ain feer aeg va shin smooinaghtyn dy troggal ad trooid ny tradhoonyn manninagh,156.67,161.65,asr,10,156.40,161.84
-086493-032,,so ren shin gynsaghey adsyn daunleyn as cloie kiaull,162.22,166.63,asr,38,161.98,166.82
-086493-033,,vnr manninagh ren shiu goll gys possanyn daunleyn,167.50,170.95,asr,0,167.35,171.11
-086493-034,,as ren shin jannoo hop tu naa,171.49,174.07,asr,39,171.28,174.26
-086493-035,,oie'll vreeshey as oie voaldyn neesht,176.38,179.56,asr,13,176.14,179.72
-086493-036,,so aym t'eh scanshoil dy freayll ooilley ny tradishoonyn,180.16,183.19,asr,0,179.92,183.38
-086493-037,,elley jannoo eh shoh quaagh syn ellan vannin cha nel peiagh erbee elley,185.32,189.25,asr,0,183.97,189.41
-086493-038,,mannagh vel shinyn jannoo eh quoi erbee ellan ta,190.33,193.12,asr,0,190.33,193.31
+Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+086493-001,,ta mee jannoo aym crosh kearn ta mee jannoo,Ta mee jannoo aym crosh Kearn. Ta mee jannoo,1.48,7.12,asr,0,1.48,7.28
+086493-002,,shen ayns baarle ta shen,"shen ayns Baarle, ta shen",11.20,14.14,asr,17,11.20,14.30
+086493-003,,as peesh dy ollyn goit fo,as peesh dy ollyn goit fo,15.13,17.80,asr,25,14.89,17.96
+086493-004,,thammagyn ayns ynnyd jeh,thammagyn. Ayns ynnyd jeh,19.78,21.79,asr,100,19.54,21.95
+086493-005,,harrish lesh yiarn cha nel eh yn eie mie dy jarroo lesh yiarn,harrish lesh Yiarn. Cha nel eh yn eie mie dy jarroo lesh yiarn.,22.12,25.84,asr,40,22.12,26.03
+086493-006,,ta shoh yn tradishoon,Ta shoh yn tradishoon,26.38,28.93,asr,0,26.14,29.09
+086493-007,,cheet magh ass yn stoo shenn stoo caeaghyn as ny creesteyryn,cheet magh ass yn stoo shenn stoo caeaghyn as ny Creesteyryn.,29.65,33.85,asr,87,29.38,34.01
+086493-008,,cur shoh harrish yn stoo caarjyn so bentyn rish ny yiarn ayns,Cur shoh harrish yn stoo caarjyn. So bentyn rish ny yiarn ayns,34.18,38.17,asr,64,34.18,38.33
+086493-009,,aym's dooyrt yeesey er y chrosh cha nel ad geearree jannoo ymmyd jeh shen son y chrosh shoh so t'ad just jeant magh ass,aym's dooyrt Yeesey er y chrosh. Cha nel ad geearree jannoo ymmyd jeh shen son y chrosh shoh. So t'ad just jeant magh ass.,38.83,45.67,asr,63,38.83,45.83
+086493-010,,cha nel oo gerrey cur-my-ner skyn,Cha nel oo gerrey cur-my-ner skyn,46.93,49.54,asr,0,46.69,49.70
+086493-011,,ayns shenn laghyn va ny manninee jannoo eh dy freayll ersooyl ny spyrrydyn,"ayns shenn laghyn. Va ny Manninee jannoo eh dy freayll ersooyl, ny spyrrydyn,",51.49,56.83,asr,81,51.25,56.99
+086493-012,,ny buitchyn as,"ny buitchyn, as",58.33,60.64,asr,73,58.12,60.92
+086493-013,,ny deiney beggey as va shen son aigh vie neesht,ny deiney beggey. As va shen son aigh vie neesht.,62.08,67.99,asr,44,61.84,68.15
+086493-014,,so va cur eh veih,So va cur eh veih,68.59,70.99,asr,0,68.35,71.12
+086493-015,,lught-thie son y clane blein dy yannoo shoh,lught-thie son y clane blein. Dy yannoo shoh,72.10,76.42,asr,8,72.04,76.61
+086493-016,,chymsaghey peeshyn feie,chymsaghey peeshyn feie.,78.25,81.07,asr,88,77.98,81.23
+086493-017,,bee eh stoo noa ny jean goaill stoo shenn ta shen,"Bee eh stoo noa, ny jean goaill stoo shenn, Ta shen,",83.77,86.41,asr,0,83.77,86.66
+086493-018,,shen stoo shen doillee dy gobbraghey lesh agh aym,"shen stoo shen doillee dy gobbraghey lesh, agh aym.",87.25,90.70,asr,24,86.98,90.83
+086493-019,,yn stoo noa brishey sheese lesh dty laueyn,"Yn stoo noa. Brishey sheese lesh dty laueyn,",91.30,94.15,asr,90,91.06,94.31
+086493-020,,ollan voish ny,ollan voish ny,95.47,98.71,asr,47,95.20,98.87
+086493-021,,thammagyn ayns y cheer as eisht t'ou jannoo towl lesh,thammagyn ayns y cheer. As eisht t'ou jannoo towl lesh,99.61,104.71,asr,80,99.37,104.87
+086493-022,,nane jeh ny peeshyn as eisht,nane jeh ny peeshyn. As eisht,106.96,109.03,asr,68,106.72,109.19
+086493-023,,peesh elley ta brishey daa pheesh as er chur trooid nane,peesh elley ta brishey daa pheesh as er chur trooid nane.,110.74,114.88,asr,59,110.47,115.04
+086493-024,,cur peesh elley trooid as eisht lesh yn albym ta jannoo peesh dy yiarn,Cur peesh elley trooid as eisht lesh yn albym ta jannoo peesh dy yiarn,115.69,119.83,asr,100,115.45,119.96
+086493-025,,eh mygeayrt ayns sambyl crosh,eh mygeayrt ayns sambyl crosh,123.07,126.73,asr,88,122.59,126.86
+086493-026,,tou er jannoo croshyn dagh,tou er jannoo croshyn dagh,129.70,132.07,asr,58,129.46,132.23
+086493-027,,laa boaldyn well yn oie roish shen as ta cur ad ayns dagh dorrys ayns y thie so aym ta shen,"laa Boaldyn. Well, yn oie roish shen, as ta cur ad ayns dagh dorrys ayns y thie. So aym, ta shen",134.32,141.70,asr,65,134.05,141.86
+086493-028,,sheese voish yn blein shoh chaie as cre'n fa,sheese voish yn blein shoh chaie. As cre'n fa?,142.51,144.64,asr,0,142.24,144.80
+086493-029,,as bee shen gobbraghey trooid yn blein gys yn traa,As bee shen gobbraghey trooid yn blein gys yn traa,145.30,149.38,asr,21,145.30,149.57
+086493-030,,t'eh jannoo fer noa well ta shinyn jannoo eh ayns y thie ain,"t'eh jannoo fer noa? Well, ta shinyn jannoo eh ayns y thie ain",149.95,155.74,asr,85,149.68,155.90
+086493-031,,tra va ny paitchyn ain feer aeg va shin smooinaghtyn dy troggal ad trooid ny tradhoonyn manninagh,"Tra va ny paitchyn ain feer aeg, va shin smooinaghtyn dy troggal ad trooid ny tradhoonyn Manninagh.",156.67,161.65,asr,10,156.40,161.84
+086493-032,,so ren shin gynsaghey adsyn daunleyn as cloie kiaull,So ren shin gynsaghey adsyn daunleyn as cloie Kiaull,162.22,166.63,asr,38,161.98,166.82
+086493-033,,vnr manninagh ren shiu goll gys possanyn daunleyn,Vnr Manninagh. Ren shiu goll gys possanyn daunleyn,167.50,170.95,asr,0,167.35,171.11
+086493-034,,as ren shin jannoo hop tu naa,as ren shin jannoo. Hop tu naa.,171.49,174.07,asr,39,171.28,174.26
+086493-035,,oie'll vreeshey as oie voaldyn neesht,"Oie'll Vreeshey, as oie Voaldyn neesht.",176.38,179.56,asr,13,176.14,179.72
+086493-036,,so aym t'eh scanshoil dy freayll ooilley ny tradishoonyn,So aym t'eh scanshoil dy freayll ooilley ny tradishoonyn,180.16,183.19,asr,0,179.92,183.38
+086493-037,,elley jannoo eh shoh quaagh syn ellan vannin cha nel peiagh erbee elley,elley. Jannoo eh shoh quaagh syn Ellan Vannin. Cha nel peiagh erbee elley,185.32,189.25,asr,0,183.97,189.41
+086493-038,,mannagh vel shinyn jannoo eh quoi erbee ellan ta,mannagh vel shinyn jannoo eh. Quoi erbee Ellan ta,190.33,193.12,asr,0,190.33,193.31

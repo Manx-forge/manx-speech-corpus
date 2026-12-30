@@ -1,11 +1,11 @@
-Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-08867-001,,quoi nish hooar shee,0.70,3.37,asr,53,0.46,3.65
-08867-002,,quoi ish shoh my huyr,4.51,7.69,asr,83,4.24,7.94
-08867-003,,is my sister shoh my hooar,9.13,12.31,asr,18,8.92,12.56
-08867-004,,shoh my inneen dys,14.41,17.14,asr,71,14.20,17.36
-08867-005,,shoh my inneen shoh my vummig,19.15,23.41,asr,100,18.94,23.63
-08867-006,,this is my mum shoh my vummig,24.64,27.79,asr,26,24.40,28.01
-08867-007,,quoi eshyn shoh my yishag,33.13,36.79,asr,100,32.89,37.01
-08867-008,,this is my dad shoh my yishag,37.60,40.87,asr,22,37.36,41.09
-08867-009,,shoh my vraar this is my broddey,42.85,45.91,asr,67,42.64,46.16
-08867-010,,shoh my vraar shoh my vac,46.96,51.19,asr,100,46.75,51.41
+Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+08867-001,,quoi nish hooar shee,Quoi nish? Hooar shee.,0.70,3.37,asr,53,0.46,3.65
+08867-002,,quoi ish shoh my huyr,Quoi ish? Shoh my huyr,4.51,7.69,asr,83,4.24,7.94
+08867-003,,is my sister shoh my hooar,"is my sister. Shoh my hooar,",9.13,12.31,asr,18,8.92,12.56
+08867-004,,shoh my inneen dys,"Shoh my inneen, dys",14.41,17.14,asr,71,14.20,17.36
+08867-005,,shoh my inneen shoh my vummig,Shoh my inneen. Shoh my vummig.,19.15,23.41,asr,100,18.94,23.63
+08867-006,,this is my mum shoh my vummig,This is my mum. Shoh my vummig.,24.64,27.79,asr,26,24.40,28.01
+08867-007,,quoi eshyn shoh my yishag,Quoi eshyn? Shoh my yishag.,33.13,36.79,asr,100,32.89,37.01
+08867-008,,this is my dad shoh my yishag,This is my dad. Shoh my yishag.,37.60,40.87,asr,22,37.36,41.09
+08867-009,,shoh my vraar this is my broddey,Shoh my vraar. This is my broddey.,42.85,45.91,asr,67,42.64,46.16
+08867-010,,shoh my vraar shoh my vac,"Shoh my vraar, Shoh my vac.",46.96,51.19,asr,100,46.75,51.41

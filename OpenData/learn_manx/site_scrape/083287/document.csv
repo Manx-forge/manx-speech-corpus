@@ -1,36 +1,36 @@
-Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-083287-001,,lessoon nane-jeig c'red t'ou jannoo lesh yn,0.21,3.72,asr,100,0.00,3.89
-083287-002,,what do you do during the lesson there'll be gapp smooinnee oo,4.54,7.78,asr,0,4.51,8.00
-083287-003,,ben dty,9.76,10.03,asr,0,8.53,11.93
-083287-004,,c'raad t'ou gobbraghey work,13.36,15.97,asr,100,13.15,16.16
-083287-005,,c'raad t'ou gobbraghey c'raad,16.54,19.42,asr,100,16.54,19.61
-083287-006,,the queshtion where so t'ou gobbraghey,19.96,23.29,asr,64,19.90,23.48
-083287-007,,working work c'raad t'ou gobbraghey,24.04,27.94,asr,92,23.98,28.13
-083287-008,,where are you working where do you work,28.48,30.88,asr,17,28.24,31.07
-083287-009,,c'raad t'ou gobbraghey c'raad t'ou gobbraghey,31.66,34.60,asr,100,31.45,34.79
-083287-010,,c'raad t'ou gobbraghey insh dou,36.04,38.29,asr,100,35.83,38.48
-083287-011,,insh dou c'raad t'ou gobbraghey,39.61,41.68,asr,100,39.40,41.87
-083287-012,,ta mee gobbraghey ayns doolish mie lhiat gobbraghey ayns doolish s'mie lhiam gobbraghey ayns doolish,42.25,48.01,asr,100,42.04,48.20
-083287-013,,agh by vie lhiam gobbraghey ayns balley chashtal,48.67,50.92,asr,100,48.46,51.14
-083287-014,,insh dou c'raad t'ou gobbraghey ta mee gobbraghey ayns creneash,52.06,56.29,asr,100,51.85,56.48
-083287-015,,mie lhiat gobbraghey ayns creneash s'mie lhiam gobbraghey ayns creneash s'mie lhiam creneash,56.89,62.83,asr,100,56.68,63.02
-083287-016,,people may be more spesifick about where they work,63.79,66.46,asr,0,63.55,66.65
-083287-017,,ta mee gobbraghey ayns thie-bee hie,67.15,69.94,asr,100,66.91,70.13
-083287-018,,restaurant ta mee gobbraghey ayns thie-bee,70.66,74.05,asr,89,70.33,74.27
-083287-019,,ta mee gobbraghey ayns thie-bee,75.61,77.62,asr,100,75.37,77.84
-083287-020,,insh dou vel mary gobbraghey ayns shapp,78.97,81.19,asr,100,78.76,81.38
-083287-021,,ta mee dys mary working shop insh dou vel mary gobbraghey ayns shapp,82.12,87.16,asr,81,81.91,87.38
-083287-022,,cha nel cha nel ee gobbraghey ayns shapp,87.61,90.55,asr,100,87.61,90.74
-083287-023,,t'ee gobbraghey ayns thie-bee juan,91.27,95.74,asr,100,91.06,95.96
-083287-024,,insh dou c'raad ta juan gobbraghey,96.79,98.80,asr,100,96.58,98.99
-083287-025,,t'eh gobbraghey ayns crosby she eirinagh eshyn ta mee toiggal,99.73,104.38,asr,100,99.49,104.60
-083287-026,,well a couple of new things there just at the and she juan mish meen as,105.97,110.17,asr,33,105.79,110.39
-083287-027,,ain juan she juan eshyn means he's juan,110.74,114.46,asr,100,110.53,114.68
-083287-028,,beeym costrooaghyn dy scrieu oddys as,115.81,117.94,asr,40,115.81,118.43
-083287-029,,the word for a farmer is eirinagh,119.05,121.57,asr,17,119.05,121.97
-083287-030,,eirinagh eirinagh,122.29,125.23,asr,100,122.08,125.45
-083287-031,,she eirinagh eshyn means he's a farmer,125.89,129.25,asr,100,125.68,129.53
-083287-032,,she eirinagh eshyn she eirinagh eshyn,130.12,134.47,asr,100,129.91,134.72
-083287-033,,and at the end as ayd ta mee toiggal,135.61,138.19,asr,72,135.61,138.38
-083287-034,,understand ta mee toiggal ta mee toiggal,138.76,142.81,asr,95,138.55,143.00
-083287-035,,ansherbee shen eh veih lessoon nane-jeig,144.34,146.77,asr,100,144.13,146.96
+Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+083287-001,,lessoon nane-jeig c'red t'ou jannoo lesh yn,lessoon nane-jeig. C'red t'ou jannoo lesh yn?,0.21,3.72,asr,100,0.00,3.89
+083287-002,,what do you do during the lesson there'll be gapp smooinnee oo,"What do you do during the lesson? There'll be gapp, smooinnee oo,",4.54,7.78,asr,0,4.51,8.00
+083287-003,,ben dty,"ben dty,",9.76,10.03,asr,0,8.53,11.93
+083287-004,,c'raad t'ou gobbraghey work,C'raad t'ou gobbraghey? Work?,13.36,15.97,asr,100,13.15,16.16
+083287-005,,c'raad t'ou gobbraghey c'raad,C'raad t'ou gobbraghey? C'raad,16.54,19.42,asr,100,16.54,19.61
+083287-006,,the queshtion where so t'ou gobbraghey,the queshtion? Where so t'ou gobbraghey?,19.96,23.29,asr,64,19.90,23.48
+083287-007,,working work c'raad t'ou gobbraghey,Working Work? C'raad t'ou gobbraghey?,24.04,27.94,asr,92,23.98,28.13
+083287-008,,where are you working where do you work,Where are you working? Where do you work?,28.48,30.88,asr,17,28.24,31.07
+083287-009,,c'raad t'ou gobbraghey c'raad t'ou gobbraghey,C'raad t'ou gobbraghey? C'raad t'ou gobbraghey?,31.66,34.60,asr,100,31.45,34.79
+083287-010,,c'raad t'ou gobbraghey insh dou,"C'raad t'ou gobbraghey? Insh dou,",36.04,38.29,asr,100,35.83,38.48
+083287-011,,insh dou c'raad t'ou gobbraghey,"insh dou, C'raad t'ou gobbraghey?",39.61,41.68,asr,100,39.40,41.87
+083287-012,,ta mee gobbraghey ayns doolish mie lhiat gobbraghey ayns doolish s'mie lhiam gobbraghey ayns doolish,"Ta mee gobbraghey ayns Doolish. Mie lhiat gobbraghey ayns Doolish. S'mie lhiam gobbraghey ayns Doolish,",42.25,48.01,asr,100,42.04,48.20
+083287-013,,agh by vie lhiam gobbraghey ayns balley chashtal,Agh by vie lhiam gobbraghey ayns Balley Chashtal.,48.67,50.92,asr,100,48.46,51.14
+083287-014,,insh dou c'raad t'ou gobbraghey ta mee gobbraghey ayns creneash,"Insh dou, C'raad t'ou gobbraghey? Ta mee gobbraghey ayns Creneash.",52.06,56.29,asr,100,51.85,56.48
+083287-015,,mie lhiat gobbraghey ayns creneash s'mie lhiam gobbraghey ayns creneash s'mie lhiam creneash,"Mie lhiat, gobbraghey ayns Creneash. S'mie lhiam gobbraghey ayns Creneash. S'mie lhiam Creneash.",56.89,62.83,asr,100,56.68,63.02
+083287-016,,people may be more spesifick about where they work,People may be more spesifick about where they work?,63.79,66.46,asr,0,63.55,66.65
+083287-017,,ta mee gobbraghey ayns thie-bee hie,Ta mee gobbraghey ayns thie-bee. Hie,67.15,69.94,asr,100,66.91,70.13
+083287-018,,restaurant ta mee gobbraghey ayns thie-bee,restaurant. Ta mee gobbraghey ayns thie-bee.,70.66,74.05,asr,89,70.33,74.27
+083287-019,,ta mee gobbraghey ayns thie-bee,Ta mee gobbraghey ayns thie-bee.,75.61,77.62,asr,100,75.37,77.84
+083287-020,,insh dou vel mary gobbraghey ayns shapp,"Insh dou, Vel Mary gobbraghey ayns shapp?",78.97,81.19,asr,100,78.76,81.38
+083287-021,,ta mee dys mary working shop insh dou vel mary gobbraghey ayns shapp,"Ta mee dys Mary working shop. Insh dou, Vel Mary gobbraghey ayns shapp?",82.12,87.16,asr,81,81.91,87.38
+083287-022,,cha nel cha nel ee gobbraghey ayns shapp,"Cha nel, Cha nel ee gobbraghey ayns shapp.",87.61,90.55,asr,100,87.61,90.74
+083287-023,,t'ee gobbraghey ayns thie-bee juan,T'ee gobbraghey ayns thie-bee. Juan.,91.27,95.74,asr,100,91.06,95.96
+083287-024,,insh dou c'raad ta juan gobbraghey,Insh dou. C'raad ta Juan gobbraghey?,96.79,98.80,asr,100,96.58,98.99
+083287-025,,t'eh gobbraghey ayns crosby she eirinagh eshyn ta mee toiggal,T'eh gobbraghey ayns Crosby? She eirinagh eshyn. Ta mee toiggal.,99.73,104.38,asr,100,99.49,104.60
+083287-026,,well a couple of new things there just at the and she juan mish meen as,"Well, a couple of new things there just at the and. She Juan mish meen as",105.97,110.17,asr,33,105.79,110.39
+083287-027,,ain juan she juan eshyn means he's juan,ain. Juan. She Juan eshyn means he's Juan.,110.74,114.46,asr,100,110.53,114.68
+083287-028,,beeym costrooaghyn dy scrieu oddys as,Beeym costrooaghyn dy scrieu oddys as,115.81,117.94,asr,40,115.81,118.43
+083287-029,,the word for a farmer is eirinagh,the word for a farmer is eirinagh.,119.05,121.57,asr,17,119.05,121.97
+083287-030,,eirinagh eirinagh,Eirinagh Eirinagh.,122.29,125.23,asr,100,122.08,125.45
+083287-031,,she eirinagh eshyn means he's a farmer,She eirinagh eshyn means he's a farmer.,125.89,129.25,asr,100,125.68,129.53
+083287-032,,she eirinagh eshyn she eirinagh eshyn,She eirinagh eshyn. She eirinagh eshyn.,130.12,134.47,asr,100,129.91,134.72
+083287-033,,and at the end as ayd ta mee toiggal,"And at the end as ayd, ta mee toiggal,",135.61,138.19,asr,72,135.61,138.38
+083287-034,,understand ta mee toiggal ta mee toiggal,"Understand, Ta mee toiggal, ta mee toiggal.",138.76,142.81,asr,95,138.55,143.00
+083287-035,,ansherbee shen eh veih lessoon nane-jeig,"Ansherbee, shen eh veih lessoon nane-jeig.",144.34,146.77,asr,100,144.13,146.96

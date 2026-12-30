@@ -1,16 +1,16 @@
-Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-080631-001,,co-loayrtys three,3.16,4.60,asr,71,1.42,4.79
-080631-002,,lessoon kiare kys t'ou my ghooinney veen,6.25,10.90,asr,100,6.04,11.09
-080631-003,,cha nel mee rieau er ve ny smessey s'treih shen,11.62,15.04,asr,94,11.41,15.23
-080631-004,,cre ta jannoo ort ta mee er choayl my valley glassey as ta my chleayshyn vooar,16.09,21.25,asr,88,15.85,21.47
-080631-005,,s'olk shen dy jarroo ghooinney honnick mee juan nyn sy-valley as ren eshyn gra dy row eh er gheddyn balley-claare va er y pheamad faggys da'n loghan-snaue,21.88,31.90,asr,95,21.64,32.09
-080631-006,,shen yn ennym dyn dooyt t'eh licklee dy ren mee tuittym eh aynshen choud's va mee roie ersooyl voish paaie clague,32.53,38.95,asr,93,32.32,39.17
-080631-007,,cre'n oyr v'ou roie ersooyl voish shen feie edyr,40.12,43.48,asr,82,39.88,43.70
-080631-008,,son thie baanrit hie mee stiagh ayns y vanc moghrey jiu as veih ish aynshen,44.53,49.75,asr,83,44.32,49.94
-080631-009,,va mee ceau my vollagh latvey myr ta mee dy kinjagh jannoo ayns y yeurey as veih credjal dy row mee credjal roostey yn bank as marroo dy chooilley pheiagh ayns shen,50.44,59.83,asr,92,50.20,60.05
-080631-010,,bhoy veen villish my chree cre,60.79,63.88,asr,85,60.55,64.07
-080631-011,,nagh ren oo gra ree dy nee uss vayn,64.30,66.49,asr,59,64.27,66.68
-080631-012,,agh erlhiam nagh row yn gree clashtyn eh gobbragh,68.53,71.77,asr,98,68.32,71.99
-080631-013,,bannee mee cre'n oyr nagh ren oo cur yn balley,72.49,75.94,asr,96,72.28,76.07
-080631-014,,ren mee trial agh va mee ceau ny tonnyn mooarey as bussal harrish my veeal as eisht ren ee goaill toshiaght dy woaill mee leshyn scaaliaghee eck myr,77.11,87.22,asr,90,76.90,87.41
-080631-015,,myr shen ren mee roie ersooyl smerg dhyts,87.01,90.19,asr,0,87.01,90.44
+Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+080631-001,,co-loayrtys three,co-loayrtys three,3.16,4.60,asr,71,1.42,4.79
+080631-002,,lessoon kiare kys t'ou my ghooinney veen,lessoon kiare. Kys t'ou my ghooinney veen?,6.25,10.90,asr,100,6.04,11.09
+080631-003,,cha nel mee rieau er ve ny smessey s'treih shen,Cha nel mee rieau er ve ny smessey. S'treih shen,11.62,15.04,asr,94,11.41,15.23
+080631-004,,cre ta jannoo ort ta mee er choayl my valley glassey as ta my chleayshyn vooar,"cre ta jannoo ort? Ta mee er choayl my valley glassey, as ta my chleayshyn vooar.",16.09,21.25,asr,88,15.85,21.47
+080631-005,,s'olk shen dy jarroo ghooinney honnick mee juan nyn sy-valley as ren eshyn gra dy row eh er gheddyn balley-claare va er y pheamad faggys da'n loghan-snaue,"S'olk shen, dy jarroo ghooinney. Honnick mee Juan nyn sy-valley, as ren eshyn gra dy row eh er gheddyn balley-claare va er y pheamad faggys da'n Loghan-snaue.",21.88,31.90,asr,95,21.64,32.09
+080631-006,,shen yn ennym dyn dooyt t'eh licklee dy ren mee tuittym eh aynshen choud's va mee roie ersooyl voish paaie clague,Shen yn ennym Dyn dooyt t'eh licklee dy ren mee tuittym eh aynshen choud's va mee roie ersooyl voish Paaie Clague.,32.53,38.95,asr,93,32.32,39.17
+080631-007,,cre'n oyr v'ou roie ersooyl voish shen feie edyr,Cre'n oyr v'ou roie ersooyl voish shen? Feie edyr,40.12,43.48,asr,82,39.88,43.70
+080631-008,,son thie baanrit hie mee stiagh ayns y vanc moghrey jiu as veih ish aynshen,"son thie baanrit. Hie mee stiagh ayns y vanc moghrey jiu, as veih ish aynshen",44.53,49.75,asr,83,44.32,49.94
+080631-009,,va mee ceau my vollagh latvey myr ta mee dy kinjagh jannoo ayns y yeurey as veih credjal dy row mee credjal roostey yn bank as marroo dy chooilley pheiagh ayns shen,"va mee ceau my vollagh Latvey myr ta mee dy kinjagh jannoo ayns y yeurey, as veih credjal dy row mee credjal roostey yn bank, as marroo dy chooilley pheiagh ayns shen.",50.44,59.83,asr,92,50.20,60.05
+080631-010,,bhoy veen villish my chree cre,Bhoy veen villish my chree. Cre,60.79,63.88,asr,85,60.55,64.07
+080631-011,,nagh ren oo gra ree dy nee uss vayn,nagh ren oo gra Ree dy nee uss vayn?,64.30,66.49,asr,59,64.27,66.68
+080631-012,,agh erlhiam nagh row yn gree clashtyn eh gobbragh,Agh erlhiam nagh row yn gree clashtyn eh gobbragh.,68.53,71.77,asr,98,68.32,71.99
+080631-013,,bannee mee cre'n oyr nagh ren oo cur yn balley,Bannee mee. Cre'n oyr nagh ren oo cur yn balley?,72.49,75.94,asr,96,72.28,76.07
+080631-014,,ren mee trial agh va mee ceau ny tonnyn mooarey as bussal harrish my veeal as eisht ren ee goaill toshiaght dy woaill mee leshyn scaaliaghee eck myr,"Ren mee trial, agh va mee ceau ny tonnyn mooarey as bussal harrish my veeal. As eisht ren ee goaill toshiaght dy woaill mee leshyn scaaliaghee eck. Myr",77.11,87.22,asr,90,76.90,87.41
+080631-015,,myr shen ren mee roie ersooyl smerg dhyts,myr shen ren mee roie ersooyl. Smerg dhyts.,87.01,90.19,asr,0,87.01,90.44
