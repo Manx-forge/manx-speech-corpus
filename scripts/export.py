@@ -12,7 +12,7 @@ document.csv: Segment, Speaker, Manx, [Punctuated], [English], SubStart, SubEnd,
 where a ground-truth source has it, D7; Confidence on ASR lines only; the cut is the segment's original one, D76;
 Punctuated is added after the export, by punctuate.py).
 words.csv: line, idx, word, start, end, status (times empty if unaligned), confidence (0-100, ASR words only: the calibrated
-probability that the word is right, D125). A line's Confidence is the mean of its words' (D118); it says nothing of missing words.
+probability that the word is right, D126). A line's Confidence is the mean of its words' (D119); it says nothing of missing words.
 Normalised human text and ASR text are lowercased (D6). Lines are the transcript's own lines, Loayr utterances where the
 recording has Loayr English, the segments for ASR, and pause-split chunks of any human line longer than MAXW words.
 """
@@ -252,7 +252,7 @@ def export():
 
 
 def mean(confidences):
-    """A line's confidence from its words' (D118)"""
+    """A line's confidence from its words' (D119)"""
     return round(sum(confidences) / len(confidences))
 
 

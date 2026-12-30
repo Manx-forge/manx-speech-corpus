@@ -1,7 +1,7 @@
-"""Confidence of the ASR words (Step 3, D117-D130): the probability that a word is right, fitted on human transcripts.
+"""Confidence of the ASR words (Step 3, D118-D131): the probability that a word is right, fitted on human transcripts.
 
   python scripts/confidence.py fit     compare the methods on held-out recordings and speakers, choose one, and write the fit
-                                       to scripts/confidence.json (used until the next fit, D130)
+                                       to scripts/confidence.json (used until the next fit, D131)
   python scripts/confidence.py words   apply it to every ASR segment -> asr/word_confidence.tsv (only what is new)
 Test material: the Loayr-v2 test sets (asr/calib.b1.score.jsonl) and the interviews (asr_interviews/, decoded with ASR_WORK).
 The report goes to work/step3/: report.txt, reliability.png, words.tsv (every scored word), missing.tsv.
@@ -26,8 +26,8 @@ OUT = DATA / "work/step3"
 LM_TEXT = Path("/exp/exp5/acp24csb/language_modelling/data/train/norm")
 FIT = Path(__file__).with_name("confidence.json")
 WORDS = asr.WORK / "word_confidence.tsv"
-GREEN, AMBER = 80, 60  # the site's colours (D131)
-LONG = "piecewise linear on agreement"  # segments over 30 s have agreement only (D128)
+GREEN, AMBER = 80, 60  # the site's colours (D132)
+LONG = "piecewise linear on agreement"  # segments over 30 s have agreement only (D129)
 WILD = None  # unclear in the human transcript: whatever the ASR has there is not scored (D101)
 FILLERS = {"err", "erm", "um", "umm", "uh", "uhm", "hmm", "mm", "mmm"}  # not er, which is a Manx word
 JOIN = 4  # words that may be written as one: er lhiam, coar ny hastan
@@ -342,7 +342,7 @@ def compare():
     train = names
     off = abs(pred[chosen][i].mean() - y[i].mean())
     say(f"Held-out interviews: mean confidence {100 * off:.1f} points from the share right")
-    if off > 0.05:  # D129
+    if off > 0.05:  # D130
         train = ["Loayr"]
         say("More than 5 points: the fit is on Loayr alone")
     say("\nFitted on one set only, tested on the other (mean confidence / share right / ECE / NCE)")

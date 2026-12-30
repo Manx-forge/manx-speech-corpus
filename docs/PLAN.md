@@ -7,7 +7,7 @@
 Step 2: the punctuation tool is finished and accepted (D116). The `Punctuated` column, the site build and the notice (D91, D92) are
 built on `claude/step-2-punctuation`, here and in the site fork, waiting for Chris to accept the local site. Merge the fork first.
 Step 3 (confidence) is built on `claude/step-3-confidence`, here and in the site fork, on top of Step 2: results in
-`reports/confidence.md`. The colours are settled (D131). It waits for Step 2 to be merged. Merge the fork first. A local copy runs at `localhost:5183`.
+`reports/confidence.md`. The colours are settled (D132). It waits for Step 2 to be merged. Merge the fork first. A local copy runs at `localhost:5183`.
 `scripts/punctuate.py` must run after every export; the monthly job does it. The model is in `models/punctuation/` in the data folder.
 **Waiting on the licence:** PR #3's converted corrections are in `work/step1/corrections/` in the data folder. They stay out of
 Git until its author and Culture Vannin agree (D73). To publish them then, copy the file to `corrections/` and push.
@@ -161,7 +161,7 @@ phrase). The site hosts no audio, because of storage and licensing.
 | D34 | Naming | Data repo `Manx-forge/manx-speech-corpus`. The site fork also lives in Manx-forge. |
 | D35 | Existing repos | Absorb everything: `Manx-forge/automatic_transcriptions` and `Manx-forge/loayr` move into the new repo. |
 | D36 | Abbyr Shen Reesht | Backfilled from the RSS feed (`scripts/fetch_podcast.py`, `registers/abbyr_shen_reesht.tsv`). A **weekly job** fetches each new Sunday episode, then runs ASR, alignment and export, and pushes. It is installed once P3–P5 exist. |
-| D37 | Confidence bands | green ≥ 90% agreement, amber 60–90%, red < 60%. Calibrated on Loayr-v2 test (P3). Kept for the P3b rescored text (Chris, 2026-10-04); agreement is now fresh Whisper vs TDNN 1-best. Rescored WER: green 7.3, amber 18.9, red 33.9. Replaced by D131. |
+| D37 | Confidence bands | green ≥ 90% agreement, amber 60–90%, red < 60%. Calibrated on Loayr-v2 test (P3). Kept for the P3b rescored text (Chris, 2026-10-04); agreement is now fresh Whisper vs TDNN 1-best. Rescored WER: green 7.3, amber 18.9, red 33.9. Replaced by D132. |
 | D38 | Red segments | ~~Show the TDNN text instead of Whisper's.~~ Superseded 2026-10-04 (Chris): rescoring (P3b) picks every segment's text. |
 | D39 | Embargoed audio | `Manx_Resources/embargoed/` (e.g. the Triskelion documentary tracks) is **never** included, whatever D16 says, until Chris lifts the embargo. |
 | D40 | Hosting (David + Chris, 2026-10-06) | **Now:** speech at `speech.gaelg.im` on GitHub Pages (the demo, built at the domain's root); David adds a Cloudflare CNAME to `manx-forge.github.io`. Text and speech sites link to each other. His droplet (2 GB, nearly full) takes nothing. **Not manx-ai** (Chris, 2026-10-06): it is gaelgai.im's nginx front (1 CPU, 1.9 GB, no Docker; the work runs on cassini), so the real server would have to run on cassini behind it. It could be done, but it would be built now and again after the PhD, on hardware only Chris can reach (against David's bus-factor aim). Pages costs no migration. Its limits, accepted for a first draft: phrase search only (not the site's query language), no date filters, the search logic duplicated in `demo/speech-api.js`, and Browse All a snapshot. Bring the real server forward only if full search is needed soon. **Later** (when gaelgai.im leaves university hardware at the end of Chris's PhD): Chris hosts both on one VPS (4–8 GB RAM; the corpus keeps its index in RAM), the merged `speech` branch serves text and speech at corpus.gaelg.im, and `OPERATIONS.md` passes to Chris with David as backup. Links on corpus.gaelg.im are a PR upstream plus David's `deploy-image.yml` run (Chris has read access only). |
@@ -241,22 +241,22 @@ phrase). The site hosts no audio, because of storage and licensing.
 | D114 | Punctuation: terms, revised (Chris, 2026-12-29) | Train on *Carn* and the other works whose terms are unclear or disagree with their date, without asking first. Works with no terms at all (TODO), verse, and copies of the speech transcripts stay out. Replaces the first part of D78. |
 | D115 | Punctuation: final model (Chris, 2026-12-30) | Words plus pauses, trained on speech and texts from 1900 on, seed 2. It adds a comma whenever that is the likeliest choice, which replaces the comma rule in D82. With equal comma settings it beat the words-only model at all three settings tried (by 1.0 to 1.6 points), found after seeing the held-out results. Older texts made no difference. Held-out F1, mean of three runs: sentence ends 70.7, commas 54.1; pauses alone 36.6 and 23.8; Claude Opus 5.6 69.2 and 61.0. With no gold set (D113), Chris's reading test (D89) is the last test. |
 | D116 | Punctuation tool accepted (Chris, 2026-12-30) | On 13 of the 50 passages, all easier to read; Chris was happy with all they read, so the 45 of 50 in D89 is not required. Some commas are oddly placed or missing. |
-| D117 | Confidence: test material (Chris, 2026-12-30) | The Loayr-v2 test sets and six folklore interviews with native speakers (HOYFM SA0001, 0003, 0004, 0005, 0009, 0010). Reported separately, and whole speakers are held out for the interviews. Other clean recordings are left out because the language model was trained on their text. Settles the open point in D113. |
-| D118 | Confidence of a segment (Chris, 2026-12-30) | The mean of its words' confidence: the share of its words expected to be right, not the chance that all of them are. |
-| D119 | Confidence: what counts as right (Chris, 2026-12-30) | A difference only in spaces, hyphens, apostrophes or *ç* is right. A wrong mutation or another word is wrong. D100, D101 and D103 still apply. |
-| D120 | Missing words (Chris, 2026-12-30) | Confidence cannot show them. Their rate is given in the documentation and in the site's explanation of confidence, with no mark on segments. |
-| D121 | Confidence on Manx Radio (Chris, 2026-12-30) | Shown as for other sources. One sentence in the explanation says it could not be tested there. |
-| D122 | Who builds Step 3 (Chris, 2026-12-30) | Claude in an interactive session, with no Linear tickets, as in D94. Claude may submit the decoding of the interviews (about an hour) through `gpusched` once the spec is approved. |
-| D123 | Order with Step 2 (Chris, 2026-12-30) | Decoding and fitting go ahead now. Changes to the corpus and site wait until Step 2 is merged. |
-| D124 | New colour bands (Chris, 2026-12-30) | Aim for green from 90 and red below 80, on the calibrated numbers. In the pilot: 52% green, 29% amber, 19% red, with 95%, 85% and 67% of words right. Chris signs off the final figures after the fit. Replaced by D131. |
-| D125 | Confidence of each word (Chris, 2026-12-30) | A new column in `words.csv`, blank for human words. The segment's figure stays in `document.csv`. |
-| D126 | Highlighting doubtful words (Chris, 2026-12-30) | Left to Step 4. Step 3 only stores the numbers. Replaced by D132. |
-| D127 | Search order and filter (Chris, 2026-12-30) | Both work as before, on the new numbers. Old links with a confidence floor are not converted. |
-| D128 | Segments over 30 s (Chris, 2026-12-30) | Every word gets the same confidence, from agreement alone, because there is no word evidence. |
-| D129 | If the interviews and Loayr disagree (Chris, 2026-12-30) | Fit on both, each set counting equally. If the interviews are still more than 5 points out, publish the fit on Loayr alone and state the interview result as a limit. |
-| D130 | Refitting (Chris, 2026-12-30) | Monthly episodes use the stored fit. It is refitted only when a recogniser changes or Step 5's random checks come in. Each manifest records the version of the fit. |
-| D131 | Colour bands (Chris, 2026-12-30) | Green from 80, amber 60–79, red below 60, for lines and words. Held-out Loayr: 91%, 72% and 52% of words right. Replaces D124. |
-| D132 | Each word's confidence on the site (Chris, 2026-12-30) | Shown on pointing at or tapping an AI word; amber and red words are lightly shaded. Replaces D126. |
+| D118 | Confidence: test material (Chris, 2026-12-30) | The Loayr-v2 test sets and six folklore interviews with native speakers (HOYFM SA0001, 0003, 0004, 0005, 0009, 0010). Reported separately, and whole speakers are held out for the interviews. Other clean recordings are left out because the language model was trained on their text. Settles the open point in D113. |
+| D119 | Confidence of a segment (Chris, 2026-12-30) | The mean of its words' confidence: the share of its words expected to be right, not the chance that all of them are. |
+| D120 | Confidence: what counts as right (Chris, 2026-12-30) | A difference only in spaces, hyphens, apostrophes or *ç* is right. A wrong mutation or another word is wrong. D100, D101 and D103 still apply. |
+| D121 | Missing words (Chris, 2026-12-30) | Confidence cannot show them. Their rate is given in the documentation and in the site's explanation of confidence, with no mark on segments. |
+| D122 | Confidence on Manx Radio (Chris, 2026-12-30) | Shown as for other sources. One sentence in the explanation says it could not be tested there. |
+| D123 | Who builds Step 3 (Chris, 2026-12-30) | Claude in an interactive session, with no Linear tickets, as in D94. Claude may submit the decoding of the interviews (about an hour) through `gpusched` once the spec is approved. |
+| D124 | Order with Step 2 (Chris, 2026-12-30) | Decoding and fitting go ahead now. Changes to the corpus and site wait until Step 2 is merged. |
+| D125 | New colour bands (Chris, 2026-12-30) | Aim for green from 90 and red below 80, on the calibrated numbers. In the pilot: 52% green, 29% amber, 19% red, with 95%, 85% and 67% of words right. Chris signs off the final figures after the fit. Replaced by D132. |
+| D126 | Confidence of each word (Chris, 2026-12-30) | A new column in `words.csv`, blank for human words. The segment's figure stays in `document.csv`. |
+| D127 | Highlighting doubtful words (Chris, 2026-12-30) | Left to Step 4. Step 3 only stores the numbers. Replaced by D133. |
+| D128 | Search order and filter (Chris, 2026-12-30) | Both work as before, on the new numbers. Old links with a confidence floor are not converted. |
+| D129 | Segments over 30 s (Chris, 2026-12-30) | Every word gets the same confidence, from agreement alone, because there is no word evidence. |
+| D130 | If the interviews and Loayr disagree (Chris, 2026-12-30) | Fit on both, each set counting equally. If the interviews are still more than 5 points out, publish the fit on Loayr alone and state the interview result as a limit. |
+| D131 | Refitting (Chris, 2026-12-30) | Monthly episodes use the stored fit. It is refitted only when a recogniser changes or Step 5's random checks come in. Each manifest records the version of the fit. |
+| D132 | Colour bands (Chris, 2026-12-30) | Green from 80, amber 60–79, red below 60, for lines and words. Held-out Loayr: 91%, 72% and 52% of words right. Replaces D125. |
+| D133 | Each word's confidence on the site (Chris, 2026-12-30) | Shown on pointing at or tapping an AI word; amber and red words are lightly shaded. Replaces D127. |
 
 ## Design
 
@@ -278,14 +278,14 @@ OpenData/<source>/<collection>/<work>/
                       #   link_status, last_checked, archive_url, resource_id (master TSV id)
   document.csv        # Speaker, Manx, [English], SubStart, SubEnd, Origin, Confidence
                       #   (no English column when there is none, D7)
-  words.csv           # line, idx, word, start, end, status (aligned|interpolated|unaligned), confidence (AI words, D125)
+  words.csv           # line, idx, word, start, end, status (aligned|interpolated|unaligned), confidence (AI words, D126)
 registers/
   recordings.tsv      # master inventory = speech/recordings_metadata.tsv, reconciled and extended (D16)
   link_register.tsv   # broken, missing or redirected links, with reason and remediation status (D11)
 ```
 - **Origin** is per line, so a work can mix human and ASR lines, with human taking priority (D17).
-- **Confidence** applies to ASR words, and a line shows the mean of its words' (D118). It is the probability that the word is right,
-  fitted on human transcripts (`reports/confidence.md`). The colours are D131's.
+- **Confidence** applies to ASR words, and a line shows the mean of its words' (D119). It is the probability that the word is right,
+  fitted on human transcripts (`reports/confidence.md`). The colours are D132's.
 - Text normalisation for search reuses the site's `NormalizeManx`. ASR text is stored lowercased (D6).
 
 ### Site changes (`speech` branch)

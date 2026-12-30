@@ -1,6 +1,6 @@
 # Confidence of the AI words (Step 3 of the upgrade, 2026-12-30)
 
-Decisions D117–D132. Every AI word has a confidence: the probability that it is right, fitted on human transcripts. A segment
+Decisions D118–D133. Every AI word has a confidence: the probability that it is right, fitted on human transcripts. A segment
 shows the mean of its words. Before this, a segment showed how closely the two recognisers agreed.
 
 ## Test material
@@ -9,7 +9,7 @@ shows the mean of its words. Before this, a segment showed how closely the two r
 | Loayr-v2 test sets | 57 | 9,561 | 87.1% |
 | Folklore interviews (HOYFM SA0001, 0003, 0004, 0005, 0009, 0010) | 6, two main speakers | 13,770 | 64.8% |
 
-Whisper was trained on neither. Words are right if they differ only in spaces, hyphens, apostrophes or *ç* (D119). Fillers, repeats and
+Whisper was trained on neither. Words are right if they differ only in spaces, hyphens, apostrophes or *ç* (D120). Fillers, repeats and
 unclear passages are not scored. An interview word can match a human word up to 10 s away, because the human times are rough. Against
 transcripts shifted by 90 s, 14% of words match by luck, so the interviews' share right may be up to about 6 points too high.
 
@@ -31,11 +31,11 @@ are ranked above wrong ones.
 - **Choice.** Isotonic is no better than piecewise linear. Each later method was kept because its gain in NCE over every simpler one has a 95% interval, over recordings, above zero. The last gain is small: 0.007 [0.004, 0.009].
 - **Another kind of speech.** Fitted on Loayr alone, it gives the interviews 66.2% on average, and 64.8% are right.
 - **By speaker it is less even.** Held out, John Kneen's interviews get 67.5% where 59.9% are right, and Ned Maddrell's 67.6% where 71.8%
-  are. Over both, the gap is 2.8 points, within the 5 points of D129, so the fit uses both sets.
+  are. Over both, the gap is 2.8 points, within the 5 points of D130, so the fit uses both sets.
 - **The language model** was trained on the text of part of Loayr. It makes no difference to calibration: 87.4% given and 88.0% right
   where it saw at least half the text, 88.0% and 88.5% where it saw none.
 
-## Colours (D131), held out
+## Colours (D132), held out
 | | Loayr: right | missing words | Interviews: right | missing words |
 |---|---|---|---|---|
 | Green, from 80 | 90.9% | 2.4% | 83.1% | 40.4% |
@@ -43,7 +43,7 @@ are ranked above wrong ones.
 | Red, below 60 | 52.4% | 6.5% | 51.7% | 50.9% |
 
 Over the corpus's 165,607 AI lines, 83% are green, 12% amber and 5% red. Manx Radio, which is untested, has the most green: 89%.
-The words divide in the same way: 83%, 11% and 6%. The site shows each word's confidence on pointing at it (D132).
+The words divide in the same way: 83%, 11% and 6%. The site shows each word's confidence on pointing at it (D133).
 
 **Missing words are the main limit.** In the interviews nearly half of what was said is not in the ASR text at all, whatever the colour.
 
@@ -51,7 +51,7 @@ The words divide in the same way: 83%, 11% and 6%. The site shows each word's co
 - No Manx Radio, which is 64% of the ASR hours, has a human transcript (D113).
 - There are only two main speakers in the interviews, so their intervals are rough.
 - Any dictionary spelling should count as right (D103), but we have no list of variants. Of 6,089 wrong words, 388 are close to the human
-  word and themselves known words; most of the commonest are other mutations, which are wrong (D119).
+  word and themselves known words; most of the commonest are other mutations, which are wrong (D120).
 - Whisper was trained on 70% of the AI segments. Those just inside its training cutoff agree with the TDNN no more than those just
   outside (3 points less; Manx Radio 1 to 3 more). This is agreement, not correctness.
 
@@ -60,5 +60,5 @@ The words divide in the same way: 83%, 11% and 6%. The site shows each word's co
 python scripts/confidence.py fit      # compares the methods and writes scripts/confidence.json
 python scripts/confidence.py words    # every ASR segment -> asr/word_confidence.tsv; then export.py and punctuate.py
 ```
-The monthly job runs `words` with the stored fit. Refit only when a recogniser changes or the random checks of Step 5 come in (D130).
+The monthly job runs `words` with the stored fit. Refit only when a recogniser changes or the random checks of Step 5 come in (D131).
 The interviews' decodes are in `asr_interviews/` in the data folder, apart from the corpus's (`ASR_WORK`, see `scripts/asr.py`).

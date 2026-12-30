@@ -5,7 +5,7 @@ post-correction: each segment's candidates rescored with Whisper log-prob + KenL
            and asr/calib.csv (Loayr-v2 test segments, transcript = human reference)
   tdnn     for ASR-needed recordings with no TDNN pass yet (new podcast episodes etc.): decode with the p4 TDNN,
            segment the CTM exactly as the original segments were made, cut the wavs, write asr/segments_<batch>.csv.
-           tdnn BATCH ID...: only those recordings, transcribed or not (the interviews that test confidence, D117). Run
+           tdnn BATCH ID...: only those recordings, transcribed or not (the interviews that test confidence, D118). Run
            every stage on them with ASR_WORK set to a folder of their own, or their AI text gets into the corpus
   (GPU)    run whisper-ft's infer_cer.py on calib.csv and each segments_*.csv (commands in reports/P3_asr.md);
            it writes <csv>.infer_partial.csv with hyp and cer

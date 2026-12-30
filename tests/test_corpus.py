@@ -341,7 +341,7 @@ class Punctuation(CorrectionCase):
 
 
 class Confidence(CorpusCase):
-    """D118, D125, D130: every AI word has a confidence, and a line the mean of its words'"""
+    """D119, D126, D131: every AI word has a confidence, and a line the mean of its words'"""
 
     def check(self):
         return self.run_script("export", "check")
