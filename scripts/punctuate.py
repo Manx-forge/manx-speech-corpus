@@ -21,7 +21,7 @@ from corrections import DATA, read, write
 HOME = Path("/store/store3/data/Manx_Resources/manx_speech_corpus")
 MODEL = Path(sys.argv[1] if len(sys.argv) > 1 else HOME / "models/punctuation").resolve()
 CACHE = Path(os.environ.get("PUNCTUATION_CACHE", HOME / "punctuated"))
-WORKERS, THREADS = 6, 4
+WORKERS, THREADS = 3, 4
 
 
 def eligible(m):
