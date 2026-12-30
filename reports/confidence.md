@@ -28,7 +28,7 @@ are ranked above wrong ones.
 
 ![Share of words right against confidence, held out](confidence_reliability.png)
 
-- **Choice.** Each step up was kept because its gain in NCE has a 95% interval, over recordings, above zero. The last gain is small: 0.007 [0.004, 0.009].
+- **Choice.** Isotonic is no better than piecewise linear. Each later method was kept because its gain in NCE over every simpler one has a 95% interval, over recordings, above zero. The last gain is small: 0.007 [0.004, 0.009].
 - **Another kind of speech.** Fitted on Loayr alone, it gives the interviews 66.2% on average, and 64.8% are right.
 - **By speaker it is less even.** Held out, John Kneen's interviews get 67.5% where 59.9% are right, and Ned Maddrell's 67.6% where 71.8%
   are. Over both, the gap is 2.8 points, within the 5 points of D129, so the fit uses both sets.
@@ -41,6 +41,8 @@ are ranked above wrong ones.
 | Green, from 90 | 94.5% | 1.7% | 89.7% | 46.4% |
 | Amber, 80–89 | 85.3% | 3.5% | 81.4% | 38.6% |
 | Red, below 80 | 67.8% | 4.5% | 60.7% | 45.5% |
+
+Over the corpus's 165,606 AI lines, 58% are green, 25% amber and 17% red. Manx Radio, which is untested, has the most green: 65%.
 
 **Missing words are the main limit.** In the interviews nearly half of what was said is not in the ASR text at all, whatever the colour.
 

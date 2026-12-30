@@ -7,7 +7,7 @@
 Step 2: the punctuation tool is finished and accepted (D116). The `Punctuated` column, the site build and the notice (D91, D92) are
 built on `claude/step-2-punctuation`, here and in the site fork, waiting for Chris to accept the local site. Merge the fork first.
 Step 3 (confidence) is built on `claude/step-3-confidence`, here and in the site fork, on top of Step 2: results in
-`reports/confidence.md`. It waits for Step 2 to be merged and for Chris to sign off the colours (D124). Merge the fork first.
+`reports/confidence.md`. It waits for Step 2 to be merged and for Chris to sign off the colours (D124). Merge the fork first. A local copy runs at `localhost:5183`.
 `scripts/punctuate.py` must run after every export; the monthly job does it. The model is in `models/punctuation/` in the data folder.
 **Waiting on the licence:** PR #3's converted corrections are in `work/step1/corrections/` in the data folder. They stay out of
 Git until its author and Culture Vannin agree (D73). To publish them then, copy the file to `corrections/` and push.
