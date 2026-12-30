@@ -1,0 +1,22 @@
+{
+  "version": "2026-12-30 Loayr+interviews",
+  "method": "+ Whisper score, word length",
+  "coefficients": {
+    "+ Whisper score, word length": [
+      -2.763451,
+      0.842948,
+      -0.009926,
+      0.519731,
+      2.347065,
+      2.903427,
+      0.194635,
+      -0.102589
+    ],
+    "piecewise linear on agreement": [
+      0.353231,
+      1.656355,
+      0.823194,
+      11.608584
+    ]
+  }
+}

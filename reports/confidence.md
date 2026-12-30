@@ -1,0 +1,61 @@
+# Confidence of the AI words (Step 3 of the upgrade, 2026-12-30)
+
+Decisions D117–D130. Every AI word has a confidence: the probability that it is right, fitted on human transcripts. A segment
+shows the mean of its words. Before this, a segment showed how closely the two recognisers agreed.
+
+## Test material
+| Set | Recordings | ASR words scored | Right |
+|---|---|---|---|
+| Loayr-v2 test sets | 57 | 9,561 | 87.1% |
+| Folklore interviews (HOYFM SA0001, 0003, 0004, 0005, 0009, 0010) | 6, two main speakers | 13,770 | 64.8% |
+
+Whisper was trained on neither. Words are right if they differ only in spaces, hyphens, apostrophes or *ç* (D119). Fillers, repeats and
+unclear passages are not scored. An interview word can match a human word up to 10 s away, because the human times are rough. Against
+transcripts shifted by 90 s, 14% of words match by luck, so the interviews' share right may be up to about 6 points too high.
+
+## Results on held-out recordings (held-out speakers for the interviews)
+ECE is the calibration error (0 is best). NCE is 1 at best, and below 0 is worse than always giving the average. AUC is how well right words
+are ranked above wrong ones.
+
+| Method | Loayr ECE | NCE | AUC | Interviews ECE | NCE | AUC |
+|---|---|---|---|---|---|---|
+| Agreement, as shown before | 0.128 | -0.50 | 0.71 | 0.436 | -1.81 | 0.62 |
+| Piecewise linear on agreement | 0.018 | 0.07 | 0.70 | 0.097 | 0.00 | 0.57 |
+| Isotonic on agreement | 0.023 | 0.07 | 0.69 | 0.089 | 0.00 | 0.59 |
+| Agreement, and whether both recognisers have the word | 0.011 | 0.20 | 0.80 | 0.085 | 0.06 | 0.63 |
+| The same, and which candidate transcripts have it | 0.014 | 0.24 | 0.84 | 0.037 | 0.11 | 0.72 |
+| **The same, with Whisper's score and the word's length (chosen)** | 0.011 | 0.25 | 0.84 | 0.030 | 0.11 | 0.73 |
+
+![Share of words right against confidence, held out](confidence_reliability.png)
+
+- **Choice.** Each step up was kept because its gain in NCE has a 95% interval, over recordings, above zero. The last gain is small: 0.007 [0.004, 0.009].
+- **Another kind of speech.** Fitted on Loayr alone, it gives the interviews 66.2% on average, and 64.8% are right.
+- **By speaker it is less even.** Held out, John Kneen's interviews get 67.5% where 59.9% are right, and Ned Maddrell's 67.6% where 71.8%
+  are. Over both, the gap is 2.8 points, within the 5 points of D129, so the fit uses both sets.
+- **The language model** was trained on the text of part of Loayr. It makes no difference to calibration: 87.4% given and 88.0% right
+  where it saw at least half the text, 88.0% and 88.5% where it saw none.
+
+## Colours (D124), held out
+| | Loayr: right | missing words | Interviews: right | missing words |
+|---|---|---|---|---|
+| Green, from 90 | 94.5% | 1.7% | 89.7% | 46.4% |
+| Amber, 80–89 | 85.3% | 3.5% | 81.4% | 38.6% |
+| Red, below 80 | 67.8% | 4.5% | 60.7% | 45.5% |
+
+**Missing words are the main limit.** In the interviews nearly half of what was said is not in the ASR text at all, whatever the colour.
+
+## Limits
+- No Manx Radio, which is 64% of the ASR hours, has a human transcript (D113).
+- There are only two main speakers in the interviews, so their intervals are rough.
+- Any dictionary spelling should count as right (D103), but we have no list of variants. Of 6,089 wrong words, 388 are close to the human
+  word and themselves known words; most of the commonest are other mutations, which are wrong (D119).
+- Whisper was trained on 70% of the AI segments. Those just inside its training cutoff agree with the TDNN no more than those just
+  outside (3 points less; Manx Radio 1 to 3 more). This is agreement, not correctness.
+
+## Running it
+```
+python scripts/confidence.py fit      # compares the methods and writes scripts/confidence.json
+python scripts/confidence.py words    # every ASR segment -> asr/word_confidence.tsv; then export.py and punctuate.py
+```
+The monthly job runs `words` with the stored fit. Refit only when a recogniser changes or the random checks of Step 5 come in (D130).
+The interviews' decodes are in `asr_interviews/` in the data folder, apart from the corpus's (`ASR_WORK`, see `scripts/asr.py`).

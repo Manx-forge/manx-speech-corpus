@@ -62,7 +62,7 @@ How closely the two speech recognisers match on a segment. It is evidence about 
 _Avoid_: Confidence
 
 **Confidence**:
-The probability that a word is correct, calibrated against human transcripts. A segment's confidence is the mean of its words': the share of them expected to be correct. It says nothing about missing words. Until Step 3 of the upgrade is done, the site shows agreement under this name.
+The probability that a word is correct, calibrated against human transcripts. A segment's confidence is the mean of its words': the share of them expected to be correct. It says nothing about missing words.
 _Avoid_: Score, certainty
 
 **Random check**:

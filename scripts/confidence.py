@@ -26,6 +26,7 @@ OUT = DATA / "work/step3"
 LM_TEXT = Path("/exp/exp5/acp24csb/language_modelling/data/train/norm")
 FIT = Path(__file__).with_name("confidence.json")
 WORDS = asr.WORK / "word_confidence.tsv"
+GREEN, AMBER = 90, 80  # the site's colours (D124)
 LONG = "piecewise linear on agreement"  # segments over 30 s have agreement only (D128)
 WILD = None  # unclear in the human transcript: whatever the ASR has there is not scored (D101)
 FILLERS = {"err", "erm", "um", "umm", "uh", "uhm", "hmm", "mm", "mmm"}  # not er, which is a Manx word
@@ -152,7 +153,7 @@ def material():
             right, opp, miss = match([norm(words[i]) for i in keep], tokens)
             rec = s.rpartition("-")[0]
             rows += [["Loayr", rec, rec, s, words[i], o, r, *ev[i]] for i, r, o in zip(keep, right, opp)]
-            missing.append(("Loayr", rec, asr.agreement(feats[s]), len(miss), sum(c for _, c in tokens), s))
+            missing.append(("Loayr", rec, s, len(miss), sum(c for _, c in tokens)))
     work = DATA / "asr_interviews"
     feats = {}
     for f in work.glob("segments.b1*.score.jsonl"):
@@ -180,12 +181,12 @@ def material():
                     info.append((s, w, ev[i]))
         right, opp, miss = match(hyp, tokens, htime, rtime)
         rows += [["interviews", rec, speaker, s, w, o, r, *e] for (s, w, e), r, o in zip(info, right, opp)]
-        spans = [(float(times[s][1]), float(times[s][2]), asr.agreement(feats[s])) for s in feats if times[s][0] == rec]
+        spans = [(float(times[s][1]), float(times[s][2]), s) for s in feats if times[s][0] == rec]
         gone = set(miss)
         for k, (_, counts) in enumerate(tokens):
             if counts:  # each human word under the segment nearest its time
-                d, ag = min((max(a - rtime[k], rtime[k] - b, 0), g) for a, b, g in spans)
-                missing.append(("interviews", rec, ag if d <= 1 else math.nan, int(k in gone), 1, k))
+                d, s = min((max(a - rtime[k], rtime[k] - b, 0), s) for a, b, s in spans)
+                missing.append(("interviews", rec, s if d <= 1 else "", int(k in gone), 1))
     return rows, missing
 
 
@@ -270,7 +271,7 @@ def fit():
         w.writerows(r[:7] + [f"{v:.4f}" for v in r[7:]] for r in rows)
     with open(OUT / "missing.tsv", "w", encoding="utf-8", newline="") as f:
         w = csv.writer(f, delimiter="\t", lineterminator="\n")
-        w.writerow(["set", "recording", "agreement", "missing", "words", "unit"])
+        w.writerow(["set", "recording", "segment", "missing", "words"])
         w.writerows(missing)
     compare()
 
@@ -359,14 +360,20 @@ def compare():
     seen = np.array([share.get(r["segment"], math.nan) for r in rows])
     for lab, i in (("at least half of it", seen >= 0.5), ("none of it", seen == 0)):
         say(f"  {lab:20s} {pred[chosen][i].mean():.3f} / {y[i].mean():.3f} ({i.sum()} words)")
-    say("\nMissing human words, by the agreement of the segment")
+    say(f"\nBy the colour of the segment (green from {GREEN}, red below {AMBER}; held out): segments, share right, missing human words")
+    segs = np.array([r["segment"] for r in rows])
+    own, at = np.unique(segs, return_inverse=True)
+    conf = dict(zip(own, np.rint(100 * np.bincount(at, pred[chosen]) / np.bincount(at))))
     miss = list(csv.DictReader(open(OUT / "missing.tsv", encoding="utf-8"), delimiter="\t"))
+    colour = lambda s: None if s not in conf else "green" if conf[s] >= GREEN else "amber" if conf[s] >= AMBER else "red"  # noqa: E731
+    of = np.array([colour(s) for s in segs])
     for s in names:
-        for lo, hi, lab in ((0.9, 1.1, ">= 90%"), (0.6, 0.9, "60-90%"), (-1, 0.6, "< 60%"), (None, None, "in no segment")):
-            r = [x for x in miss if x["set"] == s and (x["agreement"] == "nan" if lo is None else x["agreement"] != "nan" and lo <= float(x["agreement"]) < hi)]
-            n = sum(int(x["words"]) for x in r)
+        for c in ("green", "amber", "red", None):
+            i, m = (sets == s) & (of == c), [x for x in miss if x["set"] == s and colour(x["segment"]) == c]
+            n = sum(int(x["words"]) for x in m)
             if n:
-                say(f"  {s:10s} {lab:13s} {100 * sum(int(x['missing']) for x in r) / n:5.1f}% of {n}")
+                right = f"{100 * y[i].mean():5.1f}% right" if i.any() else " " * 12
+                say(f"  {s:10s} {c or 'no segment':10s} {len(set(segs[i])):5d}  {right}  {100 * sum(int(x['missing']) for x in m) / n:5.1f}% of {n} missing")
     (OUT / "report.txt").write_text("\n".join(lines) + "\n", encoding="utf-8")
     print("\n".join(lines))
     chart(pred, chosen, sets, y)

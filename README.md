@@ -7,7 +7,8 @@ timestamp where the searched phrase is spoken. This is the speech counterpart to
 No audio is hosted here. The repository holds transcripts, word-level timings, metadata and links.
 
 - Transcripts are either **human** (professional or community) or **AI-generated** (a fine-tuned Whisper model,
-  force-aligned). Every line says which, and AI lines carry a confidence score.
+  force-aligned). Every line says which, and every AI word carries a confidence:
+  the probability that it is right. A line's confidence is the mean of its words'. See [reports/confidence.md](reports/confidence.md).
 - Links are checked automatically. Broken or missing links are tracked in `registers/link_register.tsv`.
 - Missing a recording? Check whether we have it, timestamp it with the [Manx timestamper](https://gaelgai.im/#timestamp),
   and open an issue.

@@ -44,14 +44,14 @@ Two commits on top of upstream master: the speech corpus, and the Codespaces dem
 | `OpenData/<source>/<collection>/<id>/` | one work per recording: `manifest.json.txt`, `document.csv`, `words.csv` (layout as `manx-search-data`) |
 | `registers/recordings.tsv` | the master inventory (12,682 recordings) |
 | `registers/link_register.tsv` | broken, missing or wrong links: from the inventory, the offset checks and the monthly link checker |
-| `scripts/` | the pipeline: `inventory`, `fetch_podcast`, `asr`, `align`, `export`, `check_links`, `monthly.sh` |
+| `scripts/` | the pipeline: `inventory`, `fetch_podcast`, `asr`, `confidence`, `align`, `export`, `check_links`, `monthly.sh` |
 | `reports/` | what each build phase found and decided |
 | `loayr/`, `automatic_transcriptions/` | the two earlier Manx-forge repos, imported with their history (the originals are archived) |
 
 - **Files:**
   - `document.csv`: `Speaker, Manx, [English], SubStart, SubEnd, Origin, Confidence`. English appears only from a
     ground-truth translation. Confidence (0–100) is on AI lines only.
-  - `words.csv`: `line, idx, word, start, end, status`.
+  - `words.csv`: `line, idx, word, start, end, status, confidence` (AI words only).
   - The manifest adds `platform`, `origin`, `deep_link` (a template with `{t}`), `alt_urls`, `link_status`,
     `archive_url` and `corpus_work` to the usual fields.
 - **Contents:** 11,902 works, 352 h.
@@ -60,8 +60,9 @@ Two commits on top of upstream master: the speech corpus, and the Codespaces dem
 - **AI transcripts:**
   - Made by fine-tuned Whisper large-v3, with each segment's candidates rescored against the TDNN's n-best and a
     4-gram LM.
-  - Confidence is Whisper–TDNN agreement. The bands were calibrated on Loayr test data: green has ≈ 7% word error,
-    amber ≈ 19%, red ≈ 34%.
+  - Confidence is the probability that a word is right, fitted on human transcripts; a line shows the mean of its words. On
+    held-out Loayr recordings, 95% of words are right in green lines (from 90), 85% in amber and 68% in red (below 80). It says
+    nothing of missing words, and could not be tested on Manx Radio. See `reports/confidence.md`.
   - Word times come from forced alignment with the Manx timestamper.
 - **Automation:**
   - **Data CI** (`.github/workflows/data-ci.yml`) runs `scripts/export.py check` on every change to `OpenData/`.

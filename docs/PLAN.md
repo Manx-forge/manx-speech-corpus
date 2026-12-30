@@ -6,6 +6,8 @@
 **No gold set (D113):** nobody transcribes or checks by hand. Step 3 tests confidence on the human transcripts we already have.
 Step 2: the punctuation tool is finished and accepted (D116). The `Punctuated` column, the site build and the notice (D91, D92) are
 built on `claude/step-2-punctuation`, here and in the site fork, waiting for Chris to accept the local site. Merge the fork first.
+Step 3 (confidence) is built on `claude/step-3-confidence`, here and in the site fork, on top of Step 2: results in
+`reports/confidence.md`. It waits for Step 2 to be merged and for Chris to sign off the colours (D124). Merge the fork first.
 `scripts/punctuate.py` must run after every export; the monthly job does it. The model is in `models/punctuation/` in the data folder.
 **Waiting on the licence:** PR #3's converted corrections are in `work/step1/corrections/` in the data folder. They stay out of
 Git until its author and Culture Vannin agree (D73). To publish them then, copy the file to `corrections/` and push.
@@ -159,7 +161,7 @@ phrase). The site hosts no audio, because of storage and licensing.
 | D34 | Naming | Data repo `Manx-forge/manx-speech-corpus`. The site fork also lives in Manx-forge. |
 | D35 | Existing repos | Absorb everything: `Manx-forge/automatic_transcriptions` and `Manx-forge/loayr` move into the new repo. |
 | D36 | Abbyr Shen Reesht | Backfilled from the RSS feed (`scripts/fetch_podcast.py`, `registers/abbyr_shen_reesht.tsv`). A **weekly job** fetches each new Sunday episode, then runs ASR, alignment and export, and pushes. It is installed once P3–P5 exist. |
-| D37 | Confidence bands | green ≥ 90% agreement, amber 60–90%, red < 60%. Calibrated on Loayr-v2 test (P3). Kept for the P3b rescored text (Chris, 2026-10-04); agreement is now fresh Whisper vs TDNN 1-best. Rescored WER: green 7.3, amber 18.9, red 33.9. |
+| D37 | Confidence bands | green ≥ 90% agreement, amber 60–90%, red < 60%. Calibrated on Loayr-v2 test (P3). Kept for the P3b rescored text (Chris, 2026-10-04); agreement is now fresh Whisper vs TDNN 1-best. Rescored WER: green 7.3, amber 18.9, red 33.9. Replaced by D124. |
 | D38 | Red segments | ~~Show the TDNN text instead of Whisper's.~~ Superseded 2026-10-04 (Chris): rescoring (P3b) picks every segment's text. |
 | D39 | Embargoed audio | `Manx_Resources/embargoed/` (e.g. the Triskelion documentary tracks) is **never** included, whatever D16 says, until Chris lifts the embargo. |
 | D40 | Hosting (David + Chris, 2026-10-06) | **Now:** speech at `speech.gaelg.im` on GitHub Pages (the demo, built at the domain's root); David adds a Cloudflare CNAME to `manx-forge.github.io`. Text and speech sites link to each other. His droplet (2 GB, nearly full) takes nothing. **Not manx-ai** (Chris, 2026-10-06): it is gaelgai.im's nginx front (1 CPU, 1.9 GB, no Docker; the work runs on cassini), so the real server would have to run on cassini behind it. It could be done, but it would be built now and again after the PhD, on hardware only Chris can reach (against David's bus-factor aim). Pages costs no migration. Its limits, accepted for a first draft: phrase search only (not the site's query language), no date filters, the search logic duplicated in `demo/speech-api.js`, and Browse All a snapshot. Bring the real server forward only if full search is needed soon. **Later** (when gaelgai.im leaves university hardware at the end of Chris's PhD): Chris hosts both on one VPS (4–8 GB RAM; the corpus keeps its index in RAM), the merged `speech` branch serves text and speech at corpus.gaelg.im, and `OPERATIONS.md` passes to Chris with David as backup. Links on corpus.gaelg.im are a PR upstream plus David's `deploy-image.yml` run (Chris has read access only). |
@@ -274,14 +276,14 @@ OpenData/<source>/<collection>/<work>/
                       #   link_status, last_checked, archive_url, resource_id (master TSV id)
   document.csv        # Speaker, Manx, [English], SubStart, SubEnd, Origin, Confidence
                       #   (no English column when there is none, D7)
-  words.csv           # line, idx, word, start, end, status (aligned|interpolated|unaligned)
+  words.csv           # line, idx, word, start, end, status (aligned|interpolated|unaligned), confidence (AI words, D125)
 registers/
   recordings.tsv      # master inventory = speech/recordings_metadata.tsv, reconciled and extended (D16)
   link_register.tsv   # broken, missing or redirected links, with reason and remediation status (D11)
 ```
 - **Origin** is per line, so a work can mix human and ASR lines, with human taking priority (D17).
-- **Confidence** applies to ASR lines only. It is `100 × (1 − CER(Whisper, TDNN))` on that segment. The green, amber and red
-  thresholds are calibrated in Phase 3, not guessed (see below).
+- **Confidence** applies to ASR words, and a line shows the mean of its words' (D118). It is the probability that the word is right,
+  fitted on human transcripts (`reports/confidence.md`). The colours are D124's.
 - Text normalisation for search reuses the site's `NormalizeManx`. ASR text is stored lowercased (D6).
 
 ### Site changes (`speech` branch)
