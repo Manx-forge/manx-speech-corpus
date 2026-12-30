@@ -7,6 +7,7 @@
   "resource_id": "089519",
   "origin": "asr",
   "asr_model": "Whisper large-v3 fine-tuned (unfreeze_top12), n-best rescored with TDNN + KenLM (P3b)",
+  "confidence_model": "2026-12-30 Loayr+interviews",
   "aligner": "timestamper",
   "duration": 111.02,
   "deep_link": "https://www.learnmanx.com/media/Pronouning%20Dictionary/doug%20faragher%20prouncing%20birds.mp3#t={t}",

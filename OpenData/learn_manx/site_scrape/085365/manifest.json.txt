@@ -7,6 +7,7 @@
   "resource_id": "085365",
   "origin": "asr",
   "asr_model": "Whisper large-v3 fine-tuned (unfreeze_top12), n-best rescored with TDNN + KenLM (P3b)",
+  "confidence_model": "2026-12-30 Loayr+interviews",
   "aligner": "timestamper",
   "duration": 91.48,
   "deep_link": "https://www.learnmanx.com/media/Files/brian%20and%20doug%20fargher.mp3#t={t}",

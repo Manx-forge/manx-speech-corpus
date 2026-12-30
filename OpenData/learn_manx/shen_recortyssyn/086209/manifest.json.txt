@@ -7,6 +7,7 @@
   "resource_id": "086209",
   "origin": "asr",
   "asr_model": "Whisper large-v3 fine-tuned (unfreeze_top12), n-best rescored with TDNN + KenLM (P3b)",
+  "confidence_model": "2026-12-30 Loayr+interviews",
   "aligner": "timestamper",
   "duration": 547.89,
   "deep_link": "https://www.learnmanx.com/media/chris%20lewin/chris%20lewin%2005.mp3#t={t}",

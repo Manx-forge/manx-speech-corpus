@@ -7,6 +7,7 @@
   "resource_id": "088708",
   "origin": "asr",
   "asr_model": "Whisper large-v3 fine-tuned (unfreeze_top12), n-best rescored with TDNN + KenLM (P3b)",
+  "confidence_model": "2026-12-30 Loayr+interviews",
   "aligner": "timestamper",
   "duration": 202.84,
   "deep_link": "https://www.learnmanx.com/media/Rollage%20Vanninagh/Creenaght%20ny%20mraane.mp3#t={t}",

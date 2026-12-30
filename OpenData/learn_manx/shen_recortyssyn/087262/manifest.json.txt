@@ -7,6 +7,7 @@
   "resource_id": "087262",
   "origin": "asr",
   "asr_model": "Whisper large-v3 fine-tuned (unfreeze_top12), n-best rescored with TDNN + KenLM (P3b)",
+  "confidence_model": "2026-12-30 Loayr+interviews",
   "aligner": "timestamper",
   "duration": 569.55,
   "deep_link": "https://www.learnmanx.com/media/Ned%20Maddrell/Part%20four.mp3#t={t}",

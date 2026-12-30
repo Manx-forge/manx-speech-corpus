@@ -7,6 +7,7 @@
   "resource_id": "085572",
   "origin": "asr",
   "asr_model": "Whisper large-v3 fine-tuned (unfreeze_top12), n-best rescored with TDNN + KenLM (P3b)",
+  "confidence_model": "2026-12-30 Loayr+interviews",
   "aligner": "timestamper",
   "duration": 63.09,
   "deep_link": "https://www.learnmanx.com/media/Files/change%20in%20Gaelg.mp3#t={t}",

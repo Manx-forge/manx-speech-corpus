@@ -7,6 +7,7 @@
   "resource_id": "084185",
   "origin": "asr",
   "asr_model": "Whisper large-v3 fine-tuned (unfreeze_top12), n-best rescored with TDNN + KenLM (P3b)",
+  "confidence_model": "2026-12-30 Loayr+interviews",
   "aligner": "timestamper",
   "duration": 153.5,
   "deep_link": "https://www.learnmanx.com/media/bunneydys/bunneydys%2030.mp3#t={t}",

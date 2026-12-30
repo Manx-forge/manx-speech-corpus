@@ -8,6 +8,7 @@
   "resource_id": "0101829",
   "origin": "asr",
   "asr_model": "Whisper large-v3 fine-tuned (unfreeze_top12), n-best rescored with TDNN + KenLM (P3b)",
+  "confidence_model": "2026-12-30 Loayr+interviews",
   "aligner": "timestamper",
   "duration": 379.65,
   "deep_link": "https://www.youtube.com/watch?v=2XU9KRoLfSk&t={t}s",

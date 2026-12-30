@@ -7,6 +7,7 @@
   "resource_id": "083175",
   "origin": "asr",
   "asr_model": "Whisper large-v3 fine-tuned (unfreeze_top12), n-best rescored with TDNN + KenLM (P3b)",
+  "confidence_model": "2026-12-30 Loayr+interviews",
   "aligner": "timestamper",
   "duration": 298.63,
   "deep_link": "https://www.learnmanx.com/media/Files/tommy%20leece.mp3#t={t}",

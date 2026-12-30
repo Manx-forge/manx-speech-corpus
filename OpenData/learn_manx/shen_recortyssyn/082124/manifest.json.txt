@@ -7,6 +7,7 @@
   "resource_id": "082124",
   "origin": "asr",
   "asr_model": "Whisper large-v3 fine-tuned (unfreeze_top12), n-best rescored with TDNN + KenLM (P3b)",
+  "confidence_model": "2026-12-30 Loayr+interviews",
   "aligner": "timestamper",
   "duration": 3231.63,
   "deep_link": "https://www.learnmanx.com/media/jamys%20jeheiney/JamysJeheiney%203%20toshaight%20arree.mp3#t={t}",

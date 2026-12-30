@@ -7,6 +7,7 @@
   "resource_id": "083052",
   "origin": "asr",
   "asr_model": "Whisper large-v3 fine-tuned (unfreeze_top12), n-best rescored with TDNN + KenLM (P3b)",
+  "confidence_model": "2026-12-30 Loayr+interviews",
   "aligner": "timestamper",
   "duration": 516.7,
   "deep_link": "https://www.learnmanx.com/media/chronicles/Aspickyn%20Vannin%20as%20ny%20hellanyn.mp3#t={t}",

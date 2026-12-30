@@ -9,6 +9,7 @@
   "resource_id": "09269",
   "origin": "asr",
   "asr_model": "Whisper large-v3 fine-tuned (unfreeze_top12), n-best rescored with TDNN + KenLM (P3b)",
+  "confidence_model": "2026-12-30 Loayr+interviews",
   "aligner": "timestamper",
   "duration": 1997.87,
   "deep_link": "https://podcasts.captivate.fm/media/5d67f9cf-8e36-47fe-b68f-487515839168/Abbyr-Shen-Reesht-2024-10-20-converted.mp3#t={t}",

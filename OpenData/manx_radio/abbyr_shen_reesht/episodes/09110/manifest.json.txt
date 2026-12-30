@@ -9,6 +9,7 @@
   "resource_id": "09110",
   "origin": "asr",
   "asr_model": "Whisper large-v3 fine-tuned (unfreeze_top12), n-best rescored with TDNN + KenLM (P3b)",
+  "confidence_model": "2026-12-30 Loayr+interviews",
   "aligner": "timestamper",
   "duration": 2239.37,
   "deep_link": "https://podcasts.captivate.fm/media/ca5ec39a-05d5-4195-ba71-2f99971e2b43/3916.mp3#t={t}",

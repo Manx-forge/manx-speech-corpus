@@ -7,6 +7,7 @@
   "resource_id": "082996",
   "origin": "asr",
   "asr_model": "Whisper large-v3 fine-tuned (unfreeze_top12), n-best rescored with TDNN + KenLM (P3b)",
+  "confidence_model": "2026-12-30 Loayr+interviews",
   "aligner": "timestamper",
   "duration": 33.36,
   "deep_link": "https://www.learnmanx.com/media/annie%20and%20breesha/ab%2016%20b.mp3#t={t}",
