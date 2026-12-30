@@ -4,6 +4,7 @@
                      segmentation, forced alignment, gap fill), P at a time; shorter clips are force-aligned whole, all in
                      one Kaldi run. Resumes: a recording with outputs is not redone.
   asr [limit]        ASR text (asr/asr_segments.tsv), force-aligned per segment inside its own span (D19)
+                     (in align/asr_again for the recordings of registers/wrong_audio.tsv, whose first ones are wrong)
   qc                 aligned / unaligned word and aligned / interpolated phrase rates per source
 Outputs: align/{human,asr}/<id>/<id>_{words,phrases}.csv in timestamper's format (index, start_sec, end_sec, text, status),
 times absolute in the recording.
@@ -23,6 +24,8 @@ sys.path.insert(0, str(TS / "local"))
 from ctm_match import load_unspellable, match_ctm_to_tokens  # noqa: E402
 from ctm_to_outputs import write_outputs  # noqa: E402
 from normalise_text import normalise_token, split_phrases  # noqa: E402
+
+from export import is_wrong, wrong_audio  # noqa: E402
 
 REPO = Path(__file__).resolve().parents[1]
 ALIGN = Path("/store/store3/data/Manx_Resources/manx_speech_corpus/align")
@@ -185,16 +188,22 @@ def asr(limit=None):
     work = Path("/store/store3/data/Manx_Resources/manx_speech_corpus/asr")
     wav = {Path(r["path"]).stem: r["path"] for sh in sorted(work.glob("segments_*.infer_partial.csv"))
            for r in csv.DictReader(open(sh, encoding="utf-8"))}
-    out = ALIGN / "asr"
-    segs = [r for r in csv.DictReader(open(work / "asr_segments.tsv", encoding="utf-8"), delimiter="\t")
-            if not done(out, r["recording"])]
+    wrong = wrong_audio()
+    rows = [r for r in csv.DictReader(open(work / "asr_segments.tsv", encoding="utf-8"), delimiter="\t")
+            if not is_wrong(r["segment"], wrong)]
+    for name, again in (("asr", False), ("asr_again", True)):
+        align_segments([r for r in rows if (r["recording"] in wrong) == again], wav, ALIGN / name, limit)
+
+
+def align_segments(rows, wav, out, limit):
+    segs = [r for r in rows if not done(out, r["recording"])]
     recs = sorted({r["recording"] for r in segs})[:int(limit) if limit else None]
     keep = set(recs)
     units = [(r["recording"], r["segment"], wav[r["segment"]], float(r["start"]), float(r["end"]) - float(r["start"]), r["text"])
              for r in segs if r["recording"] in keep]
-    print(f"asr: {len(units)} segments from {len(recs)} recordings to align", flush=True)
+    print(f"{out.name}: {len(units)} segments from {len(recs)} recordings to align", flush=True)
     if units:
-        spans(units, "asr", out)
+        spans(units, out.name, out)
 
 
 def qc():

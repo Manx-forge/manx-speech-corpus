@@ -137,7 +137,7 @@ class WrongAudio(CorpusCase):
     def setUp(self):
         super().setUp()
         (self.root / "registers").mkdir(exist_ok=True)
-        (self.root / "registers/wrong_audio.tsv").write_text("id\tfound\n0001\t2026-12-29\n", encoding="utf-8")
+        (self.root / "registers/wrong_audio.tsv").write_text("id\tlast_segment\tfound\n0001\t3\t2026-12-29\n", encoding="utf-8")
 
     def empty(self, work):
         for name in ("document.csv", "words.csv"):
@@ -147,6 +147,11 @@ class WrongAudio(CorpusCase):
     def test_the_wrong_text_fails_and_its_removal_passes(self):
         self.assertRefused(self.run_script("export", "check"), "0001", "text of another recording")
         self.empty(self.asr)
+        code, out = self.run_script("export", "check")
+        self.assertEqual(code, 0, out)
+
+    def test_new_text_numbered_after_the_wrong_text_passes(self):
+        rewrite(self.asr / "document.csv", lambda rows: [r.update(Segment=f"0001-{i:03d}") for i, r in enumerate(rows, 4)])
         code, out = self.run_script("export", "check")
         self.assertEqual(code, 0, out)
 
