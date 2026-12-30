@@ -256,7 +256,7 @@ phrase). The site hosts no audio, because of storage and licensing.
 | D129 | If the interviews and Loayr disagree (Chris, 2026-12-30) | Fit on both, each set counting equally. If the interviews are still more than 5 points out, publish the fit on Loayr alone and state the interview result as a limit. |
 | D130 | Refitting (Chris, 2026-12-30) | Monthly episodes use the stored fit. It is refitted only when a recogniser changes or Step 5's random checks come in. Each manifest records the version of the fit. |
 | D131 | Colour bands (Chris, 2026-12-30) | Green from 80, amber 60–79, red below 60, for lines and words. Held-out Loayr: 91%, 72% and 52% of words right. Replaces D124. |
-| D132 | Each word's confidence on the site (Chris, 2026-12-30) | Shown on pointing at or tapping an AI word; amber and red words are underlined. Replaces D126. |
+| D132 | Each word's confidence on the site (Chris, 2026-12-30) | Shown on pointing at or tapping an AI word; amber and red words are lightly shaded. Replaces D126. |
 
 ## Design
 
