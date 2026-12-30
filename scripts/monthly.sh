@@ -1,6 +1,6 @@
 #!/bin/bash
 # Monthly update (D36; monthly, Chris 2026-10-05), run by cron on titan on the 1st: new Abbyr Shen Reesht episodes go
-# through the whole pipeline (fetch -> inventory -> TDNN -> Whisper -> n-best -> rescoring -> collect -> align -> export)
+# through the whole pipeline (fetch -> inventory -> TDNN -> Whisper -> n-best -> rescoring -> collect -> align -> export -> punctuate)
 # and are pushed. Every stage only does what is new, so a quiet month costs minutes. GPU stages queue on gpusched.
 # Opens a GitHub issue when it pushes new episodes (what was added) or fails (the log's tail); a quiet month says nothing.
 #   crontab: 0 3 1 * * /exp/exp5/acp24csb/manx_speech_corpus/scripts/monthly.sh
@@ -54,6 +54,7 @@ gpu manx_monthly_score "export PYTHONUNBUFFERED=1 HF_HOME=$HF_HOME; cd $REPO && 
 $PY scripts/asr.py collect
 $PY scripts/align.py asr
 $PY scripts/export.py
+$PY scripts/punctuate.py
 $PY scripts/export.py check
 
 git add OpenData registers

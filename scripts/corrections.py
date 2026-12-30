@@ -3,6 +3,8 @@
   python scripts/corrections.py check      the correction files are well-formed and name published segments
   python scripts/corrections.py apply OUT  OpenData with the corrections on top -> OUT, a new folder
 
+In OUT, Manx is the punctuated text (punctuate.py's column Punctuated) where there is one, and a correction replaces that.
+
 corrections/<recording>.tsv, one row per segment: segment, kind (edit | confirmation), text (empty in an edit: nothing is
 said there, D62), seen (the text the contributor saw), nickname, date, random_check (yes | no). Nothing is quoted.
 A corrected recording's document.csv gains Status (checked | unchecked); without the column, every line is unchecked.
@@ -93,12 +95,29 @@ def retime(text, words):
     return new
 
 
+def show_punctuated(f):
+    """Put the column Punctuated in place of Manx, in the copy the site is built from"""
+    doc = read(f)
+    if not doc or "Punctuated" not in doc[0]:
+        return
+    words = read(f.with_name("words.csv"))
+    new = iter([w for r in doc for w in r["Punctuated"].split()])
+    for w in words:
+        w["word"] = next(new)
+    for r in doc:
+        r["Manx"] = r.pop("Punctuated")
+    write(f, list(doc[0]), doc)
+    write(f.with_name("words.csv"), list(words[0]), words)
+
+
 def apply(out):
     out = Path(out)
     corrections = load()
     if out.exists():
         sys.exit(f"{out} already exists: give a new folder")
     shutil.copytree(DATA, out)
+    for f in out.rglob("document.csv"):
+        show_punctuated(f)
     for folder, rows in corrections.items():
         doc, words = read(out / folder / "document.csv"), read(out / folder / "words.csv")
         cols = list(doc[0]) + ["Status"]

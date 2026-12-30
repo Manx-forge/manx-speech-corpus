@@ -111,7 +111,7 @@ def main(out, client, base, data, server=None):
                 for pos, word in enumerate(text.split()):
                     if term := norm(word):
                         index[lang][term] += [w, li, pos, conf]
-        keep = ["createdCircaEnd", "notes", "author", "translated", "asr_model", "corpus_work"]
+        keep = ["createdCircaEnd", "notes", "author", "translated", "asr_model", "punctuation_model", "corpus_work"]
         dump(out / f"data/lines/{w}.json", {"meta": {**{k: meta[k] for k in keep if k in meta},
                                                      "folder": m.parent.relative_to(data).as_posix()},
                                             "lines": lines})

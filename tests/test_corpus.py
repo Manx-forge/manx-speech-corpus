@@ -1,6 +1,7 @@
 """The corpus commands, run as a user runs them on a small made-up corpus: python -m unittest discover tests"""
 import csv
 import json
+import os
 import shutil
 import subprocess
 import sys
@@ -266,6 +267,71 @@ class Corrections(CorrectionCase):
         (self.root / "corrections/9999.tsv").unlink()
         self.correct(self.row(), head="segment\ttext")
         self.assertRefused(self.run_script("corrections", "check"), "0001.tsv")
+
+
+class Punctuation(CorrectionCase):
+    """punctuate.py with a stand-in model: a capital on every segment and a full stop after it, unless it is checked"""
+
+    def setUp(self):
+        super().setUp()
+        self.model = self.root / "model"
+        (self.model / "manx_punctuation").mkdir(parents=True)
+        (self.model / "punctuator.json").write_text('{"version": "test"}', encoding="utf-8")
+        (self.model / "manx_punctuation/__init__.py").write_text("""class Punctuator:
+    load = classmethod(lambda cls, folder: cls())
+    def punctuate(self, segments, times, checked):
+        assert all(t is None or len(t) == len(s.split()) for s, t in zip(segments, times))
+        return [s if i in checked else s.capitalize() + "." for i, s in enumerate(segments)]
+""", encoding="utf-8")
+
+    def punctuate(self):
+        r = subprocess.run([sys.executable, "-B", "scripts/punctuate.py", self.model], cwd=self.root, capture_output=True, text=True,
+                           env={**os.environ, "PUNCTUATION_CACHE": str(self.root / "cache")})
+        self.assertEqual(r.returncode, 0, r.stderr)
+        return r.stdout
+
+    def built(self):
+        code, out = self.run_script("corrections", "apply", self.root / "built")
+        self.assertEqual(code, 0, out)
+        return read(self.root / "built/youtube/demo/0001/document.csv"), read(self.root / "built/youtube/demo/0001/words.csv")
+
+    def test_the_machine_text_stays_and_the_site_shows_the_punctuated_text(self):
+        before, human = read(self.asr / "document.csv"), (self.root / "OpenData/manx_radio/show/0002/document.csv").read_bytes()
+        self.punctuate()
+        after = read(self.asr / "document.csv")
+        self.assertEqual(after[0]["Punctuated"], "Ta mee cummal ayns doolish.")
+        self.assertEqual([{k: v for k, v in r.items() if k != "Punctuated"} for r in after], before)
+        self.assertEqual((self.root / "OpenData/manx_radio/show/0002/document.csv").read_bytes(), human)  # typed with punctuation
+        code, out = self.run_script("export", "check")
+        self.assertEqual(code, 0, out)
+        doc, words = self.built()
+        self.assertEqual(doc[0]["Manx"], "Ta mee cummal ayns doolish.")
+        self.assertNotIn("Punctuated", doc[0])
+        self.assertEqual([(w["word"], w["start"]) for w in words[4:6]], [("doolish.", "3.00"), ("Va", "6.00")])
+
+    def test_a_correction_wins_and_an_empty_one_hides_the_segment(self):
+        self.correct(self.row(), self.row(segment="0001-003", text="", seen="Kiaull kiaull."))
+        self.punctuate()
+        self.assertEqual(read(self.asr / "document.csv")[0]["Punctuated"], self.SEEN)
+        doc, words = self.built()
+        self.assertEqual([r["Manx"] for r in doc], ["Ta mee cummal, ayns Rumsaa", "Va moddey mooar echey."])
+        self.assertEqual([w["start"] for w in words], ["1.00", "1.50", "2.00", "2.50", "", "6.00", "6.50", "", "7.50"])
+
+    def test_a_second_run_does_only_what_changed(self):
+        self.assertIn("1 of 1", self.punctuate())
+        first = (self.asr / "document.csv").read_bytes()
+        self.assertIn("0 of 1", self.punctuate())
+        self.assertEqual((self.asr / "document.csv").read_bytes(), first)
+        self.correct(self.row())
+        self.assertIn("1 of 1", self.punctuate())
+
+    def test_changed_words_or_a_recording_left_out_fail_the_check(self):
+        self.punctuate()
+        write_work(self.root, "youtube/demo/0003", "asr", [("moghrey mie", [1.0, 1.5], 90)])
+        self.assertRefused(self.run_script("export", "check"), "0003", "punctuate.py")
+        self.punctuate()
+        rewrite(self.asr / "document.csv", lambda rows: rows[0].update(Punctuated="Ta mee ayns doolish."))
+        self.assertRefused(self.run_script("export", "check"), "0001-001", "changed the words")
 
 
 class StaticSite(CorrectionCase):

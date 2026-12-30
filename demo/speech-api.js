@@ -130,7 +130,7 @@
             ident, name: x[NAME], platform: x[PLATFORM], origin: x[ORIGIN], source: x[SOURCE] ?? undefined,
             altUrls: x[ALT], linkStatus: x[STATUS], seekable: x[DEEP] != null, duration: x[DURATION] ?? undefined,
             createdCircaStart: x[DATE] ?? undefined, createdCircaEnd: meta.createdCircaEnd, notes: meta.notes,
-            author: meta.author, translated: meta.translated, asrModel: meta.asr_model, corpusWork: meta.corpus_work,
+            author: meta.author, translated: meta.translated, asrModel: meta.asr_model, punctuationModel: meta.punctuation_model, corpusWork: meta.corpus_work,
             gitHubLink: `${REPO}/tree/main/OpenData/${meta.folder.split("/").map(encodeURIComponent).join("/")}`,
             lines: lines.map((line, l) => hit(x, line, l, line[0])),
         }

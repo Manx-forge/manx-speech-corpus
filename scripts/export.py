@@ -8,8 +8,9 @@
 registers/wrong_audio.tsv lists recordings whose AI segments, up to last_segment, are of another recording (D112). Those are
 never used. Segments made since from the right audio are numbered on from there; until then the recording has no lines.
 
-document.csv: Segment, Speaker, Manx, [English], SubStart, SubEnd, Origin, Confidence, CutStart, CutEnd (English only
-where a ground-truth source has it, D7; Confidence on ASR lines only; the cut is the segment's original one, D76).
+document.csv: Segment, Speaker, Manx, [Punctuated], [English], SubStart, SubEnd, Origin, Confidence, CutStart, CutEnd (English only
+where a ground-truth source has it, D7; Confidence on ASR lines only; the cut is the segment's original one, D76;
+Punctuated is added after the export, by punctuate.py).
 words.csv: line, idx, word, start, end, status (times empty if unaligned).
 Normalised human text and ASR text are lowercased (D6). Lines are the transcript's own lines, Loayr utterances where the
 recording has Loayr English, the segments for ASR, and pause-split chunks of any human line longer than MAXW words.
@@ -266,7 +267,7 @@ def check(ref="HEAD"):
         errs += [f"{f.relative_to(REPO)}: rows of removed recordings: {', '.join(sorted(set(found))[:5])}" for f, found in tables]
         errs += [f"registers/{PODCAST.name}: {rid} was removed but has its title or summary" for rid in episodes]
     need = {"ident", "name", "source", "platform", "resource_id", "origin", "aligner", "deep_link", "alt_urls", "link_status"}
-    idents = set()
+    idents, punctuated, bare = set(), [], []
     works = sorted(OUT.rglob("manifest.json.txt"))
     for mf in works:
         d = mf.parent
@@ -283,7 +284,15 @@ def check(ref="HEAD"):
             bad("no lines")
         if m["origin"] == "asr" and any(is_wrong(l["Segment"], wrong) for l in doc):
             bad("has the AI text of another recording (registers/wrong_audio.tsv)")
-        if [c for c in cols if c != "English"] != ["Segment", "Speaker", "Manx", "SubStart", "SubEnd", "Origin", "Confidence", "CutStart", "CutEnd"]:
+        if ("Punctuated" in cols) != ("punctuation_model" in m):
+            bad("the column Punctuated and the manifest's punctuation_model go together")
+        if "Punctuated" in cols:
+            for l in doc:
+                if re.sub("[.,?]", "", l["Punctuated"]).lower() != re.sub("[.,?]", "", l["Manx"]).lower():
+                    bad(f"{l['Segment']}: punctuation changed the words")
+        if doc and (m["origin"] == "asr" or m.get("transcript_form") == "normalised"):
+            (punctuated if "Punctuated" in cols else bare).append(d)
+        if [c for c in cols if c not in ("English", "Punctuated")] != ["Segment", "Speaker", "Manx", "SubStart", "SubEnd", "Origin", "Confidence", "CutStart", "CutEnd"]:
             bad(f"document.csv columns {cols}")
             continue
         for i, l in enumerate(doc):
@@ -317,6 +326,8 @@ def check(ref="HEAD"):
             break
     else:
         errs += [f"{rid}: published recording lost" for rid in before if rid not in gone]
+        if punctuated and bare:
+            errs.append(f"{len(bare)} recordings lack punctuation, such as {bare[0].name}: run scripts/punctuate.py")
     print("\n".join(errs) or f"check: {len(works)} works OK")
     sys.exit(1 if errs else 0)
 
