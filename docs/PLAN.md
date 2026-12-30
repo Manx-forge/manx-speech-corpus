@@ -4,7 +4,9 @@
 **Done:** P0–P7, and Step 1 of the upgrade. speech.gaelg.im is live, and corpus.gaelg.im links to it (deployed 2026-10-08).
 **Next:** the upgrade in [UPGRADE.md](UPGRADE.md) (D41–D76). Step 1 (CHR-159) was accepted, merged and published on 2026-12-29.
 **No gold set (D113):** nobody transcribes or checks by hand. Step 3 tests confidence on the human transcripts we already have.
-Step 2 is with another agent.
+Step 2: the punctuation tool is finished and accepted (D116). The `Punctuated` column, the site build and the notice (D91, D92) are
+built on `claude/step-2-punctuation`, here and in the site fork, waiting for Chris to accept the local site. Merge the fork first.
+`scripts/punctuate.py` must run after every export; the monthly job does it. The model is in `models/punctuation/` in the data folder.
 **Waiting on the licence:** PR #3's converted corrections are in `work/step1/corrections/` in the data folder. They stay out of
 Git until its author and Culture Vannin agree (D73). To publish them then, copy the file to `corrections/` and push.
 **Leave this checkout on `main`:** the monthly job runs from it.

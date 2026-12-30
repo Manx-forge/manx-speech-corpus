@@ -22,6 +22,9 @@ the site is built. To get the corrected corpus, write it to a new folder:
 python scripts/corrections.py apply corrected/
 ```
 
+AI transcripts, and human ones that came without punctuation, have a `Punctuated` column in `document.csv`: the same words as
+`Manx`, with punctuation and capitals added by a machine. The corrected copy shows that text as `Manx`.
+
 In a corrected recording, `document.csv` has a `Status` column: `checked` means a person compared the line with its audio.
 The format of a correction file is at the top of `scripts/corrections.py`.
 

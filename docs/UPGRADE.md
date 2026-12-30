@@ -53,7 +53,7 @@ Step 1 is accepted and the tool passes D89.
 - Apply it to ASR segments and the 11,696 normalised human lines. Leave the other human lines as written.
 
 **Done when:** a test shows no word changed in any file; results per punctuation mark are reported on the held-out recordings (D90);
-Chris has read the 50 passages (D89); the corpus is punctuated.
+Chris has read passages of real ASR text (D116); the corpus is punctuated.
 
 ## Step 3: Confidence
 - Run the ASR on the audio of human transcripts Whisper was not trained on (D113), and mark each ASR word right or wrong, with the same normalisation on both sides.
