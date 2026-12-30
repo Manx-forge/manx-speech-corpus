@@ -239,6 +239,13 @@ phrase). The site hosts no audio, because of storage and licensing.
 | D114 | Punctuation: terms, revised (Chris, 2026-12-29) | Train on *Carn* and the other works whose terms are unclear or disagree with their date, without asking first. Works with no terms at all (TODO), verse, and copies of the speech transcripts stay out. Replaces the first part of D78. |
 | D115 | Punctuation: final model (Chris, 2026-12-30) | Words plus pauses, trained on speech and texts from 1900 on, seed 2. It adds a comma whenever that is the likeliest choice, which replaces the comma rule in D82. With equal comma settings it beat the words-only model at all three settings tried (by 1.0 to 1.6 points), found after seeing the held-out results. Older texts made no difference. Held-out F1, mean of three runs: sentence ends 70.7, commas 54.1; pauses alone 36.6 and 23.8; Claude Opus 5.6 69.2 and 61.0. With no gold set (D113), Chris's reading test (D89) is the last test. |
 | D116 | Punctuation tool accepted (Chris, 2026-12-30) | On 13 of the 50 passages, all easier to read; Chris was happy with all they read, so the 45 of 50 in D89 is not required. Some commas are oddly placed or missing. |
+| D117 | Confidence: test material (Chris, 2026-12-30) | The Loayr-v2 test sets and six folklore interviews with native speakers (HOYFM SA0001, 0003, 0004, 0005, 0009, 0010). Reported separately, and whole speakers are held out for the interviews. Other clean recordings are left out because the language model was trained on their text. Settles the open point in D113. |
+| D118 | Confidence of a segment (Chris, 2026-12-30) | The mean of its words' confidence: the share of its words expected to be right, not the chance that all of them are. |
+| D119 | Confidence: what counts as right (Chris, 2026-12-30) | A difference only in spaces, hyphens, apostrophes or *ç* is right. A wrong mutation or another word is wrong. D100, D101 and D103 still apply. |
+| D120 | Missing words (Chris, 2026-12-30) | Confidence cannot show them. Their rate is given in the documentation and in the site's explanation of confidence, with no mark on segments. |
+| D121 | Confidence on Manx Radio (Chris, 2026-12-30) | Shown as for other sources. One sentence in the explanation says it could not be tested there. |
+| D122 | Who builds Step 3 (Chris, 2026-12-30) | Claude in an interactive session, with no Linear tickets, as in D94. Claude may submit the decoding of the interviews (about an hour) through `gpusched` once the spec is approved. |
+| D123 | Order with Step 2 (Chris, 2026-12-30) | Decoding and fitting go ahead now. Changes to the corpus and site wait until Step 2 is merged. |
 
 ## Design
 
