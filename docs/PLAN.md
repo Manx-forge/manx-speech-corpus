@@ -236,6 +236,7 @@ phrase). The site hosts no audio, because of storage and licensing.
 | D113 | No manual transcription (Chris, 2026-12-29) | Nobody can transcribe or check a gold set now. Replaces D96–D99, D104–D106 and D109. Step 3 uses human transcripts that Whisper was not trained on: the clean Loayr-v2 sets, and untrained recordings among the human ones (to be confirmed). None is Manx Radio, so its confidence stays untested. |
 | D114 | Punctuation: terms, revised (Chris, 2026-12-29) | Train on *Carn* and the other works whose terms are unclear or disagree with their date, without asking first. Works with no terms at all (TODO), verse, and copies of the speech transcripts stay out. Replaces the first part of D78. |
 | D115 | Punctuation: final model (Chris, 2026-12-30) | Words plus pauses, trained on speech and texts from 1900 on, seed 2. It adds a comma whenever that is the likeliest choice, which replaces the comma rule in D82. With equal comma settings it beat the words-only model at all three settings tried (by 1.0 to 1.6 points), found after seeing the held-out results. Older texts made no difference. Held-out F1, mean of three runs: sentence ends 70.7, commas 54.1; pauses alone 36.6 and 23.8; Claude Opus 5.6 69.2 and 61.0. With no gold set (D113), Chris's reading test (D89) is the last test. |
+| D116 | Punctuation tool accepted (Chris, 2026-12-30) | On 13 of the 50 passages, all easier to read; Chris was happy with all they read, so the 45 of 50 in D89 is not required. Some commas are oddly placed or missing. |
 
 ## Design
 
