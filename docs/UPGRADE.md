@@ -56,7 +56,7 @@ Step 1 is accepted and the tool passes D89.
 Chris has read passages of real ASR text (D116); the corpus is punctuated.
 
 ## Step 3: Confidence
-Details are in D117–D123.
+Details are in D117–D130.
 - Run the ASR on the audio of human transcripts Whisper was not trained on (D113), and mark each ASR word right or wrong, with the same normalisation on both sides.
 - Fit piecewise linear and isotonic mappings on agreement, then on agreement with the ASR word scores. Keep the simplest
   that does best on held-out **recordings** (there are no speaker labels, D14).

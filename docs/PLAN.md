@@ -246,6 +246,13 @@ phrase). The site hosts no audio, because of storage and licensing.
 | D121 | Confidence on Manx Radio (Chris, 2026-12-30) | Shown as for other sources. One sentence in the explanation says it could not be tested there. |
 | D122 | Who builds Step 3 (Chris, 2026-12-30) | Claude in an interactive session, with no Linear tickets, as in D94. Claude may submit the decoding of the interviews (about an hour) through `gpusched` once the spec is approved. |
 | D123 | Order with Step 2 (Chris, 2026-12-30) | Decoding and fitting go ahead now. Changes to the corpus and site wait until Step 2 is merged. |
+| D124 | New colour bands (Chris, 2026-12-30) | Aim for green from 90 and red below 80, on the calibrated numbers. In the pilot: 52% green, 29% amber, 19% red, with 95%, 85% and 67% of words right. Chris signs off the final figures after the fit. Will replace D37. |
+| D125 | Confidence of each word (Chris, 2026-12-30) | A new column in `words.csv`, blank for human words. The segment's figure stays in `document.csv`. |
+| D126 | Highlighting doubtful words (Chris, 2026-12-30) | Left to Step 4. Step 3 only stores the numbers. |
+| D127 | Search order and filter (Chris, 2026-12-30) | Both work as before, on the new numbers. Old links with a confidence floor are not converted. |
+| D128 | Segments over 30 s (Chris, 2026-12-30) | Every word gets the same confidence, from agreement alone, because there is no word evidence. |
+| D129 | If the interviews and Loayr disagree (Chris, 2026-12-30) | Fit on both, each set counting equally. If the interviews are still more than 5 points out, publish the fit on Loayr alone and state the interview result as a limit. |
+| D130 | Refitting (Chris, 2026-12-30) | Monthly episodes use the stored fit. It is refitted only when a recogniser changes or Step 5's random checks come in. Each manifest records the version of the fit. |
 
 ## Design
 
