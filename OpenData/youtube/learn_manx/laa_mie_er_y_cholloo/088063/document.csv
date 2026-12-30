@@ -1,17 +1,17 @@
-Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-088063-001,,well ren shoh bleeantyn er dy henney,0.88,3.13,asr,88,0.61,3.29
-088063-002,,ram my honganyn,5.50,6.94,asr,23,4.03,7.13
-088063-003,,seose elley traieyn ayns ellan vannin,7.69,9.94,asr,84,7.45,10.10
-088063-004,,as hooar mee chaghteraght er y chelvane dy row,10.60,15.07,asr,77,10.36,15.23
-088063-005,,ooilley mygeayrt y voayl er y traie as ren shin geddyn er as,16.36,20.05,asr,97,16.09,20.24
-088063-006,,mish tom jeh erlhiam as ayns keirdee aym as paart jee,21.43,25.96,asr,71,21.19,26.15
-088063-007,,ren mee troggloo skellooyn skellooyn,26.89,30.16,asr,100,26.65,30.29
-088063-008,,lhiabbeeyn dy chooilley nhee veih'n stoo as peeshyn peeshyn beg ayn as ren mee ad,31.18,36.94,asr,77,30.91,37.10
-088063-009,,ny magheryn ny magheryn ta'n ooilley my halbinee va cummit seose,38.65,42.01,asr,70,38.41,42.14
-088063-010,,er y traie as bee dty fuygh shen yn jus ny red ennagh myr shen,42.31,47.56,asr,71,42.31,47.72
-088063-011,,as dagh blein ta mee cheet gys shoh ta mee cur oo veih'n jeshaght,48.37,53.86,asr,96,48.13,53.99
-088063-012,,ta ceaut magh ass yn jeshaght shannadoil ta shin cur,54.46,58.06,asr,80,54.46,58.22
-088063-013,,dy freayll eh ayns stayd mie ayns,58.72,61.45,asr,82,58.48,61.64
-088063-014,,and feer feer feill ayns yn bannee mee,62.53,66.67,asr,59,62.53,66.83
-088063-015,,yn cowrey ayns stayd mie dy lhie er mullagh jee as,67.63,71.89,asr,83,67.39,72.08
-088063-016,,daa cheead as daa cheead as kiare,74.20,78.25,asr,91,73.96,78.41
+Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+088063-001,,well ren shoh bleeantyn er dy henney,"Well, ren shoh bleeantyn er dy henney,",0.88,3.13,asr,88,0.61,3.29
+088063-002,,ram my honganyn,ram my honganyn,5.50,6.94,asr,23,4.03,7.13
+088063-003,,seose elley traieyn ayns ellan vannin,seose elley traieyn ayns Ellan Vannin,7.69,9.94,asr,84,7.45,10.10
+088063-004,,as hooar mee chaghteraght er y chelvane dy row,as hooar mee chaghteraght er y chelvane dy row,10.60,15.07,asr,77,10.36,15.23
+088063-005,,ooilley mygeayrt y voayl er y traie as ren shin geddyn er as,"ooilley mygeayrt y voayl er y traie, as ren shin geddyn er, as",16.36,20.05,asr,97,16.09,20.24
+088063-006,,mish tom jeh erlhiam as ayns keirdee aym as paart jee,"mish Tom jeh erlhiam. As ayns keirdee aym, as paart Jee",21.43,25.96,asr,71,21.19,26.15
+088063-007,,ren mee troggloo skellooyn skellooyn,"ren mee troggloo skellooyn, skellooyn,",26.89,30.16,asr,100,26.65,30.29
+088063-008,,lhiabbeeyn dy chooilley nhee veih'n stoo as peeshyn peeshyn beg ayn as ren mee ad,"lhiabbeeyn dy chooilley nhee veih'n stoo, as peeshyn peeshyn beg ayn. As ren mee ad,",31.18,36.94,asr,77,30.91,37.10
+088063-009,,ny magheryn ny magheryn ta'n ooilley my halbinee va cummit seose,"ny magheryn, ny magheryn, ta'n ooilley my halbinee va cummit seose",38.65,42.01,asr,70,38.41,42.14
+088063-010,,er y traie as bee dty fuygh shen yn jus ny red ennagh myr shen,er y traie. As bee dty fuygh shen yn jus ny red ennagh myr shen.,42.31,47.56,asr,71,42.31,47.72
+088063-011,,as dagh blein ta mee cheet gys shoh ta mee cur oo veih'n jeshaght,"As dagh blein ta mee cheet gys shoh, ta mee cur oo veih'n jeshaght",48.37,53.86,asr,96,48.13,53.99
+088063-012,,ta ceaut magh ass yn jeshaght shannadoil ta shin cur,ta ceaut magh ass yn jeshaght. Shannadoil. Ta shin cur,54.46,58.06,asr,80,54.46,58.22
+088063-013,,dy freayll eh ayns stayd mie ayns,dy freayll eh ayns stayd mie ayns,58.72,61.45,asr,82,58.48,61.64
+088063-014,,and feer feer feill ayns yn bannee mee,and feer feer feill ayns yn bannee mee,62.53,66.67,asr,59,62.53,66.83
+088063-015,,yn cowrey ayns stayd mie dy lhie er mullagh jee as,Yn cowrey ayns stayd mie dy lhie er mullagh Jee. As,67.63,71.89,asr,83,67.39,72.08
+088063-016,,daa cheead as daa cheead as kiare,"daa cheead as daa cheead, as kiare",74.20,78.25,asr,91,73.96,78.41

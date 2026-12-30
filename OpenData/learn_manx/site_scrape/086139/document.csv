@@ -1,14 +1,14 @@
-Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-086139-001,,lessoon kiare lessoon,0.94,3.97,asr,85,0.73,4.16
-086139-002,,mee ta mee,6.19,11.68,asr,100,5.98,11.87
-086139-003,,shenn faase glen rouyr sollagh,21.61,31.57,asr,0,21.37,31.76
-086139-004,,dy jarroo ta mee lajer,33.13,37.03,asr,100,32.89,37.22
-086139-005,,t'ou faase cha nel oo faase,37.87,43.48,asr,100,37.63,43.64
-086139-006,,t'ou shenn cha nel mee roauyr cha nel oo shenn,47.38,52.81,asr,65,47.14,53.21
-086139-007,,ta mee glen t'ou sollagh,54.76,57.52,asr,100,54.55,57.74
-086139-008,,olk nish ta mee dy mie jiu,60.31,63.49,asr,82,60.31,63.71
-086139-009,,cha nel eh shenn t'eh aeg,71.14,73.15,asr,100,70.93,73.37
-086139-010,,reesht yamys,75.01,78.22,asr,100,74.80,78.47
-086139-011,,feer vie laa mie ames laa mie ealish,80.02,86.41,asr,89,79.78,86.63
-086139-012,,irish ta mee feer vie nish bwooise da jee,87.82,91.06,asr,83,87.73,91.28
-086139-013,,vel oo feayr cha nel dy jarroo cha nel mee feayr edyr,93.43,97.30,asr,77,93.22,97.52
+Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+086139-001,,lessoon kiare lessoon,lessoon kiare lessoon,0.94,3.97,asr,85,0.73,4.16
+086139-002,,mee ta mee,mee. Ta mee,6.19,11.68,asr,100,5.98,11.87
+086139-003,,shenn faase glen rouyr sollagh,"shenn faase. Glen, rouyr. Sollagh.",21.61,31.57,asr,0,21.37,31.76
+086139-004,,dy jarroo ta mee lajer,"Dy jarroo. Ta mee lajer,",33.13,37.03,asr,100,32.89,37.22
+086139-005,,t'ou faase cha nel oo faase,"t'ou faase. Cha nel oo faase,",37.87,43.48,asr,100,37.63,43.64
+086139-006,,t'ou shenn cha nel mee roauyr cha nel oo shenn,"t'ou shenn. Cha nel mee roauyr. Cha nel oo shenn,",47.38,52.81,asr,65,47.14,53.21
+086139-007,,ta mee glen t'ou sollagh,"Ta mee glen, t'ou sollagh.",54.76,57.52,asr,100,54.55,57.74
+086139-008,,olk nish ta mee dy mie jiu,Olk nish. Ta mee dy mie jiu.,60.31,63.49,asr,82,60.31,63.71
+086139-009,,cha nel eh shenn t'eh aeg,"Cha nel eh shenn, t'eh aeg",71.14,73.15,asr,100,70.93,73.37
+086139-010,,reesht yamys,reesht. Yamys.,75.01,78.22,asr,100,74.80,78.47
+086139-011,,feer vie laa mie ames laa mie ealish,"Feer vie. Laa mie Ames, Laa mie Ealish.",80.02,86.41,asr,89,79.78,86.63
+086139-012,,irish ta mee feer vie nish bwooise da jee,Irish. Ta mee feer vie nish. Bwooise da Jee.,87.82,91.06,asr,83,87.73,91.28
+086139-013,,vel oo feayr cha nel dy jarroo cha nel mee feayr edyr,"Vel oo feayr? Cha nel, dy jarroo. Cha nel mee feayr edyr.",93.43,97.30,asr,77,93.22,97.52

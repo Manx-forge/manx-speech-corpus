@@ -1,15 +1,15 @@
-Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-084984-001,,lessoon queig as feed bee kiune,1.60,5.35,asr,100,1.39,5.57
-084984-002,,bee ayns doolish ec tree bee mie,7.12,10.51,asr,100,6.88,10.73
-084984-003,,bee shiu kiune bee-jee kiune,11.89,14.92,asr,100,11.68,15.14
-084984-004,,bee shiu ayns doolish ec three bee shiu mie,16.21,19.72,asr,100,15.97,19.94
-084984-005,,ny bee tootagh ny bee quaagh,21.61,24.52,asr,79,21.40,24.77
-084984-006,,ny bee shiu tootagh ny bee shiu quaagh,25.78,29.02,asr,91,25.57,29.24
-084984-007,,jean bonnag jean soie sheese,30.94,33.85,asr,93,30.73,34.04
-084984-008,,jean shiu bollag,34.66,37.48,asr,79,34.45,37.70
-084984-009,,jean shiu soie sheese jean shiu,38.50,40.90,asr,80,38.29,41.09
-084984-010,,ny jean bonnag ny jean soie sheese,42.61,45.46,asr,100,42.37,45.68
-084984-011,,ny jean shiu gee shen jean berreen dou ven,46.36,51.94,asr,89,46.15,52.19
-084984-012,,ny bee anmagh gow shiu dys y clieau,53.47,57.13,asr,100,53.26,57.38
-084984-013,,tadyr shoh fow shiu baase,58.81,62.44,asr,85,58.57,62.60
-084984-014,,my sailt cur shilley orrym,65.50,68.41,asr,81,65.26,68.60
+Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+084984-001,,lessoon queig as feed bee kiune,"lessoon queig as feed. Bee kiune,",1.60,5.35,asr,100,1.39,5.57
+084984-002,,bee ayns doolish ec tree bee mie,Bee ayns Doolish ec tree. Bee mie.,7.12,10.51,asr,100,6.88,10.73
+084984-003,,bee shiu kiune bee-jee kiune,"Bee shiu kiune, Bee-jee kiune.",11.89,14.92,asr,100,11.68,15.14
+084984-004,,bee shiu ayns doolish ec three bee shiu mie,"Bee shiu ayns Doolish ec three. Bee shiu mie,",16.21,19.72,asr,100,15.97,19.94
+084984-005,,ny bee tootagh ny bee quaagh,"ny bee tootagh, ny bee quaagh.",21.61,24.52,asr,79,21.40,24.77
+084984-006,,ny bee shiu tootagh ny bee shiu quaagh,"Ny bee shiu tootagh, Ny bee shiu quaagh.",25.78,29.02,asr,91,25.57,29.24
+084984-007,,jean bonnag jean soie sheese,"Jean bonnag, jean soie sheese,",30.94,33.85,asr,93,30.73,34.04
+084984-008,,jean shiu bollag,Jean shiu bollag?,34.66,37.48,asr,79,34.45,37.70
+084984-009,,jean shiu soie sheese jean shiu,Jean shiu soie sheese? Jean shiu,38.50,40.90,asr,80,38.29,41.09
+084984-010,,ny jean bonnag ny jean soie sheese,ny jean bonnag? Ny jean soie sheese.,42.61,45.46,asr,100,42.37,45.68
+084984-011,,ny jean shiu gee shen jean berreen dou ven,"Ny jean shiu gee shen. Jean berreen dou ven,",46.36,51.94,asr,89,46.15,52.19
+084984-012,,ny bee anmagh gow shiu dys y clieau,ny bee anmagh. Gow shiu dys y clieau,53.47,57.13,asr,100,53.26,57.38
+084984-013,,tadyr shoh fow shiu baase,"tadyr shoh, fow shiu baase",58.81,62.44,asr,85,58.57,62.60
+084984-014,,my sailt cur shilley orrym,my sailt. Cur shilley orrym,65.50,68.41,asr,81,65.26,68.60

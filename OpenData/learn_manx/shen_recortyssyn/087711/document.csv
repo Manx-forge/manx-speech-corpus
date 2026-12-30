@@ -1,29 +1,29 @@
-Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-087711-001,,dy beagh oo ny smoo maynrey,2.53,12.91,asr,48,2.29,13.10
-087711-002,,dy jinnagh shin jeeaghyn er y chellveeish beagh oo ny smoo maynrey dy jinnagh shin jeeaghyn er y chellveeish,13.24,20.14,asr,100,13.03,20.33
-087711-003,,bio dy dug us tomorrow duglas tomorrow cha jinnin goll,22.09,32.41,asr,51,22.09,32.60
-087711-004,,goll dys doolish mairagh cha jinnin goll dys doolish mairagh,32.26,35.80,asr,91,32.20,35.99
-087711-005,,yinnin goll dys yn thie-lhionney dy jinnagh oo kionnaghey,48.49,51.01,asr,100,48.28,51.20
-087711-006,,yinnin goll dys yn thie-lhionney dy jinnagh oo kionnaghey,51.76,54.25,asr,100,51.55,54.44
-087711-007,,drank drunk cha jinnin,55.51,65.50,asr,47,55.30,65.75
-087711-008,,giu dy beagh oo scooyrit cha jinnin giu dy beagh oo scooyrit,65.53,69.49,asr,100,65.35,69.68
-087711-009,,jonee juan,72.88,80.11,asr,0,72.67,80.33
-087711-010,,jonee cha beagh ee maynrey dy jinnagh oo sooree jonee cha beagh ee maynrey dy jinnagh oo sooree jonee,81.43,88.81,asr,100,81.25,89.00
-087711-011,,veign maynrey dy jinnagh oo tannaghtyn sthie,100.48,103.18,asr,100,100.24,103.40
-087711-012,,veign maynrey dy jinnagh oo tannaghtyn sthie,103.75,106.51,asr,100,103.54,106.76
-087711-013,,eer,115.06,115.36,asr,0,108.49,115.55
-087711-014,,yinnin goll dy valley mannagh beagh oo ayns shoh yinnin goll dy valley mannagh beagh oo ayns shoh,115.87,120.94,asr,100,115.66,121.16
-087711-015,,shop in shoprite ta viewers shopping shoprite ta viewers shopping,122.05,131.71,asr,27,122.02,131.90
-087711-016,,yinnagh ad shappal ayns shoprite dy jinnagh oo shappal ayns shen,132.43,135.52,asr,100,132.19,135.74
-087711-017,,yinnagh ad shappal ayns shoprite dy jinnagh oo shappal ayns shen,136.21,139.27,asr,100,136.00,139.52
-087711-018,,douglas driving dugal,141.04,147.04,asr,46,140.95,147.29
-087711-019,,driving yinnagh eh goll dys doolish dy jinnagh oo gimman,147.52,151.09,asr,86,147.43,151.31
-087711-020,,yinnagh eh goll dys doolish dy jinnagh oo gimman,151.72,153.97,asr,100,151.51,154.19
-087711-021,,jinnagh oo drappal slieau dy jinnin jinnagh oo drappal slieau dy jinnin,162.37,166.30,asr,100,162.13,166.52
-087711-022,,vees y jeremy chance jeremy the,168.19,176.17,asr,50,168.19,176.36
-087711-023,,jinnagh oo cur shilley er jeremy dy beagh caa ayd jinnagh oo cur shilley er jonee dy beagh caa ayd,177.01,182.44,asr,89,176.77,182.63
-087711-024,,understand mee better understand mee,183.19,190.57,asr,0,183.07,190.79
-087711-025,,jinnagh oo toiggal mee ny share dy jinnin loayrt gaelg,192.46,195.40,asr,88,192.25,195.59
-087711-026,,jinnagh oo toiggal mee ny share dy jinnin loayrt gaelg,195.91,198.64,asr,100,195.70,198.83
-087711-027,,yinnin loayrt rish brad pitt dy beagh yn traa aym yinnin loayrt rish brad pitt dy beagh yn traa aym,209.29,214.78,asr,79,206.77,215.00
-087711-028,,cha jinnin shappal ayns cha jinnin shappal ayns,220.51,223.57,asr,91,220.30,223.73
+Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+087711-001,,dy beagh oo ny smoo maynrey,Dy beagh oo ny smoo maynrey,2.53,12.91,asr,48,2.29,13.10
+087711-002,,dy jinnagh shin jeeaghyn er y chellveeish beagh oo ny smoo maynrey dy jinnagh shin jeeaghyn er y chellveeish,dy jinnagh shin jeeaghyn er y chellveeish? Beagh oo ny smoo maynrey dy jinnagh shin jeeaghyn er y chellveeish.,13.24,20.14,asr,100,13.03,20.33
+087711-003,,bio dy dug us tomorrow duglas tomorrow cha jinnin goll,"Bio dy dug us Tomorrow, Duglas tomorrow. Cha jinnin goll",22.09,32.41,asr,51,22.09,32.60
+087711-004,,goll dys doolish mairagh cha jinnin goll dys doolish mairagh,goll dys Doolish Mairagh. Cha jinnin goll dys Doolish mairagh.,32.26,35.80,asr,91,32.20,35.99
+087711-005,,yinnin goll dys yn thie-lhionney dy jinnagh oo kionnaghey,Yinnin goll dys yn thie-lhionney dy jinnagh oo kionnaghey?,48.49,51.01,asr,100,48.28,51.20
+087711-006,,yinnin goll dys yn thie-lhionney dy jinnagh oo kionnaghey,Yinnin goll dys yn thie-lhionney dy jinnagh oo kionnaghey?,51.76,54.25,asr,100,51.55,54.44
+087711-007,,drank drunk cha jinnin,Drank drunk? Cha jinnin,55.51,65.50,asr,47,55.30,65.75
+087711-008,,giu dy beagh oo scooyrit cha jinnin giu dy beagh oo scooyrit,giu dy beagh oo scooyrit. Cha jinnin giu dy beagh oo scooyrit,65.53,69.49,asr,100,65.35,69.68
+087711-009,,jonee juan,Jonee. Juan,72.88,80.11,asr,0,72.67,80.33
+087711-010,,jonee cha beagh ee maynrey dy jinnagh oo sooree jonee cha beagh ee maynrey dy jinnagh oo sooree jonee,Jonee. Cha beagh ee maynrey dy jinnagh oo sooree Jonee. Cha beagh ee maynrey dy jinnagh oo sooree Jonee.,81.43,88.81,asr,100,81.25,89.00
+087711-011,,veign maynrey dy jinnagh oo tannaghtyn sthie,Veign maynrey dy jinnagh oo tannaghtyn sthie.,100.48,103.18,asr,100,100.24,103.40
+087711-012,,veign maynrey dy jinnagh oo tannaghtyn sthie,Veign maynrey dy jinnagh oo tannaghtyn sthie.,103.75,106.51,asr,100,103.54,106.76
+087711-013,,eer,Eer,115.06,115.36,asr,0,108.49,115.55
+087711-014,,yinnin goll dy valley mannagh beagh oo ayns shoh yinnin goll dy valley mannagh beagh oo ayns shoh,"yinnin goll dy valley, Mannagh beagh oo ayns shoh, Yinnin goll dy valley mannagh beagh oo ayns shoh?",115.87,120.94,asr,100,115.66,121.16
+087711-015,,shop in shoprite ta viewers shopping shoprite ta viewers shopping,Shop in Shoprite? Ta Viewers Shopping. Shoprite ta Viewers shopping.,122.05,131.71,asr,27,122.02,131.90
+087711-016,,yinnagh ad shappal ayns shoprite dy jinnagh oo shappal ayns shen,"Yinnagh ad shappal ayns Shoprite? Dy jinnagh oo shappal ayns shen,",132.43,135.52,asr,100,132.19,135.74
+087711-017,,yinnagh ad shappal ayns shoprite dy jinnagh oo shappal ayns shen,yinnagh ad shappal ayns Shoprite dy jinnagh oo shappal ayns shen?,136.21,139.27,asr,100,136.00,139.52
+087711-018,,douglas driving dugal,Douglas Driving Dugal,141.04,147.04,asr,46,140.95,147.29
+087711-019,,driving yinnagh eh goll dys doolish dy jinnagh oo gimman,Driving. Yinnagh eh goll dys Doolish. Dy jinnagh oo gimman?,147.52,151.09,asr,86,147.43,151.31
+087711-020,,yinnagh eh goll dys doolish dy jinnagh oo gimman,Yinnagh eh goll dys Doolish Dy jinnagh oo gimman.,151.72,153.97,asr,100,151.51,154.19
+087711-021,,jinnagh oo drappal slieau dy jinnin jinnagh oo drappal slieau dy jinnin,Jinnagh oo drappal Slieau dy jinnin? Jinnagh oo drappal? Slieau dy jinnin?,162.37,166.30,asr,100,162.13,166.52
+087711-022,,vees y jeremy chance jeremy the,Vees y Jeremy Chance. Jeremy The.,168.19,176.17,asr,50,168.19,176.36
+087711-023,,jinnagh oo cur shilley er jeremy dy beagh caa ayd jinnagh oo cur shilley er jonee dy beagh caa ayd,"Jinnagh oo cur shilley er Jeremy Dy beagh caa ayd, Jinnagh oo cur shilley er Jonee. Dy beagh caa ayd?",177.01,182.44,asr,89,176.77,182.63
+087711-024,,understand mee better understand mee,"Understand mee, better understand mee.",183.19,190.57,asr,0,183.07,190.79
+087711-025,,jinnagh oo toiggal mee ny share dy jinnin loayrt gaelg,Jinnagh oo toiggal mee ny share dy jinnin loayrt Gaelg?,192.46,195.40,asr,88,192.25,195.59
+087711-026,,jinnagh oo toiggal mee ny share dy jinnin loayrt gaelg,Jinnagh oo toiggal mee ny share dy jinnin loayrt Gaelg?,195.91,198.64,asr,100,195.70,198.83
+087711-027,,yinnin loayrt rish brad pitt dy beagh yn traa aym yinnin loayrt rish brad pitt dy beagh yn traa aym,Yinnin loayrt rish Brad Pitt. Dy beagh yn traa aym yinnin loayrt rish Brad Pitt. Dy beagh yn traa aym,209.29,214.78,asr,79,206.77,215.00
+087711-028,,cha jinnin shappal ayns cha jinnin shappal ayns,"cha jinnin shappal ayns, Cha jinnin shappal ayns",220.51,223.57,asr,91,220.30,223.73

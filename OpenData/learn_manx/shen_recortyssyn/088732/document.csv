@@ -1,24 +1,24 @@
-Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-088732-001,,cur gaelg er ny raaghyn shoh nane,2.17,6.01,asr,100,2.17,6.20
-088732-002,,bee tayrn bee kiune,6.82,11.71,asr,100,6.61,11.90
-088732-003,,jees ny bee ro happee,13.60,21.31,asr,100,13.39,21.56
-088732-004,,tree hungry ta accyrys orrym,22.45,31.78,asr,53,22.21,32.00
-088732-005,,jean berreen my ta ny,32.56,42.58,asr,86,32.35,42.77
-088732-006,,ny jean shiu shen ayns y thie aym gowaltys,42.46,47.41,asr,65,42.37,47.57
-088732-007,,gow shiu dys y chapp as fow shiu ny,53.95,64.09,asr,61,53.71,64.28
-088732-008,,ny tadyr shoh oie jeheiney shiaght,63.97,68.29,asr,82,63.88,68.48
-088732-009,,ny gow arrane as yn tobbyr-oonlee,75.34,77.11,asr,39,69.43,77.24
-088732-010,,hoght purt y setan,78.91,81.25,asr,7,78.67,81.47
-088732-011,,cur shilley urree ayns purt ny hinshey nuy,87.70,90.88,asr,100,87.46,91.10
-088732-012,,ta ramsey yn hooar abbyr dy jagh oo dys rhumsaa ayns y ghleashtan eck,93.28,103.24,asr,76,93.28,103.43
-088732-013,,jeih play atchim,104.74,107.29,asr,44,104.53,107.30
-088732-014,,cloie car ny fianna nane-jeig,111.88,115.54,asr,57,111.67,115.73
-088732-015,,ny jeh'n roie as y schoill daa-yeig,121.72,125.53,asr,94,121.51,125.75
-088732-016,,jean gee ny hoohyn my t'ou geearree tree-jeig,132.88,136.90,asr,91,132.67,137.09
-088732-017,,water is yellow nagh,138.40,145.99,asr,0,138.19,146.18
-088732-018,,jean shiu mongey as abbyr shen caashey,157.87,160.27,asr,92,157.66,160.46
-088732-019,,queig-jeig ny jeeaghyn er,162.58,171.58,asr,0,162.31,171.77
-088732-020,,shey-jeig jean gynsagh gaelg t'eh mie,173.53,183.13,asr,100,173.32,183.35
-088732-021,,shiaght-jeig,184.33,185.05,asr,45,184.12,186.56
-088732-022,,jean shiu smooinaghtyn er ny paitchyn hoght-jeig,191.44,194.89,asr,100,191.23,195.11
-088732-023,,dooin quirk wednesday ny jean gobbragh jecrean,195.49,204.43,asr,68,195.25,204.62
+Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+088732-001,,cur gaelg er ny raaghyn shoh nane,cur Gaelg er ny raaghyn shoh. Nane,2.17,6.01,asr,100,2.17,6.20
+088732-002,,bee tayrn bee kiune,"bee tayrn, bee kiune,",6.82,11.71,asr,100,6.61,11.90
+088732-003,,jees ny bee ro happee,"jees, ny bee ro happee.",13.60,21.31,asr,100,13.39,21.56
+088732-004,,tree hungry ta accyrys orrym,Tree hungry ta accyrys orrym.,22.45,31.78,asr,53,22.21,32.00
+088732-005,,jean berreen my ta ny,"Jean berreen my ta, ny",32.56,42.58,asr,86,32.35,42.77
+088732-006,,ny jean shiu shen ayns y thie aym gowaltys,ny jean shiu shen ayns y thie aym gowaltys.,42.46,47.41,asr,65,42.37,47.57
+088732-007,,gow shiu dys y chapp as fow shiu ny,Gow shiu dys y chapp as fow shiu ny,53.95,64.09,asr,61,53.71,64.28
+088732-008,,ny tadyr shoh oie jeheiney shiaght,"ny tadyr shoh. Oie Jeheiney Shiaght,",63.97,68.29,asr,82,63.88,68.48
+088732-009,,ny gow arrane as yn tobbyr-oonlee,ny gow arrane as yn tobbyr-oonlee.,75.34,77.11,asr,39,69.43,77.24
+088732-010,,hoght purt y setan,Hoght Purt y Setan.,78.91,81.25,asr,7,78.67,81.47
+088732-011,,cur shilley urree ayns purt ny hinshey nuy,Cur shilley urree ayns Purt ny Hinshey. Nuy,87.70,90.88,asr,100,87.46,91.10
+088732-012,,ta ramsey yn hooar abbyr dy jagh oo dys rhumsaa ayns y ghleashtan eck,ta ramsey yn hooar. Abbyr dy jagh oo dys Rhumsaa ayns y ghleashtan eck,93.28,103.24,asr,76,93.28,103.43
+088732-013,,jeih play atchim,jeih Play Atchim,104.74,107.29,asr,44,104.53,107.30
+088732-014,,cloie car ny fianna nane-jeig,Cloie car ny Fianna. Nane-jeig,111.88,115.54,asr,57,111.67,115.73
+088732-015,,ny jeh'n roie as y schoill daa-yeig,ny jeh'n roie as y schoill daa-yeig.,121.72,125.53,asr,94,121.51,125.75
+088732-016,,jean gee ny hoohyn my t'ou geearree tree-jeig,"Jean gee ny hoohyn my t'ou geearree. Tree-jeig,",132.88,136.90,asr,91,132.67,137.09
+088732-017,,water is yellow nagh,water is yellow. Nagh,138.40,145.99,asr,0,138.19,146.18
+088732-018,,jean shiu mongey as abbyr shen caashey,jean shiu mongey? As abbyr shen caashey,157.87,160.27,asr,92,157.66,160.46
+088732-019,,queig-jeig ny jeeaghyn er,"queig-jeig, ny jeeaghyn er",162.58,171.58,asr,0,162.31,171.77
+088732-020,,shey-jeig jean gynsagh gaelg t'eh mie,"shey-jeig, jean gynsagh Gaelg t'eh mie.",173.53,183.13,asr,100,173.32,183.35
+088732-021,,shiaght-jeig,"Shiaght-jeig,",184.33,185.05,asr,45,184.12,186.56
+088732-022,,jean shiu smooinaghtyn er ny paitchyn hoght-jeig,jean shiu smooinaghtyn er ny paitchyn? Hoght-jeig,191.44,194.89,asr,100,191.23,195.11
+088732-023,,dooin quirk wednesday ny jean gobbragh jecrean,dooin Quirk Wednesday. Ny jean gobbragh Jecrean,195.49,204.43,asr,68,195.25,204.62

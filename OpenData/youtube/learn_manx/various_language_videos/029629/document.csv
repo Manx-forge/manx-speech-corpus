@@ -1,26 +1,26 @@
-Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-029629-001,,hie son cooney lhien yn shiaghtin shoh vel oo er so,3.91,7.51,asr,45,3.85,7.52
-029629-002,,ta mee shen as c'raad ta'n scoill,8.59,12.34,asr,88,8.59,12.53
-029629-003,,nish ta mee goll dys kelly jees as cre'n vlein t'ou ayns blein jeih ayns blein jeih feer vie so shegin dhyt jannoo,12.85,20.08,asr,74,12.64,20.30
-029629-004,,oie shoh shiaghtin jannoo kegeesh jannoo,21.10,24.04,asr,50,21.10,24.20
-029629-005,,as t'ou v'eh ec culture vannin yn chiaghtin shoh cooney lhiam as lesh,24.64,29.59,asr,97,24.64,29.75
-029629-006,,son shen as cre yinnagh oo jannoo shiaghtin shoh cheet,31.96,35.50,asr,16,31.96,35.69
-029629-007,,keead blein ayns purt ny hinshey mie dy liooar feer vie yindyssagh so ren oo goll dys y vunscoill nagh ren,37.51,43.15,asr,100,37.27,43.37
-029629-008,,c'red t'ou coontey jeh'n vunscoill s'mie lhiam y vunscoill ram,44.71,48.37,asr,98,44.47,48.56
-029629-009,,v'eh goll feer vie as well foast caarjyn aym vish y vunscoill,48.82,52.96,asr,52,48.79,53.15
-029629-010,,va just y chadjin shen as,53.50,56.23,asr,24,53.44,56.42
-029629-011,,studeyryn voish yn vunscoill ec kiowee jees illiam ta tree studeyryn elley,58.15,63.85,asr,49,57.94,64.04
-029629-012,,as vel oo foast jannoo ram kiaull,66.10,67.93,asr,93,64.93,68.15
-029629-013,,ta mee jannoo shoh son tammylt mie dy liooar feer vie c'red t'ou cloie,69.52,74.11,asr,77,68.44,74.33
-029629-014,,well ta mee cloie yn,77.08,79.12,asr,100,76.81,79.34
-029629-015,,cloie er ny foddeeyn son shen yn red share lhiat jannoo,80.32,86.05,asr,57,80.05,86.24
-029629-016,,son yn chooid feer vie as c'red,86.71,90.88,asr,47,86.44,91.10
-029629-017,,vel oo goaill soylley jeh yn chiaghtin shoh ansherbee,91.57,94.03,asr,95,91.33,94.19
-029629-018,,gura mie son cheet as cre vees oo jannoo ec y jerrey shiaghtin,97.18,100.42,asr,80,94.87,100.61
-029629-019,,ta ta mee goll champal lesh kuse dy chur john yeah mie dy liooar,102.07,105.31,asr,52,101.89,105.50
-029629-020,,glen logh shen son laa ruggyree red ennagh,105.82,109.03,asr,77,105.73,109.19
-029629-021,,s'treisht lhiam as t'eh jeeaghyn dy bee yn emshyr braew,111.70,115.27,asr,95,111.49,115.43
-029629-022,,t'eh mie dy liooar aynshoh nish agh,116.47,118.54,asr,95,116.23,118.76
-029629-023,,beggan feill ram sleih jannoo stoo nagh vel well gura mie son cheet yn chiaghtin shoh ghooinney,119.20,124.12,asr,42,118.96,124.31
-029629-024,,yn gaelg as t'ou loayrtee feer vie as ta foast loayrt beggan gaelg,125.71,130.24,asr,90,124.99,130.46
-029629-025,,gyn shen son shickyrys as gura mie ayd ta mish,132.34,136.24,asr,23,132.28,136.43
+Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+029629-001,,hie son cooney lhien yn shiaghtin shoh vel oo er so,"hie son cooney lhien yn shiaghtin shoh. Vel oo er? So,",3.91,7.51,asr,45,3.85,7.52
+029629-002,,ta mee shen as c'raad ta'n scoill,"ta mee shen, As c'raad ta'n scoill",8.59,12.34,asr,88,8.59,12.53
+029629-003,,nish ta mee goll dys kelly jees as cre'n vlein t'ou ayns blein jeih ayns blein jeih feer vie so shegin dhyt jannoo,"nish? Ta mee goll dys Kelly Jees. As cre'n vlein t'ou ayns blein? Jeih, ayns blein jeih feer vie? So shegin dhyt jannoo",12.85,20.08,asr,74,12.64,20.30
+029629-004,,oie shoh shiaghtin jannoo kegeesh jannoo,"Oie shoh shiaghtin jannoo, kegeesh jannoo,",21.10,24.04,asr,50,21.10,24.20
+029629-005,,as t'ou v'eh ec culture vannin yn chiaghtin shoh cooney lhiam as lesh,"as t'ou, v'eh ec Culture Vannin. Yn chiaghtin shoh cooney lhiam as lesh",24.64,29.59,asr,97,24.64,29.75
+029629-006,,son shen as cre yinnagh oo jannoo shiaghtin shoh cheet,son shen. As cre yinnagh oo jannoo shiaghtin shoh? Cheet,31.96,35.50,asr,16,31.96,35.69
+029629-007,,keead blein ayns purt ny hinshey mie dy liooar feer vie yindyssagh so ren oo goll dys y vunscoill nagh ren,"keead blein ayns Purt ny Hinshey mie dy liooar, feer vie yindyssagh. So ren oo goll dys y Vunscoill? Nagh ren?",37.51,43.15,asr,100,37.27,43.37
+029629-008,,c'red t'ou coontey jeh'n vunscoill s'mie lhiam y vunscoill ram,C'red t'ou coontey jeh'n Vunscoill? S'mie lhiam y Vunscoill ram,44.71,48.37,asr,98,44.47,48.56
+029629-009,,v'eh goll feer vie as well foast caarjyn aym vish y vunscoill,"v'eh goll feer vie. As well, foast caarjyn aym vish y Vunscoill",48.82,52.96,asr,52,48.79,53.15
+029629-010,,va just y chadjin shen as,va just y chadjin shen as,53.50,56.23,asr,24,53.44,56.42
+029629-011,,studeyryn voish yn vunscoill ec kiowee jees illiam ta tree studeyryn elley,"studeyryn voish yn Vunscoill Ec kiowee jees Illiam, Ta tree studeyryn elley.",58.15,63.85,asr,49,57.94,64.04
+029629-012,,as vel oo foast jannoo ram kiaull,As vel oo foast jannoo ram kiaull?,66.10,67.93,asr,93,64.93,68.15
+029629-013,,ta mee jannoo shoh son tammylt mie dy liooar feer vie c'red t'ou cloie,"Ta mee jannoo shoh son tammylt. Mie dy liooar, feer vie. C'red t'ou cloie?",69.52,74.11,asr,77,68.44,74.33
+029629-014,,well ta mee cloie yn,"Well, ta mee cloie yn",77.08,79.12,asr,100,76.81,79.34
+029629-015,,cloie er ny foddeeyn son shen yn red share lhiat jannoo,cloie er ny foddeeyn son shen. Yn red share lhiat jannoo,80.32,86.05,asr,57,80.05,86.24
+029629-016,,son yn chooid feer vie as c'red,son yn chooid feer vie. As c'red,86.71,90.88,asr,47,86.44,91.10
+029629-017,,vel oo goaill soylley jeh yn chiaghtin shoh ansherbee,"vel oo goaill soylley jeh yn chiaghtin shoh? Ansherbee,",91.57,94.03,asr,95,91.33,94.19
+029629-018,,gura mie son cheet as cre vees oo jannoo ec y jerrey shiaghtin,Gura mie son cheet. As cre vees oo jannoo ec y jerrey shiaghtin?,97.18,100.42,asr,80,94.87,100.61
+029629-019,,ta ta mee goll champal lesh kuse dy chur john yeah mie dy liooar,"Ta. Ta mee goll champal lesh kuse dy chur John. Yeah, mie dy liooar,",102.07,105.31,asr,52,101.89,105.50
+029629-020,,glen logh shen son laa ruggyree red ennagh,"Glen logh, Shen son laa ruggyree red ennagh.",105.82,109.03,asr,77,105.73,109.19
+029629-021,,s'treisht lhiam as t'eh jeeaghyn dy bee yn emshyr braew,S'treisht lhiam as t'eh jeeaghyn dy bee yn emshyr braew.,111.70,115.27,asr,95,111.49,115.43
+029629-022,,t'eh mie dy liooar aynshoh nish agh,"T'eh mie dy liooar aynshoh nish, agh",116.47,118.54,asr,95,116.23,118.76
+029629-023,,beggan feill ram sleih jannoo stoo nagh vel well gura mie son cheet yn chiaghtin shoh ghooinney,"beggan feill ram sleih jannoo stoo nagh vel? Well, gura mie son cheet yn chiaghtin shoh ghooinney",119.20,124.12,asr,42,118.96,124.31
+029629-024,,yn gaelg as t'ou loayrtee feer vie as ta foast loayrt beggan gaelg,"yn Gaelg, As t'ou loayrtee feer vie, as ta foast loayrt beggan Gaelg.",125.71,130.24,asr,90,124.99,130.46
+029629-025,,gyn shen son shickyrys as gura mie ayd ta mish,"Gyn shen son shickyrys, as gura mie ayd. Ta mish",132.34,136.24,asr,23,132.28,136.43

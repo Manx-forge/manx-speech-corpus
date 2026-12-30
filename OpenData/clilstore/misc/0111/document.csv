@@ -1,38 +1,38 @@
-Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-0111-001,,coyrle da manninee ny vud ocsyn teh yn currym ain dy ghoaill rish dy vel shin,0.58,6.58,human,,0.58,6.58
-0111-002,,kianlt ayns ymmodee booise daue,6.94,8.62,human,,6.94,8.62
-0111-003,,son yn aigney mie as yn chummal seose oc,9.01,11.14,human,,9.01,11.14
-0111-004,,ta shin ayns yn pabyr shoh ta er ny yannoo ny smoo ayns aght erlheh goaill stiagh nyn vud,11.65,16.90,human,,11.65,16.90
-0111-005,,lheid as ta manninee dooie,17.32,18.91,human,,17.32,18.91
-0111-006,,jeh sluight ooasle mannanan mac lear,19.39,21.76,human,,19.39,21.76
-0111-007,,ny whail ocsyn ta shin dy kinjagh er nyeeaghyn,22.57,25.09,human,,22.57,25.09
-0111-008,,ayns yn streeu ain dy chummal seose ny privilegeyn chymnit dooin liorish ny shenn ayraghyn ain,25.69,30.44,human,,25.69,30.44
-0111-009,,shassoo shickyr ayns yn chiarail ain dy chummal seose cairyssyn ny cheer ain as ayns rooteil seose ny meechairyssyn,31.16,38.12,human,,31.16,38.12
-0111-010,,ta er choyrt ayns danjeyr chiamble casherick yn constitution ain,38.39,42.11,human,,38.39,42.11
-0111-011,,liorish firoik goaill orroo dy reih ad hene as goaill yn oik er mainshtyraght,42.49,47.29,human,,42.49,47.29
-0111-012,,ayns ynnyd ad ve reiht liorish cummaltee yn ellan,47.93,50.57,human,,47.93,50.57
-0111-013,,as ve currit ayns yn oik lioroosyn dy hassoo seose er nyn son as dy yannoo cairys ayns nyn ynnyd,51.23,57.12,human,,51.23,57.12
-0111-014,,ta shin ec dy chooilley hraa er choyrt nyn dreisht er cummaltee yn cheer ain hene,57.78,62.28,human,,57.78,62.28
-0111-015,,ta shin er ngholl er nyn doshiaght myr deiney caggee noi noidyn yn ellan,63.96,68.16,human,,63.96,68.16
-0111-016,,ta shin er neginagh ad dy ghoaill rish dy vel ny hobbraghyn oc,69.03,72.03,human,,69.03,72.03
-0111-017,,lheid as nagh vod ve er ny hurranse liorish yn cheeloghe shoh,72.06,74.97,human,,72.06,74.97
-0111-018,,ta shin er cheau foshlit dorrys yn chiamble dynyss as er neginagh ad dy choyrt clashtyn da,75.78,81.85,human,,75.78,81.85
-0111-019,,as dy ockley magh ny haccanyn ain,82.42,84.40,human,,82.42,84.40
-0111-020,,agh cha vel shin foast er ve abyl dy choyrt fo chosh dy chooilley hranlaasagh,85.33,89.29,human,,85.33,89.29
-0111-021,,ta freayll shin voish feddyn slane reamys,89.62,92.17,human,,89.62,92.17
-0111-022,,cha vel shin foast er ve abyl dy choyrt mow dagh drogh chliaghtey,92.83,96.46,human,,92.83,96.46
-0111-023,,ta er nirree seose voish traa dys traa ny mastain,96.79,99.55,human,,96.79,99.55
-0111-024,,lheid as veagh ayrn erbee jeh reeriaght hocsyn ayns nearey roish as,100.02,105.00,human,,100.02,105.00
-0111-025,,lheid as nagh jinnagh eash erbee agh ny heashyn sdorraghey y choyrt biallys daue,106.33,110.83,human,,106.33,110.83
-0111-026,,tan cooney tan laboragh ain er ngheddyn,113.12,115.16,human,,113.12,115.16
-0111-027,,voish cloan mannanan mac lear ga nagh vel ad foast er ve feer vondeishagh feeu jeh nyn mooise shareagh,116.15,122.75,human,,116.15,122.75
-0111-028,,ta shin ginsh dy foshlit da ny fircheerey ain dy re liorish,123.41,127.70,human,,123.41,127.70
-0111-029,,cummal magh ny lomarcan tan varriaght dy ve ry gheddyn,128.39,131.73,human,,128.39,131.73
-0111-030,,accanyn ny shenn ayraghyn ain as ynrickys ashoon hocsyn,132.42,136.29,human,,132.42,136.29
-0111-031,,ayn va ny leeideilee dy hroailt ayns yn toilshey er nyn doshiaght,136.65,140.31,human,,136.65,140.31
-0111-032,,tan chooish ain mie as troggit er undin shickyr,140.97,143.76,human,,140.97,143.76
-0111-033,,cha nee er undin neufondagh she dy charraghey cha nee dy choyrt mow kiareasfeed yn cheer ain ta shin streeu,144.33,150.54,human,,144.33,150.54
-0111-034,,as ta shin geearree er cummaltee ellan vannin dyn gaase skee ayns jannoo dy mie,152.07,156.24,human,,152.07,156.24
-0111-035,,son ga nagh vel eh ayns pooar cretooryn,156.54,158.85,human,,156.54,158.85
-0111-036,,ny lomarcan dy phointeil daue hene leagh nyn laboragh,159.37,162.58,human,,159.37,162.58
-0111-037,,lhig daue cooinaghtyn er dy vel ny smoo ayns yn pooar ocktar ad abyl toilchin eh,163.14,168.09,human,,163.14,168.09
+Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+0111-001,,coyrle da manninee ny vud ocsyn teh yn currym ain dy ghoaill rish dy vel shin,coyrle da Manninee ny vud ocsyn. Teh yn currym ain dy ghoaill rish dy vel shin,0.58,6.58,human,,0.58,6.58
+0111-002,,kianlt ayns ymmodee booise daue,kianlt ayns ymmodee booise daue,6.94,8.62,human,,6.94,8.62
+0111-003,,son yn aigney mie as yn chummal seose oc,son yn aigney mie as yn chummal seose oc.,9.01,11.14,human,,9.01,11.14
+0111-004,,ta shin ayns yn pabyr shoh ta er ny yannoo ny smoo ayns aght erlheh goaill stiagh nyn vud,Ta shin ayns yn pabyr shoh ta er ny yannoo ny smoo ayns aght erlheh goaill stiagh nyn vud,11.65,16.90,human,,11.65,16.90
+0111-005,,lheid as ta manninee dooie,"lheid, as ta Manninee dooie",17.32,18.91,human,,17.32,18.91
+0111-006,,jeh sluight ooasle mannanan mac lear,"jeh sluight ooasle Mannanan Mac Lear,",19.39,21.76,human,,19.39,21.76
+0111-007,,ny whail ocsyn ta shin dy kinjagh er nyeeaghyn,ny whail ocsyn ta shin dy kinjagh er nyeeaghyn,22.57,25.09,human,,22.57,25.09
+0111-008,,ayns yn streeu ain dy chummal seose ny privilegeyn chymnit dooin liorish ny shenn ayraghyn ain,"ayns yn streeu ain dy chummal seose ny privilegeyn chymnit dooin liorish ny shenn ayraghyn ain,",25.69,30.44,human,,25.69,30.44
+0111-009,,shassoo shickyr ayns yn chiarail ain dy chummal seose cairyssyn ny cheer ain as ayns rooteil seose ny meechairyssyn,"Shassoo shickyr ayns yn chiarail ain dy chummal seose cairyssyn ny cheer ain, as ayns rooteil seose ny meechairyssyn",31.16,38.12,human,,31.16,38.12
+0111-010,,ta er choyrt ayns danjeyr chiamble casherick yn constitution ain,ta er choyrt ayns danjeyr chiamble casherick yn constitution ain,38.39,42.11,human,,38.39,42.11
+0111-011,,liorish firoik goaill orroo dy reih ad hene as goaill yn oik er mainshtyraght,"liorish firoik goaill orroo dy reih ad hene, as goaill yn oik er mainshtyraght.",42.49,47.29,human,,42.49,47.29
+0111-012,,ayns ynnyd ad ve reiht liorish cummaltee yn ellan,"Ayns ynnyd ad ve reiht liorish cummaltee yn Ellan,",47.93,50.57,human,,47.93,50.57
+0111-013,,as ve currit ayns yn oik lioroosyn dy hassoo seose er nyn son as dy yannoo cairys ayns nyn ynnyd,"as ve currit ayns yn oik lioroosyn dy hassoo seose er nyn son, as dy yannoo cairys ayns nyn ynnyd.",51.23,57.12,human,,51.23,57.12
+0111-014,,ta shin ec dy chooilley hraa er choyrt nyn dreisht er cummaltee yn cheer ain hene,Ta shin ec dy chooilley hraa er choyrt nyn dreisht er cummaltee yn cheer ain hene.,57.78,62.28,human,,57.78,62.28
+0111-015,,ta shin er ngholl er nyn doshiaght myr deiney caggee noi noidyn yn ellan,Ta shin er ngholl er nyn doshiaght myr deiney caggee noi noidyn yn Ellan.,63.96,68.16,human,,63.96,68.16
+0111-016,,ta shin er neginagh ad dy ghoaill rish dy vel ny hobbraghyn oc,Ta shin er neginagh ad dy ghoaill rish dy vel ny hobbraghyn oc,69.03,72.03,human,,69.03,72.03
+0111-017,,lheid as nagh vod ve er ny hurranse liorish yn cheeloghe shoh,lheid as nagh vod ve er ny hurranse liorish yn cheeloghe shoh.,72.06,74.97,human,,72.06,74.97
+0111-018,,ta shin er cheau foshlit dorrys yn chiamble dynyss as er neginagh ad dy choyrt clashtyn da,"Ta shin er cheau foshlit dorrys yn chiamble dynyss, as er neginagh ad dy choyrt clashtyn da",75.78,81.85,human,,75.78,81.85
+0111-019,,as dy ockley magh ny haccanyn ain,as dy ockley magh ny haccanyn ain.,82.42,84.40,human,,82.42,84.40
+0111-020,,agh cha vel shin foast er ve abyl dy choyrt fo chosh dy chooilley hranlaasagh,Agh cha vel shin foast er ve abyl dy choyrt fo chosh dy chooilley hranlaasagh.,85.33,89.29,human,,85.33,89.29
+0111-021,,ta freayll shin voish feddyn slane reamys,Ta freayll shin voish feddyn slane reamys.,89.62,92.17,human,,89.62,92.17
+0111-022,,cha vel shin foast er ve abyl dy choyrt mow dagh drogh chliaghtey,Cha vel shin foast er ve abyl dy choyrt mow dagh drogh chliaghtey,92.83,96.46,human,,92.83,96.46
+0111-023,,ta er nirree seose voish traa dys traa ny mastain,ta er nirree seose voish traa dys traa ny mastain,96.79,99.55,human,,96.79,99.55
+0111-024,,lheid as veagh ayrn erbee jeh reeriaght hocsyn ayns nearey roish as,lheid as veagh ayrn erbee jeh reeriaght hocsyn ayns nearey roish as,100.02,105.00,human,,100.02,105.00
+0111-025,,lheid as nagh jinnagh eash erbee agh ny heashyn sdorraghey y choyrt biallys daue,lheid as nagh jinnagh eash erbee agh ny heashyn sdorraghey y choyrt biallys daue.,106.33,110.83,human,,106.33,110.83
+0111-026,,tan cooney tan laboragh ain er ngheddyn,Tan cooney tan laboragh ain er ngheddyn,113.12,115.16,human,,113.12,115.16
+0111-027,,voish cloan mannanan mac lear ga nagh vel ad foast er ve feer vondeishagh feeu jeh nyn mooise shareagh,"voish cloan Mannanan Mac Lear, ga nagh vel ad foast er ve feer vondeishagh feeu jeh nyn mooise shareagh.",116.15,122.75,human,,116.15,122.75
+0111-028,,ta shin ginsh dy foshlit da ny fircheerey ain dy re liorish,Ta shin ginsh dy foshlit da ny fircheerey ain dy re liorish,123.41,127.70,human,,123.41,127.70
+0111-029,,cummal magh ny lomarcan tan varriaght dy ve ry gheddyn,cummal magh ny lomarcan tan varriaght dy ve ry gheddyn,128.39,131.73,human,,128.39,131.73
+0111-030,,accanyn ny shenn ayraghyn ain as ynrickys ashoon hocsyn,"accanyn ny shenn ayraghyn ain, as ynrickys ashoon hocsyn",132.42,136.29,human,,132.42,136.29
+0111-031,,ayn va ny leeideilee dy hroailt ayns yn toilshey er nyn doshiaght,ayn va ny leeideilee dy hroailt ayns yn toilshey er nyn doshiaght,136.65,140.31,human,,136.65,140.31
+0111-032,,tan chooish ain mie as troggit er undin shickyr,"tan chooish ain mie as troggit er undin shickyr,",140.97,143.76,human,,140.97,143.76
+0111-033,,cha nee er undin neufondagh she dy charraghey cha nee dy choyrt mow kiareasfeed yn cheer ain ta shin streeu,"Cha nee er undin neufondagh, she dy charraghey, cha nee dy choyrt mow. Kiareasfeed yn cheer ain ta shin streeu",144.33,150.54,human,,144.33,150.54
+0111-034,,as ta shin geearree er cummaltee ellan vannin dyn gaase skee ayns jannoo dy mie,as ta shin geearree er cummaltee Ellan Vannin dyn gaase skee ayns jannoo dy mie.,152.07,156.24,human,,152.07,156.24
+0111-035,,son ga nagh vel eh ayns pooar cretooryn,Son ga nagh vel eh ayns pooar cretooryn,156.54,158.85,human,,156.54,158.85
+0111-036,,ny lomarcan dy phointeil daue hene leagh nyn laboragh,"ny lomarcan dy phointeil daue hene leagh nyn laboragh,",159.37,162.58,human,,159.37,162.58
+0111-037,,lhig daue cooinaghtyn er dy vel ny smoo ayns yn pooar ocktar ad abyl toilchin eh,lhig daue cooinaghtyn er dy vel ny smoo ayns yn pooar ocktar ad abyl toilchin eh.,163.14,168.09,human,,163.14,168.09

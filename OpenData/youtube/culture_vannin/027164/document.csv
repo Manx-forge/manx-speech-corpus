@@ -1,22 +1,22 @@
-Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-027164-000024,,well ta mee my hassoo ec y traa t'ayn ec,8.35,11.11,asr,52,5.44,11.12
-027164-000025,,orry lane as charles street,13.75,16.30,asr,60,13.54,16.49
-027164-000026,,agh ta ny enmyn shen nyn enmyn noa,18.13,22.69,asr,59,17.26,22.88
-027164-000027,,urree lane cliaghtey ve watch,23.59,26.17,asr,83,23.35,26.36
-027164-000028,,straid chalse street,26.77,29.29,asr,81,26.56,29.48
-027164-000029,,enmyssit chalse morrison rish yn cliaghtey ve,30.61,34.45,asr,98,30.40,34.67
-027164-000030,,as rere shorus y creayrie queen street,36.13,41.05,asr,95,35.92,41.27
-027164-000031,,the shenn far ennym va shin shenn eli eddyr-noa nagh row agh yn un,41.80,47.77,asr,38,41.80,48.02
-027164-000032,,da ooilley ny thieyn ayns shen as my ta shiu goll mygeayrt y chorneil,48.82,52.63,asr,99,48.58,52.88
-027164-000033,,keayrt lhiggey moddey myr yiarragh oo voish,53.53,57.76,asr,25,53.32,57.95
-027164-000034,,pilot street troo,58.87,61.30,asr,0,58.63,61.52
-027164-000035,,feddyn oo hene myr yiarragh oo ayns,61.96,64.93,asr,84,61.63,65.18
-027164-000036,,strair y cholleish as,65.83,68.44,asr,53,65.62,68.66
-027164-000037,,ta straid y vargee yn ennym noa yn ennym noa emshyragh er y spyrryd shen as erlhiams dy row eh enmyssit lurg,69.07,77.83,asr,85,68.86,78.38
-027164-000038,,yn scoill maddagagh mooar mooar,81.88,86.29,asr,0,81.67,86.45
-027164-000039,,ayn v'ad gynsagh marran as as navigation as yn lhied,87.97,93.37,asr,47,87.76,93.56
-027164-000040,,voish shen shey stayd y vargee t'ayn as va shen y vargee ec y traa v'ayn neesht,94.54,100.84,asr,52,94.30,101.03
-027164-000041,,agh jus son kione syrjey jeh'n lheid,101.50,106.27,asr,0,101.29,106.46
-027164-000042,,as yn scoill mooar va shen nane jeh yn daa scoill,107.41,114.07,asr,100,107.20,114.32
-027164-000043,,ayns purt ny hinshey gynsaghey ny marrinee,115.00,118.21,asr,0,114.79,118.43
-027164-000044,,shiaulley mygeayrt y theihll myr yiarragh oo,120.07,122.32,asr,100,119.86,122.54
+Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+027164-000024,,well ta mee my hassoo ec y traa t'ayn ec,"Well, ta mee my hassoo ec y traa t'ayn ec",8.35,11.11,asr,52,5.44,11.12
+027164-000025,,orry lane as charles street,"Orry Lane as Charles Street,",13.75,16.30,asr,60,13.54,16.49
+027164-000026,,agh ta ny enmyn shen nyn enmyn noa,agh ta ny enmyn shen nyn enmyn noa,18.13,22.69,asr,59,17.26,22.88
+027164-000027,,urree lane cliaghtey ve watch,"urree. Lane cliaghtey ve, Watch",23.59,26.17,asr,83,23.35,26.36
+027164-000028,,straid chalse street,"Straid Chalse Street,",26.77,29.29,asr,81,26.56,29.48
+027164-000029,,enmyssit chalse morrison rish yn cliaghtey ve,"enmyssit Chalse Morrison rish yn cliaghtey ve,",30.61,34.45,asr,98,30.40,34.67
+027164-000030,,as rere shorus y creayrie queen street,"As rere Shorus y Creayrie Queen Street,",36.13,41.05,asr,95,35.92,41.27
+027164-000031,,the shenn far ennym va shin shenn eli eddyr-noa nagh row agh yn un,the shenn far ennym va shin shenn eli eddyr-noa nagh row agh yn un,41.80,47.77,asr,38,41.80,48.02
+027164-000032,,da ooilley ny thieyn ayns shen as my ta shiu goll mygeayrt y chorneil,da ooilley ny thieyn ayns shen. As my ta shiu goll mygeayrt y chorneil,48.82,52.63,asr,99,48.58,52.88
+027164-000033,,keayrt lhiggey moddey myr yiarragh oo voish,keayrt lhiggey moddey myr yiarragh oo voish,53.53,57.76,asr,25,53.32,57.95
+027164-000034,,pilot street troo,Pilot Street. Troo,58.87,61.30,asr,0,58.63,61.52
+027164-000035,,feddyn oo hene myr yiarragh oo ayns,feddyn oo hene myr yiarragh oo ayns,61.96,64.93,asr,84,61.63,65.18
+027164-000036,,strair y cholleish as,Strair y Cholleish. As,65.83,68.44,asr,53,65.62,68.66
+027164-000037,,ta straid y vargee yn ennym noa yn ennym noa emshyragh er y spyrryd shen as erlhiams dy row eh enmyssit lurg,"ta Straid y vargee yn ennym noa, yn ennym noa emshyragh er y spyrryd shen, as erlhiams dy row eh enmyssit lurg",69.07,77.83,asr,85,68.86,78.38
+027164-000038,,yn scoill maddagagh mooar mooar,yn scoill Maddagagh mooar mooar,81.88,86.29,asr,0,81.67,86.45
+027164-000039,,ayn v'ad gynsagh marran as as navigation as yn lhied,"ayn, v'ad gynsagh marran, as as navigation as yn lhied",87.97,93.37,asr,47,87.76,93.56
+027164-000040,,voish shen shey stayd y vargee t'ayn as va shen y vargee ec y traa v'ayn neesht,"voish shen. Shey stayd y vargee t'ayn, as va shen y vargee ec y traa v'ayn neesht.",94.54,100.84,asr,52,94.30,101.03
+027164-000041,,agh jus son kione syrjey jeh'n lheid,Agh jus son kione syrjey jeh'n lheid,101.50,106.27,asr,0,101.29,106.46
+027164-000042,,as yn scoill mooar va shen nane jeh yn daa scoill,as yn scoill mooar. Va shen nane jeh yn daa scoill,107.41,114.07,asr,100,107.20,114.32
+027164-000043,,ayns purt ny hinshey gynsaghey ny marrinee,ayns Purt ny Hinshey gynsaghey ny marrinee,115.00,118.21,asr,0,114.79,118.43
+027164-000044,,shiaulley mygeayrt y theihll myr yiarragh oo,"shiaulley mygeayrt y theihll, myr yiarragh oo.",120.07,122.32,asr,100,119.86,122.54

@@ -1,5 +1,5 @@
-Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-084140-001,,ta mee,7.48,7.66,asr,0,3.82,7.88
-084140-002,,ta shen symoil,10.21,11.05,asr,0,8.80,11.24
-084140-003,,vel greie ayds ayms cha nel as s'mie lhiam oo geearree,11.62,17.98,asr,0,11.41,18.17
-084140-004,,y farveeal aym well feer vie lhig dooin peddyr,22.60,25.09,asr,0,22.33,25.28
+Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+084140-001,,ta mee,"ta mee,",7.48,7.66,asr,0,3.82,7.88
+084140-002,,ta shen symoil,ta shen symoil.,10.21,11.05,asr,0,8.80,11.24
+084140-003,,vel greie ayds ayms cha nel as s'mie lhiam oo geearree,"Vel greie ayds ayms? Cha nel, as s'mie lhiam oo geearree",11.62,17.98,asr,0,11.41,18.17
+084140-004,,y farveeal aym well feer vie lhig dooin peddyr,"y farveeal aym. Well, feer vie, lhig dooin Peddyr.",22.60,25.09,asr,0,22.33,25.28

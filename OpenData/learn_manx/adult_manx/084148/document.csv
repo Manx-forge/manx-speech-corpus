@@ -1,16 +1,16 @@
-Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-084148-001,,bee'm tree coloayrtys tree conversation,1.18,4.60,asr,79,1.18,4.82
-084148-002,,lhig dooin goll dys rhumsaa mairagh,7.81,10.48,asr,100,7.60,10.70
-084148-003,,cre'n oyr crete ayns rhumsaa,12.07,14.32,asr,90,11.86,14.51
-084148-004,,erlhiam dy vel shen ta creck soddagyn pash yindyssagh,15.58,21.04,asr,80,15.37,21.26
-084148-005,,cre ta shen cha nel mee shickyr,22.54,25.30,asr,79,22.33,25.58
-084148-006,,erlhiam dy vel eh faggys da'n thie-lhionney,26.35,28.99,asr,95,26.14,29.18
-084148-007,,cre'n thie-lhionney ta ram thieyn-lhionney ayns rhumsaa cha,30.04,33.31,asr,93,29.80,33.56
-084148-008,,cha nel mee shickyr yn thie-lhionney shen ta faggys da'n thie-bee changes,34.12,39.55,asr,96,34.12,39.74
-084148-009,,cre'n thie-bee ta ram thieyn-bee chinese ayns rhumsaa,40.36,44.02,asr,88,40.12,44.21
-084148-010,,ta fys ayd yn thie-bee shen raad ren oo goll my-neealloo,45.55,49.66,asr,93,45.31,49.94
-084148-011,,she ayns thie-bee injinagh ren mee goll myneealloo laa son ren ad cur rouyr dy spice ayns e chorree aym,50.56,56.77,asr,82,50.35,56.81
-084148-012,,she cur my v'ayn agh cha nee she cur my va mee laccal agh ta mee shickyr dy nee vindaloo ren ad cur dou,58.15,66.04,asr,85,57.91,66.26
-084148-013,,well cre'n traa vees oo seyr mairagh,68.56,70.75,asr,84,68.53,70.97
-084148-014,,lhig dou smooinaghtyn ta orrym cur bee da ny muckyn ayns y voghrey as nee'n braar aym cur shilley orrym ec mysh ghaa-yeig agh bee'm seyr lurg shen,71.62,81.25,asr,97,71.41,81.47
-084148-015,,hee'm oo fastyr mairagh ish,83.38,85.06,asr,82,83.14,85.28
+Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+084148-001,,bee'm tree coloayrtys tree conversation,"Bee'm tree coloayrtys, tree conversation.",1.18,4.60,asr,79,1.18,4.82
+084148-002,,lhig dooin goll dys rhumsaa mairagh,Lhig dooin goll dys Rhumsaa mairagh.,7.81,10.48,asr,100,7.60,10.70
+084148-003,,cre'n oyr crete ayns rhumsaa,Cre'n oyr Crete ayns Rhumsaa?,12.07,14.32,asr,90,11.86,14.51
+084148-004,,erlhiam dy vel shen ta creck soddagyn pash yindyssagh,Erlhiam dy vel shen ta creck soddagyn pash yindyssagh.,15.58,21.04,asr,80,15.37,21.26
+084148-005,,cre ta shen cha nel mee shickyr,Cre ta shen? Cha nel mee shickyr.,22.54,25.30,asr,79,22.33,25.58
+084148-006,,erlhiam dy vel eh faggys da'n thie-lhionney,Erlhiam dy vel eh faggys da'n thie-lhionney.,26.35,28.99,asr,95,26.14,29.18
+084148-007,,cre'n thie-lhionney ta ram thieyn-lhionney ayns rhumsaa cha,Cre'n thie-lhionney ta ram thieyn-lhionney ayns Rhumsaa? Cha,30.04,33.31,asr,93,29.80,33.56
+084148-008,,cha nel mee shickyr yn thie-lhionney shen ta faggys da'n thie-bee changes,cha nel mee shickyr. Yn thie-lhionney shen ta faggys da'n thie-bee changes.,34.12,39.55,asr,96,34.12,39.74
+084148-009,,cre'n thie-bee ta ram thieyn-bee chinese ayns rhumsaa,Cre'n thie-bee ta ram thieyn-bee Chinese ayns Rhumsaa?,40.36,44.02,asr,88,40.12,44.21
+084148-010,,ta fys ayd yn thie-bee shen raad ren oo goll my-neealloo,Ta fys ayd. Yn thie-bee shen Raad ren oo goll my-neealloo?,45.55,49.66,asr,93,45.31,49.94
+084148-011,,she ayns thie-bee injinagh ren mee goll myneealloo laa son ren ad cur rouyr dy spice ayns e chorree aym,She ayns thie-bee injinagh ren mee goll myneealloo laa. Son ren ad cur rouyr dy spice ayns e chorree aym.,50.56,56.77,asr,82,50.35,56.81
+084148-012,,she cur my v'ayn agh cha nee she cur my va mee laccal agh ta mee shickyr dy nee vindaloo ren ad cur dou,"She cur my v'ayn, agh cha nee, She cur my va mee laccal. Agh ta mee shickyr dy nee vindaloo ren ad cur dou.",58.15,66.04,asr,85,57.91,66.26
+084148-013,,well cre'n traa vees oo seyr mairagh,"Well, cre'n traa vees oo seyr mairagh?",68.56,70.75,asr,84,68.53,70.97
+084148-014,,lhig dou smooinaghtyn ta orrym cur bee da ny muckyn ayns y voghrey as nee'n braar aym cur shilley orrym ec mysh ghaa-yeig agh bee'm seyr lurg shen,"Lhig dou smooinaghtyn ta orrym. Cur bee da ny muckyn ayns y voghrey, as nee'n braar aym cur shilley orrym ec mysh ghaa-yeig. Agh bee'm seyr lurg shen.",71.62,81.25,asr,97,71.41,81.47
+084148-015,,hee'm oo fastyr mairagh ish,Hee'm oo fastyr mairagh. Ish.,83.38,85.06,asr,82,83.14,85.28

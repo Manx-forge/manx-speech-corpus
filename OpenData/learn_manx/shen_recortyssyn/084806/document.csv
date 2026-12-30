@@ -1,25 +1,25 @@
-Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-084806-000025,,yn nah lessoon jeig row shiu rieau goll er y,1.48,6.16,asr,100,1.27,6.35
-084806-000026,,dy jarroo agh atreih,8.59,11.02,asr,100,8.35,11.24
-084806-000027,,cha nel ny manninee cur monney geill da ny shenn cliaghtey nish,12.34,16.96,asr,92,12.10,17.18
-084806-000028,,bleeantyn er dy henney boallagh ny guillyn aegey,18.52,22.39,asr,100,18.28,22.61
-084806-000029,,goll er ny thieyn aile very,23.44,26.23,asr,41,23.20,26.51
-084806-000030,,as laa y nollick beg ec y dorrys yinnagh peiagh,27.16,32.56,asr,96,26.95,32.75
-084806-000031,,er loayrt ny goan shoh,33.85,35.95,asr,85,33.64,36.17
-084806-000032,,ollick ghennal erriu as blein feer vie,37.60,40.33,asr,97,37.39,40.67
-084806-000033,,seihll as slaynt dan clane lught-thie,41.32,44.41,asr,95,41.08,44.63
-084806-000034,,bea as gennallys eu bio rycheilley,45.55,48.40,asr,97,45.31,48.62
-084806-000035,,shee as graih eddyr mraane as deiney,49.09,52.12,asr,100,48.85,52.37
-084806-000036,,cooid as couryn stock as stoyr,53.08,56.26,asr,69,52.84,56.51
-084806-000037,,palchey fudeus as skeddan dy loayr,57.16,59.80,asr,40,56.89,59.99
-084806-000038,,arran as caashey eeym as roayrt,60.67,63.85,asr,100,60.46,64.04
-084806-000039,,baase myr lugh ayns uhllin ny soalt,64.99,68.29,asr,88,64.78,68.57
-084806-000040,,cadley sauchey tra v'eh shooyl,69.52,72.25,asr,79,69.28,72.38
-084806-000041,,ny lhie as feed,73.09,75.49,asr,45,72.88,75.68
-084806-000042,,nagh bee dy mie eisht veagh guilley,77.08,81.88,asr,94,76.87,82.10
-084806-000043,,lesh kione doo currit dy heet stiagh ayns y thie,82.51,86.62,asr,78,82.27,86.81
-084806-000044,,va jough as greim dy ve currit da,90.28,95.26,asr,86,90.04,95.45
-084806-000045,,yn chooid share oc ayns y thie,97.57,101.41,asr,73,97.39,101.63
-084806-000046,,tra v'ad giu eer y,103.36,105.73,asr,0,103.12,106.37
-084806-000047,,ooilley yinnagh shoh slaynt as shee as eaystyr ve,107.23,114.16,asr,68,106.99,114.41
-084806-000048,,as maynrys son dy bragh,114.76,116.44,asr,100,114.55,116.69
+Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+084806-000025,,yn nah lessoon jeig row shiu rieau goll er y,"yn nah lessoon jeig. Row shiu rieau goll er y,",1.48,6.16,asr,100,1.27,6.35
+084806-000026,,dy jarroo agh atreih,Dy jarroo? Agh atreih.,8.59,11.02,asr,100,8.35,11.24
+084806-000027,,cha nel ny manninee cur monney geill da ny shenn cliaghtey nish,Cha nel ny Manninee cur monney geill da ny shenn cliaghtey nish.,12.34,16.96,asr,92,12.10,17.18
+084806-000028,,bleeantyn er dy henney boallagh ny guillyn aegey,"Bleeantyn er dy henney, boallagh ny guillyn aegey,",18.52,22.39,asr,100,18.28,22.61
+084806-000029,,goll er ny thieyn aile very,"goll er ny thieyn aile, very,",23.44,26.23,asr,41,23.20,26.51
+084806-000030,,as laa y nollick beg ec y dorrys yinnagh peiagh,as laa y Nollick beg. Ec y dorrys yinnagh peiagh,27.16,32.56,asr,96,26.95,32.75
+084806-000031,,er loayrt ny goan shoh,er loayrt ny goan shoh.,33.85,35.95,asr,85,33.64,36.17
+084806-000032,,ollick ghennal erriu as blein feer vie,"Ollick ghennal erriu, as blein feer vie,",37.60,40.33,asr,97,37.39,40.67
+084806-000033,,seihll as slaynt dan clane lught-thie,"seihll as slaynt dan clane lught-thie,",41.32,44.41,asr,95,41.08,44.63
+084806-000034,,bea as gennallys eu bio rycheilley,"bea as gennallys eu bio. Rycheilley,",45.55,48.40,asr,97,45.31,48.62
+084806-000035,,shee as graih eddyr mraane as deiney,"shee as graih, eddyr mraane as deiney,",49.09,52.12,asr,100,48.85,52.37
+084806-000036,,cooid as couryn stock as stoyr,"cooid as couryn, stock as stoyr.",53.08,56.26,asr,69,52.84,56.51
+084806-000037,,palchey fudeus as skeddan dy loayr,"Palchey, fudeus as skeddan dy loayr.",57.16,59.80,asr,40,56.89,59.99
+084806-000038,,arran as caashey eeym as roayrt,"Arran as caashey, eeym as roayrt.",60.67,63.85,asr,100,60.46,64.04
+084806-000039,,baase myr lugh ayns uhllin ny soalt,"Baase myr lugh, ayns uhllin ny soalt,",64.99,68.29,asr,88,64.78,68.57
+084806-000040,,cadley sauchey tra v'eh shooyl,cadley sauchey. Tra v'eh shooyl,69.52,72.25,asr,79,69.28,72.38
+084806-000041,,ny lhie as feed,"ny lhie as feed,",73.09,75.49,asr,45,72.88,75.68
+084806-000042,,nagh bee dy mie eisht veagh guilley,"nagh bee dy mie, Eisht veagh guilley",77.08,81.88,asr,94,76.87,82.10
+084806-000043,,lesh kione doo currit dy heet stiagh ayns y thie,lesh kione doo currit dy heet stiagh ayns y thie.,82.51,86.62,asr,78,82.27,86.81
+084806-000044,,va jough as greim dy ve currit da,Va jough as greim dy ve currit da.,90.28,95.26,asr,86,90.04,95.45
+084806-000045,,yn chooid share oc ayns y thie,Yn chooid share oc ayns y thie.,97.57,101.41,asr,73,97.39,101.63
+084806-000046,,tra v'ad giu eer y,Tra v'ad giu eer y,103.36,105.73,asr,0,103.12,106.37
+084806-000047,,ooilley yinnagh shoh slaynt as shee as eaystyr ve,"ooilley, yinnagh shoh slaynt as shee, as eaystyr ve,",107.23,114.16,asr,68,106.99,114.41
+084806-000048,,as maynrys son dy bragh,as maynrys son dy bragh.,114.76,116.44,asr,100,114.55,116.69

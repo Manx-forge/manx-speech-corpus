@@ -1,19 +1,19 @@
-Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-08770-000019,,yn jeihoo lessoon quoi shen ec y dorrys,0.22,5.38,asr,71,0.01,5.57
-08770-000020,,nee uss t'ayn trooid stiagh,6.52,9.70,asr,93,6.31,9.95
-08770-000021,,daink shiu veih nherin cha daink,11.02,13.15,asr,80,10.78,13.34
-08770-000022,,quoi v'ad gra shen magh shiu yn pabyr-maiagh noght,13.96,18.79,asr,43,13.69,19.01
-08770-000023,,cha nagh row veg noa ayns,21.28,23.65,asr,75,21.04,23.66
-08770-000024,,va baatyn oyr ayns doolish haink ee stiagh sy phurt riyr,24.70,30.19,asr,91,24.49,30.53
-08770-000025,,ren ee faagail ec munlaa cha bee eh foddey ersooyl,31.69,36.40,asr,96,31.45,36.62
-08770-000026,,chooish veih doolish cha daink va mish ayns rhumsaa,40.72,44.26,asr,90,40.54,44.54
-08770-000027,,nagh shiu tom creest ry shen honnagh va kionnaghey cabbyl,45.76,50.50,asr,77,45.55,50.72
-08770-000028,,vees shiu thie reesht noght my vees ooilley dy mie,52.30,55.42,asr,94,52.06,55.67
-08770-000029,,row shiu ec y thie hom beg gra agh cha row peiagh erbee sthie va tom mooie sy vaatey,57.25,64.03,asr,96,57.01,64.28
-08770-000030,,nagh vel ny guillyn shid veih nerin cha nel t'ad voish nalbin,65.86,71.20,asr,95,65.65,71.39
-08770-000031,,t'eh jeeaghyn rish fliaghey cha nel eh ceau seose,73.42,77.17,asr,94,73.18,77.36
-08770-000032,,cha bee oo foddey goll thie keayrt va mee aeg agh nish ta mee shenn,78.40,83.98,asr,87,78.19,84.23
-08770-000033,,va palchey aym agh nish cha nel veg,85.90,88.84,asr,25,85.63,89.06
-08770-000034,,jean oo cheet mairagh cha jean,90.64,92.62,asr,57,90.40,92.84
-08770-000035,,ta rouyr ayms lhiannoo lhig da'n obbyr feeu,93.19,97.09,asr,57,92.95,97.31
-08770-000036,,traa dy liooar as lhiggey my hraa,98.50,100.87,asr,0,98.26,101.06
+Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+08770-000019,,yn jeihoo lessoon quoi shen ec y dorrys,yn jeihoo lessoon. Quoi shen ec y dorrys?,0.22,5.38,asr,71,0.01,5.57
+08770-000020,,nee uss t'ayn trooid stiagh,Nee uss t'ayn? Trooid stiagh?,6.52,9.70,asr,93,6.31,9.95
+08770-000021,,daink shiu veih nherin cha daink,Daink shiu veih Nherin. Cha daink,11.02,13.15,asr,80,10.78,13.34
+08770-000022,,quoi v'ad gra shen magh shiu yn pabyr-maiagh noght,"quoi v'ad gra, Shen magh shiu yn pabyr-maiagh noght,",13.96,18.79,asr,43,13.69,19.01
+08770-000023,,cha nagh row veg noa ayns,Cha nagh row veg noa ayns.,21.28,23.65,asr,75,21.04,23.66
+08770-000024,,va baatyn oyr ayns doolish haink ee stiagh sy phurt riyr,Va baatyn oyr ayns Doolish. Haink ee stiagh sy phurt riyr.,24.70,30.19,asr,91,24.49,30.53
+08770-000025,,ren ee faagail ec munlaa cha bee eh foddey ersooyl,Ren ee faagail ec munlaa. Cha bee eh foddey ersooyl,31.69,36.40,asr,96,31.45,36.62
+08770-000026,,chooish veih doolish cha daink va mish ayns rhumsaa,chooish veih Doolish. Cha daink. Va mish ayns Rhumsaa.,40.72,44.26,asr,90,40.54,44.54
+08770-000027,,nagh shiu tom creest ry shen honnagh va kionnaghey cabbyl,Nagh shiu Tom Creest ry shen? Honnagh va kionnaghey cabbyl.,45.76,50.50,asr,77,45.55,50.72
+08770-000028,,vees shiu thie reesht noght my vees ooilley dy mie,"Vees shiu thie reesht noght, my vees ooilley dy mie.",52.30,55.42,asr,94,52.06,55.67
+08770-000029,,row shiu ec y thie hom beg gra agh cha row peiagh erbee sthie va tom mooie sy vaatey,"Row shiu ec y thie Hom Beg gra, agh cha row peiagh erbee sthie. Va Tom mooie sy vaatey.",57.25,64.03,asr,96,57.01,64.28
+08770-000030,,nagh vel ny guillyn shid veih nerin cha nel t'ad voish nalbin,"Nagh vel ny guillyn shid veih Nerin? Cha nel, t'ad voish Nalbin,",65.86,71.20,asr,95,65.65,71.39
+08770-000031,,t'eh jeeaghyn rish fliaghey cha nel eh ceau seose,t'eh jeeaghyn rish fliaghey. Cha nel eh ceau seose.,73.42,77.17,asr,94,73.18,77.36
+08770-000032,,cha bee oo foddey goll thie keayrt va mee aeg agh nish ta mee shenn,"Cha bee oo foddey goll thie Keayrt va mee aeg, agh nish ta mee shenn.",78.40,83.98,asr,87,78.19,84.23
+08770-000033,,va palchey aym agh nish cha nel veg,"Va palchey aym, agh nish cha nel veg.",85.90,88.84,asr,25,85.63,89.06
+08770-000034,,jean oo cheet mairagh cha jean,Jean oo cheet mairagh? Cha jean.,90.64,92.62,asr,57,90.40,92.84
+08770-000035,,ta rouyr ayms lhiannoo lhig da'n obbyr feeu,Ta rouyr ayms lhiannoo. Lhig da'n obbyr feeu.,93.19,97.09,asr,57,92.95,97.31
+08770-000036,,traa dy liooar as lhiggey my hraa,"Traa dy liooar, as lhiggey my hraa.",98.50,100.87,asr,0,98.26,101.06

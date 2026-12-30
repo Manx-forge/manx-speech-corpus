@@ -1,11 +1,11 @@
-Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-089908-001,,cre mychione mairagh,0.67,2.08,asr,100,0.46,3.59
-089908-002,,cre mychione mairagh by vie lhiam,5.71,10.24,asr,86,5.71,10.46
-089908-003,,agh cha noddym like,11.08,14.02,asr,36,10.87,14.06
-089908-004,,by vie lhiam agh cha noddym,16.78,19.48,asr,100,16.54,19.70
-089908-005,,cre'n fa nagh cre'n fa nagh,20.98,25.75,asr,100,20.77,25.97
-089908-006,,cha nel cha nel,27.73,33.01,asr,62,27.52,33.23
-089908-007,,cha nel argid aym agh ta mee foast goll magh,35.98,39.88,asr,100,35.74,40.16
-089908-008,,cha nel argid aym,45.40,46.66,asr,6,41.77,46.91
-089908-009,,agh ta mee foast goll magh,47.35,49.33,asr,81,47.14,49.55
-089908-010,,son y sorch all the best,51.10,53.26,asr,0,50.89,53.45
+Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+089908-001,,cre mychione mairagh,Cre mychione mairagh?,0.67,2.08,asr,100,0.46,3.59
+089908-002,,cre mychione mairagh by vie lhiam,"Cre mychione mairagh? By vie lhiam,",5.71,10.24,asr,86,5.71,10.46
+089908-003,,agh cha noddym like,"agh cha noddym. Like,",11.08,14.02,asr,36,10.87,14.06
+089908-004,,by vie lhiam agh cha noddym,"By vie lhiam, agh cha noddym.",16.78,19.48,asr,100,16.54,19.70
+089908-005,,cre'n fa nagh cre'n fa nagh,Cre'n fa? Nagh? Cre'n fa nagh?,20.98,25.75,asr,100,20.77,25.97
+089908-006,,cha nel cha nel,"Cha nel, Cha nel,",27.73,33.01,asr,62,27.52,33.23
+089908-007,,cha nel argid aym agh ta mee foast goll magh,"Cha nel argid aym, agh ta mee foast goll magh.",35.98,39.88,asr,100,35.74,40.16
+089908-008,,cha nel argid aym,"Cha nel argid aym,",45.40,46.66,asr,6,41.77,46.91
+089908-009,,agh ta mee foast goll magh,agh ta mee foast goll magh,47.35,49.33,asr,81,47.14,49.55
+089908-010,,son y sorch all the best,son y sorch. All the best.,51.10,53.26,asr,0,50.89,53.45

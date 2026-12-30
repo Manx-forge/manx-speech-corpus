@@ -1,11 +1,11 @@
-Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-082870-001,,ta'n kiaull yn ellan scanshoil daue,0.64,3.55,asr,0,0.64,3.77
-082870-002,,ta mee cloie er y feddan ta mee goaill y bane as ta mee cloie,4.39,8.02,asr,21,4.15,8.21
-082870-003,,greieyn kiaullee neesht as ta arraneyn,8.56,13.57,asr,71,8.35,13.79
-082870-004,,sy ghaelg feer feer aalin,14.20,16.66,asr,25,13.99,16.85
-082870-005,,trimshagh ny keayrtyn agh ta,18.82,21.31,asr,67,18.58,21.50
-082870-006,,ta shen red ennagh ta mee well ta mee geearree goll,23.71,28.00,asr,79,23.71,28.22
-082870-007,,shen as,28.60,30.64,asr,14,28.39,30.80
-082870-008,,skeealyn noa aynjee mychione tra,31.90,34.36,asr,0,31.90,34.43
-082870-009,,shen shoh chaie as ta shin,36.34,39.40,asr,70,36.10,39.59
-082870-010,,ec y traa t'ayn as t'ee just red ennagh ta feer scanshoil,42.01,45.16,asr,81,41.80,45.38
+Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+082870-001,,ta'n kiaull yn ellan scanshoil daue,Ta'n kiaull yn Ellan scanshoil daue.,0.64,3.55,asr,0,0.64,3.77
+082870-002,,ta mee cloie er y feddan ta mee goaill y bane as ta mee cloie,Ta mee cloie er y feddan ta mee goaill y bane as ta mee cloie,4.39,8.02,asr,21,4.15,8.21
+082870-003,,greieyn kiaullee neesht as ta arraneyn,"greieyn kiaullee neesht, As ta arraneyn",8.56,13.57,asr,71,8.35,13.79
+082870-004,,sy ghaelg feer feer aalin,sy Ghaelg feer feer aalin.,14.20,16.66,asr,25,13.99,16.85
+082870-005,,trimshagh ny keayrtyn agh ta,"Trimshagh ny keayrtyn. Agh ta,",18.82,21.31,asr,67,18.58,21.50
+082870-006,,ta shen red ennagh ta mee well ta mee geearree goll,"ta shen red ennagh ta mee. Well, ta mee geearree goll",23.71,28.00,asr,79,23.71,28.22
+082870-007,,shen as,"shen, as",28.60,30.64,asr,14,28.39,30.80
+082870-008,,skeealyn noa aynjee mychione tra,skeealyn noa aynjee mychione tra,31.90,34.36,asr,0,31.90,34.43
+082870-009,,shen shoh chaie as ta shin,shen shoh chaie. As ta shin,36.34,39.40,asr,70,36.10,39.59
+082870-010,,ec y traa t'ayn as t'ee just red ennagh ta feer scanshoil,"ec y traa t'ayn, as t'ee just red ennagh ta feer scanshoil.",42.01,45.16,asr,81,41.80,45.38

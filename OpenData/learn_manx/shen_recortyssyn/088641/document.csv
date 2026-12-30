@@ -1,22 +1,22 @@
-Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-088641-001,,cur gaelg er ny raaghyn shoh my house,1.60,7.63,asr,80,1.36,7.85
-088641-002,,ta mee my chadley ayns my hie jees,12.43,15.73,asr,100,12.22,15.92
-088641-003,,vel oo dty hoie ayns y thie-lhionney tree,23.35,26.74,asr,62,23.11,26.96
-088641-004,,understanding nagh vel ad ayns shen,37.57,45.25,asr,100,37.33,45.41
-088641-005,,erlhiam dy vel eh ny ta mee da,54.61,60.73,asr,65,54.40,60.95
-088641-006,,foddee dy vel ad nyn gadley ayns nyn dhie,68.50,70.90,asr,63,61.33,71.09
-088641-007,,shiaght nagh row dy,73.00,83.05,asr,0,72.79,83.27
-088641-008,,my ta hoght,83.35,86.26,asr,0,83.14,86.33
-088641-009,,quoi ta ny lhie er y lhiabbee nuy,95.95,99.55,asr,88,95.71,99.80
-088641-010,,v'eh ny chiaulleyder jeih,107.68,110.26,asr,100,107.44,110.48
-088641-011,,ny chrauee ny heyraanagh nane-jeig,118.15,122.08,asr,82,117.94,122.27
-088641-012,,t'eh play as cha row ad nyn,123.01,131.23,asr,86,122.80,131.45
-088641-013,,daa-yeig tree-jeig,134.02,144.61,asr,6,133.81,144.80
-088641-014,,vel oo dty chorran kiare jeig,151.81,155.59,asr,100,151.57,155.78
-088641-015,,nagh vel ee ny ynseyder queig-jeig,163.57,167.02,asr,89,163.36,167.24
-088641-016,,shey-jeig va mee my lomarcan er y varroose shiaght-jeig,177.04,188.41,asr,73,176.80,188.60
-088641-017,,probably not s'liklee dy vel ad nyn gadley,190.24,199.72,asr,31,190.00,199.91
-088641-018,,hoght-jeig house,202.36,205.72,asr,84,202.15,205.91
-088641-019,,ta mee my hoie nuy-jeig,209.59,213.31,asr,100,209.38,213.53
-088641-020,,ta mee my hoie house,218.50,225.46,asr,62,218.29,225.65
-088641-021,,ta mee my hoie ayns my hie,231.49,233.11,asr,100,231.25,233.33
+Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+088641-001,,cur gaelg er ny raaghyn shoh my house,"cur Gaelg er ny raaghyn shoh. My house,",1.60,7.63,asr,80,1.36,7.85
+088641-002,,ta mee my chadley ayns my hie jees,ta mee my chadley ayns my hie jees.,12.43,15.73,asr,100,12.22,15.92
+088641-003,,vel oo dty hoie ayns y thie-lhionney tree,Vel oo dty hoie ayns y thie-lhionney? Tree,23.35,26.74,asr,62,23.11,26.96
+088641-004,,understanding nagh vel ad ayns shen,understanding? Nagh vel ad ayns shen?,37.57,45.25,asr,100,37.33,45.41
+088641-005,,erlhiam dy vel eh ny ta mee da,Erlhiam dy vel eh ny ta mee da.,54.61,60.73,asr,65,54.40,60.95
+088641-006,,foddee dy vel ad nyn gadley ayns nyn dhie,Foddee dy vel ad nyn gadley ayns nyn dhie.,68.50,70.90,asr,63,61.33,71.09
+088641-007,,shiaght nagh row dy,Shiaght nagh row dy,73.00,83.05,asr,0,72.79,83.27
+088641-008,,my ta hoght,my ta hoght?,83.35,86.26,asr,0,83.14,86.33
+088641-009,,quoi ta ny lhie er y lhiabbee nuy,Quoi ta ny lhie er y lhiabbee? Nuy,95.95,99.55,asr,88,95.71,99.80
+088641-010,,v'eh ny chiaulleyder jeih,v'eh ny chiaulleyder jeih,107.68,110.26,asr,100,107.44,110.48
+088641-011,,ny chrauee ny heyraanagh nane-jeig,"ny chrauee ny Heyraanagh. Nane-jeig,",118.15,122.08,asr,82,117.94,122.27
+088641-012,,t'eh play as cha row ad nyn,"t'eh play, as cha row ad nyn",123.01,131.23,asr,86,122.80,131.45
+088641-013,,daa-yeig tree-jeig,daa-yeig. Tree-jeig.,134.02,144.61,asr,6,133.81,144.80
+088641-014,,vel oo dty chorran kiare jeig,Vel oo dty chorran kiare jeig,151.81,155.59,asr,100,151.57,155.78
+088641-015,,nagh vel ee ny ynseyder queig-jeig,nagh vel ee ny ynseyder? Queig-jeig?,163.57,167.02,asr,89,163.36,167.24
+088641-016,,shey-jeig va mee my lomarcan er y varroose shiaght-jeig,"Shey-jeig va mee my lomarcan er y varroose. Shiaght-jeig,",177.04,188.41,asr,73,176.80,188.60
+088641-017,,probably not s'liklee dy vel ad nyn gadley,probably not. S'liklee dy vel ad nyn gadley.,190.24,199.72,asr,31,190.00,199.91
+088641-018,,hoght-jeig house,"Hoght-jeig. House,",202.36,205.72,asr,84,202.15,205.91
+088641-019,,ta mee my hoie nuy-jeig,ta mee my hoie. Nuy-jeig.,209.59,213.31,asr,100,209.38,213.53
+088641-020,,ta mee my hoie house,"Ta mee my hoie. House,",218.50,225.46,asr,62,218.29,225.65
+088641-021,,ta mee my hoie ayns my hie,ta mee my hoie ayns my hie.,231.49,233.11,asr,100,231.25,233.33

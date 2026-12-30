@@ -1,4 +1,4 @@
-Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-sps-42461-000001,,s'mie lhiam ny piobyn uillin,1.81,4.42,asr,100,1.60,4.64
-sps-42461-000002,,er veih nherin s'laik lhiam yn aght t'ad sheeanal as,5.38,9.91,asr,60,5.38,10.13
-sps-42461-000003,,yn chioltane cleigh neesht,10.69,12.76,asr,64,10.45,12.98
+Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+sps-42461-000001,,s'mie lhiam ny piobyn uillin,S'mie lhiam ny piobyn uillin,1.81,4.42,asr,100,1.60,4.64
+sps-42461-000002,,er veih nherin s'laik lhiam yn aght t'ad sheeanal as,"er veih Nherin. S'laik lhiam yn aght t'ad sheeanal, as",5.38,9.91,asr,60,5.38,10.13
+sps-42461-000003,,yn chioltane cleigh neesht,yn chioltane cleigh neesht.,10.69,12.76,asr,64,10.45,12.98

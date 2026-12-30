@@ -1,38 +1,38 @@
-Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-010298-001,,shiuish gra yn,83.41,161.98,asr,0,83.23,162.11
-010298-002,,earroo shoh,277.99,292.99,asr,0,169.27,293.15
-010298-003,,cha nod oo,323.89,324.13,asr,0,315.28,337.34
-010298-004,,shen ghooinney,403.06,453.82,asr,0,402.82,454.01
-010298-005,,treanee myr,472.54,522.79,asr,0,472.30,522.92
-010298-006,,shenn as shenn,525.34,537.94,asr,14,525.10,537.95
-010298-007,,neesht as t'ee so gollrish elley un,537.97,541.18,asr,0,537.67,541.37
-010298-008,,dys,598.15,598.33,asr,0,589.51,598.46
-010298-009,,lord,629.20,629.65,asr,0,613.18,629.81
-010298-010,,jeh dorraghys cha nel mish goaill jeh,782.65,790.36,asr,0,782.41,790.55
-010298-011,,shoh shoh,791.05,857.65,asr,0,790.78,857.66
-010298-012,,bee,862.51,862.60,asr,0,862.15,866.69
-010298-013,,nagh vel eh,871.54,872.11,asr,0,871.30,888.62
-010298-014,,nish nagh vel oo skee sniaghtey ben cre mee kiongys orroo sheesh ayns shoh,1009.78,1013.41,asr,0,1009.54,1013.51
-010298-015,,shen kenjal neeym soie sheese ayns shoh,1015.81,1018.33,asr,0,1015.57,1018.46
-010298-016,,jeih bleeaney,1018.93,1067.77,asr,0,1018.69,1121.78
-010298-017,,as ta mee skee shegin dou cadley,1122.46,1124.71,asr,0,1122.19,1126.16
-010298-018,,jeh mee,1257.16,1378.00,asr,0,1252.93,1378.16
-010298-019,,skeeal,1388.68,1389.10,asr,29,1378.06,1389.26
-010298-020,,ushtey buggane nod oo cooney lhiam my saillt,1389.61,1391.98,asr,0,1389.58,1392.11
-010298-021,,shen,1405.78,1406.02,asr,0,1399.00,1406.18
-010298-022,,yn oie,1408.48,1505.14,asr,0,1408.21,1505.30
-010298-023,,shoh so,1526.14,1623.40,asr,0,1525.90,1623.56
-010298-024,,shen red,1664.71,1709.23,asr,0,1664.44,1709.39
-010298-025,,the venrein lhig jee yn venrein lhiat feayr ta shen olk feer olk feer feer olk mysh nish,1712.83,1722.22,asr,0,1712.56,1722.38
-010298-026,,neeym neeym jus,1731.73,1807.75,asr,0,1731.49,1807.91
-010298-027,,vee ys,1925.56,1945.72,asr,0,1810.21,1945.85
-010298-028,,ayns balley,2176.78,2209.06,asr,18,1959.07,2209.19
-010298-029,,beg cheerey,2212.51,2314.00,asr,0,2212.27,2330.54
-010298-030,,nish as,2374.96,2470.15,asr,0,2374.69,2470.28
-010298-031,,ta,2473.03,2473.12,asr,33,2472.37,2476.61
-010298-032,,shooyl jeh,2481.46,2591.62,asr,0,2481.22,2591.78
-010298-033,,shoh nagh,2611.66,2700.88,asr,0,2604.97,2701.04
-010298-034,,nagh vel ooilley sleih jerkal dy bee bane inneen shenn ree ny railleyder mayl agh t'eh,2700.70,2708.32,asr,0,2700.64,2708.60
-010298-035,,gollrish johneois caarjyn,2711.23,2759.11,asr,0,2710.96,2759.30
-010298-036,,blein neayrs yn ellan as bee beemayd roo fastyr mie shoh yn prince,2763.46,2772.28,asr,0,2763.22,2772.47
-010298-037,,dorryssyn jeh,2873.59,2876.44,asr,0,2873.35,2975.00
+Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+010298-001,,shiuish gra yn,shiuish gra yn,83.41,161.98,asr,0,83.23,162.11
+010298-002,,earroo shoh,earroo shoh.,277.99,292.99,asr,0,169.27,293.15
+010298-003,,cha nod oo,Cha nod oo,323.89,324.13,asr,0,315.28,337.34
+010298-004,,shen ghooinney,shen ghooinney,403.06,453.82,asr,0,402.82,454.01
+010298-005,,treanee myr,treanee myr,472.54,522.79,asr,0,472.30,522.92
+010298-006,,shenn as shenn,shenn as shenn,525.34,537.94,asr,14,525.10,537.95
+010298-007,,neesht as t'ee so gollrish elley un,neesht. As t'ee so gollrish elley un,537.97,541.18,asr,0,537.67,541.37
+010298-008,,dys,dys,598.15,598.33,asr,0,589.51,598.46
+010298-009,,lord,lord,629.20,629.65,asr,0,613.18,629.81
+010298-010,,jeh dorraghys cha nel mish goaill jeh,jeh dorraghys. Cha nel mish goaill jeh,782.65,790.36,asr,0,782.41,790.55
+010298-011,,shoh shoh,"shoh shoh,",791.05,857.65,asr,0,790.78,857.66
+010298-012,,bee,bee.,862.51,862.60,asr,0,862.15,866.69
+010298-013,,nagh vel eh,Nagh vel eh,871.54,872.11,asr,0,871.30,888.62
+010298-014,,nish nagh vel oo skee sniaghtey ben cre mee kiongys orroo sheesh ayns shoh,nish. Nagh vel oo skee sniaghtey ben Cre mee kiongys orroo Sheesh ayns shoh,1009.78,1013.41,asr,0,1009.54,1013.51
+010298-015,,shen kenjal neeym soie sheese ayns shoh,shen kenjal. Neeym soie sheese ayns shoh,1015.81,1018.33,asr,0,1015.57,1018.46
+010298-016,,jeih bleeaney,jeih bleeaney,1018.93,1067.77,asr,0,1018.69,1121.78
+010298-017,,as ta mee skee shegin dou cadley,as ta mee skee. Shegin dou cadley,1122.46,1124.71,asr,0,1122.19,1126.16
+010298-018,,jeh mee,jeh mee,1257.16,1378.00,asr,0,1252.93,1378.16
+010298-019,,skeeal,skeeal,1388.68,1389.10,asr,29,1378.06,1389.26
+010298-020,,ushtey buggane nod oo cooney lhiam my saillt,ushtey buggane. Nod oo cooney lhiam my saillt?,1389.61,1391.98,asr,0,1389.58,1392.11
+010298-021,,shen,Shen,1405.78,1406.02,asr,0,1399.00,1406.18
+010298-022,,yn oie,yn oie,1408.48,1505.14,asr,0,1408.21,1505.30
+010298-023,,shoh so,shoh. So,1526.14,1623.40,asr,0,1525.90,1623.56
+010298-024,,shen red,shen red,1664.71,1709.23,asr,0,1664.44,1709.39
+010298-025,,the venrein lhig jee yn venrein lhiat feayr ta shen olk feer olk feer feer olk mysh nish,"the Venrein. Lhig Jee yn Venrein lhiat feayr. Ta shen olk, feer olk, feer feer olk mysh nish.",1712.83,1722.22,asr,0,1712.56,1722.38
+010298-026,,neeym neeym jus,"Neeym, neeym jus",1731.73,1807.75,asr,0,1731.49,1807.91
+010298-027,,vee ys,vee ys,1925.56,1945.72,asr,0,1810.21,1945.85
+010298-028,,ayns balley,ayns balley,2176.78,2209.06,asr,18,1959.07,2209.19
+010298-029,,beg cheerey,beg cheerey,2212.51,2314.00,asr,0,2212.27,2330.54
+010298-030,,nish as,nish. As,2374.96,2470.15,asr,0,2374.69,2470.28
+010298-031,,ta,ta,2473.03,2473.12,asr,33,2472.37,2476.61
+010298-032,,shooyl jeh,shooyl jeh,2481.46,2591.62,asr,0,2481.22,2591.78
+010298-033,,shoh nagh,"shoh, nagh",2611.66,2700.88,asr,0,2604.97,2701.04
+010298-034,,nagh vel ooilley sleih jerkal dy bee bane inneen shenn ree ny railleyder mayl agh t'eh,nagh vel ooilley sleih jerkal dy bee bane inneen shenn ree ny railleyder mayl. Agh t'eh,2700.70,2708.32,asr,0,2700.64,2708.60
+010298-035,,gollrish johneois caarjyn,gollrish Johneois. Caarjyn,2711.23,2759.11,asr,0,2710.96,2759.30
+010298-036,,blein neayrs yn ellan as bee beemayd roo fastyr mie shoh yn prince,blein neayrs yn Ellan. As bee beemayd roo. Fastyr mie. Shoh yn prince,2763.46,2772.28,asr,0,2763.22,2772.47
+010298-037,,dorryssyn jeh,dorryssyn jeh,2873.59,2876.44,asr,0,2873.35,2975.00

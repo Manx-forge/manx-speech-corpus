@@ -1,30 +1,30 @@
-Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-089845-001,,unnid kiare va mee braew jeh,0.21,2.76,asr,100,0.00,2.99
-089845-002,,ching v'eh mie dy liooar v'ee skee jeh,3.82,7.33,asr,82,3.61,7.55
-089845-003,,va shin chea va shiu feayr,7.93,10.27,asr,100,7.72,10.49
-089845-004,,v'ad scooyrit moghrey jiu va juan aarloo va'n dooinney tarroogh,10.99,15.40,asr,97,10.75,15.59
-089845-005,,row mee mie dy liooar row oo scooyrit,16.81,19.75,asr,100,16.60,19.94
-089845-006,,row eh feayr row ee skee,20.56,22.66,asr,100,20.32,22.91
-089845-007,,row shin aarloo row shiu ching,23.53,26.02,asr,57,23.29,26.24
-089845-008,,row ad feer tarroogh row yn moddey mie dy liooar,26.77,29.74,asr,100,26.53,29.96
-089845-009,,cha row mee feayr cha row cha row eh mie cha row ee scooyrit,30.88,36.40,asr,92,30.67,36.59
-089845-010,,cha row shin skee cha row shiu tarroogh cha row ad dy liooar cha row kerrin skee cha row yn eeast ayns y vaatey,37.63,45.16,asr,95,37.42,45.38
-089845-011,,nagh row mee scooyrit nagh row oo skee nagh row eh chea nagh row eh beggan ching nagh row shin beggan tarroogh,46.54,54.43,asr,98,46.33,54.62
-089845-012,,nagh row shiu feer scooyrit nagh row ad mie dy liooar nagh row kerrin aarloo nagh row yn moddey scooyrit,55.03,61.96,asr,100,54.82,62.15
-089845-013,,ren mee goll dys doolish ren oo shooyl dys creneash,62.92,66.64,asr,100,62.71,66.86
-089845-014,,ren eh jeeaghyn er y chellveeish ren ee goll dys forsdal,67.30,70.78,asr,100,67.06,71.00
-089845-015,,ren shin gobbragh ayns y thie ren shiu giu bainney ny baa doo,71.38,75.76,asr,100,71.17,76.01
-089845-016,,ren ad gee ayns yn ablet ren juan bonnag,76.42,79.42,asr,100,76.21,79.61
-089845-017,,ren yn moddey giu ushtey ren mee goll dys doolish,80.29,83.83,asr,100,80.08,84.02
-089845-018,,ren oo shooyl dys creneash ren eh jeeaghyn er y chellveeish,84.34,87.97,asr,100,84.13,88.16
-089845-019,,ren ee goll dys forsdal ren shin gobbraghey ayns y thie ren shin giu bainney ny baa doo,88.69,94.66,asr,99,88.48,94.91
-089845-020,,ren ad gee ayns yn ablet ren juan bonnag,95.35,98.17,asr,100,95.14,98.39
-089845-021,,ren yn moddey giu yn ushtey cha ren mee giu yn ushtey,98.74,103.87,asr,100,98.53,104.06
-089845-022,,cha ren oo gobbragh er y chronk cha ren eh jeeaghyn feer vie,104.41,107.98,asr,100,104.20,108.17
-089845-023,,cha ren ee cummal er y chronk cha ren shin bonnag,108.67,111.70,asr,100,108.46,111.89
-089845-024,,cha ren shiu shooyl dys purt chiarn cha ren ad goll dys y chronk cha ren kerron gee yn bonnag,112.39,118.09,asr,100,112.18,118.28
-089845-025,,cha ren yn ven giu yn ushtey nagh ren mee shooyl dys y thie,118.75,122.77,asr,100,118.54,123.02
-089845-026,,nagh ren oo jeeaghyn er y chellveeish nagh ren eh bonnag,123.49,127.09,asr,100,123.28,127.31
-089845-027,,nagh ren oo gee caashey nagh ren shin goll jea,127.93,131.32,asr,100,127.72,131.54
-089845-028,,nagh ren shiu gobbraghey jiu nagh ren ad shooyl dys doolish,132.46,136.33,asr,98,132.22,136.52
-089845-029,,nagh ren kerron cummal ayns forsdal nagh ren yn moddey giu tey,137.29,141.31,asr,100,137.08,141.56
+Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+089845-001,,unnid kiare va mee braew jeh,unnid kiare. Va mee braew jeh,0.21,2.76,asr,100,0.00,2.99
+089845-002,,ching v'eh mie dy liooar v'ee skee jeh,ching. V'eh mie dy liooar. V'ee skee jeh.,3.82,7.33,asr,82,3.61,7.55
+089845-003,,va shin chea va shiu feayr,Va shin chea. Va shiu feayr.,7.93,10.27,asr,100,7.72,10.49
+089845-004,,v'ad scooyrit moghrey jiu va juan aarloo va'n dooinney tarroogh,V'ad scooyrit. Moghrey jiu. Va Juan aarloo. Va'n dooinney tarroogh.,10.99,15.40,asr,97,10.75,15.59
+089845-005,,row mee mie dy liooar row oo scooyrit,Row mee mie dy liooar? Row oo scooyrit?,16.81,19.75,asr,100,16.60,19.94
+089845-006,,row eh feayr row ee skee,Row eh feayr? Row ee skee?,20.56,22.66,asr,100,20.32,22.91
+089845-007,,row shin aarloo row shiu ching,Row shin aarloo? Row shiu ching?,23.53,26.02,asr,57,23.29,26.24
+089845-008,,row ad feer tarroogh row yn moddey mie dy liooar,Row ad feer tarroogh? Row yn moddey mie dy liooar?,26.77,29.74,asr,100,26.53,29.96
+089845-009,,cha row mee feayr cha row cha row eh mie cha row ee scooyrit,"Cha row mee feayr. Cha row, Cha row eh mie, cha row ee scooyrit.",30.88,36.40,asr,92,30.67,36.59
+089845-010,,cha row shin skee cha row shiu tarroogh cha row ad dy liooar cha row kerrin skee cha row yn eeast ayns y vaatey,Cha row shin skee. Cha row shiu tarroogh. Cha row ad dy liooar. Cha row kerrin skee. Cha row yn eeast ayns y vaatey.,37.63,45.16,asr,95,37.42,45.38
+089845-011,,nagh row mee scooyrit nagh row oo skee nagh row eh chea nagh row eh beggan ching nagh row shin beggan tarroogh,Nagh row mee scooyrit? Nagh row oo skee? Nagh row eh chea? Nagh row eh beggan ching? Nagh row shin beggan tarroogh?,46.54,54.43,asr,98,46.33,54.62
+089845-012,,nagh row shiu feer scooyrit nagh row ad mie dy liooar nagh row kerrin aarloo nagh row yn moddey scooyrit,Nagh row shiu feer scooyrit? Nagh row ad mie dy liooar. Nagh row Kerrin aarloo? Nagh row yn moddey scooyrit?,55.03,61.96,asr,100,54.82,62.15
+089845-013,,ren mee goll dys doolish ren oo shooyl dys creneash,Ren mee goll dys Doolish. Ren oo shooyl dys Creneash?,62.92,66.64,asr,100,62.71,66.86
+089845-014,,ren eh jeeaghyn er y chellveeish ren ee goll dys forsdal,Ren eh jeeaghyn er y chellveeish. Ren ee goll dys Forsdal.,67.30,70.78,asr,100,67.06,71.00
+089845-015,,ren shin gobbragh ayns y thie ren shiu giu bainney ny baa doo,Ren shin gobbragh ayns y thie. Ren shiu giu bainney ny baa doo?,71.38,75.76,asr,100,71.17,76.01
+089845-016,,ren ad gee ayns yn ablet ren juan bonnag,"Ren ad gee ayns yn Ablet? Ren Juan Bonnag,",76.42,79.42,asr,100,76.21,79.61
+089845-017,,ren yn moddey giu ushtey ren mee goll dys doolish,Ren yn moddey giu ushtey. Ren mee goll dys Doolish.,80.29,83.83,asr,100,80.08,84.02
+089845-018,,ren oo shooyl dys creneash ren eh jeeaghyn er y chellveeish,Ren oo shooyl dys Creneash? Ren eh jeeaghyn er y chellveeish.,84.34,87.97,asr,100,84.13,88.16
+089845-019,,ren ee goll dys forsdal ren shin gobbraghey ayns y thie ren shin giu bainney ny baa doo,Ren ee goll dys Forsdal. Ren shin gobbraghey ayns y thie. Ren shin giu bainney ny baa doo.,88.69,94.66,asr,99,88.48,94.91
+089845-020,,ren ad gee ayns yn ablet ren juan bonnag,Ren ad gee ayns yn Ablet. Ren Juan Bonnag.,95.35,98.17,asr,100,95.14,98.39
+089845-021,,ren yn moddey giu yn ushtey cha ren mee giu yn ushtey,Ren yn moddey giu yn ushtey. Cha ren mee giu yn ushtey.,98.74,103.87,asr,100,98.53,104.06
+089845-022,,cha ren oo gobbragh er y chronk cha ren eh jeeaghyn feer vie,Cha ren oo gobbragh er y chronk. Cha ren eh jeeaghyn feer vie.,104.41,107.98,asr,100,104.20,108.17
+089845-023,,cha ren ee cummal er y chronk cha ren shin bonnag,Cha ren ee cummal er y chronk. Cha ren shin bonnag.,108.67,111.70,asr,100,108.46,111.89
+089845-024,,cha ren shiu shooyl dys purt chiarn cha ren ad goll dys y chronk cha ren kerron gee yn bonnag,Cha ren shiu shooyl dys Purt Chiarn. Cha ren ad goll dys y chronk. Cha ren kerron gee yn bonnag.,112.39,118.09,asr,100,112.18,118.28
+089845-025,,cha ren yn ven giu yn ushtey nagh ren mee shooyl dys y thie,Cha ren yn ven giu yn ushtey. Nagh ren mee shooyl dys y thie?,118.75,122.77,asr,100,118.54,123.02
+089845-026,,nagh ren oo jeeaghyn er y chellveeish nagh ren eh bonnag,"Nagh ren oo jeeaghyn er y chellveeish? Nagh ren eh bonnag,",123.49,127.09,asr,100,123.28,127.31
+089845-027,,nagh ren oo gee caashey nagh ren shin goll jea,nagh ren oo gee caashey? Nagh ren shin goll jea.,127.93,131.32,asr,100,127.72,131.54
+089845-028,,nagh ren shiu gobbraghey jiu nagh ren ad shooyl dys doolish,Nagh ren shiu gobbraghey jiu? Nagh ren ad shooyl dys Doolish.,132.46,136.33,asr,98,132.22,136.52
+089845-029,,nagh ren kerron cummal ayns forsdal nagh ren yn moddey giu tey,"Nagh ren kerron cummal ayns Forsdal, Nagh ren yn moddey giu tey?",137.29,141.31,asr,100,137.08,141.56

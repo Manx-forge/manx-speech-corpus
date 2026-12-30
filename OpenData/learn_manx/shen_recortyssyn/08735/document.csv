@@ -1,31 +1,31 @@
-Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-08735-001,,lhiettal ghooinney balley,1.03,2.59,asr,0,0.82,10.94
-08735-002,,dy beagh ram argid ayd cre yinnagh oo kionnaghey,11.50,14.29,asr,100,11.26,14.51
-08735-003,,dy beagh ram argid ayd cre yinnagh oo kionnaghey,15.22,18.10,asr,100,14.98,18.32
-08735-004,,aw,21.55,21.76,asr,0,20.92,27.77
-08735-005,,dy beagh ram argid aym yinnin kionnaghey gleashtan dy beagh ram argid aym yinnin kionnaghey gleashtan,29.71,35.86,asr,100,29.50,36.05
-08735-006,,dy beagh ram argid ayd c'raad yinnagh oo cummal,44.47,47.56,asr,79,37.93,47.78
-08735-007,,dy beagh ram argid ayd c'raad yinnagh oo cummal,48.94,51.79,asr,100,48.70,52.01
-08735-008,,by vie lhiam dy beagh ram argid aym yinnin cummal ayns laik dy beagh ram argid aym yinnin cummal ayns laik,59.74,67.78,asr,85,59.53,67.97
-08735-009,,dy beagh ram argid ayd c'raad,78.49,80.62,asr,59,69.79,80.81
-08735-010,,yinnagh oo goll er laghyn seyrey dy beagh ram argid ayd c'raad yinnagh oo goll er laghyn seyrey,80.59,86.17,asr,93,80.41,86.36
-08735-011,,bioys y,87.94,89.08,asr,11,87.79,96.20
-08735-012,,dy beagh ram argid aym yinnin goll sy rank er my laghyn seyrey,96.97,101.83,asr,73,96.76,102.05
-08735-013,,dy beagh ram argid aym yinnin goll sy rank er my laghyn seyrey,102.52,105.91,asr,92,102.31,106.13
-08735-014,,jeremy clarkson ayns eh dy beagh jeremy clarkson ayns shoh cre yinnagh oo gra rish,115.93,121.75,asr,84,115.87,121.94
-08735-015,,dy beagh jeremy clarkson ayns shoh cre yinnagh oo gra rish,122.50,125.71,asr,100,122.26,125.90
-08735-016,,if jeremy clarkson was here if jeremy,126.61,135.13,asr,63,126.52,135.35
-08735-017,,good afternoon to beagh jeremy clarkson ayns shoh yinnin gra rish fastyr mie,136.42,141.31,asr,90,136.36,141.50
-08735-018,,dy beagh jeremy clarkson ayns shoh yinnin gra rish fastyr mie,141.88,145.33,asr,100,141.64,145.55
-08735-019,,if tony brown was here what would you say to him if tony brown was here what would you say to him dy beagh,146.23,157.33,asr,0,146.17,157.34
-08735-020,,dy beagh tony brown ayns shoh cre yinnagh oo gra rish,157.06,159.88,asr,100,156.94,160.07
-08735-021,,dy beagh tony brown ayns shoh cre yinnagh oo gra rish,160.81,163.45,asr,100,160.60,163.67
-08735-022,,dy beagh tony brown ayns shoh yinnin gra rish kys t'ou whooinney,177.22,180.43,asr,100,177.01,180.65
-08735-023,,dy beagh tony brown ayns shoh yinnin gra rish kys t'ou whooinney,181.36,184.57,asr,100,181.12,184.79
-08735-024,,if jennifer aniston was here if jennifer,185.83,194.23,asr,0,185.74,194.24
-08735-025,,dy beagh jennifer aniston ayns shoh cre yinnagh oo gra ree,196.78,199.54,asr,100,196.54,199.76
-08735-026,,dy beagh jennifer aniston ayns shoh cre yinnagh oo gra ree,200.23,203.26,asr,100,200.02,203.48
-08735-027,,if jennifer aniston was here i would say to her i love you,204.04,206.89,asr,0,203.92,206.90
-08735-028,,if jennifer aniston was here i would say dy hurh i love you,211.66,214.78,asr,0,211.45,215.00
-08735-029,,dy beagh jennifer aniston ayns shoh yinnin gra ree ta graih aym ort,215.68,220.72,asr,100,215.47,220.91
-08735-030,,dy beagh jennifer aniston ayns shoh yinnin gra ree ta graih aym ort,221.35,225.88,asr,100,221.11,226.07
+Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+08735-001,,lhiettal ghooinney balley,lhiettal ghooinney. Balley.,1.03,2.59,asr,0,0.82,10.94
+08735-002,,dy beagh ram argid ayd cre yinnagh oo kionnaghey,"Dy beagh ram argid ayd, cre yinnagh oo kionnaghey?",11.50,14.29,asr,100,11.26,14.51
+08735-003,,dy beagh ram argid ayd cre yinnagh oo kionnaghey,"Dy beagh ram argid ayd, cre yinnagh oo kionnaghey?",15.22,18.10,asr,100,14.98,18.32
+08735-004,,aw,"Aw,",21.55,21.76,asr,0,20.92,27.77
+08735-005,,dy beagh ram argid aym yinnin kionnaghey gleashtan dy beagh ram argid aym yinnin kionnaghey gleashtan,"dy beagh ram argid aym, Yinnin kionnaghey gleashtan. Dy beagh ram argid aym, Yinnin kionnaghey gleashtan.",29.71,35.86,asr,100,29.50,36.05
+08735-006,,dy beagh ram argid ayd c'raad yinnagh oo cummal,"Dy beagh ram argid ayd, C'raad yinnagh oo cummal?",44.47,47.56,asr,79,37.93,47.78
+08735-007,,dy beagh ram argid ayd c'raad yinnagh oo cummal,"Dy beagh ram argid ayd, c'raad yinnagh oo cummal?",48.94,51.79,asr,100,48.70,52.01
+08735-008,,by vie lhiam dy beagh ram argid aym yinnin cummal ayns laik dy beagh ram argid aym yinnin cummal ayns laik,"By vie lhiam dy beagh ram argid aym, Yinnin cummal ayns Laik. Dy beagh ram argid aym, Yinnin cummal ayns laik.",59.74,67.78,asr,85,59.53,67.97
+08735-009,,dy beagh ram argid ayd c'raad,"Dy beagh ram argid ayd, C'raad",78.49,80.62,asr,59,69.79,80.81
+08735-010,,yinnagh oo goll er laghyn seyrey dy beagh ram argid ayd c'raad yinnagh oo goll er laghyn seyrey,"yinnagh oo goll er laghyn seyrey? Dy beagh ram argid ayd, C'raad yinnagh oo goll er laghyn seyrey?",80.59,86.17,asr,93,80.41,86.36
+08735-011,,bioys y,"Bioys y,",87.94,89.08,asr,11,87.79,96.20
+08735-012,,dy beagh ram argid aym yinnin goll sy rank er my laghyn seyrey,"dy beagh ram argid aym, Yinnin goll sy Rank er my laghyn seyrey?",96.97,101.83,asr,73,96.76,102.05
+08735-013,,dy beagh ram argid aym yinnin goll sy rank er my laghyn seyrey,"Dy beagh ram argid aym, Yinnin goll sy Rank er my laghyn seyrey.",102.52,105.91,asr,92,102.31,106.13
+08735-014,,jeremy clarkson ayns eh dy beagh jeremy clarkson ayns shoh cre yinnagh oo gra rish,"Jeremy Clarkson ayns eh. Dy beagh Jeremy Clarkson ayns shoh, Cre yinnagh oo gra rish?",115.93,121.75,asr,84,115.87,121.94
+08735-015,,dy beagh jeremy clarkson ayns shoh cre yinnagh oo gra rish,"Dy beagh Jeremy Clarkson ayns shoh, Cre yinnagh oo gra rish?",122.50,125.71,asr,100,122.26,125.90
+08735-016,,if jeremy clarkson was here if jeremy,If Jeremy Clarkson was here. If Jeremy,126.61,135.13,asr,63,126.52,135.35
+08735-017,,good afternoon to beagh jeremy clarkson ayns shoh yinnin gra rish fastyr mie,"good afternoon. To beagh Jeremy Clarkson ayns shoh, yinnin gra rish. Fastyr mie.",136.42,141.31,asr,90,136.36,141.50
+08735-018,,dy beagh jeremy clarkson ayns shoh yinnin gra rish fastyr mie,"Dy beagh Jeremy Clarkson ayns shoh, yinnin gra rish. Fastyr mie.",141.88,145.33,asr,100,141.64,145.55
+08735-019,,if tony brown was here what would you say to him if tony brown was here what would you say to him dy beagh,"If Tony Brown was here, What would you say to him? If Tony Brown was here, What would you say to him? Dy beagh",146.23,157.33,asr,0,146.17,157.34
+08735-020,,dy beagh tony brown ayns shoh cre yinnagh oo gra rish,"dy beagh Tony Brown ayns shoh, Cre yinnagh oo gra rish?",157.06,159.88,asr,100,156.94,160.07
+08735-021,,dy beagh tony brown ayns shoh cre yinnagh oo gra rish,"Dy beagh Tony Brown ayns shoh, cre yinnagh oo gra rish?",160.81,163.45,asr,100,160.60,163.67
+08735-022,,dy beagh tony brown ayns shoh yinnin gra rish kys t'ou whooinney,"Dy beagh Tony Brown ayns shoh, yinnin gra rish. Kys t'ou whooinney?",177.22,180.43,asr,100,177.01,180.65
+08735-023,,dy beagh tony brown ayns shoh yinnin gra rish kys t'ou whooinney,"Dy beagh Tony Brown ayns shoh, yinnin gra rish. Kys t'ou whooinney?",181.36,184.57,asr,100,181.12,184.79
+08735-024,,if jennifer aniston was here if jennifer,"If Jennifer Aniston was here, If Jennifer.",185.83,194.23,asr,0,185.74,194.24
+08735-025,,dy beagh jennifer aniston ayns shoh cre yinnagh oo gra ree,"Dy beagh Jennifer Aniston ayns shoh, Cre yinnagh oo gra ree?",196.78,199.54,asr,100,196.54,199.76
+08735-026,,dy beagh jennifer aniston ayns shoh cre yinnagh oo gra ree,"Dy beagh Jennifer Aniston ayns shoh, Cre yinnagh oo gra ree?",200.23,203.26,asr,100,200.02,203.48
+08735-027,,if jennifer aniston was here i would say to her i love you,"If Jennifer Aniston was here, I would say to her. I love you.",204.04,206.89,asr,0,203.92,206.90
+08735-028,,if jennifer aniston was here i would say dy hurh i love you,"If Jennifer Aniston was here, I would say dy hurh, I love you.",211.66,214.78,asr,0,211.45,215.00
+08735-029,,dy beagh jennifer aniston ayns shoh yinnin gra ree ta graih aym ort,"Dy beagh Jennifer Aniston ayns shoh, Yinnin gra Ree, Ta graih aym ort.",215.68,220.72,asr,100,215.47,220.91
+08735-030,,dy beagh jennifer aniston ayns shoh yinnin gra ree ta graih aym ort,"Dy beagh Jennifer Aniston ayns shoh, Yinnin gra Ree, Ta graih aym ort.",221.35,225.88,asr,100,221.11,226.07

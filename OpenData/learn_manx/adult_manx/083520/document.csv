@@ -1,18 +1,18 @@
-Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-083520-001,,jees coloayrtys nane,2.29,4.45,asr,80,2.08,4.67
-083520-002,,conversation wan kys t'ou,4.99,7.81,asr,43,4.78,7.94
-083520-003,,ta mee paagh as accryssagh agglagh ghooinney,9.13,11.74,asr,100,8.89,11.96
-083520-004,,ta mee laccal goll dys y thie-bee as eisht ta mee laccal gee peetsey er y traie,12.40,17.44,asr,91,12.16,17.66
-083520-005,,vel oo laccal cheet ta,18.07,20.23,asr,84,17.83,20.75
-083520-006,,ta mee cheet agh ta orrym goll dys balley chashtal,21.10,24.04,asr,88,20.89,24.26
-083520-007,,cre'n oyr ta goll dys shen vel oo gobbraghey shen,25.15,28.72,asr,100,24.91,28.94
-083520-008,,cha nel ta orrym goll dys y phurt aer,29.83,32.80,asr,100,29.59,32.99
-083520-009,,bee yn carrey aym breeshey er yn ellan son laa ny jees,33.34,36.55,asr,96,33.16,36.77
-083520-010,,well ta mee toiggal c'red vees ee fuirraghtyn,37.81,40.42,asr,88,37.72,40.64
-083520-011,,ayns y thie aym as c'raad ta'n thie ayd,41.38,44.44,asr,92,41.17,44.63
-083520-012,,theihll shoh ta mee beaghey ayns doolish nish,45.37,48.34,asr,85,45.13,48.35
-083520-013,,as nagh vel barroose cheet dys doolish voish y fer ta,49.24,52.42,asr,96,49.03,52.61
-083520-014,,oh ta ta ram barrooseyn cheet voish balley chashtal dys doolish,53.35,57.67,asr,95,53.35,57.83
-083520-015,,vel oo shickyr nagh vel oo laccal goll dys y thie-bee eisht,59.47,62.77,asr,100,59.23,62.99
-083520-016,,er lhiam dy bee yn carrey ayd mie dy liooar er y varroose,63.43,66.28,asr,98,63.22,66.47
-083520-017,,bee s'mie shen hooin roin,67.60,70.51,asr,80,67.42,70.70
+Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+083520-001,,jees coloayrtys nane,jees. Coloayrtys nane,2.29,4.45,asr,80,2.08,4.67
+083520-002,,conversation wan kys t'ou,conversation Wan? Kys t'ou?,4.99,7.81,asr,43,4.78,7.94
+083520-003,,ta mee paagh as accryssagh agglagh ghooinney,Ta mee paagh as accryssagh agglagh ghooinney.,9.13,11.74,asr,100,8.89,11.96
+083520-004,,ta mee laccal goll dys y thie-bee as eisht ta mee laccal gee peetsey er y traie,"Ta mee laccal goll dys y thie-bee, as eisht ta mee laccal gee peetsey er y traie.",12.40,17.44,asr,91,12.16,17.66
+083520-005,,vel oo laccal cheet ta,"Vel oo laccal cheet? Ta,",18.07,20.23,asr,84,17.83,20.75
+083520-006,,ta mee cheet agh ta orrym goll dys balley chashtal,ta mee cheet. Agh ta orrym goll dys Balley Chashtal.,21.10,24.04,asr,88,20.89,24.26
+083520-007,,cre'n oyr ta goll dys shen vel oo gobbraghey shen,Cre'n oyr ta goll dys shen? Vel oo gobbraghey shen?,25.15,28.72,asr,100,24.91,28.94
+083520-008,,cha nel ta orrym goll dys y phurt aer,"Cha nel, ta orrym goll dys y phurt aer.",29.83,32.80,asr,100,29.59,32.99
+083520-009,,bee yn carrey aym breeshey er yn ellan son laa ny jees,Bee yn carrey aym breeshey er yn Ellan son laa ny jees.,33.34,36.55,asr,96,33.16,36.77
+083520-010,,well ta mee toiggal c'red vees ee fuirraghtyn,"Well ta mee toiggal, c'red vees ee fuirraghtyn",37.81,40.42,asr,88,37.72,40.64
+083520-011,,ayns y thie aym as c'raad ta'n thie ayd,ayns y thie aym? As c'raad ta'n thie ayd?,41.38,44.44,asr,92,41.17,44.63
+083520-012,,theihll shoh ta mee beaghey ayns doolish nish,Theihll shoh? Ta mee beaghey ayns Doolish nish.,45.37,48.34,asr,85,45.13,48.35
+083520-013,,as nagh vel barroose cheet dys doolish voish y fer ta,As nagh vel barroose cheet dys Doolish voish y fer? Ta.,49.24,52.42,asr,96,49.03,52.61
+083520-014,,oh ta ta ram barrooseyn cheet voish balley chashtal dys doolish,Oh ta. Ta ram barrooseyn cheet voish Balley Chashtal dys Doolish.,53.35,57.67,asr,95,53.35,57.83
+083520-015,,vel oo shickyr nagh vel oo laccal goll dys y thie-bee eisht,Vel oo shickyr nagh vel oo laccal goll dys y thie-bee? Eisht?,59.47,62.77,asr,100,59.23,62.99
+083520-016,,er lhiam dy bee yn carrey ayd mie dy liooar er y varroose,Er lhiam dy bee yn carrey ayd mie dy liooar er y varroose.,63.43,66.28,asr,98,63.22,66.47
+083520-017,,bee s'mie shen hooin roin,Bee. S'mie shen. Hooin roin.,67.60,70.51,asr,80,67.42,70.70

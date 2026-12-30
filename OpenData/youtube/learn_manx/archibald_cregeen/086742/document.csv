@@ -1,7 +1,7 @@
-Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-086742-001,,livrey,15.22,15.52,asr,0,4.06,15.56
-086742-002,,soodraght briggyl,18.85,26.56,asr,100,18.64,26.78
-086742-003,,corradane glioonagh,33.34,44.89,asr,45,33.10,45.05
-086742-004,,murran oie,47.83,62.47,asr,0,47.62,62.78
-086742-005,,oie rehollys cassan ny greiney fo neayrs craplagh,62.50,84.97,asr,32,62.38,85.16
-086742-006,,satanagh,98.92,99.70,asr,0,88.09,99.89
+Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+086742-001,,livrey,livrey,15.22,15.52,asr,0,4.06,15.56
+086742-002,,soodraght briggyl,soodraght Briggyl,18.85,26.56,asr,100,18.64,26.78
+086742-003,,corradane glioonagh,Corradane Glioonagh.,33.34,44.89,asr,45,33.10,45.05
+086742-004,,murran oie,Murran. Oie,47.83,62.47,asr,0,47.62,62.78
+086742-005,,oie rehollys cassan ny greiney fo neayrs craplagh,oie rehollys cassan ny greiney fo neayrs craplagh,62.50,84.97,asr,32,62.38,85.16
+086742-006,,satanagh,Satanagh.,98.92,99.70,asr,0,88.09,99.89

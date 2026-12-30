@@ -1,31 +1,31 @@
-Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-083159-001,,unnid nane bannaghtyn,0.49,2.83,asr,100,0.25,3.05
-083159-002,,kys t'ou kys ta shiu,3.94,6.13,asr,100,3.70,6.35
-083159-003,,moghrey mie fastyr mie,7.42,9.76,asr,100,7.18,9.98
-083159-004,,oie vie slane lhiat,10.72,12.85,asr,54,10.51,13.07
-083159-005,,slane lhiu hee'm oo,13.60,15.79,asr,64,13.39,16.01
-083159-006,,heeym shiu quoi uss,16.72,20.44,asr,95,16.48,20.66
-083159-007,,mish jamys quoi shoh,21.25,23.89,asr,100,21.04,24.08
-083159-008,,kys t'ou braew gura mie ayd,24.67,26.83,asr,100,24.43,27.02
-083159-009,,kiart dy liooar mie dy liooar,27.67,29.95,asr,100,27.46,30.17
-083159-010,,agglagh castreycair,30.85,34.51,asr,100,30.64,34.73
-083159-011,,goll as gaccan earrooyn,35.26,38.50,asr,100,35.02,38.72
-083159-012,,neunhee nane jees,39.55,42.19,asr,100,39.34,42.41
-083159-013,,tree kiare queig,42.79,45.22,asr,100,42.58,45.44
-083159-014,,shey shiaght hoght nuy,45.79,48.94,asr,100,45.58,49.19
-083159-015,,jeih nane-jeig daa-yeig,49.60,52.06,asr,91,49.39,52.28
-083159-016,,ynnydagh rhumsaa tree,54.01,56.56,asr,67,53.77,56.78
-083159-017,,roonysvaie kiare purt ny hinshey nane laksaa tree,57.13,62.05,asr,98,56.95,62.24
-083159-018,,balley chashtal jees noo shorys shiaght,62.65,65.65,asr,100,62.44,65.93
-083159-019,,forsdal neunhee roish queig,66.58,69.31,asr,97,66.31,69.53
-083159-020,,maayl nhee balley keeill eoin shey,70.12,72.88,asr,100,69.88,73.13
-083159-021,,bluckan-coshey eddyrashoonagh sostyn neu-nhee nherin jees,73.81,79.36,asr,100,73.57,79.58
-083159-022,,nalbin tree bretin nane rank nane ellan vannin kiare y spaainey kiare yn iddaal jees,80.08,89.38,asr,98,79.87,89.57
-083159-023,,jees y velg neunhee,90.49,92.56,asr,79,90.28,92.78
-083159-024,,laghyn sy chiaghtin jedoonee jelune jemayrt jecrean jerdein jeheiney jesarn,93.88,102.07,asr,100,93.67,102.29
-083159-025,,goll ta mee goll,103.54,106.21,asr,100,103.30,106.46
-083159-026,,t'ou goll t'eh goll,106.90,108.88,asr,100,106.69,109.13
-083159-027,,t'ee goll ta shin goll ta shiu goll t'ad goll,109.51,113.80,asr,87,109.30,114.05
-083159-028,,ta mee skee ta mee maynrey,115.12,117.94,asr,100,114.91,118.16
-083159-029,,ta mee corree ta mee tarroogh,118.69,120.97,asr,100,118.45,121.19
-083159-030,,ta cha nel,122.17,123.97,asr,100,121.93,124.19
+Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+083159-001,,unnid nane bannaghtyn,unnid nane bannaghtyn.,0.49,2.83,asr,100,0.25,3.05
+083159-002,,kys t'ou kys ta shiu,Kys t'ou? Kys ta shiu?,3.94,6.13,asr,100,3.70,6.35
+083159-003,,moghrey mie fastyr mie,Moghrey mie. Fastyr mie.,7.42,9.76,asr,100,7.18,9.98
+083159-004,,oie vie slane lhiat,Oie vie. Slane lhiat.,10.72,12.85,asr,54,10.51,13.07
+083159-005,,slane lhiu hee'm oo,Slane lhiu. Hee'm oo.,13.60,15.79,asr,64,13.39,16.01
+083159-006,,heeym shiu quoi uss,Heeym shiu. Quoi uss?,16.72,20.44,asr,95,16.48,20.66
+083159-007,,mish jamys quoi shoh,Mish Jamys. Quoi shoh?,21.25,23.89,asr,100,21.04,24.08
+083159-008,,kys t'ou braew gura mie ayd,Kys t'ou braew? Gura mie ayd.,24.67,26.83,asr,100,24.43,27.02
+083159-009,,kiart dy liooar mie dy liooar,"Kiart dy liooar, Mie dy liooar.",27.67,29.95,asr,100,27.46,30.17
+083159-010,,agglagh castreycair,Agglagh Castreycair.,30.85,34.51,asr,100,30.64,34.73
+083159-011,,goll as gaccan earrooyn,Goll as gaccan. Earrooyn,35.26,38.50,asr,100,35.02,38.72
+083159-012,,neunhee nane jees,"Neunhee, Nane, Jees,",39.55,42.19,asr,100,39.34,42.41
+083159-013,,tree kiare queig,"Tree, kiare queig,",42.79,45.22,asr,100,42.58,45.44
+083159-014,,shey shiaght hoght nuy,"Shey shiaght, hoght, nuy",45.79,48.94,asr,100,45.58,49.19
+083159-015,,jeih nane-jeig daa-yeig,"jeih, nane-jeig, daa-yeig",49.60,52.06,asr,91,49.39,52.28
+083159-016,,ynnydagh rhumsaa tree,ynnydagh. Rhumsaa Tree,54.01,56.56,asr,67,53.77,56.78
+083159-017,,roonysvaie kiare purt ny hinshey nane laksaa tree,"Roonysvaie, Kiare Purt ny Hinshey, Nane Laksaa Tree,",57.13,62.05,asr,98,56.95,62.24
+083159-018,,balley chashtal jees noo shorys shiaght,Balley Chashtal Jees Noo Shorys Shiaght,62.65,65.65,asr,100,62.44,65.93
+083159-019,,forsdal neunhee roish queig,Forsdal. Neunhee roish queig.,66.58,69.31,asr,97,66.31,69.53
+083159-020,,maayl nhee balley keeill eoin shey,"Maayl nhee, Balley Keeill Eoin, Shey",70.12,72.88,asr,100,69.88,73.13
+083159-021,,bluckan-coshey eddyrashoonagh sostyn neu-nhee nherin jees,"Bluckan-coshey Eddyrashoonagh, Sostyn, Neu-nhee, Nherin, Jees",73.81,79.36,asr,100,73.57,79.58
+083159-022,,nalbin tree bretin nane rank nane ellan vannin kiare y spaainey kiare yn iddaal jees,"Nalbin Tree Bretin. Nane Rank nane Ellan Vannin. Kiare y Spaainey, Kiare yn Iddaal Jees",80.08,89.38,asr,98,79.87,89.57
+083159-023,,jees y velg neunhee,"Jees y Velg, Neunhee",90.49,92.56,asr,79,90.28,92.78
+083159-024,,laghyn sy chiaghtin jedoonee jelune jemayrt jecrean jerdein jeheiney jesarn,"laghyn sy chiaghtin. Jedoonee, Jelune Jemayrt, Jecrean, Jerdein, Jeheiney, Jesarn",93.88,102.07,asr,100,93.67,102.29
+083159-025,,goll ta mee goll,"Goll. Ta mee goll,",103.54,106.21,asr,100,103.30,106.46
+083159-026,,t'ou goll t'eh goll,"T'ou goll, t'eh goll,",106.90,108.88,asr,100,106.69,109.13
+083159-027,,t'ee goll ta shin goll ta shiu goll t'ad goll,"T'ee goll. Ta shin goll. Ta shiu goll, T'ad goll.",109.51,113.80,asr,87,109.30,114.05
+083159-028,,ta mee skee ta mee maynrey,"Ta mee skee, Ta mee maynrey,",115.12,117.94,asr,100,114.91,118.16
+083159-029,,ta mee corree ta mee tarroogh,"ta mee corree, ta mee tarroogh.",118.69,120.97,asr,100,118.45,121.19
+083159-030,,ta cha nel,Ta. Cha nel,122.17,123.97,asr,100,121.93,124.19

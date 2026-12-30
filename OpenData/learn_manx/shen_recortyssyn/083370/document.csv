@@ -1,24 +1,24 @@
-Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-083370-001,,foddey duglas last night duglas,0.70,6.97,asr,0,0.70,7.13
-083370-002,,cha jagh mee dys doolish riyr cha jagh mee dys doolish riyr,8.47,12.73,asr,100,8.26,12.92
-083370-003,,john jannoo goll to the pub yesterday john jannoo go to the pub yesterday,14.05,21.97,asr,0,13.84,22.19
-083370-004,,cha jagh john dys yn thie-lhionney jea cha jagh john dys yn thie-lhionney jea,22.78,28.54,asr,100,22.57,28.76
-083370-005,,yesterday yesterday,30.55,36.04,asr,79,30.34,36.26
-083370-006,,nagh jagh eh dy valley jea nagh jagh eh dy valley jea,37.18,40.96,asr,100,36.97,41.18
-083370-007,,go to shoprite on sunday jagh oo dys shoprite jedoonee,49.00,52.81,asr,88,48.97,53.03
-083370-008,,jagh oo dys shoprite jedoonee moddey doo yesterday,53.74,57.61,asr,50,53.53,57.86
-083370-009,,cha vaik mee yn moddey doo jea,63.01,64.72,asr,57,61.78,64.97
-083370-010,,cha vaik mee yn moddey doo jea film,65.35,69.16,asr,73,65.14,69.35
-083370-011,,the film on sunday baghey yn fillym jedoonee,74.29,77.26,asr,67,74.20,77.48
-083370-012,,yn fillym jedoonee john,78.46,89.56,asr,38,78.25,89.75
-083370-013,,vaik oo john riyr,89.53,91.87,asr,47,89.35,92.09
-083370-014,,v'eh not see the game not,92.95,99.34,asr,0,92.74,99.59
-083370-015,,cha vaik ad yn gamman cha vaik ad gamman,100.87,103.96,asr,100,100.66,104.21
-083370-016,,yesterday yesterday,105.40,111.22,asr,79,105.19,111.44
-083370-017,,craad hie oo jea craad hie oo jea,111.91,115.48,asr,97,111.67,115.70
-083370-018,,yesterday but,118.09,122.38,asr,0,117.88,122.57
-083370-019,,yesterday cre honnick oo jeh,123.10,125.41,asr,11,122.89,125.60
-083370-020,,cre honnick oo jeh quoi honnick oo riyr,126.19,135.70,asr,76,125.95,135.92
-083370-021,,quoi honnick oo riyr y moddey doo,136.48,141.34,asr,97,136.24,141.56
-083370-022,,yn moddey doo c'raad honnick oo yn moddey doo,145.21,148.66,asr,96,144.97,148.88
-083370-023,,c'raad honnick oo yn moddey doo,149.32,151.27,asr,79,149.11,151.49
+Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+083370-001,,foddey duglas last night duglas,foddey Duglas last night. Duglas.,0.70,6.97,asr,0,0.70,7.13
+083370-002,,cha jagh mee dys doolish riyr cha jagh mee dys doolish riyr,Cha jagh mee dys Doolish riyr. Cha jagh mee dys Doolish riyr.,8.47,12.73,asr,100,8.26,12.92
+083370-003,,john jannoo goll to the pub yesterday john jannoo go to the pub yesterday,John jannoo goll to the pub yesterday. John jannoo go to the pub yesterday.,14.05,21.97,asr,0,13.84,22.19
+083370-004,,cha jagh john dys yn thie-lhionney jea cha jagh john dys yn thie-lhionney jea,Cha jagh John dys yn thie-lhionney jea. Cha jagh John dys yn thie-lhionney jea,22.78,28.54,asr,100,22.57,28.76
+083370-005,,yesterday yesterday,yesterday yesterday.,30.55,36.04,asr,79,30.34,36.26
+083370-006,,nagh jagh eh dy valley jea nagh jagh eh dy valley jea,Nagh jagh eh dy valley jea? Nagh jagh eh dy valley jea.,37.18,40.96,asr,100,36.97,41.18
+083370-007,,go to shoprite on sunday jagh oo dys shoprite jedoonee,Go to Shoprite on Sunday. Jagh oo dys Shoprite Jedoonee.,49.00,52.81,asr,88,48.97,53.03
+083370-008,,jagh oo dys shoprite jedoonee moddey doo yesterday,Jagh oo dys Shoprite Jedoonee. Moddey doo yesterday.,53.74,57.61,asr,50,53.53,57.86
+083370-009,,cha vaik mee yn moddey doo jea,Cha vaik mee yn moddey doo jea.,63.01,64.72,asr,57,61.78,64.97
+083370-010,,cha vaik mee yn moddey doo jea film,Cha vaik mee yn moddey doo jea. Film,65.35,69.16,asr,73,65.14,69.35
+083370-011,,the film on sunday baghey yn fillym jedoonee,the film on Sunday. Baghey yn fillym Jedoonee.,74.29,77.26,asr,67,74.20,77.48
+083370-012,,yn fillym jedoonee john,Yn fillym Jedoonee. John,78.46,89.56,asr,38,78.25,89.75
+083370-013,,vaik oo john riyr,vaik oo. John riyr.,89.53,91.87,asr,47,89.35,92.09
+083370-014,,v'eh not see the game not,V'eh not see the game not.,92.95,99.34,asr,0,92.74,99.59
+083370-015,,cha vaik ad yn gamman cha vaik ad gamman,"Cha vaik ad yn gamman, cha vaik ad gamman.",100.87,103.96,asr,100,100.66,104.21
+083370-016,,yesterday yesterday,"Yesterday, yesterday.",105.40,111.22,asr,79,105.19,111.44
+083370-017,,craad hie oo jea craad hie oo jea,Craad hie oo jea? Craad hie oo jea?,111.91,115.48,asr,97,111.67,115.70
+083370-018,,yesterday but,Yesterday but,118.09,122.38,asr,0,117.88,122.57
+083370-019,,yesterday cre honnick oo jeh,yesterday. Cre honnick oo jeh?,123.10,125.41,asr,11,122.89,125.60
+083370-020,,cre honnick oo jeh quoi honnick oo riyr,Cre honnick oo jeh? Quoi honnick oo riyr?,126.19,135.70,asr,76,125.95,135.92
+083370-021,,quoi honnick oo riyr y moddey doo,Quoi honnick oo riyr? Y moddey doo?,136.48,141.34,asr,97,136.24,141.56
+083370-022,,yn moddey doo c'raad honnick oo yn moddey doo,Yn Moddey Doo. C'raad honnick oo yn moddey doo?,145.21,148.66,asr,96,144.97,148.88
+083370-023,,c'raad honnick oo yn moddey doo,C'raad honnick oo yn moddey doo?,149.32,151.27,asr,79,149.11,151.49

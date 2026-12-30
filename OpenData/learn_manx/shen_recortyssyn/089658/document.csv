@@ -1,25 +1,25 @@
-Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-089658-001,,yn cheer country side,0.70,3.82,asr,100,0.49,4.04
-089658-002,,yn cheer cronk,4.81,6.31,asr,54,4.60,8.72
-089658-003,,hill cronk hill,9.79,12.28,asr,73,9.55,12.50
-089658-004,,slieau mountain,14.47,16.81,asr,100,14.26,17.03
-089658-005,,slieau mountain rock,17.38,22.72,asr,67,17.20,22.73
-089658-006,,creg rock awin,23.26,27.82,asr,22,23.05,27.98
-089658-007,,river awin river,28.42,31.09,asr,82,28.21,31.31
-089658-008,,strooan stream strooan stream,33.01,37.36,asr,100,32.77,37.58
-089658-009,,curragh mysh curragh mysh,39.28,43.42,asr,81,39.04,43.61
-089658-010,,logh lake logh lake,46.03,49.60,asr,100,45.76,49.79
-089658-011,,loghan pound loghan,51.37,54.31,asr,0,51.13,54.32
-089658-012,,pon cooyl,54.85,61.39,asr,67,54.61,61.61
-089658-013,,magher field magher sheelt,67.03,71.23,asr,100,66.82,71.45
-089658-014,,balley town balley town,72.67,76.36,asr,100,72.43,76.64
-089658-015,,balley beg cheerey villa,79.15,82.75,asr,86,78.91,82.94
-089658-016,,balley beg cheerey,83.53,84.82,asr,96,83.32,85.82
-089658-017,,balley-hallooin form balley-hallooin form,87.49,92.71,asr,41,87.28,92.96
-089658-018,,point point,102.82,105.88,asr,27,102.61,106.07
-089658-019,,raaidey road,107.53,109.60,asr,56,107.29,109.79
-089658-020,,raad road cleiyee,110.14,112.93,asr,94,109.93,113.30
-089658-021,,cleiyee hedge giat,114.88,117.76,asr,100,114.67,117.98
-089658-022,,gaait giat shibber,118.87,122.50,asr,64,118.63,122.69
-089658-023,,chibbyr well farrane,124.87,127.60,asr,40,124.66,127.73
-089658-024,,spring farrane spring,128.41,131.20,asr,67,128.17,131.45
+Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+089658-001,,yn cheer country side,Yn cheer Country Side.,0.70,3.82,asr,100,0.49,4.04
+089658-002,,yn cheer cronk,Yn cheer. Cronk,4.81,6.31,asr,54,4.60,8.72
+089658-003,,hill cronk hill,Hill. Cronk Hill.,9.79,12.28,asr,73,9.55,12.50
+089658-004,,slieau mountain,Slieau Mountain.,14.47,16.81,asr,100,14.26,17.03
+089658-005,,slieau mountain rock,"Slieau, Mountain, Rock.",17.38,22.72,asr,67,17.20,22.73
+089658-006,,creg rock awin,Creg Rock. Awin,23.26,27.82,asr,22,23.05,27.98
+089658-007,,river awin river,"River, Awin River.",28.42,31.09,asr,82,28.21,31.31
+089658-008,,strooan stream strooan stream,Strooan stream. Strooan Stream.,33.01,37.36,asr,100,32.77,37.58
+089658-009,,curragh mysh curragh mysh,Curragh. Mysh Curragh. Mysh,39.28,43.42,asr,81,39.04,43.61
+089658-010,,logh lake logh lake,"Logh Lake. Logh Lake,",46.03,49.60,asr,100,45.76,49.79
+089658-011,,loghan pound loghan,Loghan. Pound Loghan.,51.37,54.31,asr,0,51.13,54.32
+089658-012,,pon cooyl,Pon cooyl.,54.85,61.39,asr,67,54.61,61.61
+089658-013,,magher field magher sheelt,Magher field. Magher sheelt.,67.03,71.23,asr,100,66.82,71.45
+089658-014,,balley town balley town,Balley Town. Balley Town.,72.67,76.36,asr,100,72.43,76.64
+089658-015,,balley beg cheerey villa,Balley beg cheerey. Villa.,79.15,82.75,asr,86,78.91,82.94
+089658-016,,balley beg cheerey,Balley beg cheerey.,83.53,84.82,asr,96,83.32,85.82
+089658-017,,balley-hallooin form balley-hallooin form,Balley-hallooin form. Balley-hallooin Form.,87.49,92.71,asr,41,87.28,92.96
+089658-018,,point point,Point point.,102.82,105.88,asr,27,102.61,106.07
+089658-019,,raaidey road,"Raaidey road,",107.53,109.60,asr,56,107.29,109.79
+089658-020,,raad road cleiyee,Raad Road. Cleiyee.,110.14,112.93,asr,94,109.93,113.30
+089658-021,,cleiyee hedge giat,Cleiyee hedge. Giat,114.88,117.76,asr,100,114.67,117.98
+089658-022,,gaait giat shibber,gaait. Giat. Shibber,118.87,122.50,asr,64,118.63,122.69
+089658-023,,chibbyr well farrane,"chibbyr. Well, Farrane",124.87,127.60,asr,40,124.66,127.73
+089658-024,,spring farrane spring,Spring. Farrane Spring.,128.41,131.20,asr,67,128.17,131.45

@@ -1,38 +1,38 @@
-Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-086230-001,,cur gaelg er ny raaghyn shoh nane,0.73,4.51,asr,100,0.49,4.73
-086230-002,,dys jagh oo dys thie vooar,5.62,11.47,asr,40,5.38,11.69
-086230-003,,ben bee hie mee riyr,13.57,21.10,asr,81,13.57,21.29
-086230-004,,jees dy,22.51,24.55,asr,25,22.30,24.74
-086230-005,,vaik oo yn pherkin echey jees bee,29.86,33.22,asr,48,29.62,33.44
-086230-006,,cha vaik,40.15,40.69,asr,0,34.00,40.91
-086230-007,,honnick mee yn eddin echey three,41.38,44.47,asr,62,41.20,44.69
-086230-008,,she boirey side on me monday hug ee shilley orrym,45.19,52.48,asr,72,44.95,52.67
-086230-009,,tree bee urree jedoonee,54.37,64.69,asr,38,54.16,64.91
-086230-010,,v'eh chouds haink ad dys dty hoie,68.29,74.56,asr,97,68.08,74.75
-086230-011,,queig cummey nagh daink ad ayns y vayrn,76.63,83.59,asr,65,76.39,83.81
-086230-012,,shey i went into a widow house,84.67,88.15,asr,55,84.67,88.37
-086230-013,,hie mee stiagh ayns thie ben-treoghe,94.51,96.61,asr,100,94.27,96.83
-086230-014,,hie mee stiagh as hooar mee shiaght,97.33,102.16,asr,100,97.09,102.41
-086230-015,,she said that she had a big dick dooyrt ee dy row mooar aym,103.24,108.88,asr,51,103.03,109.07
-086230-016,,hoght cha dooyrt ee veg,112.87,119.83,asr,64,112.66,120.05
-086230-017,,nuy v'eh dynsee the song,121.06,123.70,asr,72,120.88,123.89
-086230-018,,cha geayll ad yn arrane jeih,127.78,130.66,asr,89,127.60,130.88
-086230-019,,bad cheayll mee dy vel eh as yn,134.32,141.22,asr,66,134.08,141.41
-086230-020,,nane-jeig get the,144.22,146.89,asr,47,144.01,147.14
-086230-021,,nagh dooar oo yn caashey daa-yeig,152.71,156.34,asr,87,152.47,156.53
-086230-022,,yesterday ren ad jeig,157.57,161.86,asr,44,157.36,162.11
-086230-023,,tree-jeig c'raad hie eh my ta,165.28,174.73,asr,81,165.07,174.98
-086230-024,,kiare-jeig hooar mee,176.35,185.35,asr,95,176.11,185.42
-086230-025,,as ren mee queig-jeig,185.92,188.83,asr,75,185.74,189.02
-086230-026,,quoi honnick dty voddey caghlaa ny laghyn shoh,194.68,201.19,asr,64,194.44,201.50
-086230-027,,ren eh cur shilley er part,204.16,206.05,asr,82,202.27,206.27
-086230-028,,hug ass shilley er part jees,210.76,213.61,asr,89,210.49,213.86
-086230-029,,cha ren mee fakin ayns doolish cha vaik mee ayns doolish jiu,215.50,224.05,asr,93,215.26,224.27
-086230-030,,three ren ad goaill arrane er y traie,225.31,228.88,asr,80,225.07,229.10
-086230-031,,er y traie nagh ren mee cheet ayns my ghleashtan,234.79,241.57,asr,83,234.79,241.79
-086230-032,,nagh daink mee ayns my ghleashtan queig,246.25,249.43,asr,100,246.04,249.62
-086230-033,,quoi ren goll magh oie jesarn,252.07,254.11,asr,100,251.83,254.33
-086230-034,,hie magh oie jesarn shey,257.89,260.77,asr,71,257.68,261.05
-086230-035,,keead dooinney geddyn baase hooar eh baase,262.03,269.80,asr,63,261.79,270.02
-086230-036,,shiaght ren shin clashtyn yn moddey echey ayns y voghree,271.72,277.30,asr,95,271.48,277.49
-086230-037,,cheayll shin yn moddey echey ayns yn voghery ren ee gra shen rish,282.70,290.05,asr,79,282.49,290.24
+Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+086230-001,,cur gaelg er ny raaghyn shoh nane,cur Gaelg er ny raaghyn shoh. Nane,0.73,4.51,asr,100,0.49,4.73
+086230-002,,dys jagh oo dys thie vooar,dys jagh oo dys thie vooar,5.62,11.47,asr,40,5.38,11.69
+086230-003,,ben bee hie mee riyr,Ben bee. Hie mee riyr,13.57,21.10,asr,81,13.57,21.29
+086230-004,,jees dy,Jees dy,22.51,24.55,asr,25,22.30,24.74
+086230-005,,vaik oo yn pherkin echey jees bee,vaik oo yn pherkin echey. Jees bee.,29.86,33.22,asr,48,29.62,33.44
+086230-006,,cha vaik,Cha vaik.,40.15,40.69,asr,0,34.00,40.91
+086230-007,,honnick mee yn eddin echey three,Honnick mee yn eddin echey. Three.,41.38,44.47,asr,62,41.20,44.69
+086230-008,,she boirey side on me monday hug ee shilley orrym,She boirey side on me Monday. Hug ee shilley orrym,45.19,52.48,asr,72,44.95,52.67
+086230-009,,tree bee urree jedoonee,tree bee urree. Jedoonee,54.37,64.69,asr,38,54.16,64.91
+086230-010,,v'eh chouds haink ad dys dty hoie,"v'eh, chouds haink ad dys dty hoie.",68.29,74.56,asr,97,68.08,74.75
+086230-011,,queig cummey nagh daink ad ayns y vayrn,Queig cummey nagh daink ad ayns y vayrn,76.63,83.59,asr,65,76.39,83.81
+086230-012,,shey i went into a widow house,"shey. I went into a widow house,",84.67,88.15,asr,55,84.67,88.37
+086230-013,,hie mee stiagh ayns thie ben-treoghe,Hie mee stiagh ayns thie ben-treoghe.,94.51,96.61,asr,100,94.27,96.83
+086230-014,,hie mee stiagh as hooar mee shiaght,Hie mee stiagh as hooar mee shiaght.,97.33,102.16,asr,100,97.09,102.41
+086230-015,,she said that she had a big dick dooyrt ee dy row mooar aym,"She said that she had a big dick. Dooyrt ee dy row mooar aym,",103.24,108.88,asr,51,103.03,109.07
+086230-016,,hoght cha dooyrt ee veg,"hoght, Cha dooyrt ee veg,",112.87,119.83,asr,64,112.66,120.05
+086230-017,,nuy v'eh dynsee the song,nuy v'eh dynsee the song.,121.06,123.70,asr,72,120.88,123.89
+086230-018,,cha geayll ad yn arrane jeih,Cha geayll ad yn arrane jeih,127.78,130.66,asr,89,127.60,130.88
+086230-019,,bad cheayll mee dy vel eh as yn,bad. Cheayll mee dy vel eh as yn,134.32,141.22,asr,66,134.08,141.41
+086230-020,,nane-jeig get the,"nane-jeig, get the",144.22,146.89,asr,47,144.01,147.14
+086230-021,,nagh dooar oo yn caashey daa-yeig,nagh dooar oo yn caashey daa-yeig?,152.71,156.34,asr,87,152.47,156.53
+086230-022,,yesterday ren ad jeig,"Yesterday, ren ad jeig",157.57,161.86,asr,44,157.36,162.11
+086230-023,,tree-jeig c'raad hie eh my ta,"tree-jeig, C'raad hie eh? My ta.",165.28,174.73,asr,81,165.07,174.98
+086230-024,,kiare-jeig hooar mee,"Kiare-jeig, hooar mee,",176.35,185.35,asr,95,176.11,185.42
+086230-025,,as ren mee queig-jeig,as ren mee queig-jeig.,185.92,188.83,asr,75,185.74,189.02
+086230-026,,quoi honnick dty voddey caghlaa ny laghyn shoh,Quoi honnick dty voddey caghlaa ny laghyn shoh?,194.68,201.19,asr,64,194.44,201.50
+086230-027,,ren eh cur shilley er part,Ren eh cur shilley er part.,204.16,206.05,asr,82,202.27,206.27
+086230-028,,hug ass shilley er part jees,Hug ass shilley er part jees.,210.76,213.61,asr,89,210.49,213.86
+086230-029,,cha ren mee fakin ayns doolish cha vaik mee ayns doolish jiu,Cha ren mee fakin ayns Doolish. Cha vaik mee ayns Doolish jiu.,215.50,224.05,asr,93,215.26,224.27
+086230-030,,three ren ad goaill arrane er y traie,Three. Ren ad goaill arrane er y traie.,225.31,228.88,asr,80,225.07,229.10
+086230-031,,er y traie nagh ren mee cheet ayns my ghleashtan,Er y traie. Nagh ren mee cheet ayns my ghleashtan?,234.79,241.57,asr,83,234.79,241.79
+086230-032,,nagh daink mee ayns my ghleashtan queig,Nagh daink mee ayns my ghleashtan? Queig,246.25,249.43,asr,100,246.04,249.62
+086230-033,,quoi ren goll magh oie jesarn,Quoi ren goll magh? Oie Jesarn?,252.07,254.11,asr,100,251.83,254.33
+086230-034,,hie magh oie jesarn shey,Hie magh oie Jesarn. Shey,257.89,260.77,asr,71,257.68,261.05
+086230-035,,keead dooinney geddyn baase hooar eh baase,keead dooinney geddyn baase. Hooar eh baase,262.03,269.80,asr,63,261.79,270.02
+086230-036,,shiaght ren shin clashtyn yn moddey echey ayns y voghree,Shiaght ren shin clashtyn yn moddey echey ayns y voghree.,271.72,277.30,asr,95,271.48,277.49
+086230-037,,cheayll shin yn moddey echey ayns yn voghery ren ee gra shen rish,Cheayll shin yn moddey echey ayns yn voghery. Ren ee gra shen rish.,282.70,290.05,asr,79,282.49,290.24

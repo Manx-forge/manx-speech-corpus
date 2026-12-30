@@ -1,16 +1,16 @@
-Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-084082-001,,yn chiarroo lessoon vel peiagh erbee sthie,2.74,8.41,asr,95,2.53,8.63
-084082-002,,nee uss t'ayn yamys trooid stiagh as jeigh yn dorrys,10.09,14.53,asr,79,9.88,14.75
-084082-003,,s atchimagh dy mie vel oo feayr,15.43,18.01,asr,81,15.43,18.23
-084082-004,,cha nel mee feayr edyr agh ta mee skee soie sheese eisht as gow aash,18.94,24.34,asr,83,18.73,24.68
-084082-005,,daink shiu veih balley chashtal cha daink,25.09,27.82,asr,85,24.85,28.04
-084082-006,,va mee ec y thie hom dan dy jarroo,28.93,33.01,asr,79,28.66,33.23
-084082-007,,kys ta'n dooinney s'foddey neesht neayr's honnick mee eshyn,33.94,38.71,asr,76,33.70,38.96
-084082-008,,ta shin goll dy dunnal agh cha nel y ven echey agh moal moal dy liooar er lhiam's,39.79,46.63,asr,100,39.55,46.82
-084082-009,,ta cree vie eck cha geayl mee,47.20,50.20,asr,0,46.99,51.77
-084082-010,,dy akin assjee cha naik mee rieau y lhied roie,51.97,57.94,asr,93,51.97,58.19
-084082-011,,as cre'n aght ta'n guilley beg v'eh trome ching,58.93,63.07,asr,100,58.72,63.29
-084082-012,,jesarn lane dy vree laa ny vairagh shen yn aght lesh paitchyn,63.61,69.64,asr,100,63.40,69.83
-084082-013,,yn derrey laa ching as yn laa,70.48,73.03,asr,86,70.24,73.22
-084082-014,,lane vie reesht jeeagh er y chlag,73.57,78.22,asr,21,73.36,78.29
-084082-015,,te traa goll thie oie vie eisht gow kiarail jeh lheid myr ayns y dorraghys,79.09,84.58,asr,88,78.85,84.80
+Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+084082-001,,yn chiarroo lessoon vel peiagh erbee sthie,yn chiarroo lessoon. Vel peiagh erbee sthie?,2.74,8.41,asr,95,2.53,8.63
+084082-002,,nee uss t'ayn yamys trooid stiagh as jeigh yn dorrys,"Nee uss t'ayn? Yamys, Trooid stiagh as jeigh yn dorrys",10.09,14.53,asr,79,9.88,14.75
+084082-003,,s atchimagh dy mie vel oo feayr,S atchimagh dy mie. Vel oo feayr?,15.43,18.01,asr,81,15.43,18.23
+084082-004,,cha nel mee feayr edyr agh ta mee skee soie sheese eisht as gow aash,"Cha nel mee feayr edyr, agh ta mee skee. Soie sheese eisht, as gow aash.",18.94,24.34,asr,83,18.73,24.68
+084082-005,,daink shiu veih balley chashtal cha daink,Daink shiu veih Balley Chashtal. Cha daink.,25.09,27.82,asr,85,24.85,28.04
+084082-006,,va mee ec y thie hom dan dy jarroo,"Va mee ec y thie Hom, Dan, dy jarroo.",28.93,33.01,asr,79,28.66,33.23
+084082-007,,kys ta'n dooinney s'foddey neesht neayr's honnick mee eshyn,Kys ta'n dooinney s'foddey neesht? Neayr's honnick mee eshyn.,33.94,38.71,asr,76,33.70,38.96
+084082-008,,ta shin goll dy dunnal agh cha nel y ven echey agh moal moal dy liooar er lhiam's,"Ta shin goll dy dunnal, agh cha nel y ven echey agh moal moal dy liooar. Er lhiam's",39.79,46.63,asr,100,39.55,46.82
+084082-009,,ta cree vie eck cha geayl mee,ta cree vie eck. Cha geayl mee,47.20,50.20,asr,0,46.99,51.77
+084082-010,,dy akin assjee cha naik mee rieau y lhied roie,dy akin assjee. Cha naik mee rieau y lhied roie.,51.97,57.94,asr,93,51.97,58.19
+084082-011,,as cre'n aght ta'n guilley beg v'eh trome ching,As cre'n aght ta'n guilley beg? V'eh trome ching.,58.93,63.07,asr,100,58.72,63.29
+084082-012,,jesarn lane dy vree laa ny vairagh shen yn aght lesh paitchyn,Jesarn. Lane dy vree laa ny vairagh. Shen yn aght lesh paitchyn.,63.61,69.64,asr,100,63.40,69.83
+084082-013,,yn derrey laa ching as yn laa,"Yn derrey laa ching, as yn laa",70.48,73.03,asr,86,70.24,73.22
+084082-014,,lane vie reesht jeeagh er y chlag,"lane vie reesht. Jeeagh er y chlag,",73.57,78.22,asr,21,73.36,78.29
+084082-015,,te traa goll thie oie vie eisht gow kiarail jeh lheid myr ayns y dorraghys,"te traa goll thie. Oie vie eisht, gow kiarail jeh lheid myr ayns y dorraghys.",79.09,84.58,asr,88,78.85,84.80

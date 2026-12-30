@@ -1,31 +1,31 @@
-Segment,Speaker,Manx,English,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-04385-001,,bee oo tarroogh yn jerrey chiaghtin shoh cheet,will you be busy this coming weekend,0.18,2.19,human,,0.18,2.19
-04385-002,,erlhiam dy bee'm,i reckon that i will be,2.73,3.66,human,,2.73,3.66
-04385-003,,cre nee oo,what will you do,4.23,4.95,human,,4.23,4.95
-04385-004,,nee'm goll dys doolish mairagh,i shall go to douglas tomorrow,5.62,7.12,human,,5.62,7.12
-04385-005,,c'ren fa,why,7.60,8.32,human,,7.60,8.32
-04385-006,,by vie lhiam cur shilley er my charrey orry,i would like to have a sight on my friend orry,9.01,11.20,human,,9.01,11.20
-04385-007,,vel eh foast cummal ayns raad derby,is he still living in derby road,11.74,13.42,human,,11.74,13.42
-04385-008,,ta agh nee'm meeteil rish ec java son caffee,yes but i'll meet him at java for a coffee,13.72,17.05,human,,13.72,17.05
-04385-009,,c'ren traa vees oo ec java mairagh,what time will you be at java tomorrow,18.28,20.35,human,,18.28,20.35
-04385-010,,bee'm ayns shen mysh daayeig,i'll be there about twelve,21.04,22.42,human,,21.04,22.42
-04385-011,,mie dy liooar bee'm ayns doolish fastyr mairagh,good enough i'll be in douglas tomorrow afternoon,23.05,25.72,human,,23.05,25.72
-04385-012,,cre nee oo,what shall you do,26.11,26.68,human,,26.11,26.68
-04385-013,,nee'm shappal ayns straid geinnee,i shall shop in strand street,27.13,28.60,human,,27.13,28.60
-04385-014,,mie lhiat shappal ayns doolish,do you like shopping in douglas,29.29,30.68,human,,29.29,30.68
-04385-015,,cha mie lhiam shappal er chor erbee agh by vie lhiam kionnaghey braaghyn noa,i don't like shopping at all but i would like to buy some new shoes,31.01,35.12,human,,31.01,35.12
-04385-016,,aigh vie,good luck,35.51,36.29,human,,35.51,36.29
-04385-017,,cre mychione jedoonee cre nee oo,what about sunday what shall you do,37.16,39.05,human,,37.16,39.05
-04385-018,,nee'm goll shiaulley ayns purt le moirrey,i shall go sailing in purt st mary,39.65,41.48,human,,39.65,41.48
-04385-019,,yindyssagh cha row fys aym dy vel baatey ayd,wonderful i didn't know that you have a boat,41.87,44.69,human,,41.87,44.69
-04385-020,,ta ta baatey aym ren mee kionnaghey eh nurree,yes i have a boat i bought it last year,44.99,47.72,human,,44.99,47.72
-04385-021,,vel oo goll shiaulley monney,do you go sailing much,48.23,49.40,human,,48.23,49.40
-04385-022,,ta s'mie lhiam yn keayn,yes i like the sea,49.85,51.44,human,,49.85,51.44
-04385-023,,as mish agh cha nel mee goll magh shiaulley monney,and me but i don't go out sailing much,52.31,54.77,human,,52.31,54.77
-04385-024,,cre nee oo jedoonee,what will you do on sunday,54.77,56.46,human,,54.77,56.46
-04385-025,,veg,nothing,56.82,57.21,human,,56.82,57.21
-04385-026,,by vie lhiat goll magh shiaulley ayns my vaatey,would you like to go out sailing in my boat,58.38,60.48,human,,58.38,60.48
-04385-027,,by vie gura mie ayd c'ren traa,i would thanks what time,61.50,63.42,human,,61.50,63.42
-04385-028,,cre mychione fastyr jedoonee mysh jees ec yn yacht club,what about sunday afternoon about two at the yacht club,64.02,67.23,human,,64.02,67.23
-04385-029,,yindyssagh as gura mie mooar ayd hee'm oo mysh jees,wonderful and thanks a lot i'll see you at two,67.74,71.43,human,,67.74,71.43
-04385-030,,slane lhiat,good bye,71.76,72.51,human,,71.76,72.51
+Segment,Speaker,Manx,Punctuated,English,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+04385-001,,bee oo tarroogh yn jerrey chiaghtin shoh cheet,Bee oo tarroogh yn jerrey chiaghtin shoh cheet.,will you be busy this coming weekend,0.18,2.19,human,,0.18,2.19
+04385-002,,erlhiam dy bee'm,Erlhiam dy bee'm.,i reckon that i will be,2.73,3.66,human,,2.73,3.66
+04385-003,,cre nee oo,Cre nee oo?,what will you do,4.23,4.95,human,,4.23,4.95
+04385-004,,nee'm goll dys doolish mairagh,Nee'm goll dys Doolish Mairagh.,i shall go to douglas tomorrow,5.62,7.12,human,,5.62,7.12
+04385-005,,c'ren fa,C'ren fa?,why,7.60,8.32,human,,7.60,8.32
+04385-006,,by vie lhiam cur shilley er my charrey orry,By vie lhiam cur shilley er my charrey Orry.,i would like to have a sight on my friend orry,9.01,11.20,human,,9.01,11.20
+04385-007,,vel eh foast cummal ayns raad derby,Vel eh foast cummal ayns raad Derby?,is he still living in derby road,11.74,13.42,human,,11.74,13.42
+04385-008,,ta agh nee'm meeteil rish ec java son caffee,Ta. Agh nee'm meeteil rish ec Java son caffee.,yes but i'll meet him at java for a coffee,13.72,17.05,human,,13.72,17.05
+04385-009,,c'ren traa vees oo ec java mairagh,C'ren traa vees oo ec Java Mairagh?,what time will you be at java tomorrow,18.28,20.35,human,,18.28,20.35
+04385-010,,bee'm ayns shen mysh daayeig,Bee'm ayns shen mysh daayeig.,i'll be there about twelve,21.04,22.42,human,,21.04,22.42
+04385-011,,mie dy liooar bee'm ayns doolish fastyr mairagh,Mie dy liooar. Bee'm ayns Doolish fastyr mairagh.,good enough i'll be in douglas tomorrow afternoon,23.05,25.72,human,,23.05,25.72
+04385-012,,cre nee oo,Cre nee oo?,what shall you do,26.11,26.68,human,,26.11,26.68
+04385-013,,nee'm shappal ayns straid geinnee,Nee'm shappal ayns Straid Geinnee?,i shall shop in strand street,27.13,28.60,human,,27.13,28.60
+04385-014,,mie lhiat shappal ayns doolish,"Mie lhiat, shappal ayns Doolish.",do you like shopping in douglas,29.29,30.68,human,,29.29,30.68
+04385-015,,cha mie lhiam shappal er chor erbee agh by vie lhiam kionnaghey braaghyn noa,Cha mie lhiam shappal er chor erbee. Agh by vie lhiam kionnaghey braaghyn noa.,i don't like shopping at all but i would like to buy some new shoes,31.01,35.12,human,,31.01,35.12
+04385-016,,aigh vie,Aigh vie.,good luck,35.51,36.29,human,,35.51,36.29
+04385-017,,cre mychione jedoonee cre nee oo,Cre mychione Jedoonee? Cre nee oo?,what about sunday what shall you do,37.16,39.05,human,,37.16,39.05
+04385-018,,nee'm goll shiaulley ayns purt le moirrey,Nee'm goll shiaulley ayns Purt le Moirrey,i shall go sailing in purt st mary,39.65,41.48,human,,39.65,41.48
+04385-019,,yindyssagh cha row fys aym dy vel baatey ayd,yindyssagh. Cha row fys aym dy vel baatey ayd.,wonderful i didn't know that you have a boat,41.87,44.69,human,,41.87,44.69
+04385-020,,ta ta baatey aym ren mee kionnaghey eh nurree,"Ta, Ta baatey aym ren mee kionnaghey eh. Nurree.",yes i have a boat i bought it last year,44.99,47.72,human,,44.99,47.72
+04385-021,,vel oo goll shiaulley monney,Vel oo goll shiaulley monney?,do you go sailing much,48.23,49.40,human,,48.23,49.40
+04385-022,,ta s'mie lhiam yn keayn,Ta. S'mie lhiam yn keayn,yes i like the sea,49.85,51.44,human,,49.85,51.44
+04385-023,,as mish agh cha nel mee goll magh shiaulley monney,"as mish, agh cha nel mee goll magh shiaulley monney.",and me but i don't go out sailing much,52.31,54.77,human,,52.31,54.77
+04385-024,,cre nee oo jedoonee,Cre nee oo Jedoonee,what will you do on sunday,54.77,56.46,human,,54.77,56.46
+04385-025,,veg,veg?,nothing,56.82,57.21,human,,56.82,57.21
+04385-026,,by vie lhiat goll magh shiaulley ayns my vaatey,By vie lhiat goll magh shiaulley ayns my vaatey?,would you like to go out sailing in my boat,58.38,60.48,human,,58.38,60.48
+04385-027,,by vie gura mie ayd c'ren traa,"By vie, gura mie ayd, C'ren traa?",i would thanks what time,61.50,63.42,human,,61.50,63.42
+04385-028,,cre mychione fastyr jedoonee mysh jees ec yn yacht club,Cre mychione fastyr Jedoonee? Mysh jees ec yn yacht club,what about sunday afternoon about two at the yacht club,64.02,67.23,human,,64.02,67.23
+04385-029,,yindyssagh as gura mie mooar ayd hee'm oo mysh jees,"Yindyssagh. As gura mie mooar ayd. Hee'm oo mysh jees,",wonderful and thanks a lot i'll see you at two,67.74,71.43,human,,67.74,71.43
+04385-030,,slane lhiat,slane lhiat.,good bye,71.76,72.51,human,,71.76,72.51

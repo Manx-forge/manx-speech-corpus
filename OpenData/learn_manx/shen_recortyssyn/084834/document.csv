@@ -1,19 +1,19 @@
-Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-084834-001,,quoi uss mish bee ayns doolish mairagh bee,0.09,3.75,asr,79,0.00,3.98
-084834-002,,bee oo ayns shoprite cha bee bee'm ayns,4.33,6.61,asr,100,4.12,6.80
-084834-003,,cha beeym ayns bee'm ayns doolish mairagh as bee'm ayns shoprite,9.07,13.09,asr,89,8.32,13.28
-084834-004,,kys t'ou feer vie juan ayns doolish mairagh cha bee c'raad vees juan mairagh bee eh ayns colby nagh bee eh ayns doolish,15.40,25.54,asr,88,15.19,25.79
-084834-005,,cha bee bee eh ayns colby shen quaagh,26.02,28.90,asr,90,25.81,29.12
-084834-006,,kys t'ou mie dy liooar gura mie ayd bee oo tarroogh mairagh beeym,30.85,35.17,asr,97,30.61,35.39
-084834-007,,nagh bee oo skee cha bee'm skee bee oo ayns colby cha bee beeym ayns colby as bee'm skee agglagh,35.83,42.22,asr,92,35.59,42.41
-084834-008,,quoi uss mish bee oo er y jough mairagh cha beeym,44.86,49.42,asr,75,44.62,49.61
-084834-009,,ayns y thie-bane beeym bee oo scooyrit cha beeym scooyrit mie dy liooar,50.59,55.69,asr,84,50.59,55.88
-084834-010,,kys t'ou castreycair gura mie ayd bee oo maynrey mairagh cha beeym agh bee oo,57.73,62.59,asr,91,57.49,62.81
-084834-011,,beeym tarroogh agglagh mairagh ta mee toiggal been tarroogh agh cha beeym maynrey,63.07,68.20,asr,87,63.07,68.42
-084834-012,,cha bee jamys ayns shoh mairagh nagh bee cha bee,71.71,74.86,asr,100,71.50,75.05
-084834-013,,lieh tarroogh ta mee toiggal shoh myr shoh bee oo anmagh cha beeym mie dy liooar hee'm oo mairagh,75.28,83.20,asr,78,75.25,83.39
-084834-014,,bee ayns purt le moirrey mairagh beeym,85.51,87.82,asr,95,85.30,88.04
-084834-015,,cha bee eh bee fenella cha bee nagh bee cha bee bee ayns purt chiarn moghrey mairagh agh cha bee ayns purt le moirrey,89.02,97.81,asr,94,88.15,98.03
-084834-016,,bee oo er yn traie mairagh cha beeym,100.21,102.28,asr,94,99.97,102.50
-084834-017,,feer vie bee ee cha bee juan bee oo tarroogh mairagh atreih nagh bee oo er yn traie,102.94,111.04,asr,99,102.70,111.26
-084834-018,,bee'm moghrey mairagh agh cha bee'm fastyr mairagh,111.67,114.55,asr,86,111.67,114.77
+Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+084834-001,,quoi uss mish bee ayns doolish mairagh bee,Quoi uss mish? Bee ayns Doolish Mairagh. Bee,0.09,3.75,asr,79,0.00,3.98
+084834-002,,bee oo ayns shoprite cha bee bee'm ayns,"bee oo ayns Shoprite? Cha bee. Bee'm ayns,",4.33,6.61,asr,100,4.12,6.80
+084834-003,,cha beeym ayns bee'm ayns doolish mairagh as bee'm ayns shoprite,"cha beeym ayns, bee'm ayns Doolish Mairagh, as bee'm ayns Shoprite.",9.07,13.09,asr,89,8.32,13.28
+084834-004,,kys t'ou feer vie juan ayns doolish mairagh cha bee c'raad vees juan mairagh bee eh ayns colby nagh bee eh ayns doolish,Kys t'ou feer vie? Juan ayns Doolish Mairagh? Cha bee. C'raad vees Juan mairagh? Bee eh ayns Colby. Nagh bee eh ayns Doolish.,15.40,25.54,asr,88,15.19,25.79
+084834-005,,cha bee bee eh ayns colby shen quaagh,Cha bee. Bee eh ayns Colby. Shen quaagh.,26.02,28.90,asr,90,25.81,29.12
+084834-006,,kys t'ou mie dy liooar gura mie ayd bee oo tarroogh mairagh beeym,Kys t'ou mie dy liooar? Gura mie ayd. Bee oo tarroogh mairagh. Beeym,30.85,35.17,asr,97,30.61,35.39
+084834-007,,nagh bee oo skee cha bee'm skee bee oo ayns colby cha bee beeym ayns colby as bee'm skee agglagh,"nagh bee oo skee. Cha bee'm skee. Bee oo ayns Colby. Cha bee. Beeym ayns Colby, as bee'm skee agglagh.",35.83,42.22,asr,92,35.59,42.41
+084834-008,,quoi uss mish bee oo er y jough mairagh cha beeym,Quoi uss mish? Bee oo er y jough mairagh? Cha beeym,44.86,49.42,asr,75,44.62,49.61
+084834-009,,ayns y thie-bane beeym bee oo scooyrit cha beeym scooyrit mie dy liooar,ayns y thie-bane. Beeym Bee oo scooyrit. Cha beeym scooyrit. Mie dy liooar.,50.59,55.69,asr,84,50.59,55.88
+084834-010,,kys t'ou castreycair gura mie ayd bee oo maynrey mairagh cha beeym agh bee oo,"Kys t'ou castreycair? Gura mie ayd. Bee oo maynrey mairagh. Cha beeym, agh bee oo.",57.73,62.59,asr,91,57.49,62.81
+084834-011,,beeym tarroogh agglagh mairagh ta mee toiggal been tarroogh agh cha beeym maynrey,"Beeym tarroogh agglagh mairagh. Ta mee toiggal been tarroogh, agh cha beeym maynrey.",63.07,68.20,asr,87,63.07,68.42
+084834-012,,cha bee jamys ayns shoh mairagh nagh bee cha bee,Cha bee Jamys ayns shoh mairagh. Nagh bee. Cha bee,71.71,74.86,asr,100,71.50,75.05
+084834-013,,lieh tarroogh ta mee toiggal shoh myr shoh bee oo anmagh cha beeym mie dy liooar hee'm oo mairagh,"lieh tarroogh. Ta mee toiggal shoh, myr shoh. Bee oo anmagh. Cha beeym mie dy liooar. Hee'm oo mairagh.",75.28,83.20,asr,78,75.25,83.39
+084834-014,,bee ayns purt le moirrey mairagh beeym,Bee ayns Purt le Moirrey Mairagh. Beeym.,85.51,87.82,asr,95,85.30,88.04
+084834-015,,cha bee eh bee fenella cha bee nagh bee cha bee bee ayns purt chiarn moghrey mairagh agh cha bee ayns purt le moirrey,"Cha bee eh. Bee Fenella. Cha bee, nagh bee. Cha bee. Bee ayns Purt Chiarn Moghrey mairagh, agh cha bee ayns Purt le Moirrey.",89.02,97.81,asr,94,88.15,98.03
+084834-016,,bee oo er yn traie mairagh cha beeym,Bee oo er yn traie mairagh. Cha beeym,100.21,102.28,asr,94,99.97,102.50
+084834-017,,feer vie bee ee cha bee juan bee oo tarroogh mairagh atreih nagh bee oo er yn traie,feer vie. Bee ee. Cha bee Juan. Bee oo tarroogh mairagh. Atreih. Nagh bee oo er yn traie.,102.94,111.04,asr,99,102.70,111.26
+084834-018,,bee'm moghrey mairagh agh cha bee'm fastyr mairagh,"Bee'm moghrey mairagh, agh cha bee'm fastyr mairagh.",111.67,114.55,asr,86,111.67,114.77

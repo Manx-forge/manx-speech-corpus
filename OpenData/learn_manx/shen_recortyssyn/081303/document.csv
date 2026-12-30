@@ -1,14 +1,14 @@
-Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-081303-001,,time is it times ayd,0.64,7.21,asr,44,0.40,7.43
-081303-002,,cre'n traa t'eh cre'n traa t'eh,8.44,11.29,asr,83,8.23,11.51
-081303-003,,t'eh kerroo lurg tree t'eh kerroo lurg tree,19.84,23.56,asr,100,19.63,23.78
-081303-004,,t'eh queig dys kiare queig dys kiare,31.30,35.32,asr,100,31.09,35.54
-081303-005,,too too,36.76,41.47,asr,0,36.55,41.69
-081303-006,,lieh oor lurg jees lieh oor lurg jees,42.28,45.79,asr,18,42.10,46.01
-081303-007,,t'eh anmagh t'eh anmagh,51.76,54.34,asr,100,51.55,54.53
-081303-008,,t'eh traa dy goll dy valley t'eh traa dy gholl dy valley,63.19,66.61,asr,100,62.98,66.83
-081303-009,,at nine o'clock ta mee gee anjeeal ec nuy ta mee gee anjeeal ec nuy,74.26,80.86,asr,90,74.05,81.08
-081303-010,,cre'n traa t'ou girree seose cre'n traa t'ou girree seose,89.11,93.43,asr,95,88.90,93.62
-081303-011,,time cre'n traa ren oo girree seose,99.49,103.12,asr,86,99.25,103.37
-081303-012,,cre'n traa ren oo girree seose cre'n fa,103.81,113.86,asr,100,103.57,114.05
-081303-013,,nee oo girree seose mairagh c'ren traa nee oo girree seose mairagh,113.86,118.63,asr,91,113.65,118.82
+Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+081303-001,,time is it times ayd,Time is it times ayd?,0.64,7.21,asr,44,0.40,7.43
+081303-002,,cre'n traa t'eh cre'n traa t'eh,Cre'n traa t'eh? Cre'n traa t'eh?,8.44,11.29,asr,83,8.23,11.51
+081303-003,,t'eh kerroo lurg tree t'eh kerroo lurg tree,"T'eh kerroo? Lurg tree, t'eh kerroo. Lurg tree,",19.84,23.56,asr,100,19.63,23.78
+081303-004,,t'eh queig dys kiare queig dys kiare,"t'eh queig dys kiare, queig dys kiare.",31.30,35.32,asr,100,31.09,35.54
+081303-005,,too too,Too too.,36.76,41.47,asr,0,36.55,41.69
+081303-006,,lieh oor lurg jees lieh oor lurg jees,Lieh oor lurg jees. Lieh oor lurg jees.,42.28,45.79,asr,18,42.10,46.01
+081303-007,,t'eh anmagh t'eh anmagh,"T'eh anmagh, t'eh anmagh.",51.76,54.34,asr,100,51.55,54.53
+081303-008,,t'eh traa dy goll dy valley t'eh traa dy gholl dy valley,T'eh traa dy goll dy valley. T'eh traa dy gholl dy valley.,63.19,66.61,asr,100,62.98,66.83
+081303-009,,at nine o'clock ta mee gee anjeeal ec nuy ta mee gee anjeeal ec nuy,"At nine o'clock. Ta mee gee anjeeal ec nuy, ta mee gee anjeeal ec nuy.",74.26,80.86,asr,90,74.05,81.08
+081303-010,,cre'n traa t'ou girree seose cre'n traa t'ou girree seose,Cre'n traa t'ou girree seose? Cre'n traa t'ou girree seose?,89.11,93.43,asr,95,88.90,93.62
+081303-011,,time cre'n traa ren oo girree seose,Time? Cre'n traa ren oo girree seose?,99.49,103.12,asr,86,99.25,103.37
+081303-012,,cre'n traa ren oo girree seose cre'n fa,Cre'n traa ren oo girree seose? Cre'n fa,103.81,113.86,asr,100,103.57,114.05
+081303-013,,nee oo girree seose mairagh c'ren traa nee oo girree seose mairagh,nee oo girree seose mairagh? C'ren traa nee oo girree seose mairagh?,113.86,118.63,asr,91,113.65,118.82

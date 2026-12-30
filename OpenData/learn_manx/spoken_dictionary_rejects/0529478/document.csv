@@ -1,4 +1,4 @@
-Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-0529478-000001,,grayse nyn jiarn yeesey creest,0.21,2.28,asr,100,0.00,2.39
-0529478-000002,,as graih yee as sheshaght gherjoil y spyrryd noo,2.92,6.94,asr,100,2.71,7.16
-0529478-000003,,dy row marin ooilley er son dy bragh,7.60,9.97,asr,97,7.36,10.16
+Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+0529478-000001,,grayse nyn jiarn yeesey creest,"Grayse nyn Jiarn Yeesey Creest,",0.21,2.28,asr,100,0.00,2.39
+0529478-000002,,as graih yee as sheshaght gherjoil y spyrryd noo,as graih Yee. As sheshaght gherjoil y Spyrryd Noo.,2.92,6.94,asr,100,2.71,7.16
+0529478-000003,,dy row marin ooilley er son dy bragh,Dy row marin ooilley er son dy bragh.,7.60,9.97,asr,97,7.36,10.16

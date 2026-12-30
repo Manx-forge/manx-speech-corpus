@@ -1,20 +1,20 @@
-Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-089904-001,,kiart dy liooar dagh keayrt ta shin cheet gys yn colloo,6.16,8.53,asr,0,0.91,8.69
-089904-002,,yn daa ayn ec y toshiaght ta going lurg shen,9.40,12.79,asr,86,9.37,12.92
-089904-003,,ben as nish,14.08,16.36,asr,50,13.87,16.46
-089904-004,,t'eh jiarg gorrym as ta shen veih ny blaaghyn,17.59,20.26,asr,85,17.32,20.39
-089904-005,,er yn freoie as ta'n feer scanshoil ta ny hellanyn,21.10,25.75,asr,69,21.10,25.88
-089904-006,,agh ta ny neesht t'eh feer scanshoil da sleih beaghey aynshoh cummal ayns shoh,26.26,31.30,asr,100,26.02,31.46
-089904-007,,as er y fa dy row ad jannoo ymmyd jeh paart jeh yn,31.87,34.99,asr,100,31.63,35.15
-089904-008,,yn thammag shoh son va jannoo,35.89,39.10,asr,70,35.71,39.23
-089904-009,,brishey sheese dy chooilley nhee as cur eh mygeayrt mygeayrt gollrish,40.24,44.26,asr,100,39.94,44.39
-089904-010,,suggane gollrish suggane as v'eh,45.52,47.83,asr,90,45.25,47.99
-089904-011,,feer lajer feer feer lajer ve beggan garroo jeeaghyn magh feer lajer,48.52,52.51,asr,93,48.25,52.64
-089904-012,,as ny neesht ren eh yn slane thammag,53.23,55.78,asr,90,52.96,55.94
-089904-013,,fo yn mullagh jeh'n thie as t'eh ayns,56.41,59.71,asr,95,56.14,59.84
-089904-014,,arrane ushag veg ruy,60.55,62.65,asr,67,60.28,62.81
-089904-015,,taggloo mychione c'raad v'ou cadley syn oie as va mee cadley elley,63.85,68.41,asr,88,63.61,68.54
-089904-016,,bwoaillee agglagh va mee cabbyl ellan fo-raad v'eh agglagh as ec y jerrey,69.22,74.68,asr,65,69.10,74.84
-089904-017,,ve cadley er mullagh jeh as v'eh gollrish babban eddyr daa keeaght,75.40,80.05,asr,92,75.13,80.21
-089904-018,,va shen paart jeh'n raad as ishyn paart jeh'n troggal,80.89,84.70,asr,75,80.77,84.86
-089904-019,,v'eh jannoo ymmyd jeh feie myr shen as ta aalin nagh vel aalin erskyn towse,85.39,90.22,asr,77,85.27,90.29
+Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+089904-001,,kiart dy liooar dagh keayrt ta shin cheet gys yn colloo,kiart dy liooar dagh keayrt ta shin cheet gys yn colloo,6.16,8.53,asr,0,0.91,8.69
+089904-002,,yn daa ayn ec y toshiaght ta going lurg shen,"yn daa ayn. Ec y toshiaght ta going lurg shen,",9.40,12.79,asr,86,9.37,12.92
+089904-003,,ben as nish,ben. As nish,14.08,16.36,asr,50,13.87,16.46
+089904-004,,t'eh jiarg gorrym as ta shen veih ny blaaghyn,"t'eh jiarg gorrym, as ta shen veih ny blaaghyn",17.59,20.26,asr,85,17.32,20.39
+089904-005,,er yn freoie as ta'n feer scanshoil ta ny hellanyn,er yn freoie. As ta'n feer scanshoil ta ny hellanyn.,21.10,25.75,asr,69,21.10,25.88
+089904-006,,agh ta ny neesht t'eh feer scanshoil da sleih beaghey aynshoh cummal ayns shoh,"Agh ta ny neesht, t'eh feer scanshoil da sleih beaghey aynshoh cummal ayns shoh,",26.26,31.30,asr,100,26.02,31.46
+089904-007,,as er y fa dy row ad jannoo ymmyd jeh paart jeh yn,"as er y fa dy row ad jannoo ymmyd jeh paart jeh yn,",31.87,34.99,asr,100,31.63,35.15
+089904-008,,yn thammag shoh son va jannoo,"yn thammag shoh, son va jannoo",35.89,39.10,asr,70,35.71,39.23
+089904-009,,brishey sheese dy chooilley nhee as cur eh mygeayrt mygeayrt gollrish,brishey sheese dy chooilley nhee. As cur eh mygeayrt mygeayrt gollrish,40.24,44.26,asr,100,39.94,44.39
+089904-010,,suggane gollrish suggane as v'eh,"suggane, gollrish suggane, as v'eh",45.52,47.83,asr,90,45.25,47.99
+089904-011,,feer lajer feer feer lajer ve beggan garroo jeeaghyn magh feer lajer,"feer lajer, feer feer lajer, ve beggan garroo, jeeaghyn magh, feer lajer.",48.52,52.51,asr,93,48.25,52.64
+089904-012,,as ny neesht ren eh yn slane thammag,As ny neesht ren eh yn slane thammag,53.23,55.78,asr,90,52.96,55.94
+089904-013,,fo yn mullagh jeh'n thie as t'eh ayns,"fo yn mullagh jeh'n thie, as t'eh ayns",56.41,59.71,asr,95,56.14,59.84
+089904-014,,arrane ushag veg ruy,arrane ushag veg ruy.,60.55,62.65,asr,67,60.28,62.81
+089904-015,,taggloo mychione c'raad v'ou cadley syn oie as va mee cadley elley,"Taggloo mychione c'raad v'ou cadley syn oie. As va mee cadley elley,",63.85,68.41,asr,88,63.61,68.54
+089904-016,,bwoaillee agglagh va mee cabbyl ellan fo-raad v'eh agglagh as ec y jerrey,bwoaillee agglagh. Va mee cabbyl Ellan fo-raad v'eh agglagh. As ec y jerrey,69.22,74.68,asr,65,69.10,74.84
+089904-017,,ve cadley er mullagh jeh as v'eh gollrish babban eddyr daa keeaght,"ve cadley er mullagh jeh, as v'eh gollrish babban eddyr daa keeaght.",75.40,80.05,asr,92,75.13,80.21
+089904-018,,va shen paart jeh'n raad as ishyn paart jeh'n troggal,"Va shen paart jeh'n raad, as ishyn paart jeh'n troggal.",80.89,84.70,asr,75,80.77,84.86
+089904-019,,v'eh jannoo ymmyd jeh feie myr shen as ta aalin nagh vel aalin erskyn towse,V'eh jannoo ymmyd jeh feie myr shen. As ta aalin nagh vel aalin erskyn towse,85.39,90.22,asr,77,85.27,90.29

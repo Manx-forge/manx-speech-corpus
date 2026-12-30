@@ -1,24 +1,24 @@
-Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-085092-001,,lessoon nane lessoon,1.09,5.02,asr,59,0.88,5.21
-085092-002,,ping lhieng punt,11.62,15.76,asr,22,11.41,15.95
-085092-003,,queig pingyn t'eh costal,17.17,20.59,asr,100,16.93,20.81
-085092-004,,ren eh costal punt ping,22.90,27.43,asr,100,22.66,27.65
-085092-005,,daa phing tree pingyn,28.90,32.23,asr,100,28.66,32.39
-085092-006,,feed ping kiare pingyn,33.73,37.51,asr,50,33.49,37.70
-085092-007,,queig pingyn shey pingyn,38.89,42.16,asr,100,38.65,42.38
-085092-008,,daeed ping ren eh costal punt,43.66,48.55,asr,100,43.42,48.74
-085092-009,,ren eh costal daa phunt,50.50,52.84,asr,100,50.26,53.03
-085092-010,,ren eh costal tree punt,54.70,57.10,asr,100,54.46,57.14
-085092-011,,ren eh costal punt,58.78,61.15,asr,100,58.54,61.34
-085092-012,,ren eh costal queig punt,62.68,65.23,asr,100,62.44,65.42
-085092-013,,ren eh costal shey punt,66.58,69.22,asr,100,66.37,69.41
-085092-014,,quoid ta'n boayrd costal nish t'eh costal queig punt,71.80,77.05,asr,98,71.56,77.24
-085092-015,,t'eh costal queig punt as feed ping,80.14,83.02,asr,100,79.93,83.27
-085092-016,,costal daeed ping ny greiney costal shey pingyn,85.93,91.33,asr,85,85.72,91.52
-085092-017,,vummig shen ooilley,92.08,95.71,asr,42,91.87,95.93
-085092-018,,red erbee elley my sailt,97.45,100.84,asr,100,97.24,101.03
-085092-019,,fastyr mie fastyr mie,103.57,106.75,asr,75,103.39,106.97
-085092-020,,quoid ta enn aym costal jiu feed ping punt,107.59,112.84,asr,70,107.35,113.03
-085092-021,,daa phunt my saillt red erbee elley nish,113.59,118.03,asr,95,113.35,118.22
-085092-022,,kiare punt dy huggey nish,119.11,121.12,asr,33,118.87,121.31
-085092-023,,shen ooilley gura mie ayd,121.81,124.87,asr,100,121.60,125.09
+Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+085092-001,,lessoon nane lessoon,"Lessoon nane, Lessoon",1.09,5.02,asr,59,0.88,5.21
+085092-002,,ping lhieng punt,ping. Lhieng punt.,11.62,15.76,asr,22,11.41,15.95
+085092-003,,queig pingyn t'eh costal,Queig pingyn. T'eh costal.,17.17,20.59,asr,100,16.93,20.81
+085092-004,,ren eh costal punt ping,Ren eh costal punt. Ping.,22.90,27.43,asr,100,22.66,27.65
+085092-005,,daa phing tree pingyn,Daa phing. Tree pingyn.,28.90,32.23,asr,100,28.66,32.39
+085092-006,,feed ping kiare pingyn,Feed ping. Kiare pingyn.,33.73,37.51,asr,50,33.49,37.70
+085092-007,,queig pingyn shey pingyn,Queig pingyn. Shey pingyn.,38.89,42.16,asr,100,38.65,42.38
+085092-008,,daeed ping ren eh costal punt,Daeed ping. Ren eh costal punt.,43.66,48.55,asr,100,43.42,48.74
+085092-009,,ren eh costal daa phunt,Ren eh costal daa phunt.,50.50,52.84,asr,100,50.26,53.03
+085092-010,,ren eh costal tree punt,Ren eh costal tree punt.,54.70,57.10,asr,100,54.46,57.14
+085092-011,,ren eh costal punt,Ren eh costal punt.,58.78,61.15,asr,100,58.54,61.34
+085092-012,,ren eh costal queig punt,Ren eh costal. Queig punt.,62.68,65.23,asr,100,62.44,65.42
+085092-013,,ren eh costal shey punt,Ren eh costal. Shey punt.,66.58,69.22,asr,100,66.37,69.41
+085092-014,,quoid ta'n boayrd costal nish t'eh costal queig punt,Quoid ta'n boayrd costal nish? T'eh costal. Queig punt.,71.80,77.05,asr,98,71.56,77.24
+085092-015,,t'eh costal queig punt as feed ping,T'eh costal. Queig punt as feed ping.,80.14,83.02,asr,100,79.93,83.27
+085092-016,,costal daeed ping ny greiney costal shey pingyn,Costal daeed ping. Ny greiney. Costal. Shey pingyn.,85.93,91.33,asr,85,85.72,91.52
+085092-017,,vummig shen ooilley,Vummig. Shen ooilley.,92.08,95.71,asr,42,91.87,95.93
+085092-018,,red erbee elley my sailt,Red erbee elley. My sailt.,97.45,100.84,asr,100,97.24,101.03
+085092-019,,fastyr mie fastyr mie,"Fastyr mie, Fastyr mie.",103.57,106.75,asr,75,103.39,106.97
+085092-020,,quoid ta enn aym costal jiu feed ping punt,Quoid ta enn aym Costal jiu? Feed ping punt.,107.59,112.84,asr,70,107.35,113.03
+085092-021,,daa phunt my saillt red erbee elley nish,Daa phunt. My saillt. Red erbee elley nish.,113.59,118.03,asr,95,113.35,118.22
+085092-022,,kiare punt dy huggey nish,Kiare punt dy huggey nish.,119.11,121.12,asr,33,118.87,121.31
+085092-023,,shen ooilley gura mie ayd,Shen ooilley. Gura mie ayd.,121.81,124.87,asr,100,121.60,125.09

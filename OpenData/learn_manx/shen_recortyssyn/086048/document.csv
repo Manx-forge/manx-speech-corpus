@@ -1,40 +1,40 @@
-Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-086048-001,,in douglas yesterday in douglas yesterday,1.21,8.23,asr,33,1.09,8.48
-086048-002,,row eh ayns doolish jea row eh ayns doolish jea,8.92,12.91,asr,100,8.71,13.13
-086048-003,,in douglas today in douglas today,15.31,22.30,asr,63,15.31,22.49
-086048-004,,vel oo ayns doolish jiu vel oo ayns doolish jiu,22.93,26.35,asr,93,22.72,26.60
-086048-005,,in douglas tomorrow been dooghys tomorrow,29.95,36.46,asr,55,29.74,36.68
-086048-006,,bee ad ayns doolish mairagh bee ad ayns doolish mairagh,37.06,40.87,asr,100,36.82,41.06
-086048-007,,is in the manx radio yesterday,41.50,43.45,asr,33,41.26,43.67
-086048-008,,i listen to manx radio yesterday,47.11,49.18,asr,54,46.84,49.40
-086048-009,,ren mee geaishtagh rish radio vannin jea,49.81,51.94,asr,100,49.57,52.19
-086048-010,,ren mee geaishtagh rish radio vannin jea,52.75,54.94,asr,100,52.54,55.19
-086048-011,,hee as shopping today shop today,55.66,62.77,asr,48,55.45,63.02
-086048-012,,t'eh shappal jiu t'eh shappal jiu,63.46,66.58,asr,100,63.22,66.83
-086048-013,,nee ee gobbraghey mairagh nee ee gobbraghey mairagh,73.69,78.10,asr,100,73.48,78.32
-086048-014,,tree in douglas tomorrow is not bee in douglas tomorrow,79.48,85.96,asr,69,79.48,86.15
-086048-015,,cha bee'm ayns doolish mairagh cha bee'm ayns doolish mairagh,86.71,90.85,asr,98,86.50,91.07
-086048-016,,bee'm port st mary tomorrow evening bee'm port st mary,94.21,102.64,asr,35,94.21,102.86
-086048-017,,nagh bee ad ayns purt le moirrey oie ny vairagh,104.35,106.81,asr,100,104.14,107.03
-086048-018,,nagh bee ad ayns purt le moirrey oie ny vairagh,107.53,110.02,asr,100,107.32,110.24
-086048-019,,will juan juan bee tomorrow,112.03,119.86,asr,76,111.82,120.08
-086048-020,,mairagh bee juan scoorit mairagh,122.20,125.05,asr,76,121.99,125.27
-086048-021,,tomorrow cha bee eh mairagh cha bee eh ching mairagh,132.19,136.45,asr,74,131.98,136.67
-086048-022,,cha jean oo kionnaghey bainney mairagh,146.11,148.27,asr,78,145.00,148.49
-086048-023,,cha jean ee kionnaghey bainney mairagh,148.87,150.94,asr,89,148.66,151.16
-086048-024,,was he was he,152.38,156.85,asr,0,152.38,157.07
-086048-025,,c'raad v'eh c'raad v'eh,157.66,160.00,asr,100,157.42,160.22
-086048-026,,wirree now wirree now,161.23,166.42,asr,33,161.02,166.64
-086048-027,,c'raad t'ou nish tomorrow,166.99,170.83,asr,82,166.75,171.08
-086048-028,,tomorrow c'raad vees ee mairagh c'raad vees ee mairagh,174.79,178.36,asr,92,174.79,178.58
-086048-029,,bee dooin dooin,179.92,185.23,asr,0,179.92,185.42
-086048-030,,c'red t'ou jannoo c'red t'ou jannoo,185.77,188.50,asr,100,185.53,188.69
-086048-031,,ve jannoo yesterday jannoo yesterday,189.67,196.60,asr,69,189.67,196.79
-086048-032,,cre ren john jea cre ren john jea,197.26,201.04,asr,94,197.05,201.29
-086048-033,,tomorrow mary doo tomorrow,202.93,208.81,asr,46,201.97,209.06
-086048-034,,cre nee mary mairagh cre nee mary mairagh,209.53,213.34,asr,100,209.29,213.56
-086048-035,,ta brad pitt tomorrow quoi nee loayrt rish brad pitt mairagh,220.63,224.53,asr,59,220.24,224.75
-086048-036,,quoi nee loayrt rish brad pitt mairagh,225.16,227.41,asr,100,224.92,227.63
-086048-037,,moddey doo moddey doo,229.75,235.63,asr,71,229.54,235.85
-086048-038,,c'raad ren oo fakin yn moddey doo,236.35,238.30,asr,100,236.11,238.55
-086048-039,,c'raad ren oo fakin yn moddey doo,239.14,241.60,asr,100,239.14,241.82
+Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+086048-001,,in douglas yesterday in douglas yesterday,"In Douglas yesterday, In Douglas yesterday,",1.21,8.23,asr,33,1.09,8.48
+086048-002,,row eh ayns doolish jea row eh ayns doolish jea,Row eh ayns Doolish jea? Row eh ayns Doolish jea?,8.92,12.91,asr,100,8.71,13.13
+086048-003,,in douglas today in douglas today,"In Douglas today, In Douglas today,",15.31,22.30,asr,63,15.31,22.49
+086048-004,,vel oo ayns doolish jiu vel oo ayns doolish jiu,Vel oo ayns Doolish jiu? Vel oo ayns Doolish jiu?,22.93,26.35,asr,93,22.72,26.60
+086048-005,,in douglas tomorrow been dooghys tomorrow,In Douglas tomorrow. Been dooghys tomorrow.,29.95,36.46,asr,55,29.74,36.68
+086048-006,,bee ad ayns doolish mairagh bee ad ayns doolish mairagh,Bee ad ayns Doolish Mairagh. Bee ad ayns Doolish Mairagh.,37.06,40.87,asr,100,36.82,41.06
+086048-007,,is in the manx radio yesterday,"Is in the Manx Radio yesterday,",41.50,43.45,asr,33,41.26,43.67
+086048-008,,i listen to manx radio yesterday,"I listen to Manx Radio yesterday,",47.11,49.18,asr,54,46.84,49.40
+086048-009,,ren mee geaishtagh rish radio vannin jea,Ren mee geaishtagh rish Radio Vannin jea.,49.81,51.94,asr,100,49.57,52.19
+086048-010,,ren mee geaishtagh rish radio vannin jea,Ren mee geaishtagh rish Radio Vannin jea.,52.75,54.94,asr,100,52.54,55.19
+086048-011,,hee as shopping today shop today,"Hee as shopping today, Shop today.",55.66,62.77,asr,48,55.45,63.02
+086048-012,,t'eh shappal jiu t'eh shappal jiu,"T'eh shappal jiu, T'eh shappal jiu.",63.46,66.58,asr,100,63.22,66.83
+086048-013,,nee ee gobbraghey mairagh nee ee gobbraghey mairagh,"Nee ee gobbraghey mairagh, nee ee gobbraghey mairagh?",73.69,78.10,asr,100,73.48,78.32
+086048-014,,tree in douglas tomorrow is not bee in douglas tomorrow,Tree in Douglas tomorrow is not. Bee in Douglas tomorrow.,79.48,85.96,asr,69,79.48,86.15
+086048-015,,cha bee'm ayns doolish mairagh cha bee'm ayns doolish mairagh,Cha bee'm ayns Doolish mairagh. Cha bee'm ayns Doolish mairagh.,86.71,90.85,asr,98,86.50,91.07
+086048-016,,bee'm port st mary tomorrow evening bee'm port st mary,Bee'm Port St Mary tomorrow evening. Bee'm Port St Mary.,94.21,102.64,asr,35,94.21,102.86
+086048-017,,nagh bee ad ayns purt le moirrey oie ny vairagh,Nagh bee ad ayns Purt le Moirrey? Oie ny vairagh.,104.35,106.81,asr,100,104.14,107.03
+086048-018,,nagh bee ad ayns purt le moirrey oie ny vairagh,Nagh bee ad ayns Purt le Moirrey? Oie ny vairagh.,107.53,110.02,asr,100,107.32,110.24
+086048-019,,will juan juan bee tomorrow,Will Juan Juan. Bee tomorrow,112.03,119.86,asr,76,111.82,120.08
+086048-020,,mairagh bee juan scoorit mairagh,mairagh. Bee Juan scoorit mairagh.,122.20,125.05,asr,76,121.99,125.27
+086048-021,,tomorrow cha bee eh mairagh cha bee eh ching mairagh,"Tomorrow. Cha bee eh mairagh, cha bee eh ching mairagh.",132.19,136.45,asr,74,131.98,136.67
+086048-022,,cha jean oo kionnaghey bainney mairagh,Cha jean oo kionnaghey bainney mairagh?,146.11,148.27,asr,78,145.00,148.49
+086048-023,,cha jean ee kionnaghey bainney mairagh,Cha jean ee kionnaghey bainney mairagh.,148.87,150.94,asr,89,148.66,151.16
+086048-024,,was he was he,"Was he, was he.",152.38,156.85,asr,0,152.38,157.07
+086048-025,,c'raad v'eh c'raad v'eh,"C'raad v'eh, C'raad v'eh?",157.66,160.00,asr,100,157.42,160.22
+086048-026,,wirree now wirree now,"Wirree now, Wirree now.",161.23,166.42,asr,33,161.02,166.64
+086048-027,,c'raad t'ou nish tomorrow,"C'raad t'ou nish? Tomorrow,",166.99,170.83,asr,82,166.75,171.08
+086048-028,,tomorrow c'raad vees ee mairagh c'raad vees ee mairagh,"Tomorrow, C'raad vees ee mairagh? C'raad vees ee mairagh?",174.79,178.36,asr,92,174.79,178.58
+086048-029,,bee dooin dooin,Bee dooin dooin,179.92,185.23,asr,0,179.92,185.42
+086048-030,,c'red t'ou jannoo c'red t'ou jannoo,C'red t'ou jannoo? C'red t'ou jannoo?,185.77,188.50,asr,100,185.53,188.69
+086048-031,,ve jannoo yesterday jannoo yesterday,"Ve jannoo yesterday, Jannoo yesterday.",189.67,196.60,asr,69,189.67,196.79
+086048-032,,cre ren john jea cre ren john jea,Cre ren John jea? Cre ren John jea,197.26,201.04,asr,94,197.05,201.29
+086048-033,,tomorrow mary doo tomorrow,Tomorrow? Mary doo tomorrow.,202.93,208.81,asr,46,201.97,209.06
+086048-034,,cre nee mary mairagh cre nee mary mairagh,Cre nee Mary Mairagh? Cre nee Mary Mairagh?,209.53,213.34,asr,100,209.29,213.56
+086048-035,,ta brad pitt tomorrow quoi nee loayrt rish brad pitt mairagh,Ta Brad Pitt tomorrow. Quoi nee loayrt rish Brad Pitt mairagh?,220.63,224.53,asr,59,220.24,224.75
+086048-036,,quoi nee loayrt rish brad pitt mairagh,Quoi nee loayrt rish Brad Pitt mairagh?,225.16,227.41,asr,100,224.92,227.63
+086048-037,,moddey doo moddey doo,Moddey doo. Moddey doo.,229.75,235.63,asr,71,229.54,235.85
+086048-038,,c'raad ren oo fakin yn moddey doo,C'raad ren oo fakin yn moddey doo?,236.35,238.30,asr,100,236.11,238.55
+086048-039,,c'raad ren oo fakin yn moddey doo,C'raad ren oo fakin yn moddey doo?,239.14,241.60,asr,100,239.14,241.82

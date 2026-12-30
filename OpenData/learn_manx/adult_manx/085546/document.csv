@@ -1,17 +1,17 @@
-Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-085546-001,,tree coloayrtys conversation,1.93,5.23,asr,79,1.69,5.42
-085546-002,,cre shen ta mee fakin ayns y gharey lah,7.63,10.33,asr,100,7.42,10.55
-085546-003,,craad cha nel mish fakin red erbee,11.20,13.81,asr,100,10.99,14.03
-085546-004,,ayns shen faggys da'n sheer thunnag t'ayn nagh nee,15.01,20.83,asr,98,14.80,21.05
-085546-005,,thunnag vooar as clooie ghoo urree,21.43,23.47,asr,86,21.19,23.69
-085546-006,,t'eh ny smoo na thunnag foddey smoo,25.81,29.35,asr,80,25.81,29.57
-085546-007,,erlhiam dy ve fer beg fer beg,30.43,35.11,asr,90,30.22,35.33
-085546-008,,shee ferrish vel oo shickyr ghooinney,35.62,39.88,asr,46,35.62,40.07
-085546-009,,t'eh jeeaghyn magher ushag dooys as nagh vel ee gee ny rassyn ta shin cur magh son ny sparroo ta,41.02,47.74,asr,93,40.78,47.93
-085546-010,,s'laik lesh y vooinjer veggey rassyn,48.34,50.62,asr,100,48.13,50.93
-085546-011,,t'ad ooilley ny raven as ny berrishyn feeyney aym ny cheayrtyn,51.31,54.85,asr,87,51.10,55.10
-085546-012,,agh jean geaishtey chree crankal cha nel ad hene,56.59,61.06,asr,62,56.59,61.28
-085546-013,,anchal solley ta crankal dy mie,63.31,66.52,asr,0,63.31,66.80
-085546-014,,shen yn aght t'ad loayrt rish y cheilley agh ta gob urree whooinney gob mooar bwee shh,67.24,74.29,asr,76,67.03,74.42
-085546-015,,mee er clashtyn oo as cur lesh oo ersooyl gys y theihll meainagh,76.12,79.54,asr,89,75.91,79.76
-085546-016,,well cha nod eh ve cha quaagh as y seihll ta mee beaghey ayn nish,80.47,84.52,asr,92,80.26,84.68
+Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+085546-001,,tree coloayrtys conversation,tree coloayrtys Conversation.,1.93,5.23,asr,79,1.69,5.42
+085546-002,,cre shen ta mee fakin ayns y gharey lah,Cre shen ta mee fakin ayns y gharey Lah?,7.63,10.33,asr,100,7.42,10.55
+085546-003,,craad cha nel mish fakin red erbee,Craad? Cha nel mish fakin red erbee,11.20,13.81,asr,100,10.99,14.03
+085546-004,,ayns shen faggys da'n sheer thunnag t'ayn nagh nee,ayns shen faggys da'n sheer thunnag t'ayn. Nagh nee,15.01,20.83,asr,98,14.80,21.05
+085546-005,,thunnag vooar as clooie ghoo urree,thunnag vooar as clooie ghoo urree?,21.43,23.47,asr,86,21.19,23.69
+085546-006,,t'eh ny smoo na thunnag foddey smoo,T'eh ny smoo na thunnag foddey smoo.,25.81,29.35,asr,80,25.81,29.57
+085546-007,,erlhiam dy ve fer beg fer beg,Erlhiam dy ve fer beg. Fer beg.,30.43,35.11,asr,90,30.22,35.33
+085546-008,,shee ferrish vel oo shickyr ghooinney,Shee ferrish. Vel oo shickyr ghooinney?,35.62,39.88,asr,46,35.62,40.07
+085546-009,,t'eh jeeaghyn magher ushag dooys as nagh vel ee gee ny rassyn ta shin cur magh son ny sparroo ta,"T'eh jeeaghyn magher ushag dooys, as nagh vel ee gee ny rassyn ta shin cur magh son ny sparroo. Ta.",41.02,47.74,asr,93,40.78,47.93
+085546-010,,s'laik lesh y vooinjer veggey rassyn,S'laik lesh y vooinjer veggey. Rassyn,48.34,50.62,asr,100,48.13,50.93
+085546-011,,t'ad ooilley ny raven as ny berrishyn feeyney aym ny cheayrtyn,T'ad ooilley ny raven as ny berrishyn feeyney aym ny cheayrtyn.,51.31,54.85,asr,87,51.10,55.10
+085546-012,,agh jean geaishtey chree crankal cha nel ad hene,Agh jean geaishtey chree crankal cha nel ad hene,56.59,61.06,asr,62,56.59,61.28
+085546-013,,anchal solley ta crankal dy mie,Anchal solley ta crankal dy mie.,63.31,66.52,asr,0,63.31,66.80
+085546-014,,shen yn aght t'ad loayrt rish y cheilley agh ta gob urree whooinney gob mooar bwee shh,"Shen yn aght t'ad loayrt rish y cheilley. Agh ta gob urree, Whooinney, gob mooar. Bwee Shh",67.24,74.29,asr,76,67.03,74.42
+085546-015,,mee er clashtyn oo as cur lesh oo ersooyl gys y theihll meainagh,mee er clashtyn oo. As cur lesh oo ersooyl gys y theihll meainagh.,76.12,79.54,asr,89,75.91,79.76
+085546-016,,well cha nod eh ve cha quaagh as y seihll ta mee beaghey ayn nish,"Well, cha nod eh ve cha quaagh as y seihll. Ta mee beaghey ayn nish.",80.47,84.52,asr,92,80.26,84.68

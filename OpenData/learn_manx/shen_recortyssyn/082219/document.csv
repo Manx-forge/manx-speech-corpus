@@ -1,33 +1,33 @@
-Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-082219-001,,cur gaelg er ny raaghyn shoh nane,2.11,5.83,asr,100,1.87,6.05
-082219-002,,dy beagh eh feayr cha jinnin shooyl dys yn thie-lhionney,14.71,18.16,asr,100,14.47,18.35
-082219-003,,jees windy,19.84,22.84,asr,100,19.63,23.06
-082219-004,,mannagh bee eh geayagh cha beagh oo feayr,29.32,32.38,asr,74,29.08,32.60
-082219-005,,tree if you,34.33,36.34,asr,0,34.09,36.53
-082219-006,,dy beagh gleashtan ayd,43.63,44.77,asr,41,37.27,44.99
-082219-007,,yinnagh shin gimman dys yn thie-streebee drinkyn bee bee,45.46,52.39,asr,74,45.25,52.58
-082219-008,,dy beagh ad giu chouds,58.69,60.88,asr,68,58.48,61.01
-082219-009,,boghtallyn shoh dy beagh,66.04,72.49,asr,0,66.04,72.71
-082219-010,,yinnagh eh shooyl dys y chapp she,73.78,77.20,asr,88,73.57,77.42
-082219-011,,creest mannagh beagh,79.27,87.70,asr,35,78.61,87.89
-082219-012,,goo urree cha beagh ee ayns yn awin,88.24,90.64,asr,87,88.15,90.83
-082219-013,,shiaght ny bonnag,92.77,95.50,asr,100,92.56,95.69
-082219-014,,wood as daeed dy beagh ee er,96.07,103.36,asr,0,96.01,103.52
-082219-015,,geddyn baase hoght,105.79,110.23,asr,0,105.46,110.45
-082219-016,,if t'eh beaghey da,111.52,121.78,asr,29,111.46,122.00
-082219-017,,my ghleashtan cha bee varroo oc,122.59,126.01,asr,56,121.60,126.23
-082219-018,,my t'eh grianagh neemayd cloie bluckan-coshey ayns y phairk,138.91,142.75,asr,100,138.67,142.97
-082219-019,,dy beagh eh grianagh,153.91,155.11,asr,0,148.63,155.33
-082219-020,,yinnagh shin cloie bluckan coshey ayns y phairk,155.83,158.17,asr,98,155.62,158.36
-082219-021,,nane-jeig if you,159.82,162.37,asr,22,159.58,162.53
-082219-022,,bonnag dy beagh ad geddyn baase,164.11,171.61,asr,81,163.90,171.83
-082219-023,,yinnin bonnag hooar daa-yeig,172.18,175.84,asr,86,172.03,176.06
-082219-024,,jurby bonnag my,178.27,183.85,asr,29,177.70,184.07
-082219-025,,nee'm bonnag vooar tree-jeig,185.11,189.85,asr,71,184.90,190.04
-082219-026,,nee'm my oddys oo jannoo eh kiare-jeig,197.14,200.38,asr,97,196.93,200.60
-082219-027,,fifty v'eh dy beagh oo ayns shoh,201.67,211.09,asr,59,201.64,211.10
-082219-028,,shey-jeig if you were standing bee bee angry,212.38,215.83,asr,45,212.14,216.05
-082219-029,,dy beagh oo dy hassoo feer corree orroo,219.70,222.49,asr,92,219.46,222.71
-082219-030,,shiaght-jeig feayr,224.56,226.63,asr,0,224.35,226.91
-082219-031,,probably but ayn my t'ou dy,227.74,235.78,asr,0,227.71,235.97
-082219-032,,s'liklee dy jean ad cur shilley ort,236.86,238.87,asr,100,236.62,239.06
+Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+082219-001,,cur gaelg er ny raaghyn shoh nane,cur Gaelg er ny raaghyn shoh. Nane,2.11,5.83,asr,100,1.87,6.05
+082219-002,,dy beagh eh feayr cha jinnin shooyl dys yn thie-lhionney,dy beagh eh feayr. Cha jinnin shooyl dys yn Thie-lhionney,14.71,18.16,asr,100,14.47,18.35
+082219-003,,jees windy,"Jees Windy,",19.84,22.84,asr,100,19.63,23.06
+082219-004,,mannagh bee eh geayagh cha beagh oo feayr,mannagh bee eh geayagh. Cha beagh oo feayr,29.32,32.38,asr,74,29.08,32.60
+082219-005,,tree if you,tree if you.,34.33,36.34,asr,0,34.09,36.53
+082219-006,,dy beagh gleashtan ayd,"Dy beagh gleashtan ayd,",43.63,44.77,asr,41,37.27,44.99
+082219-007,,yinnagh shin gimman dys yn thie-streebee drinkyn bee bee,yinnagh shin gimman dys yn thie-streebee drinkyn Bee bee,45.46,52.39,asr,74,45.25,52.58
+082219-008,,dy beagh ad giu chouds,dy beagh ad giu chouds,58.69,60.88,asr,68,58.48,61.01
+082219-009,,boghtallyn shoh dy beagh,"boghtallyn shoh, dy beagh",66.04,72.49,asr,0,66.04,72.71
+082219-010,,yinnagh eh shooyl dys y chapp she,yinnagh eh shooyl dys y chapp. She,73.78,77.20,asr,88,73.57,77.42
+082219-011,,creest mannagh beagh,Creest mannagh beagh,79.27,87.70,asr,35,78.61,87.89
+082219-012,,goo urree cha beagh ee ayns yn awin,"goo urree, Cha beagh ee ayns yn awin",88.24,90.64,asr,87,88.15,90.83
+082219-013,,shiaght ny bonnag,"Shiaght ny Bonnag,",92.77,95.50,asr,100,92.56,95.69
+082219-014,,wood as daeed dy beagh ee er,Wood as daeed dy beagh ee er,96.07,103.36,asr,0,96.01,103.52
+082219-015,,geddyn baase hoght,geddyn baase hoght.,105.79,110.23,asr,0,105.46,110.45
+082219-016,,if t'eh beaghey da,If t'eh beaghey da,111.52,121.78,asr,29,111.46,122.00
+082219-017,,my ghleashtan cha bee varroo oc,"my ghleashtan, cha bee varroo oc.",122.59,126.01,asr,56,121.60,126.23
+082219-018,,my t'eh grianagh neemayd cloie bluckan-coshey ayns y phairk,My t'eh grianagh. Neemayd cloie bluckan-coshey ayns y phairk.,138.91,142.75,asr,100,138.67,142.97
+082219-019,,dy beagh eh grianagh,Dy beagh eh grianagh.,153.91,155.11,asr,0,148.63,155.33
+082219-020,,yinnagh shin cloie bluckan coshey ayns y phairk,Yinnagh shin cloie bluckan coshey ayns y phairk.,155.83,158.17,asr,98,155.62,158.36
+082219-021,,nane-jeig if you,Nane-jeig. If you,159.82,162.37,asr,22,159.58,162.53
+082219-022,,bonnag dy beagh ad geddyn baase,"bonnag, dy beagh ad geddyn baase.",164.11,171.61,asr,81,163.90,171.83
+082219-023,,yinnin bonnag hooar daa-yeig,Yinnin bonnag hooar daa-yeig.,172.18,175.84,asr,86,172.03,176.06
+082219-024,,jurby bonnag my,"Jurby Bonnag, my",178.27,183.85,asr,29,177.70,184.07
+082219-025,,nee'm bonnag vooar tree-jeig,"nee'm bonnag vooar, tree-jeig,",185.11,189.85,asr,71,184.90,190.04
+082219-026,,nee'm my oddys oo jannoo eh kiare-jeig,"nee'm, my oddys oo jannoo eh. Kiare-jeig.",197.14,200.38,asr,97,196.93,200.60
+082219-027,,fifty v'eh dy beagh oo ayns shoh,"Fifty v'eh, dy beagh oo ayns shoh.",201.67,211.09,asr,59,201.64,211.10
+082219-028,,shey-jeig if you were standing bee bee angry,"Shey-jeig. If you were standing, bee bee angry",212.38,215.83,asr,45,212.14,216.05
+082219-029,,dy beagh oo dy hassoo feer corree orroo,dy beagh oo dy hassoo feer corree orroo.,219.70,222.49,asr,92,219.46,222.71
+082219-030,,shiaght-jeig feayr,"Shiaght-jeig feayr,",224.56,226.63,asr,0,224.35,226.91
+082219-031,,probably but ayn my t'ou dy,"probably. But ayn, my t'ou dy",227.74,235.78,asr,0,227.71,235.97
+082219-032,,s'liklee dy jean ad cur shilley ort,s'liklee dy jean ad cur shilley ort.,236.86,238.87,asr,100,236.62,239.06

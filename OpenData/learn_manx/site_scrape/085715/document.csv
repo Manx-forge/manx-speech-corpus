@@ -1,4 +1,4 @@
-Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-085715-001,,moddey kayt,3.01,5.62,asr,75,2.80,5.81
-085715-002,,cat bird muc,6.55,15.52,asr,0,6.37,15.80
-085715-003,,muc stubbin manx cat,18.07,22.99,asr,100,17.86,23.21
+Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+085715-001,,moddey kayt,moddey. Kayt.,3.01,5.62,asr,75,2.80,5.81
+085715-002,,cat bird muc,"Cat Bird. Muc,",6.55,15.52,asr,0,6.37,15.80
+085715-003,,muc stubbin manx cat,muc stubbin. Manx Cat.,18.07,22.99,asr,100,17.86,23.21

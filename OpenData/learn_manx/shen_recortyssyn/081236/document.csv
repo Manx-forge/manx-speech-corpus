@@ -1,19 +1,19 @@
-Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-081236-000019,,yn trass lessoon jeig blein vie noa dhyt ealish,2.89,9.04,asr,100,2.68,9.26
-081236-000020,,gura mie ayd rob as shen dhyts neesht,10.42,13.42,asr,100,10.18,13.64
-081236-000021,,dy chooilley yeearree mie son slaynt as maynrys car ny bleeaney shoh cheet,14.11,18.94,asr,100,13.90,19.13
-081236-000022,,ta'n vlein noa gialdyn ny mie ta emshyr braew ayn nish ansherbee,20.05,25.15,asr,92,20.05,25.34
-081236-000023,,vel shiu er n'yannoo kiarailyn mie erbee son y vlein noa,26.11,29.71,asr,100,25.87,29.90
-081236-000024,,vel shiuish er gialdyn beg,30.79,33.58,asr,96,30.58,33.80
-081236-000025,,ta mee kiarail y cur seose thombagey,34.45,36.82,asr,100,34.24,37.01
-081236-000026,,s'mie shen agh ta mee goaill aggle jeed rob,38.02,41.95,asr,100,37.81,42.14
-081236-000027,,seyrshagh dy ghialdyn agh ny s'th,43.21,45.64,asr,50,43.00,45.83
-081236-000028,,dy yarrood ta gialdyn goll rish bleayst daue,46.72,50.74,asr,82,46.45,50.75
-081236-000029,,jeant dy ve brisht cha nee edyr,51.46,55.24,asr,87,51.28,55.46
-081236-000030,,cha jeanym credjal shen er my hon hene cha jinnin gialdyn shen nagh voddin jannoo,55.87,62.50,asr,91,55.66,62.69
-081236-000031,,s'liooar dou shen ealish cha jeanym skialdyn beg,63.79,67.42,asr,90,63.58,67.64
-081236-000032,,c'raad ta my as thombagey,68.65,70.75,asr,79,68.41,70.94
-081236-000033,,neer ort rob row yn nollick vie eu ealish,72.10,77.02,asr,53,71.89,77.21
-081236-000034,,feer vie agh cha row monney shee sy thie ainyn,78.10,82.18,asr,100,77.86,82.40
-081236-000035,,veagh palchey ayds dy yannoo erlhiam,83.32,85.63,asr,97,83.11,85.85
-081236-000036,,s'cummey lhiam syn obbyr gollrish veagh yn ollagh fegooish cloan as caarjyn dy chur shilley orrin,87.13,94.51,asr,89,86.92,94.61
+Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+081236-000019,,yn trass lessoon jeig blein vie noa dhyt ealish,Yn trass lessoon jeig Blein vie noa dhyt Ealish.,2.89,9.04,asr,100,2.68,9.26
+081236-000020,,gura mie ayd rob as shen dhyts neesht,"Gura mie ayd, Rob, as shen dhyts neesht.",10.42,13.42,asr,100,10.18,13.64
+081236-000021,,dy chooilley yeearree mie son slaynt as maynrys car ny bleeaney shoh cheet,Dy chooilley yeearree mie son slaynt as maynrys. Car ny bleeaney shoh cheet.,14.11,18.94,asr,100,13.90,19.13
+081236-000022,,ta'n vlein noa gialdyn ny mie ta emshyr braew ayn nish ansherbee,"Ta'n vlein Noa gialdyn ny mie. Ta emshyr braew ayn nish. Ansherbee,",20.05,25.15,asr,92,20.05,25.34
+081236-000023,,vel shiu er n'yannoo kiarailyn mie erbee son y vlein noa,Vel shiu er n'yannoo kiarailyn mie erbee son y vlein noa?,26.11,29.71,asr,100,25.87,29.90
+081236-000024,,vel shiuish er gialdyn beg,Vel shiuish er gialdyn beg?,30.79,33.58,asr,96,30.58,33.80
+081236-000025,,ta mee kiarail y cur seose thombagey,Ta mee kiarail y cur seose Thombagey.,34.45,36.82,asr,100,34.24,37.01
+081236-000026,,s'mie shen agh ta mee goaill aggle jeed rob,"S'mie shen, agh ta mee goaill aggle jeed Rob",38.02,41.95,asr,100,37.81,42.14
+081236-000027,,seyrshagh dy ghialdyn agh ny s'th,"seyrshagh dy ghialdyn, agh ny s'th",43.21,45.64,asr,50,43.00,45.83
+081236-000028,,dy yarrood ta gialdyn goll rish bleayst daue,dy yarrood. Ta gialdyn goll rish bleayst daue,46.72,50.74,asr,82,46.45,50.75
+081236-000029,,jeant dy ve brisht cha nee edyr,jeant dy ve brisht. Cha nee edyr.,51.46,55.24,asr,87,51.28,55.46
+081236-000030,,cha jeanym credjal shen er my hon hene cha jinnin gialdyn shen nagh voddin jannoo,Cha jeanym credjal shen er my hon hene. Cha jinnin gialdyn shen nagh voddin jannoo.,55.87,62.50,asr,91,55.66,62.69
+081236-000031,,s'liooar dou shen ealish cha jeanym skialdyn beg,S'liooar dou shen Ealish. Cha jeanym skialdyn beg.,63.79,67.42,asr,90,63.58,67.64
+081236-000032,,c'raad ta my as thombagey,C'raad ta my as Thombagey?,68.65,70.75,asr,79,68.41,70.94
+081236-000033,,neer ort rob row yn nollick vie eu ealish,Neer ort? Rob. Row yn Nollick vie eu? Ealish,72.10,77.02,asr,53,71.89,77.21
+081236-000034,,feer vie agh cha row monney shee sy thie ainyn,"feer vie, agh cha row monney shee sy thie ainyn.",78.10,82.18,asr,100,77.86,82.40
+081236-000035,,veagh palchey ayds dy yannoo erlhiam,Veagh palchey ayds dy yannoo. Erlhiam.,83.32,85.63,asr,97,83.11,85.85
+081236-000036,,s'cummey lhiam syn obbyr gollrish veagh yn ollagh fegooish cloan as caarjyn dy chur shilley orrin,S'cummey lhiam syn obbyr gollrish Veagh yn ollagh fegooish cloan as caarjyn dy chur shilley orrin.,87.13,94.51,asr,89,86.92,94.61

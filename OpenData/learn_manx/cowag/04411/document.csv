@@ -1,23 +1,23 @@
-Segment,Speaker,Manx,English,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-04411-001,,c'red v'ou jannoo tra honnick oo manannan jea,what were you doing when you saw manannan yesterday,0.33,2.97,human,,0.33,2.97
-04411-002,,va mee shooyl er y traie tra honnick mee manannan jea,i was walking on the beach when i saw manannan yesterday,3.33,6.36,human,,3.33,6.36
-04411-003,,c'red v'ou jannoo tra cheayll oo yn moddey doo riyr,what were you doing when you heard the moddey doo yesterday,7.63,10.42,human,,7.63,10.42
-04411-004,,va mee ayns y thie-lhionney tra cheayll mee yn moddey doo riyr,i was in a pub when i heard the moddey doo yesterday,11.02,13.84,human,,11.02,13.84
-04411-005,,c'red v'ou jannoo tra honnick oo yn phynodderee arrooyriyr,what were you doing when you saw the phynodderee the night before last,15.64,18.94,human,,15.64,18.94
-04411-006,,va mee taggloo rish bob tra honnick mee yn phynodderee arrooyriyr,i was talking to bob when i saw the phynodderee the night before last,19.51,22.90,human,,19.51,22.90
-04411-007,,c'red v'ou jannoo tra cheayll oo yn naight dy dooar benphrinse diana baase,what were you doing when you heard the news that princess diana died,23.59,28.21,human,,23.59,28.21
-04411-008,,cha row mee jannoo veg tra cheayll mee yn naight mychione baase diana,i wasn't doing anything when i heard the news about the death of diana,28.69,31.96,human,,28.69,31.96
-04411-009,,c'red v'ou jannoo tra hie yn ellan vannin fo,what were you doing when the ellan vannin sank,33.65,35.99,human,,33.65,35.99
-04411-010,,cha row mee bio tra hie yn ellan vannin fo,i wasn't alive when the ellan vannin sank,36.53,38.93,human,,36.53,38.93
-04411-011,,c'red v'ou jannoo tra cheayll oo mychione yn craahallooin ayns haiti,what were you doing when you heard the news about the earthquake in haiti,39.89,43.58,human,,39.89,43.58
-04411-012,,va mee jeeaghyn er y chellveeish tra cheayll mee mychione yn craahallooin in haiti,i was watching the tv when i heard about the earthquake in haiti,43.79,47.63,human,,43.79,47.63
-04411-013,,c'red v'ou jannoo tra ren neil armstrong shooyl er yn eayst,what were you doing when neil armstrong walked on the moon,49.10,52.40,human,,49.10,52.40
-04411-014,,va mee lhaih lioar mychione yuri gagarin tra ren neil armstrong shooyl er yn eayst,i was reading a book about yuri gagarin when neil armstrong walked on the moon,52.73,57.51,human,,52.73,57.51
-04411-015,,c'red v'ou jannoo yn cheayrt keayrt s'jerree honnick oo buggane yn smelt,what were you doing the last time you saw the buggane of the smelt,59.37,63.00,human,,59.37,63.00
-04411-016,,va mee loayrt rish yn moddey doo yn cheayrt s'jerree honnick mee buggane yn smelt,i was speaking to the moddey doo the last time i saw the buggane of the smelt,63.30,67.80,human,,63.30,67.80
-04411-017,,c'red v'ou jannoo tra hooar oo magh dy row david cameron yn nah ardshirveishagh yn reeriaght unnaneyssit,what were you doing when you found out that david cameron was the next prime minister of the uk,68.73,74.28,human,,68.73,74.28
-04411-018,,va mee goaill padjer tra hooar mee magh mychione david cameron,i was praying when i heard about david cameron,74.91,78.24,human,,74.91,78.24
-04411-019,,c'red v'ou jannoo ec tree jea,what were you doing at three yesterday,78.42,80.34,human,,78.42,80.34
-04411-020,,cha row mee jannoo veg jea ec tree,i wasn't doing anything at three yesterday,80.91,82.68,human,,80.91,82.68
-04411-021,,c'red vees oo jannoo mairagh ec kiare,what will you be doing tomorrow at four,83.79,85.80,human,,83.79,85.80
-04411-022,,bee'm shappal ayns shoprite mairagh ec four,i will be shopping tomorrow at four,86.25,88.47,human,,86.25,88.47
+Segment,Speaker,Manx,Punctuated,English,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+04411-001,,c'red v'ou jannoo tra honnick oo manannan jea,C'red v'ou jannoo tra honnick oo Manannan Jea?,what were you doing when you saw manannan yesterday,0.33,2.97,human,,0.33,2.97
+04411-002,,va mee shooyl er y traie tra honnick mee manannan jea,Va mee shooyl er y traie. Tra honnick mee Manannan Jea.,i was walking on the beach when i saw manannan yesterday,3.33,6.36,human,,3.33,6.36
+04411-003,,c'red v'ou jannoo tra cheayll oo yn moddey doo riyr,C'red v'ou jannoo tra cheayll oo yn moddey doo riyr?,what were you doing when you heard the moddey doo yesterday,7.63,10.42,human,,7.63,10.42
+04411-004,,va mee ayns y thie-lhionney tra cheayll mee yn moddey doo riyr,Va mee ayns y thie-lhionney tra cheayll mee yn moddey doo riyr.,i was in a pub when i heard the moddey doo yesterday,11.02,13.84,human,,11.02,13.84
+04411-005,,c'red v'ou jannoo tra honnick oo yn phynodderee arrooyriyr,C'red v'ou jannoo tra honnick oo yn Phynodderee Arrooyriyr?,what were you doing when you saw the phynodderee the night before last,15.64,18.94,human,,15.64,18.94
+04411-006,,va mee taggloo rish bob tra honnick mee yn phynodderee arrooyriyr,Va mee taggloo rish Bob tra honnick mee yn Phynodderee Arrooyriyr.,i was talking to bob when i saw the phynodderee the night before last,19.51,22.90,human,,19.51,22.90
+04411-007,,c'red v'ou jannoo tra cheayll oo yn naight dy dooar benphrinse diana baase,C'red v'ou jannoo tra cheayll oo yn naight dy dooar? Benphrinse Diana. Baase.,what were you doing when you heard the news that princess diana died,23.59,28.21,human,,23.59,28.21
+04411-008,,cha row mee jannoo veg tra cheayll mee yn naight mychione baase diana,Cha row mee jannoo veg tra cheayll mee yn naight mychione baase Diana.,i wasn't doing anything when i heard the news about the death of diana,28.69,31.96,human,,28.69,31.96
+04411-009,,c'red v'ou jannoo tra hie yn ellan vannin fo,C'red v'ou jannoo tra hie yn Ellan Vannin fo?,what were you doing when the ellan vannin sank,33.65,35.99,human,,33.65,35.99
+04411-010,,cha row mee bio tra hie yn ellan vannin fo,Cha row mee bio tra hie yn Ellan Vannin fo.,i wasn't alive when the ellan vannin sank,36.53,38.93,human,,36.53,38.93
+04411-011,,c'red v'ou jannoo tra cheayll oo mychione yn craahallooin ayns haiti,C'red v'ou jannoo tra cheayll oo mychione yn Craahallooin ayns Haiti.,what were you doing when you heard the news about the earthquake in haiti,39.89,43.58,human,,39.89,43.58
+04411-012,,va mee jeeaghyn er y chellveeish tra cheayll mee mychione yn craahallooin in haiti,Va mee jeeaghyn er y chellveeish tra cheayll mee mychione yn Craahallooin in Haiti.,i was watching the tv when i heard about the earthquake in haiti,43.79,47.63,human,,43.79,47.63
+04411-013,,c'red v'ou jannoo tra ren neil armstrong shooyl er yn eayst,C'red v'ou jannoo Tra ren Neil Armstrong shooyl er yn eayst.,what were you doing when neil armstrong walked on the moon,49.10,52.40,human,,49.10,52.40
+04411-014,,va mee lhaih lioar mychione yuri gagarin tra ren neil armstrong shooyl er yn eayst,Va mee lhaih lioar mychione Yuri Gagarin. Tra ren Neil Armstrong shooyl er yn eayst.,i was reading a book about yuri gagarin when neil armstrong walked on the moon,52.73,57.51,human,,52.73,57.51
+04411-015,,c'red v'ou jannoo yn cheayrt keayrt s'jerree honnick oo buggane yn smelt,C'red v'ou jannoo Yn cheayrt keayrt s'jerree? Honnick oo buggane yn smelt,what were you doing the last time you saw the buggane of the smelt,59.37,63.00,human,,59.37,63.00
+04411-016,,va mee loayrt rish yn moddey doo yn cheayrt s'jerree honnick mee buggane yn smelt,va mee loayrt rish yn moddey doo. Yn cheayrt s'jerree honnick mee buggane yn smelt.,i was speaking to the moddey doo the last time i saw the buggane of the smelt,63.30,67.80,human,,63.30,67.80
+04411-017,,c'red v'ou jannoo tra hooar oo magh dy row david cameron yn nah ardshirveishagh yn reeriaght unnaneyssit,C'red v'ou jannoo Tra hooar oo magh dy row David Cameron yn nah ardshirveishagh Yn Reeriaght Unnaneyssit.,what were you doing when you found out that david cameron was the next prime minister of the uk,68.73,74.28,human,,68.73,74.28
+04411-018,,va mee goaill padjer tra hooar mee magh mychione david cameron,Va mee goaill padjer tra hooar mee magh mychione David Cameron.,i was praying when i heard about david cameron,74.91,78.24,human,,74.91,78.24
+04411-019,,c'red v'ou jannoo ec tree jea,C'red v'ou jannoo ec tree jea?,what were you doing at three yesterday,78.42,80.34,human,,78.42,80.34
+04411-020,,cha row mee jannoo veg jea ec tree,Cha row mee jannoo veg jea ec tree.,i wasn't doing anything at three yesterday,80.91,82.68,human,,80.91,82.68
+04411-021,,c'red vees oo jannoo mairagh ec kiare,C'red vees oo jannoo mairagh ec kiare?,what will you be doing tomorrow at four,83.79,85.80,human,,83.79,85.80
+04411-022,,bee'm shappal ayns shoprite mairagh ec four,Bee'm shappal ayns Shoprite mairagh ec four,i will be shopping tomorrow at four,86.25,88.47,human,,86.25,88.47

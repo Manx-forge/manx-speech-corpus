@@ -1,34 +1,34 @@
-Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-025728-001,,ooilley ooilley ny jannoo ad ooilley,6.61,10.45,asr,68,6.37,10.64
-025728-002,,ta brishey sheese reesht er lhiam's,13.15,18.40,asr,73,12.73,18.53
-025728-003,,son ny berchee sleih cheet er ny laghyn seyrey neesht,22.09,27.61,asr,49,21.82,27.62
-025728-004,,geddyn rea rish ooilley son brishey she shen,28.81,31.90,asr,63,28.54,32.12
-025728-005,,er y thie reeoil yn shenn reeoil row or bel rieau,34.36,40.60,asr,0,34.09,40.76
-025728-006,,t'ad geddyn geddyn abyl dy gheddyn rea rish yn fer shen sy gheurey foddee,41.74,46.60,asr,26,41.50,46.76
-025728-007,,as fer elley geddyn rey rish fer elley agh,48.37,52.51,asr,67,48.16,52.52
-025728-008,,va jeant keead blein er ny h-enney as t'ad gra shenn as t'ad jannoo ad ooilley,55.36,60.46,asr,0,55.12,60.62
-025728-009,,va mee smooinaghtyn er chionnaghey kuse jeu ny gowaltys elley dy jarroo,62.53,76.06,asr,30,62.47,76.31
-025728-010,,yn thie as shid lesh ooilley ny uinnagyn well well keayrt va shen sorch dy thie-bee as,78.97,85.84,asr,43,78.70,86.00
-025728-011,,stoo myr shen er y laa shen lesh ooilley dty mooarey,93.28,96.55,asr,67,93.04,96.71
-025728-012,,as va kiaull goll er cloie,99.70,101.83,asr,50,99.49,101.96
-025728-013,,collins ayns caffee collins,105.52,106.63,asr,0,104.32,106.79
-025728-014,,ta mee er chlashtyn jeh ta mee er nakin shenn caslyssyn jeh'n,107.26,113.80,asr,75,107.26,113.93
-025728-015,,colin colin agh nish t'eh anney lhiat thie,114.91,118.15,asr,26,114.67,118.37
-025728-016,,as va shen raad v'ad ooilley lhieggit sheese nish currit mow nish,120.67,129.85,asr,100,120.43,130.01
-025728-017,,as nagh row ad jannoo ymmyd jeh son,132.40,134.74,asr,100,132.16,134.90
-025728-018,,trev ad colught veih canada va braew enmyssit,135.85,140.41,asr,55,135.85,140.57
-025728-019,,colught enmyssit clear water v'eh er lhiam's braddan aynshen braddan as as halbinee,142.24,150.79,asr,8,141.97,151.01
-025728-020,,foddee dy row ad agh cha row ad ayns shen,151.48,155.02,asr,86,151.21,155.33
-025728-021,,kuse dy vleeantyn va as ceau ad ram argid er y voayl,156.79,160.42,asr,0,156.52,160.64
-025728-022,,as as as hug ad pompeiyn noa as,161.17,164.53,asr,6,160.93,164.78
-025728-023,,dooyrt ad nagh row eh cosney,167.23,169.30,asr,100,166.96,169.46
-025728-024,,row uss as dooney,171.70,174.40,asr,0,171.43,174.59
-025728-025,,barrantee va creckit er lhiam's,177.16,180.10,asr,71,176.95,180.23
-025728-026,,sy lesh dooinney v'eh laccal troggal dy,180.55,183.64,asr,69,180.55,183.83
-025728-027,,thie-goaldee aynshen gra dy vel dy bieau yn sleih,185.68,194.08,asr,45,185.68,194.24
-025728-028,,ayns y lheid dy ghra shen yn ennym dy vel shen,194.80,210.07,asr,35,194.56,210.20
-025728-029,,ta boayl aynshen cha nel mee shickyr raad eh agh ta sorch dy dubberan aynshen as t'ad gra,214.21,220.12,asr,49,213.97,220.13
-025728-030,,donnag little brown ayd berchys cooyl,222.64,225.64,asr,0,222.40,225.83
-025728-031,,un keayrt foddee she,232.00,234.91,asr,8,231.91,235.07
-025728-032,,chibbyr er y traie as shen gys shen,236.14,239.68,asr,44,235.90,239.87
-025728-033,,ny barrantee ayns shen ta mee er chlashtyn shen,240.73,244.69,asr,68,240.61,244.85
+Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+025728-001,,ooilley ooilley ny jannoo ad ooilley,ooilley ooilley ny jannoo ad ooilley.,6.61,10.45,asr,68,6.37,10.64
+025728-002,,ta brishey sheese reesht er lhiam's,Ta brishey sheese reesht. Er lhiam's,13.15,18.40,asr,73,12.73,18.53
+025728-003,,son ny berchee sleih cheet er ny laghyn seyrey neesht,son ny berchee. Sleih cheet er ny laghyn seyrey neesht.,22.09,27.61,asr,49,21.82,27.62
+025728-004,,geddyn rea rish ooilley son brishey she shen,Geddyn rea rish ooilley son brishey. She shen,28.81,31.90,asr,63,28.54,32.12
+025728-005,,er y thie reeoil yn shenn reeoil row or bel rieau,er y thie. Reeoil. Yn shenn reeoil. Row? Or bel rieau?,34.36,40.60,asr,0,34.09,40.76
+025728-006,,t'ad geddyn geddyn abyl dy gheddyn rea rish yn fer shen sy gheurey foddee,"T'ad geddyn geddyn abyl dy gheddyn rea rish yn fer shen sy gheurey, foddee,",41.74,46.60,asr,26,41.50,46.76
+025728-007,,as fer elley geddyn rey rish fer elley agh,as fer elley geddyn rey rish fer elley. Agh,48.37,52.51,asr,67,48.16,52.52
+025728-008,,va jeant keead blein er ny h-enney as t'ad gra shenn as t'ad jannoo ad ooilley,"va jeant keead blein er ny h-enney, as t'ad gra shenn as t'ad jannoo ad ooilley.",55.36,60.46,asr,0,55.12,60.62
+025728-009,,va mee smooinaghtyn er chionnaghey kuse jeu ny gowaltys elley dy jarroo,"Va mee smooinaghtyn er chionnaghey kuse jeu ny gowaltys elley. Dy jarroo,",62.53,76.06,asr,30,62.47,76.31
+025728-010,,yn thie as shid lesh ooilley ny uinnagyn well well keayrt va shen sorch dy thie-bee as,"yn thie as shid lesh ooilley ny uinnagyn. Well, well, keayrt va shen, sorch dy thie-bee, as",78.97,85.84,asr,43,78.70,86.00
+025728-011,,stoo myr shen er y laa shen lesh ooilley dty mooarey,"stoo myr shen, er y laa shen lesh ooilley dty mooarey.",93.28,96.55,asr,67,93.04,96.71
+025728-012,,as va kiaull goll er cloie,As va kiaull goll er cloie,99.70,101.83,asr,50,99.49,101.96
+025728-013,,collins ayns caffee collins,Collins ayns caffee Collins.,105.52,106.63,asr,0,104.32,106.79
+025728-014,,ta mee er chlashtyn jeh ta mee er nakin shenn caslyssyn jeh'n,Ta mee er chlashtyn jeh. Ta mee er nakin shenn caslyssyn jeh'n,107.26,113.80,asr,75,107.26,113.93
+025728-015,,colin colin agh nish t'eh anney lhiat thie,Colin. Colin. Agh nish t'eh anney lhiat thie.,114.91,118.15,asr,26,114.67,118.37
+025728-016,,as va shen raad v'ad ooilley lhieggit sheese nish currit mow nish,"As va shen raad v'ad ooilley lhieggit sheese nish. Currit mow nish,",120.67,129.85,asr,100,120.43,130.01
+025728-017,,as nagh row ad jannoo ymmyd jeh son,as nagh row ad jannoo ymmyd jeh son,132.40,134.74,asr,100,132.16,134.90
+025728-018,,trev ad colught veih canada va braew enmyssit,trev ad. Colught veih Canada. Va braew enmyssit,135.85,140.41,asr,55,135.85,140.57
+025728-019,,colught enmyssit clear water v'eh er lhiam's braddan aynshen braddan as as halbinee,"colught enmyssit Clear Water. V'eh er lhiam's braddan aynshen, Braddan as, as halbinee.",142.24,150.79,asr,8,141.97,151.01
+025728-020,,foddee dy row ad agh cha row ad ayns shen,"Foddee dy row ad, agh cha row ad ayns shen",151.48,155.02,asr,86,151.21,155.33
+025728-021,,kuse dy vleeantyn va as ceau ad ram argid er y voayl,"kuse dy vleeantyn, va, as ceau ad ram argid er y voayl,",156.79,160.42,asr,0,156.52,160.64
+025728-022,,as as as hug ad pompeiyn noa as,"as, as, as hug ad pompeiyn noa, as",161.17,164.53,asr,6,160.93,164.78
+025728-023,,dooyrt ad nagh row eh cosney,"dooyrt ad, nagh row eh cosney?",167.23,169.30,asr,100,166.96,169.46
+025728-024,,row uss as dooney,Row uss as dooney,171.70,174.40,asr,0,171.43,174.59
+025728-025,,barrantee va creckit er lhiam's,barrantee va creckit? Er lhiam's,177.16,180.10,asr,71,176.95,180.23
+025728-026,,sy lesh dooinney v'eh laccal troggal dy,"sy lesh dooinney v'eh laccal, troggal dy",180.55,183.64,asr,69,180.55,183.83
+025728-027,,thie-goaldee aynshen gra dy vel dy bieau yn sleih,"thie-goaldee aynshen, gra dy vel dy bieau yn sleih",185.68,194.08,asr,45,185.68,194.24
+025728-028,,ayns y lheid dy ghra shen yn ennym dy vel shen,ayns y lheid dy ghra. Shen yn ennym dy vel Shen,194.80,210.07,asr,35,194.56,210.20
+025728-029,,ta boayl aynshen cha nel mee shickyr raad eh agh ta sorch dy dubberan aynshen as t'ad gra,"ta boayl aynshen. Cha nel mee shickyr raad eh, agh ta sorch dy dubberan aynshen, as t'ad gra,",214.21,220.12,asr,49,213.97,220.13
+025728-030,,donnag little brown ayd berchys cooyl,Donnag Little Brown ayd. Berchys cooyl.,222.64,225.64,asr,0,222.40,225.83
+025728-031,,un keayrt foddee she,"Un keayrt, foddee. She",232.00,234.91,asr,8,231.91,235.07
+025728-032,,chibbyr er y traie as shen gys shen,"chibbyr er y traie, as shen gys shen,",236.14,239.68,asr,44,235.90,239.87
+025728-033,,ny barrantee ayns shen ta mee er chlashtyn shen,ny barrantee Ayns shen ta mee er chlashtyn shen,240.73,244.69,asr,68,240.61,244.85

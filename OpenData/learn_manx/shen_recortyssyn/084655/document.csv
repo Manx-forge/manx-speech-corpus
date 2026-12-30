@@ -1,24 +1,24 @@
-Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-084655-000024,,yn shiaghtooil lessoon jeig,0.85,3.34,asr,88,0.61,3.59
-084655-000025,,ve shirveish gaelgagh sy cheyll jedoonee shoh chaie,4.81,8.68,asr,91,4.60,8.93
-084655-000026,,va dy chooilley nhee jeant ayns chengey ny mayrey,9.94,13.09,asr,85,9.73,13.31
-084655-000027,,dyn fockle dy vaarle she ooilley,14.29,17.80,asr,48,14.05,18.02
-084655-000028,,clashtyn ayns ny kialteenyn sy chenn earish,18.94,23.38,asr,88,18.70,23.60
-084655-000029,,shimmey keayrt ayns my aegid,24.64,26.59,asr,100,24.43,26.84
-084655-000030,,cheayll mee fill tim goaill padjer sy,27.46,30.97,asr,69,27.13,31.19
-084655-000031,,yinnagh eh goaill toshiaght sy vaarle,33.25,36.43,asr,100,33.04,36.53
-084655-000032,,agh lurg tammylt begin da scuirr,37.27,40.69,asr,72,37.06,41.12
-084655-000033,,eisht yinnagh eh goll er,42.01,43.99,asr,92,41.80,44.21
-084655-000034,,e hoshiaght sy ghaelg va'n ghaelg e glare ghooie hene,44.83,51.46,asr,87,44.59,51.71
-084655-000035,,agh va'n vaarle ny glare yoarree da,52.51,56.14,asr,91,52.30,56.42
-084655-000036,,jannoo fockley magh padjer y chiarn er my hon,57.79,60.49,asr,98,57.55,60.71
-084655-000037,,nee'm mannagh vel eh jarroodit aym,61.24,64.03,asr,91,61.03,64.25
-084655-000038,,ayr ain t'ayns niau casherick dy row dty ennym,65.71,69.55,asr,96,65.47,69.77
-084655-000039,,dy jig dty reeriaght dt'aigney dy row jeant er y thalloo myr ta ayns niau,70.42,76.15,asr,96,70.21,76.40
-084655-000040,,cur dooin nyn arran jiu as gagh laa,77.17,81.28,asr,100,76.93,81.62
-084655-000041,,as leih dooin nyn loghtyn myr ta shin leih dauesyn ta jannoo loghtyn nyn oi,82.48,88.42,asr,96,82.27,88.64
-084655-000042,,as ny leeid shin ayns miolagh,89.68,91.75,asr,100,89.47,91.97
-084655-000043,,agh livrey shin veih olk son lhiats y reeriaght as y phooar as y ghloyr,92.65,99.58,asr,100,92.44,99.80
-084655-000044,,son dy bragh as dy bragh amen,100.27,103.12,asr,100,100.06,103.34
-084655-000045,,gura mie eu va shen yindyssagh,103.84,106.54,asr,90,103.60,106.73
-084655-000046,,shegin dou gynsagh as kionnagh eh shen,107.41,110.20,asr,95,107.17,110.39
+Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+084655-000024,,yn shiaghtooil lessoon jeig,yn shiaghtooil lessoon jeig,0.85,3.34,asr,88,0.61,3.59
+084655-000025,,ve shirveish gaelgagh sy cheyll jedoonee shoh chaie,ve shirveish Gaelgagh sy cheyll Jedoonee shoh chaie.,4.81,8.68,asr,91,4.60,8.93
+084655-000026,,va dy chooilley nhee jeant ayns chengey ny mayrey,Va dy chooilley nhee jeant ayns chengey ny mayrey.,9.94,13.09,asr,85,9.73,13.31
+084655-000027,,dyn fockle dy vaarle she ooilley,"Dyn fockle dy Vaarle, she ooilley",14.29,17.80,asr,48,14.05,18.02
+084655-000028,,clashtyn ayns ny kialteenyn sy chenn earish,clashtyn ayns ny kialteenyn sy chenn earish.,18.94,23.38,asr,88,18.70,23.60
+084655-000029,,shimmey keayrt ayns my aegid,"Shimmey keayrt ayns my aegid,",24.64,26.59,asr,100,24.43,26.84
+084655-000030,,cheayll mee fill tim goaill padjer sy,cheayll mee fill Tim goaill padjer sy,27.46,30.97,asr,69,27.13,31.19
+084655-000031,,yinnagh eh goaill toshiaght sy vaarle,"yinnagh eh goaill toshiaght sy Vaarle,",33.25,36.43,asr,100,33.04,36.53
+084655-000032,,agh lurg tammylt begin da scuirr,agh lurg tammylt begin da scuirr.,37.27,40.69,asr,72,37.06,41.12
+084655-000033,,eisht yinnagh eh goll er,Eisht yinnagh eh goll er,42.01,43.99,asr,92,41.80,44.21
+084655-000034,,e hoshiaght sy ghaelg va'n ghaelg e glare ghooie hene,"e hoshiaght sy Ghaelg. Va'n Ghaelg e glare ghooie hene,",44.83,51.46,asr,87,44.59,51.71
+084655-000035,,agh va'n vaarle ny glare yoarree da,agh va'n Vaarle ny glare yoarree da,52.51,56.14,asr,91,52.30,56.42
+084655-000036,,jannoo fockley magh padjer y chiarn er my hon,jannoo fockley magh padjer y Chiarn er my hon.,57.79,60.49,asr,98,57.55,60.71
+084655-000037,,nee'm mannagh vel eh jarroodit aym,"Nee'm, mannagh vel eh jarroodit aym.",61.24,64.03,asr,91,61.03,64.25
+084655-000038,,ayr ain t'ayns niau casherick dy row dty ennym,"Ayr ain t'ayns niau, Casherick dy row dty ennym,",65.71,69.55,asr,96,65.47,69.77
+084655-000039,,dy jig dty reeriaght dt'aigney dy row jeant er y thalloo myr ta ayns niau,dy jig dty reeriaght. Dt'aigney dy row jeant er y thalloo myr ta ayns niau.,70.42,76.15,asr,96,70.21,76.40
+084655-000040,,cur dooin nyn arran jiu as gagh laa,"Cur dooin nyn arran jiu as gagh laa,",77.17,81.28,asr,100,76.93,81.62
+084655-000041,,as leih dooin nyn loghtyn myr ta shin leih dauesyn ta jannoo loghtyn nyn oi,"as leih dooin nyn loghtyn, myr ta shin leih dauesyn ta jannoo loghtyn nyn oi.",82.48,88.42,asr,96,82.27,88.64
+084655-000042,,as ny leeid shin ayns miolagh,As ny leeid shin ayns miolagh.,89.68,91.75,asr,100,89.47,91.97
+084655-000043,,agh livrey shin veih olk son lhiats y reeriaght as y phooar as y ghloyr,"Agh livrey shin veih olk. Son lhiats y reeriaght, as y phooar, as y ghloyr",92.65,99.58,asr,100,92.44,99.80
+084655-000044,,son dy bragh as dy bragh amen,"son dy bragh as dy bragh. Amen,",100.27,103.12,asr,100,100.06,103.34
+084655-000045,,gura mie eu va shen yindyssagh,"Gura mie eu, va shen yindyssagh.",103.84,106.54,asr,90,103.60,106.73
+084655-000046,,shegin dou gynsagh as kionnagh eh shen,Shegin dou gynsagh as kionnagh eh shen.,107.41,110.20,asr,95,107.17,110.39

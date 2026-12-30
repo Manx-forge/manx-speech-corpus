@@ -1,12 +1,12 @@
-Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-082418-001,,by vie lhiat caffee coffee,0.34,4.12,asr,100,0.13,4.34
-082418-002,,by vie lhiat caffee by vie lhiam,5.56,9.61,asr,100,5.35,9.83
-082418-003,,yes by vie lhiam,10.66,12.94,asr,50,10.63,13.19
-082418-004,,by vie lhiam caffee lesh agh gyn shugyr,14.77,19.45,asr,83,14.56,19.67
-082418-005,,coffee with milk shugyr,21.61,24.10,asr,61,21.43,24.35
-082418-006,,by vie lhiam lesh bainney,25.51,27.49,asr,78,25.27,27.68
-082418-007,,shugyr shoh dhyt,28.27,31.54,asr,62,28.06,31.76
-082418-008,,geddyn shugyr coffee with shugyr,33.76,39.37,asr,36,33.52,39.59
-082418-009,,tree bane shugyr gura mie ayd whooinney,42.01,46.90,asr,73,42.01,47.12
-082418-010,,gura mie ayd whooinney shee dy vea,50.08,53.86,asr,67,49.87,54.08
-082418-011,,you're welcome she dty vea,55.03,57.73,asr,0,54.94,57.92
+Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+082418-001,,by vie lhiat caffee coffee,By vie lhiat caffee? Coffee?,0.34,4.12,asr,100,0.13,4.34
+082418-002,,by vie lhiat caffee by vie lhiam,By vie lhiat caffee? By vie lhiam.,5.56,9.61,asr,100,5.35,9.83
+082418-003,,yes by vie lhiam,Yes. By vie lhiam.,10.66,12.94,asr,50,10.63,13.19
+082418-004,,by vie lhiam caffee lesh agh gyn shugyr,By vie lhiam caffee lesh agh gyn shugyr.,14.77,19.45,asr,83,14.56,19.67
+082418-005,,coffee with milk shugyr,Coffee with milk. Shugyr.,21.61,24.10,asr,61,21.43,24.35
+082418-006,,by vie lhiam lesh bainney,By vie lhiam Lesh bainney.,25.51,27.49,asr,78,25.27,27.68
+082418-007,,shugyr shoh dhyt,Shugyr. Shoh dhyt,28.27,31.54,asr,62,28.06,31.76
+082418-008,,geddyn shugyr coffee with shugyr,geddyn. Shugyr. Coffee with shugyr.,33.76,39.37,asr,36,33.52,39.59
+082418-009,,tree bane shugyr gura mie ayd whooinney,Tree bane. Shugyr. Gura mie ayd. Whooinney.,42.01,46.90,asr,73,42.01,47.12
+082418-010,,gura mie ayd whooinney shee dy vea,Gura mie ayd. Whooinney. Shee dy vea.,50.08,53.86,asr,67,49.87,54.08
+082418-011,,you're welcome she dty vea,You're welcome. She dty vea.,55.03,57.73,asr,0,54.94,57.92
