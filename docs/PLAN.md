@@ -1,12 +1,12 @@
 # Manx Speech Corpus: plan
 
 ## Current state (handover, 2026-12-30)
-**Done:** P0–P7, and Steps 1 and 2 of the upgrade. speech.gaelg.im is live, and corpus.gaelg.im links to it (deployed 2026-10-08).
+**Done:** P0–P7, and Steps 1, 2 and 3 of the upgrade. speech.gaelg.im is live, and corpus.gaelg.im links to it (deployed 2026-10-08).
 **Next:** the upgrade in [UPGRADE.md](UPGRADE.md) (D41–D76). Step 1 (CHR-159) was accepted, merged and published on 2026-12-29.
 **No gold set (D113):** nobody transcribes or checks by hand. Step 3 tests confidence on the human transcripts we already have.
 Step 2 (punctuation) was accepted and merged on 2026-12-30 (D116, D117).
-Step 3 (confidence) is built on `claude/step-3-confidence`, here and in the site fork: results in `reports/confidence.md`. The
-colours are settled (D132) and it is ready to merge, the fork first. A local copy runs at `localhost:5183`.
+Step 3 (confidence) was accepted and merged on 2026-12-30 (D118–D133): results in `reports/confidence.md`. Still open: the Manx text
+of the site's note on confidence (`confidenceText.ts` in the fork), and whether pairs such as *cabbyl*/*cabbil* are spelling variants.
 `scripts/punctuate.py` must run after every export; the monthly job does it. The model is in `models/punctuation/` in the data folder.
 **Waiting on the licence:** PR #3's converted corrections are in `work/step1/corrections/` in the data folder. They stay out of
 Git until its author and Culture Vannin agree (D73). To publish them then, copy the file to `corrections/` and push.

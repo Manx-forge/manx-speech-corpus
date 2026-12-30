@@ -55,10 +55,10 @@
     /** SpeechService.ToHit: the link at `seconds` less a second, floored; the source itself if it cannot seek */
     const hit = (work, line, l, seconds, manxHighlights, englishHighlights) => {
         const time = Math.max(0, Math.floor(seconds - 1))
-        const [start, end, manx, english, confidence, speaker] = line
+        const [start, end, manx, english, confidence, speaker, , wordConfidences] = line
         return {
             lineNumber: l + 2, manx, english: english || undefined, speaker: speaker || undefined, start, end,
-            origin: origin(confidence), confidence: confidence < 0 ? undefined : confidence,
+            origin: origin(confidence), confidence: confidence < 0 ? undefined : confidence, wordConfidences,
             status: confidence == CHECKED ? "checked" : undefined,
             manxHighlights, englishHighlights, time,
             link: work[DEEP] ? work[DEEP].replace("{t}", time) : work[STATUS] == "ok" ? work[SOURCE] : undefined,

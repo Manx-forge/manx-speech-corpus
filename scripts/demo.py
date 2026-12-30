@@ -11,7 +11,8 @@ With SERVER (the site running on the speech corpus), Browse All's speech side, a
 from it as OUT/browse/ (the collections) and OUT/browse/<collection>/ (each one's recordings), links made local.
 
 OUT/data/works.json        [[ident, name, platform, origin, source, deep_link, link_status, date, alt_urls, duration]]
-OUT/data/lines/<w>.json    {meta: {...}, lines: [[start, end, manx, english, confidence, speaker, [word start cs]]]}
+OUT/data/lines/<w>.json    {meta: {...}, lines: [[start, end, manx, english, confidence, speaker, [word start cs],
+                           [word confidence]]]}, the last on AI lines only
 OUT/data/<gv|en>/<k>.json  {term: [work, line, position, confidence, ...]}: the postings of every term whose first two
                            characters are k (confidence -1 for human lines, -2 for AI lines a person has
                            checked), so a query fetches a few small files
@@ -95,9 +96,11 @@ def main(out, client, base, data, server=None):
     for m in sorted(data.rglob("manifest.json.txt")):
         meta = json.loads(m.read_text(encoding="utf-8"))
         doc = list(csv.DictReader(open(m.parent / "document.csv", encoding="utf-8")))
-        starts = collections.defaultdict(list)
+        starts, sure = collections.defaultdict(list), collections.defaultdict(list)
         for x in csv.DictReader(open(m.parent / "words.csv", encoding="utf-8")):
             starts[int(x["line"])].append(round(float(x["start"]) * 100) if x["start"] else -1)
+            if x.get("confidence"):
+                sure[int(x["line"])].append(int(x["confidence"]))
         w = len(works)
         works.append([meta["ident"], meta["name"], meta["platform"], meta["origin"], meta.get("source"),
                       meta.get("deep_link"), meta["link_status"], meta.get("createdCircaStart"), meta.get("alt_urls", []),
@@ -106,7 +109,7 @@ def main(out, client, base, data, server=None):
         for li, row in enumerate(doc):
             conf = int(row["Confidence"]) if row["Confidence"] else -1 if row["Origin"] == "human" else -2
             lines.append([float(row["SubStart"]), float(row["SubEnd"]), row["Manx"], row.get("English") or "", conf,
-                          row["Speaker"], starts[li]])
+                          row["Speaker"], starts[li]] + ([sure[li]] if sure[li] else []))
             for lang, text in (("gv", row["Manx"]), ("en", row.get("English") or "")):
                 for pos, word in enumerate(text.split()):
                     if term := norm(word):
