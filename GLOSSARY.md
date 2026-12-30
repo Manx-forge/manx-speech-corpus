@@ -11,8 +11,18 @@ One piece of audio at one source, with one ID. Each recording has one transcript
 _Avoid_: Work, file, episode
 
 **Segment**:
-A stretch of one recording with a permanent ID, place in the order, and **original cut** (the start and end it was first given). None of these ever change. It is the smallest thing a person can check. The times shown to readers follow its words, so they can differ from the original cut.
+A stretch of one recording with a permanent ID, place in the order, and **original cut** (the start and end it was first given). None of these change, except once, in Step 4 of the upgrade. It is the smallest thing a person can check. The times shown to readers follow its words, so they can differ from the original cut.
 _Avoid_: Line, utterance, clip
+
+**Speaker turn**:
+A stretch of a recording in which one person speaks. From Step 4 of the upgrade it is cut into segments, each with one speaker.
+_Avoid_: Paragraph, speaker segment
+
+**Speaker**:
+One voice within one recording, as "Speaker 1". The same number in two recordings does not mean the same person. A name is given only if the recording's published details give it.
+
+**Language**:
+What is spoken in a segment: Manx, English or mixed. Spoken English is part of the transcript, not a translation.
 
 **Machine text**:
 The words the speech recogniser produced for a segment. It is kept even when a person has corrected the segment.

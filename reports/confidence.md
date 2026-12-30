@@ -60,5 +60,5 @@ The words divide in the same way: 83%, 11% and 6%. The site shows each word's co
 python scripts/confidence.py fit      # compares the methods and writes scripts/confidence.json
 python scripts/confidence.py words    # every ASR segment -> asr/word_confidence.tsv; then export.py and punctuate.py
 ```
-The monthly job runs `words` with the stored fit. Refit only when a recogniser changes or the random checks of Step 5 come in (D131).
+The monthly job runs `words` with the stored fit. Refit only when a recogniser changes or the random checks of Step 6 come in (D131).
 The interviews' decodes are in `asr_interviews/` in the data folder, apart from the corpus's (`ASR_WORK`, see `scripts/asr.py`).

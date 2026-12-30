@@ -7,6 +7,7 @@
 Step 2 (punctuation) was accepted and merged on 2026-12-30 (D116, D117).
 Step 3 (confidence) was accepted and merged on 2026-12-30 (D118–D133): results in `reports/confidence.md`. Still open: the Manx text
 of the site's note on confidence (`confidenceText.ts` in the fork), and whether pairs such as *cabbyl*/*cabbil* are spelling variants.
+**Next step:** Step 4, better transcripts (D134–D151). Its spec is not written yet. The correction tool is now Step 5.
 `scripts/punctuate.py` must run after every export; the monthly job does it. The model is in `models/punctuation/` in the data folder.
 **Waiting on the licence:** PR #3's converted corrections are in `work/step1/corrections/` in the data folder. They stay out of
 Git until its author and Culture Vannin agree (D73). To publish them then, copy the file to `corrections/` and push.
@@ -137,7 +138,7 @@ phrase). The site hosts no audio, because of storage and licensing.
 | D11 | Broken links | Keep a register of broken or missing links and metadata. LearnManx app dumps (the spoken dictionary) have no public URL. Others will be remediated later. Add an **automated periodic link checker**. |
 | D12 | Link rot | Check periodically and keep archive.org fallbacks. |
 | D13 | Rights | The corpus is a Culture Vannin resource, so there is no rights concern for transcripts. |
-| D14 | Speakers | Anything already shown publicly online may be shown. There are no speaker labels and no diarisation. |
+| D14 | Speakers | Anything already shown publicly online may be shown. There are no speaker labels and no diarisation. The second part is replaced by D139. |
 | D15 | Metadata | The csv/tsv files in Manx_Resources are everything we have. |
 | D16 | Scope | **Everything.** Aim for all Manx speech on the web. Anything missing from the master TSV gets added to it. |
 | D17 | Existing 23 works | Integrate them into our data, UI and metadata. Human alignments take priority over ASR. |
@@ -147,7 +148,7 @@ phrase). The site hosts no audio, because of storage and licensing.
 | D21 | Human transcripts | Re-align everything with `timestamper` so the whole corpus has one format and status flags. |
 | D22 | No-URL sources | Keep them. Show the source name with no link, plus the human/AI flag. |
 | D23 | v1 scope | v1 is the audio we have now. Automated discovery comes later. **Contribute** flow: a member checks whether we have a source; if not, they submit it with timestamps, and we point them to the timestamper on gaelgai.im. |
-| D24 | Units | One work per recording. Lines are the human transcript lines; for ASR, the existing `all_utts` segments, which are also the Whisper decode units. |
+| D24 | Units | One work per recording. Lines are the human transcript lines; for ASR, the existing `all_utts` segments, which are also the Whisper decode units. Replaced by D135 for AI text. |
 | D25 | Link target | First matched word minus about 1 s, floored to whole seconds. |
 | D26 | Site | A branch of `manx-corpus-search`. Two main nav links, **Text** and **Speech**, plus a **Contribute** page. Delivered as a working version David can open in his browser. |
 | D27 | Repo | Public, in the **Manx-forge** GitHub org (Chris and David are both members). |
@@ -164,13 +165,13 @@ phrase). The site hosts no audio, because of storage and licensing.
 | D38 | Red segments | ~~Show the TDNN text instead of Whisper's.~~ Superseded 2026-10-04 (Chris): rescoring (P3b) picks every segment's text. |
 | D39 | Embargoed audio | `Manx_Resources/embargoed/` (e.g. the Triskelion documentary tracks) is **never** included, whatever D16 says, until Chris lifts the embargo. |
 | D40 | Hosting (David + Chris, 2026-10-06) | **Now:** speech at `speech.gaelg.im` on GitHub Pages (the demo, built at the domain's root); David adds a Cloudflare CNAME to `manx-forge.github.io`. Text and speech sites link to each other. His droplet (2 GB, nearly full) takes nothing. **Not manx-ai** (Chris, 2026-10-06): it is gaelgai.im's nginx front (1 CPU, 1.9 GB, no Docker; the work runs on cassini), so the real server would have to run on cassini behind it. It could be done, but it would be built now and again after the PhD, on hardware only Chris can reach (against David's bus-factor aim). Pages costs no migration. Its limits, accepted for a first draft: phrase search only (not the site's query language), no date filters, the search logic duplicated in `demo/speech-api.js`, and Browse All a snapshot. Bring the real server forward only if full search is needed soon. **Later** (when gaelgai.im leaves university hardware at the end of Chris's PhD): Chris hosts both on one VPS (4–8 GB RAM; the corpus keeps its index in RAM), the merged `speech` branch serves text and speech at corpus.gaelg.im, and `OPERATIONS.md` passes to Chris with David as backup. Links on corpus.gaelg.im are a PR upstream plus David's `deploy-image.yml` run (Chris has read access only). |
-| D41 | Upgrade order (Chris, 2026-12-29) | IDs → punctuation → confidence → correction tool → volunteer test and launch → translation. Confidence stays before corrections (Chris). See `UPGRADE.md`. |
+| D41 | Upgrade order (Chris, 2026-12-29) | IDs → punctuation → confidence → correction tool → volunteer test and launch → translation. Confidence stays before corrections (Chris). See `UPGRADE.md`. Better transcripts now come before the correction tool: D134. |
 | D42 | Data folder (Chris, 2026-12-29) | It stays at `Manx_Resources/manx_speech_corpus/`, because `gv-mt` and `manx_tts` read from it there. |
 | D43 | Corrections store (Chris, 2026-12-29) | One file per recording in this repo, applied on top of the export by a stage that runs in GitHub Actions and on Titan. `OpenData/` stays generated, so the monthly export cannot overwrite a correction. |
 | D44 | Origin and status (Chris, 2026-12-29) | Two fields: origin (`human` or `asr`) never changes; status is `unchecked` or `checked`. No `approved`, since every correction is reviewed before merging. Human lines can be corrected too. |
-| D45 | Segments (Chris, 2026-12-29) | IDs and boundaries are frozen, with no splitting or merging. A later ASR model replaces the text of unchecked segments only. |
+| D45 | Segments (Chris, 2026-12-29) | IDs and boundaries are frozen, with no splitting or merging. A later ASR model replaces the text of unchecked segments only. One exception: D134. |
 | D46 | Linear and Symphony (Chris, 2026-12-29) | Used for the upgrade, one agent at a time. No release script: Chris moves tickets to Todo. Reverses part of D2. |
-| D47 | Punctuation (Chris, 2026-12-29) | A model trained mainly on existing punctuated Manx, in its own public repo. Claude is a comparison only, never run over the whole corpus. Also applied to the normalised human lines. |
+| D47 | Punctuation (Chris, 2026-12-29) | A model trained mainly on existing punctuated Manx, in its own public repo. Claude is a comparison only, never run over the whole corpus. Also applied to the normalised human lines. One exception: D144. |
 | D48 | Machine translation (Chris, 2026-12-29) | Allowed with `gv-mt` R7, always labelled, never replacing human English. Reverses part of D7. |
 | D49 | Correction service (Chris, 2026-12-29) | A Cloudflare Worker, not a university VM: it outlives the PhD and needs no VM approval. |
 | D50 | Gold set (Chris, 2026-12-29) | About 400 random segments transcribed from blank, for confidence and punctuation. Needed because Whisper trained on about 70% of the ASR segments, and Loayr-v2 has no Manx Radio. |
@@ -184,13 +185,13 @@ phrase). The site hosts no audio, because of storage and licensing.
 | D58 | Removal (Chris, 2026-12-29) | Takes a recording off the site, search and exports. History is rewritten only for a legal or serious personal request, and we say so plainly. |
 | D59 | Where corrections are applied (Chris, 2026-12-29) | When the site is built. `OpenData/` on `main` stays generated and never contains a correction, so nothing pushes corrected files back and the original text is always kept. The README says so and gives the command that applies them. Refines D43. |
 | D60 | Words outside a segment (Chris, 2026-12-29) | An edit may include words spoken in the gap up to the neighbouring segments. ID, order and original cut stay frozen; displayed times follow the words. Refines D45. |
-| D61 | Segment IDs (Chris, 2026-12-29) | In `document.csv`. ASR segments keep theirs; human lines are numbered in order. IDs are plain text. The export fails if a published ID would disappear or its cut change, compared with the last published version. |
+| D61 | Segment IDs (Chris, 2026-12-29) | In `document.csv`. ASR segments keep theirs; human lines are numbered in order. IDs are plain text. The export fails if a published ID would disappear or its cut change, compared with the last published version. One exception: D134. |
 | D62 | No speech (Chris, 2026-12-29) | An edit with empty text. The segment keeps its ID and counts as checked, but is hidden from the site and search. |
 | D63 | Correction record (Chris, 2026-12-29) | One row per segment, the latest accepted one replacing the last; Git keeps the history. Segment ID, edit or confirmation, new text, text the contributor saw, optional nickname, date, random check or not. |
 | D64 | Corrected text (Chris, 2026-12-29) | Shown exactly as typed, capitals and punctuation included. |
 | D65 | Checked badge (Chris, 2026-12-29) | "AI · checked", with no percentage. Otherwise the site is unchanged in Step 1. |
 | D66 | Reach of a removal (Chris, 2026-12-29) | Every current file in this repo, and the monthly job must not bring the recording back. The public list holds only ID and date. The archived repos and Titan's files are a manual checklist. Refines D58. |
-| D67 | Word times after an edit (Chris, 2026-12-29) | Unchanged words keep their times; new or changed words have none until Step 4 builds realignment. |
+| D67 | Word times after an edit (Chris, 2026-12-29) | Unchanged words keep their times; new or changed words have none until Step 5 builds realignment. |
 | D68 | Checked lines in search (Chris, 2026-12-29) | A checked AI line ranks with human lines and passes any confidence filter, but still counts as AI under "Transcribed by". |
 | D69 | Confirmations (Chris, 2026-12-29) | A confirmation stores the exact words confirmed, so a later ASR model cannot change them. |
 | D70 | English beside corrected Manx (Chris, 2026-12-29) | Human English stays as it is. Step 1 corrections are Manx only. |
@@ -233,7 +234,7 @@ phrase). The site hosts no audio, because of storage and licensing.
 | D107 | Write what is heard (Chris, 2026-12-29) | The form actually said (*t'eh* or *ta eh*), with the speaker's own mutations and grammar. Numbers as words. The dictionary decides how a word is spelled, not which word was said. |
 | D108 | *Fockleyr Noa* (Chris, 2026-12-29) | Added to D103's list, after Phil Kelly and before Cregeen. |
 | D109 | Gold set: publishing (Chris, 2026-12-29) | Out of Git until Step 3 is finished. Then the punctuation tool adds the marks, and the segments go in as corrections marked as random checks. |
-| D110 | Spelling guide (Chris, 2026-12-29) | `docs/SPELLING.md`, drafted by Claude and corrected by Chris before the gold set starts. Contributors see it in Step 4. |
+| D110 | Spelling guide (Chris, 2026-12-29) | `docs/SPELLING.md`, drafted by Claude and corrected by Chris before the gold set starts. Contributors see it in Step 5. |
 | D111 | Spelling guide: open points (Chris, 2026-12-29) | *Well*, *so* and similar are words, not fillers. *Gynsagh* and *gynsaghey*, *Mannin* and *Vannin*: write the one heard. *Ç* is optional. Place names not in the dictionary follow the text corpus. A mutation that is hard to hear gets the form the grammar expects. |
 | D112 | Recordings with another recording's transcript (found 2026-12-29) | In 38 recordings, all or some of the 642 segments cut before October (0.4% of the ASR segments) are of a different recording: the shared dataset `all_long` has another recording under the same ID. All their AI text was taken off on 2026-12-29 (Chris), and they stay listed as having no transcript. On 2026-12-30 they were transcribed again from the right audio (batch `20261229`, 1,624 segments), and every clip was matched to its recording. New segments are numbered on from the wrong ones, which are never used again (`registers/wrong_audio.tsv`). Their alignments are in `align/asr_again`. |
 | D113 | No manual transcription (Chris, 2026-12-29) | Nobody can transcribe or check a gold set now. Replaces D96–D99, D104–D106 and D109. Step 3 uses human transcripts that Whisper was not trained on: the clean Loayr-v2 sets, and untrained recordings among the human ones (to be confirmed). None is Manx Radio, so its confidence stays untested. |
@@ -250,13 +251,31 @@ phrase). The site hosts no audio, because of storage and licensing.
 | D124 | Order with Step 2 (Chris, 2026-12-30) | Decoding and fitting go ahead now. Changes to the corpus and site wait until Step 2 is merged. |
 | D125 | New colour bands (Chris, 2026-12-30) | Aim for green from 90 and red below 80, on the calibrated numbers. In the pilot: 52% green, 29% amber, 19% red, with 95%, 85% and 67% of words right. Chris signs off the final figures after the fit. Replaced by D132. |
 | D126 | Confidence of each word (Chris, 2026-12-30) | A new column in `words.csv`, blank for human words. The segment's figure stays in `document.csv`. |
-| D127 | Highlighting doubtful words (Chris, 2026-12-30) | Left to Step 4. Step 3 only stores the numbers. Replaced by D133. |
+| D127 | Highlighting doubtful words (Chris, 2026-12-30) | Left to Step 5. Step 3 only stores the numbers. Replaced by D133. |
 | D128 | Search order and filter (Chris, 2026-12-30) | Both work as before, on the new numbers. Old links with a confidence floor are not converted. |
 | D129 | Segments over 30 s (Chris, 2026-12-30) | Every word gets the same confidence, from agreement alone, because there is no word evidence. |
 | D130 | If the interviews and Loayr disagree (Chris, 2026-12-30) | Fit on both, each set counting equally. If the interviews are still more than 5 points out, publish the fit on Loayr alone and state the interview result as a limit. |
-| D131 | Refitting (Chris, 2026-12-30) | Monthly episodes use the stored fit. It is refitted only when a recogniser changes or Step 5's random checks come in. Each manifest records the version of the fit. |
+| D131 | Refitting (Chris, 2026-12-30) | Monthly episodes use the stored fit. It is refitted only when a recogniser changes or Step 6's random checks come in. Each manifest records the version of the fit. |
 | D132 | Colour bands (Chris, 2026-12-30) | Green from 80, amber 60–79, red below 60, for lines and words. Held-out Loayr: 91%, 72% and 52% of words right. Replaces D125. |
 | D133 | Each word's confidence on the site (Chris, 2026-12-30) | Shown on pointing at or tapping an AI word; amber and red words are lightly shaded. Replaces D127. |
+| D134 | Better transcripts: a new Step 4 (Chris, 2026-12-30) | Speakers, English and sentences, with the method used for the Triskelion transcripts, before the correction tool. All AI segments get new cuts and IDs once, then are frozen again. No corrections are published yet, so it costs least now. PR #3's are carried over by hand. An exception to D45 and D61; changes D41's order. |
+| D135 | What a segment is (Chris, 2026-12-30) | One speaker's words, cut at a sentence end or a long pause. The longer speaker turn is used only for recognition. Replaces D24 for AI text. |
+| D136 | Spoken English (Chris, 2026-12-30) | Stays in the transcript, with a new language field: Manx, English or mixed. Never in the `English` column, which holds translations. English search finds it, and projects that use the corpus as Manx can skip it. |
+| D137 | Unclear language (Chris, 2026-12-30) | Keep the Manx text and mark the segment mixed. Losing real Manx to invented English is worse than some English spelled as Manx. |
+| D138 | Songs and noise (Chris, 2026-12-30) | Song words are kept as recognised. Segments that are only noise or repeated loops are hidden. Nothing is marked by hand. |
+| D139 | Speakers (Chris, 2026-12-30) | Speaker 1, Speaker 2 and so on, within one recording only. No voice matching between recordings. A name is used only where the recording's published details give it. Replaces the second part of D14. |
+| D140 | Showing speakers (Chris, 2026-12-30) | The label appears when the speaker changes, and not at all in a recording with one speaker. |
+| D141 | Step 4 pilot (Chris, 2026-12-30) | The six interviews, the Loayr-v2 tests, and 5 hours of corpus audio with conversation and English in it: Manx Radio 2, Learn Manx 1.5, YouTube 1, SaySomething 0.5. |
+| D142 | Judging the pilot (Chris, 2026-12-30) | Chris reads about 30 passages with audio, in three unlabelled versions: today's, the new one, and the new one with Claude. |
+| D143 | Pilot pass mark (Chris, 2026-12-30) | Interviews: missing words from 47% to 35% or less, and a lower word error rate. Loayr-v2: no higher word error rate, and at most 2% of segments labelled English. Chris finds the new version better or no worse in at least 25 of 30 passages. Otherwise today's transcripts stay. |
+| D144 | What Claude may change (Chris, 2026-12-30) | Doubtful segments only: choose between the recognisers' versions, correct names, and fix English written as Manx or the reverse. No free rewriting. Every edit is stored beside the original. An exception to D47. |
+| D145 | Keeping the Claude pass (Chris, 2026-12-30) | Only if Chris prefers it to the version without Claude in at least 20 of 30 passages, and the error rate does not rise. |
+| D146 | Labelling Claude's edits (Chris, 2026-12-30) | Origin stays `asr`. The data records which segments Claude changed, and one sentence on the recording's page says so. |
+| D147 | The old AI text and IDs (Chris, 2026-12-30) | They leave the site, but stay in Git history and in a copy in the data folder. A one-time exception to never overwriting the machine text. |
+| D148 | Human transcripts in Step 4 (Chris, 2026-12-30) | Words never change. Those with more than one line get speakers, better lines and new IDs. Single-line ones, and those with English beside each line, keep their lines and IDs. |
+| D149 | English segments in search (Chris, 2026-12-30) | Badge "AI · English" with no percentage, ranked below Manx segments that have one, and hidden when a minimum confidence is set. Mixed segments keep a figure, with a note that it is less certain. |
+| D150 | Who builds Step 4 (Chris, 2026-12-30) | Claude in an interactive session, with no Linear tickets, as in D94. Claude submits only the GPU jobs listed in an approved spec. Chris approves the full run separately, after the pilot. |
+| D151 | Publishing Step 4 (Chris, 2026-12-30) | Every source at once, after Chris accepts the local site. The monthly job changes method then, without the Claude pass, which Claude runs later on new episodes. The run of 1 January 2027 uses the old method, and the full run replaces its transcripts. |
 
 ## Design
 

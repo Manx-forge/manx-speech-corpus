@@ -1,6 +1,7 @@
 # Upgrade plan: a corpus people can correct
 
-Agreed with Chris on 2026-12-29. The decisions are D41–D58 in [PLAN.md](PLAN.md). The terms are in [GLOSSARY.md](../GLOSSARY.md).
+Agreed with Chris on 2026-12-29. The decisions are D41–D58 in [PLAN.md](PLAN.md).
+Step 4 was added on 2026-12-30, and the later steps moved up by one. The specs of Steps 1 to 3 use the old numbers. The terms are in [GLOSSARY.md](../GLOSSARY.md).
 
 **Goal:** turn the machine transcripts into a source of truth: punctuated, with honest confidence, correctable by fluent
 speakers, and translated.
@@ -9,7 +10,7 @@ This is many sessions of work. Steps run in order, and the next one starts only 
 step gets its own grilling, spec and tickets, so details such as file formats are settled there and not here.
 
 ## Rules for every step
-- Never overwrite the machine text, and never accept a correction automatically.
+- Never overwrite the machine text (Step 4 replaces it once, D147), and never accept a correction automatically.
 - Existing links and search keep working. The live site changes only when Chris accepts a step.
 - No secrets or personal contact details in Git.
 - Interface text goes in one strings file, English and Manx. Leave the Manx blank for Chris.
@@ -18,7 +19,7 @@ step gets its own grilling, spec and tickets, so details such as file formats ar
 ## Step 1: IDs, status, corrections store, removal switch
 Details are in D59–D76.
 - Every segment gets a permanent ID, in `document.csv`. ASR segments keep the IDs they have (`0101829-001`), and human lines
-  are numbered in order. The order and original cut are frozen: no splitting or merging. The export fails if a published ID
+  are numbered in order. The order and original cut are frozen: no splitting or merging (Step 4 makes one exception, D134). The export fails if a published ID
   would disappear or its cut change.
 - Origin and status become separate fields.
 - Corrections live in one file per recording, keyed by segment ID, recording whether each was an edit or a confirmation.
@@ -67,7 +68,32 @@ Details are in D118–D131.
 recordings against raw agreement; every ASR word has a confidence, with the method's version recorded; the colour bands
 (D37) are reset and signed off; refitting is one command.
 
-## Step 4: Correction tool (Manx only)
+## Step 4: Better transcripts
+Details are in D134–D151. The aim is what the Triskelion transcripts have: one speaker and one sentence to a line, and English written as English.
+Only that job's code is reused, never its audio or text (D39).
+- Split each recording into speaker turns. Recognise whole turns, with second decodes of very short and long ones, and rescore as now.
+- Write spoken English as English, from the standard Whisper. It can turn Manx into fluent English, so a second check has to agree.
+  When it is unclear, keep the Manx and mark the segment mixed.
+- Punctuate each turn, align its words, then cut it into segments at sentence ends and long pauses.
+- All AI segments get new cuts and IDs, once. They are then frozen again. PR #3's corrections are carried over by hand.
+- Human words never change. The 474 human recordings with more than one line get speakers and better lines, except those with
+  English beside each line.
+- **Pilot first:** the six interviews, the Loayr-v2 tests, and 5 hours of corpus audio (Manx Radio 2, Learn Manx 1.5, YouTube 1,
+  SaySomething 0.5), with and without a limited Claude pass. Chris compares about 30 passages without knowing which version is which.
+- New cuts alone are not enough: about 86% of the interviews' missing words are inside existing segments.
+- **Then confidence:** refit it, because the segments and the candidate texts change. Decode the interviews and Loayr-v2 the new way first, and
+  check the colour bands (D132) again.
+- **Then punctuation:** run the tool again over everything, leaving English segments alone. Retrain it only if the pilot reads badly.
+- The full run is 309 hours of audio, very roughly 160 GPU-hours. The pilot gives a real figure, and Chris approves the run after it.
+
+**The pilot passes when:** missing words in the interviews fall from 47% to 35% or less; word error rate is lower on the interviews and no
+higher on Loayr-v2; at most 2% of Loayr-v2 segments are labelled English; and Chris finds the new version better or no worse in at least 25 of
+30 passages. If not, today's transcripts stay and Chris decides what to try next.
+
+**Done when:** every source is on the new method; no human word has changed; confidence is refitted and punctuation rerun, each with its
+version recorded; the monthly job uses the new method; Chris has accepted it on the local site, and it is published in one go.
+
+## Step 5: Correction tool (Manx only)
 **The contributor sees** an "Improve this transcript" button on each recording. For each segment: play, slow down, repeat,
 an edit box, **Save** and **This is correct**, with buttons for *ç* and *Ç*. Low-confidence words are highlighted, and
 filters show low-confidence or unchecked segments. Edits stay in the browser until **Send**, with a count of those waiting.
@@ -88,7 +114,7 @@ works well on a phone.
 malformed and script-containing submissions are refused in tests; with the service down, the corpus works and unsent edits
 are kept.
 
-## Step 5: Volunteer test, then launch
+## Step 6: Volunteer test, then launch
 - One fluent volunteer uses a test link on their own device. The author of PR #3 is the first person to ask.
 - Fix what stops or confuses them, then open the tool to everyone.
 - After the first batch of random checks, re-test confidence and refit if needed.
@@ -96,7 +122,7 @@ are kept.
 **Needed first:** the ethics answer (before the volunteer test), the licence, and a second reviewer (before launch). Until
 there is a second reviewer, a monthly issue lists the corrections waiting.
 
-## Step 6: Translation
+## Step 7: Translation
 - Translate segments that have no human English with our own `gv-mt` model (R7), labelled as machine-made. Never replace
   human English.
 - Record which version of the Manx each was made from. When the Manx changes, mark it stale and redo it.
