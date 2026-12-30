@@ -1,4 +1,4 @@
-Speaker,Manx,SubStart,SubEnd,Origin,Confidence
-,s'laik lhiam cloie gamman,1.21,3.58,asr,80
-,as neesht s'laik lhiam geaishtagh rish,4.36,8.47,asr,100
-,kiaull ny drammaghyn radio,9.10,13.24,asr,50
+Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+sps-42445-000001,,s'laik lhiam cloie gamman,1.21,3.58,asr,80,1.00,3.77
+sps-42445-000002,,as neesht s'laik lhiam geaishtagh rish,4.36,8.47,asr,100,4.18,8.69
+sps-42445-000003,,kiaull ny drammaghyn radio,9.10,13.24,asr,50,8.89,13.43

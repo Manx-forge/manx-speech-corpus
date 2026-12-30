@@ -1,67 +1,67 @@
-Speaker,Manx,SubStart,SubEnd,Origin,Confidence
-,just say juan as yn juan the house,1.27,4.72,asr,34
-,ta juan ayns yindyssagh ta juan ayns y thie,5.35,9.55,asr,86
-,the house ta mee ayns y thie juan sy howse ta juan ayns y,9.91,14.50,asr,69
-,juan was in the house,16.00,19.42,asr,19
-,va juan dooyrt va juan ayns y thie,20.17,24.40,asr,67
-,juan ayns y thie doo yindyssagh,25.39,31.30,asr,61
-,howl just say dollan was in port st mary,32.20,35.59,asr,45
-,but breeshey was in the house,36.19,39.70,asr,100
-,so dollan was in port st mary,40.63,42.76,asr,90
-,dollan ayns purt le moirrey,44.05,46.96,asr,89
-,was dollan was in port st mary,48.37,51.25,asr,88
-,mary dollan,53.65,55.75,asr,18
-,purt le moirrey dollan ayns,57.37,62.47,asr,82
-,purt le moirrey feer vie,63.25,65.26,asr,100
-,boat agh bwooise wales in her house,65.71,69.04,asr,92
-,va breeshey ayns thie,69.88,72.16,asr,92
-,whitby but breeshey was in the house,73.03,75.58,asr,89
-,yn oyr dy fo'n breeshey was in the house attey,76.18,81.37,asr,38
-,va brishey ayns thie aaght perfect,82.00,85.48,asr,75
-,agh va breeshey ayns y thie eck,86.11,88.48,asr,90
-,in port st mary va dollan ayns purt le moirrey,89.29,92.11,asr,76
-,but breeshey was in her house agh va breeshey,92.83,96.01,asr,100
-,ayns y thie eck moghrey jiu,96.31,100.24,asr,55
-,as this morning this afternoon,101.50,105.01,asr,52
-,fastyr jiu fastyr jiu so fastyr afternoon jiu ta day,105.88,111.46,asr,100
-,afternoon idea this afternoon fastyr jiu,112.36,115.90,asr,80
-,bee eh so chouds sea in my pub this afternoon,117.58,122.41,asr,56
-,va shin ayns y thie-lhionney,124.90,127.18,asr,89
-,fastyr jiu shen eh va shin ayns y thie-lhionney fastyr jiu,128.68,132.67,asr,100
-,chouds sea in douglas this afternoon but,133.54,137.20,asr,93
-,in port erin now so in douglas afternoon,138.19,142.03,asr,78
-,va shin ayns doolish,143.62,145.99,asr,95
-,fastyr jiu briwnys in the douglas in douglas,147.49,152.02,asr,48
-,va shin ayns doolish fastyr jiu but agh,152.77,157.75,asr,100
-,in port erin now va shin,159.25,161.89,asr,81
-,ayns purt chiarn,162.79,165.52,asr,100
-,nish as,166.27,167.50,asr,41
-,in port erin now agh ta shen,169.81,177.61,asr,52
-,ayns purt chiarn nish gard,179.11,184.12,asr,100
-,so in douglas this afternoon,184.72,186.76,asr,100
-,va shin ayns doolish fastyr jiu,187.33,189.76,asr,100
-,but in port erin now agh ta shin ayns purt chiarn nish,190.27,195.16,asr,100
-,it was very this afternoon but it was colden us this morning so it was very this afternoon but it was this morning,197.47,206.17,asr,71
-,v'eh feer cheh,207.13,210.16,asr,100
-,moghrey jiu this afternoon fastyr jiu fastyr jiu boat,211.78,217.03,asr,81
-,it was colden us this morning feayr dy liooar,218.35,222.55,asr,84
-,moghrey jiu feer vie it was very this afternoon but it's cold this morning,224.41,230.17,asr,70
-,feer cheh fastyr jiu good,232.39,235.78,asr,96
-,agh v'eh feayr,237.01,239.68,asr,50
-,moghrey jiu ec slaynt v'eh feer cheh fastyr jiu agh v'eh feayr dy liooar moghrey jiu,241.30,247.63,asr,98
-,so it was very hot this afternoon but it was cold this morning,248.50,252.04,asr,62
-,so how just say ta mee good,252.79,258.13,asr,35
-,choud's va mee good,258.94,262.39,asr,52
-,ta oie am not cha nel mee dooyrt,263.95,268.75,asr,51
-,cha row mee,273.16,274.81,asr,36
-,cha row cha row mee so vannee,275.41,278.74,asr,19
-,cha row mee ta mee,280.36,283.30,asr,100
-,cha nel mee not so,284.59,287.05,asr,67
-,hie in the pub yesterday,288.16,291.22,asr,56
-,yesterday cha row mee,293.29,295.36,asr,75
-,ayns thie-lhionney jea,296.38,299.32,asr,92
-,hug yesterday was cha row mee,302.44,311.14,asr,53
-,yn thie-lhionney jea feer vie cha row mee ayns y thie-lhionney jeh,312.25,318.25,asr,97
-,was thie ayd cha row mee skee,319.27,321.58,asr,71
-,va mee skee shen eh cha row mee ayns y thie-lhionney jea,324.07,327.79,asr,100
-,was in yesterday va mee skee hie as thie ayd,328.24,331.51,asr,57
+Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+091123-001,,just say juan as yn juan the house,1.27,4.72,asr,34,1.15,4.91
+091123-002,,ta juan ayns yindyssagh ta juan ayns y thie,5.35,9.55,asr,86,5.14,9.77
+091123-003,,the house ta mee ayns y thie juan sy howse ta juan ayns y,9.91,14.50,asr,69,9.91,14.72
+091123-004,,juan was in the house,16.00,19.42,asr,19,15.61,19.43
+091123-005,,va juan dooyrt va juan ayns y thie,20.17,24.40,asr,67,19.96,24.62
+091123-006,,juan ayns y thie doo yindyssagh,25.39,31.30,asr,61,25.24,31.49
+091123-007,,howl just say dollan was in port st mary,32.20,35.59,asr,45,31.99,35.78
+091123-008,,but breeshey was in the house,36.19,39.70,asr,100,35.98,39.89
+091123-009,,so dollan was in port st mary,40.63,42.76,asr,90,40.39,42.95
+091123-010,,dollan ayns purt le moirrey,44.05,46.96,asr,89,43.81,47.15
+091123-011,,was dollan was in port st mary,48.37,51.25,asr,88,48.19,51.47
+091123-012,,mary dollan,53.65,55.75,asr,18,53.47,55.94
+091123-013,,purt le moirrey dollan ayns,57.37,62.47,asr,82,57.10,62.66
+091123-014,,purt le moirrey feer vie,63.25,65.26,asr,100,63.01,65.45
+091123-015,,boat agh bwooise wales in her house,65.71,69.04,asr,92,65.56,69.23
+091123-016,,va breeshey ayns thie,69.88,72.16,asr,92,69.64,72.38
+091123-017,,whitby but breeshey was in the house,73.03,75.58,asr,89,72.88,75.77
+091123-018,,yn oyr dy fo'n breeshey was in the house attey,76.18,81.37,asr,38,75.94,81.59
+091123-019,,va brishey ayns thie aaght perfect,82.00,85.48,asr,75,81.76,85.67
+091123-020,,agh va breeshey ayns y thie eck,86.11,88.48,asr,90,85.90,88.67
+091123-021,,in port st mary va dollan ayns purt le moirrey,89.29,92.11,asr,76,88.78,92.30
+091123-022,,but breeshey was in her house agh va breeshey,92.83,96.01,asr,100,92.59,96.20
+091123-023,,ayns y thie eck moghrey jiu,96.31,100.24,asr,55,96.31,100.46
+091123-024,,as this morning this afternoon,101.50,105.01,asr,52,101.29,105.20
+091123-025,,fastyr jiu fastyr jiu so fastyr afternoon jiu ta day,105.88,111.46,asr,100,105.70,111.65
+091123-026,,afternoon idea this afternoon fastyr jiu,112.36,115.90,asr,80,112.15,116.12
+091123-027,,bee eh so chouds sea in my pub this afternoon,117.58,122.41,asr,56,117.58,122.60
+091123-028,,va shin ayns y thie-lhionney,124.90,127.18,asr,89,124.69,127.40
+091123-029,,fastyr jiu shen eh va shin ayns y thie-lhionney fastyr jiu,128.68,132.67,asr,100,128.44,132.89
+091123-030,,chouds sea in douglas this afternoon but,133.54,137.20,asr,93,133.33,137.42
+091123-031,,in port erin now so in douglas afternoon,138.19,142.03,asr,78,137.98,142.22
+091123-032,,va shin ayns doolish,143.62,145.99,asr,95,143.41,146.18
+091123-033,,fastyr jiu briwnys in the douglas in douglas,147.49,152.02,asr,48,147.28,152.06
+091123-034,,va shin ayns doolish fastyr jiu but agh,152.77,157.75,asr,100,152.56,157.97
+091123-035,,in port erin now va shin,159.25,161.89,asr,81,159.04,162.08
+091123-036,,ayns purt chiarn,162.79,165.52,asr,100,162.61,165.71
+091123-037,,nish as,166.27,167.50,asr,41,166.06,168.50
+091123-038,,in port erin now agh ta shen,169.81,177.61,asr,52,169.60,177.83
+091123-039,,ayns purt chiarn nish gard,179.11,184.12,asr,100,178.90,184.31
+091123-040,,so in douglas this afternoon,184.72,186.76,asr,100,184.48,186.95
+091123-041,,va shin ayns doolish fastyr jiu,187.33,189.76,asr,100,187.09,189.95
+091123-042,,but in port erin now agh ta shin ayns purt chiarn nish,190.27,195.16,asr,100,190.06,195.35
+091123-043,,it was very this afternoon but it was colden us this morning so it was very this afternoon but it was this morning,197.47,206.17,asr,71,197.26,206.36
+091123-044,,v'eh feer cheh,207.13,210.16,asr,100,206.86,210.38
+091123-045,,moghrey jiu this afternoon fastyr jiu fastyr jiu boat,211.78,217.03,asr,81,211.57,217.22
+091123-046,,it was colden us this morning feayr dy liooar,218.35,222.55,asr,84,218.14,222.77
+091123-047,,moghrey jiu feer vie it was very this afternoon but it's cold this morning,224.41,230.17,asr,70,224.20,230.39
+091123-048,,feer cheh fastyr jiu good,232.39,235.78,asr,96,232.18,235.97
+091123-049,,agh v'eh feayr,237.01,239.68,asr,50,236.80,239.84
+091123-050,,moghrey jiu ec slaynt v'eh feer cheh fastyr jiu agh v'eh feayr dy liooar moghrey jiu,241.30,247.63,asr,98,241.06,247.85
+091123-051,,so it was very hot this afternoon but it was cold this morning,248.50,252.04,asr,62,248.29,252.26
+091123-052,,so how just say ta mee good,252.79,258.13,asr,35,252.58,258.32
+091123-053,,choud's va mee good,258.94,262.39,asr,52,258.73,262.58
+091123-054,,ta oie am not cha nel mee dooyrt,263.95,268.75,asr,51,263.65,268.94
+091123-055,,cha row mee,273.16,274.81,asr,36,272.08,275.03
+091123-056,,cha row cha row mee so vannee,275.41,278.74,asr,19,275.41,278.93
+091123-057,,cha row mee ta mee,280.36,283.30,asr,100,280.15,283.52
+091123-058,,cha nel mee not so,284.59,287.05,asr,67,284.38,287.27
+091123-059,,hie in the pub yesterday,288.16,291.22,asr,56,287.92,291.44
+091123-060,,yesterday cha row mee,293.29,295.36,asr,75,292.69,295.55
+091123-061,,ayns thie-lhionney jea,296.38,299.32,asr,92,296.17,299.51
+091123-062,,hug yesterday was cha row mee,302.44,311.14,asr,53,302.41,311.36
+091123-063,,yn thie-lhionney jea feer vie cha row mee ayns y thie-lhionney jeh,312.25,318.25,asr,97,312.04,318.47
+091123-064,,was thie ayd cha row mee skee,319.27,321.58,asr,71,319.06,321.77
+091123-065,,va mee skee shen eh cha row mee ayns y thie-lhionney jea,324.07,327.79,asr,100,323.86,328.01
+091123-066,,was in yesterday va mee skee hie as thie ayd,328.24,331.51,asr,57,328.21,331.70

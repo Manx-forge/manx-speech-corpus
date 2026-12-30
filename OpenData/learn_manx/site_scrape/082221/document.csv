@@ -1,10 +1,10 @@
-Speaker,Manx,SubStart,SubEnd,Origin,Confidence
-,kys t'ou how are you dooin,0.52,3.40,asr,0
-,kys t'ou whooinney kys t'ou whooinney,7.66,13.87,asr,86
-,ta mee braew i'm fine,16.30,19.60,asr,74
-,ta mee braew ta mee braew gura mie ayd,20.80,25.63,asr,100
-,ta mee braew gura mie ayd ta mee braew gura mie ayd as uss hene,29.23,36.91,asr,100
-,ta mee braew gura mie ayd as uss hene,42.43,45.16,asr,70
-,ta mee skee ghooinney ta mee skee ghooinney,47.23,54.04,asr,74
-,ta mee mie dy liooar ghooinney well,56.14,59.65,asr,70
-,ta mee mie dy liooar ghooinney,61.78,63.40,asr,100
+Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+082221-001,,kys t'ou how are you dooin,0.52,3.40,asr,0,0.28,3.68
+082221-002,,kys t'ou whooinney kys t'ou whooinney,7.66,13.87,asr,86,7.42,14.18
+082221-003,,ta mee braew i'm fine,16.30,19.60,asr,74,16.06,19.79
+082221-004,,ta mee braew ta mee braew gura mie ayd,20.80,25.63,asr,100,20.59,25.85
+082221-005,,ta mee braew gura mie ayd ta mee braew gura mie ayd as uss hene,29.23,36.91,asr,100,28.99,37.10
+082221-006,,ta mee braew gura mie ayd as uss hene,42.43,45.16,asr,70,38.44,45.47
+082221-007,,ta mee skee ghooinney ta mee skee ghooinney,47.23,54.04,asr,74,46.99,54.35
+082221-008,,ta mee mie dy liooar ghooinney well,56.14,59.65,asr,70,55.90,59.84
+082221-009,,ta mee mie dy liooar ghooinney,61.78,63.40,asr,100,61.57,63.62

@@ -1,7 +1,7 @@
-Speaker,Manx,SubStart,SubEnd,Origin,Confidence
-,folt hair folt,0.64,4.27,asr,44
-,soo sooillyn,6.22,12.97,asr,0
-,sooillyn stone nose stroin beeal,15.58,24.82,asr,0
-,mam,25.93,26.26,asr,0
-,laueyn hands laueyn,52.81,56.50,asr,9
-,bottom tongue cass foot,70.96,76.54,asr,0
+Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+082905-001,,folt hair folt,0.64,4.27,asr,44,0.34,4.49
+082905-002,,soo sooillyn,6.22,12.97,asr,0,6.01,13.19
+082905-003,,sooillyn stone nose stroin beeal,15.58,24.82,asr,0,15.37,25.07
+082905-004,,mam,25.93,26.26,asr,0,25.72,41.99
+082905-005,,laueyn hands laueyn,52.81,56.50,asr,9,52.66,56.75
+082905-006,,bottom tongue cass foot,70.96,76.54,asr,0,70.72,76.73

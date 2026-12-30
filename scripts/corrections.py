@@ -1,0 +1,132 @@
+"""Corrections: accepted edits and confirmations, applied to a copy of OpenData when the site is built (D43, D59).
+
+  python scripts/corrections.py check      the correction files are well-formed and name published segments
+  python scripts/corrections.py apply OUT  OpenData with the corrections on top -> OUT, a new folder
+
+corrections/<recording>.tsv, one row per segment: segment, kind (edit | confirmation), text (empty in an edit: nothing is
+said there, D62), seen (the text the contributor saw), nickname, date, random_check (yes | no). Nothing is quoted.
+A corrected recording's document.csv gains Status (checked | unchecked); without the column, every line is unchecked.
+A checked line has the correction's text and no confidence. Its unchanged words keep their times, the others have none (D67).
+"""
+import csv
+import difflib
+import re
+import shutil
+import sys
+import unicodedata
+from datetime import date
+from pathlib import Path
+
+REPO = Path(__file__).resolve().parents[1]
+DATA = REPO / "OpenData"
+CORRECTIONS = REPO / "corrections"
+COLS = ["segment", "kind", "text", "seen", "nickname", "date", "random_check"]
+
+
+def read(f):
+    with open(f, encoding="utf-8", newline="") as h:
+        return list(csv.DictReader(h))
+
+
+def write(f, cols, rows):
+    with open(f, "w", encoding="utf-8", newline="") as h:
+        w = csv.DictWriter(h, cols, lineterminator="\n")
+        w.writeheader()
+        w.writerows(rows)
+
+
+def problem(r, segments, seen):
+    if r["segment"] not in segments:
+        return f"no segment {r['segment']!r} in this recording"
+    if r["segment"] in seen:
+        return f"segment {r['segment']} repeated"
+    if r["kind"] not in ("edit", "confirmation"):
+        return f"kind {r['kind']!r} is not edit or confirmation"
+    if r["kind"] == "confirmation" and (not r["text"].strip() or r["text"] != r["seen"]):
+        return "a confirmation's text must be the text seen, and not empty"
+    if any(unicodedata.category(c) in ("Cc", "Zl", "Zp") for v in r.values() for c in v):
+        return "control character or line break in a value"
+    if r["random_check"] not in ("yes", "no"):
+        return f"random_check {r['random_check']!r} is not yes or no"
+    try:
+        if date.fromisoformat(r["date"]).isoformat() != r["date"]:
+            raise ValueError
+    except ValueError:
+        return f"date {r['date']!r} is not YYYY-MM-DD"
+
+
+def load():
+    """{work folder under OpenData: {segment: correction}}; exits with every problem found"""
+    folders = {m.parent.name: m.parent for m in DATA.rglob("manifest.json.txt")}
+    out, errs = {}, []
+    for f in sorted(CORRECTIONS.iterdir()) if CORRECTIONS.exists() else []:
+        if f.suffix != ".tsv" or f.stem not in folders:
+            errs.append(f"{f.name}: not a published recording's .tsv")
+            continue
+        head, *lines = f.read_bytes().decode("utf-8").removesuffix("\n").split("\n")
+        if head.split("\t") != COLS:
+            errs.append(f"{f.name}: the header must be {' '.join(COLS)}")
+            continue
+        segments, rows = {r["Segment"] for r in read(folders[f.stem] / "document.csv")}, {}
+        for n, line in enumerate(lines, 1):
+            values = line.split("\t")
+            r = dict(zip(COLS, values))
+            if msg := problem(r, segments, rows) if len(values) == len(COLS) else f"{len(values)} values, not {len(COLS)}":
+                errs.append(f"{f.name} row {n}: {msg}")
+            else:
+                rows[r["segment"]] = r
+        out[folders[f.stem].relative_to(DATA)] = rows
+    if errs:
+        sys.exit("\n".join(errs))
+    return out
+
+
+def retime(text, words):
+    """The new text's words, each with the time of the old word it matches (capitals and punctuation aside)"""
+    def norm(w):
+        return re.sub(r"[^\w]", "", w.lower())
+    new = [dict(word=w, start="", end="", status="unaligned") for w in text.split()]
+    sm = difflib.SequenceMatcher(None, [norm(w["word"]) for w in words], [norm(w["word"]) for w in new], autojunk=False)
+    for a, b, n in sm.get_matching_blocks():
+        for i in range(n):
+            new[b + i] = {**words[a + i], "word": new[b + i]["word"]}
+    return new
+
+
+def apply(out):
+    out = Path(out)
+    corrections = load()
+    if out.exists():
+        sys.exit(f"{out} already exists: give a new folder")
+    shutil.copytree(DATA, out)
+    for folder, rows in corrections.items():
+        doc, words = read(out / folder / "document.csv"), read(out / folder / "words.csv")
+        cols = list(doc[0]) + ["Status"]
+        new_doc, new_words = [], []
+        for i, line in enumerate(doc):
+            own = [w for w in words if w["line"] == str(i)]
+            line["Status"] = "unchecked"
+            if r := rows.get(line["Segment"]):
+                if not r["text"].strip():
+                    continue
+                own = retime(r["text"], own)
+                line.update(Manx=r["text"], Status="checked", Confidence="")
+            new_words += [{**w, "line": len(new_doc), "idx": k} for k, w in enumerate(own)]
+            new_doc.append(line)
+        write(out / folder / "document.csv", cols, new_doc)
+        write(out / folder / "words.csv", list(words[0]), new_words)
+    print(f"corrections: {sum(map(len, corrections.values()))} segments in {len(corrections)} recordings applied -> {out}")
+
+
+def check():
+    corrections = load()
+    print(f"corrections: {sum(map(len, corrections.values()))} segments in {len(corrections)} recordings OK")
+
+
+if __name__ == "__main__":
+    if sys.argv[1:] == ["check"]:
+        check()
+    elif len(sys.argv) == 3 and sys.argv[1] == "apply":
+        apply(sys.argv[2])
+    else:
+        sys.exit(__doc__)

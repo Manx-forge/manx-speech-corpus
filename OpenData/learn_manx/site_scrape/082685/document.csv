@@ -1,9 +1,9 @@
-Speaker,Manx,SubStart,SubEnd,Origin,Confidence
-,vel gaelg ayd ta,0.40,7.72,asr,26
-,ta gaelg aym vel gaelg aym,11.47,14.62,asr,0
-,yn gaelg,18.04,18.55,asr,0
-,ta gaelg eck yes,20.23,22.45,asr,29
-,ta gaelg eck vel gaelg echey dys he speak manx,23.95,30.01,asr,0
-,vel gaelg eddin ta gaelg echey,30.94,34.81,asr,64
-,ta gaelg echey dys,37.06,42.64,asr,39
-,ta gaelg ec mary mary does,45.34,49.09,asr,93
+Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+082685-001,,vel gaelg ayd ta,0.40,7.72,asr,26,0.16,7.91
+082685-002,,ta gaelg aym vel gaelg aym,11.47,14.62,asr,0,11.23,14.63
+082685-003,,yn gaelg,18.04,18.55,asr,0,16.09,18.74
+082685-004,,ta gaelg eck yes,20.23,22.45,asr,29,20.23,22.67
+082685-005,,ta gaelg eck vel gaelg echey dys he speak manx,23.95,30.01,asr,0,23.95,30.17
+082685-006,,vel gaelg eddin ta gaelg echey,30.94,34.81,asr,64,30.91,35.00
+082685-007,,ta gaelg echey dys,37.06,42.64,asr,39,37.06,42.86
+082685-008,,ta gaelg ec mary mary does,45.34,49.09,asr,93,45.13,49.31

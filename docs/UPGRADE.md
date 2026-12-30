@@ -35,17 +35,12 @@ before, apart from the badge and ranking of checked lines; removal works everywh
 [PR #3](https://github.com/Manx-forge/manx-speech-corpus/pull/3) is converted to corrections and shown on the local site
 (pushed and merged once its author and Culture Vannin have agreed to the licence).
 
-## Gold set (between Steps 1 and 2)
-- About 400 random segments, roughly 35 minutes, transcribed by Chris or another fluent speaker, with punctuation.
-- Spread over sources, agreement levels, and audio Whisper did and did not train on.
-- Transcribed on a prototype of the Step 4 page, starting from a **blank** box. Showing the machine text would hide errors.
-- The spelling and dialect rules are written first, because they define a wrong word.
-
-**Why it is needed:** about 70% of the ASR segments (75% for Manx Radio) were in Whisper's training data with machine-made
-labels, so agreement there may flatter it. The Loayr-v2 test set is clean but has no Manx Radio, which is 64% of the ASR hours.
+## No gold set
+Nobody can transcribe one by hand (D113). Step 3 uses human transcripts that already exist and that Whisper was not trained on.
+None of them is Manx Radio, which is 64% of the ASR hours.
 
 ## Step 2: Punctuation
-Details are in D77–D95. The tool is designed and built alongside Step 1 (Chris, 2026-12-29). Nothing is applied to the corpus until
+Details are in D77–D95, D114 and D115. The tool is designed and built alongside Step 1 (Chris, 2026-12-29). Nothing is applied to the corpus until
 Step 1 is accepted and the tool passes D89.
 - A reusable tool in its own public repo under Manx-forge: unpunctuated Manx in, punctuated and capitalised Manx out. Pause
   timings are optional input. It runs from the command line and as a library.
@@ -57,11 +52,11 @@ Step 1 is accepted and the tool passes D89.
 - Apostrophes and hyphens inside words are spelling: leave them alone, and keep *ç*.
 - Apply it to ASR segments and the 11,696 normalised human lines. Leave the other human lines as written.
 
-**Done when:** a test shows no word changed in any file; results per punctuation mark are reported on 100 gold segments,
-which are never used for training or tuning; the corpus is punctuated.
+**Done when:** a test shows no word changed in any file; results per punctuation mark are reported on the held-out recordings (D90);
+Chris has read the 50 passages (D89); the corpus is punctuated.
 
 ## Step 3: Confidence
-- Mark each ASR word in the gold set right or wrong, with the same normalisation on both sides.
+- Run the ASR on the audio of human transcripts Whisper was not trained on (D113), and mark each ASR word right or wrong, with the same normalisation on both sides.
 - Fit piecewise linear and isotonic mappings on agreement, then on agreement with the ASR word scores. Keep the simplest
   that does best on held-out **recordings** (there are no speaker labels, D14).
 - Compare audio Whisper trained on with audio it did not.
@@ -149,6 +144,5 @@ Contributing recordings or whole transcripts, learner pages, user accounts, and 
 - [ ] Reply to PR #3
 - [ ] Ask the university about ethics (`/mattpocock-skills:to-questionnaire`)
 - [ ] Ask Culture Vannin about CC BY 4.0 for transcripts and corrections
-- [ ] Write the spelling and dialect rules (before the gold set)
-- [ ] Transcribe the gold set, or find someone to (anyone else waits for the ethics answer)
+- [x] Write the spelling and dialect rules (before the gold set)
 - [ ] Name a second reviewer (before launch)

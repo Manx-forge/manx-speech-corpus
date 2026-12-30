@@ -22,6 +22,8 @@ from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
+from remove import removed
+
 MR = Path("/store/store3/data/Manx_Resources")
 MASTER = MR / "speech/recordings_metadata.tsv"
 CV = MR / "datasets/common_voice/cv-corpus-24.0-2025-12-05/gv"
@@ -266,6 +268,8 @@ def main():
     for parts in units.values():
         for k, r in enumerate(sorted(parts, key=lambda r: r["id"]) if len(parts) > 1 else [], 1):
             r["title"] += f" ({k} of {len(parts)})"
+    gone = removed()  # last, so that a removed recording's copies are still recognised
+    rows = [r for r in rows if r["id"] not in gone and r.get("dup_of") not in gone]
     OUT.mkdir(exist_ok=True)
     with open(OUT / "recordings.tsv", "w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, COLS, delimiter="\t", restval="", lineterminator="\n")

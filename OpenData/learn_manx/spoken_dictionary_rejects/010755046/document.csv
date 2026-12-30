@@ -1,26 +1,26 @@
-Speaker,Manx,SubStart,SubEnd,Origin,Confidence
-,yeesey cooinee orrym,2.02,4.84,asr,95
-,tra hig oo gys dty reeriaght,6.16,9.13,asr,45
-,yeesey cooinee orrym,11.08,13.72,asr,95
-,tra hig oo gys dty reeriaght,14.86,17.71,asr,100
-,yeesey coonee,20.95,24.22,asr,0
-,tra hig oo gys yee,26.05,32.26,asr,32
-,tra hig oo gys veraaree agh yee,37.63,44.44,asr,0
-,cooinee orrym tra,46.51,49.81,asr,0
-,yeesey,54.91,55.90,asr,0
-,sunny orrym tra hig,58.00,61.42,asr,0
-,bannee yn chiarn my annym,70.69,73.78,asr,52
-,as ennym casherick yee,75.01,78.07,asr,87
-,bannee yn chiarn my annym,80.05,83.02,asr,100
-,ta leeideil mee gys y fea,84.16,87.19,asr,91
-,bannee yn chiarn my annym as annym casheric yee bannee,90.19,103.24,asr,0
-,ta leeideil mee ga sy vea bannee yn chiarn,108.37,117.61,asr,0
-,as ta,121.87,123.31,asr,60
-,ta mee gaase er ve,135.55,138.31,asr,0
-,gowjee arraneyn-moyllee,145.12,147.76,asr,81
-,arraneyn gys y chiarn,148.66,150.70,asr,86
-,arraneyn moddee arraneyn gys y chiarn,153.34,157.63,asr,88
-,bee arraneyn moyllee,162.34,164.14,asr,0
-,er y chiarn gow-jee,168.43,171.82,asr,0
-,chiarn gow-jee,178.54,181.66,asr,0
-,foddee arraneyn gys y chiarn gow-jee,184.36,191.47,asr,0
+Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+010755046-001,,yeesey cooinee orrym,2.02,4.84,asr,95,1.81,5.03
+010755046-002,,tra hig oo gys dty reeriaght,6.16,9.13,asr,45,5.95,9.35
+010755046-003,,yeesey cooinee orrym,11.08,13.72,asr,95,10.87,13.88
+010755046-004,,tra hig oo gys dty reeriaght,14.86,17.71,asr,100,14.62,17.93
+010755046-005,,yeesey coonee,20.95,24.22,asr,0,20.74,24.41
+010755046-006,,tra hig oo gys yee,26.05,32.26,asr,32,25.84,32.81
+010755046-007,,tra hig oo gys veraaree agh yee,37.63,44.44,asr,0,37.42,44.45
+010755046-008,,cooinee orrym tra,46.51,49.81,asr,0,46.30,49.94
+010755046-009,,yeesey,54.91,55.90,asr,0,54.70,57.32
+010755046-010,,sunny orrym tra hig,58.00,61.42,asr,0,57.70,61.46
+010755046-011,,bannee yn chiarn my annym,70.69,73.78,asr,52,63.04,74.06
+010755046-012,,as ennym casherick yee,75.01,78.07,asr,87,74.83,78.26
+010755046-013,,bannee yn chiarn my annym,80.05,83.02,asr,100,79.81,83.21
+010755046-014,,ta leeideil mee gys y fea,84.16,87.19,asr,91,83.95,87.38
+010755046-015,,bannee yn chiarn my annym as annym casheric yee bannee,90.19,103.24,asr,0,89.95,103.25
+010755046-016,,ta leeideil mee ga sy vea bannee yn chiarn,108.37,117.61,asr,0,108.16,117.86
+010755046-017,,as ta,121.87,123.31,asr,60,121.87,134.69
+010755046-018,,ta mee gaase er ve,135.55,138.31,asr,0,135.55,140.15
+010755046-019,,gowjee arraneyn-moyllee,145.12,147.76,asr,81,144.88,147.98
+010755046-020,,arraneyn gys y chiarn,148.66,150.70,asr,86,148.48,150.95
+010755046-021,,arraneyn moddee arraneyn gys y chiarn,153.34,157.63,asr,88,153.13,157.82
+010755046-022,,bee arraneyn moyllee,162.34,164.14,asr,0,162.16,165.56
+010755046-023,,er y chiarn gow-jee,168.43,171.82,asr,0,168.43,171.95
+010755046-024,,chiarn gow-jee,178.54,181.66,asr,0,178.36,182.57
+010755046-025,,foddee arraneyn gys y chiarn gow-jee,184.36,191.47,asr,0,184.30,192.32

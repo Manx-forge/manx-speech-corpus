@@ -1,26 +1,26 @@
-Speaker,Manx,SubStart,SubEnd,Origin,Confidence
-,this is mie howse this is mie howse shoh my hie shoh my hie,0.37,9.82,asr,86
-,ta daa vaatey aym ta daa vaatey,20.95,23.47,asr,90
-,this is my brother this is my,24.58,29.95,asr,0
-,shoh my vraar shoh my vraar,31.00,33.37,asr,100
-,this is my friend this is my,34.75,39.82,asr,0
-,shoh my charrey shoh my charrey,40.93,43.03,asr,91
-,this is his dog this is his dog,44.14,50.59,asr,0
-,y voddey shoh this is dog,51.88,55.78,asr,45
-,this is her dog shoh er moddey,59.77,62.20,asr,72
-,er moddey there is a dog in my garden,63.04,66.28,asr,19
-,the dog is in my garden ta moddey ayns my gharey ta moddey ayns my gharey,70.48,75.88,asr,78
-,house ta daa vuc ayns my hie ta daa vuc ayns my hie,83.29,87.88,asr,85
-,every as ta dy chooilley pheiagh maynrey,88.93,97.87,asr,66
-,ta dy chooilley pheiagh maynrey oie as,98.44,101.50,asr,100
-,hoie as too big t'eh ro vooar,106.03,108.85,asr,83
-,t'eh ro vooar erlhiam,109.54,120.91,asr,37
-,dy vel eh ro ghoillee erlhiam dy vel eh ro ghoillee,120.94,124.51,asr,85
-,into douglas dy buy milk dy buy milk,125.98,133.33,asr,45
-,ta mee goll dys doolish dy chionnaghey arran,133.96,136.33,asr,100
-,ta mee goll dys doolish dy chionnaghey arran,136.96,139.45,asr,91
-,bee dty fillym augustus in the fillym ta mee goll dys doolish dy yeeaghyn er yn fillym ta mee goll,141.19,151.54,asr,77
-,goll dys doolish dy yeeaghyn er yn fillym,151.36,153.61,asr,86
-,with the next house with the next house,154.81,161.38,asr,51
-,c'raad ta'n nah hie c'raad ta'n nah hie,162.01,165.70,asr,100
-,quoi ta cummal ayns y vaatey quoi ta cummal ayns y vaatey,173.80,177.76,asr,90
+Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+081041-001,,this is mie howse this is mie howse shoh my hie shoh my hie,0.37,9.82,asr,86,0.13,10.04
+081041-002,,ta daa vaatey aym ta daa vaatey,20.95,23.47,asr,90,20.71,23.66
+081041-003,,this is my brother this is my,24.58,29.95,asr,0,24.58,30.14
+081041-004,,shoh my vraar shoh my vraar,31.00,33.37,asr,100,30.79,33.56
+081041-005,,this is my friend this is my,34.75,39.82,asr,0,34.54,40.01
+081041-006,,shoh my charrey shoh my charrey,40.93,43.03,asr,91,40.72,43.25
+081041-007,,this is his dog this is his dog,44.14,50.59,asr,0,43.90,50.78
+081041-008,,y voddey shoh this is dog,51.88,55.78,asr,45,51.64,55.97
+081041-009,,this is her dog shoh er moddey,59.77,62.20,asr,72,59.53,62.42
+081041-010,,er moddey there is a dog in my garden,63.04,66.28,asr,19,63.04,66.50
+081041-011,,the dog is in my garden ta moddey ayns my gharey ta moddey ayns my gharey,70.48,75.88,asr,78,70.48,76.10
+081041-012,,house ta daa vuc ayns my hie ta daa vuc ayns my hie,83.29,87.88,asr,85,83.08,88.10
+081041-013,,every as ta dy chooilley pheiagh maynrey,88.93,97.87,asr,66,88.72,98.09
+081041-014,,ta dy chooilley pheiagh maynrey oie as,98.44,101.50,asr,100,98.23,101.72
+081041-015,,hoie as too big t'eh ro vooar,106.03,108.85,asr,83,105.82,109.04
+081041-016,,t'eh ro vooar erlhiam,109.54,120.91,asr,37,109.33,121.07
+081041-017,,dy vel eh ro ghoillee erlhiam dy vel eh ro ghoillee,120.94,124.51,asr,85,120.67,124.73
+081041-018,,into douglas dy buy milk dy buy milk,125.98,133.33,asr,45,125.98,133.52
+081041-019,,ta mee goll dys doolish dy chionnaghey arran,133.96,136.33,asr,100,133.75,136.55
+081041-020,,ta mee goll dys doolish dy chionnaghey arran,136.96,139.45,asr,91,136.75,139.67
+081041-021,,bee dty fillym augustus in the fillym ta mee goll dys doolish dy yeeaghyn er yn fillym ta mee goll,141.19,151.54,asr,77,141.19,151.73
+081041-022,,goll dys doolish dy yeeaghyn er yn fillym,151.36,153.61,asr,86,151.33,153.83
+081041-023,,with the next house with the next house,154.81,161.38,asr,51,154.57,161.60
+081041-024,,c'raad ta'n nah hie c'raad ta'n nah hie,162.01,165.70,asr,100,161.80,165.95
+081041-025,,quoi ta cummal ayns y vaatey quoi ta cummal ayns y vaatey,173.80,177.76,asr,90,173.56,177.95

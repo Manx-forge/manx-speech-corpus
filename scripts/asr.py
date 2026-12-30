@@ -23,6 +23,8 @@ from pathlib import Path
 
 import jiwer
 
+from export import is_wrong, wrong_audio
+
 MR = Path("/store/store3/data/Manx_Resources/datasets")
 SEGMENTS = MR / "all_long/segments_unsupervised"   # TDNN LMWT 9 CTM, split at 0.5 s pauses, 2-10 s
 TDNN_TEXT = MR / "all_long/text_unsupervised"
@@ -81,7 +83,8 @@ def kaldi(cmd):
 def tdnn(batch=None):
     rec = {r["id"]: r for r in csv.DictReader(open(REPO / "registers/recordings.tsv", encoding="utf-8"), delimiter="\t")
            if not r["transcript"] and r["audio"]}
-    done = {l.split()[1] for seg, _ in segment_sources() for l in open(seg)}
+    wrong = wrong_audio()
+    done = {l.split()[1] for seg, _ in segment_sources() for l in open(seg) if not is_wrong(l.split()[0], wrong)}
     todo = sorted(set(rec) - done)
     if not todo:
         print("tdnn: nothing to decode")
@@ -123,6 +126,10 @@ def tdnn(batch=None):
               f"data/{batch} {CALIB_TDNN}/graph_tdnn {dec}")
     subprocess.run([sys.executable, str(MAKE_SEGMENTS), str(ctm), str(data / "segments_lmwt9"),
                     str(data / "text"), "--reco2dur", str(data / "reco2dur")], check=True)
+    for f in (data / "segments_lmwt9", data / "text"):  # a recording made again: number on from its wrong segments (D112)
+        lines = [l.partition(" ") for l in open(f, encoding="utf-8")]
+        ids = [seg.rpartition("-") for seg, *_ in lines]
+        f.write_text("".join(f"{r}-{int(k) + wrong.get(r, 0):0{len(k)}d} {rest}" for (r, _, k), (*_, rest) in zip(ids, lines)), encoding="utf-8")
     text = dict(l.rstrip("\n").split(" ", 1) for l in open(data / "text", encoding="utf-8") if " " in l)
     rows = []
     for line in open(data / "segments_lmwt9"):
@@ -442,12 +449,14 @@ def collect(green=GREEN, red=RED):
     for sh in sorted(WORK.glob(f"segments.b{w['beam']}*.score.jsonl")):
         scored.update(features(sh, lm))
     times = {l.split()[0]: l.split()[1:] for seg, _ in segment_sources() for l in open(seg)}
-    n = collections.Counter()
+    n, wrong = collections.Counter(), wrong_audio()
     with open(WORK / "asr_segments.tsv", "w", encoding="utf-8", newline="") as f:
         out = csv.writer(f, delimiter="\t", lineterminator="\n")
         out.writerow(["recording", "segment", "start", "end", "text", "text_source", "confidence", "band", "whisper", "tdnn"])
         for r in (r for sh in sorted(WORK.glob("segments_*.infer_partial.csv")) for r in csv.DictReader(open(sh, encoding="utf-8"))):
             seg = Path(r["path"]).stem
+            if is_wrong(seg, wrong):
+                continue
             rec, start, end = times[seg]
             if seg in scored:
                 cs = scored[seg]

@@ -1,4 +1,4 @@
-Speaker,Manx,SubStart,SubEnd,Origin,Confidence
-,er lhiams nagh vel mee rieau er cheayney veih maynrys,1.42,5.17,asr,96
-,ta mee keayney tra ta mee feer feer trimshagh,6.10,8.68,asr,74
-,agh er y chooid smoo ta mee mongey tra ta mee maynrey,9.31,13.42,asr,87
+Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+sps-42155-000001,,er lhiams nagh vel mee rieau er cheayney veih maynrys,1.42,5.17,asr,96,1.18,5.39
+sps-42155-000002,,ta mee keayney tra ta mee feer feer trimshagh,6.10,8.68,asr,74,5.86,8.87
+sps-42155-000003,,agh er y chooid smoo ta mee mongey tra ta mee maynrey,9.31,13.42,asr,87,9.13,13.61

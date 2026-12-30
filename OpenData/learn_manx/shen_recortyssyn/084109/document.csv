@@ -1,28 +1,28 @@
-Speaker,Manx,SubStart,SubEnd,Origin,Confidence
-,unnidyn shiaght-jeig as hoght-jeig smoo,0.88,4.36,asr,100
-,yn dooinney smoo ayns mannin quoi yn fer smoo,5.23,9.28,asr,90
-,yn baagh sloo shen yn thie sloo sy valley,10.39,14.41,asr,100
-,yn ven smoo aalin ayns mannin yn cabbyl smoo tappee ayns y theihll,16.51,21.46,asr,100
-,yn baagh sloo aghtal ayns y valley,22.78,24.97,asr,100
-,yn boayl sloo aalin ayns mannin,26.17,28.18,asr,90
-,ny smoo ta'n balley ny smoo nish,29.65,33.43,asr,100
-,ta'n volg aym ny smoo lurg jinnair,35.08,37.30,asr,88
-,ta'n seihll gaase ny sloo va ny sloo ayns ny shenn laghyn,38.95,44.26,asr,90
-,ny smoo na t'eh ny smoo na,46.15,48.64,asr,69
-,ta juan ny smoo na eshyn ta mannin ny sloo ny nherin,50.29,54.43,asr,100
-,ta'n moddey ny sloo na yn kayt ta mee ny smoo tarroogh na eshyn,56.35,62.53,asr,97
-,ta shin ny smoo fliugh na jea t'eh ny sloo cheh na jemayrt,64.42,69.40,asr,98
-,ta mee ny sloo tarroogh my jeh t'ee ny smoo aalin na mish,70.87,78.01,asr,98
-,t'ee ny ellanyn mish ta'n gleashtan ny smoo moal nish,79.00,83.92,asr,88
-,ta'n gleashtan ny s'melley nish t'eh ny smoo cheh jiu,84.94,90.10,asr,100
-,t'eh ny strieu jiu t'eh ny smoo shenn na jonee,90.97,95.65,asr,100
-,t'eh ny shinney na jonee t'eh ny share na juan,96.43,102.43,asr,100
-,t'eh ny smessey na mish ta mee cho tappee as ushag,103.66,109.78,asr,92
-,t'eh cho creoi as yiarn cha nel eh cho quaagh as eshyn,111.10,116.35,asr,100
-,cha nel eh cheh as v'eh jea cho maynrey as muc ayns muclagh,118.48,125.17,asr,97
-,ta mee bunnys cho skee as va mee jea,127.12,129.37,asr,100
-,va'n yes cho gial as yn ghrian,131.83,133.78,asr,80
-,vannee doo as moyrn cha row eh cho mie as ve sy tourey,136.51,143.77,asr,90
-,cre cho mooar as ta doolish cre cho liauyr as ta'n famman echey,145.78,151.00,asr,100
-,cre cho ching as v'ou cre cho foddey as v'ee ayns shen,152.56,157.42,asr,98
-,cre cho kiune as vees yn keayn mairagh,158.62,160.84,asr,100
+Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+084109-001,,unnidyn shiaght-jeig as hoght-jeig smoo,0.88,4.36,asr,100,0.67,4.58
+084109-002,,yn dooinney smoo ayns mannin quoi yn fer smoo,5.23,9.28,asr,90,5.02,9.53
+084109-003,,yn baagh sloo shen yn thie sloo sy valley,10.39,14.41,asr,100,10.18,14.63
+084109-004,,yn ven smoo aalin ayns mannin yn cabbyl smoo tappee ayns y theihll,16.51,21.46,asr,100,16.27,21.74
+084109-005,,yn baagh sloo aghtal ayns y valley,22.78,24.97,asr,100,22.57,25.16
+084109-006,,yn boayl sloo aalin ayns mannin,26.17,28.18,asr,90,25.96,28.43
+084109-007,,ny smoo ta'n balley ny smoo nish,29.65,33.43,asr,100,29.44,33.65
+084109-008,,ta'n volg aym ny smoo lurg jinnair,35.08,37.30,asr,88,34.87,37.52
+084109-009,,ta'n seihll gaase ny sloo va ny sloo ayns ny shenn laghyn,38.95,44.26,asr,90,38.74,44.54
+084109-010,,ny smoo na t'eh ny smoo na,46.15,48.64,asr,69,45.91,48.86
+084109-011,,ta juan ny smoo na eshyn ta mannin ny sloo ny nherin,50.29,54.43,asr,100,50.05,54.68
+084109-012,,ta'n moddey ny sloo na yn kayt ta mee ny smoo tarroogh na eshyn,56.35,62.53,asr,97,56.14,62.75
+084109-013,,ta shin ny smoo fliugh na jea t'eh ny sloo cheh na jemayrt,64.42,69.40,asr,98,64.21,69.59
+084109-014,,ta mee ny sloo tarroogh my jeh t'ee ny smoo aalin na mish,70.87,78.01,asr,98,70.63,78.20
+084109-015,,t'ee ny ellanyn mish ta'n gleashtan ny smoo moal nish,79.00,83.92,asr,88,78.76,84.14
+084109-016,,ta'n gleashtan ny s'melley nish t'eh ny smoo cheh jiu,84.94,90.10,asr,100,84.73,90.35
+084109-017,,t'eh ny strieu jiu t'eh ny smoo shenn na jonee,90.97,95.65,asr,100,90.76,95.87
+084109-018,,t'eh ny shinney na jonee t'eh ny share na juan,96.43,102.43,asr,100,96.22,102.65
+084109-019,,t'eh ny smessey na mish ta mee cho tappee as ushag,103.66,109.78,asr,92,103.45,110.03
+084109-020,,t'eh cho creoi as yiarn cha nel eh cho quaagh as eshyn,111.10,116.35,asr,100,110.86,116.57
+084109-021,,cha nel eh cheh as v'eh jea cho maynrey as muc ayns muclagh,118.48,125.17,asr,97,118.27,125.36
+084109-022,,ta mee bunnys cho skee as va mee jea,127.12,129.37,asr,100,126.88,129.59
+084109-023,,va'n yes cho gial as yn ghrian,131.83,133.78,asr,80,131.59,134.06
+084109-024,,vannee doo as moyrn cha row eh cho mie as ve sy tourey,136.51,143.77,asr,90,136.27,143.99
+084109-025,,cre cho mooar as ta doolish cre cho liauyr as ta'n famman echey,145.78,151.00,asr,100,145.54,151.22
+084109-026,,cre cho ching as v'ou cre cho foddey as v'ee ayns shen,152.56,157.42,asr,98,152.32,157.64
+084109-027,,cre cho kiune as vees yn keayn mairagh,158.62,160.84,asr,100,158.38,161.06

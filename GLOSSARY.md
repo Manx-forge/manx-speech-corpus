@@ -72,8 +72,4 @@ Checking randomly chosen segments in full, with nothing highlighted, so the resu
 
 **Held-out recordings**:
 Punctuated human recordings kept out of training, used to choose between punctuation models.
-_Avoid_: Test set (the gold set gives the final test), dev data
-
-**Gold set**:
-The randomly chosen segments transcribed from the audio alone, without seeing the machine text. It is used for fitting and testing confidence, and part of it for testing punctuation.
-_Avoid_: Dev data
+_Avoid_: Test set, dev data

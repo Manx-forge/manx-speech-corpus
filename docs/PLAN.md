@@ -1,17 +1,15 @@
 # Manx Speech Corpus: plan
 
-## Current state (handover, 2026-12-29)
-**Done:** P0–P7. speech.gaelg.im is live, and corpus.gaelg.im links to it (deployed 2026-10-08).
-**Next:** the upgrade in [UPGRADE.md](UPGRADE.md) (D41–D76). Step 1 (spec CHR-159) is built on `claude/step-1-corrections`,
-here and in the site fork, with CHR-160 to CHR-164 in review. Left: CHR-165, Chris's acceptance on titan. Merge the fork
-first, then this repo. Before that, merge `main` in and export again, because the 1 January episodes lack the new columns.
-PR #3's converted corrections are in `work/step1/corrections/` in the data folder. They stay out of Git until its author and
-Culture Vannin agree to the licence (D73).
+## Current state (handover, 2026-12-30)
+**Done:** P0–P7, and Step 1 of the upgrade. speech.gaelg.im is live, and corpus.gaelg.im links to it (deployed 2026-10-08).
+**Next:** the upgrade in [UPGRADE.md](UPGRADE.md) (D41–D76). Step 1 (CHR-159) was accepted, merged and published on 2026-12-29.
+**No gold set (D113):** nobody transcribes or checks by hand. Step 3 tests confidence on the human transcripts we already have.
+Step 2 is with another agent.
+**Waiting on the licence:** PR #3's converted corrections are in `work/step1/corrections/` in the data folder. They stay out of
+Git until its author and Culture Vannin agree (D73). To publish them then, copy the file to `corrections/` and push.
 **Leave this checkout on `main`:** the monthly job runs from it.
 **Check on 1 January:** the monthly job runs at 03:00 and should add episodes 09369–09376. Its GitHub issue will not list
 them as new, because the failed runs had already downloaded them.
-**Waiting:** [PR #3](https://github.com/Manx-forge/manx-speech-corpus/pull/3), an outside correction from 2026-10-08, stays
-open until Step 1 can store it.
 A local site, now Step 1 with PR #3's corrections, runs on titan at `localhost:5181` (Chris views it with `ssh -N -L 5181:localhost:5181
 acp24csb@titan.dcs.shef.ac.uk`).
 
@@ -218,7 +216,26 @@ phrase). The site hosts no audio, because of storage and licensing.
 | D93 | Punctuation and checked segments (Chris, 2026-12-29) | The tool never alters a checked segment, but reads it as context. A confirmation stores the punctuated text the person saw. |
 | D94 | Who builds Step 2's tool (Chris, 2026-12-29) | Claude in an interactive session, from a spec Chris approves. No Linear tickets, an exception to D46. |
 | D95 | Step 2 GPU jobs (Chris, 2026-12-29) | Claude may submit the training runs listed in the approved spec, through `gpusched` only, after a CPU test and a disk check. Extends D52. |
-| D96 | Punctuation: terms, revised (Chris, 2026-12-29) | Train on *Carn* and the other works whose terms are unclear or disagree with their date, without asking first. Works with no terms at all (TODO), verse, and copies of the speech transcripts stay out. Replaces the first part of D78. |
+| D96 | Gold set: sample (Chris, 2026-12-29) | 400 AI segments, random within groups, with each group's true share recorded so results can stand for the whole corpus: Manx Radio 200, Learn Manx 110, YouTube 50, SaySomething 40; within each, about equal green, amber and red, half trained on by Whisper and half not. No Common Voice, and nothing over 30 s. Refines D50. (D77–D95 are Step 2's.) |
+| D97 | Gold set: spread (Chris, 2026-12-29) | At most one segment per recording, two for SaySomething (29 recordings). |
+| D98 | Gold set: no punctuation (Chris, 2026-12-29) | Words only. It is for confidence. Punctuation is tested on the punctuated human speech we already have (D90), and by Chris reading 50 passages (D89). Replaces the 100-segment punctuation test in D50. |
+| D99 | Gold set: context (Chris, 2026-12-29) | The transcriber can play the audio either side, but writes only the segment. |
+| D100 | Fillers and repeats (Chris, 2026-12-29) | Typed in brackets, "(quoi) quoi ren". They are dropped from the final text, and count as neither right nor wrong. |
+| D101 | Unclear words (Chris, 2026-12-29) | Written `[?]`, and left out of the scoring with whatever the ASR put there. A word cut off at the edge is written if it can be recognised. |
+| D102 | English, music, overlap (Chris, 2026-12-29) | English is typed as English, a segment without speech is marked "Nothing said", and overlapping speakers are written in the order they start. All stay in the results. |
+| D103 | Standard spelling (Chris, 2026-12-29) | Phil Kelly's dictionary, then Cregeen, then the commonest form in the text corpus. Any spelling a dictionary gives counts as right. |
+| D104 | Gold set: transcriber (Chris, 2026-12-29) | Chris does all 400, then repeats 40 random ones at least a week later without seeing the first answers. |
+| D105 | Gold set: page (Chris, 2026-12-29) | Served from Titan through a tunnel, with audio from Titan's files; each answer is saved as it is made. Shows the title and source, never the machine text, agreement or training status. All 400 in one shuffled order, with a fair mix in every batch. |
+| D106 | Gold set: typo check (Chris, 2026-12-29) | After saving, the page points out words in neither Phil Kelly's dictionary nor the text corpus. It never suggests one. |
+| D107 | Write what is heard (Chris, 2026-12-29) | The form actually said (*t'eh* or *ta eh*), with the speaker's own mutations and grammar. Numbers as words. The dictionary decides how a word is spelled, not which word was said. |
+| D108 | *Fockleyr Noa* (Chris, 2026-12-29) | Added to D103's list, after Phil Kelly and before Cregeen. |
+| D109 | Gold set: publishing (Chris, 2026-12-29) | Out of Git until Step 3 is finished. Then the punctuation tool adds the marks, and the segments go in as corrections marked as random checks. |
+| D110 | Spelling guide (Chris, 2026-12-29) | `docs/SPELLING.md`, drafted by Claude and corrected by Chris before the gold set starts. Contributors see it in Step 4. |
+| D111 | Spelling guide: open points (Chris, 2026-12-29) | *Well*, *so* and similar are words, not fillers. *Gynsagh* and *gynsaghey*, *Mannin* and *Vannin*: write the one heard. *Ç* is optional. Place names not in the dictionary follow the text corpus. A mutation that is hard to hear gets the form the grammar expects. |
+| D112 | Recordings with another recording's transcript (found 2026-12-29) | In 38 recordings, all or some of the 642 segments cut before October (0.4% of the ASR segments) are of a different recording: the shared dataset `all_long` has another recording under the same ID. All their AI text was taken off on 2026-12-29 (Chris), and they stay listed as having no transcript. On 2026-12-30 they were transcribed again from the right audio (batch `20261229`, 1,624 segments), and every clip was matched to its recording. New segments are numbered on from the wrong ones, which are never used again (`registers/wrong_audio.tsv`). Their alignments are in `align/asr_again`. |
+| D113 | No manual transcription (Chris, 2026-12-29) | Nobody can transcribe or check a gold set now. Replaces D96–D99, D104–D106 and D109. Step 3 uses human transcripts that Whisper was not trained on: the clean Loayr-v2 sets, and untrained recordings among the human ones (to be confirmed). None is Manx Radio, so its confidence stays untested. |
+| D114 | Punctuation: terms, revised (Chris, 2026-12-29) | Train on *Carn* and the other works whose terms are unclear or disagree with their date, without asking first. Works with no terms at all (TODO), verse, and copies of the speech transcripts stay out. Replaces the first part of D78. |
+| D115 | Punctuation: final model (Chris, 2026-12-30) | Words plus pauses, trained on speech and texts from 1900 on, seed 2. It adds a comma whenever that is the likeliest choice, which replaces the comma rule in D82. With equal comma settings it beat the words-only model at all three settings tried (by 1.0 to 1.6 points), found after seeing the held-out results. Older texts made no difference. Held-out F1, mean of three runs: sentence ends 70.7, commas 54.1; pauses alone 36.6 and 23.8; Claude Opus 5.6 69.2 and 61.0. With no gold set (D113), Chris's reading test (D89) is the last test. |
 
 ## Design
 

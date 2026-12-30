@@ -1,14 +1,14 @@
-Speaker,Manx,SubStart,SubEnd,Origin,Confidence
-,lessoon nane-jeig lesson,0.58,3.76,asr,81
-,quoi quoi,6.55,8.95,asr,80
-,quoi quoi ta sthie,11.56,15.34,asr,89
-,quoi ta heose quoi ta ching,17.62,21.85,asr,100
-,quoi t'ec yn thie quoi,24.37,28.30,asr,28
-,quoi t'ayns yn gleashtan,31.87,33.19,asr,6
-,quoi t'ec yn aile quoi ta feer nish,35.86,41.44,asr,63
-,quoi ta mooie ayns shen quoi t'ayns shen ec y dorrys,43.75,49.93,asr,96
-,marish keayney,51.58,53.74,asr,87
-,marish breeshey eisht,55.00,57.91,asr,100
-,stiagh lhiat c'raad ta,58.87,62.59,asr,84
-,ta mee ayns shoh ec yn dorrys,63.91,65.95,asr,100
-,quoi ta sthie marish breeshey cha nel peiagh erbee sthie nish stiagh lhiat,66.79,73.03,asr,86
+Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+084183-001,,lessoon nane-jeig lesson,0.58,3.76,asr,81,0.34,3.98
+084183-002,,quoi quoi,6.55,8.95,asr,80,6.31,9.14
+084183-003,,quoi quoi ta sthie,11.56,15.34,asr,89,11.32,15.56
+084183-004,,quoi ta heose quoi ta ching,17.62,21.85,asr,100,17.38,21.98
+084183-005,,quoi t'ec yn thie quoi,24.37,28.30,asr,28,24.13,28.52
+084183-006,,quoi t'ayns yn gleashtan,31.87,33.19,asr,6,28.66,33.38
+084183-007,,quoi t'ec yn aile quoi ta feer nish,35.86,41.44,asr,63,35.62,41.63
+084183-008,,quoi ta mooie ayns shen quoi t'ayns shen ec y dorrys,43.75,49.93,asr,96,43.51,50.15
+084183-009,,marish keayney,51.58,53.74,asr,87,51.37,53.96
+084183-010,,marish breeshey eisht,55.00,57.91,asr,100,54.82,58.10
+084183-011,,stiagh lhiat c'raad ta,58.87,62.59,asr,84,58.66,62.60
+084183-012,,ta mee ayns shoh ec yn dorrys,63.91,65.95,asr,100,63.67,66.17
+084183-013,,quoi ta sthie marish breeshey cha nel peiagh erbee sthie nish stiagh lhiat,66.79,73.03,asr,86,66.55,73.19

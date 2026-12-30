@@ -1,25 +1,25 @@
-Speaker,Manx,SubStart,SubEnd,Origin,Confidence
-,tra va mee aeg ram traa marish my shennayr,0.40,4.45,asr,79
-,lesh yn ard-vainshter ec yn bunscoill ec braddan,5.44,8.71,asr,25
-,as va paart dy ghaelg echey,9.25,11.23,asr,100
-,cha nel eh loayrt ram gaelg agh erlhiams dy row eh abyl dy lhaih yn chengey,11.80,16.63,asr,95
-,as hug eh dou ny skeealyn ta feiyr morrison,17.29,21.76,asr,89
-,ass yn lioar illiam cashin voish purt ny hinshey neesht as va mee lhaih adsyn as ta paart dy ghaelg ayns shoh,22.33,30.46,asr,97
-,er y ghaelg hie mee dys yn ollooscoill as ren mee gynsaghey chengaghyn elley,33.79,40.90,asr,100
-,as germaanish agh dooyrt mee dy kinjagh tra ta mee erash,42.22,46.60,asr,88
-,nee'm gynsaghey gaelg myr shoh tra haink mee erash dys yn ellan,48.01,52.30,asr,100
-,ayns nuy cheead jeig kiare feed as,52.87,55.69,asr,100
-,hie mee dys brastyllyn marish joan cain ec cashtal rosien as lurg shen marish peddyr hayhurst ec balley beg,56.68,63.97,asr,97
-,as haink mee ny whaiyl dick y radlagh tra va mee jannoo yn fainney argid va,64.63,72.07,asr,88
-,ny varroo son prowal shen ec skylley maayl,73.06,77.17,asr,93
-,haink shin dy ve caarjyn as va mee goll dagh jecrean dys thie,79.30,85.66,asr,83
-,ayns colby va mee beaghey ayns colby,86.20,88.84,asr,100
-,as va shin loayrt ry-cheilley dagh jecrean son oor ny ghaa,90.01,95.08,asr,88
-,as ny lurg shen va shin lhaih yn,95.62,99.52,asr,100
-,yn vible as loayrt mychione yn ghrammeydys va shin feddyn ayns shen,99.88,106.27,asr,89
-,as ny skeealyn as va gaelg feer vie ec,107.26,110.89,asr,92
-,gynsaghey gaelg voish slane shenn sleih ayns rhumsaa,112.24,117.04,asr,96
-,tra v'eh ayns y chaggey lhaih yn vible,118.09,122.35,asr,93
-,casherick ayns gaelg tra v'ou ersooyl voish yn ellan,123.01,127.45,asr,100
-,as lurg shen v'eh gynsaghey yn chengey ayns brastyllyn,128.47,131.92,asr,100
-,son y chooid smoo ayns y jiass,132.82,134.86,asr,100
+Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+089025-001,,tra va mee aeg ram traa marish my shennayr,0.40,4.45,asr,79,0.16,4.64
+089025-002,,lesh yn ard-vainshter ec yn bunscoill ec braddan,5.44,8.71,asr,25,5.35,8.90
+089025-003,,as va paart dy ghaelg echey,9.25,11.23,asr,100,9.04,11.45
+089025-004,,cha nel eh loayrt ram gaelg agh erlhiams dy row eh abyl dy lhaih yn chengey,11.80,16.63,asr,95,11.59,16.82
+089025-005,,as hug eh dou ny skeealyn ta feiyr morrison,17.29,21.76,asr,89,17.08,21.98
+089025-006,,ass yn lioar illiam cashin voish purt ny hinshey neesht as va mee lhaih adsyn as ta paart dy ghaelg ayns shoh,22.33,30.46,asr,97,22.12,30.68
+089025-007,,er y ghaelg hie mee dys yn ollooscoill as ren mee gynsaghey chengaghyn elley,33.79,40.90,asr,100,33.58,41.09
+089025-008,,as germaanish agh dooyrt mee dy kinjagh tra ta mee erash,42.22,46.60,asr,88,42.01,46.79
+089025-009,,nee'm gynsaghey gaelg myr shoh tra haink mee erash dys yn ellan,48.01,52.30,asr,100,47.80,52.52
+089025-010,,ayns nuy cheead jeig kiare feed as,52.87,55.69,asr,100,52.63,55.88
+089025-011,,hie mee dys brastyllyn marish joan cain ec cashtal rosien as lurg shen marish peddyr hayhurst ec balley beg,56.68,63.97,asr,97,56.47,64.16
+089025-012,,as haink mee ny whaiyl dick y radlagh tra va mee jannoo yn fainney argid va,64.63,72.07,asr,88,64.42,72.38
+089025-013,,ny varroo son prowal shen ec skylley maayl,73.06,77.17,asr,93,72.85,77.36
+089025-014,,haink shin dy ve caarjyn as va mee goll dagh jecrean dys thie,79.30,85.66,asr,83,79.12,85.88
+089025-015,,ayns colby va mee beaghey ayns colby,86.20,88.84,asr,100,85.99,89.06
+089025-016,,as va shin loayrt ry-cheilley dagh jecrean son oor ny ghaa,90.01,95.08,asr,88,89.80,95.30
+089025-017,,as ny lurg shen va shin lhaih yn,95.62,99.52,asr,100,95.41,99.74
+089025-018,,yn vible as loayrt mychione yn ghrammeydys va shin feddyn ayns shen,99.88,106.27,asr,89,99.85,106.40
+089025-019,,as ny skeealyn as va gaelg feer vie ec,107.26,110.89,asr,92,107.05,111.05
+089025-020,,gynsaghey gaelg voish slane shenn sleih ayns rhumsaa,112.24,117.04,asr,96,112.03,117.26
+089025-021,,tra v'eh ayns y chaggey lhaih yn vible,118.09,122.35,asr,93,117.85,122.54
+089025-022,,casherick ayns gaelg tra v'ou ersooyl voish yn ellan,123.01,127.45,asr,100,123.01,127.67
+089025-023,,as lurg shen v'eh gynsaghey yn chengey ayns brastyllyn,128.47,131.92,asr,100,128.26,132.14
+089025-024,,son y chooid smoo ayns y jiass,132.82,134.86,asr,100,132.61,134.96

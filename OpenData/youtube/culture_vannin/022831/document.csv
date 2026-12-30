@@ -1,23 +1,23 @@
-Speaker,Manx,SubStart,SubEnd,Origin,Confidence
-,ta mee my hassoo er,5.56,7.21,asr,0
-,y droghad ta gra,9.37,11.80,asr,69
-,shen er y laa sp'raad droghad as erlhiams dy vel,13.36,18.43,asr,48
-,kyndagh rish shen ren mee rieau smooinaghtyn dy row droghad,21.13,24.16,asr,71
-,agh cha nel mee toiggal wlly cha nel eh,28.36,30.97,asr,9
-,yeeagh mee stiagh sy fockleyr as droghad,32.41,35.98,asr,73
-,kiart dy liooar agh shen cliaghtey ve aym,37.63,41.44,asr,95
-,er yn oyr dy vel strooan roie dy jeeragh,43.30,46.30,asr,50
-,sheese fo yn raad sheese gys y traie as,46.93,51.13,asr,74
-,ec keayrt dy row va'n thie shoh va'n troggal shoh,52.69,56.65,asr,80
-,cliaghtey ve ny shapp as yn dooinney va cummal ayns shoh va enmyssit willie,57.31,63.22,asr,31
-,as v'ad gyllagh dooble dasyn,64.27,67.21,asr,71
-,dy row eh dy dooreydane domino t'ou toiggal eddyr-noadyn,68.29,72.58,asr,66
-,ny keayrtyn smooinaghtyn nagh row eh dy bollagh ve bit beggey seyragh t'ou toiggal cha row eh ny keayrtyn,73.36,82.36,asr,82
-,as keayrt dy row ren mee kionnaghey veih'n chapp echey,82.93,87.76,asr,100
-,as tra hie eh thie marish ny trooid,90.73,94.03,asr,72
-,lheeaghey as er ny glioonyn as dooyrt eh rish willie,95.08,99.52,asr,69
-,cre'n fa dy laagh er glioonyn ny troosyn shoh,100.12,103.72,asr,0
-,as hooar mee well foddee dy vel,104.38,107.41,asr,20
-,foddee dy ren yn dooinney va jannoo,107.62,110.08,asr,75
-,raghtalys er ny tuittym sheese tra v'eh goll harrish y cagliagh,110.86,116.83,asr,67
-,eddyr nerin jiass nerin,117.43,120.97,asr,100
+Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+022831-001,,ta mee my hassoo er,5.56,7.21,asr,0,4.60,7.46
+022831-002,,y droghad ta gra,9.37,11.80,asr,69,9.10,11.99
+022831-003,,shen er y laa sp'raad droghad as erlhiams dy vel,13.36,18.43,asr,48,13.09,18.59
+022831-004,,kyndagh rish shen ren mee rieau smooinaghtyn dy row droghad,21.13,24.16,asr,71,20.47,24.29
+022831-005,,agh cha nel mee toiggal wlly cha nel eh,28.36,30.97,asr,9,28.12,31.28
+022831-006,,yeeagh mee stiagh sy fockleyr as droghad,32.41,35.98,asr,73,32.14,36.14
+022831-007,,kiart dy liooar agh shen cliaghtey ve aym,37.63,41.44,asr,95,37.36,41.57
+022831-008,,er yn oyr dy vel strooan roie dy jeeragh,43.30,46.30,asr,50,43.09,46.43
+022831-009,,sheese fo yn raad sheese gys y traie as,46.93,51.13,asr,74,46.66,51.26
+022831-010,,ec keayrt dy row va'n thie shoh va'n troggal shoh,52.69,56.65,asr,80,52.69,56.81
+022831-011,,cliaghtey ve ny shapp as yn dooinney va cummal ayns shoh va enmyssit willie,57.31,63.22,asr,31,57.31,63.44
+022831-012,,as v'ad gyllagh dooble dasyn,64.27,67.21,asr,71,64.00,67.43
+022831-013,,dy row eh dy dooreydane domino t'ou toiggal eddyr-noadyn,68.29,72.58,asr,66,68.05,72.71
+022831-014,,ny keayrtyn smooinaghtyn nagh row eh dy bollagh ve bit beggey seyragh t'ou toiggal cha row eh ny keayrtyn,73.36,82.36,asr,82,73.27,82.52
+022831-015,,as keayrt dy row ren mee kionnaghey veih'n chapp echey,82.93,87.76,asr,100,82.69,87.95
+022831-016,,as tra hie eh thie marish ny trooid,90.73,94.03,asr,72,90.49,94.28
+022831-017,,lheeaghey as er ny glioonyn as dooyrt eh rish willie,95.08,99.52,asr,69,94.81,99.71
+022831-018,,cre'n fa dy laagh er glioonyn ny troosyn shoh,100.12,103.72,asr,0,99.88,103.88
+022831-019,,as hooar mee well foddee dy vel,104.38,107.41,asr,20,104.14,107.48
+022831-020,,foddee dy ren yn dooinney va jannoo,107.62,110.08,asr,75,107.59,110.24
+022831-021,,raghtalys er ny tuittym sheese tra v'eh goll harrish y cagliagh,110.86,116.83,asr,67,110.59,117.02
+022831-022,,eddyr nerin jiass nerin,117.43,120.97,asr,100,117.19,121.13

@@ -1,27 +1,27 @@
-Speaker,Manx,SubStart,SubEnd,Origin,Confidence
-,cur gaelg er ny raaghyn shoh nane,2.77,5.95,asr,100
-,yn thieyn geearree er y fa nagh row mee skee,8.38,15.04,asr,76
-,jees t'eh gee er y fa dy vel eh ching,16.69,26.62,asr,92
-,tree drunk,28.36,31.21,asr,37
-,erlhiam dy nee meshtallagh eshyn,35.35,37.63,asr,97
-,kiare erlhesh dy vel mee scooyrit,39.28,48.43,asr,94
-,queig heat as yn,50.17,52.33,asr,83
-,pooar erlheh nagh row ad ayns,52.96,59.80,asr,58
-,she shen foddee nagh row ad er y varroose,62.11,70.27,asr,82
-,shiaght s'liklee dy vel ad ceau mooar er y ghleashtan aym,71.41,80.95,asr,72
-,hoght probably not,82.39,84.94,asr,0
-,s'liklee nagh vel shin ayns y thie-lhionney eddyr,89.89,92.11,asr,91
-,nuy foddee nagh jean shiu cooinaghtyn,94.18,102.58,asr,94
-,foddee dy bee ad skee,110.65,111.88,asr,55
-,nane-jeig eu nagh ren ee girree,113.56,121.78,asr,82
-,daa-yeig bee,123.43,125.71,asr,25
-,walk bee ad ayns shen er y fa dy jarroo shooyl,126.58,133.84,asr,91
-,tree-jeig cha,135.52,137.32,asr,67
-,erlhiam nagh mie lhee corranyn bwee mysh,142.78,148.12,asr,75
-,foddee dy mie as foddee nagh mie lhee,153.79,156.25,asr,94
-,queig-jeig it's like cloieder as nollick dog,157.66,161.92,asr,74
-,s'liklee dy vel fys ec y voddey eck,165.52,167.59,asr,97
-,shey-jeig it's like the dog as plaiynt as,168.82,172.36,asr,38
-,s'liklee dy vel yn moddey cloie lesh ny clane echey,176.53,179.71,asr,88
-,shiaght-jeig as,180.82,184.18,asr,70
-,ta mee clashtyn dy mie lhiat corranyn bwee,187.99,190.21,asr,100
+Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+083950-001,,cur gaelg er ny raaghyn shoh nane,2.77,5.95,asr,100,2.53,6.17
+083950-002,,yn thieyn geearree er y fa nagh row mee skee,8.38,15.04,asr,76,7.99,15.29
+083950-003,,jees t'eh gee er y fa dy vel eh ching,16.69,26.62,asr,92,16.48,26.81
+083950-004,,tree drunk,28.36,31.21,asr,37,28.12,31.25
+083950-005,,erlhiam dy nee meshtallagh eshyn,35.35,37.63,asr,97,35.14,37.82
+083950-006,,kiare erlhesh dy vel mee scooyrit,39.28,48.43,asr,94,39.04,48.65
+083950-007,,queig heat as yn,50.17,52.33,asr,83,49.93,52.52
+083950-008,,pooar erlheh nagh row ad ayns,52.96,59.80,asr,58,52.93,60.02
+083950-009,,she shen foddee nagh row ad er y varroose,62.11,70.27,asr,82,61.90,70.49
+083950-010,,shiaght s'liklee dy vel ad ceau mooar er y ghleashtan aym,71.41,80.95,asr,72,71.20,81.17
+083950-011,,hoght probably not,82.39,84.94,asr,0,82.15,85.04
+083950-012,,s'liklee nagh vel shin ayns y thie-lhionney eddyr,89.89,92.11,asr,91,89.68,92.30
+083950-013,,nuy foddee nagh jean shiu cooinaghtyn,94.18,102.58,asr,94,93.97,102.77
+083950-014,,foddee dy bee ad skee,110.65,111.88,asr,55,106.06,112.10
+083950-015,,nane-jeig eu nagh ren ee girree,113.56,121.78,asr,82,113.35,121.97
+083950-016,,daa-yeig bee,123.43,125.71,asr,25,123.22,125.87
+083950-017,,walk bee ad ayns shen er y fa dy jarroo shooyl,126.58,133.84,asr,91,126.31,134.06
+083950-018,,tree-jeig cha,135.52,137.32,asr,67,135.28,138.05
+083950-019,,erlhiam nagh mie lhee corranyn bwee mysh,142.78,148.12,asr,75,142.57,148.31
+083950-020,,foddee dy mie as foddee nagh mie lhee,153.79,156.25,asr,94,153.55,156.44
+083950-021,,queig-jeig it's like cloieder as nollick dog,157.66,161.92,asr,74,157.45,162.11
+083950-022,,s'liklee dy vel fys ec y voddey eck,165.52,167.59,asr,97,165.28,167.78
+083950-023,,shey-jeig it's like the dog as plaiynt as,168.82,172.36,asr,38,168.61,172.55
+083950-024,,s'liklee dy vel yn moddey cloie lesh ny clane echey,176.53,179.71,asr,88,176.32,179.90
+083950-025,,shiaght-jeig as,180.82,184.18,asr,70,180.61,184.43
+083950-026,,ta mee clashtyn dy mie lhiat corranyn bwee,187.99,190.21,asr,100,187.78,190.46

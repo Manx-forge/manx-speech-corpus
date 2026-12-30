@@ -1,19 +1,19 @@
-Speaker,Manx,SubStart,SubEnd,Origin,Confidence
-,lessoon hoght as feed lesson,0.67,3.61,asr,100
-,shen un shen,10.09,14.11,asr,67
-,cha dooyrt mee cha ren mee,16.27,19.18,asr,100
-,cha dooar mee honnick mee,20.74,24.16,asr,81
-,cha dug mee cha geayll mee,25.54,28.36,asr,100
-,cha dooyrt mee shen cha ren mee shen,31.24,34.99,asr,100
-,cha dooar mee shen honnick mee shen,36.64,40.27,asr,100
-,cha dug mee shen hug eh armee shen,41.95,45.61,asr,83
-,cha ren eh yn lessoon shen cheayll jishag uss as kirree loayrt,48.67,54.13,asr,100
-,hooar ny paitchyn key-riojey cha nagh peiagh erbee yn meoir-chee cheet,56.38,63.10,asr,87
-,cha dug mee agh tree skilleeyn,66.13,68.08,asr,93
-,cha dooyrt thomaase yn lessoon shen,70.42,72.43,asr,94
-,feed mish,80.08,82.90,asr,0
-,dy foddey ayns shen,87.04,89.86,asr,85
-,ennagh peiagh erbee my feed nagh vel eh ayns y phadeyr,92.35,96.97,asr,62
-,dy jarroo honnick mee,97.96,100.06,asr,64
-,guilley mie roie ayns shen nish,103.72,106.39,asr,100
-,yindyssagh gura mie ayd,113.08,114.97,asr,100
+Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+081627-001,,lessoon hoght as feed lesson,0.67,3.61,asr,100,0.46,3.83
+081627-002,,shen un shen,10.09,14.11,asr,67,9.85,14.36
+081627-003,,cha dooyrt mee cha ren mee,16.27,19.18,asr,100,16.03,19.37
+081627-004,,cha dooar mee honnick mee,20.74,24.16,asr,81,20.53,24.38
+081627-005,,cha dug mee cha geayll mee,25.54,28.36,asr,100,25.30,28.58
+081627-006,,cha dooyrt mee shen cha ren mee shen,31.24,34.99,asr,100,31.03,35.21
+081627-007,,cha dooar mee shen honnick mee shen,36.64,40.27,asr,100,36.43,40.52
+081627-008,,cha dug mee shen hug eh armee shen,41.95,45.61,asr,83,41.74,45.83
+081627-009,,cha ren eh yn lessoon shen cheayll jishag uss as kirree loayrt,48.67,54.13,asr,100,48.43,54.20
+081627-010,,hooar ny paitchyn key-riojey cha nagh peiagh erbee yn meoir-chee cheet,56.38,63.10,asr,87,56.17,63.29
+081627-011,,cha dug mee agh tree skilleeyn,66.13,68.08,asr,93,65.89,68.33
+081627-012,,cha dooyrt thomaase yn lessoon shen,70.42,72.43,asr,94,70.21,72.71
+081627-013,,feed mish,80.08,82.90,asr,0,79.60,83.12
+081627-014,,dy foddey ayns shen,87.04,89.86,asr,85,86.80,90.08
+081627-015,,ennagh peiagh erbee my feed nagh vel eh ayns y phadeyr,92.35,96.97,asr,62,92.35,97.31
+081627-016,,dy jarroo honnick mee,97.96,100.06,asr,64,97.81,100.25
+081627-017,,guilley mie roie ayns shen nish,103.72,106.39,asr,100,103.48,106.58
+081627-018,,yindyssagh gura mie ayd,113.08,114.97,asr,100,112.84,115.16

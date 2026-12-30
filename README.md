@@ -14,11 +14,28 @@ No audio is hosted here. The repository holds transcripts, word-level timings, m
 
 Try it: <https://manx-forge.github.io/manx-speech-corpus/>. Status: [docs/PLAN.md](docs/PLAN.md).
 
+## Corrections
+`OpenData/` is generated, and never contains a correction. People's corrections are kept in `corrections/` and applied when
+the site is built. To get the corrected corpus, write it to a new folder:
+
+```
+python scripts/corrections.py apply corrected/
+```
+
+In a corrected recording, `document.csv` has a `Status` column: `checked` means a person compared the line with its audio.
+The format of a correction file is at the top of `scripts/corrections.py`.
+
+## Removing a recording
+`python scripts/remove.py ID` takes a recording and its known copies out of this repository, and lists them in
+`registers/removed.tsv` so that no rebuild brings them back. It also prints what has to be done by hand. The repository's
+history still holds the old text.
+
 ## Layout
 | Path | Contents |
 |---|---|
 | `OpenData/<source>/<collection>/<work>/` | `manifest.json.txt`, `document.csv`, `words.csv` per recording |
 | `registers/` | master recording inventory, link register |
+| `corrections/` | accepted corrections, one file per recording (none yet) |
 | `scripts/` | build pipeline (inventory, ASR, alignment, export, link checks) |
 | `reports/` | per-phase build reports |
 | `demo/` | the demo's stand-in for the site's speech API (GitHub Pages: <https://manx-forge.github.io/manx-speech-corpus/>) |
