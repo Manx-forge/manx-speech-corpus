@@ -1,6 +1,6 @@
 # Confidence of the AI words (Step 3 of the upgrade, 2026-12-30)
 
-Decisions D117–D130. Every AI word has a confidence: the probability that it is right, fitted on human transcripts. A segment
+Decisions D117–D132. Every AI word has a confidence: the probability that it is right, fitted on human transcripts. A segment
 shows the mean of its words. Before this, a segment showed how closely the two recognisers agreed.
 
 ## Test material
@@ -35,14 +35,15 @@ are ranked above wrong ones.
 - **The language model** was trained on the text of part of Loayr. It makes no difference to calibration: 87.4% given and 88.0% right
   where it saw at least half the text, 88.0% and 88.5% where it saw none.
 
-## Colours (D124), held out
+## Colours (D131), held out
 | | Loayr: right | missing words | Interviews: right | missing words |
 |---|---|---|---|---|
-| Green, from 90 | 94.5% | 1.7% | 89.7% | 46.4% |
-| Amber, 80–89 | 85.3% | 3.5% | 81.4% | 38.6% |
-| Red, below 80 | 67.8% | 4.5% | 60.7% | 45.5% |
+| Green, from 80 | 90.9% | 2.4% | 83.1% | 40.4% |
+| Amber, 60–79 | 72.4% | 3.9% | 64.5% | 42.8% |
+| Red, below 60 | 52.4% | 6.5% | 51.7% | 50.9% |
 
-Over the corpus's 165,606 AI lines, 58% are green, 25% amber and 17% red. Manx Radio, which is untested, has the most green: 65%.
+Over the corpus's 165,607 AI lines, 83% are green, 12% amber and 5% red. Manx Radio, which is untested, has the most green: 89%.
+The words divide in the same way: 83%, 11% and 6%. The site shows each word's confidence on pointing at it (D132).
 
 **Missing words are the main limit.** In the interviews nearly half of what was said is not in the ASR text at all, whatever the colour.
 

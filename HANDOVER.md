@@ -61,7 +61,7 @@ Two commits on top of upstream master: the speech corpus, and the Codespaces dem
   - Made by fine-tuned Whisper large-v3, with each segment's candidates rescored against the TDNN's n-best and a
     4-gram LM.
   - Confidence is the probability that a word is right, fitted on human transcripts; a line shows the mean of its words. On
-    held-out Loayr recordings, 95% of words are right in green lines (from 90), 85% in amber and 68% in red (below 80). It says
+    held-out Loayr recordings, 91% of words are right in green lines (from 80), 72% in amber and 52% in red (below 60). It says
     nothing of missing words, and could not be tested on Manx Radio. See `reports/confidence.md`.
   - Word times come from forced alignment with the Manx timestamper.
 - **Automation:**
