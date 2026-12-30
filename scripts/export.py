@@ -11,7 +11,8 @@ never used. Segments made since from the right audio are numbered on from there;
 document.csv: Segment, Speaker, Manx, [Punctuated], [English], SubStart, SubEnd, Origin, Confidence, CutStart, CutEnd (English only
 where a ground-truth source has it, D7; Confidence on ASR lines only; the cut is the segment's original one, D76;
 Punctuated is added after the export, by punctuate.py).
-words.csv: line, idx, word, start, end, status (times empty if unaligned).
+words.csv: line, idx, word, start, end, status (times empty if unaligned), confidence (0-100, ASR words only: the calibrated
+probability that the word is right, D125). A line's Confidence is the mean of its words' (D118); it says nothing of missing words.
 Normalised human text and ASR text are lowercased (D6). Lines are the transcript's own lines, Loayr utterances where the
 recording has Loayr English, the segments for ASR, and pause-split chunks of any human line longer than MAXW words.
 """
@@ -33,6 +34,7 @@ from remove import PODCAST, removed, table, traces
 REPO = Path(__file__).resolve().parents[1]
 OUT = REPO / "OpenData"
 ASR = Path("/store/store3/data/Manx_Resources/manx_speech_corpus/asr/asr_segments.tsv")
+WORD_CONFIDENCE = ASR.with_name("word_confidence.tsv")  # confidence.py words
 ENGLISH = REPO / "loayr/full_eng_translations.tsv"
 ASR_MODEL = "Whisper large-v3 fine-tuned (unfreeze_top12), n-best rescored with TDNN + KenLM (P3b)"
 MAXW = 20
@@ -174,27 +176,32 @@ def export():
     for s in csv.DictReader(open(ASR, encoding="utf-8"), delimiter="\t"):
         if not is_wrong(s["segment"], wrong):
             segs[s["recording"]].append(s)
+    conf_of, conf_model = word_confidence()
     eng = english({r["id"] for r in recs.values()})
     n = collections.Counter()
     for rid, r in recs.items():
         if (ALIGN / "human" / rid / f"{rid}_words.csv").exists():
             origin, words = "human", read_words(ALIGN / "human" / rid / f"{rid}_words.csv")
+            confs = [""] * len(words)
             lines = [(spk, en, idx, "human", "") for spk, en, idx in human_lines(r, transcript(r), words, eng.get(rid))]
             lo, hi = 0.0, float(r["duration_s"] or 0) or max((w["end"] or 0) for w in words)
             spans = fill([span(idx, words) for *_, idx, _, _ in lines], lo, hi)
             cuts = [(f"{rid}-{k:03d}", a, b) for k, (a, b) in enumerate(spans, 1)]
         elif rid in wrong and rid not in segs:
-            origin, words, lines, spans, cuts = "asr", [], [], [], []
+            origin, words, confs, lines, spans, cuts = "asr", [], [], [], [], []
         elif rid in segs:
             origin, words = "asr", read_words(ALIGN / ("asr_again" if rid in wrong else "asr") / rid / f"{rid}_words.csv")
-            lines, spans, cuts, i = [], [], [], 0
+            confs, lines, spans, cuts, i = [], [], [], [], 0
             for s in sorted(segs[rid], key=lambda s: float(s["start"])):
                 k = len(s["text"].split())
                 idx = list(range(i, i + k))
                 i += k
+                own = conf_of[s["segment"], s["text"]] if k else []
+                assert len(own) == k, f"{s['segment']}: {k} words, {len(own)} confidences"
+                confs += own
                 if re.search(r"\w", s["text"]):
                     a, b = span(idx, words)
-                    lines.append(("", "", idx, "asr", str(round(float(s["confidence"])))))
+                    lines.append(("", "", idx, "asr", mean(own)))
                     spans.append((a, b) if a is not None else (float(s["start"]), float(s["end"])))
                     cuts.append((s["segment"], float(s["start"]), float(s["end"])))
             assert i == len(words), f"{rid}: {i} segment tokens, {len(words)} aligned words"
@@ -215,13 +222,13 @@ def export():
                            + [f"{a:.2f}", f"{b:.2f}", org, conf, f"{cut_a:.2f}", f"{cut_b:.2f}"])
         with open(d / "words.csv", "w", encoding="utf-8", newline="") as f:
             w = csv.writer(f, lineterminator="\n")
-            w.writerow(["line", "idx", "word", "start", "end", "status"])
+            w.writerow(["line", "idx", "word", "start", "end", "status", "confidence"])
             for li, (*_, idx, _, _) in enumerate(lines):
                 for k, i in enumerate(idx):
                     x = words[i]
                     al = x["start"] is not None
                     w.writerow([li, k, x["word"].lower() if lower else x["word"], f"{x['start']:.2f}" if al else "",
-                                f"{x['end']:.2f}" if al else "", "aligned" if al else "unaligned"])
+                                f"{x['end']:.2f}" if al else "", "aligned" if al else "unaligned", confs[i]])
         cw = corpus_manifests().get(r["corpus_work"], {})
         opening = " ".join(" ".join(words[i]["word"] for i in (lines[0][2] if lines else [])).split()[:6])  # untitled: its first words
         m = {"ident": f"speech-{rid}", "name": cw.get("name") or unquote(r["title"]).strip()
@@ -232,7 +239,7 @@ def export():
                 else {"createdCircaStart": f"{r['date']}-01-01", "createdCircaEnd": f"{r['date']}-12-31"} if r["date"] else {}),
              "source": r["url"] if r["link_class"] in ("youtube_video", "web_page") else None,
              "platform": r["source"], **{k: r[k] for k in ("domain", "style") if r[k]}, "resource_id": rid, "origin": origin,
-             **({"asr_model": ASR_MODEL} if origin == "asr" else {"transcript_form": r["transcript_form"]}),
+             **({"asr_model": ASR_MODEL, "confidence_model": conf_model} if origin == "asr" else {"transcript_form": r["transcript_form"]}),
              "aligner": "timestamper", "duration": float(r["duration_s"] or 0) or None,
              "deep_link": deep_link(r) if rid not in issues else None, "alt_urls": alt.get(rid, []),
              "link_status": issues.get(rid, "ok"), **({"archive_url": archived[rid]} if rid in archived else {}),
@@ -242,6 +249,18 @@ def export():
         n["lines"] += len(lines)
         n["words"] += len(words)
     print(f"export: {n['human']} human + {n['asr']} asr works, {n['lines']} lines, {n['words']} words -> {OUT}")
+
+
+def mean(confidences):
+    """A line's confidence from its words' (D118)"""
+    return round(sum(confidences) / len(confidences))
+
+
+def word_confidence():
+    """{(segment, text): [the confidence of each word]}, the version of the fit"""
+    rows = table(WORD_CONFIDENCE)
+    version, = {r["version"] for r in rows}
+    return {(r["segment"], r["text"]): [int(c) for c in r["confidence"].split()] for r in rows}, version
 
 
 def published(ref):
@@ -310,9 +329,16 @@ def check(ref="HEAD"):
         if now != old:
             changed = [o[0] for o in old if o not in now]
             bad(f"published segments lost or recut: {', '.join(changed[:5])}" if changed else "published segments reordered")
-        prev = -1.0
+        if ("confidence_model" in m) != (m["origin"] == "asr"):
+            bad("an AI recording's manifest has confidence_model, and no other's")
+        prev, own = -1.0, collections.defaultdict(list)
         for x in csv.DictReader(open(d / "words.csv", encoding="utf-8")):
             li = int(x["line"])
+            conf = x.get("confidence")
+            if conf != "" if m["origin"] == "human" else not (re.fullmatch(r"\d+", conf or "") and int(conf) <= 100):
+                bad(f"word confidence {x}")
+            elif conf:
+                own[li].append(int(conf))
             if not 0 <= li < len(doc) or (x["status"] == "aligned") != (x["start"] != ""):
                 bad(f"word {x}")
             elif x["start"]:
@@ -322,6 +348,9 @@ def check(ref="HEAD"):
                 if m["origin"] == "human" and s < prev - 0.01:
                     bad(f"word times go backwards: {x}")
                 prev = s
+        for li, confs in own.items():
+            if li < len(doc) and doc[li]["Confidence"] != str(mean(confs)):
+                bad(f"{doc[li]['Segment']}: its confidence is not the mean of its words'")
         if len(errs) >= 20:
             break
     else:

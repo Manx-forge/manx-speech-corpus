@@ -21,14 +21,15 @@ def write_work(root, folder, origin, lines, **manifest):
     (d / "manifest.json.txt").write_text(json.dumps({
         "ident": f"speech-{rid}", "name": f"Recording {rid}", "source": f"https://example.org/{rid}",
         "platform": folder.split("/")[0], "resource_id": rid, "origin": origin, "aligner": "timestamper",
-        "deep_link": f"https://example.org/{rid}.mp3#t={{t}}", "alt_urls": [], "link_status": "ok", **manifest}), encoding="utf-8")
+        "deep_link": f"https://example.org/{rid}.mp3#t={{t}}", "alt_urls": [], "link_status": "ok",
+        **({"confidence_model": "test"} if origin == "asr" else {}), **manifest}), encoding="utf-8")
     doc, words = [], []
     for i, (text, starts, conf) in enumerate(lines):
         a, b = min(s for s in starts if s is not None), max(s for s in starts if s is not None) + 0.4
         doc.append([f"{rid}-{i + 1:03d}", "", text, f"{a:.2f}", f"{b:.2f}", origin, conf, f"{a - 0.1:.2f}", f"{b + 0.1:.2f}"])
         words += [[i, k, w, "" if s is None else f"{s:.2f}", "" if s is None else f"{s + 0.4:.2f}",
-                   "unaligned" if s is None else "aligned"] for k, (w, s) in enumerate(zip(text.split(), starts))]
-    for name, head, rows in (("document.csv", DOC, doc), ("words.csv", ["line", "idx", "word", "start", "end", "status"], words)):
+                   "unaligned" if s is None else "aligned", conf] for k, (w, s) in enumerate(zip(text.split(), starts))]
+    for name, head, rows in (("document.csv", DOC, doc), ("words.csv", ["line", "idx", "word", "start", "end", "status", "confidence"], words)):
         with open(d / name, "w", encoding="utf-8", newline="") as f:
             csv.writer(f, lineterminator="\n").writerows([head] + rows)
 
@@ -194,6 +195,11 @@ class Corrections(CorrectionCase):
         self.assertEqual(first, [("Ta", "1.00", "aligned"), ("mee", "1.50", "aligned"), ("cummal,", "2.00", "aligned"),
                                  ("ayns", "2.50", "aligned"), ("Rumsaa", "", "unaligned")])
 
+    def test_a_checked_line_s_words_have_no_confidence(self):
+        self.correct(self.row())
+        _, words = self.apply()
+        self.assertEqual({(w["line"], w["confidence"]) for w in words}, {("0", ""), ("1", "95"), ("2", "0")})
+
     def test_words_from_the_gap_have_no_time(self):
         self.correct(self.row(text="mish Juan " + self.SEEN))
         _, words = self.apply()
@@ -332,6 +338,46 @@ class Punctuation(CorrectionCase):
         self.punctuate()
         rewrite(self.asr / "document.csv", lambda rows: rows[0].update(Punctuated="Ta mee ayns doolish."))
         self.assertRefused(self.run_script("export", "check"), "0001-001", "changed the words")
+
+
+class Confidence(CorpusCase):
+    """D118, D125, D130: every AI word has a confidence, and a line the mean of its words'"""
+
+    def check(self):
+        return self.run_script("export", "check")
+
+    def test_a_line_shows_the_mean_of_its_words(self):
+        def words(rows):
+            for w, c in zip(rows, (10, 20, 30, 60, 80)):
+                w["confidence"] = c
+        rewrite(self.asr / "words.csv", words)
+        code, out = self.check()
+        self.assertEqual(code, 0, out)
+
+    def test_bad_confidence_fails(self):
+        human = self.root / "OpenData/manx_radio/show/0002"
+        for name, path, change, message in (
+                ("an AI word without one", self.asr / "words.csv", lambda rows: rows[0].update(confidence=""), "0001"),
+                ("out of range", self.asr / "words.csv", lambda rows: rows[5].update(confidence="101"), "0001"),
+                ("not a whole number", self.asr / "words.csv", lambda rows: rows[5].update(confidence="94.5"), "0001"),
+                ("a human word with one", human / "words.csv", lambda rows: rows[0].update(confidence="90"), "0002"),
+                ("not the mean of the words", self.asr / "document.csv", lambda rows: rows[0].update(Confidence="45"), "0001-001")):
+            with self.subTest(name):
+                before = path.read_bytes()
+                rewrite(path, change)
+                self.assertRefused(self.check(), "confidence", message)
+                path.write_bytes(before)
+
+    def test_words_without_the_column_or_a_manifest_without_the_version_fail(self):
+        words, manifest = self.asr / "words.csv", self.asr / "manifest.json.txt"
+        before = words.read_text(encoding="utf-8")
+        words.write_text("".join(l.rpartition(",")[0] + "\n" for l in before.splitlines()), encoding="utf-8")
+        self.assertRefused(self.check(), "0001", "confidence")
+        words.write_text(before, encoding="utf-8")
+        m = json.loads(manifest.read_text(encoding="utf-8"))
+        del m["confidence_model"]
+        manifest.write_text(json.dumps(m), encoding="utf-8")
+        self.assertRefused(self.check(), "0001", "confidence_model")
 
 
 class StaticSite(CorrectionCase):

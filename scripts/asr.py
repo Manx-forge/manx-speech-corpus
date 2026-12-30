@@ -4,7 +4,9 @@ post-correction: each segment's candidates rescored with Whisper log-prob + KenL
   prepare  write the decode CSVs: asr/segments.csv (every ASR-needed segment, transcript = TDNN LMWT 9 text)
            and asr/calib.csv (Loayr-v2 test segments, transcript = human reference)
   tdnn     for ASR-needed recordings with no TDNN pass yet (new podcast episodes etc.): decode with the p4 TDNN,
-           segment the CTM exactly as the original segments were made, cut the wavs, write asr/segments_<batch>.csv
+           segment the CTM exactly as the original segments were made, cut the wavs, write asr/segments_<batch>.csv.
+           tdnn BATCH ID...: only those recordings, transcribed or not (the interviews that test confidence, D117). Run
+           every stage on them with ASR_WORK set to a folder of their own, or their AI text gets into the corpus
   (GPU)    run whisper-ft's infer_cer.py on calib.csv and each segments_*.csv (commands in reports/P3_asr.md);
            it writes <csv>.infer_partial.csv with hyp and cer
   nbest    per-segment TDNN 10-best (asr/tdnn_nbest.tsv; Loayr-v2 test: asr/calib_nbest.tsv), segments up to 30 s
@@ -15,6 +17,7 @@ post-correction: each segment's candidates rescored with Whisper log-prob + KenL
 """
 import collections
 import csv
+import os
 import re
 import subprocess
 import sys
@@ -34,7 +37,7 @@ CALIB_REF = MR / "Loayr-v2/test.tsv"
 K = Path("/exp/exp5/acp24csb/kaldi/egs/manx-p4-refine_asr/s5")  # read-only: model, graph, extractor, recipe scripts
 CALIB_TDNN = K / "exp/chain_nn2/tdnn_1d_sp"
 MAKE_SEGMENTS = MR / "all_long/make_segments_unsup.py"  # defaults (0.5 s pause, 2-10 s, 0.2 s pad) made SEGMENTS
-WORK = Path("/store/store3/data/Manx_Resources/manx_speech_corpus/asr")
+WORK = Path(os.environ.get("ASR_WORK", "/store/store3/data/Manx_Resources/manx_speech_corpus/asr"))
 KWORK = WORK / "kaldi"  # our Kaldi work dir: links to the recipe and model, our own data/ and decode dirs
 REPO = Path(__file__).resolve().parents[1]
 
@@ -80,9 +83,9 @@ def kaldi(cmd):
     subprocess.run(["bash", "-c", f"export PYTHONPATH=${{PYTHONPATH:-}}; . ./cmd.sh; . ./path.sh; set -euo pipefail; {cmd}"], cwd=KWORK, check=True)
 
 
-def tdnn(batch=None):
+def tdnn(batch=None, *ids):
     rec = {r["id"]: r for r in csv.DictReader(open(REPO / "registers/recordings.tsv", encoding="utf-8"), delimiter="\t")
-           if not r["transcript"] and r["audio"]}
+           if r["audio"] and (r["id"] in ids if ids else not r["transcript"])}
     wrong = wrong_audio()
     done = {l.split()[1] for seg, _ in segment_sources() for l in open(seg) if not is_wrong(l.split()[0], wrong)}
     todo = sorted(set(rec) - done)
@@ -325,12 +328,12 @@ GRID = {"lm": [0, 0.02, 0.05, 0.075, 0.1, 0.125, 0.15, 0.2, 0.3, 0.5, 1.0], "wor
         "w": [-12, -8, -6, -4, -3, -2, -1, 0, 2, 4], "w0": [-12, -8, -6, -4, -3, -2, -1, 0, 2, 4], "fw": [-4, -2, -1, 0, 1, 2, 4, 8]}
 
 
-def features(path, lm):
-    """seg -> [(text, Whisper logp, {feature: value})]; the first candidate is the fresh Whisper 1-best (P3's if none)."""
+def features(lines, lm):
+    """lines of a score file (or its path): seg -> [(text, Whisper logp, {feature: value})]; the first candidate is the fresh Whisper 1-best (P3's if none)."""
     import json
     import math
     out = {}
-    for l in open(path, encoding="utf-8"):
+    for l in open(lines, encoding="utf-8") if isinstance(lines, Path) else lines:
         r = json.loads(l)
         cands = []
         for c in sorted(r["nbest"], key=lambda c: ("w" not in c["src"], "w0" not in c["src"])):

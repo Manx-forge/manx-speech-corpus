@@ -8,7 +8,7 @@ In OUT, Manx is the punctuated text (punctuate.py's column Punctuated) where the
 corrections/<recording>.tsv, one row per segment: segment, kind (edit | confirmation), text (empty in an edit: nothing is
 said there, D62), seen (the text the contributor saw), nickname, date, random_check (yes | no). Nothing is quoted.
 A corrected recording's document.csv gains Status (checked | unchecked); without the column, every line is unchecked.
-A checked line has the correction's text and no confidence. Its unchanged words keep their times, the others have none (D67).
+A checked line has the correction's text and no confidence, nor have its words. Its unchanged words keep their times, the others have none (D67).
 """
 import csv
 import difflib
@@ -128,7 +128,7 @@ def apply(out):
             if r := rows.get(line["Segment"]):
                 if not r["text"].strip():
                     continue
-                own = retime(r["text"], own)
+                own = [{**w, "confidence": ""} for w in retime(r["text"], own)]
                 line.update(Manx=r["text"], Status="checked", Confidence="")
             new_words += [{**w, "line": len(new_doc), "idx": k} for k, w in enumerate(own)]
             new_doc.append(line)
