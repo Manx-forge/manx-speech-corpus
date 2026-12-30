@@ -1,13 +1,12 @@
 # Manx Speech Corpus: plan
 
 ## Current state (handover, 2026-12-30)
-**Done:** P0–P7, and Step 1 of the upgrade. speech.gaelg.im is live, and corpus.gaelg.im links to it (deployed 2026-10-08).
+**Done:** P0–P7, and Steps 1 and 2 of the upgrade. speech.gaelg.im is live, and corpus.gaelg.im links to it (deployed 2026-10-08).
 **Next:** the upgrade in [UPGRADE.md](UPGRADE.md) (D41–D76). Step 1 (CHR-159) was accepted, merged and published on 2026-12-29.
 **No gold set (D113):** nobody transcribes or checks by hand. Step 3 tests confidence on the human transcripts we already have.
-Step 2: the punctuation tool is finished and accepted (D116). The `Punctuated` column, the site build and the notice (D91, D92) are
-built on `claude/step-2-punctuation`, here and in the site fork, waiting for Chris to accept the local site. Merge the fork first.
-Step 3 (confidence) is built on `claude/step-3-confidence`, here and in the site fork, on top of Step 2: results in
-`reports/confidence.md`. The colours are settled (D132). It waits for Step 2 to be merged. Merge the fork first. A local copy runs at `localhost:5183`.
+Step 2 (punctuation) was accepted and merged on 2026-12-30 (D116, D117).
+Step 3 (confidence) is built on `claude/step-3-confidence`, here and in the site fork: results in `reports/confidence.md`. The
+colours are settled (D132) and it is ready to merge, the fork first. A local copy runs at `localhost:5183`.
 `scripts/punctuate.py` must run after every export; the monthly job does it. The model is in `models/punctuation/` in the data folder.
 **Waiting on the licence:** PR #3's converted corrections are in `work/step1/corrections/` in the data folder. They stay out of
 Git until its author and Culture Vannin agree (D73). To publish them then, copy the file to `corrections/` and push.
@@ -241,6 +240,7 @@ phrase). The site hosts no audio, because of storage and licensing.
 | D114 | Punctuation: terms, revised (Chris, 2026-12-29) | Train on *Carn* and the other works whose terms are unclear or disagree with their date, without asking first. Works with no terms at all (TODO), verse, and copies of the speech transcripts stay out. Replaces the first part of D78. |
 | D115 | Punctuation: final model (Chris, 2026-12-30) | Words plus pauses, trained on speech and texts from 1900 on, seed 2. It adds a comma whenever that is the likeliest choice, which replaces the comma rule in D82. With equal comma settings it beat the words-only model at all three settings tried (by 1.0 to 1.6 points), found after seeing the held-out results. Older texts made no difference. Held-out F1, mean of three runs: sentence ends 70.7, commas 54.1; pauses alone 36.6 and 23.8; Claude Opus 5.6 69.2 and 61.0. With no gold set (D113), Chris's reading test (D89) is the last test. |
 | D116 | Punctuation tool accepted (Chris, 2026-12-30) | On 13 of the 50 passages, all easier to read; Chris was happy with all they read, so the 45 of 50 in D89 is not required. Some commas are oddly placed or missing. |
+| D117 | Accepting Step 2 (Chris, 2026-12-30) | Accepted on the local site: the 5,292 AI and normalised recordings are punctuated, no word changed, and searches find the same lines as before. |
 | D118 | Confidence: test material (Chris, 2026-12-30) | The Loayr-v2 test sets and six folklore interviews with native speakers (HOYFM SA0001, 0003, 0004, 0005, 0009, 0010). Reported separately, and whole speakers are held out for the interviews. Other clean recordings are left out because the language model was trained on their text. Settles the open point in D113. |
 | D119 | Confidence of a segment (Chris, 2026-12-30) | The mean of its words' confidence: the share of its words expected to be right, not the chance that all of them are. |
 | D120 | Confidence: what counts as right (Chris, 2026-12-30) | A difference only in spaces, hyphens, apostrophes or *ç* is right. A wrong mutation or another word is wrong. D100, D101 and D103 still apply. |
