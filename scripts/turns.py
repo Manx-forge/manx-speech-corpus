@@ -474,6 +474,52 @@ def rescore(r, dur, lm):
             "tdnn": next((c[0] for c in cs if c[2]["tdnn"]), "")}
 
 
+def merge(manx, english, heard, lean, vocab, sure):
+    """A turn of both languages: the English recogniser's words, with each run of the Manx one's Manx words that fits the letters
+    better in the place of what the English one wrote there, which it does most readily for a non-word ("a Schachtenshaw").
+    -> [(word, is it Manx)], and the edits to the letters. `sure`: the turn is English, so only non-words give way"""
+    from rapidfuzz.distance import Levenshtein
+    squash = lambda y: letters(y).replace(" ", "")  # noqa: E731
+    key = lambda w: re.sub(r"[^\w']", "", w.lower().replace("’", "'")).strip("'")  # noqa: E731
+    odd = lambda w: key(w) not in vocab and key(w).removesuffix("'s") not in vocab  # noqa: E731
+    refs = [squash(heard["gv"]), squash(heard["en"])]
+    cost = lambda ws: sum(Levenshtein.distance(squash(" ".join(w for w, _ in ws)), r) for r in refs)  # noqa: E731
+    a = manx.split()
+    is_manx = [bool(x := lean(w)) and x[0] < -1 for w in a]
+    out = [(w, False) for w in (w.strip("\"“”‘") for w in english.split()) if key(w)]
+    now, used = cost(out), [False] * len(a)
+    while True:
+        best = None
+        for i in range(len(a)):
+            for j in range(i + 1, min(len(a), i + 9) + 1):
+                if used[j - 1] or not is_manx[i]:
+                    break
+                if not is_manx[j - 1] or sum(is_manx[i:j]) < 0.7 * (j - i) or len(squash(" ".join(a[i:j]))) < 5:
+                    continue
+                new = [(w, True) for w in a[i:j]]
+                for k in range(len(out) + 1):
+                    for m in range(k, min(len(out), k + j - i + 2) + 1):
+                        if m > k and out[m - 1][1]:
+                            break
+                        gone = [w for w, _ in out[k:m]]
+                        strange = sum(map(odd, gone))
+                        real = sum(len(key(w)) > 1 and not odd(w) for w in gone)
+                        if real > 3 * strange and (sure and gone or strange):
+                            continue
+                        gain = now - cost(out[:k] + new + out[m:])
+                        value = gain + (j - i) + (3 - 0.7 * real if strange else -1.5 * real)
+                        if gain >= (0 if strange else 8 if sure else 5) and value >= (3 if strange else 6) and (best is None or value > best[0]):
+                            best = value, i, j, k, m, gain
+        if best is None:
+            return out, now, cost([(w, True) for w in a])
+        _, i, j, k, m, gain = best
+        new = [(w, True) for w in a[i:j]]
+        if m > k and (end := re.search(r"[.?!,]+$", out[m - 1][0])):  # the sentence still ends there
+            new[-1] = (new[-1][0] + end[0], True)
+        out, now = out[:k] + new + out[m:], now - gain
+        used[i:j] = [True] * (j - i)
+
+
 def text(ids):
     left = todo("text", ids)
     if not left:
@@ -484,6 +530,7 @@ def text(ids):
     lm = kenlm.Model(asr.LM)
     cer = lambda ref, hyp: jiwer.cer(letters(ref), letters(hyp)) if letters(ref) else 9.9  # noqa: E731
     n = collections.Counter()
+    lean, vocab = leaning(set(ids)), set((DATA / "models/english_words.txt").read_text().split())
     for rid in left:
         clips, stock, ft, ctc = (by_id(rid, s) for s in ("turns", "stock", "ft", "lid"))
         best = {i: rescore(r, clips[i]["end"] - clips[i]["start"], lm) for i, r in ft.items()}
@@ -518,7 +565,17 @@ def text(ids):
             near = min([r["text"], r["w1"], *r["alts"]], key=lambda t: cer(t, x["gv"]))
             doubt = [k for k, v in {"unsure": r["share"] < DOUBT, "mixed": lang == "mixed", "loop": loop and lang != "en", "skipped": skipped,
                                     "letters": lang != "en" and len(near.split()) >= 3 and cer(near, x["gv"]) <= min(0.6, cer(manx, x["gv"]) - 0.1)}.items() if v]
-            return {**{k: c[k] for k in ("id", "start", "end", "speaker", "wav")}, "lang": lang, "text": "" if noise else english if lang == "en" else manx,
+            whole, is_manx = english if lang == "en" else manx, None
+            if lang != "gv" and says != "gv" and not noise and english and not JUNK.search(english):
+                mixed, fit, manx_fit = merge(manx, english, x, lean, vocab, lang == "en")
+                left = [re.sub(r"[^\w']", "", w.lower().replace("’", "'")).strip("'") for w, q in mixed if not q]
+                # a doubtful turn is part English only if that fits the letters well and is made of English words
+                real = fit < 0.9 * manx_fit and fit <= 0.35 * size(x["gv"] + x["en"]) and sum(w not in vocab for w in left) <= len(left) / 3
+                if (lang == "en" or real) and (says == "en" and lang == "mixed" or any(q for _, q in mixed)):
+                    whole, is_manx = " ".join(w for w, _ in mixed), [q for _, q in mixed]
+                    lang = "gv" if all(is_manx) else "mixed"
+                    n["merged"] += 1
+            return {**{k: c[k] for k in ("id", "start", "end", "speaker", "wav")}, "lang": lang, "text": "" if noise else whole, "is_manx": is_manx,
                     "manx": manx, "english": english, "alts": [t for t in dict.fromkeys([r["w1"], r["tdnn"], *r["alts"]]) if t and t != manx],
                     "letters": x, "says": says, "hears": bool(hears), "share": round(r["share"], 3), "doubt": [] if noise else doubt}
 
@@ -548,7 +605,7 @@ def align(name, ids):
     aligner.spans(units, name, out, whole=True)
 
 
-MAX_DUR, PAUSE = 10.0, 0.6  # a longer sentence is cut at its best comma or pause; a pause of this length always cuts
+MAX_DUR, PAUSE = 10.0, 1.0  # a longer sentence is cut at its best comma or pause; a pause of this length always cuts
 SENT_END = re.compile(r"[.?!…][\"'”’)\]]*$")
 
 
@@ -648,7 +705,12 @@ def cut(ids):
             assert [w["text"] for w in got] == toks, f"{t['id']}: the aligned words are not the turn's"
             t["times"] = [(float(w["start_sec"]), float(w["end_sec"])) if w["status"] == "aligned" else None for w in got]
         assert i == len(times), f"{rid}: {len(times)} aligned words, {i} in the turns"
-        marked = model.punctuate([t["text"] for t in turns], [t["times"] for t in turns], [k for k, t in enumerate(turns) if t["lang"] == "en"])
+        plain = [re.sub(r"[.?!,]+(?= |$)", "", t["text"]).lower() if t.get("is_manx") else t["text"] for t in turns]
+        marked = model.punctuate(plain, [t["times"] for t in turns], [k for k, t in enumerate(turns) if t["lang"] == "en"])
+        for k, t in enumerate(turns):  # of a merged turn, the English recogniser's own words keep its capitals and marks
+            if t.get("is_manx"):
+                marked[k] = " ".join(p if q and w[-1] not in ".?!," else p.rstrip(".?!,") + w[-1] if q else w
+                                     for p, w, q in zip(marked[k].split(), t["text"].split(), t["is_manx"], strict=True))
         out = []
         for t, p in zip(turns, marked):
             assert len(p.split()) == len(t["times"])
