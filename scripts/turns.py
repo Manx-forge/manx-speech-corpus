@@ -498,9 +498,9 @@ def text(ids):
             x = ctc[c["id"]]
             hears = cer(english, x["en"]) < cer(manx, x["gv"]) and not JUNK.search(english)  # the English letters fit better
             lang = "en" if says == "en" and hears else "mixed" if says != "gv" or hears else "gv"
-            noise = not re.search(r"\w", manx if lang != "en" else english) or hum or (
-                dur < NOISE and lang != "en" and (unloop(r["w1"])[1] or sloop)) or (
-                len(manx.split()) <= 1 and lang != "en" and not manx == r["w1"] == r["tdnn"] and len(letters(x["gv"])) < 2)
+            # a loop or a lone word is noise only if the letter recogniser hears next to nothing: the standard Whisper loops on short Manx
+            noise = not re.search(r"\w", manx if lang != "en" else english) or hum or (lang != "en" and len(letters(x["gv"])) < 2 and (
+                dur < NOISE and (unloop(r["w1"])[1] or sloop) or len(manx.split()) <= 1 and not manx == r["w1"] == r["tdnn"]))
             near = min([r["text"], r["w1"], *r["alts"]], key=lambda t: cer(t, x["gv"]))
             doubt = [k for k, v in {"unsure": r["share"] < DOUBT, "mixed": lang == "mixed", "loop": loop and lang != "en",
                                     "letters": lang != "en" and len(near.split()) >= 3 and cer(near, x["gv"]) <= min(0.6, cer(manx, x["gv"]) - 0.1)}.items() if v]
