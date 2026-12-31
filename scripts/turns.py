@@ -492,7 +492,7 @@ def merge(manx, english, heard, lean, vocab, sure):
         best = None
         for i in range(len(a)):
             for j in range(i + 1, min(len(a), i + 9) + 1):
-                if used[j - 1] or not is_manx[i]:
+                if not is_manx[i]:
                     break
                 if not is_manx[j - 1] or sum(is_manx[i:j]) < 0.7 * (j - i) or len(squash(" ".join(a[i:j]))) < 5:
                     continue
@@ -503,6 +503,10 @@ def merge(manx, english, heard, lean, vocab, sure):
                             break
                         gone = [w for w, _ in out[k:m]]
                         strange = sum(map(odd, gone))
+                        if any(used[i:j]) and strange < max(1, len(gone)):  # said twice, written once: only for non-words
+                            continue
+                        if any(re.search(r"[.?!]$", w) for w in gone[:-1]):
+                            break
                         real = sum(len(key(w)) > 1 and not odd(w) for w in gone)
                         if real > 3 * strange and (sure and gone or strange):
                             continue
@@ -566,7 +570,8 @@ def text(ids):
             doubt = [k for k, v in {"unsure": r["share"] < DOUBT, "mixed": lang == "mixed", "loop": loop and lang != "en", "skipped": skipped,
                                     "letters": lang != "en" and len(near.split()) >= 3 and cer(near, x["gv"]) <= min(0.6, cer(manx, x["gv"]) - 0.1)}.items() if v]
             whole, is_manx = english if lang == "en" else manx, None
-            if lang != "gv" and says != "gv" and not noise and english and not JUNK.search(english):
+            talk = lang == "en" and size(x["gv"]) < 0.35 * size(x["en"])  # the Manx letters hear next to nothing: English talk, no Manx in it
+            if lang != "gv" and says != "gv" and not talk and not noise and english and not JUNK.search(english):
                 mixed, fit, manx_fit = merge(manx, english, x, lean, vocab, lang == "en")
                 left = [re.sub(r"[^\w']", "", w.lower().replace("’", "'")).strip("'") for w, q in mixed if not q]
                 # a doubtful turn is part English only if that fits the letters well and is made of English words
@@ -624,8 +629,11 @@ def leaning(skip):
     return lambda text: [max(-4.0, min(4.0, float(np.log((en[w] + 0.5) / (m + 1)) - np.log((gv[w] + 0.5) / (n + 1))))) for w in words_of(text)]
 
 
-def line_lang(text, turn, lean):
-    """A line's own language; a line of one or two words keeps its turn's, unless that is mixed"""
+def line_lang(text, turn, lean, is_manx=None):
+    """A line's own language; a line of one or two words keeps its turn's, unless that is mixed. Of a merged turn it is known word by word"""
+    if is_manx:
+        share = sum(is_manx) / len(is_manx)
+        return "en" if share < 0.2 else "gv" if share > 0.8 else "mixed"
     x = lean(text)
     if not x or (len(x) < 3 and turn != "mixed"):
         return turn
@@ -711,12 +719,19 @@ def cut(ids):
             if t.get("is_manx"):
                 marked[k] = " ".join(p if q and w[-1] not in ".?!," else p.rstrip(".?!,") + w[-1] if q else w
                                      for p, w, q in zip(marked[k].split(), t["text"].split(), t["is_manx"], strict=True))
+        said = sorted(range(len(turns)), key=lambda k: turns[k]["start"])
+        for k, after in zip(said, said[1:]):  # a new speaker starts a new sentence
+            if turns[k]["speaker"] != turns[after]["speaker"]:
+                marked[k] = re.sub(r",$", ".", marked[k])
+                marked[after] = marked[after][0].upper() + marked[after][1:]
         out = []
         for t, p in zip(turns, marked):
             assert len(p.split()) == len(t["times"])
             tw = timed([(w, *(x or (None, None))) for w, x in zip(p.split(), t["times"])], t["start"], t["end"])
+            i = 0
             for l in cut_words(tw):
-                out.append({"turn": t["id"], "speaker": t["speaker"], "lang": line_lang(" ".join(w for w, *_ in l), t["lang"], lean), "start": round(l[0][1], 2), "end": round(l[-1][2], 2),
+                own, i = (t.get("is_manx") or [])[i:i + len(l)], i + len(l)
+                out.append({"turn": t["id"], "speaker": t["speaker"], "lang": line_lang(" ".join(w for w, *_ in l), t["lang"], lean, own), "start": round(l[0][1], 2), "end": round(l[-1][2], 2),
                             "text": " ".join(w for w, *_ in l), "words": [[w, round(a, 2), round(b, 2)] for w, a, b in l]})
         save(WORK / "segments" / f"{rid}.jsonl", out)
         print(f"  {rid}: {len(out)} segments from {len(turns)} turns", flush=True)

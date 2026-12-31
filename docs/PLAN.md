@@ -7,7 +7,8 @@
 Step 2 (punctuation) was accepted and merged on 2026-12-30 (D116, D117).
 Step 3 (confidence) was accepted and merged on 2026-12-30 (D118–D133): results in `reports/confidence.md`. Still open: the Manx text
 of the site's note on confidence (`confidenceText.ts` in the fork), and whether pairs such as *cabbyl*/*cabbil* are spelling variants.
-**Next step:** Step 4, better transcripts (D134–D151). Its spec is not written yet. The correction tool is now Step 5.
+**Now:** Step 4, better transcripts (D134–D156). The pilot was accepted on 2026-12-31 and the full run started that evening (`work/step4/full/run.log`
+in the data folder; `run.py` there restarts it, `touch STOP` there stops it). Then: text, alignment, segments, confidence, export. The correction tool is Step 5.
 `scripts/punctuate.py` must run after every export; the monthly job does it. The model is in `models/punctuation/` in the data folder.
 **Waiting on the licence:** PR #3's converted corrections are in `work/step1/corrections/` in the data folder. They stay out of
 Git until its author and Culture Vannin agree (D73). To publish them then, copy the file to `corrections/` and push.
@@ -278,8 +279,9 @@ phrase). The site hosts no audio, because of storage and licensing.
 | D151 | Publishing Step 4 (Chris, 2026-12-30) | Every source at once, after Chris accepts the local site. The monthly job changes method then, without the Claude pass, which Claude runs later on new episodes. The run of 1 January 2027 uses the old method, and the full run replaces its transcripts. |
 | D152 | No reading test (Chris, 2026-12-31) | The error rates decide the pilot, not Chris's reading. The passage marks in D143 and D145 are dropped. The Claude pass stays only if it lowers the error rate on both the interviews and Loayr-v2. |
 | D153 | What Step 4 is for (Chris, 2026-12-31) | Mainly to separate English lines, speaker turns and sentences. A sentence that mixes the languages, such as one English word among ten Manx ones, stays one line. |
-| D154 | How a recording's page shows them (Chris, 2026-12-31; changes the label in D140 and the badge in D149) | The speaker is named above their lines, not in them. Language has its own column (Manx, English, Mixed), apart from the "AI" badge and its confidence; English lines still have no percentage. |
+| D154 | How a recording's page shows them (Chris, 2026-12-31; changes the label in D140 and the badge in D149) | The speaker is named above their lines, not in them. Language has its own column (Manx, English, Mixed), with every language written alike. An AI line says only "90% confidence", without "AI", which the page's header says; an English line has no percentage and so no badge. |
 | D155 | Manx inside English speech (2026-12-31) | Where the English recogniser wrote Manx as English ("a Schachtenshaw"), the Manx recogniser's words replace it if they fit the sounds better ("y chiaghtin shoh"). |
+| D156 | The full run (Chris, 2026-12-31) | Approved for all 1,529 AI-transcribed recordings (309 h). It runs in chunks on both GPUs of Titan and gives way to any other job. Publishing is a separate yes. |
 
 ## Design
 
