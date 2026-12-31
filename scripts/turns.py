@@ -321,9 +321,7 @@ def decode(ids, beam=8, nbest=8, batch=8):
         for rid in left:
             clips = sorted((c for c in rows(WORK / "turns" / f"{rid}.jsonl") if kind == "ft" or c["kind"] != "half"), key=lambda c: c["end"] - c["start"])
             kbest = {r["id"]: r["nbest"] for r in rows(WORK / "tdnn" / f"{rid}.jsonl")}
-            out = []
-            for b in range(0, len(clips), batch):
-                part = clips[b:b + batch]
+            def run(part):
                 dur = [c["end"] - c["start"] for c in part]
                 wavs = [np.concatenate([np.zeros(SR // 4, np.float32), audio(c["wav"], c["start"], c["end"])]) for c in part]
                 limit = min(220, int(16 + 10 * max(dur)))
@@ -333,9 +331,8 @@ def decode(ids, beam=8, nbest=8, batch=8):
                         p = model(encoder_outputs=(enc,), decoder_input_ids=torch.full((len(part), 1), sot, device="cuda")).logits[:, 0, langs].float().softmax(-1)
                         seqs = [clean(q[4:]) for q in gen(enc, [prompt] * len(part), 5, 1, limit)]
                         lp = score(enc, list(enumerate(seqs)))
-                        out += [{"id": c["id"], "p_en": round(p[i, langs.index(en)].item(), 4), "text": tok.decode(seqs[i]).strip(), "logp": lp[i],
+                        return [{"id": c["id"], "p_en": round(p[i, langs.index(en)].item(), 4), "text": tok.decode(seqs[i]).strip(), "logp": lp[i],
                                  "ntok": len(seqs[i]) + 1} for i, c in enumerate(part)]
-                        continue
                     hyps = [clean(q[4:]) for q in gen(enc, [prompt] * len(part), beam, nbest, limit)]
                     tokens, src, first = [{} for _ in part], [collections.defaultdict(list) for _ in part], collections.defaultdict(list)
 
@@ -373,7 +370,19 @@ def decode(ids, beam=8, nbest=8, batch=8):
                             add(i, tok.decode(clean(q[4:])), "fp")
                     jobs = [(i, x) for i in range(len(part)) for x in tokens[i]]
                     lp = dict(zip(jobs, score(enc, [(i, tokens[i][x]) for i, x in jobs])))
-                    out += [{"id": c["id"], "nbest": [{"text": x, "logp": lp[i, x], "src": src[i][x]} for x in tokens[i]]} for i, c in enumerate(part)]
+                    return [{"id": c["id"], "nbest": [{"text": x, "logp": lp[i, x], "src": src[i][x]} for x in tokens[i]]} for i, c in enumerate(part)]
+
+            out, parts = [], [clips[b:b + batch] for b in range(0, len(clips), batch)][::-1]
+            while parts:
+                part = parts.pop()
+                try:
+                    out += run(part)
+                    continue
+                except torch.OutOfMemoryError:  # the GPU is shared: the same clips in two halves
+                    if len(part) == 1:
+                        raise
+                torch.cuda.empty_cache()
+                parts += [part[len(part) // 2:], part[:len(part) // 2]]
             save(WORK / kind / f"{rid}.jsonl", out)
             print(f"  {kind} {rid}: {len(out)} clips", flush=True)
         del model
