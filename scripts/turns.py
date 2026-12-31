@@ -499,19 +499,24 @@ def text(ids):
             manx, loop = unloop(r["text"])
             english, (stext, sloop) = unloop_long(unloop(st["text"])[0]), unloop(st["text"])
             says, sw = sounds_english(st, r["w1"]), words_of(stext)
-            hum = False
+            hum, x = False, ctc[c["id"]]
             if says != "en" and dur >= SPARSE_DUR and len(manx.split()) <= SPARSE_WORDS:  # next to no Manx in a long clip
                 hum = bool(HUM.search(st["text"]))
                 if not hum and not sloop and not JUNK.search(stext) and len(sw) >= 6 and not repeats(sw):
                     says = "en"
-            x = ctc[c["id"]]
+            skipped, heard, size = False, letters(x["gv"]), lambda y: len(letters(y).replace(" ", ""))
+            if says != "en" and size(heard) >= 25 and size(manx) < 0.8 * size(heard):  # the best-scored version skips speech
+                fuller = min((unloop(y)[0] for y in [r["w1"], r["tdnn"], *r["alts"]]), key=lambda y: cer(y, x["gv"]))
+                if size(fuller) > size(manx) and cer(fuller, x["gv"]) <= min(0.6, cer(manx, x["gv"]) - 0.1):
+                    manx, skipped = fuller, True
+                    n["fuller version"] += 1
             hears = cer(english, x["en"]) < cer(manx, x["gv"]) and not JUNK.search(english)  # the English letters fit better
             lang = "en" if says == "en" and hears else "mixed" if says != "gv" or hears else "gv"
             # a loop or a lone word is noise only if the letter recogniser hears next to nothing: the standard Whisper loops on short Manx
             noise = not re.search(r"\w", manx if lang != "en" else english) or hum or (lang != "en" and len(letters(x["gv"])) < 2 and (
                 dur < NOISE and (unloop(r["w1"])[1] or sloop) or len(manx.split()) <= 1 and not manx == r["w1"] == r["tdnn"]))
             near = min([r["text"], r["w1"], *r["alts"]], key=lambda t: cer(t, x["gv"]))
-            doubt = [k for k, v in {"unsure": r["share"] < DOUBT, "mixed": lang == "mixed", "loop": loop and lang != "en",
+            doubt = [k for k, v in {"unsure": r["share"] < DOUBT, "mixed": lang == "mixed", "loop": loop and lang != "en", "skipped": skipped,
                                     "letters": lang != "en" and len(near.split()) >= 3 and cer(near, x["gv"]) <= min(0.6, cer(manx, x["gv"]) - 0.1)}.items() if v]
             return {**{k: c[k] for k in ("id", "start", "end", "speaker", "wav")}, "lang": lang, "text": "" if noise else english if lang == "en" else manx,
                     "manx": manx, "english": english, "alts": [t for t in dict.fromkeys([r["w1"], r["tdnn"], *r["alts"]]) if t and t != manx],
