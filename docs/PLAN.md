@@ -266,7 +266,7 @@ phrase). The site hosts no audio, because of storage and licensing.
 | D139 | Speakers (Chris, 2026-12-30) | Speaker 1, Speaker 2 and so on, within one recording only. No voice matching between recordings. A name is used only where the recording's published details give it. Replaces the second part of D14. |
 | D140 | Showing speakers (Chris, 2026-12-30) | The label appears when the speaker changes, and not at all in a recording with one speaker. |
 | D141 | Step 4 pilot (Chris, 2026-12-30) | The six interviews, the Loayr-v2 tests, and 5 hours of corpus audio with conversation and English in it: Manx Radio 2, Learn Manx 1.5, YouTube 1, SaySomething 0.5. |
-| D142 | Judging the pilot (Chris, 2026-12-30) | Chris reads about 30 passages with audio, in three unlabelled versions: today's, the new one, and the new one with Claude. |
+| D142 | Judging the pilot (Chris, 2026-12-30; dropped 2026-12-31, see D152) | Chris reads about 30 passages with audio, in three unlabelled versions: today's, the new one, and the new one with Claude. |
 | D143 | Pilot pass mark (Chris, 2026-12-30) | Interviews: missing words from 47% to 35% or less, and a lower word error rate. Loayr-v2: no higher word error rate, and at most 2% of segments labelled English. Chris finds the new version better or no worse in at least 25 of 30 passages. Otherwise today's transcripts stay. |
 | D144 | What Claude may change (Chris, 2026-12-30) | Doubtful segments only: choose between the recognisers' versions, correct names, and fix English written as Manx or the reverse. No free rewriting. Every edit is stored beside the original. An exception to D47. |
 | D145 | Keeping the Claude pass (Chris, 2026-12-30) | Only if Chris prefers it to the version without Claude in at least 20 of 30 passages, and the error rate does not rise. |
@@ -276,6 +276,8 @@ phrase). The site hosts no audio, because of storage and licensing.
 | D149 | English segments in search (Chris, 2026-12-30) | Badge "AI · English" with no percentage, ranked below Manx segments that have one, and hidden when a minimum confidence is set. Mixed segments keep a figure, with a note that it is less certain. |
 | D150 | Who builds Step 4 (Chris, 2026-12-30) | Claude in an interactive session, with no Linear tickets, as in D94. Claude submits only the GPU jobs listed in an approved spec. Chris approves the full run separately, after the pilot. |
 | D151 | Publishing Step 4 (Chris, 2026-12-30) | Every source at once, after Chris accepts the local site. The monthly job changes method then, without the Claude pass, which Claude runs later on new episodes. The run of 1 January 2027 uses the old method, and the full run replaces its transcripts. |
+| D152 | No reading test (Chris, 2026-12-31) | The error rates decide the pilot, not Chris's reading. The passage marks in D143 and D145 are dropped. The Claude pass stays only if it lowers the error rate on both the interviews and Loayr-v2. |
+| D153 | What Step 4 is for (Chris, 2026-12-31) | Mainly to separate English lines, speaker turns and sentences. A sentence that mixes the languages, such as one English word among ten Manx ones, stays one line. |
 
 ## Design
 

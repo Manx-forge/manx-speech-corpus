@@ -552,6 +552,30 @@ MAX_DUR, PAUSE = 10.0, 0.6  # a longer sentence is cut at its best comma or paus
 SENT_END = re.compile(r"[.?!…][\"'”’)\]]*$")
 
 
+def leaning(skip):
+    """How far each word leans to English (+) or Manx (-), from the corpus's human transcripts and their translations, `skip` left out"""
+    import asr
+    count = {"Manx": collections.Counter(), "English": collections.Counter()}
+    for d in asr.REPO.glob("OpenData/**/document.csv"):
+        if d.parent.name not in skip:
+            for r in csv.DictReader(open(d, encoding="utf-8")):
+                if r["Origin"] == "human":
+                    for k in count:
+                        count[k].update(words_of(r.get(k) or ""))
+    gv, en = count["Manx"], count["English"]
+    n, m = sum(gv.values()), sum(en.values())
+    return lambda text: [max(-4.0, min(4.0, float(np.log((en[w] + 0.5) / (m + 1)) - np.log((gv[w] + 0.5) / (n + 1))))) for w in words_of(text)]
+
+
+def line_lang(text, turn, lean):
+    """A line's own language; a line of one or two words keeps its turn's, unless that is mixed"""
+    x = lean(text)
+    if not x or (len(x) < 3 and turn != "mixed"):
+        return turn
+    x = sum(x) / len(x)
+    return "en" if x > (1.5 if turn == "gv" else 0.7) else "gv" if x < -0.7 else "mixed"
+
+
 def cut_words(tw):
     """One turn's (word, start, end) as segments: cut at sentence ends and pauses; one or two words rejoin a neighbour"""
     def length(l):
@@ -613,6 +637,7 @@ def cut(ids):
     sys.path.insert(0, str(DATA / "models/punctuation"))
     from manx_punctuation import Punctuator
     model = Punctuator.load(DATA / "models/punctuation")
+    lean = leaning(set(ids))
     for rid in left:
         turns = [t for t in rows(WORK / "text" / f"{rid}.jsonl") if t["text"]]
         times = list(csv.DictReader(open(WORK / "words" / rid / f"{rid}_words.csv", encoding="utf-8")))
@@ -629,7 +654,7 @@ def cut(ids):
             assert len(p.split()) == len(t["times"])
             tw = timed([(w, *(x or (None, None))) for w, x in zip(p.split(), t["times"])], t["start"], t["end"])
             for l in cut_words(tw):
-                out.append({"turn": t["id"], "speaker": t["speaker"], "lang": t["lang"], "start": round(l[0][1], 2), "end": round(l[-1][2], 2),
+                out.append({"turn": t["id"], "speaker": t["speaker"], "lang": line_lang(" ".join(w for w, *_ in l), t["lang"], lean), "start": round(l[0][1], 2), "end": round(l[-1][2], 2),
                             "text": " ".join(w for w, *_ in l), "words": [[w, round(a, 2), round(b, 2)] for w, a, b in l]})
         save(WORK / "segments" / f"{rid}.jsonl", out)
         print(f"  {rid}: {len(out)} segments from {len(turns)} turns", flush=True)

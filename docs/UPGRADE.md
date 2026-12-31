@@ -79,7 +79,7 @@ Only that job's code is reused, never its audio or text (D39).
 - Human words never change. The 474 human recordings with more than one line get speakers and better lines, except those with
   English beside each line.
 - **Pilot first:** the six interviews, the Loayr-v2 tests, and 5 hours of corpus audio (Manx Radio 2, Learn Manx 1.5, YouTube 1,
-  SaySomething 0.5), with and without a limited Claude pass. Chris compares about 30 passages without knowing which version is which.
+  SaySomething 0.5), with and without a limited Claude pass. The error rates decide (D152).
 - New cuts alone are not enough: about 86% of the interviews' missing words are inside existing segments.
 - **Then confidence:** refit it, because the segments and the candidate texts change. Decode the interviews and Loayr-v2 the new way first, and
   check the colour bands (D132) again.
@@ -87,8 +87,7 @@ Only that job's code is reused, never its audio or text (D39).
 - The full run is 309 hours of audio, very roughly 160 GPU-hours. The pilot gives a real figure, and Chris approves the run after it.
 
 **The pilot passes when:** missing words in the interviews fall from 47% to 35% or less; word error rate is lower on the interviews and no
-higher on Loayr-v2; at most 2% of Loayr-v2 segments are labelled English; and Chris finds the new version better or no worse in at least 25 of
-30 passages. If not, today's transcripts stay and Chris decides what to try next.
+higher on Loayr-v2; and at most 2% of Loayr-v2 segments are labelled English. If not, today's transcripts stay and Chris decides what to try next.
 
 **Done when:** every source is on the new method; no human word has changed; confidence is refitted and punctuation rerun, each with its
 version recorded; the monthly job uses the new method; Chris has accepted it on the local site, and it is published in one go.
