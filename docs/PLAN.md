@@ -278,6 +278,8 @@ phrase). The site hosts no audio, because of storage and licensing.
 | D151 | Publishing Step 4 (Chris, 2026-12-30) | Every source at once, after Chris accepts the local site. The monthly job changes method then, without the Claude pass, which Claude runs later on new episodes. The run of 1 January 2027 uses the old method, and the full run replaces its transcripts. |
 | D152 | No reading test (Chris, 2026-12-31) | The error rates decide the pilot, not Chris's reading. The passage marks in D143 and D145 are dropped. The Claude pass stays only if it lowers the error rate on both the interviews and Loayr-v2. |
 | D153 | What Step 4 is for (Chris, 2026-12-31) | Mainly to separate English lines, speaker turns and sentences. A sentence that mixes the languages, such as one English word among ten Manx ones, stays one line. |
+| D154 | How a recording's page shows them (Chris, 2026-12-31; changes the label in D140 and the badge in D149) | The speaker is named above their lines, not in them. Language has its own column (Manx, English, Mixed), apart from the "AI" badge and its confidence; English lines still have no percentage. |
+| D155 | Manx inside English speech (2026-12-31) | Where the English recogniser wrote Manx as English ("a Schachtenshaw"), the Manx recogniser's words replace it if they fit the sounds better ("y chiaghtin shoh"). |
 
 ## Design
 
