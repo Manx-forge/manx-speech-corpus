@@ -744,7 +744,7 @@ def cut(ids):
     lean = leaning(set(ids))
     for rid in left:
         turns = [t for t in rows(WORK / "text" / f"{rid}.jsonl") if t["text"]]
-        times = list(csv.DictReader(open(WORK / "words" / rid / f"{rid}_words.csv", encoding="utf-8")))
+        times = list(csv.DictReader(open(WORK / "words" / rid / f"{rid}_words.csv", encoding="utf-8"))) if turns else []
         i = 0
         for t in sorted(turns, key=lambda t: max(0.0, t["start"] - 0.15)):  # the order align.py writes them in
             toks = t["text"].split()
