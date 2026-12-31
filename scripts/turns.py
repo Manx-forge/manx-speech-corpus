@@ -269,7 +269,36 @@ def loop_free(text):
     return [t for t in (" ".join(w for w in unloop(text)[0].split() if not CHARLOOP.search(w)), cut) if t]
 
 
-def decode(ids, beam=8, nbest=8, batch=8):
+class SharedAudio:
+    """Whisper's decoder with one copy of the audio's keys and values per clip, however many of its rows (beams, texts) are read against it.
+    transformers keeps a copy for every beam and moves them all at every step; the result is the same, several times faster.
+    Set `enc` (clips, frames, dim) before a decoder call whose rows are the clips' in turn, the same number for each"""
+
+    def __init__(self, model):
+        import types
+        self.enc, self.kv = None, {}
+        for i, layer in enumerate(model.model.decoder.layers):
+            layer.encoder_attn.forward = types.MethodType(self.attend(i), layer.encoder_attn)
+
+    def hear(self, enc):
+        self.enc, self.kv = enc, {}
+
+    def attend(self, i):
+        from torch.nn.functional import scaled_dot_product_attention
+
+        def forward(attn, hidden_states, key_value_states=None, past_key_value=None, **_):
+            n, (r, length, d) = len(self.enc), hidden_states.shape
+
+            def heads(x):
+                return x.view(n, -1, attn.num_heads, attn.head_dim).transpose(1, 2)
+            if i not in self.kv:
+                self.kv[i] = heads(attn.k_proj(self.enc)), heads(attn.v_proj(self.enc))
+            out = scaled_dot_product_attention(heads(attn.q_proj(hidden_states) * attn.scaling), *self.kv[i], scale=1.0)
+            return attn.out_proj(out.transpose(1, 2).reshape(r, length, d)), None, past_key_value
+        return forward
+
+
+def decode(ids, beam=8, nbest=8, batch=32, group=8):
     """Both Whispers over every turn and variant, with 0.25 s of silence first and a limit on length, as asr.py's score"""
     import torch
     from transformers import GenerationMixin, WhisperFeatureExtractor, WhisperForConditionalGeneration, WhisperTokenizer
@@ -297,37 +326,45 @@ def decode(ids, beam=8, nbest=8, batch=8):
             model.load_state_dict(state, strict=True)
         model.generation_config.forced_decoder_ids = None
         model = model.eval().to("cuda", torch.float16)
+        shared = SharedAudio(model)
 
         def gen(enc, dec, beams, ret, limit):
             # GenerationMixin's own: Whisper's generate() returns `ret` copies of the best (transformers 4.53)
+            shared.hear(enc)
             return GenerationMixin.generate(model, encoder_outputs=BaseModelOutput(last_hidden_state=enc), decoder_input_ids=torch.tensor(dec, device="cuda"),
                                             num_beams=beams, num_return_sequences=ret, max_new_tokens=limit).tolist()
 
         def score(enc, jobs):
             """[(clip, tokens)] -> the summed log-prob of each, its end included"""
-            res, order = [0.0] * len(jobs), sorted(range(len(jobs)), key=lambda j: len(jobs[j][1]))
-            for o in range(0, len(order), 32):
-                part = order[o:o + 32]
-                seqs = [prompt + jobs[j][1] + [eot] for j in part]
+            res, of = [0.0] * len(jobs), [sorted((j for j in range(len(jobs)) if jobs[j][0] == i), key=lambda j: len(jobs[j][1])) for i in range(len(enc))]
+            shared.hear(enc)
+            for o in range(0, max(map(len, of)), 4):  # up to 4 texts of every clip at a time; a clip with fewer has empty rows
+                part = [j for js in of for j in (js[o:o + 4] + [None] * 4)[:4]]
+                seqs = [prompt + (jobs[j][1] if j is not None else []) + [eot] for j in part]
                 dec = torch.full((len(part), max(map(len, seqs))), eot, device="cuda")
                 for a, q in enumerate(seqs):
                     dec[a, :len(q)] = torch.tensor(q)
-                lp = model(encoder_outputs=(enc[[jobs[j][0] for j in part]],), decoder_input_ids=dec[:, :-1]).logits.float().log_softmax(-1)
-                got = lp.gather(-1, dec[:, 1:, None])[..., 0]
+                hidden = model.model.decoder(input_ids=dec[:, :-1], encoder_hidden_states=enc, use_cache=False).last_hidden_state
                 for a, j in enumerate(part):
-                    res[j] = round(got[a, 3:len(seqs[a]) - 1].sum().item(), 3)
+                    if j is not None:
+                        k = len(seqs[a]) - 1
+                        lp = model.proj_out(hidden[a, 3:k]).float().log_softmax(-1)
+                        res[j] = lp.gather(-1, dec[a, 4:k + 1, None]).sum()
+            res = [round(x, 3) for x in torch.stack(res).tolist()] if jobs else []
             return res
 
-        for rid in left:
-            clips = sorted((c for c in rows(WORK / "turns" / f"{rid}.jsonl") if kind == "ft" or c["kind"] != "half"), key=lambda c: c["end"] - c["start"])
-            kbest = {r["id"]: r["nbest"] for r in rows(WORK / "tdnn" / f"{rid}.jsonl")}
+        for some in (left[g:g + group] for g in range(0, len(left), group)):  # clips of like length, from several recordings
+            of = {rid: [c for c in rows(WORK / "turns" / f"{rid}.jsonl") if kind == "ft" or c["kind"] != "half"] for rid in some}
+            clips = sorted((c for cs in of.values() for c in cs), key=lambda c: c["end"] - c["start"])
+            kbest = {r["id"]: r["nbest"] for rid in some for r in rows(WORK / "tdnn" / f"{rid}.jsonl")}
             def run(part):
                 dur = [c["end"] - c["start"] for c in part]
                 wavs = [np.concatenate([np.zeros(SR // 4, np.float32), audio(c["wav"], c["start"], c["end"])]) for c in part]
                 limit = min(220, int(16 + 10 * max(dur)))
                 with torch.no_grad():
-                    enc = model.model.encoder(fe(wavs, sampling_rate=SR, return_tensors="pt").input_features.to("cuda", torch.float16)).last_hidden_state
+                    enc = model.model.encoder(fe(wavs, sampling_rate=SR, return_tensors="pt", device="cuda").input_features.to("cuda", torch.float16)).last_hidden_state
                     if kind == "stock":
+                        shared.hear(enc)
                         p = model(encoder_outputs=(enc,), decoder_input_ids=torch.full((len(part), 1), sot, device="cuda")).logits[:, 0, langs].float().softmax(-1)
                         seqs = [clean(q[4:]) for q in gen(enc, [prompt] * len(part), 5, 1, limit)]
                         lp = score(enc, list(enumerate(seqs)))
@@ -365,8 +402,8 @@ def decode(ids, beam=8, nbest=8, batch=8):
                             for x in loop_free(h):
                                 if x not in tokens[i]:
                                     add(i, x, "wl")
-                    for group in first.values():
-                        for (i, _), q in zip(group, gen(enc[[i for i, _ in group]], [s for _, s in group], 4, 1, limit)):
+                    for same in first.values():
+                        for (i, _), q in zip(same, gen(enc[[i for i, _ in same]], [s for _, s in same], 4, 1, limit)):
                             add(i, tok.decode(clean(q[4:])), "fp")
                     jobs = [(i, x) for i in range(len(part)) for x in tokens[i]]
                     lp = dict(zip(jobs, score(enc, [(i, tokens[i][x]) for i, x in jobs])))
@@ -383,8 +420,10 @@ def decode(ids, beam=8, nbest=8, batch=8):
                         raise
                 torch.cuda.empty_cache()
                 parts += [part[len(part) // 2:], part[:len(part) // 2]]
-            save(WORK / kind / f"{rid}.jsonl", out)
-            print(f"  {kind} {rid}: {len(out)} clips", flush=True)
+            out = {r["id"]: r for r in out}
+            for rid, cs in of.items():
+                save(WORK / kind / f"{rid}.jsonl", [out[c["id"]] for c in cs])
+                print(f"  {kind} {rid}: {len(cs)} clips", flush=True)
         del model
         torch.cuda.empty_cache()
 
