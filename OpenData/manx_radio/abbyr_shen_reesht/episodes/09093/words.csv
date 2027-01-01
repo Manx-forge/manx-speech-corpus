@@ -1780,9 +1780,9 @@ line,idx,word,start,end,status,confidence
 166,9,yn,816.00,816.12,aligned,88
 166,10,dooinney,816.12,816.39,aligned,96
 166,11,shoh,816.39,816.90,aligned,97
-167,0,Edmund,817.08,817.59,aligned,93
-167,1,Edward,817.68,818.13,aligned,97
-167,2,For.,818.34,818.67,aligned,97
+167,0,Edmund,817.08,817.59,aligned,
+167,1,Edward,817.68,818.13,aligned,
+167,2,For.,818.34,818.67,aligned,
 168,0,nee,818.67,818.97,aligned,97
 168,1,dob,818.97,819.39,aligned,97
 169,0,edmund,826.18,826.66,aligned,87
@@ -1907,8 +1907,8 @@ line,idx,word,start,end,status,confidence
 175,10,right,877.01,877.28,aligned,
 175,11,now,877.28,877.70,aligned,
 175,12,with,877.88,878.03,aligned,
-175,13,va,878.03,878.09,aligned,45
-175,14,shoh,878.09,878.30,aligned,42
+175,13,va,878.03,878.09,aligned,
+175,14,shoh,878.09,878.30,aligned,
 175,15,Superfast,878.96,879.62,aligned,
 175,16,Plus,879.62,879.83,aligned,
 175,17,Broadband.,880.01,880.70,aligned,
@@ -1926,8 +1926,8 @@ line,idx,word,start,end,status,confidence
 176,11,island,884.69,884.93,aligned,
 176,12,from,885.08,885.20,aligned,
 176,13,just,885.20,885.47,aligned,
-176,14,mee,885.47,885.56,aligned,70
-176,15,dy.,885.56,885.65,aligned,20
+176,14,mee,885.47,885.56,aligned,
+176,15,dy.,885.56,885.65,aligned,
 177,0,So,885.89,886.04,aligned,
 177,1,don't,888.11,888.29,aligned,
 177,2,be,888.29,888.41,aligned,

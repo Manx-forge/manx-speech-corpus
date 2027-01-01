@@ -1,8 +1,8 @@
 line,idx,word,start,end,status,confidence
 0,0,yn,1.99,2.29,aligned,80
 0,1,chorp,2.29,2.77,aligned,70
-1,0,The,3.82,3.91,aligned,66
-1,1,body,3.91,4.33,aligned,64
+1,0,The,3.82,3.91,aligned,
+1,1,body,3.91,4.33,aligned,
 2,0,And,5.13,5.31,aligned,
 2,1,harp,5.34,5.85,aligned,
 2,2,the,6.15,6.24,aligned,
@@ -34,7 +34,7 @@ line,idx,word,start,end,status,confidence
 18,0,mwannal,41.13,41.64,aligned,94
 18,1,ny,42.12,42.30,aligned,75
 19,0,uillin,45.12,45.72,aligned,57
-20,0,Elbow,46.32,46.92,aligned,74
+20,0,Elbow,46.32,46.92,aligned,
 21,0,uillin,47.21,47.72,aligned,79
 22,0,elbow,48.35,48.86,aligned,84
 23,0,glioon,51.37,52.00,aligned,59
@@ -42,7 +42,7 @@ line,idx,word,start,end,status,confidence
 24,0,abloon,53.57,54.02,aligned,29
 24,1,nee,54.65,55.04,aligned,32
 25,0,abane,56.95,57.55,aligned,67
-26,0,Ankle,58.57,58.96,aligned,84
+26,0,Ankle,58.57,58.96,aligned,
 27,0,abane,59.60,60.32,aligned,34
 28,0,ankle,60.80,61.25,aligned,35
 29,0,Bown.,62.70,63.33,aligned,
@@ -51,12 +51,12 @@ line,idx,word,start,end,status,confidence
 31,1,heel,66.29,66.65,aligned,52
 32,0,mair,68.54,69.14,aligned,85
 32,1,finger,69.62,70.25,aligned,93
-33,0,Mair,70.58,71.16,aligned,91
-33,1,finger.,71.69,72.14,aligned,90
-34,0,Ordaag,74.47,75.28,aligned,67
-34,1,from,76.00,76.66,aligned,28
-35,0,Ordaag,77.14,77.81,aligned,53
-35,1,from.,78.19,78.53,aligned,76
+33,0,Mair,70.58,71.16,aligned,
+33,1,finger.,71.69,72.14,aligned,
+34,0,Ordaag,74.47,75.28,aligned,
+34,1,from,76.00,76.66,aligned,
+35,0,Ordaag,77.14,77.81,aligned,
+35,1,from.,78.19,78.53,aligned,
 36,0,sooill,80.59,81.14,aligned,81
 36,1,aigh,82.42,83.00,aligned,21
 37,0,sooill,83.33,83.98,aligned,87
@@ -66,8 +66,8 @@ line,idx,word,start,end,status,confidence
 38,2,as,89.06,89.20,aligned,69
 39,0,stroin,89.13,90.00,aligned,91
 39,1,nose,90.45,91.02,aligned,41
-40,0,Beeoil,93.81,94.38,aligned,27
-40,1,Mouth.,94.92,95.48,aligned,90
+40,0,Beeoil,93.81,94.38,aligned,
+40,1,Mouth.,94.92,95.48,aligned,
 41,0,baill,96.20,96.50,aligned,19
 41,1,mouth,97.34,97.73,aligned,82
 42,0,cleaysh,99.87,100.83,aligned,51
@@ -86,6 +86,6 @@ line,idx,word,start,end,status,confidence
 49,1,back,119.82,120.27,aligned,90
 50,0,dreeym,120.92,121.46,aligned,89
 51,0,folt,123.48,124.08,aligned,76
-52,0,here.,124.99,125.50,aligned,25
+52,0,here.,124.99,125.50,aligned,
 53,0,folt,125.95,126.52,aligned,75
-54,0,here.,127.37,127.85,aligned,27
+54,0,here.,127.37,127.85,aligned,

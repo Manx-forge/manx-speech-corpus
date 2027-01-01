@@ -50,7 +50,7 @@ line,idx,word,start,end,status,confidence
 8,1,would,30.13,30.28,aligned,
 8,2,you,30.28,30.40,aligned,
 8,3,answer,30.40,30.88,aligned,
-8,4,Ealee,31.33,31.90,aligned,79
+8,4,Ealee,31.33,31.90,aligned,
 8,5,works,32.29,32.89,aligned,
 8,6,in,32.98,33.13,aligned,
 8,7,"Ramsey,",33.13,33.76,aligned,
@@ -400,7 +400,7 @@ line,idx,word,start,end,status,confidence
 86,0,How,247.01,247.25,aligned,
 86,1,would,247.25,247.49,aligned,
 86,2,you,248.45,248.60,aligned,
-86,3,Haink,248.60,248.96,aligned,76
+86,3,Haink,248.60,248.96,aligned,
 86,4,eating,249.08,249.59,aligned,
 86,5,in,250.01,250.19,aligned,
 86,6,harbour,250.19,250.64,aligned,
@@ -417,8 +417,8 @@ line,idx,word,start,end,status,confidence
 90,0,In,257.83,257.98,aligned,
 90,1,Harbour,257.98,258.31,aligned,
 90,2,Lights.,258.31,258.97,aligned,
-91,0,Harbour,259.13,259.58,aligned,69
-91,1,Lights,259.64,260.15,aligned,96
+91,0,Harbour,259.13,259.58,aligned,
+91,1,Lights,259.64,260.15,aligned,
 92,0,That,260.46,260.58,aligned,
 92,1,is,260.58,260.67,aligned,
 92,2,and,260.73,260.85,aligned,
@@ -462,11 +462,11 @@ line,idx,word,start,end,status,confidence
 104,0,craad,281.23,281.62,aligned,36
 104,1,t'ou,281.62,281.98,aligned,96
 104,2,gee,281.98,282.40,aligned,96
-105,0,Howl?,283.87,284.20,aligned,72
-106,0,Just,284.20,284.47,aligned,96
-106,1,say,284.47,285.01,aligned,96
-106,2,in,285.19,285.73,aligned,81
-106,3,Laksey.,285.73,286.24,aligned,95
+105,0,Howl?,283.87,284.20,aligned,
+106,0,Just,284.20,284.47,aligned,
+106,1,say,284.47,285.01,aligned,
+106,2,in,285.19,285.73,aligned,
+106,3,Laksey.,285.73,286.24,aligned,
 107,0,ta,288.41,288.59,aligned,93
 107,1,mee,288.59,288.86,aligned,91
 107,2,gee,288.95,289.37,aligned,94

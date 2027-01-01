@@ -5357,7 +5357,7 @@ line,idx,word,start,end,status,confidence
 741,0,she,2651.38,2651.77,aligned,94
 742,0,row,2653.06,2653.30,aligned,27
 742,1,foddey,2653.30,2653.78,aligned,93
-743,0,Well.,2654.30,2654.61,aligned,96
+743,0,Well.,2654.30,2654.61,aligned,
 744,0,va,2654.85,2654.94,aligned,59
 744,1,dy,2655.03,2655.09,aligned,51
 744,2,vleeantyn,2655.09,2655.51,aligned,57
@@ -5468,7 +5468,7 @@ line,idx,word,start,end,status,confidence
 780,0,grammar,2710.22,2710.58,aligned,22
 780,1,as,2710.58,2710.76,aligned,60
 780,2,ganter,2710.76,2711.27,aligned,12
-781,0,Well.,2711.66,2711.81,aligned,33
+781,0,Well.,2711.66,2711.81,aligned,
 782,0,t'ou,2712.37,2712.49,aligned,10
 783,0,feer,2713.04,2713.22,aligned,78
 783,1,vie,2713.22,2713.61,aligned,80
@@ -5571,10 +5571,10 @@ line,idx,word,start,end,status,confidence
 797,13,to,2758.81,2758.87,aligned,
 797,14,shock,2758.87,2759.17,aligned,
 797,15,time.,2759.17,2759.71,aligned,
-798,0,"Well,",2762.51,2762.75,aligned,90
-798,1,the,2763.17,2763.26,aligned,41
-798,2,kitty,2763.26,2763.56,aligned,17
-798,3,the,2763.56,2763.65,aligned,37
+798,0,"Well,",2762.51,2762.75,aligned,
+798,1,the,2763.17,2763.26,aligned,
+798,2,kitty,2763.26,2763.56,aligned,
+798,3,the,2763.56,2763.65,aligned,
 799,0,neesht,2763.93,2764.11,aligned,69
 800,0,vel,2764.19,2764.31,aligned,63
 800,1,oo,2764.31,2764.40,aligned,61
@@ -5594,7 +5594,7 @@ line,idx,word,start,end,status,confidence
 803,0,kiart,2770.05,2770.26,aligned,70
 803,1,dy,2770.26,2770.35,aligned,91
 803,2,liooar,2770.35,2770.65,aligned,88
-804,0,Aw.,2771.13,2771.31,aligned,19
+804,0,Aw.,2771.13,2771.31,aligned,
 805,0,well,2773.20,2773.35,aligned,70
 805,1,hooin,2773.35,2773.53,aligned,59
 805,2,roin,2773.53,2773.86,aligned,64

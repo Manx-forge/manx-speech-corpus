@@ -991,7 +991,7 @@ line,idx,word,start,end,status,confidence
 146,7,ish,519.91,520.24,aligned,94
 146,8,as,520.24,520.48,aligned,94
 146,9,africa,520.48,520.96,aligned,93
-147,0,Mr.,522.51,522.66,aligned,25
+147,0,Mr.,522.51,522.66,aligned,
 148,0,foddee,523.12,523.42,aligned,94
 148,1,dy,523.42,523.51,aligned,97
 148,2,vel,523.51,523.72,aligned,97
@@ -1303,7 +1303,7 @@ line,idx,word,start,end,status,confidence
 203,5,ny,727.71,727.83,aligned,97
 203,6,queshtionyn,728.13,728.73,aligned,74
 203,7,shen,728.73,729.06,aligned,90
-204,0,"Well,",730.21,730.45,aligned,81
+204,0,"Well,",730.21,730.45,aligned,
 205,0,the,731.66,731.75,aligned,78
 205,1,un,731.81,732.05,aligned,96
 205,2,un,732.11,732.41,aligned,96
@@ -2187,7 +2187,7 @@ line,idx,word,start,end,status,confidence
 349,2,aarloo,1184.44,1184.80,aligned,95
 350,0,cha,1185.45,1185.60,aligned,84
 350,1,nel,1185.60,1185.72,aligned,84
-351,0,Yeah.,1186.80,1187.10,aligned,14
+351,0,Yeah.,1186.80,1187.10,aligned,
 352,0,the,1186.99,1187.08,aligned,41
 352,1,so,1187.32,1187.74,aligned,95
 352,2,roishyn,1188.01,1188.43,aligned,26
@@ -2377,7 +2377,7 @@ line,idx,word,start,end,status,confidence
 392,7,ayns,1288.08,1288.22,aligned,97
 392,8,y,1288.22,1288.26,aligned,97
 392,9,gharey,1288.26,1288.64,aligned,96
-393,0,Weed?,1288.79,1289.24,aligned,16
+393,0,Weed?,1288.79,1289.24,aligned,
 394,0,t'ad,1289.75,1289.93,aligned,90
 394,1,gra,1289.93,1290.29,aligned,93
 394,2,dy,1291.76,1291.82,aligned,50
@@ -2449,8 +2449,8 @@ line,idx,word,start,end,status,confidence
 409,14,v'eh,1325.01,1325.19,aligned,94
 409,15,doillee,1325.37,1325.76,aligned,93
 409,16,doo,1325.76,1326.09,aligned,96
-410,0,The,1326.45,1326.54,aligned,62
-410,1,flowerpot?,1326.54,1327.14,aligned,37
+410,0,The,1326.45,1326.54,aligned,
+410,1,flowerpot?,1326.54,1327.14,aligned,
 411,0,that,1326.87,1327.13,aligned,37
 411,1,is,1328.07,1328.61,aligned,40
 411,2,the,1328.61,1328.69,aligned,20
@@ -3238,7 +3238,7 @@ line,idx,word,start,end,status,confidence
 554,1,er,1705.13,1705.31,aligned,15
 554,2,ve,1705.55,1705.73,aligned,19
 554,3,ersyn,1705.73,1706.09,aligned,58
-555,0,Assistant,1706.51,1707.08,aligned,55
+555,0,Assistant,1706.51,1707.08,aligned,
 556,0,son,1707.11,1707.23,aligned,78
 556,1,assistant,1707.23,1707.86,aligned,93
 556,2,in,1707.86,1707.95,aligned,79
@@ -3775,7 +3775,7 @@ line,idx,word,start,end,status,confidence
 642,1,gort,1971.68,1972.31,aligned,95
 643,0,blasseyder,1973.76,1974.30,aligned,54
 643,1,caashey,1974.30,1974.90,aligned,40
-644,0,Caashalia,1976.30,1977.20,aligned,10
+644,0,Caashalia,1976.30,1977.20,aligned,
 645,0,stashoonyn,1983.21,1983.81,aligned,19
 645,1,ashoon,1983.81,1983.99,aligned,47
 645,2,mario,1985.64,1986.36,aligned,36

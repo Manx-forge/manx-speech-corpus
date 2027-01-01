@@ -1409,8 +1409,8 @@ line,idx,word,start,end,status,confidence
 145,7,Jael,668.65,669.07,aligned,
 145,8,via,669.64,670.03,aligned,
 145,9,album,670.09,670.60,aligned,
-145,10,Haink,670.72,670.96,aligned,96
-145,11,magh.,670.99,671.47,aligned,96
+145,10,Haink,670.72,670.96,aligned,
+145,11,magh.,670.99,671.47,aligned,
 146,0,mysh,673.05,673.35,aligned,87
 146,1,queig,673.38,673.80,aligned,97
 146,2,bleeaney,673.95,674.34,aligned,96
@@ -3537,7 +3537,7 @@ line,idx,word,start,end,status,confidence
 351,11,island,1680.57,1680.81,aligned,
 351,12,from,1680.99,1681.11,aligned,
 351,13,just,1681.11,1681.32,aligned,
-351,14,Ronsee.,1682.10,1682.34,aligned,6
+351,14,Ronsee.,1682.10,1682.34,aligned,
 352,0,So,1683.69,1683.90,aligned,
 352,1,don't,1684.02,1684.20,aligned,
 352,2,be,1684.20,1684.32,aligned,

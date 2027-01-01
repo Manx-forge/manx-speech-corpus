@@ -730,9 +730,9 @@ line,idx,word,start,end,status,confidence
 67,14,dy,347.38,347.53,aligned,97
 67,15,obbraghey,347.53,347.92,aligned,96
 67,16,maree,347.92,348.43,aligned,94
-68,0,She,349.09,349.33,aligned,92
-68,1,joushag,349.33,349.96,aligned,64
-68,2,veisht.,349.96,350.53,aligned,24
+68,0,She,349.09,349.33,aligned,
+68,1,joushag,349.33,349.96,aligned,
+68,2,veisht.,349.96,350.53,aligned,
 69,0,cha,352.23,352.32,aligned,54
 69,1,ren,352.32,352.53,aligned,97
 69,2,peiagh,352.53,352.92,aligned,96
@@ -862,7 +862,7 @@ line,idx,word,start,end,status,confidence
 77,2,dy,412.34,412.49,aligned,95
 77,3,chur,412.49,412.76,aligned,97
 77,4,urree,412.76,413.06,aligned,93
-78,0,Skeeah,413.06,413.72,aligned,83
+78,0,Skeeah,413.06,413.72,aligned,
 79,0,as,415.51,415.69,aligned,98
 79,1,ish,415.69,416.02,aligned,97
 79,2,tayrn,416.02,416.41,aligned,97
@@ -1644,8 +1644,8 @@ line,idx,word,start,end,status,confidence
 153,11,island,792.64,792.88,aligned,
 153,12,from,793.06,793.18,aligned,
 153,13,just,793.18,793.39,aligned,
-153,14,mee,794.29,794.41,aligned,70
-153,15,dy.,795.16,795.22,aligned,71
+153,14,mee,794.29,794.41,aligned,
+153,15,dy.,795.16,795.22,aligned,
 154,0,So,795.73,795.94,aligned,
 154,1,don't,796.09,796.27,aligned,
 154,2,be,796.27,796.39,aligned,

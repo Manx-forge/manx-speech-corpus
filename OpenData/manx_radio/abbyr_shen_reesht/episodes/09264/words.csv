@@ -2,8 +2,8 @@ line,idx,word,start,end,status,confidence
 0,0,Manx,0.09,0.42,aligned,
 0,1,Radio,0.45,0.93,aligned,
 0,2,Pod,0.93,1.23,aligned,
-1,0,Podcasts,0.96,1.89,aligned,50
-1,1,podcast,2.04,2.31,aligned,11
+1,0,Podcasts,0.96,1.89,aligned,
+1,1,podcast,2.04,2.31,aligned,
 2,0,powered,2.02,2.41,aligned,
 2,1,by,2.44,2.68,aligned,
 2,2,shure,2.68,3.01,aligned,
@@ -4387,8 +4387,8 @@ line,idx,word,start,end,status,confidence
 446,11,island,1965.73,1965.97,aligned,
 446,12,from,1966.12,1966.24,aligned,
 446,13,just,1966.24,1966.48,aligned,
-446,14,mee,1966.48,1966.61,aligned,73
-446,15,dy.,1966.61,1966.69,aligned,30
+446,14,mee,1966.48,1966.61,aligned,
+446,15,dy.,1966.61,1966.69,aligned,
 447,0,So,1966.93,1967.09,aligned,
 447,1,don't,1969.15,1969.34,aligned,
 447,2,be,1969.34,1969.45,aligned,

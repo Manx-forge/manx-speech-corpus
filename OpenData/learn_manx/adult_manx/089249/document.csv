@@ -1,8 +1,8 @@
 Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
 089249-s001,,kys t'ou vision seshoon,Kys t'ou vision seshoon?,,1.32,4.05,asr,89,1.32,4.05
 089249-s002,,va keim nane lessoon ghaa-yeig,"Va keim nane, lessoon ghaa-yeig.",,4.41,7.08,asr,95,4.41,7.08
-089249-s003,,Lesson.,Lesson.,en,8.00,8.29,asr,80,8.00,8.29
-089249-s004,,"Well,","Well,",en,8.38,8.74,asr,38,8.38,8.74
+089249-s003,,Lesson.,Lesson.,en,8.00,8.29,asr,,8.00,8.29
+089249-s004,,"Well,","Well,",en,8.38,8.74,asr,,8.38,8.74
 089249-s005,,How would you say?,How would you say?,en,10.28,11.15,asr,,10.28,11.15
 089249-s006,,I was angry.,I was angry.,en,11.77,13.15,asr,,11.77,13.15
 089249-s007,,corree,"Corree,",,19.42,19.96,asr,93,19.42,19.96
@@ -11,7 +11,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 089249-s010,,I was angry on Monday.,I was angry on Monday.,en,25.44,27.06,asr,,25.44,27.06
 089249-s011,,corree jelhein,Corree Jelhein,,36.42,37.65,asr,88,36.42,37.65
 089249-s012,,"For me courage, Elaine.","For me courage, Elaine.",en,38.86,39.91,asr,,38.86,39.91
-089249-s013,,"Just say,","Just say,",en,42.98,43.52,asr,32,42.98,43.52
+089249-s013,,"Just say,","Just say,",en,42.98,43.52,asr,,42.98,43.52
 089249-s014,,I was angry on Monday.,I was angry on Monday.,en,44.41,46.09,asr,,44.41,46.09
 089249-s015,,And I'm angry today.,And I'm angry today.,en,46.72,47.92,asr,,46.72,47.92
 089249-s016,,corree jelhein,"Corree Jelhein,",,57.46,58.48,asr,84,57.46,58.48
@@ -404,7 +404,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 089249-s403,,gobbragh ayns purt chiarn,Gobbragh ayns Purt Chiarn.,,2026.62,2028.21,asr,96,2026.62,2028.21
 089249-s404,,v'eh gobbragh ayns rhumsaa,V'eh gobbragh ayns Rhumsaa.,,2029.47,2030.67,asr,84,2029.47,2030.67
 089249-s405,,gobbragh ayns purt chiarn,Gobbragh ayns Purt Chiarn.,,2031.36,2032.65,asr,96,2031.36,2032.65
-089249-s406,,"Just say,","Just say,",en,2035.08,2035.59,asr,25,2035.08,2035.59
+089249-s406,,"Just say,","Just say,",en,2035.08,2035.59,asr,,2035.08,2035.59
 089249-s407,,She was working in Ramsey.,She was working in Ramsey.,en,2036.39,2038.25,asr,,2036.39,2038.25
 089249-s408,,but she was wanting to work in Port Erin.,but she was wanting to work in Port Erin.,en,2039.29,2041.63,asr,,2039.29,2041.63
 089249-s409,,because she lives in Port St Mary.,because she lives in Port St Mary.,en,2042.26,2043.88,asr,,2042.26,2043.88

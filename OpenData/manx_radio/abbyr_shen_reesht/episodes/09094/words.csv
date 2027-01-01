@@ -1426,9 +1426,9 @@ line,idx,word,start,end,status,confidence
 149,5,reesht,719.46,719.79,aligned,97
 149,6,as,719.79,719.94,aligned,98
 149,7,reesht,719.94,720.39,aligned,97
-150,0,Herbert.,721.76,722.21,aligned,74
-151,0,Robins,722.30,722.99,aligned,75
-151,1,Herbert.,723.59,723.98,aligned,45
+150,0,Herbert.,721.76,722.21,aligned,
+151,0,Robins,722.30,722.99,aligned,
+151,1,Herbert.,723.59,723.98,aligned,
 152,0,robins,724.04,724.73,aligned,75
 152,1,dar,724.82,725.18,aligned,29
 152,2,jou,725.42,725.84,aligned,29
@@ -2027,8 +2027,8 @@ line,idx,word,start,end,status,confidence
 221,11,island,992.86,993.10,aligned,
 221,12,from,993.25,993.37,aligned,
 221,13,just,993.37,993.61,aligned,
-221,14,mee,994.51,994.60,aligned,62
-221,15,dy.,994.96,995.05,aligned,64
+221,14,mee,994.51,994.60,aligned,
+221,15,dy.,994.96,995.05,aligned,
 222,0,So,995.95,996.16,aligned,
 222,1,don't,996.28,996.46,aligned,
 222,2,be,996.46,996.61,aligned,

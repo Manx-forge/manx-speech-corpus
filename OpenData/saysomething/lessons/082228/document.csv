@@ -12,7 +12,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 082228-s011,Speaker 2,"Okay, let's get you using about, which is...","Okay, let's get you using about, which is...",en,29.91,32.55,asr,,29.91,32.55
 082228-s012,Speaker 3,mychione,Mychione,,33.96,34.62,asr,66,33.96,34.62
 082228-s013,Speaker 3,mychione,Mychione,,35.98,36.70,asr,90,35.98,36.70
-082228-s014,Speaker 3,about.,about.,en,37.97,38.54,asr,65,37.97,38.54
+082228-s014,Speaker 3,about.,about.,en,37.97,38.54,asr,,37.97,38.54
 082228-s015,Speaker 4,mychione,Mychione.,,41.93,42.62,asr,91,41.93,42.62
 082228-s016,Speaker 3,mychione,Mychione,,44.02,44.68,asr,91,44.02,44.68
 082228-s017,Speaker 3,about that.,about that.,en,46.06,46.99,asr,,46.06,46.99
@@ -57,7 +57,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 082228-s056,Speaker 2,ren mee goaill soylley mooar jeh,Ren mee goaill soylley mooar jeh.,,178.96,181.36,asr,94,178.96,181.36
 082228-s057,Speaker 2,gura mie ayd,Gura mie ayd.,,181.54,182.11,asr,97,181.54,182.11
 082228-s058,Speaker 2,v'eh feer symoil,V'eh feer symoil.,,182.47,183.34,asr,93,182.47,183.34
-082228-s059,Speaker 2,And,And,en,184.74,185.28,asr,63,184.74,185.28
+082228-s059,Speaker 2,And,And,en,184.74,185.28,asr,,184.74,185.28
 082228-s060,Speaker 3,I want you to speak Manx with me.,I want you to speak Manx with me.,en,184.87,186.52,asr,,184.87,186.52
 082228-s061,Speaker 4,as ta mee geearree loayrt gaelg rhym,As ta mee geearree loayrt Gaelg rhym.,,192.19,194.47,asr,95,192.19,194.47
 082228-s062,Speaker 2,as ta mee geearree oo loayrt gaelg rhym,As ta mee geearree oo loayrt Gaelg rhym.,,195.87,197.88,asr,91,195.87,197.88
@@ -115,7 +115,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 082228-s114,Speaker 3,fing,fing.,mixed,381.12,381.63,asr,18,381.12,381.63
 082228-s115,Speaker 4,red,Red.,,385.02,385.41,asr,35,385.02,385.41
 082228-s116,Speaker 3,red,Red,,386.97,387.39,asr,79,386.97,387.39
-082228-s117,Speaker 3,affing.,affing.,en,388.83,389.61,asr,20,388.83,389.61
+082228-s117,Speaker 3,affing.,affing.,en,388.83,389.61,asr,,388.83,389.61
 082228-s118,Speaker 4,red,Red,,393.01,393.40,asr,59,393.01,393.40
 082228-s119,Speaker 3,red,Red.,,394.95,395.37,asr,76,394.95,395.37
 082228-s120,Speaker 3,I want the thing.,I want the thing.,en,396.86,397.94,asr,,396.86,397.94
@@ -155,7 +155,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 082228-s154,Speaker 6,"Okay, the way I want you to say because is...","Okay, the way I want you to say because is...",en,515.74,518.74,asr,,515.74,518.74
 082228-s155,Speaker 3,er y fa,"Er y fa,",,520.19,520.91,asr,71,520.19,520.91
 082228-s156,Speaker 3,er y fa,er y fa,,522.33,523.05,asr,73,522.33,523.05
-082228-s157,Speaker 3,Beelze.,Beelze.,en,524.47,525.04,asr,20,524.47,525.04
+082228-s157,Speaker 3,Beelze.,Beelze.,en,524.47,525.04,asr,,524.47,525.04
 082228-s158,Speaker 4,er y fa,Er y fa.,,528.29,529.04,asr,77,528.29,529.04
 082228-s159,Speaker 3,er y fa,"Er y fa,",,530.50,531.22,asr,71,530.50,531.22
 082228-s160,Speaker 3,Because she works a lot.,Because she works a lot.,en,532.64,534.05,asr,,532.64,534.05
@@ -172,7 +172,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 082228-s171,Speaker 3,bieauyr,Bieauyr.,,576.79,577.42,asr,18,576.79,577.42
 082228-s172,Speaker 3,because she wants to make mistakes.,because she wants to make mistakes.,en,578.74,580.63,asr,,578.74,580.63
 082228-s173,Speaker 4,er y fa dy vel eh geearree jannoo,Er y fa dy vel eh geearree jannoo,,587.10,589.20,asr,93,587.10,589.20
-082228-s174,Speaker 5,Marranyn.,Marranyn.,en,589.06,589.78,asr,20,589.06,589.78
+082228-s174,Speaker 5,Marranyn.,Marranyn.,en,589.06,589.78,asr,,589.06,589.78
 082228-s175,Speaker 6,er y fa dy vel ee geearree jannoo,Er y fa dy vel ee geearree jannoo,,591.18,592.86,asr,97,591.18,592.86
 082228-s176,Speaker 3,barranyn,"Barranyn,",,592.93,593.41,asr,44,592.93,593.41
 082228-s177,Speaker 3,Because she works with your sister.,Because she works with your sister.,en,594.79,596.62,asr,,594.79,596.62
@@ -214,7 +214,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 082228-s213,Speaker 3,That I think.,That I think.,en,729.51,730.38,asr,,729.51,730.38
 082228-s214,Speaker 4,dy vel mee smooinaghtyn,Dy vel mee smooinaghtyn,,734.83,736.45,asr,92,734.83,736.45
 082228-s215,Speaker 3,dy vel mee smooinaghtyn,Dy vel mee smooinaghtyn,,737.80,739.07,asr,89,737.80,739.07
-082228-s216,Speaker 3,That If think that,That If think that,en,740.53,741.70,asr,29,740.53,741.70
+082228-s216,Speaker 3,That If think that,That If think that,en,740.53,741.70,asr,,740.53,741.70
 082228-s217,Speaker 4,dy vel mee smooinaghtyn shen,Dy vel mee smooinaghtyn shen,,746.81,748.61,asr,93,746.81,748.61
 082228-s218,Speaker 3,dy vel mee smooinaghtyn shen,Dy vel mee smooinaghtyn shen.,,750.06,751.74,asr,89,750.06,751.74
 082228-s219,Speaker 3,"You said that, I think.","You said that, I think.",en,753.09,754.38,asr,,753.09,754.38
@@ -236,7 +236,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 082228-s235,Speaker 4,er y fa dy vel mee smooinaghtyn,Er y fa dy vel mee smooinaghtyn,,818.64,820.20,asr,91,818.64,820.20
 082228-s236,Speaker 5,smooinaghtyn shen,Smooinaghtyn shen.,,819.72,821.04,asr,58,819.72,821.04
 082228-s237,Speaker 6,er y fa dy vel mee smooinaghtyn shen,Er y fa dy vel mee smooinaghtyn shen.,,822.48,824.52,asr,89,822.48,824.52
-082228-s238,Speaker 3,Beelze.,Beelze.,en,825.73,826.33,asr,15,825.73,826.33
+082228-s238,Speaker 3,Beelze.,Beelze.,en,825.73,826.33,asr,,825.73,826.33
 082228-s239,Speaker 4,er y fa,Er y fa.,,829.59,830.31,asr,89,829.59,830.31
 082228-s240,Speaker 3,er y fa,Er y fa.,,831.76,832.49,asr,71,831.76,832.49
 082228-s241,Speaker 3,How do you feel about that?,How do you feel about that?,en,833.90,835.20,asr,,833.90,835.20
@@ -413,7 +413,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 082228-s412,Speaker 7,v'eh goll dy lhaih,V'eh goll dy lhaih?,,1505.68,1507.42,asr,72,1505.68,1507.42
 082228-s413,Speaker 2,ren oo goaill soylley jeh'n lioar elley shen va goll er lhaih,Ren oo goaill soylley jeh'n lioar elley shen va goll er lhaih.,,1508.84,1512.35,asr,92,1508.84,1512.35
 082228-s414,Speaker 2,I didn't do much on Sunday afternoon.,I didn't do much on Sunday afternoon.,en,1513.75,1515.22,asr,,1513.75,1515.22
-082228-s415,Speaker 3,"Afternoon, even.","Afternoon, even.",en,1514.90,1515.83,asr,40,1514.90,1515.83
+082228-s415,Speaker 3,"Afternoon, even.","Afternoon, even.",en,1514.90,1515.83,asr,,1514.90,1515.83
 082228-s416,Speaker 4,cha ren mee monney fastyr jedoonee noadyr,Cha ren mee monney fastyr Jedoonee noadyr.,,1522.02,1524.75,asr,81,1522.02,1524.75
 082228-s417,Speaker 6,cha ren mee monney fastyr jedoonee noadyr,Cha ren mee monney fastyr Jedoonee noadyr.,,1526.19,1528.65,asr,93,1526.19,1528.65
 082228-s418,Speaker 2,She wanted me to tell,She wanted me to tell,en,1529.97,1531.23,asr,,1529.97,1531.23
@@ -428,7 +428,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 082228-s427,Speaker 2,"Right then, moving on, let's get you using Do You Want, which is...","Right then, moving on, let's get you using Do You Want, which is...",en,1565.10,1568.79,asr,,1565.10,1568.79
 082228-s428,Speaker 2,vel oo geearree,Vel oo geearree?,,1570.25,1571.06,asr,93,1570.25,1571.06
 082228-s429,Speaker 3,vel oo geearree,Vel oo geearree?,,1572.46,1573.27,asr,92,1572.46,1573.27
-082228-s430,Speaker 3,Do you want?,Do you want?,en,1574.72,1575.38,asr,32,1574.72,1575.38
+082228-s430,Speaker 3,Do you want?,Do you want?,en,1574.72,1575.38,asr,,1574.72,1575.38
 082228-s431,Speaker 4,vel oo geearree,Vel oo geearree?,,1578.94,1579.84,asr,93,1578.94,1579.84
 082228-s432,Speaker 3,vel oo geearree,Vel oo geearree?,,1581.27,1582.14,asr,91,1581.27,1582.14
 082228-s433,Speaker 3,Do you want that?,Do you want that?,en,1583.43,1584.33,asr,,1583.43,1584.33

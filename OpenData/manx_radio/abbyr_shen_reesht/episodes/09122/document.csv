@@ -7,7 +7,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09122-s006,Speaker 2,vannin,Vannin.,,20.60,20.78,asr,52,20.60,20.78
 09122-s007,Speaker 1,as neemayd toshiaght y ghoaill lesh juan y geill as eh lhaih magh ass pargys caillt sy veer va ry chlashtyn ayns traa dy liooar,As neemayd toshiaght y ghoaill lesh Juan y Geill as eh lhaih magh ass Pargys Caillt sy veer va ry chlashtyn ayns traa dy liooar.,,22.22,29.90,asr,93,22.22,29.90
 09122-s008,Speaker 1,fastyr jelune er radio vannin,Fastyr Jelune er Radio Vannin.,,29.90,32.12,asr,97,29.90,32.12
-09122-s009,Speaker 1,Am threejeig sheyadhoght.,Am threejeig sheyadhoght.,en,32.48,34.01,asr,96,32.48,34.01
+09122-s009,Speaker 1,Am threejeig sheyadhoght.,Am threejeig sheyadhoght.,en,32.48,34.01,asr,,32.48,34.01
 09122-s010,Speaker 3,keeill shiu jehn chaghter barnee gabriel,Keeill shiu jehn chaghter Barnee Gabriel.,,40.17,42.96,asr,76,40.17,42.96
 09122-s011,Speaker 3,er y voayn yesh,Er y voayn yesh.,,43.73,45.32,asr,93,43.73,45.32
 09122-s012,Speaker 3,va shoh,Va shoh,,45.44,46.10,asr,88,45.44,46.10
@@ -226,7 +226,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09122-s225,Speaker 4,neeym gimraa three,neeym gimraa three,,766.05,768.30,asr,96,766.05,768.30
 09122-s226,Speaker 4,dy reddyn,dy reddyn,,769.86,770.34,asr,84,769.86,770.34
 09122-s227,Speaker 4,as ta un ockle,as ta un ockle.,,771.89,773.42,asr,82,771.89,773.42
-09122-s228,Speaker 4,Hmm.,Hmm.,en,774.29,774.41,asr,57,774.29,774.41
+09122-s228,Speaker 4,Hmm.,Hmm.,en,774.29,774.41,asr,,774.29,774.41
 09122-s229,Speaker 4,ceau laa ny three reddyn shen ooilliu,Ceau laa ny three reddyn shen ooilliu.,,775.94,779.63,asr,88,775.94,779.63
 09122-s230,Speaker 4,Okay.,Okay.,en,780.71,781.01,asr,,780.71,781.01
 09122-s231,Speaker 4,So ta un-owl.,So ta un-owl.,en,782.57,784.16,asr,,782.57,784.16
@@ -261,7 +261,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09122-s260,Speaker 4,as three ooryn ferlhee,"as three ooryn Ferlhee,",,875.42,877.40,asr,81,875.42,877.40
 09122-s261,Speaker 4,beaynee as carolina ayns america twoaie,"Beaynee as Carolina, ayns America Twoaie",,880.26,884.91,asr,94,880.26,884.91
 09122-s262,Speaker 4,as muc veg,as muc veg,,886.90,888.19,asr,97,886.90,888.19
-09122-s263,Speaker 4,British.,British.,en,889.30,889.99,asr,96,889.30,889.99
+09122-s263,Speaker 4,British.,British.,en,889.30,889.99,asr,,889.30,889.99
 09122-s264,Speaker 4,nish ta mee smooinaghtyn er wheshtion shen ta shin,Nish ta mee smooinaghtyn er wheshtion shen ta shin,,893.35,896.71,asr,90,893.35,896.71
 09122-s265,Speaker 4,doillee dy liooar,doillee dy liooar.,,897.88,898.78,asr,95,897.88,898.78
 09122-s266,Speaker 4,well jean shiu nyn gooid share,"Well, jean shiu nyn gooid share",,900.55,902.50,asr,96,900.55,902.50
@@ -287,7 +287,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09122-s286,Speaker 4,erlhiam dy jeanyms lhaih ad shen ooilliu reesht,Erlhiam dy jeanyms lhaih ad shen ooilliu reesht.,,973.16,977.42,asr,86,973.16,977.42
 09122-s287,Speaker 4,"Son, um...","Son, um...",en,978.88,979.69,asr,,978.88,979.69
 09122-s288,Speaker 4,t'eh gollrish nuy queshtionyn,T'eh gollrish nuy queshtionyn.,,980.90,982.52,asr,93,980.90,982.52
-09122-s289,Speaker 4,Really,Really,en,982.52,983.03,asr,55,982.52,983.03
+09122-s289,Speaker 4,Really,Really,en,982.52,983.03,asr,,982.52,983.03
 09122-s290,Speaker 4,tree reddyn ayns dagh queshtan,tree reddyn ayns dagh queshtan.,,985.08,986.58,asr,96,985.08,986.58
 09122-s291,Speaker 4,so kiare cre'n sorch dy chaashey ta jeant ayns dymmyrk gossip,So kiare cre'n sorch dy chaashey ta jeant ayns dymmyrk gossip?,,987.51,991.77,asr,95,987.51,991.77
 09122-s292,Speaker 4,ta balley enmyssit stot v'ad ayns hart v'echey as thie mooar ayns skylley maayl,Ta balley enmyssit stot v'ad ayns hart v'echey as thie mooar ayns Skylley Maayl.,,993.41,1000.83,asr,95,993.41,1000.83
@@ -515,13 +515,13 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09122-s514,Speaker 6,heose ayns y villey,Heose ayns y villey.,,1906.64,1908.17,asr,96,1906.64,1908.17
 09122-s515,Speaker 6,jeeck eh hullad heose ayns shen,Jeeck eh Hullad heose ayns shen.,,1908.59,1910.30,asr,85,1908.59,1910.30
 09122-s516,Speaker 6,hooar too,Hooar too,,1910.78,1911.20,asr,72,1910.78,1911.20
-09122-s517,Speaker 5,Woo.,Woo.,en,1911.90,1912.35,asr,38,1911.90,1912.35
+09122-s517,Speaker 5,Woo.,Woo.,en,1911.90,1912.35,asr,,1911.90,1912.35
 09122-s518,Speaker 5,jeeaghyn goll dys yn shenn,Jeeaghyn goll dys yn shenn.,,1917.38,1919.18,asr,38,1917.38,1919.18
-09122-s519,Speaker 5,Oh,Oh,en,1920.85,1921.03,asr,72,1920.85,1921.03
+09122-s519,Speaker 5,Oh,Oh,en,1920.85,1921.03,asr,,1920.85,1921.03
 09122-s520,Speaker 5,jeeagh eh hene ayns yn chiarn,jeeagh eh hene ayns yn Chiarn.,,1925.77,1927.57,asr,44,1925.77,1927.57
 09122-s521,Speaker 5,hoot hoot hoot,"Hoot, hoot, hoot.",mixed,1930.08,1930.98,asr,,1930.08,1930.98
 09122-s522,Speaker 5,hoot hoot hoot,"Hoot, hoot, hoot.",mixed,1931.43,1934.49,asr,,1931.43,1934.49
-09122-s523,Speaker 2,Oh,Oh,en,1935.73,1935.82,asr,32,1935.73,1935.82
+09122-s523,Speaker 2,Oh,Oh,en,1935.73,1935.82,asr,,1935.73,1935.82
 09122-s524,Speaker 5,jee lhiam goaill ard heose aynshen,Jee lhiam goaill ard heose aynshen.,,1940.77,1942.60,asr,41,1940.77,1942.60
 09122-s525,Speaker 5,oh son saveil niau,Oh son saveil Niau.,,1944.87,1946.67,asr,36,1944.87,1946.67
 09122-s526,Speaker 5,jeeaghyn goaill eh towse yn chiarn,Jeeaghyn goaill eh towse yn Chiarn.,,1948.94,1950.80,asr,34,1948.94,1950.80
@@ -622,8 +622,8 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09122-s621,Speaker 1,slane lhiu,Slane lhiu,,2467.76,2468.39,asr,96,2467.76,2468.39
 09122-s622,Speaker 2,sessalyn adsyn radio vannin,Sessalyn Adsyn Radio Vannin.,,2468.92,2471.98,asr,37,2468.92,2471.98
 09122-s623,Speaker 7,Don't sit in the slow lane.,Don't sit in the slow lane.,en,2474.36,2475.74,asr,,2474.36,2475.74
-09122-s624,Speaker 7,Join the fast lane right now with va shoh Superfast Plus Broadband.,Join the fast lane right now with va shoh Superfast Plus Broadband.,en,2475.98,2480.96,asr,8,2475.98,2480.96
-09122-s625,Speaker 7,"Enjoy more bandwidth, amazing speeds, and the best value on the island from just mee dy.","Enjoy more bandwidth, amazing speeds, and the best value on the island from just mee dy.",en,2481.44,2487.14,asr,66,2481.44,2487.14
+09122-s624,Speaker 7,Join the fast lane right now with va shoh Superfast Plus Broadband.,Join the fast lane right now with va shoh Superfast Plus Broadband.,en,2475.98,2480.96,asr,,2475.98,2480.96
+09122-s625,Speaker 7,"Enjoy more bandwidth, amazing speeds, and the best value on the island from just mee dy.","Enjoy more bandwidth, amazing speeds, and the best value on the island from just mee dy.",en,2481.44,2487.14,asr,,2481.44,2487.14
 09122-s626,Speaker 7,So don't be left behind.,So don't be left behind.,en,2488.04,2489.39,asr,,2488.04,2489.39
 09122-s627,Speaker 7,Get a piece of the high-speed action with Superfast Plus Broadband from Shure.,Get a piece of the high-speed action with Superfast Plus Broadband from Shure.,en,2489.63,2494.13,asr,,2489.63,2494.13
 09122-s628,Speaker 7,"For details, visit our stores in Douglas, Ramsey, and Port Erin, or click shure.com.","For details, visit our stores in Douglas, Ramsey, and Port Erin, or click shure.com.",en,2494.67,2499.41,asr,,2494.67,2499.41

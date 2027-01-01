@@ -1,7 +1,7 @@
 Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
 083084-s001,,Kis Tau.,Kis Tau.,en,1.15,1.84,asr,,1.15,1.84
 083084-s002,,this is the revision session va keim jees lessoon feed,This is the revision session Va keim jees lessoon Feed.,mixed,2.47,6.01,asr,94,2.47,6.01
-083084-s003,,Lesson twenty.,Lesson twenty.,en,6.75,7.62,asr,72,6.75,7.62
+083084-s003,,Lesson twenty.,Lesson twenty.,en,6.75,7.62,asr,,6.75,7.62
 083084-s004,,"How would you ask, how are you?","How would you ask, how are you?",en,9.73,11.95,asr,,9.73,11.95
 083084-s005,,kys t'ou,Kys t'ou?,,15.25,16.15,asr,96,15.25,16.15
 083084-s006,,kys t'ou,Kys t'ou?,,16.85,17.78,asr,95,16.85,17.78
@@ -27,7 +27,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 083084-s026,,ta ta jees aym,"Ta, ta jees aym,",,88.91,90.89,asr,90,88.91,90.89
 083084-s027,,ta ta jees aym,"Ta, ta jees aym.",,91.75,92.68,asr,90,91.75,92.68
 083084-s028,,"How would you say, yes, I have two?","How would you say, yes, I have two?",en,93.81,95.70,asr,,93.81,95.70
-083084-s029,,"One's called Breeshey, and one's called Ailey.","One's called Breeshey, and one's called Ailey.",en,96.38,100.09,asr,87,96.38,100.09
+083084-s029,,"One's called Breeshey, and one's called Ailey.","One's called Breeshey, and one's called Ailey.",en,96.38,100.09,asr,,96.38,100.09
 083084-s030,,ta ta jees aym,"Ta, ta jees aym.",,110.37,112.20,asr,93,110.37,112.20
 083084-s031,,ta nane enmyssit breeshey,"Ta nane enmyssit Breeshey,",,113.00,114.94,asr,90,113.00,114.94
 083084-s032,,as ta nane enmyssit ealee,as ta nane enmyssit Ealee.,,115.49,117.77,asr,88,115.49,117.77
@@ -244,7 +244,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 083084-s243,,ren mish kionnagh arran as spaghetti,"Ren mish kionnagh arran as spaghetti,",,1168.49,1170.50,asr,91,1168.49,1170.50
 083084-s244,,as ren yn carrey aym kionnagh dauesyn,As ren yn carrey aym kionnagh dauesyn.,,1171.07,1173.47,asr,89,1171.07,1173.47
 083084-s245,,ren mish kionnaghey arran as spaghetti as ren yn carrey aym kionnagh dauesyn,"Ren mish kionnaghey arran as spaghetti, As ren yn carrey aym kionnagh dauesyn.",,1174.99,1178.53,asr,94,1174.99,1178.53
-083084-s246,,"Just say,","Just say,",en,1181.20,1181.77,asr,66,1181.20,1181.77
+083084-s246,,"Just say,","Just say,",en,1181.20,1181.77,asr,,1181.20,1181.77
 083084-s247,,You've been eating a lot of spaghetti.,You've been eating a lot of spaghetti.,en,1182.52,1184.17,asr,,1182.52,1184.17
 083084-s248,,t'ou er ve gee ram spaghetti,"T'ou er ve gee ram spaghetti,",,1195.96,1198.34,asr,92,1195.96,1198.34
 083084-s249,,ta mee er ve gee ram spaghetti,Ta mee er ve gee ram spaghetti.,,1199.15,1200.71,asr,87,1199.15,1200.71
@@ -407,7 +407,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 083084-s406,,"How would you say, I don't think they will because they're a bit ill and flatulent.","How would you say, I don't think they will because they're a bit ill and flatulent.",en,2096.38,2103.28,asr,,2096.38,2103.28
 083084-s407,,er lhiam nagh jean son red beg ching as geayagh,Er lhiam nagh jean son red beg ching as geayagh.,,2117.67,2122.44,asr,90,2117.67,2122.44
 083084-s408,,erlhiam nagh jean son red beg ching as geayagh,"Erlhiam nagh jean, son red beg ching as geayagh.",,2123.63,2126.66,asr,91,2123.63,2126.66
-083084-s409,,"Just say,","Just say,",en,2128.06,2128.60,asr,77,2128.06,2128.60
+083084-s409,,"Just say,","Just say,",en,2128.06,2128.60,asr,,2128.06,2128.60
 083084-s410,,"How would you say, I don't think they will, because they're a little bit ill and flatulent this week.","How would you say, I don't think they will, because they're a little bit ill and flatulent this week.",en,2129.96,2135.24,asr,,2129.96,2135.24
 083084-s411,,er lhiam nagh jean,Er lhiam nagh jean,,2147.37,2148.84,asr,88,2147.37,2148.84
 083084-s412,,son red beg ching as geayagh yn chiaghtin shoh,son red beg ching as geayagh yn chiaghtin shoh.,,2149.50,2153.22,asr,96,2149.50,2153.22

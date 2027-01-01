@@ -8,8 +8,8 @@ line,idx,word,start,end,status,confidence
 1,2,nane,4.99,5.41,aligned,96
 1,3,lessoon,5.53,6.13,aligned,95
 1,4,queig,6.13,6.64,aligned,96
-2,0,lesson,7.32,7.65,aligned,88
-2,1,for.,7.65,7.86,aligned,35
+2,0,lesson,7.32,7.65,aligned,
+2,1,for.,7.65,7.86,aligned,
 3,0,How,9.63,9.78,aligned,
 3,1,would,9.78,9.96,aligned,
 3,2,you,9.96,10.05,aligned,
@@ -388,10 +388,10 @@ line,idx,word,start,end,status,confidence
 46,1,would,285.51,285.69,aligned,
 46,2,you,285.69,285.78,aligned,
 46,3,ask?,285.81,286.17,aligned,
-47,0,Bio,286.88,287.06,aligned,21
-47,1,like,287.06,287.27,aligned,49
-47,2,Port,287.27,287.57,aligned,39
-47,3,Erin.,287.57,287.90,aligned,39
+47,0,Bio,286.88,287.06,aligned,
+47,1,like,287.06,287.27,aligned,
+47,2,Port,287.27,287.57,aligned,
+47,3,Erin.,287.57,287.90,aligned,
 48,0,laik,294.42,294.81,aligned,97
 48,1,lhiat,294.81,295.19,aligned,93
 48,2,purt,295.19,295.50,aligned,93
@@ -1908,7 +1908,7 @@ line,idx,word,start,end,status,confidence
 290,4,moddey,1574.34,1574.64,aligned,95
 290,5,doo,1574.64,1574.88,aligned,95
 290,6,aym,1574.88,1575.06,aligned,93
-291,0,"Now,",1576.93,1577.47,aligned,95
+291,0,"Now,",1576.93,1577.47,aligned,
 292,0,I,1578.18,1578.27,aligned,
 292,1,don't,1578.27,1578.57,aligned,
 292,2,have,1578.57,1578.78,aligned,

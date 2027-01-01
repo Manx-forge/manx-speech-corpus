@@ -2877,7 +2877,7 @@ line,idx,word,start,end,status,confidence
 482,2,like,2107.65,2107.98,aligned,
 482,3,the,2107.98,2108.10,aligned,
 482,4,doctor?,2108.10,2108.61,aligned,
-483,0,About,2109.57,2109.87,aligned,63
+483,0,About,2109.57,2109.87,aligned,
 484,0,The,2109.71,2109.92,aligned,
 484,1,male,2109.92,2110.28,aligned,
 484,2,doctor.,2110.28,2110.67,aligned,
@@ -2911,9 +2911,9 @@ line,idx,word,start,end,status,confidence
 490,3,fer,2136.53,2136.80,aligned,96
 490,4,lhee,2136.80,2137.07,aligned,95
 490,5,ayd,2137.07,2137.34,aligned,92
-491,0,Gowjey,2138.50,2138.86,aligned,8
-491,1,and,2138.89,2139.10,aligned,50
-491,2,so.,2139.10,2139.34,aligned,43
+491,0,Gowjey,2138.50,2138.86,aligned,
+491,1,and,2138.89,2139.10,aligned,
+491,2,so.,2139.10,2139.34,aligned,
 492,0,I,2140.43,2140.46,aligned,
 492,1,like,2140.46,2140.67,aligned,
 492,2,my,2140.67,2140.79,aligned,

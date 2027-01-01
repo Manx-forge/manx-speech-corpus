@@ -16,9 +16,9 @@ line,idx,word,start,end,status,confidence
 4,2,er,16.86,16.98,aligned,97
 4,3,radio,16.98,17.34,aligned,97
 4,4,vannin,17.34,17.70,aligned,96
-5,0,Am,18.09,18.18,aligned,97
-5,1,threejeig,18.18,18.72,aligned,95
-5,2,sheyadhoght.,18.72,19.53,aligned,95
+5,0,Am,18.09,18.18,aligned,
+5,1,threejeig,18.18,18.72,aligned,
+5,2,sheyadhoght.,18.72,19.53,aligned,
 6,0,ta,19.95,20.04,aligned,86
 6,1,dooinney,20.04,20.40,aligned,77
 6,2,quaiyl,20.40,20.82,aligned,73
@@ -500,7 +500,7 @@ line,idx,word,start,end,status,confidence
 52,3,foddym,236.46,236.88,aligned,89
 52,4,ginsh,237.00,237.36,aligned,88
 52,5,diu,237.45,237.72,aligned,86
-53,0,"Well,",237.75,238.14,aligned,78
+53,0,"Well,",237.75,238.14,aligned,
 54,0,haink,239.04,239.34,aligned,97
 54,1,yn,239.34,239.46,aligned,97
 54,2,albym,239.49,239.85,aligned,97
@@ -1044,10 +1044,10 @@ line,idx,word,start,end,status,confidence
 110,5,mychione,497.83,498.40,aligned,33
 110,6,yn,498.40,498.49,aligned,44
 110,7,emshyr,498.49,498.85,aligned,37
-111,0,Manx,499.24,499.66,aligned,40
-111,1,Radio,499.87,500.50,aligned,39
-111,2,Ponck,500.50,500.95,aligned,39
-111,3,Come.,500.98,501.40,aligned,23
+111,0,Manx,499.24,499.66,aligned,
+111,1,Radio,499.87,500.50,aligned,
+111,2,Ponck,500.50,500.95,aligned,
+111,3,Come.,500.98,501.40,aligned,
 112,0,as,503.11,503.56,aligned,97
 112,1,chouds,503.65,504.19,aligned,96
 112,2,ta,504.19,504.31,aligned,97
@@ -1514,7 +1514,7 @@ line,idx,word,start,end,status,confidence
 166,17,as,751.33,751.66,aligned,97
 166,18,andrew,751.84,752.38,aligned,93
 166,19,weight,752.38,752.83,aligned,40
-167,0,"Well,",754.12,754.39,aligned,90
+167,0,"Well,",754.12,754.39,aligned,
 168,0,t'ad,755.69,755.87,aligned,94
 168,1,er,755.87,756.08,aligned,96
 168,2,ve,756.08,756.29,aligned,96

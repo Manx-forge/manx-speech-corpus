@@ -101,7 +101,7 @@ line,idx,word,start,end,status,confidence
 10,7,is...,32.25,32.55,aligned,
 11,0,mychione,33.96,34.62,aligned,66
 12,0,mychione,35.98,36.70,aligned,90
-13,0,about.,37.97,38.54,aligned,65
+13,0,about.,37.97,38.54,aligned,
 14,0,mychione,41.93,42.62,aligned,91
 15,0,mychione,44.02,44.68,aligned,91
 16,0,about,46.06,46.57,aligned,
@@ -250,7 +250,7 @@ line,idx,word,start,end,status,confidence
 57,0,v'eh,182.47,182.62,aligned,87
 57,1,feer,182.62,182.86,aligned,97
 57,2,symoil,182.86,183.34,aligned,96
-58,0,And,184.74,185.28,aligned,63
+58,0,And,184.74,185.28,aligned,
 59,0,I,184.87,184.93,aligned,
 59,1,want,184.93,185.26,aligned,
 59,2,you,185.26,185.38,aligned,
@@ -492,7 +492,7 @@ line,idx,word,start,end,status,confidence
 113,0,fing,381.12,381.63,aligned,18
 114,0,red,385.02,385.41,aligned,35
 115,0,red,386.97,387.39,aligned,79
-116,0,affing.,388.83,389.61,aligned,20
+116,0,affing.,388.83,389.61,aligned,
 117,0,red,393.01,393.40,aligned,59
 118,0,red,394.95,395.37,aligned,76
 119,0,I,396.86,397.01,aligned,
@@ -628,7 +628,7 @@ line,idx,word,start,end,status,confidence
 155,0,er,522.33,522.54,aligned,76
 155,1,y,522.54,522.63,aligned,72
 155,2,fa,522.63,523.05,aligned,71
-156,0,Beelze.,524.47,525.04,aligned,20
+156,0,Beelze.,524.47,525.04,aligned,
 157,0,er,528.29,528.47,aligned,84
 157,1,y,528.47,528.56,aligned,80
 157,2,fa,528.56,529.04,aligned,68
@@ -721,7 +721,7 @@ line,idx,word,start,end,status,confidence
 172,5,eh,588.12,588.24,aligned,77
 172,6,geearree,588.27,588.72,aligned,95
 172,7,jannoo,588.72,589.20,aligned,89
-173,0,Marranyn.,589.06,589.78,aligned,20
+173,0,Marranyn.,589.06,589.78,aligned,
 174,0,er,591.18,591.39,aligned,98
 174,1,y,591.39,591.45,aligned,98
 174,2,fa,591.45,591.75,aligned,98
@@ -919,10 +919,10 @@ line,idx,word,start,end,status,confidence
 214,1,vel,737.89,738.13,aligned,97
 214,2,mee,738.13,738.32,aligned,96
 214,3,smooinaghtyn,738.32,739.07,aligned,71
-215,0,That,740.53,740.74,aligned,26
-215,1,If,740.74,740.98,aligned,29
-215,2,think,740.98,741.19,aligned,25
-215,3,that,741.34,741.70,aligned,35
+215,0,That,740.53,740.74,aligned,
+215,1,If,740.74,740.98,aligned,
+215,2,think,740.98,741.19,aligned,
+215,3,that,741.34,741.70,aligned,
 216,0,dy,746.81,746.90,aligned,94
 216,1,vel,746.90,747.14,aligned,97
 216,2,mee,747.14,747.32,aligned,97
@@ -1036,7 +1036,7 @@ line,idx,word,start,end,status,confidence
 236,5,mee,823.35,823.50,aligned,97
 236,6,smooinaghtyn,823.50,824.13,aligned,40
 236,7,shen,824.13,824.52,aligned,93
-237,0,Beelze.,825.73,826.33,aligned,15
+237,0,Beelze.,825.73,826.33,aligned,
 238,0,er,829.59,829.77,aligned,95
 238,1,y,829.77,829.86,aligned,93
 238,2,fa,829.86,830.31,aligned,79
@@ -1937,8 +1937,8 @@ line,idx,word,start,end,status,confidence
 413,4,on,1514.53,1514.59,aligned,
 413,5,Sunday,1514.59,1514.95,aligned,
 413,6,afternoon.,1514.95,1515.22,aligned,
-414,0,"Afternoon,",1514.90,1515.47,aligned,61
-414,1,even.,1515.47,1515.83,aligned,20
+414,0,"Afternoon,",1514.90,1515.47,aligned,
+414,1,even.,1515.47,1515.83,aligned,
 415,0,cha,1522.02,1522.44,aligned,96
 415,1,ren,1522.44,1522.71,aligned,95
 415,2,mee,1522.71,1522.89,aligned,96
@@ -2028,9 +2028,9 @@ line,idx,word,start,end,status,confidence
 428,0,vel,1572.46,1572.70,aligned,97
 428,1,oo,1572.70,1572.79,aligned,92
 428,2,geearree,1572.79,1573.27,aligned,86
-429,0,Do,1574.72,1574.84,aligned,28
-429,1,you,1574.84,1574.99,aligned,26
-429,2,want?,1574.99,1575.38,aligned,43
+429,0,Do,1574.72,1574.84,aligned,
+429,1,you,1574.84,1574.99,aligned,
+429,2,want?,1574.99,1575.38,aligned,
 430,0,vel,1578.94,1579.18,aligned,94
 430,1,oo,1579.18,1579.30,aligned,93
 430,2,geearree,1579.30,1579.84,aligned,91

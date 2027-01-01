@@ -554,9 +554,9 @@ line,idx,word,start,end,status,confidence
 92,1,would,493.49,493.76,aligned,
 92,2,you,493.76,493.85,aligned,
 92,3,say?,493.85,494.36,aligned,
-93,0,Dont,495.26,495.65,aligned,16
-93,1,sing,495.83,496.55,aligned,42
-93,2,please?,496.64,497.27,aligned,42
+93,0,Dont,495.26,495.65,aligned,
+93,1,sing,495.83,496.55,aligned,
+93,2,please?,496.64,497.27,aligned,
 94,0,ny,509.82,510.12,aligned,95
 94,1,gow-jee,510.24,511.08,aligned,87
 94,2,arrane,511.08,511.80,aligned,92
@@ -1788,7 +1788,7 @@ line,idx,word,start,end,status,confidence
 295,1,would,1560.03,1560.21,aligned,
 295,2,you,1560.21,1560.30,aligned,
 295,3,say?,1560.30,1560.84,aligned,
-296,0,Sea?,1561.59,1562.07,aligned,93
+296,0,Sea?,1561.59,1562.07,aligned,
 297,0,abbyr,1566.46,1566.88,aligned,81
 298,0,abbyr,1568.63,1569.08,aligned,88
 299,0,How,1570.71,1570.92,aligned,

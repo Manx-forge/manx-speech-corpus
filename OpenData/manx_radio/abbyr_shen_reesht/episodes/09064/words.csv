@@ -751,7 +751,7 @@ line,idx,word,start,end,status,confidence
 82,0,kiart,404.20,404.44,aligned,87
 82,1,dy,404.44,404.53,aligned,95
 82,2,liooar,404.53,404.80,aligned,92
-83,0,so,405.78,406.32,aligned,95
+83,0,so,405.78,406.32,aligned,
 84,0,foddee,407.43,407.73,aligned,96
 84,1,dy,407.73,407.85,aligned,97
 84,2,vel,407.85,408.03,aligned,97
@@ -2097,7 +2097,7 @@ line,idx,word,start,end,status,confidence
 294,2,cloie,1202.22,1202.49,aligned,97
 294,3,er,1202.49,1202.58,aligned,97
 295,0,mannagh,1202.58,1203.06,aligned,96
-296,0,so,1207.34,1207.93,aligned,97
+296,0,so,1207.34,1207.93,aligned,
 297,0,ta,1213.73,1213.88,aligned,97
 297,1,mee,1213.88,1214.06,aligned,97
 297,2,cooinaghtyn,1214.06,1214.72,aligned,95
@@ -2516,7 +2516,7 @@ line,idx,word,start,end,status,confidence
 362,16,ennagh,1481.94,1482.45,aligned,97
 363,0,as,1484.56,1484.86,aligned,94
 363,1,tree,1484.86,1485.34,aligned,76
-364,0,giaremagh.,1486.37,1487.21,aligned,41
+364,0,giaremagh.,1486.37,1487.21,aligned,
 365,0,cartoonyn,1487.51,1488.20,aligned,49
 365,1,at,1488.26,1488.74,aligned,96
 365,2,as,1488.98,1489.19,aligned,97
@@ -4921,7 +4921,7 @@ line,idx,word,start,end,status,confidence
 642,2,as,2684.62,2684.98,aligned,75
 642,3,er,2685.55,2685.82,aligned,75
 642,4,y,2685.82,2685.91,aligned,29
-643,0,Cowree.,2686.16,2686.52,aligned,17
+643,0,Cowree.,2686.16,2686.52,aligned,
 644,0,cha,2687.14,2687.23,aligned,97
 644,1,nel,2687.23,2687.44,aligned,97
 644,2,monney,2687.44,2687.74,aligned,96
@@ -5247,8 +5247,8 @@ line,idx,word,start,end,status,confidence
 685,4,right,2830.65,2830.95,aligned,
 685,5,now,2830.95,2831.34,aligned,
 685,6,with,2831.55,2831.70,aligned,
-685,7,va,2831.70,2831.76,aligned,47
-685,8,"shoh,",2831.76,2831.94,aligned,43
+685,7,va,2831.70,2831.76,aligned,
+685,8,"shoh,",2831.76,2831.94,aligned,
 685,9,Superfast,2832.63,2833.29,aligned,
 685,10,Plus,2833.29,2833.50,aligned,
 685,11,Broadband.,2833.68,2834.37,aligned,
@@ -5266,8 +5266,8 @@ line,idx,word,start,end,status,confidence
 686,11,island,2838.33,2838.60,aligned,
 686,12,from,2838.75,2838.87,aligned,
 686,13,just,2838.87,2839.11,aligned,
-686,14,mee,2839.11,2839.23,aligned,70
-686,15,dy.,2839.23,2839.32,aligned,19
+686,14,mee,2839.11,2839.23,aligned,
+686,15,dy.,2839.23,2839.32,aligned,
 687,0,So,2839.56,2839.71,aligned,
 687,1,don't,2841.78,2841.96,aligned,
 687,2,be,2841.96,2842.08,aligned,

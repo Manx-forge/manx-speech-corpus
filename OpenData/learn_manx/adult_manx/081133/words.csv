@@ -61,8 +61,8 @@ line,idx,word,start,end,status,confidence
 12,6,mee,60.94,61.21,aligned,96
 12,7,gee,61.27,61.69,aligned,96
 12,8,pronnag,61.69,62.38,aligned,76
-13,0,Just,64.35,64.56,aligned,42
-13,1,say,64.56,64.95,aligned,48
+13,0,Just,64.35,64.56,aligned,
+13,1,say,64.56,64.95,aligned,
 14,0,My,65.60,65.78,aligned,
 14,1,mouth,65.78,66.11,aligned,
 14,2,sore,66.11,66.62,aligned,
@@ -235,8 +235,8 @@ line,idx,word,start,end,status,confidence
 39,2,dty,210.81,210.90,aligned,63
 39,3,veeal,210.90,211.14,aligned,49
 39,4,gonnagh,211.14,211.74,aligned,96
-40,0,Just,214.42,214.63,aligned,56
-40,1,"say,",214.63,214.99,aligned,72
+40,0,Just,214.42,214.63,aligned,
+40,1,"say,",214.63,214.99,aligned,
 41,0,I,215.81,215.90,aligned,
 41,1,don't,215.90,216.05,aligned,
 41,2,think,216.05,216.26,aligned,
@@ -562,7 +562,7 @@ line,idx,word,start,end,status,confidence
 91,8,veeal,512.23,512.47,aligned,92
 91,9,ny,512.47,512.62,aligned,96
 91,10,s'connee,512.62,513.10,aligned,62
-92,0,Howl.,514.90,515.23,aligned,31
+92,0,Howl.,514.90,515.23,aligned,
 93,0,just,515.23,515.50,aligned,84
 93,1,say,515.50,515.95,aligned,82
 93,2,eer,516.49,516.91,aligned,93
@@ -612,9 +612,9 @@ line,idx,word,start,end,status,confidence
 106,2,lhiam,572.79,573.00,aligned,96
 106,3,dty,573.00,573.15,aligned,94
 106,4,chleayshyn,573.15,573.66,aligned,91
-107,0,Just,575.17,575.41,aligned,68
-107,1,say,575.41,575.74,aligned,71
-107,2,Yiass.,576.28,576.94,aligned,96
+107,0,Just,575.17,575.41,aligned,
+107,1,say,575.41,575.74,aligned,
+107,2,Yiass.,576.28,576.94,aligned,
 108,0,I,577.82,577.94,aligned,
 108,1,like,577.94,578.27,aligned,
 108,2,your,578.27,578.39,aligned,
@@ -1169,7 +1169,7 @@ line,idx,word,start,end,status,confidence
 199,13,ayns,1082.97,1083.18,aligned,97
 199,14,my,1083.18,1083.30,aligned,97
 199,15,chleaysh,1083.30,1083.93,aligned,95
-200,0,"Now,",1086.61,1087.09,aligned,96
+200,0,"Now,",1086.61,1087.09,aligned,
 201,0,I'd,1087.84,1088.02,aligned,
 201,1,put,1088.02,1088.26,aligned,
 201,2,my,1088.26,1088.41,aligned,

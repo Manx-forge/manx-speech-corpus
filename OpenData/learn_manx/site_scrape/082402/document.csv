@@ -1,6 +1,6 @@
 Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
 082402-s001,Speaker 1,lessoon jeih vel lught-thie ayd,"lessoon jeih, Vel lught-thie ayd?",,0.06,2.49,asr,88,0.06,2.49
-082402-s002,Speaker 2,Lesson ten,Lesson ten,en,2.85,3.51,asr,77,2.85,3.51
+082402-s002,Speaker 2,Lesson ten,Lesson ten,en,2.85,3.51,asr,,2.85,3.51
 082402-s003,Speaker 2,Is there a family out here?,Is there a family out here?,en,4.16,5.15,asr,,4.16,5.15
 082402-s004,Speaker 2,Do you have a family?,Do you have a family?,en,5.15,6.05,asr,,5.15,6.05
 082402-s005,Speaker 2,During the lesson there'll be gaps when you should repeat what you've just heard.,During the lesson there'll be gaps when you should repeat what you've just heard.,en,6.50,9.83,asr,,6.50,9.83
@@ -25,7 +25,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 082402-s024,Speaker 2,vel braar ayd,Vel braar ayd?,,48.22,49.12,asr,95,48.22,49.12
 082402-s025,Speaker 2,cha nel cha nel braar aym,"Cha nel, Cha nel braar aym.",,49.78,51.82,asr,95,49.78,51.82
 082402-s026,Speaker 2,vel paitchyn ec juan,Vel paitchyn ec Juan?,,52.91,54.05,asr,96,52.91,54.05
-082402-s027,Speaker 2,Does Juan have children?,Does Juan have children?,en,54.74,55.76,asr,51,54.74,55.76
+082402-s027,Speaker 2,Does Juan have children?,Does Juan have children?,en,54.74,55.76,asr,,54.74,55.76
 082402-s028,Speaker 1,ta ta paitchyn ec juan,"Ta, Ta, Paitchyn ec Juan.",,56.71,58.27,asr,96,56.71,58.27
 082402-s029,Speaker 1,vel paitchyn ec mary,Vel paitchyn ec Mary?,,58.75,60.16,asr,92,58.75,60.16
 082402-s030,Speaker 2,cha nel cha nel,"Cha nel, Cha nel.",,60.58,61.93,asr,96,60.58,61.93
@@ -40,20 +40,20 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 082402-s039,Speaker 2,"""'What if Mary had some children?'","""'What if Mary had some children?'",en,85.24,86.74,asr,,85.24,86.74
 082402-s040,Speaker 2,we could ask.',we could ask.',en,87.04,87.55,asr,,87.04,87.55
 082402-s041,Speaker 2,vel paitchyn ec mary dys mary have achild,Vel paitchyn ec Mary dys Mary have achild?,mixed,88.17,91.08,asr,81,88.17,91.08
-082402-s042,Speaker 2,Or?,Or?,en,91.22,91.41,asr,79,91.22,91.41
+082402-s042,Speaker 2,Or?,Or?,en,91.22,91.41,asr,,91.22,91.41
 082402-s043,Speaker 2,vel paitchyn ec mary dys mary,Vel paitchyn ec Mary dys Mary?,,91.70,93.83,asr,96,91.70,93.83
-082402-s044,Speaker 2,Have children?,Have children?,en,93.83,94.50,asr,74,93.83,94.50
+082402-s044,Speaker 2,Have children?,Have children?,en,93.83,94.50,asr,,93.83,94.50
 082402-s045,Speaker 1,vel paitchey ec mary,Vel paitchey ec Mary?,,95.46,96.96,asr,95,95.46,96.96
 082402-s046,Speaker 1,vel paitchyn ec mary,Vel paitchyn ec Mary?,,97.88,99.53,asr,95,97.88,99.53
 082402-s047,Speaker 2,ta ta,"Ta, Ta.",,100.12,100.78,asr,74,100.12,100.78
 082402-s048,Speaker 2,she paitchyn ec mary,She paitchyn ec Mary.,,100.78,102.10,asr,94,100.78,102.10
 082402-s049,Speaker 2,ta tree mec as three inneenyn eck,Ta tree mec as three inneenyn eck.,,102.81,104.58,asr,89,102.81,104.58
 082402-s050,Speaker 1,ta shey paitchyn ec mary,Ta shey paitchyn ec Mary.,,105.01,106.72,asr,90,105.01,106.72
-082402-s051,Speaker 1,Mary has six children.,Mary has six children.,en,107.31,108.66,asr,88,107.31,108.66
+082402-s051,Speaker 1,Mary has six children.,Mary has six children.,en,107.31,108.66,asr,,107.31,108.66
 082402-s052,Speaker 1,ta tree mec tree sons as tree inneenyn,"Ta tree mec, tree sons as tree inneenyn.",,109.17,112.70,asr,86,109.17,112.70
 082402-s053,Speaker 1,tree daughter eck as her,Tree daughter eck as her.,mixed,113.40,115.95,asr,69,113.40,115.95
 082402-s054,Speaker 1,She has three sons and three daughters.,She has three sons and three daughters.,en,116.55,118.89,asr,,116.55,118.89
-082402-s055,Speaker 2,With the numbers from tree to ten.,With the numbers from tree to ten.,en,119.19,121.56,asr,82,119.19,121.56
+082402-s055,Speaker 2,With the numbers from tree to ten.,With the numbers from tree to ten.,en,119.19,121.56,asr,,119.19,121.56
 082402-s056,Speaker 2,ta jeih mec aym i have ten songs,"Ta jeih mec aym, I have ten songs.",mixed,122.09,125.06,asr,92,122.09,125.06
 082402-s057,Speaker 2,ta jeih mec aym,Ta jeih mec aym.,,125.42,126.69,asr,96,125.42,126.69
 082402-s058,Speaker 1,ta shey inneenyn ayd as kiare mec echey,"Ta shey inneenyn ayd, as kiare mec echey.",,127.17,130.08,asr,92,127.17,130.08

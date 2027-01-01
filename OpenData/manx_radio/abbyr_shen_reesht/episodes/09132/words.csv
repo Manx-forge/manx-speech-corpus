@@ -1,7 +1,7 @@
 line,idx,word,start,end,status,confidence
-0,0,Manx,0.00,0.51,aligned,85
-0,1,Radio,0.54,0.96,aligned,86
-0,2,Podcasts,0.96,1.89,aligned,18
+0,0,Manx,0.00,0.51,aligned,
+0,1,Radio,0.54,0.96,aligned,
+0,2,Podcasts,0.96,1.89,aligned,
 1,0,powered,2.06,2.42,aligned,
 1,1,by,2.45,2.72,aligned,
 1,2,shure,2.72,3.05,aligned,
@@ -122,9 +122,9 @@ line,idx,word,start,end,status,confidence
 15,8,jerrey,83.57,83.87,aligned,96
 15,9,yn,83.87,83.93,aligned,97
 15,10,laa,83.93,84.38,aligned,97
-16,0,So,85.58,85.97,aligned,96
-16,1,claim,86.84,87.23,aligned,22
-16,2,and,87.23,87.71,aligned,24
+16,0,So,85.58,85.97,aligned,
+16,1,claim,86.84,87.23,aligned,
+16,2,and,87.23,87.71,aligned,
 17,0,quoi,88.76,89.00,aligned,93
 17,1,sy,89.00,89.18,aligned,87
 17,2,chiaghtin,89.24,89.69,aligned,93
@@ -327,7 +327,7 @@ line,idx,word,start,end,status,confidence
 51,2,row,216.79,217.15,aligned,96
 52,0,cha,217.21,217.33,aligned,96
 52,1,nel,217.33,217.51,aligned,96
-53,0,"Well,",217.99,218.35,aligned,68
+53,0,"Well,",217.99,218.35,aligned,
 54,0,t'ad,219.87,220.05,aligned,81
 54,1,ny,220.05,220.17,aligned,97
 54,2,cheayrtyn,220.17,220.62,aligned,95
@@ -1626,8 +1626,8 @@ line,idx,word,start,end,status,confidence
 268,8,y,1044.45,1044.51,aligned,97
 268,9,chooid,1044.51,1044.75,aligned,96
 268,10,sloo,1044.75,1045.20,aligned,97
-269,0,"play,",1049.22,1049.85,aligned,92
-269,1,"foddeeagh,",1050.00,1050.84,aligned,92
+269,0,"play,",1049.22,1049.85,aligned,
+269,1,"foddeeagh,",1050.00,1050.84,aligned,
 270,0,as,1052.05,1052.23,aligned,94
 270,1,ta,1052.23,1052.38,aligned,97
 270,2,shen,1052.38,1052.80,aligned,97
@@ -1668,7 +1668,7 @@ line,idx,word,start,end,status,confidence
 277,4,ayns,1082.22,1082.40,aligned,96
 277,5,gaelg,1082.40,1082.97,aligned,95
 277,6,roish,1083.21,1084.08,aligned,64
-278,0,crying,1085.07,1085.61,aligned,25
+278,0,crying,1085.07,1085.61,aligned,
 279,0,ayns,1087.68,1088.07,aligned,97
 279,1,ny,1088.49,1088.79,aligned,77
 279,2,raaghyn,1088.85,1089.39,aligned,76
@@ -1940,7 +1940,7 @@ line,idx,word,start,end,status,confidence
 322,0,sheshaght,1244.77,1245.34,aligned,95
 322,1,chaggee,1245.43,1246.00,aligned,96
 322,2,ayr,1246.09,1246.60,aligned,76
-323,0,British.,1248.24,1248.75,aligned,90
+323,0,British.,1248.24,1248.75,aligned,
 324,0,hug,1250.33,1250.54,aligned,61
 324,1,eh,1250.54,1250.75,aligned,66
 325,0,quoi,1251.50,1251.89,aligned,93
@@ -2327,7 +2327,7 @@ line,idx,word,start,end,status,confidence
 377,7,wig,1438.08,1438.53,aligned,96
 378,0,va,1439.31,1439.37,aligned,36
 378,1,bwee,1439.37,1439.76,aligned,71
-379,0,Mwashag.,1440.70,1441.30,aligned,96
+379,0,Mwashag.,1440.70,1441.30,aligned,
 380,0,mwashag,1441.48,1441.96,aligned,96
 380,1,bwee,1441.96,1442.35,aligned,43
 381,0,anyway,1443.42,1443.96,aligned,

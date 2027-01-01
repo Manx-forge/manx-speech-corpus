@@ -87,7 +87,7 @@ line,idx,word,start,end,status,confidence
 11,0,lhinnagh,55.07,55.43,aligned,17
 11,1,eh,55.43,55.58,aligned,59
 11,2,graih,55.58,56.15,aligned,39
-12,0,"Oh,",56.51,56.90,aligned,70
+12,0,"Oh,",56.51,56.90,aligned,
 13,0,curmyner,57.81,58.44,aligned,79
 13,1,my,59.73,59.91,aligned,40
 13,2,my,59.91,60.03,aligned,23
@@ -535,8 +535,8 @@ line,idx,word,start,end,status,confidence
 93,10,lhiat,282.67,282.94,aligned,97
 94,0,cummal,283.57,283.84,aligned,43
 95,0,Lemon,284.57,284.93,aligned,
-95,1,"jus,",284.93,285.11,aligned,28
-95,2,cur,285.11,285.23,aligned,28
+95,1,"jus,",284.93,285.11,aligned,
+95,2,cur,285.11,285.23,aligned,
 95,3,just,285.53,285.77,aligned,
 95,4,core,285.80,286.13,aligned,
 95,5,my,286.31,286.43,aligned,
@@ -701,7 +701,7 @@ line,idx,word,start,end,status,confidence
 138,4,y,384.35,384.41,aligned,72
 138,5,fer,384.41,384.65,aligned,69
 138,6,sjerree,384.65,385.10,aligned,27
-139,0,Young,382.98,383.28,aligned,17
+139,0,Young,382.98,383.28,aligned,
 140,0,vel,385.46,385.82,aligned,82
 141,0,ta,386.40,386.55,aligned,67
 141,1,phobble,386.55,386.91,aligned,44

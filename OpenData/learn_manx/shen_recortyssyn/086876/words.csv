@@ -101,11 +101,11 @@ line,idx,word,start,end,status,confidence
 25,3,y,96.89,96.95,aligned,96
 25,4,varroose,96.95,97.64,aligned,96
 26,0,hoght,100.03,100.51,aligned,65
-27,0,dy,101.92,101.98,aligned,59
-27,1,drive,101.98,102.46,aligned,33
-27,2,to,102.46,102.58,aligned,46
-27,3,the,102.58,102.67,aligned,45
-27,4,pub.,102.67,102.97,aligned,49
+27,0,dy,101.92,101.98,aligned,
+27,1,drive,101.98,102.46,aligned,
+27,2,to,102.46,102.58,aligned,
+27,3,the,102.58,102.67,aligned,
+27,4,pub.,102.67,102.97,aligned,
 28,0,ren,108.20,108.35,aligned,79
 28,1,ad,108.35,108.44,aligned,84
 28,2,gimman,108.53,108.86,aligned,96
@@ -153,7 +153,7 @@ line,idx,word,start,end,status,confidence
 41,3,eat,153.67,153.88,aligned,
 41,4,it?,153.88,153.97,aligned,
 42,0,coontey,160.06,160.39,aligned,24
-43,0,Jeeah.,160.63,161.05,aligned,9
+43,0,Jeeah.,160.63,161.05,aligned,
 44,0,tree-jeig,162.74,163.37,aligned,91
 45,0,He,165.17,165.23,aligned,
 45,1,was,165.23,165.38,aligned,

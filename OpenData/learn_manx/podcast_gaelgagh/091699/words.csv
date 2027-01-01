@@ -549,8 +549,8 @@ line,idx,word,start,end,status,confidence
 120,1,gobbragh,276.19,277.00,aligned,92
 121,0,as,278.10,278.67,aligned,81
 122,0,boggey,279.97,280.54,aligned,18
-123,0,In,280.92,281.04,aligned,84
-123,1,Douglas,281.04,281.49,aligned,81
+123,0,In,280.92,281.04,aligned,
+123,1,Douglas,281.04,281.49,aligned,
 124,0,ayns,281.67,281.97,aligned,93
 124,1,doolish,281.97,282.60,aligned,94
 125,0,He,283.45,283.66,aligned,
@@ -562,7 +562,7 @@ line,idx,word,start,end,status,confidence
 126,1,t'eh,286.84,287.05,aligned,77
 126,2,thie,287.05,287.62,aligned,88
 126,3,mooar,288.43,288.91,aligned,96
-127,0,Times,290.35,290.56,aligned,14
+127,0,Times,290.35,290.56,aligned,
 128,0,echey,292.05,292.47,aligned,65
 129,0,balley,293.06,293.45,aligned,67
 129,1,brooie,293.45,293.84,aligned,72

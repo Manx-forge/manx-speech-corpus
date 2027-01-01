@@ -39,9 +39,9 @@ line,idx,word,start,end,status,confidence
 3,14,er,31.06,31.21,aligned,94
 3,15,radio,31.21,31.60,aligned,97
 3,16,vannin,31.60,31.99,aligned,96
-4,0,Am,32.32,32.50,aligned,97
-4,1,threejeig,32.50,33.07,aligned,96
-4,2,sheyadhoght,33.07,33.85,aligned,95
+4,0,Am,32.32,32.50,aligned,
+4,1,threejeig,32.50,33.07,aligned,
+4,2,sheyadhoght,33.07,33.85,aligned,
 5,0,ta,34.14,34.20,aligned,46
 5,1,shiu,34.20,34.38,aligned,54
 5,2,geaishtagh,34.38,35.01,aligned,92
@@ -714,9 +714,9 @@ line,idx,word,start,end,status,confidence
 79,14,enmyssit,406.52,406.88,aligned,95
 79,15,ish,407.09,407.33,aligned,65
 79,16,moddeyder,407.33,408.11,aligned,54
-80,0,"Illiamart,",408.87,409.47,aligned,19
-80,1,Deadyr,409.56,410.13,aligned,34
-80,2,Illiamart,410.13,410.40,aligned,16
+80,0,"Illiamart,",408.87,409.47,aligned,
+80,1,Deadyr,409.56,410.13,aligned,
+80,2,Illiamart,410.13,410.40,aligned,
 81,0,aym,410.81,411.18,aligned,72
 81,1,as,411.26,411.69,aligned,96
 81,2,ta'n,411.77,411.95,aligned,95
@@ -3255,8 +3255,8 @@ line,idx,word,start,end,status,confidence
 317,11,island,1570.68,1570.92,aligned,
 317,12,from,1571.10,1571.22,aligned,
 317,13,just,1571.22,1571.43,aligned,
-317,14,mee,1572.33,1572.42,aligned,72
-317,15,dy.,1573.17,1573.23,aligned,79
+317,14,mee,1572.33,1572.42,aligned,
+317,15,dy.,1573.17,1573.23,aligned,
 318,0,So,1573.77,1573.98,aligned,
 318,1,don't,1574.13,1574.31,aligned,
 318,2,be,1574.31,1574.43,aligned,

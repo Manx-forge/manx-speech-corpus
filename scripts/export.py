@@ -13,7 +13,7 @@ CutEnd (English only where a ground-truth source has it, D7: it is a translation
 segment's original one, D76). The language of a line is en or mixed, or empty for Manx (D136): the column Manx holds what was said.
 Punctuated comes from turns.py for ASR text, and from punctuate.py, after the export, for normalised human text.
 words.csv: line, idx, word, start, end, status (times empty if unaligned), confidence (0-100, ASR words only: the calibrated
-probability that the word is right, D126; none for a word of the English recogniser, D149). A line's Confidence is the mean of
+probability that the word is right, D126; none for a word of an English line or of the English recogniser, D149). A line's Confidence is the mean of
 its words' (D119); it says nothing of missing words.
 Normalised human text and Manx and mixed ASR text are lowercased (D6). Lines are the transcript's own lines, Loayr utterances where
 the recording has Loayr English, the segments for ASR (numbered -s001 on, D134), and pause-split chunks of any human line longer than MAXW words.
@@ -61,7 +61,8 @@ def spoken(rid):
     for s in rows("segments"):  # a turn's segments are in order
         k = used[s["turn"]]
         used[s["turn"]] += len(s["words"])
-        out.append({**s, "confs": conf[s["turn"]][k:used[s["turn"]]]})
+        own = conf[s["turn"]][k:used[s["turn"]]]
+        out.append({**s, "confs": [""] * len(own) if s["lang"] == "en" else own})
         assert len(out[-1]["confs"]) == len(s["words"]), f"{s['turn']}: its words and confidences differ in number"
     assert all(len(conf[t]) == n for t, n in used.items()), f"{rid}: words without a segment"
     return sorted(out, key=lambda s: s["start"]), version
@@ -322,7 +323,7 @@ def check(ref="HEAD"):
             a, b = float(l["SubStart"]), float(l["SubEnd"])
             if not 0 <= a <= b or not l["Manx"] or l["Origin"] not in ("human", "asr") \
                     or (l["Confidence"] != "" if l["Origin"] == "human" else not 0 <= int(l["Confidence"] or 0) <= 100) \
-                    or l.get("ManxColumnLanguage", "") not in ("", "en", "mixed"):
+                    or l.get("ManxColumnLanguage", "") not in ("", "en", "mixed") or l.get("ManxColumnLanguage") == "en" and l["Confidence"]:
                 bad(f"line {i}: {l}")
             if not l["Segment"] or l["Segment"] in segments:
                 bad(f"line {i}: missing or repeated segment ID {l['Segment']!r}")

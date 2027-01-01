@@ -1805,9 +1805,9 @@ line,idx,word,start,end,status,confidence
 196,3,as,926.72,927.08,aligned,70
 196,4,cayrn,927.08,927.89,aligned,29
 196,5,as,928.01,928.73,aligned,70
-197,0,the,930.57,930.78,aligned,83
-197,1,Blue,930.90,931.29,aligned,82
-197,2,grass.,931.29,931.92,aligned,97
+197,0,the,930.57,930.78,aligned,
+197,1,Blue,930.90,931.29,aligned,
+197,2,grass.,931.29,931.92,aligned,
 198,0,kiaull,932.25,932.52,aligned,97
 198,1,classicagh,932.58,933.27,aligned,95
 198,2,kiaull,933.27,933.66,aligned,73
@@ -3490,8 +3490,8 @@ line,idx,word,start,end,status,confidence
 318,10,the,1656.62,1656.71,aligned,
 318,11,island,1656.89,1657.13,aligned,
 318,12,from,1657.32,1657.43,aligned,
-318,13,shoh,1658.12,1658.28,aligned,71
-318,14,va.,1659.03,1659.12,aligned,19
+318,13,shoh,1658.12,1658.28,aligned,
+318,14,va.,1659.03,1659.12,aligned,
 319,0,So,1659.98,1660.19,aligned,
 319,1,don't,1660.35,1660.53,aligned,
 319,2,be,1660.53,1660.64,aligned,

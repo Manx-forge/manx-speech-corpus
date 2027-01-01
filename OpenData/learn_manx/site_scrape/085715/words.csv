@@ -1,6 +1,6 @@
 line,idx,word,start,end,status,confidence
-0,0,Moddey,0.21,0.87,aligned,83
-0,1,Dog.,1.65,2.04,aligned,86
+0,0,Moddey,0.21,0.87,aligned,
+0,1,Dog.,1.65,2.04,aligned,
 1,0,moddey,3.02,3.62,aligned,55
 2,0,kayt,5.17,5.62,aligned,83
 2,1,cat,6.55,6.97,aligned,86
@@ -12,8 +12,8 @@ line,idx,word,start,end,status,confidence
 8,0,pig,16.77,17.19,aligned,21
 9,0,muc,18.09,18.48,aligned,90
 10,0,stubbin,19.99,20.71,aligned,33
-11,0,Manx,22.12,22.36,aligned,65
-11,1,Cat.,22.57,22.99,aligned,53
+11,0,Manx,22.12,22.36,aligned,
+11,1,Cat.,22.57,22.99,aligned,
 12,0,stubbin,23.80,24.40,aligned,86
 13,0,logh,26.22,26.64,aligned,76
 13,1,mouse,27.60,28.14,aligned,91

@@ -926,10 +926,10 @@ line,idx,word,start,end,status,confidence
 73,7,echey,420.96,421.29,aligned,97
 73,8,oc,421.32,421.65,aligned,97
 73,9,aym,422.16,422.73,aligned,97
-74,0,Lhuass,423.51,424.14,aligned,32
-74,1,music,424.26,424.86,aligned,97
-74,2,Ponck,424.95,425.34,aligned,97
-74,3,Conn.,425.49,425.88,aligned,71
+74,0,Lhuass,423.51,424.14,aligned,
+74,1,music,424.26,424.86,aligned,
+74,2,Ponck,424.95,425.34,aligned,
+74,3,Conn.,425.49,425.88,aligned,
 75,0,nish,426.51,426.75,aligned,97
 75,1,ta,427.20,427.32,aligned,86
 75,2,gra,427.32,427.74,aligned,97
@@ -4374,8 +4374,8 @@ line,idx,word,start,end,status,confidence
 422,4,right,2110.60,2110.87,aligned,
 422,5,now,2110.87,2111.29,aligned,
 422,6,with,2111.47,2111.65,aligned,
-422,7,va,2111.65,2111.71,aligned,71
-422,8,shoh,2111.71,2111.89,aligned,71
+422,7,va,2111.65,2111.71,aligned,
+422,8,shoh,2111.71,2111.89,aligned,
 422,9,Superfast,2112.55,2113.21,aligned,
 422,10,Plus,2113.21,2113.57,aligned,
 422,11,Broadband.,2113.57,2114.29,aligned,
@@ -4393,8 +4393,8 @@ line,idx,word,start,end,status,confidence
 423,11,island,2118.28,2118.52,aligned,
 423,12,from,2118.67,2118.79,aligned,
 423,13,just,2118.79,2119.03,aligned,
-423,14,mee,2119.93,2120.02,aligned,73
-423,15,dy.,2120.38,2120.47,aligned,8
+423,14,mee,2119.93,2120.02,aligned,
+423,15,dy.,2120.38,2120.47,aligned,
 424,0,So,2121.37,2121.58,aligned,
 424,1,don't,2121.70,2121.88,aligned,
 424,2,be,2121.88,2122.03,aligned,

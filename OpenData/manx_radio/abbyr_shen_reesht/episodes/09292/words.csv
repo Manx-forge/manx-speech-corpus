@@ -975,7 +975,7 @@ line,idx,word,start,end,status,confidence
 108,5,vie,519.25,519.55,aligned,92
 108,6,rish,519.55,519.82,aligned,91
 108,7,daunse,519.82,520.36,aligned,96
-109,0,scrapping,521.28,522.00,aligned,30
+109,0,scrapping,521.28,522.00,aligned,
 110,0,luick,523.11,523.59,aligned,21
 110,1,er,523.68,523.92,aligned,68
 110,2,turrylt,524.01,524.61,aligned,19
@@ -1376,9 +1376,9 @@ line,idx,word,start,end,status,confidence
 157,14,er,712.51,712.66,aligned,97
 157,15,radio,712.66,713.09,aligned,97
 157,16,vannin,713.09,713.50,aligned,96
-158,0,Am,713.60,714.01,aligned,97
-158,1,threejeig,714.23,714.76,aligned,95
-158,2,sheyadhoght,714.76,715.61,aligned,95
+158,0,Am,713.60,714.01,aligned,
+158,1,threejeig,714.23,714.76,aligned,
+158,2,sheyadhoght,714.76,715.61,aligned,
 159,0,ayns,716.70,716.88,aligned,97
 159,1,goll,716.88,717.12,aligned,97
 159,2,as,717.12,717.27,aligned,97
@@ -3049,8 +3049,8 @@ line,idx,word,start,end,status,confidence
 312,11,island,1422.21,1422.45,aligned,
 312,12,from,1422.60,1422.72,aligned,
 312,13,just,1422.72,1422.96,aligned,
-312,14,mee,1423.86,1423.95,aligned,73
-312,15,dy.,1424.31,1424.40,aligned,25
+312,14,mee,1423.86,1423.95,aligned,
+312,15,dy.,1424.31,1424.40,aligned,
 313,0,So,1425.33,1425.51,aligned,
 313,1,don't,1425.63,1425.81,aligned,
 313,2,be,1425.81,1425.96,aligned,

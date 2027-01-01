@@ -2585,9 +2585,9 @@ line,idx,word,start,end,status,confidence
 286,10,yindyssagh,1275.04,1275.76,aligned,93
 286,11,shoh,1275.76,1276.06,aligned,96
 286,12,roie,1276.06,1276.36,aligned,96
-287,0,Popular,1278.04,1278.40,aligned,95
-287,1,"Manchuin,",1278.40,1279.09,aligned,94
-287,2,Indeed.,1279.27,1279.69,aligned,76
+287,0,Popular,1278.04,1278.40,aligned,
+287,1,"Manchuin,",1278.40,1279.09,aligned,
+287,2,Indeed.,1279.27,1279.69,aligned,
 288,0,eddrym,1280.23,1280.62,aligned,76
 288,1,ny,1282.51,1282.63,aligned,96
 288,2,popular,1282.63,1282.93,aligned,75
@@ -3008,7 +3008,7 @@ line,idx,word,start,end,status,confidence
 328,0,goll,1473.22,1473.43,aligned,63
 328,1,as,1473.43,1473.61,aligned,87
 328,2,gaccan,1473.61,1474.12,aligned,31
-329,0,Gaelgabaaue,1488.32,1489.43,aligned,13
+329,0,Gaelgabaaue,1488.32,1489.43,aligned,
 330,0,as,1490.13,1490.58,aligned,96
 330,1,gaelg,1491.27,1491.57,aligned,94
 330,2,aboo,1491.57,1491.93,aligned,94
@@ -4433,8 +4433,8 @@ line,idx,word,start,end,status,confidence
 446,11,island,2135.27,2135.51,aligned,
 446,12,from,2135.69,2135.81,aligned,
 446,13,just,2135.81,2136.02,aligned,
-446,14,ny,2136.74,2136.86,aligned,36
-446,15,hie.,2137.16,2137.31,aligned,40
+446,14,ny,2136.74,2136.86,aligned,
+446,15,hie.,2137.16,2137.31,aligned,
 447,0,So,2138.39,2138.60,aligned,
 447,1,don't,2138.72,2138.90,aligned,
 447,2,be,2138.90,2139.02,aligned,

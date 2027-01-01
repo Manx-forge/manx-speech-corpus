@@ -80,9 +80,9 @@ line,idx,word,start,end,status,confidence
 7,12,er,32.00,32.15,aligned,95
 7,13,radio,32.15,32.51,aligned,94
 7,14,vannin,32.51,32.87,aligned,94
-8,0,Am,32.98,33.41,aligned,95
-8,1,threejeig,33.41,34.01,aligned,93
-8,2,sheyadhoght.,34.01,34.91,aligned,92
+8,0,Am,32.98,33.41,aligned,
+8,1,threejeig,33.41,34.01,aligned,
+8,2,sheyadhoght.,34.01,34.91,aligned,
 9,0,t'ou,35.72,35.87,aligned,57
 9,1,geaishtagh,35.87,36.50,aligned,94
 9,2,rish,36.50,36.68,aligned,96
@@ -1426,9 +1426,9 @@ line,idx,word,start,end,status,confidence
 164,5,ec,757.25,757.40,aligned,97
 164,6,yn,757.46,757.61,aligned,89
 164,7,mannin,758.12,758.60,aligned,95
-165,0,Music,758.60,759.11,aligned,96
-165,1,Ponck,759.11,759.50,aligned,59
-165,2,Conn?,759.56,759.95,aligned,61
+165,0,Music,758.60,759.11,aligned,
+165,1,Ponck,759.11,759.50,aligned,
+165,2,Conn?,759.56,759.95,aligned,
 166,0,as,761.00,761.42,aligned,97
 166,1,t'ad,761.48,761.69,aligned,97
 166,2,gra,761.69,762.14,aligned,97

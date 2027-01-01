@@ -893,12 +893,12 @@ line,idx,word,start,end,status,confidence
 121,7,aash,492.34,492.85,aligned,83
 121,8,mie,493.45,493.93,aligned,78
 121,9,aalin,493.93,494.35,aligned,33
-122,0,Germanee,496.00,496.93,aligned,74
+122,0,Germanee,496.00,496.93,aligned,
 123,0,as,498.15,498.48,aligned,97
 123,1,cre'n,498.78,499.17,aligned,93
 123,2,arrane,499.17,499.80,aligned,88
-124,0,so,500.86,501.25,aligned,97
-124,1,mile?,502.15,502.81,aligned,46
+124,0,so,500.86,501.25,aligned,
+124,1,mile?,502.15,502.81,aligned,
 125,0,shen,503.80,504.13,aligned,87
 125,1,yn,504.13,504.40,aligned,94
 125,2,ennym,504.67,505.15,aligned,97
@@ -1428,9 +1428,9 @@ line,idx,word,start,end,status,confidence
 220,1,mee,842.54,842.69,aligned,97
 220,2,cur,842.69,842.96,aligned,96
 220,3,er,842.96,843.17,aligned,96
-221,0,series,843.96,844.62,aligned,49
-221,1,Oardagh,844.68,845.34,aligned,96
-221,2,Woman.,845.91,846.27,aligned,87
+221,0,series,843.96,844.62,aligned,
+221,1,Oardagh,844.68,845.34,aligned,
+221,2,Woman.,845.91,846.27,aligned,
 222,0,tar,847.00,847.42,aligned,87
 222,1,ardghooagh,847.78,848.56,aligned,94
 222,2,dy,848.56,848.65,aligned,95
@@ -1870,7 +1870,7 @@ line,idx,word,start,end,status,confidence
 275,1,noddym,1076.53,1076.80,aligned,96
 275,2,fakin,1076.80,1077.19,aligned,92
 275,3,eh,1077.19,1077.28,aligned,81
-276,0,Germanee,1078.32,1079.07,aligned,67
+276,0,Germanee,1078.32,1079.07,aligned,
 277,0,hannah,1079.88,1080.18,aligned,52
 277,1,yn,1080.18,1080.27,aligned,91
 277,2,cheer,1080.27,1080.87,aligned,96

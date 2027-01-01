@@ -767,8 +767,8 @@ line,idx,word,start,end,status,confidence
 94,6,roish,393.79,394.15,aligned,97
 94,7,shen,394.15,394.45,aligned,97
 95,0,erlhiams,394.45,394.99,aligned,77
-96,0,"Yeah,",396.66,396.96,aligned,30
-96,1,"well,",397.29,397.62,aligned,69
+96,0,"Yeah,",396.66,396.96,aligned,
+96,1,"well,",397.29,397.62,aligned,
 97,0,ta,398.73,398.85,aligned,97
 97,1,mee,398.85,399.00,aligned,97
 97,2,gra,399.00,399.51,aligned,97
@@ -1877,7 +1877,7 @@ line,idx,word,start,end,status,confidence
 234,7,it,1027.78,1028.08,aligned,95
 234,8,too,1028.08,1028.44,aligned,97
 234,9,loghan,1028.59,1028.95,aligned,97
-235,0,Roazhon?,1028.95,1029.40,aligned,96
+235,0,Roazhon?,1028.95,1029.40,aligned,
 236,0,bee,1029.40,1029.58,aligned,97
 236,1,smelt,1029.58,1029.94,aligned,97
 236,2,as,1029.94,1030.06,aligned,95
@@ -1898,7 +1898,7 @@ line,idx,word,start,end,status,confidence
 238,2,as,1039.72,1039.87,aligned,97
 238,3,queig,1039.93,1040.38,aligned,97
 238,4,jeig,1040.38,1040.77,aligned,97
-239,0,hoped.,1041.88,1042.45,aligned,75
+239,0,hoped.,1041.88,1042.45,aligned,
 240,0,cha,1043.13,1043.43,aligned,81
 240,1,s'ayms,1043.43,1043.79,aligned,67
 240,2,jagh,1044.03,1044.30,aligned,84
@@ -2983,10 +2983,10 @@ line,idx,word,start,end,status,confidence
 388,9,jeant,1666.41,1666.71,aligned,96
 388,10,liorym,1666.71,1667.04,aligned,96
 388,11,slamp,1667.04,1667.52,aligned,10
-389,0,Is,1667.52,1667.79,aligned,53
-389,1,it,1667.79,1667.88,aligned,53
-389,2,too,1668.09,1668.33,aligned,96
-389,3,villish?,1668.63,1669.35,aligned,87
+389,0,Is,1667.52,1667.79,aligned,
+389,1,it,1667.79,1667.88,aligned,
+389,2,too,1668.09,1668.33,aligned,
+389,3,villish?,1668.63,1669.35,aligned,
 390,0,kiark,1669.50,1669.92,aligned,86
 391,0,my,1671.06,1671.96,aligned,97
 391,1,ta,1671.96,1672.29,aligned,97

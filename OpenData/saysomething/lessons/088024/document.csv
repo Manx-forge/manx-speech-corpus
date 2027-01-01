@@ -39,7 +39,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 088024-s038,Speaker 4,mie lhiat,Mie lhiat.,,120.67,121.39,asr,96,120.67,121.39
 088024-s039,Speaker 3,mie lhiat,Mie lhiat.,,123.15,123.54,asr,97,123.15,123.54
 088024-s040,Speaker 3,tey,Tey,,123.54,123.96,asr,75,123.54,123.96
-088024-s041,Speaker 3,like going.,like going.,en,125.40,126.27,asr,61,125.40,126.27
+088024-s041,Speaker 3,like going.,like going.,en,125.40,126.27,asr,,125.40,126.27
 088024-s042,Speaker 4,mie lhiat goll,Mie lhiat goll.,,130.00,130.96,asr,94,130.00,130.96
 088024-s043,Speaker 3,mie lhiat goll,Mie lhiat goll.,,132.36,133.20,asr,96,132.36,133.20
 088024-s044,Speaker 3,I'm not thirsty today.,I'm not thirsty today.,en,134.55,135.81,asr,,134.55,135.81
@@ -70,7 +70,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 088024-s069,Speaker 2,"OK, the way you're going to say milk is...","OK, the way you're going to say milk is...",en,214.25,217.22,asr,,214.25,217.22
 088024-s070,Speaker 3,bainney,Bainney.,,218.56,219.19,asr,92,218.56,219.19
 088024-s071,Speaker 3,bainney,Bainney.,,220.44,221.06,asr,89,220.44,221.06
-088024-s072,Speaker 3,Milk.,Milk.,en,222.34,222.82,asr,96,222.34,222.82
+088024-s072,Speaker 3,Milk.,Milk.,en,222.34,222.82,asr,,222.34,222.82
 088024-s073,Speaker 4,bainney,Bainney.,,225.94,226.54,asr,90,225.94,226.54
 088024-s074,Speaker 3,bainney,Bainney.,,227.84,228.50,asr,94,227.84,228.50
 088024-s075,Speaker 3,She wanted milk or tea.,She wanted milk or tea.,en,229.70,231.20,asr,,229.70,231.20
@@ -145,7 +145,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 088024-s144,Speaker 4,ennagh gyn shugyr,ennagh gyn shugyr.,,479.77,481.51,asr,67,479.77,481.51
 088024-s145,Speaker 3,s'mie lhiam eh lesh bainney,S'mie lhiam eh lesh bainney.,,482.81,484.28,asr,96,482.81,484.28
 088024-s146,Speaker 3,shugyr,Shugyr.,,484.40,485.15,asr,94,484.40,485.15
-088024-s147,Speaker 3,Milk.,Milk.,en,486.35,486.83,asr,95,486.35,486.83
+088024-s147,Speaker 3,Milk.,Milk.,en,486.35,486.83,asr,,486.35,486.83
 088024-s148,Speaker 4,bainney,Bainney.,,489.95,490.55,asr,90,489.95,490.55
 088024-s149,Speaker 3,bainney,Bainney.,,491.84,492.50,asr,88,491.84,492.50
 088024-s150,Speaker 3,The tea isn't ready.,The tea isn't ready.,en,493.86,495.00,asr,,493.86,495.00
@@ -266,11 +266,11 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 088024-s265,Speaker 4,hie mee oie jeheiney,Hie mee oie Jeheiney.,,906.42,908.40,asr,88,906.42,908.40
 088024-s266,Speaker 2,hie mee oie jeheiney,Hie mee oie Jeheiney.,,909.65,911.33,asr,95,909.65,911.33
 088024-s267,Speaker 2,"Okay, I'd like you to say a glass off like this.","Okay, I'd like you to say a glass off like this.",en,912.53,915.14,asr,,912.53,915.14
-088024-s268,Speaker 2,Glass,Glass,en,916.49,917.00,asr,19,916.49,917.00
+088024-s268,Speaker 2,Glass,Glass,en,916.49,917.00,asr,,916.49,917.00
 088024-s269,Speaker 3,ster,Ster,,916.72,917.26,asr,15,916.72,917.26
-088024-s270,Speaker 3,Gliwneyder.,Gliwneyder.,en,918.60,919.35,asr,8,918.60,919.35
+088024-s270,Speaker 3,Gliwneyder.,Gliwneyder.,en,918.60,919.35,asr,,918.60,919.35
 088024-s271,Speaker 3,A glass off.,A glass off.,en,920.74,921.55,asr,,920.74,921.55
-088024-s272,Speaker 4,Blastey.,Blastey.,en,924.56,925.34,asr,22,924.56,925.34
+088024-s272,Speaker 4,Blastey.,Blastey.,en,924.56,925.34,asr,,924.56,925.34
 088024-s273,Speaker 3,blaystey,Blaystey.,,926.70,927.45,asr,25,926.70,927.45
 088024-s274,Speaker 3,A glass of something.,A glass of something.,en,928.80,929.97,asr,,928.80,929.97
 088024-s275,Speaker 4,gless dy red ennagh,Gless dy red ennagh.,,933.71,935.15,asr,71,933.71,935.15
@@ -322,12 +322,12 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 088024-s321,Speaker 2,"Okay, moving on, I'd like you to say water like this.","Okay, moving on, I'd like you to say water like this.",en,1093.27,1096.57,asr,,1093.27,1096.57
 088024-s322,Speaker 3,ushtey,Ushtey.,,1097.87,1098.29,asr,61,1097.87,1098.29
 088024-s323,Speaker 3,ushtey,Ushtey.,,1099.69,1100.29,asr,55,1099.69,1100.29
-088024-s324,Speaker 3,Water.,Water.,en,1101.49,1102.07,asr,63,1101.49,1102.07
+088024-s324,Speaker 3,Water.,Water.,en,1101.49,1102.07,asr,,1101.49,1102.07
 088024-s325,Speaker 4,ushtey,Ushtey.,,1105.12,1105.75,asr,55,1105.12,1105.75
 088024-s326,Speaker 3,ushtey,Ushtey.,,1107.10,1107.52,asr,57,1107.10,1107.52
 088024-s327,Speaker 3,Water and sugar.,Water and sugar.,en,1108.95,1109.88,asr,,1108.95,1109.88
 088024-s328,Speaker 4,ushtey as shugyr,Ushtey as shugyr.,,1113.46,1114.90,asr,66,1113.46,1114.90
-088024-s329,Speaker 3,Ustria.,Ustria.,en,1116.23,1116.68,asr,10,1116.23,1116.68
+088024-s329,Speaker 3,Ustria.,Ustria.,en,1116.23,1116.68,asr,,1116.23,1116.68
 088024-s330,Speaker 3,shugyr,Shugyr.,,1116.68,1117.25,asr,67,1116.68,1117.25
 088024-s331,Speaker 3,Do you like water now?,Do you like water now?,en,1118.45,1119.47,asr,,1118.45,1119.47
 088024-s332,Speaker 4,mie lhiat ushtey nish,Mie lhiat ushtey nish.,,1123.87,1125.40,asr,74,1123.87,1125.40
@@ -358,7 +358,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 088024-s357,Speaker 3,Do you want that?,Do you want that?,en,1205.21,1206.11,asr,,1205.21,1206.11
 088024-s358,Speaker 4,vel oo geearree shen,Vel oo geearree shen?,,1209.91,1211.17,asr,95,1209.91,1211.17
 088024-s359,Speaker 3,vel oo geearree shen,Vel oo geearree shen,,1212.43,1213.48,asr,94,1212.43,1213.48
-088024-s360,Speaker 3,affing?,affing?,en,1214.68,1215.46,asr,22,1214.68,1215.46
+088024-s360,Speaker 3,affing?,affing?,en,1214.68,1215.46,asr,,1214.68,1215.46
 088024-s361,Speaker 4,red,Red,,1218.59,1218.98,asr,83,1218.59,1218.98
 088024-s362,Speaker 3,red,Red.,,1220.46,1220.88,asr,76,1220.46,1220.88
 088024-s363,Speaker 3,I don't want to stop talking.,I don't want to stop talking.,en,1222.28,1223.72,asr,,1222.28,1223.72
@@ -372,12 +372,12 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 088024-s371,Speaker 5,dy hraa cre va mee geearree gra,Dy hraa cre va mee geearree gra?,,1261.08,1263.21,asr,88,1261.08,1263.21
 088024-s372,Speaker 2,cha noddym cooinaghtyn kys dy ghra cre va mee geearree gra,Cha noddym cooinaghtyn kys dy ghra cre va mee geearree gra?,,1264.51,1268.35,asr,93,1264.51,1268.35
 088024-s373,Speaker 2,"Okay now, moving on, I'd like you to say a large glass off, like this.","Okay now, moving on, I'd like you to say a large glass off, like this.",en,1269.70,1274.05,asr,,1269.70,1274.05
-088024-s374,Speaker 2,Bless moodey.,Bless moodey.,en,1275.39,1276.41,asr,60,1275.39,1276.41
-088024-s375,Speaker 2,Bless,Bless,en,1277.72,1278.11,asr,73,1277.72,1278.11
+088024-s374,Speaker 2,Bless moodey.,Bless moodey.,en,1275.39,1276.41,asr,,1275.39,1276.41
+088024-s375,Speaker 2,Bless,Bless,en,1277.72,1278.11,asr,,1277.72,1278.11
 088024-s376,Speaker 3,smoo da,Smoo da.,,1278.03,1278.65,asr,41,1278.03,1278.65
-088024-s377,Speaker 3,Lodge glass off,Lodge glass off,en,1280.06,1281.20,asr,47,1280.06,1281.20
+088024-s377,Speaker 3,Lodge glass off,Lodge glass off,en,1280.06,1281.20,asr,,1280.06,1281.20
 088024-s378,Speaker 4,glass mooader,Glass mooader.,,1284.63,1285.77,asr,20,1284.63,1285.77
-088024-s379,Speaker 3,Bless moodey.,Bless moodey.,en,1287.09,1288.11,asr,62,1287.09,1288.11
+088024-s379,Speaker 3,Bless moodey.,Bless moodey.,en,1287.09,1288.11,asr,,1287.09,1288.11
 088024-s380,Speaker 3,A large glass of water.,A large glass of water.,en,1289.38,1290.64,asr,,1289.38,1290.64
 088024-s381,Speaker 4,glass mooar dy ushtey,Glass mooar dy ushtey.,,1294.66,1296.22,asr,80,1294.66,1296.22
 088024-s382,Speaker 3,glare smoo dy ushtey,Glare smoo dy ushtey.,,1297.55,1298.75,asr,73,1297.55,1298.75
@@ -433,9 +433,9 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 088024-s432,Speaker 3,A large glass of water would be fine.,A large glass of water would be fine.,en,1480.61,1482.47,asr,,1480.61,1482.47
 088024-s433,Speaker 4,veagh glare smoo dy ushtey braew,Veagh glare smoo dy ushtey braew.,,1488.12,1490.12,asr,90,1488.12,1490.12
 088024-s434,Speaker 3,veagh glare smoo dy ushtey braew,Veagh glare smoo dy ushtey braew.,,1491.51,1493.94,asr,94,1491.51,1493.94
-088024-s435,Speaker 3,Lodge glass off.,Lodge glass off.,en,1495.33,1496.47,asr,53,1495.33,1496.47
+088024-s435,Speaker 3,Lodge glass off.,Lodge glass off.,en,1495.33,1496.47,asr,,1495.33,1496.47
 088024-s436,Speaker 4,gless moojeyder,Gless moojeyder.,,1499.91,1501.02,asr,39,1499.91,1501.02
-088024-s437,Speaker 3,Bless moodey.,Bless moodey.,en,1502.38,1503.37,asr,62,1502.38,1503.37
+088024-s437,Speaker 3,Bless moodey.,Bless moodey.,en,1502.38,1503.37,asr,,1502.38,1503.37
 088024-s438,Speaker 3,A large glass of water.,A large glass of water.,en,1504.63,1506.01,asr,,1504.63,1506.01
 088024-s439,Speaker 4,glass mooar dy ushtey,Glass mooar dy ushtey.,,1509.94,1511.50,asr,82,1509.94,1511.50
 088024-s440,Speaker 3,glare smoo dy ushtey,Glare smoo dy ushtey.,,1512.79,1514.05,asr,76,1512.79,1514.05

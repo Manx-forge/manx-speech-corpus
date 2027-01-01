@@ -100,7 +100,7 @@ line,idx,word,start,end,status,confidence
 12,5,dy,54.16,54.25,aligned,98
 12,6,beagh,54.25,54.76,aligned,96
 12,7,bio,54.76,55.30,aligned,96
-13,0,kishteil.,55.87,56.68,aligned,7
+13,0,kishteil.,55.87,56.68,aligned,
 14,0,cha,57.33,57.56,aligned,95
 14,1,gormagh,57.56,58.28,aligned,86
 14,2,foast,58.28,58.85,aligned,96
@@ -5366,8 +5366,8 @@ line,idx,word,start,end,status,confidence
 657,11,island,2737.25,2737.49,aligned,
 657,12,from,2737.67,2737.79,aligned,
 657,13,just,2737.79,2738.00,aligned,
-657,14,mee,2738.90,2738.99,aligned,68
-657,15,dy.,2739.35,2739.44,aligned,93
+657,14,mee,2738.90,2738.99,aligned,
+657,15,dy.,2739.35,2739.44,aligned,
 658,0,So,2740.34,2740.55,aligned,
 658,1,don't,2740.70,2740.88,aligned,
 658,2,be,2740.88,2741.00,aligned,

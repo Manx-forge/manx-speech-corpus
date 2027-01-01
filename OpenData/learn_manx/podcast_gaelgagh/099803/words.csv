@@ -17,8 +17,8 @@ line,idx,word,start,end,status,confidence
 1,7,think,8.91,9.15,aligned,
 1,8,"that,",9.15,9.54,aligned,
 1,9,it's,10.08,10.29,aligned,
-1,10,Erlhiam,10.50,11.19,aligned,95
-1,11,nagh.,11.46,12.03,aligned,96
+1,10,Erlhiam,10.50,11.19,aligned,
+1,11,nagh.,11.46,12.03,aligned,
 2,0,so,12.42,12.63,aligned,
 2,1,not,12.63,12.93,aligned,
 2,2,erlhiam,13.02,13.53,aligned,95
@@ -90,7 +90,7 @@ line,idx,word,start,end,status,confidence
 10,2,vel,41.94,42.27,aligned,96
 10,3,eh,42.33,42.54,aligned,96
 10,4,cheh,42.63,42.99,aligned,94
-11,0,hot.,44.52,44.76,aligned,84
+11,0,hot.,44.52,44.76,aligned,
 12,0,"So,",46.33,46.72,aligned,
 12,1,how,46.84,47.05,aligned,
 12,2,would,47.05,47.20,aligned,
@@ -371,8 +371,8 @@ line,idx,word,start,end,status,confidence
 61,3,eoin,194.07,194.46,aligned,96
 62,0,feer,194.75,195.06,aligned,96
 62,1,vie,195.06,195.35,aligned,96
-63,0,Port,196.01,196.16,aligned,95
-63,1,Erin.,197.03,197.31,aligned,94
+63,0,Port,196.01,196.16,aligned,
+63,1,Erin.,197.03,197.31,aligned,
 64,0,erlhiam,198.27,199.02,aligned,84
 65,0,dy,199.97,200.12,aligned,89
 65,1,vel,200.12,200.41,aligned,95

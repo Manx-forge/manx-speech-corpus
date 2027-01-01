@@ -4479,9 +4479,9 @@ line,idx,word,start,end,status,confidence
 422,2,lapsansuri.,1963.02,1963.50,aligned,
 423,0,currit,1987.86,1988.13,aligned,22
 423,1,currit,1988.13,1988.34,aligned,22
-424,0,The,2058.75,2058.93,aligned,88
-424,1,Manx,2058.93,2059.17,aligned,87
-424,2,is,2059.17,2059.26,aligned,88
+424,0,The,2058.75,2058.93,aligned,
+424,1,Manx,2058.93,2059.17,aligned,
+424,2,is,2059.17,2059.26,aligned,
 425,0,syn,2094.73,2094.88,aligned,68
 425,1,oie,2095.69,2095.84,aligned,68
 426,0,lhig,2097.79,2098.03,aligned,87
@@ -6035,7 +6035,7 @@ line,idx,word,start,end,status,confidence
 579,0,t'eh,2776.11,2776.38,aligned,31
 579,1,shayll,2776.41,2776.80,aligned,15
 579,2,mannin,2776.80,2777.19,aligned,89
-580,0,Aye.,2777.91,2778.12,aligned,57
+580,0,Aye.,2777.91,2778.12,aligned,
 581,0,yn,2778.23,2778.32,aligned,97
 581,1,chied,2778.38,2778.59,aligned,97
 581,2,cheayrt,2778.59,2778.95,aligned,96
@@ -6108,7 +6108,7 @@ line,idx,word,start,end,status,confidence
 592,5,yn,2811.48,2811.63,aligned,75
 592,6,possan,2811.72,2812.02,aligned,95
 592,7,chiaullee,2812.02,2812.44,aligned,88
-593,0,Crussalcowin?,2813.37,2814.21,aligned,11
+593,0,Crussalcowin?,2813.37,2814.21,aligned,
 594,0,david,2815.03,2815.48,aligned,
 594,1,as,2815.54,2815.87,aligned,
 594,2,laura,2815.87,2816.23,aligned,
@@ -6330,7 +6330,7 @@ line,idx,word,start,end,status,confidence
 620,8,sun,3053.25,3053.34,aligned,
 620,9,finally,3053.34,3053.55,aligned,
 620,10,came,3053.55,3053.67,aligned,
-621,0,Oh.,3090.69,3090.93,aligned,41
+621,0,Oh.,3090.69,3090.93,aligned,
 622,0,as,3116.86,3117.10,aligned,95
 622,1,moostey,3117.10,3117.58,aligned,59
 623,0,fiona,3117.58,3117.97,aligned,96

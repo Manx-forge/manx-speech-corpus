@@ -235,8 +235,8 @@ line,idx,word,start,end,status,confidence
 37,4,yn,139.67,139.76,aligned,95
 37,5,lioar,139.76,140.09,aligned,96
 37,6,shen,140.09,140.51,aligned,97
-38,0,dat,141.51,141.84,aligned,47
-38,1,book.,141.84,142.17,aligned,39
+38,0,dat,141.51,141.84,aligned,
+38,1,book.,141.84,142.17,aligned,
 39,0,yn,146.81,146.93,aligned,77
 39,1,lioar,146.96,147.35,aligned,88
 39,2,shen,147.35,147.74,aligned,95
@@ -247,7 +247,7 @@ line,idx,word,start,end,status,confidence
 41,1,was,151.12,151.36,aligned,
 41,2,trying,151.36,151.78,aligned,
 41,3,that,151.78,151.93,aligned,
-42,0,Book.,152.06,152.33,aligned,54
+42,0,Book.,152.06,152.33,aligned,
 43,0,bannee,157.82,158.09,aligned,79
 43,1,yn,158.69,158.75,aligned,91
 43,2,lioar,158.75,159.12,aligned,92
@@ -1153,7 +1153,7 @@ line,idx,word,start,end,status,confidence
 214,1,didn't,820.27,820.60,aligned,
 214,2,watch,820.60,820.93,aligned,
 214,3,it,820.93,821.05,aligned,
-215,0,Saturday.,821.08,821.83,aligned,62
+215,0,Saturday.,821.08,821.83,aligned,
 216,0,cha,827.80,827.92,aligned,94
 216,1,ren,827.92,828.13,aligned,95
 216,2,mee,828.13,828.31,aligned,97
@@ -1541,7 +1541,7 @@ line,idx,word,start,end,status,confidence
 287,8,marish,1105.79,1106.17,aligned,96
 287,9,dty,1106.17,1106.30,aligned,97
 287,10,huyr,1106.30,1106.65,aligned,97
-288,0,Watch,1107.63,1108.20,aligned,66
+288,0,Watch,1107.63,1108.20,aligned,
 289,0,Watching,1107.76,1108.06,aligned,
 289,1,the,1108.06,1108.15,aligned,
 289,2,football,1108.15,1108.51,aligned,
@@ -2078,7 +2078,7 @@ line,idx,word,start,end,status,confidence
 376,3,say,1448.01,1448.37,aligned,
 376,4,it.,1448.64,1448.76,aligned,
 377,0,eh,1449.96,1450.35,aligned,21
-378,0,a.,1451.74,1451.86,aligned,29
+378,0,a.,1451.74,1451.86,aligned,
 379,0,it,1453.67,1453.73,aligned,71
 380,0,eh,1457.68,1458.07,aligned,23
 381,0,eh,1459.46,1459.86,aligned,29
@@ -2202,8 +2202,8 @@ line,idx,word,start,end,status,confidence
 402,6,jannoo,1538.76,1539.06,aligned,97
 402,7,eh,1539.06,1539.21,aligned,96
 402,8,neesht,1539.21,1539.69,aligned,94
-403,0,The,1540.70,1540.79,aligned,11
-403,1,one,1540.85,1540.97,aligned,11
+403,0,The,1540.70,1540.79,aligned,
+403,1,one,1540.85,1540.97,aligned,
 404,0,Wants,1540.79,1541.09,aligned,
 404,1,to,1541.09,1541.21,aligned,
 404,2,ask,1541.21,1541.48,aligned,
@@ -2258,11 +2258,11 @@ line,idx,word,start,end,status,confidence
 411,1,really,1574.31,1574.67,aligned,
 411,2,enjoyed,1574.67,1574.97,aligned,
 411,3,the,1574.97,1575.06,aligned,
-412,0,The,1574.96,1575.09,aligned,40
-412,1,football,1575.09,1575.44,aligned,50
-412,2,at,1575.44,1575.54,aligned,53
-412,3,the,1575.54,1575.62,aligned,66
-412,4,weeknd.,1575.62,1575.89,aligned,57
+412,0,The,1574.96,1575.09,aligned,
+412,1,football,1575.09,1575.44,aligned,
+412,2,at,1575.44,1575.54,aligned,
+412,3,the,1575.54,1575.62,aligned,
+412,4,weeknd.,1575.62,1575.89,aligned,
 413,0,ren,1582.63,1582.75,aligned,91
 413,1,mee,1582.75,1582.93,aligned,96
 413,2,goaill,1582.93,1583.26,aligned,96
@@ -2295,8 +2295,8 @@ line,idx,word,start,end,status,confidence
 416,6,on,1594.53,1594.62,aligned,
 416,7,Sunday,1594.62,1594.95,aligned,
 416,8,afternoon?,1594.95,1595.22,aligned,
-417,0,The,1594.72,1595.02,aligned,20
-417,1,afternoon?,1595.02,1595.56,aligned,34
+417,0,The,1594.72,1595.02,aligned,
+417,1,afternoon?,1595.02,1595.56,aligned,
 418,0,ren,1603.02,1603.26,aligned,97
 418,1,oo,1603.26,1603.38,aligned,94
 418,2,goaill,1603.38,1603.62,aligned,97
@@ -2327,7 +2327,7 @@ line,idx,word,start,end,status,confidence
 423,6,that,1614.44,1614.59,aligned,
 423,7,she,1614.59,1614.74,aligned,
 423,8,works,1614.74,1615.07,aligned,
-424,0,Fistard.,1615.38,1615.80,aligned,23
+424,0,Fistard.,1615.38,1615.80,aligned,
 425,0,bee,1623.29,1623.41,aligned,22
 425,1,geearree,1623.41,1623.77,aligned,39
 425,2,mee,1623.77,1623.95,aligned,55
@@ -2463,7 +2463,7 @@ line,idx,word,start,end,status,confidence
 448,5,is...,1698.54,1698.87,aligned,
 449,0,jiu,1700.08,1700.50,aligned,88
 450,0,jiu,1701.52,1701.97,aligned,87
-451,0,Today.,1702.97,1703.48,aligned,50
+451,0,Today.,1702.97,1703.48,aligned,
 452,0,jiu,1707.73,1708.18,aligned,88
 453,0,jiu,1709.17,1709.62,aligned,89
 454,0,It,1710.64,1710.73,aligned,

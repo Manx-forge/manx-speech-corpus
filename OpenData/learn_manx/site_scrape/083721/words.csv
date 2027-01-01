@@ -27,9 +27,9 @@ line,idx,word,start,end,status,confidence
 6,1,ben,17.62,18.01,aligned,81
 6,2,ynsee,18.01,18.52,aligned,43
 6,3,uss,18.52,18.91,aligned,80
-7,0,"She,",20.60,21.11,aligned,39
-7,1,"yes,",22.13,22.61,aligned,74
-7,2,"she,",23.36,23.96,aligned,53
+7,0,"She,",20.60,21.11,aligned,
+7,1,"yes,",22.13,22.61,aligned,
+7,2,"she,",23.36,23.96,aligned,
 8,0,cha,25.70,25.85,aligned,91
 8,1,nee,25.85,26.36,aligned,90
 9,0,now,27.39,27.87,aligned,42

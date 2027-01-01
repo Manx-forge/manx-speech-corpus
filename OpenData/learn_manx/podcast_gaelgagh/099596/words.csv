@@ -600,8 +600,8 @@ line,idx,word,start,end,status,confidence
 124,3,gleashtan,313.56,314.16,aligned,94
 124,4,ec,314.25,314.49,aligned,94
 124,5,breeshey,314.49,315.03,aligned,93
-125,0,Reply.,316.70,317.21,aligned,35
-126,0,"Yes,",317.24,317.78,aligned,72
+125,0,Reply.,316.70,317.21,aligned,
+126,0,"Yes,",317.24,317.78,aligned,
 127,0,She's,318.44,318.71,aligned,
 127,1,got,318.71,318.93,aligned,
 127,2,a,318.93,318.99,aligned,
@@ -614,5 +614,5 @@ line,idx,word,start,end,status,confidence
 131,0,gard,329.99,330.35,aligned,57
 132,0,ta,330.89,331.37,aligned,93
 133,0,ta,331.76,331.88,aligned,88
-134,0,Bugati,331.88,332.39,aligned,17
-134,1,Vearon.,332.39,332.96,aligned,12
+134,0,Bugati,331.88,332.39,aligned,
+134,1,Vearon.,332.39,332.96,aligned,

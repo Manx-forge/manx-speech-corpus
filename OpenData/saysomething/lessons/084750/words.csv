@@ -162,9 +162,9 @@ line,idx,word,start,end,status,confidence
 28,1,t'ou,93.58,93.73,aligned,97
 28,2,gra,93.73,94.03,aligned,97
 28,3,shen,94.03,94.42,aligned,97
-29,0,Howjee,95.63,96.02,aligned,30
-29,1,doo,96.02,96.32,aligned,57
-29,2,again.,96.35,96.71,aligned,64
+29,0,Howjee,95.63,96.02,aligned,
+29,1,doo,96.02,96.32,aligned,
+29,2,again.,96.35,96.71,aligned,
 30,0,kys,101.57,101.87,aligned,95
 30,1,t'ou,101.87,102.17,aligned,91
 30,2,jannoo,102.17,102.56,aligned,89
@@ -288,8 +288,8 @@ line,idx,word,start,end,status,confidence
 60,4,man,205.42,205.75,aligned,
 60,5,who,205.75,205.87,aligned,
 60,6,wants,205.87,206.17,aligned,
-61,0,Bounstyree,205.95,206.52,aligned,20
-61,1,too.,207.12,207.60,aligned,92
+61,0,Bounstyree,205.95,206.52,aligned,
+61,1,too.,207.12,207.60,aligned,
 62,0,shione,217.06,217.60,aligned,36
 62,1,dou,217.60,218.08,aligned,66
 63,0,shenn,217.94,218.30,aligned,77
@@ -337,7 +337,7 @@ line,idx,word,start,end,status,confidence
 71,0,yn,250.48,250.63,aligned,77
 71,1,fockle,250.63,251.11,aligned,37
 71,2,shoh,251.11,251.71,aligned,74
-72,0,Word.,253.53,253.95,aligned,84
+72,0,Word.,253.53,253.95,aligned,
 73,0,yn,258.10,258.28,aligned,98
 73,1,fockle,258.28,258.73,aligned,87
 73,2,shoh,258.73,259.18,aligned,94
@@ -426,8 +426,8 @@ line,idx,word,start,end,status,confidence
 89,1,gaelg,324.17,324.68,aligned,84
 90,0,choud's,326.12,326.48,aligned,57
 90,1,eh,326.48,326.69,aligned,90
-91,0,This,326.69,326.90,aligned,54
-91,1,word.,326.90,327.35,aligned,86
+91,0,This,326.69,326.90,aligned,
+91,1,word.,326.90,327.35,aligned,
 92,0,kys,332.86,333.16,aligned,97
 92,1,t'ou,333.16,333.40,aligned,97
 92,2,gra,333.40,333.85,aligned,97
@@ -691,7 +691,7 @@ line,idx,word,start,end,status,confidence
 150,5,shoh,538.65,538.92,aligned,95
 150,6,ayns,538.92,539.07,aligned,97
 150,7,gaelg,539.07,539.58,aligned,97
-151,0,Word,541.40,541.82,aligned,86
+151,0,Word,541.40,541.82,aligned,
 152,0,yn,545.97,546.15,aligned,98
 152,1,fockle,546.15,546.60,aligned,87
 152,2,shoh,546.60,547.05,aligned,94
@@ -712,8 +712,8 @@ line,idx,word,start,end,status,confidence
 156,2,goll,559.80,560.07,aligned,93
 156,3,dys,560.07,560.25,aligned,91
 156,4,shoh,560.25,560.79,aligned,91
-157,0,This,562.14,562.41,aligned,71
-157,1,time.,562.41,562.89,aligned,75
+157,0,This,562.14,562.41,aligned,
+157,1,time.,562.41,562.89,aligned,
 158,0,yn,566.81,566.99,aligned,96
 158,1,traa,566.99,567.38,aligned,92
 158,2,shoh,567.38,567.86,aligned,92
@@ -1215,7 +1215,7 @@ line,idx,word,start,end,status,confidence
 284,6,is...,1000.78,1001.02,aligned,
 285,0,moghrey,1002.47,1003.01,aligned,84
 286,0,moghrey,1004.43,1005.00,aligned,85
-287,0,Morning.,1006.38,1007.01,aligned,40
+287,0,Morning.,1006.38,1007.01,aligned,
 288,0,moghrey,1009.95,1010.40,aligned,79
 289,0,moghrey,1011.84,1012.41,aligned,83
 290,0,How,1013.87,1014.05,aligned,
@@ -1526,7 +1526,7 @@ line,idx,word,start,end,status,confidence
 362,1,t'ou,1263.91,1264.30,aligned,71
 363,0,c'red,1265.74,1265.98,aligned,94
 363,1,t'ou,1265.98,1266.34,aligned,95
-364,0,Morning?,1267.77,1268.39,aligned,17
+364,0,Morning?,1267.77,1268.39,aligned,
 365,0,moghrey,1271.34,1271.79,aligned,84
 366,0,moghrey,1273.21,1273.79,aligned,94
 367,0,Can,1275.19,1275.37,aligned,
@@ -1988,9 +1988,9 @@ line,idx,word,start,end,status,confidence
 454,3,dy,1623.54,1623.66,aligned,96
 454,4,vel,1623.66,1623.96,aligned,97
 455,0,symoil,1623.71,1624.64,aligned,65
-456,0,new,1626.03,1626.21,aligned,37
-456,1,"said,",1626.21,1626.54,aligned,78
-456,2,very,1626.69,1626.93,aligned,29
+456,0,new,1626.03,1626.21,aligned,
+456,1,"said,",1626.21,1626.54,aligned,
+456,2,very,1626.69,1626.93,aligned,
 457,0,It's,1626.84,1626.96,aligned,
 457,1,interesting,1626.96,1627.50,aligned,
 457,2,learning,1627.53,1627.80,aligned,
@@ -2010,8 +2010,8 @@ line,idx,word,start,end,status,confidence
 460,0,moal,1639.93,1640.41,aligned,28
 460,1,gynsagh,1640.41,1640.83,aligned,86
 460,2,gaelg,1640.86,1641.37,aligned,96
-461,0,Think,1642.75,1642.99,aligned,27
-461,1,about,1642.99,1643.41,aligned,57
+461,0,Think,1642.75,1642.99,aligned,
+461,1,about,1642.99,1643.41,aligned,
 462,0,coontey,1646.72,1647.17,aligned,89
 462,1,jeh,1647.17,1647.59,aligned,86
 463,0,coontey,1649.03,1649.38,aligned,94

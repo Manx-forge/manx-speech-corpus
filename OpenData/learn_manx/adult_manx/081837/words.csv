@@ -11,8 +11,8 @@ line,idx,word,start,end,status,confidence
 1,7,tree,4.80,5.22,aligned,66
 1,8,lessoon,5.40,6.06,aligned,95
 1,9,queig-jeig,6.06,6.81,aligned,62
-2,0,Lesson,7.69,8.08,aligned,88
-2,1,fifteen.,8.08,8.80,aligned,86
+2,0,Lesson,7.69,8.08,aligned,
+2,1,fifteen.,8.08,8.80,aligned,
 3,0,How,10.35,10.49,aligned,
 3,1,would,10.49,10.68,aligned,
 3,2,you,10.68,10.77,aligned,
@@ -303,9 +303,9 @@ line,idx,word,start,end,status,confidence
 48,1,would,243.02,243.20,aligned,
 48,2,you,243.20,243.29,aligned,
 48,3,say...,243.29,243.74,aligned,
-49,0,Its,244.47,244.71,aligned,79
-49,1,the,244.71,244.80,aligned,73
-49,2,winter?,244.80,245.22,aligned,95
+49,0,Its,244.47,244.71,aligned,
+49,1,the,244.71,244.80,aligned,
+49,2,winter?,244.80,245.22,aligned,
 50,0,shee,251.71,252.31,aligned,73
 50,1,yn,252.31,252.55,aligned,96
 50,2,geurey,252.61,253.30,aligned,92
@@ -1860,7 +1860,7 @@ line,idx,word,start,end,status,confidence
 306,1,would,1609.55,1609.76,aligned,
 306,2,you,1609.76,1609.85,aligned,
 306,3,say?,1609.85,1610.33,aligned,
-307,0,Docter,1611.79,1612.33,aligned,83
+307,0,Docter,1611.79,1612.33,aligned,
 308,0,when,1612.94,1613.12,aligned,
 308,1,talking,1613.12,1613.54,aligned,
 308,2,about,1613.54,1613.87,aligned,

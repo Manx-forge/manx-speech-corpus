@@ -772,8 +772,8 @@ line,idx,word,start,end,status,confidence
 85,3,eg,386.70,387.06,aligned,71
 85,4,culture,387.18,387.57,aligned,96
 85,5,vannin,387.57,387.93,aligned,96
-86,0,Bee,388.44,388.71,aligned,97
-86,1,"chaglym,",389.01,389.61,aligned,96
+86,0,Bee,388.44,388.71,aligned,
+86,1,"chaglym,",389.01,389.61,aligned,
 86,2,meeting,390.36,390.75,aligned,
 86,3,em,390.81,390.99,aligned,
 86,4,maith,390.99,391.14,aligned,
@@ -1302,10 +1302,10 @@ line,idx,word,start,end,status,confidence
 131,13,kishtey,635.44,635.83,aligned,66
 131,14,hiaullee,635.83,636.28,aligned,23
 131,15,as,636.76,637.21,aligned,96
-132,0,ny,637.81,637.96,aligned,96
-132,1,cayrn,637.96,638.41,aligned,72
-132,2,shen,638.41,638.68,aligned,96
-132,3,"enmyssit,",638.68,639.10,aligned,94
+132,0,ny,637.81,637.96,aligned,
+132,1,cayrn,637.96,638.41,aligned,
+132,2,shen,638.41,638.68,aligned,
+132,3,"enmyssit,",638.68,639.10,aligned,
 132,4,"Carol,",639.28,639.76,aligned,
 132,5,was,639.76,639.94,aligned,
 132,6,"saying,",639.94,640.36,aligned,
@@ -1385,7 +1385,7 @@ line,idx,word,start,end,status,confidence
 139,5,shen,672.03,672.27,aligned,97
 139,6,dhyt,672.27,672.81,aligned,64
 139,7,dyn,672.93,673.14,aligned,84
-140,0,"Well,",674.34,674.54,aligned,77
+140,0,"Well,",674.34,674.54,aligned,
 141,0,dy,675.68,675.77,aligned,84
 141,1,cliaghtagh,675.77,676.37,aligned,75
 141,2,cha,676.37,676.46,aligned,97
@@ -4042,8 +4042,8 @@ line,idx,word,start,end,status,confidence
 388,11,island,1860.07,1860.31,aligned,
 388,12,from,1860.49,1860.61,aligned,
 388,13,just,1860.61,1860.82,aligned,
-388,14,mee,1861.72,1861.81,aligned,78
-388,15,dy.,1862.05,1862.11,aligned,81
+388,14,mee,1861.72,1861.81,aligned,
+388,15,dy.,1862.05,1862.11,aligned,
 389,0,So,1863.16,1863.37,aligned,
 389,1,don't,1863.52,1863.70,aligned,
 389,2,be,1863.70,1863.82,aligned,

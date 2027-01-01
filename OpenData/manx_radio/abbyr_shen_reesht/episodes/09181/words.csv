@@ -62,9 +62,9 @@ line,idx,word,start,end,status,confidence
 6,12,er,27.39,27.63,aligned,97
 6,13,radio,27.63,28.11,aligned,96
 6,14,vannin,28.11,28.53,aligned,96
-7,0,Am,28.62,28.95,aligned,97
-7,1,threejeig,28.95,29.52,aligned,95
-7,2,sheyadhoght,29.52,30.36,aligned,95
+7,0,Am,28.62,28.95,aligned,
+7,1,threejeig,28.95,29.52,aligned,
+7,2,sheyadhoght,29.52,30.36,aligned,
 8,0,fastyr,37.28,37.64,aligned,96
 8,1,mie,37.64,37.97,aligned,97
 8,2,as,37.97,38.09,aligned,97
@@ -725,10 +725,10 @@ line,idx,word,start,end,status,confidence
 84,0,y,372.80,372.88,aligned,95
 84,1,raa,372.88,374.12,aligned,81
 84,2,er,374.18,374.32,aligned,56
-85,0,So,374.51,374.66,aligned,72
-85,1,this,375.29,375.50,aligned,69
-85,2,is,375.68,375.80,aligned,72
-85,3,Christmas,375.80,376.19,aligned,63
+85,0,So,374.51,374.66,aligned,
+85,1,this,375.29,375.50,aligned,
+85,2,is,375.68,375.80,aligned,
+85,3,Christmas,375.80,376.19,aligned,
 86,0,And,379.36,379.45,aligned,
 86,1,what,379.72,380.08,aligned,
 86,2,have,380.08,380.20,aligned,
@@ -3339,7 +3339,7 @@ line,idx,word,start,end,status,confidence
 349,11,island,1662.95,1663.19,aligned,
 349,12,from,1663.37,1663.49,aligned,
 349,13,just,1663.49,1663.70,aligned,
-349,14,mee,1664.60,1664.72,aligned,70
+349,14,mee,1664.60,1664.72,aligned,
 350,0,dy,1666.10,1666.16,aligned,41
 351,0,So,1666.16,1666.25,aligned,
 351,1,don't,1666.40,1666.58,aligned,

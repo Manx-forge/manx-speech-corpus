@@ -282,9 +282,9 @@ line,idx,word,start,end,status,confidence
 29,7,er,149.24,149.39,aligned,97
 29,8,radio,149.39,149.75,aligned,96
 29,9,vannin,149.75,150.11,aligned,96
-30,0,Am,150.47,150.56,aligned,97
-30,1,threejeig,150.56,151.13,aligned,95
-30,2,sheyadhoght,151.13,151.97,aligned,95
+30,0,Am,150.47,150.56,aligned,
+30,1,threejeig,150.56,151.13,aligned,
+30,2,sheyadhoght,151.13,151.97,aligned,
 31,0,as,152.65,152.80,aligned,95
 31,1,va,152.80,152.92,aligned,96
 31,2,shenn,152.92,153.40,aligned,97
@@ -1727,8 +1727,8 @@ line,idx,word,start,end,status,confidence
 189,0,y,895.07,895.13,aligned,31
 189,1,fer,895.13,895.31,aligned,65
 189,2,shoh,895.31,895.67,aligned,93
-190,0,as,898.21,898.39,aligned,82
-190,1,"shen,",898.39,898.69,aligned,96
+190,0,as,898.21,898.39,aligned,
+190,1,"shen,",898.39,898.69,aligned,
 190,2,Leaving,899.53,900.13,aligned,
 190,3,on,900.22,900.37,aligned,
 190,4,a,900.37,900.46,aligned,
@@ -3501,8 +3501,8 @@ line,idx,word,start,end,status,confidence
 361,11,island,1715.26,1715.50,aligned,
 361,12,from,1715.65,1715.77,aligned,
 361,13,just,1715.77,1716.04,aligned,
-361,14,mee,1716.04,1716.13,aligned,48
-361,15,dy.,1716.13,1716.22,aligned,32
+361,14,mee,1716.04,1716.13,aligned,
+361,15,dy.,1716.13,1716.22,aligned,
 362,0,So,1716.46,1716.61,aligned,
 362,1,don't,1718.68,1718.86,aligned,
 362,2,be,1718.86,1718.98,aligned,

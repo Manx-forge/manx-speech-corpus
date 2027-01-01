@@ -1369,8 +1369,8 @@ line,idx,word,start,end,status,confidence
 216,1,would,1136.37,1136.55,aligned,
 216,2,you,1136.55,1136.64,aligned,
 216,3,say?,1136.64,1137.09,aligned,
-217,0,Her,1137.64,1137.97,aligned,27
-217,1,broddey?,1138.09,1138.57,aligned,53
+217,0,Her,1137.64,1137.97,aligned,
+217,1,broddey?,1138.09,1138.57,aligned,
 218,0,yn,1143.94,1144.18,aligned,51
 218,1,braarey,1144.18,1144.90,aligned,56
 219,0,yn,1145.99,1146.08,aligned,86
@@ -1623,8 +1623,8 @@ line,idx,word,start,end,status,confidence
 256,7,beaghey,1355.94,1356.33,aligned,95
 256,8,ayns,1356.33,1356.51,aligned,96
 256,9,laksey,1356.51,1356.96,aligned,91
-257,0,Just,1359.19,1359.37,aligned,17
-257,1,"say,",1359.37,1359.67,aligned,18
+257,0,Just,1359.19,1359.37,aligned,
+257,1,"say,",1359.37,1359.67,aligned,
 258,0,His,1360.32,1360.50,aligned,
 258,1,sister,1360.50,1360.86,aligned,
 258,2,lives,1360.86,1361.10,aligned,

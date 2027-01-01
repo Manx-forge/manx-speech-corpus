@@ -279,9 +279,9 @@ line,idx,word,start,end,status,confidence
 48,3,beaghey,226.52,226.85,aligned,93
 48,4,ayns,226.85,227.00,aligned,94
 48,5,rhumsaa,227.00,227.54,aligned,95
-49,0,Choud's,229.18,229.63,aligned,47
-49,1,say,229.63,229.99,aligned,86
-49,2,Now.,230.44,230.98,aligned,95
+49,0,Choud's,229.18,229.63,aligned,
+49,1,say,229.63,229.99,aligned,
+49,2,Now.,230.44,230.98,aligned,
 50,0,I,231.65,231.83,aligned,
 50,1,don't,231.83,232.22,aligned,
 50,2,live,232.22,232.46,aligned,
@@ -994,8 +994,8 @@ line,idx,word,start,end,status,confidence
 158,4,beaghey,821.80,822.20,aligned,96
 158,5,ayns,822.20,822.43,aligned,97
 158,6,doolish,822.43,823.07,aligned,96
-159,0,Just,825.46,825.67,aligned,75
-159,1,say,825.67,826.03,aligned,76
+159,0,Just,825.46,825.67,aligned,
+159,1,say,825.67,826.03,aligned,
 160,0,No.,826.62,827.03,aligned,
 161,0,I,828.10,828.28,aligned,
 161,1,want,828.31,828.73,aligned,

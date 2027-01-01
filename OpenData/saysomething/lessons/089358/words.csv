@@ -94,7 +94,7 @@ line,idx,word,start,end,status,confidence
 4,14,as,28.61,29.04,aligned,
 5,0,elley,30.05,30.59,aligned,19
 6,0,elley,32.06,32.63,aligned,27
-7,0,Else.,34.08,34.56,aligned,14
+7,0,Else.,34.08,34.56,aligned,
 8,0,elley,40.87,41.41,aligned,27
 9,0,Elia.,42.85,43.33,aligned,
 10,0,I've,44.47,44.59,aligned,
@@ -235,7 +235,7 @@ line,idx,word,start,end,status,confidence
 31,9,gra,138.19,138.55,aligned,95
 31,10,red,138.55,139.15,aligned,93
 32,0,cheilley,138.98,139.58,aligned,21
-33,0,t'atreih.,140.55,141.27,aligned,7
+33,0,t'atreih.,140.55,141.27,aligned,
 34,0,dy,145.81,145.93,aligned,67
 34,1,phrowal,145.93,146.53,aligned,59
 35,0,dy,148.18,148.30,aligned,83
@@ -471,7 +471,7 @@ line,idx,word,start,end,status,confidence
 82,1,oo,319.39,319.63,aligned,96
 82,2,gynsagh,319.87,320.56,aligned,83
 82,3,tooilley,320.56,321.10,aligned,95
-83,0,Else?,322.07,322.58,aligned,65
+83,0,Else?,322.07,322.58,aligned,
 84,0,elley,328.86,329.43,aligned,22
 85,0,I've,332.47,332.59,aligned,
 85,1,learnt,332.59,332.86,aligned,
@@ -583,8 +583,8 @@ line,idx,word,start,end,status,confidence
 103,3,loayrt,404.22,404.79,aligned,95
 103,4,gaelg,404.79,405.18,aligned,95
 103,5,rhym,405.18,405.60,aligned,80
-104,0,Learn,407.15,407.45,aligned,47
-104,1,Manx.,407.45,407.75,aligned,88
+104,0,Learn,407.15,407.45,aligned,
+104,1,Manx.,407.45,407.75,aligned,
 105,0,ta,413.59,413.77,aligned,94
 105,1,mee,413.77,413.95,aligned,96
 105,2,goll,413.95,414.22,aligned,97
@@ -1445,7 +1445,7 @@ line,idx,word,start,end,status,confidence
 272,1,oo,1016.04,1016.28,aligned,46
 273,0,dooyrt,1017.42,1017.78,aligned,48
 273,1,oo,1017.93,1018.17,aligned,46
-274,0,Said.,1019.51,1020.05,aligned,70
+274,0,Said.,1019.51,1020.05,aligned,
 275,0,dooyrt,1024.68,1025.07,aligned,54
 275,1,oo,1025.19,1025.43,aligned,60
 276,0,dooyrt,1026.57,1026.93,aligned,81
@@ -1580,9 +1580,9 @@ line,idx,word,start,end,status,confidence
 303,1,ta,1129.67,1129.88,aligned,96
 303,2,mee,1129.88,1130.12,aligned,96
 303,3,goll,1130.12,1130.54,aligned,93
-304,0,hie,1131.53,1131.77,aligned,61
-304,1,"wanting,",1131.77,1132.25,aligned,42
-304,2,but,1132.28,1132.76,aligned,52
+304,0,hie,1131.53,1131.77,aligned,
+304,1,"wanting,",1131.77,1132.25,aligned,
+304,2,but,1132.28,1132.76,aligned,
 305,0,va,1138.10,1138.22,aligned,82
 305,1,mee,1138.22,1138.40,aligned,77
 305,2,geearree,1138.46,1138.94,aligned,92
@@ -1748,8 +1748,8 @@ line,idx,word,start,end,status,confidence
 341,2,gra,1259.95,1260.31,aligned,95
 341,3,ayns,1260.31,1260.70,aligned,97
 341,4,gaelg,1260.70,1261.15,aligned,96
-342,0,New,1262.16,1262.52,aligned,30
-342,1,said.,1262.52,1262.91,aligned,63
+342,0,New,1262.16,1262.52,aligned,
+342,1,said.,1262.52,1262.91,aligned,
 343,0,dooyrt,1267.55,1267.93,aligned,47
 343,1,oo,1268.06,1268.33,aligned,49
 344,0,dooyrt,1269.43,1269.80,aligned,86
@@ -1927,7 +1927,7 @@ line,idx,word,start,end,status,confidence
 378,6,is...,1388.82,1389.20,aligned,
 379,0,reesht,1390.22,1390.76,aligned,32
 380,0,reesht,1392.09,1392.63,aligned,49
-381,0,Again,1393.94,1394.42,aligned,92
+381,0,Again,1393.94,1394.42,aligned,
 382,0,reesht,1398.71,1399.25,aligned,42
 383,0,reesht,1400.57,1400.99,aligned,55
 384,0,I'm,1402.06,1402.15,aligned,
@@ -2020,9 +2020,9 @@ line,idx,word,start,end,status,confidence
 406,1,oo,1479.49,1479.64,aligned,97
 406,2,gra,1479.64,1480.03,aligned,94
 406,3,eh,1480.12,1480.27,aligned,68
-407,0,"Oblin,",1481.26,1481.68,aligned,25
-407,1,Something,1481.68,1482.13,aligned,52
-407,2,else.,1482.13,1482.52,aligned,61
+407,0,"Oblin,",1481.26,1481.68,aligned,
+407,1,Something,1481.68,1482.13,aligned,
+407,2,else.,1482.13,1482.52,aligned,
 408,0,ta,1487.85,1488.03,aligned,95
 408,1,mee,1488.03,1488.21,aligned,93
 408,2,er,1488.21,1488.39,aligned,95
@@ -2334,7 +2334,7 @@ line,idx,word,start,end,status,confidence
 462,2,ny,1695.58,1695.67,aligned,97
 462,3,smoo,1695.67,1696.12,aligned,77
 463,0,balley,1695.90,1696.32,aligned,53
-464,0,Again,1697.28,1697.79,aligned,93
+464,0,Again,1697.28,1697.79,aligned,
 465,0,reesht,1702.07,1702.61,aligned,34
 466,0,Reached.,1703.93,1704.32,aligned,
 467,0,I,1705.33,1705.39,aligned,

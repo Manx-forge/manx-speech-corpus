@@ -29,7 +29,7 @@ line,idx,word,start,end,status,confidence
 1,13,manninee,8.37,8.97,aligned,89
 2,0,So,10.19,10.30,aligned,
 2,1,here's,10.30,10.66,aligned,
-2,2,Chalse,10.66,11.03,aligned,24
+2,2,Chalse,10.66,11.03,aligned,
 2,3,level,11.36,11.62,aligned,
 2,4,"2,",11.62,11.87,aligned,
 2,5,and,12.35,12.46,aligned,
@@ -212,7 +212,7 @@ line,idx,word,start,end,status,confidence
 27,5,jannoo,122.79,123.09,aligned,97
 27,6,shen,123.09,123.42,aligned,97
 27,7,jiu,123.42,123.78,aligned,97
-28,0,"Today,",125.02,125.56,aligned,59
+28,0,"Today,",125.02,125.56,aligned,
 29,0,jiu,128.16,128.61,aligned,78
 30,0,jiu,130.02,130.47,aligned,88
 31,0,I,131.89,132.07,aligned,
@@ -274,8 +274,8 @@ line,idx,word,start,end,status,confidence
 44,9,"want',",178.60,179.09,aligned,
 44,10,which,179.21,179.41,aligned,
 44,11,is,179.41,179.53,aligned,
-44,12,ta,179.53,179.69,aligned,95
-44,13,mee.,179.69,180.10,aligned,94
+44,12,ta,179.53,179.69,aligned,
+44,13,mee.,179.69,180.10,aligned,
 45,0,The,180.79,180.88,aligned,
 45,1,way,180.88,181.00,aligned,
 45,2,you're,181.00,181.19,aligned,
@@ -773,8 +773,8 @@ line,idx,word,start,end,status,confidence
 137,1,gennaghtyn,551.18,551.90,aligned,90
 138,0,t'ou,553.15,553.42,aligned,91
 138,1,gennaghtyn,553.45,554.20,aligned,90
-139,0,You,555.47,555.71,aligned,64
-139,1,feel?,555.71,556.22,aligned,31
+139,0,You,555.47,555.71,aligned,
+139,1,feel?,555.71,556.22,aligned,
 140,0,t'ou,560.28,560.55,aligned,90
 140,1,gennaghtyn,560.55,561.33,aligned,96
 141,0,t'ou,562.71,562.98,aligned,91
@@ -848,7 +848,7 @@ line,idx,word,start,end,status,confidence
 159,3,very,624.94,625.24,aligned,
 159,4,"well,",625.24,625.57,aligned,
 159,5,but...,625.87,626.23,aligned,
-160,0,Boat.,625.73,626.24,aligned,24
+160,0,Boat.,625.73,626.24,aligned,
 161,0,t'ou,631.66,631.88,aligned,94
 161,1,gennaghtyn,631.88,632.50,aligned,95
 161,2,feer,632.50,632.80,aligned,97
@@ -951,8 +951,8 @@ line,idx,word,start,end,status,confidence
 185,0,y,713.62,713.71,aligned,85
 185,1,traa,713.71,714.10,aligned,96
 185,2,t'ayn,714.10,714.64,aligned,93
-186,0,The,716.08,716.20,aligned,69
-186,1,moment.,716.20,716.77,aligned,64
+186,0,The,716.08,716.20,aligned,
+186,1,moment.,716.20,716.77,aligned,
 187,0,y,721.04,721.13,aligned,87
 187,1,traa,721.13,721.59,aligned,95
 187,2,t'ayn,721.59,722.10,aligned,95
@@ -1061,9 +1061,9 @@ line,idx,word,start,end,status,confidence
 205,4,y,797.40,797.46,aligned,95
 205,5,traa,797.46,797.70,aligned,97
 205,6,t'ayn,797.70,798.15,aligned,95
-206,0,He,799.40,799.52,aligned,38
-206,1,was,799.52,799.67,aligned,36
-206,2,feeling.,799.70,800.18,aligned,50
+206,0,He,799.40,799.52,aligned,
+206,1,was,799.52,799.67,aligned,
+206,2,feeling.,799.70,800.18,aligned,
 207,0,I'm,799.77,799.86,aligned,
 207,1,feeling,799.86,800.10,aligned,
 207,2,great,800.13,800.58,aligned,
@@ -1290,8 +1290,8 @@ line,idx,word,start,end,status,confidence
 257,4,y,993.24,993.33,aligned,95
 257,5,traa,993.33,993.60,aligned,96
 257,6,t'ayn,993.60,994.11,aligned,96
-258,0,The,995.48,995.60,aligned,71
-258,1,moment.,995.60,996.14,aligned,66
+258,0,The,995.48,995.60,aligned,
+258,1,moment.,995.60,996.14,aligned,
 259,0,y,1000.43,1000.52,aligned,90
 259,1,traa,1000.52,1000.97,aligned,96
 259,2,t'ayn,1000.97,1001.48,aligned,95
@@ -1370,8 +1370,8 @@ line,idx,word,start,end,status,confidence
 276,2,get,1064.10,1064.31,aligned,
 276,3,you,1064.31,1064.55,aligned,
 276,4,using,1064.55,1064.76,aligned,
-277,0,Little,1065.09,1065.51,aligned,53
-277,1,bit,1065.72,1065.81,aligned,11
+277,0,Little,1065.09,1065.51,aligned,
+277,1,bit,1065.72,1065.81,aligned,
 278,0,beggan,1067.61,1068.03,aligned,86
 279,0,beggan,1069.40,1069.82,aligned,51
 280,0,A,1071.20,1071.30,aligned,
@@ -1524,8 +1524,8 @@ line,idx,word,start,end,status,confidence
 316,1,glassey,1202.36,1202.87,aligned,61
 316,2,ean,1202.87,1203.20,aligned,78
 316,3,aym,1203.20,1203.53,aligned,96
-317,0,Every,1204.79,1205.15,aligned,64
-317,1,one,1205.18,1205.48,aligned,61
+317,0,Every,1204.79,1205.15,aligned,
+317,1,one,1205.18,1205.48,aligned,
 318,0,dagh,1209.37,1209.61,aligned,93
 318,1,ooilley,1209.61,1210.00,aligned,96
 318,2,pheiagh,1210.00,1210.69,aligned,96
@@ -2252,8 +2252,8 @@ line,idx,word,start,end,status,confidence
 464,5,you,1770.69,1770.93,aligned,
 464,6,use,1770.93,1771.02,aligned,
 464,7,your,1771.02,1771.14,aligned,
-464,8,mee,1771.14,1771.32,aligned,59
-464,9,"doo,",1771.32,1771.56,aligned,59
+464,8,mee,1771.14,1771.32,aligned,
+464,9,"doo,",1771.32,1771.56,aligned,
 464,10,and,1771.56,1771.65,aligned,
 464,11,more,1771.65,1771.89,aligned,
 464,12,"often,",1771.89,1772.22,aligned,

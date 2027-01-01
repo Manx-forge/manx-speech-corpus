@@ -28,7 +28,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 084750-s027,Speaker 3,How do you say that?,How do you say that?,en,85.36,86.14,asr,,85.36,86.14
 084750-s028,Speaker 4,kys t'ou gra shen,Kys t'ou gra shen?,,90.45,91.86,asr,88,90.45,91.86
 084750-s029,Speaker 3,kys t'ou gra shen,Kys t'ou gra shen?,,93.34,94.42,asr,97,93.34,94.42
-084750-s030,Speaker 3,Howjee doo again.,Howjee doo again.,en,95.63,96.71,asr,50,95.63,96.71
+084750-s030,Speaker 3,Howjee doo again.,Howjee doo again.,en,95.63,96.71,asr,,95.63,96.71
 084750-s031,Speaker 4,kys t'ou jannoo eh reesht,Kys t'ou jannoo eh reesht?,,101.57,103.28,asr,83,101.57,103.28
 084750-s032,Speaker 3,kys t'ou jannoo eh reesht,Kys t'ou jannoo eh reesht?,,104.74,105.94,asr,96,104.74,105.94
 084750-s033,Speaker 3,lesh,Lesh,,107.32,107.83,asr,19,107.32,107.83
@@ -60,7 +60,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 084750-s059,Speaker 3,vel oo geearree red niart,Vel oo geearree red niart,,201.23,202.52,asr,89,201.23,202.52
 084750-s060,Speaker 5,dy iu,Dy iu?,,202.48,202.96,asr,84,202.48,202.96
 084750-s061,Speaker 5,I know an old man who wants,I know an old man who wants,en,204.46,206.17,asr,,204.46,206.17
-084750-s062,Speaker 3,Bounstyree too.,Bounstyree too.,en,205.95,207.60,asr,56,205.95,207.60
+084750-s062,Speaker 3,Bounstyree too.,Bounstyree too.,en,205.95,207.60,asr,,205.95,207.60
 084750-s063,Speaker 4,shione dou,Shione dou.,,217.06,218.08,asr,51,217.06,218.08
 084750-s064,Speaker 6,shenn dooinney ta geearree lhaih shen neesht,Shenn dooinney ta geearree lhaih shen neesht.,,217.94,221.27,asr,84,217.94,221.27
 084750-s065,Speaker 2,shenn dooinney ta geearree lhaih yn lioar shen neesht,Shenn dooinney ta geearree lhaih yn lioar shen neesht.,,222.48,226.29,asr,93,222.48,226.29
@@ -71,7 +71,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 084750-s070,Speaker 2,I'd like you to say this word like this.,I'd like you to say this word like this.,en,243.37,246.55,asr,,243.37,246.55
 084750-s071,Speaker 2,yn fockle shoh,Yn fockle shoh.,,247.97,249.12,asr,68,247.97,249.12
 084750-s072,Speaker 3,yn fockle shoh,Yn fockle shoh.,,250.48,251.71,asr,63,250.48,251.71
-084750-s073,Speaker 3,Word.,Word.,en,253.53,253.95,asr,84,253.53,253.95
+084750-s073,Speaker 3,Word.,Word.,en,253.53,253.95,asr,,253.53,253.95
 084750-s074,Speaker 4,yn fockle shoh,Yn fockle shoh.,,258.10,259.18,asr,93,258.10,259.18
 084750-s075,Speaker 3,yn fockle shoh,Yn fockle shoh.,,260.67,261.87,asr,80,260.67,261.87
 084750-s076,Speaker 3,I didn't understand this word.,I didn't understand this word.,en,263.16,264.93,asr,,263.16,264.93
@@ -90,7 +90,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 084750-s089,Speaker 5,cha noddym cooinaghtyn yn fockle shoh,Cha noddym cooinaghtyn yn fockle shoh,,321.67,324.04,asr,95,321.67,324.04
 084750-s090,Speaker 3,ayns gaelg,Ayns Gaelg,,323.78,324.68,asr,70,323.78,324.68
 084750-s091,Speaker 3,choud's eh,choud's eh.,,326.12,326.69,asr,74,326.12,326.69
-084750-s092,Speaker 3,This word.,This word.,en,326.69,327.35,asr,70,326.69,327.35
+084750-s092,Speaker 3,This word.,This word.,en,326.69,327.35,asr,,326.69,327.35
 084750-s093,Speaker 4,kys t'ou gra yn fockle shoh,Kys t'ou gra yn fockle shoh?,,332.86,334.78,asr,92,332.86,334.78
 084750-s094,Speaker 3,kys t'ou gra yn fockle shoh,Kys t'ou gra yn fockle shoh?,,336.23,338.00,asr,95,336.23,338.00
 084750-s095,Speaker 3,How to say this word in Manx?,How to say this word in Manx?,en,339.20,340.67,asr,,339.20,340.67
@@ -150,13 +150,13 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 084750-s149,Speaker 4,nod oo gra,Nod oo gra?,,533.74,534.55,asr,94,533.74,534.55
 084750-s150,Speaker 4,yn fockle shoh ayns gaelg,Yn fockle shoh ayns Gaelg?,,534.55,536.14,asr,92,534.55,536.14
 084750-s151,Speaker 5,nod oo gra yn fockle shoh ayns gaelg,Nod oo gra Yn fockle shoh ayns Gaelg?,,537.54,539.58,asr,96,537.54,539.58
-084750-s152,Speaker 3,Word,Word,en,541.40,541.82,asr,86,541.40,541.82
+084750-s152,Speaker 3,Word,Word,en,541.40,541.82,asr,,541.40,541.82
 084750-s153,Speaker 4,yn fockle shoh,Yn fockle shoh.,,545.97,547.05,asr,93,545.97,547.05
 084750-s154,Speaker 3,yn fockle shoh,Yn fockle shoh.,,548.50,549.74,asr,67,548.50,549.74
 084750-s155,Speaker 3,Let's go to this.,Let's go to this.,en,551.02,551.95,asr,,551.02,551.95
 084750-s156,Speaker 4,lhig dooin goll dys shoh,Lhig dooin goll dys shoh.,,556.57,557.98,asr,95,556.57,557.98
 084750-s157,Speaker 3,lhig dooin goll dys shoh,Lhig dooin goll dys shoh.,,559.44,560.79,asr,77,559.44,560.79
-084750-s158,Speaker 3,This time.,This time.,en,562.14,562.89,asr,73,562.14,562.89
+084750-s158,Speaker 3,This time.,This time.,en,562.14,562.89,asr,,562.14,562.89
 084750-s159,Speaker 4,yn traa shoh,Yn traa shoh.,,566.81,567.86,asr,93,566.81,567.86
 084750-s160,Speaker 3,yn traa shoh,Yn traa shoh.,,569.31,570.48,asr,95,569.31,570.48
 084750-s161,Speaker 3,How are you today?,How are you today?,en,571.73,572.62,asr,,571.73,572.62
@@ -286,7 +286,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 084750-s285,Speaker 5,"Let's get you using morning, which is...","Let's get you using morning, which is...",en,998.89,1001.02,asr,,998.89,1001.02
 084750-s286,Speaker 5,moghrey,Moghrey.,,1002.47,1003.01,asr,84,1002.47,1003.01
 084750-s287,Speaker 3,moghrey,Moghrey,,1004.43,1005.00,asr,85,1004.43,1005.00
-084750-s288,Speaker 3,Morning.,Morning.,en,1006.38,1007.01,asr,40,1006.38,1007.01
+084750-s288,Speaker 3,Morning.,Morning.,en,1006.38,1007.01,asr,,1006.38,1007.01
 084750-s289,Speaker 4,moghrey,Moghrey,,1009.95,1010.40,asr,79,1009.95,1010.40
 084750-s290,Speaker 3,moghrey,Moghrey.,,1011.84,1012.41,asr,83,1011.84,1012.41
 084750-s291,Speaker 3,How are you this morning?,How are you this morning?,en,1013.87,1015.07,asr,,1013.87,1015.07
@@ -363,7 +363,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 084750-s362,Speaker 5,What are you?,What are you?,en,1259.46,1260.15,asr,,1259.46,1260.15
 084750-s363,Speaker 4,c'red t'ou,C'red t'ou?,,1263.52,1264.30,asr,65,1263.52,1264.30
 084750-s364,Speaker 3,c'red t'ou,C'red t'ou?,,1265.74,1266.34,asr,94,1265.74,1266.34
-084750-s365,Speaker 3,Morning?,Morning?,en,1267.77,1268.39,asr,17,1267.77,1268.39
+084750-s365,Speaker 3,Morning?,Morning?,en,1267.77,1268.39,asr,,1267.77,1268.39
 084750-s366,Speaker 4,moghrey,Moghrey,,1271.34,1271.79,asr,84,1271.34,1271.79
 084750-s367,Speaker 3,moghrey,Moghrey.,,1273.21,1273.79,asr,94,1273.21,1273.79
 084750-s368,Speaker 3,Can you do that on Saturday night?,Can you do that on Saturday night?,en,1275.19,1276.87,asr,,1275.19,1276.87
@@ -455,12 +455,12 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 084750-s454,Speaker 4,ta mee smooinaghtyn dy vel eh symoil,Ta mee smooinaghtyn dy vel eh symoil.,,1618.68,1620.96,asr,95,1618.68,1620.96
 084750-s455,Speaker 5,ta mee smooinaghtyn dy vel,Ta mee smooinaghtyn dy vel,,1622.43,1623.96,asr,96,1622.43,1623.96
 084750-s456,Speaker 2,symoil,Symoil,,1623.71,1624.64,asr,65,1623.71,1624.64
-084750-s457,Speaker 2,"new said, very","new said, very",en,1626.03,1626.93,asr,48,1626.03,1626.93
+084750-s457,Speaker 2,"new said, very","new said, very",en,1626.03,1626.93,asr,,1626.03,1626.93
 084750-s458,Speaker 3,It's interesting learning Manx.,It's interesting learning Manx.,en,1626.84,1628.07,asr,,1626.84,1628.07
 084750-s459,Speaker 4,dooyrt dy vel eh symoil gynsagh gaelg,Dooyrt dy vel eh symoil gynsagh Gaelg.,,1635.02,1637.44,asr,85,1635.02,1637.44
 084750-s460,Speaker 3,beayr-jee dy vel eh symoil,Beayr-jee dy vel eh symoil,,1638.78,1640.22,asr,56,1638.78,1640.22
 084750-s461,Speaker 3,moal gynsagh gaelg,moal gynsagh Gaelg.,,1639.93,1641.37,asr,70,1639.93,1641.37
-084750-s462,Speaker 3,Think about,Think about,en,1642.75,1643.41,asr,42,1642.75,1643.41
+084750-s462,Speaker 3,Think about,Think about,en,1642.75,1643.41,asr,,1642.75,1643.41
 084750-s463,Speaker 3,coontey jeh,coontey jeh?,,1646.72,1647.59,asr,88,1646.72,1647.59
 084750-s464,Speaker 3,coontey jeh,Coontey jeh?,,1649.03,1649.74,asr,94,1649.03,1649.74
 084750-s465,Speaker 3,What do you think about it?,What do you think about it?,en,1651.15,1652.38,asr,,1651.15,1652.38

@@ -10,10 +10,10 @@ line,idx,word,start,end,status,confidence
 7,0,baanrit,29.62,30.14,aligned,24
 8,0,corradagh,33.33,33.87,aligned,15
 9,0,jollyssid,36.85,37.33,aligned,32
-10,0,Slowree,40.51,41.14,aligned,15
+10,0,Slowree,40.51,41.14,aligned,
 11,0,glioonagh,44.31,44.79,aligned,18
 12,0,murran,47.89,48.28,aligned,55
-13,0,Baytnag.,51.39,52.02,aligned,30
+13,0,Baytnag.,51.39,52.02,aligned,
 14,0,brea,55.07,55.43,aligned,17
 15,0,eayst,58.67,59.12,aligned,52
 15,1,noa,59.12,59.51,aligned,60
@@ -28,7 +28,7 @@ line,idx,word,start,end,status,confidence
 20,0,aajey,77.21,77.63,aligned,19
 21,0,frigginagh,80.86,81.40,aligned,53
 22,0,craplagh,84.37,84.97,aligned,25
-23,0,Smiggyl.,88.32,88.80,aligned,19
+23,0,Smiggyl.,88.32,88.80,aligned,
 24,0,greimmeyder,91.61,92.12,aligned,17
 25,0,garden,95.15,95.69,aligned,24
 26,0,fadaneagh,98.95,99.70,aligned,46

@@ -6,7 +6,7 @@ line,idx,word,start,end,status,confidence
 1,1,by,2.46,2.70,aligned,
 1,2,shure,2.70,3.03,aligned,
 2,0,stationyn,3.45,4.11,aligned,8
-3,0,Oh.,6.43,6.61,aligned,22
+3,0,Oh.,6.43,6.61,aligned,
 4,0,abbyr,8.84,9.14,aligned,97
 4,1,shen,9.17,9.47,aligned,97
 4,2,reesht,9.47,9.74,aligned,96
@@ -1882,8 +1882,8 @@ line,idx,word,start,end,status,confidence
 222,7,"Petrakis,",942.74,943.49,aligned,
 222,8,Hamid,944.15,944.60,aligned,
 222,9,Reza,944.69,945.08,aligned,
-222,10,Cha,945.08,945.26,aligned,95
-222,11,"bee,",945.26,945.71,aligned,94
+222,10,Cha,945.08,945.26,aligned,
+222,11,"bee,",945.26,945.71,aligned,
 223,0,florian,946.85,947.48,aligned,
 223,1,baron,947.48,948.02,aligned,
 223,2,ruben,948.68,949.04,aligned,
@@ -4106,10 +4106,10 @@ line,idx,word,start,end,status,confidence
 448,9,myr,1998.74,1998.92,aligned,97
 448,10,hannish,1998.92,1999.37,aligned,96
 448,11,gyn-tort,1999.37,2000.06,aligned,94
-449,0,accheronteyr,2000.75,2001.62,aligned,14
-449,1,"atcherpost,",2001.68,2002.34,aligned,20
-449,2,Jamys,2002.34,2002.73,aligned,72
-449,3,Fingeeys.,2002.73,2003.39,aligned,47
+449,0,accheronteyr,2000.75,2001.62,aligned,
+449,1,"atcherpost,",2001.68,2002.34,aligned,
+449,2,Jamys,2002.34,2002.73,aligned,
+449,3,Fingeeys.,2002.73,2003.39,aligned,
 450,0,my,2004.17,2004.26,aligned,74
 450,1,t'ou,2004.26,2004.50,aligned,97
 450,2,gra,2004.50,2004.77,aligned,97

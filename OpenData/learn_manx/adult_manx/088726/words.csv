@@ -567,7 +567,7 @@ line,idx,word,start,end,status,confidence
 90,1,row,449.81,450.47,aligned,84
 90,2,cha,451.19,451.28,aligned,75
 90,3,row,451.28,451.61,aligned,86
-91,0,"Now,",454.69,455.08,aligned,97
+91,0,"Now,",454.69,455.08,aligned,
 92,0,He,455.95,456.19,aligned,
 92,1,shouldn't,456.19,456.82,aligned,
 92,2,have,456.82,457.06,aligned,
@@ -660,8 +660,8 @@ line,idx,word,start,end,status,confidence
 106,9,ree,533.78,534.05,aligned,95
 107,0,moghrey,534.05,534.32,aligned,96
 107,1,jiu,534.32,534.68,aligned,97
-108,0,Just,537.42,537.69,aligned,73
-108,1,say.,537.69,538.11,aligned,80
+108,0,Just,537.42,537.69,aligned,
+108,1,say.,537.69,538.11,aligned,
 109,0,"No,",539.00,539.21,aligned,
 109,1,he,540.11,540.17,aligned,
 109,2,shouldn't,540.17,540.44,aligned,
@@ -1255,8 +1255,8 @@ line,idx,word,start,end,status,confidence
 207,2,nel,1041.94,1042.12,aligned,95
 207,3,quaagh,1042.12,1042.60,aligned,91
 207,4,edyr,1042.60,1042.87,aligned,69
-208,0,Just,1044.60,1044.84,aligned,78
-208,1,"say,",1044.84,1045.23,aligned,77
+208,0,Just,1044.60,1044.84,aligned,
+208,1,"say,",1044.84,1045.23,aligned,
 209,0,"Oh,",1046.06,1046.36,aligned,
 209,1,he's,1046.36,1046.54,aligned,
 209,2,not,1046.54,1046.75,aligned,
@@ -1503,8 +1503,8 @@ line,idx,word,start,end,status,confidence
 245,3,ayd,1243.03,1243.36,aligned,95
 246,0,I,1244.49,1244.55,aligned,
 246,1,"said,",1244.55,1244.91,aligned,
-247,0,Just,1247.48,1247.78,aligned,66
-247,1,"say,",1247.78,1248.17,aligned,65
+247,0,Just,1247.48,1247.78,aligned,
+247,1,"say,",1247.78,1248.17,aligned,
 248,0,You,1249.20,1249.38,aligned,
 248,1,don't,1249.59,1250.01,aligned,
 248,2,know,1250.10,1250.61,aligned,
@@ -1613,9 +1613,9 @@ line,idx,word,start,end,status,confidence
 261,3,dou,1335.60,1335.87,aligned,97
 261,4,my,1335.87,1335.99,aligned,97
 261,5,saillt,1335.99,1336.38,aligned,79
-262,0,Howl,1338.37,1338.67,aligned,51
-262,1,Just,1338.67,1338.94,aligned,84
-262,2,"say,",1338.94,1339.33,aligned,92
+262,0,Howl,1338.37,1338.67,aligned,
+262,1,Just,1338.67,1338.94,aligned,
+262,2,"say,",1338.94,1339.33,aligned,
 263,0,It's,1340.09,1340.33,aligned,
 263,1,a,1340.33,1340.42,aligned,
 263,2,little,1340.42,1340.72,aligned,
@@ -2104,8 +2104,8 @@ line,idx,word,start,end,status,confidence
 344,4,goll,1738.72,1738.90,aligned,97
 344,5,dys,1738.90,1739.11,aligned,95
 344,6,vennys,1739.11,1739.62,aligned,94
-345,0,Just,1741.35,1741.59,aligned,78
-345,1,"say,",1741.59,1742.04,aligned,84
+345,0,Just,1741.35,1741.59,aligned,
+345,1,"say,",1741.59,1742.04,aligned,
 346,0,I,1743.12,1743.30,aligned,
 346,1,think,1743.30,1743.54,aligned,
 346,2,she,1743.54,1743.75,aligned,
@@ -2168,7 +2168,7 @@ line,idx,word,start,end,status,confidence
 353,3,c'raad,1797.30,1797.78,aligned,90
 353,4,t'eh,1797.78,1797.96,aligned,56
 353,5,vennys,1797.96,1798.41,aligned,61
-354,0,"Well,",1798.41,1798.62,aligned,13
+354,0,"Well,",1798.41,1798.62,aligned,
 355,0,ta,1799.56,1799.65,aligned,73
 355,1,fys,1799.65,1799.83,aligned,74
 355,2,aym,1799.83,1799.98,aligned,77
@@ -2294,8 +2294,8 @@ line,idx,word,start,end,status,confidence
 380,2,eck,1906.63,1906.90,aligned,89
 380,3,er,1906.90,1907.14,aligned,91
 380,4,ushtey,1907.14,1907.62,aligned,97
-381,0,Just,1908.93,1909.14,aligned,77
-381,1,"say,",1909.14,1909.53,aligned,81
+381,0,Just,1908.93,1909.14,aligned,
+381,1,"say,",1909.14,1909.53,aligned,
 382,0,She,1910.24,1910.42,aligned,
 382,1,loves,1910.42,1910.72,aligned,
 382,2,water,1910.72,1911.38,aligned,

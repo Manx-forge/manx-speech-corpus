@@ -276,9 +276,9 @@ line,idx,word,start,end,status,confidence
 56,5,iu,204.22,204.46,aligned,97
 56,6,my,204.46,204.58,aligned,96
 56,7,saillt,204.58,205.06,aligned,46
-57,0,Now,206.28,206.76,aligned,83
-57,1,and,206.76,206.91,aligned,49
-57,2,in,206.91,207.06,aligned,45
+57,0,Now,206.28,206.76,aligned,
+57,1,and,206.76,206.91,aligned,
+57,2,in,206.91,207.06,aligned,
 58,0,I,206.82,206.85,aligned,
 58,1,didn't,206.85,207.12,aligned,
 58,2,watch,207.12,207.45,aligned,
@@ -1538,8 +1538,8 @@ line,idx,word,start,end,status,confidence
 338,1,sanmee,1255.68,1256.19,aligned,53
 339,0,ny,1257.61,1257.76,aligned,92
 339,1,sanmee,1257.76,1258.27,aligned,62
-340,0,Later,1259.66,1260.14,aligned,26
-340,1,on,1260.14,1260.44,aligned,37
+340,0,Later,1259.66,1260.14,aligned,
+340,1,on,1260.14,1260.44,aligned,
 341,0,ny,1263.80,1263.91,aligned,81
 341,1,s'anmey,1263.91,1264.52,aligned,35
 342,0,ny,1265.91,1266.03,aligned,92

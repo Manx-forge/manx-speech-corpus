@@ -43,7 +43,7 @@ line,idx,word,start,end,status,confidence
 8,0,ta,19.76,19.91,aligned,96
 8,1,mee,19.91,20.06,aligned,96
 8,2,agglagh,20.06,20.54,aligned,95
-9,0,Whitby.,20.54,21.02,aligned,75
+9,0,Whitby.,20.54,21.02,aligned,
 10,0,bee,21.95,22.82,aligned,91
 10,1,oo,22.82,23.00,aligned,23
 11,0,well,23.04,23.16,aligned,30
@@ -448,9 +448,9 @@ line,idx,word,start,end,status,confidence
 93,0,v'eh,224.78,225.29,aligned,91
 93,1,ayns,225.77,226.46,aligned,95
 93,2,sulby,226.94,227.39,aligned,96
-94,0,That,227.55,227.73,aligned,22
-94,1,is,227.73,227.79,aligned,25
-94,2,it.,227.79,227.91,aligned,40
+94,0,That,227.55,227.73,aligned,
+94,1,is,227.73,227.79,aligned,
+94,2,it.,227.79,227.91,aligned,
 95,0,cha,228.57,228.75,aligned,96
 95,1,row,228.75,229.23,aligned,96
 95,2,eh,229.41,229.71,aligned,95

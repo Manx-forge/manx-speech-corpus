@@ -223,7 +223,7 @@ line,idx,word,start,end,status,confidence
 58,2,as,111.59,111.78,aligned,93
 58,3,mac,111.78,112.14,aligned,95
 58,4,echey,112.14,112.44,aligned,95
-59,0,Yes.,115.20,115.38,aligned,32
+59,0,Yes.,115.20,115.38,aligned,
 60,0,as,116.83,117.05,aligned,88
 60,1,va,117.05,117.14,aligned,75
 60,2,mee,117.19,117.31,aligned,92
@@ -325,7 +325,7 @@ line,idx,word,start,end,status,confidence
 82,3,yannoo,158.06,158.30,aligned,84
 83,0,ushtey,158.90,159.23,aligned,17
 83,1,dowin,159.23,159.44,aligned,19
-84,0,Oh,160.36,160.45,aligned,70
+84,0,Oh,160.36,160.45,aligned,
 85,0,ushtey,161.36,161.60,aligned,79
 85,1,dowin,161.60,161.87,aligned,80
 85,2,shen,162.14,162.32,aligned,82
@@ -522,7 +522,7 @@ line,idx,word,start,end,status,confidence
 125,4,some,,,unaligned,
 125,5,of,,,unaligned,
 125,6,that.,,,unaligned,
-126,0,Oh,274.67,274.76,aligned,26
+126,0,Oh,274.67,274.76,aligned,
 127,0,vel,274.79,274.88,aligned,11
 127,1,eh,274.88,274.94,aligned,52
 127,2,lesh,275.26,275.50,aligned,45

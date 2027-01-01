@@ -685,7 +685,7 @@ line,idx,word,start,end,status,confidence
 84,15,foast,370.72,371.26,aligned,97
 85,0,fodmayd,372.95,373.28,aligned,77
 85,1,treishteil,373.34,374.03,aligned,93
-86,0,Well.,375.30,375.63,aligned,92
+86,0,Well.,375.30,375.63,aligned,
 87,0,but,375.54,375.63,aligned,81
 87,1,nish,375.75,376.29,aligned,97
 87,2,ta,376.92,377.04,aligned,88
@@ -3718,7 +3718,7 @@ line,idx,word,start,end,status,confidence
 368,11,island,1857.79,1858.03,aligned,
 368,12,from,1858.21,1858.33,aligned,
 368,13,just,1858.33,1858.54,aligned,
-368,14,mee,1859.44,1859.53,aligned,72
+368,14,mee,1859.44,1859.53,aligned,
 369,0,dy,1860.91,1860.97,aligned,93
 370,0,So,1860.97,1861.09,aligned,
 370,1,don't,1861.21,1861.42,aligned,

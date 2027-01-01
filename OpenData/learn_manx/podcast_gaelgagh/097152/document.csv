@@ -24,7 +24,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 097152-s023,Speaker 1,She prefers the one this.,She prefers the one this.,en,77.80,79.27,asr,,77.80,79.27
 097152-s024,Speaker 2,share lhee,"Share lhee,",,80.41,81.52,asr,30,80.41,81.52
 097152-s025,Speaker 2,fa shoh,Fa shoh.,,83.43,84.57,asr,86,83.43,84.57
-097152-s026,Speaker 1,Is,Is,en,85.52,85.73,asr,28,85.52,85.73
+097152-s026,Speaker 1,Is,Is,en,85.52,85.73,asr,,85.52,85.73
 097152-s027,Speaker 2,share lhee un fer shoh,"Share lhee, Un fer shoh.",,86.58,89.04,asr,85,86.58,89.04
 097152-s028,Speaker 1,shen eh,Shen eh.,,89.15,89.54,asr,76,89.15,89.54
 097152-s029,Speaker 1,share lhee yn fer shoh,Share lhee yn fer shoh.,,89.60,91.37,asr,88,89.60,91.37
@@ -42,7 +42,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 097152-s041,Speaker 2,snaue,"snaue,",,119.91,120.63,asr,83,119.91,120.63
 097152-s042,Speaker 2,agh,agh,,122.19,122.67,asr,93,122.19,122.67
 097152-s043,Speaker 2,share lhee,share lhee,,126.08,126.74,asr,92,126.08,126.74
-097152-s044,Speaker 1,Walkyn.,Walkyn.,en,128.43,128.79,asr,9,128.43,128.79
+097152-s044,Speaker 1,Walkyn.,Walkyn.,en,128.43,128.79,asr,,128.43,128.79
 097152-s045,Speaker 2,Sure.,Sure.,en,129.55,129.91,asr,,129.55,129.91
 097152-s046,Speaker 1,feer vie,Feer vie.,,130.22,130.82,asr,96,130.22,130.82
 097152-s047,Speaker 1,s'mie lhee snaue agh share lhee shooyl,"S'mie lhee snaue, agh share lhee shooyl.",,131.45,134.78,asr,91,131.45,134.78
@@ -70,8 +70,8 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 097152-s069,Speaker 3,shen,shen,,198.01,198.31,asr,92,198.01,198.31
 097152-s070,Speaker 1,yindyssagh,Yindyssagh.,,198.64,199.39,asr,93,198.64,199.39
 097152-s071,Speaker 1,cha nhare share lhee yn fer shen,"Cha nhare, share lhee yn fer shen",,199.94,202.69,asr,95,199.94,202.69
-097152-s072,Speaker 1,dys she prefers shopping Paris Ramsey?,dys she prefers shopping Paris Ramsey?,en,204.65,208.25,asr,96,204.65,208.25
-097152-s073,Speaker 1,She prefers shopping Paris Ramsey?,She prefers shopping Paris Ramsey?,en,208.88,211.58,asr,95,208.88,211.58
+097152-s072,Speaker 1,dys she prefers shopping Paris Ramsey?,dys she prefers shopping Paris Ramsey?,en,204.65,208.25,asr,,204.65,208.25
+097152-s073,Speaker 1,She prefers shopping Paris Ramsey?,She prefers shopping Paris Ramsey?,en,208.88,211.58,asr,,208.88,211.58
 097152-s074,Speaker 2,c'raad,C'raad,,213.18,213.84,asr,74,213.18,213.84
 097152-s075,Speaker 2,share lhee shappal,share lhee shappal?,,215.83,217.69,asr,52,215.83,217.69
 097152-s076,Speaker 1,Paris or Ramsey?,Paris or Ramsey?,en,218.14,219.58,asr,,218.14,219.58
@@ -85,11 +85,11 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 097152-s084,Speaker 1,But she prefers the co-op in Ramsey when she wants apples.,But she prefers the co-op in Ramsey when she wants apples.,en,241.28,245.24,asr,,241.28,245.24
 097152-s085,Speaker 1,So she prefers shopping in Paris when she wants lingerie.,So she prefers shopping in Paris when she wants lingerie.,en,247.24,251.50,asr,,247.24,251.50
 097152-s086,Speaker 3,share lesh,Share lesh,,252.73,254.68,asr,60,252.73,254.68
-097152-s087,Speaker 1,With her,With her,en,255.06,255.42,asr,29,255.06,255.42
+097152-s087,Speaker 1,With her,With her,en,255.06,255.42,asr,,255.06,255.42
 097152-s088,Speaker 3,share lhee shappal ayns paris tra,"Share, lhee shappal ayns Paris tra",,255.84,261.00,asr,90,255.84,261.00
 097152-s089,Speaker 3,t'ee geearree,t'ee geearree,,263.31,265.26,asr,91,263.31,265.26
-097152-s090,Speaker 3,loinjerey,loinjerey,en,266.52,267.15,asr,8,266.52,267.15
-097152-s091,Speaker 1,Boat.,Boat.,en,267.87,268.23,asr,82,267.87,268.23
+097152-s090,Speaker 3,loinjerey,loinjerey,en,266.52,267.15,asr,,266.52,267.15
+097152-s091,Speaker 1,Boat.,Boat.,en,267.87,268.23,asr,,267.87,268.23
 097152-s092,Speaker 3,agh,Agh,,269.00,269.31,asr,64,269.00,269.31
 097152-s093,Speaker 1,She prefers the co-op in Ramsey when she wants apples.,She prefers the co-op in Ramsey when she wants apples.,en,269.66,273.71,asr,,269.66,273.71
 097152-s094,Speaker 3,share lhee,Share lhee,,274.21,275.50,asr,66,274.21,275.50
@@ -97,7 +97,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 097152-s096,Speaker 3,t'ee geearree oohyn,t'ee geearree oohyn.,,283.04,286.04,asr,54,283.04,286.04
 097152-s097,Speaker 1,feer vie,Feer vie.,,286.34,287.39,asr,97,286.34,287.39
 097152-s098,Speaker 1,share lhee shappal ayns paris tra t'ee geearree loayr eh,"Share lhee shappal ayns Paris Tra t'ee geearree, loayr eh.",,288.95,293.81,asr,86,288.95,293.81
-097152-s099,Speaker 1,She prefers shopping in Paris when she wants.,She prefers shopping in Paris when she wants.,en,294.41,296.96,asr,86,294.41,296.96
+097152-s099,Speaker 1,She prefers shopping in Paris when she wants.,She prefers shopping in Paris when she wants.,en,294.41,296.96,asr,,294.41,296.96
 097152-s100,Speaker 1,loayr eh,"Loayr eh,",,296.96,297.59,asr,50,296.96,297.59
 097152-s101,Speaker 1,agh share lhee yn co-op ayns rhumsaa tra t'ee geearree oohyn,agh share lhee yn Co-op ayns Rhumsaa tra t'ee geearree oohyn.,,298.35,303.12,asr,91,298.35,303.12
-097152-s102,Speaker 1,But she prefers the Co-op in Ramsey when she wants Apples,But she prefers the Co-op in Ramsey when she wants Apples,en,303.45,307.50,asr,81,303.45,307.50
+097152-s102,Speaker 1,But she prefers the Co-op in Ramsey when she wants Apples,But she prefers the Co-op in Ramsey when she wants Apples,en,303.45,307.50,asr,,303.45,307.50

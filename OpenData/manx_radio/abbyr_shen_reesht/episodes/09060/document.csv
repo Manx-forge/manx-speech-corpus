@@ -42,7 +42,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09060-s041,Speaker 3,ta,Ta.,,178.71,179.07,asr,96,178.71,179.07
 09060-s042,Speaker 3,t'eh my leshtal mie,T'eh my leshtal mie.,,179.28,181.20,asr,92,179.28,181.20
 09060-s043,Speaker 3,ansherbee,Ansherbee.,,181.20,181.71,asr,93,181.20,181.71
-09060-s044,Speaker 3,"So yeah, quiz.","So yeah, quiz.",en,183.17,184.16,asr,58,183.17,184.16
+09060-s044,Speaker 3,"So yeah, quiz.","So yeah, quiz.",en,183.17,184.16,asr,,183.17,184.16
 09060-s045,Speaker 3,shen yn daa queshtion jeig er mychione caghlaaghyn red,Shen yn daa queshtion jeig er mychione caghlaaghyn red,,184.58,189.68,asr,91,184.58,189.68
 09060-s046,Speaker 3,da wheshtion jeig oo,da wheshtion jeig oo.,,190.85,191.99,asr,90,190.85,191.99
 09060-s047,Speaker 3,t'eh kiart cha mie dooin goaill toshiaght,"T'eh kiart, cha mie dooin goaill toshiaght.",,193.96,195.67,asr,78,193.96,195.67
@@ -415,8 +415,8 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09060-s414,Speaker 10,dy row mee paart jeu,dy row mee paart jeu,,1642.42,1644.34,asr,45,1642.42,1644.34
 09060-s415,Speaker 10,- Tiddly tiddly toad.,- Tiddly tiddly toad.,en,1645.41,1646.28,asr,,1645.41,1646.28
 09060-s416,Speaker 10,- I'm not even gearing.,- I'm not even gearing.,en,1646.28,1648.80,asr,,1646.28,1648.80
-09060-s417,Speaker 10,"Aw,","Aw,",en,1648.81,1648.96,asr,15,1648.81,1648.96
-09060-s418,Speaker 10,oh,oh,en,1649.79,1650.09,asr,20,1649.79,1650.09
+09060-s417,Speaker 10,"Aw,","Aw,",en,1648.81,1648.96,asr,,1648.81,1648.96
+09060-s418,Speaker 10,oh,oh,en,1649.79,1650.09,asr,,1649.79,1650.09
 09060-s419,Speaker 10,baase orrin,baase orrin.,,1650.78,1651.92,asr,24,1650.78,1651.92
 09060-s420,Speaker 6,soon ny,Soon ny,,1652.43,1653.15,asr,28,1652.43,1653.15
 09060-s421,Speaker 10,ushtey,Ushtey.,,1656.12,1656.66,asr,53,1656.12,1656.66
@@ -468,9 +468,9 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09060-s467,Speaker 12,gura mie ayd,Gura mie ayd.,,1774.21,1775.44,asr,75,1774.21,1775.44
 09060-s468,Speaker 12,ren oo fakin nhee,Ren oo fakin nhee,,1776.26,1777.93,asr,39,1776.26,1777.93
 09060-s469,Speaker 6,urree,Urree?,,1778.60,1778.99,asr,28,1778.60,1778.99
-09060-s470,Speaker 10,Villa?,Villa?,en,1781.46,1781.76,asr,20,1781.46,1781.76
+09060-s470,Speaker 10,Villa?,Villa?,en,1781.46,1781.76,asr,,1781.46,1781.76
 09060-s471,Speaker 10,ta shen nagh vel,Ta shen nagh vel,,1783.28,1784.33,asr,62,1783.28,1784.33
-09060-s472,Speaker 10,Isabel.,Isabel.,en,1785.01,1785.52,asr,62,1785.01,1785.52
+09060-s472,Speaker 10,Isabel.,Isabel.,en,1785.01,1785.52,asr,,1785.01,1785.52
 09060-s473,Speaker 10,nod oo daunsey,Nod oo daunsey?,,1786.12,1786.96,asr,64,1786.12,1786.96
 09060-s474,Speaker 10,cha nod oo goaill,Cha nod oo goaill,,1786.96,1787.77,asr,56,1786.96,1787.77
 09060-s475,Speaker 10,y bayrn luggy,y bayrn luggy,,1789.45,1790.53,asr,32,1789.45,1790.53
@@ -487,7 +487,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09060-s486,Speaker 7,stoo vummig corree,"Stoo vummig, corree.",,1811.79,1813.91,asr,43,1811.79,1813.91
 09060-s487,Speaker 6,lhig sh'ee ve corree,Lhig sh'ee ve corree.,,1814.95,1816.48,asr,52,1814.95,1816.48
 09060-s488,Speaker 6,ta mee er reih,Ta mee er reih.,,1816.84,1817.95,asr,41,1816.84,1817.95
-09060-s489,Speaker 6,"Oh,","Oh,",en,1818.74,1818.87,asr,54,1818.74,1818.87
+09060-s489,Speaker 6,"Oh,","Oh,",en,1818.74,1818.87,asr,,1818.74,1818.87
 09060-s490,Speaker 6,va'n spaainagh,va'n Spaainagh.,,1827.49,1828.36,asr,20,1827.49,1828.36
 09060-s491,Speaker 6,va'n spaainagh va'n,Va'n Spaainagh va'n,,1841.38,1844.98,asr,21,1841.38,1844.98
 09060-s492,Speaker 7,hooin gys y phlaase,Hooin gys y phlaase,,1850.23,1851.91,asr,48,1850.23,1851.91
@@ -550,7 +550,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09060-s549,Speaker 13,daa tree punt,Daa tree punt.,,2050.41,2051.64,asr,91,2050.41,2051.64
 09060-s550,Speaker 13,immee as gow shiu hene giu noa bwaagh,Immee as gow shiu hene giu noa bwaagh.,,2052.06,2055.30,asr,91,2052.06,2055.30
 09060-s551,Speaker 13,cha nel fys aym er yn fashan laghyn shoh,Cha nel fys aym er yn fashan laghyn shoh.,,2056.55,2060.18,asr,84,2056.55,2060.18
-09060-s552,Speaker 13,Oh,Oh,en,2060.80,2060.98,asr,37,2060.80,2060.98
+09060-s552,Speaker 13,Oh,Oh,en,2060.80,2060.98,asr,,2060.80,2060.98
 09060-s553,Speaker 8,neeym kionnaghey yindyssagh lesh yn argid shoh,Neeym kionnaghey yindyssagh lesh yn argid shoh.,,2062.39,2066.29,asr,62,2062.39,2066.29
 09060-s554,Speaker 8,ersooyl lhiam dys ny shappyn,Ersooyl lhiam dys ny shappyn,,2066.80,2068.42,asr,67,2066.80,2068.42
 09060-s555,Speaker 13,Shade of A.,Shade of A.,en,2070.10,2070.91,asr,,2070.10,2070.91
@@ -695,7 +695,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09060-s694,Speaker 1,eunys,Eunys.,,2688.19,2688.85,asr,95,2688.19,2688.85
 09060-s695,Speaker 1,ta'n coraa sheeley magh lesh relief,Ta'n coraa sheeley magh lesh relief.,,2688.85,2690.83,asr,92,2688.85,2690.83
 09060-s696,Speaker 1,choud's ta mee goaill toshiaght er jannoo moon,"Choud's ta mee goaill toshiaght er jannoo moon,",,2691.40,2693.68,asr,97,2691.40,2693.68
-09060-s697,Speaker 1,"Brastylderyn, Moon custey.","Brastylderyn, Moon custey.",en,2695.08,2696.88,asr,80,2695.08,2696.88
+09060-s697,Speaker 1,"Brastylderyn, Moon custey.","Brastylderyn, Moon custey.",en,2695.08,2696.88,asr,,2695.08,2696.88
 09060-s698,Speaker 1,she creesteenah feddys yn ughtar skeeal shoh,She Creesteenah feddys yn ughtar skeeal shoh.,,2698.33,2702.50,asr,81,2698.33,2702.50
 09060-s699,Speaker 1,meeryn dy cheau emshyr,Meeryn dy cheau emshyr.,,2703.13,2704.63,asr,94,2703.13,2704.63
 09060-s700,Speaker 1,hie alphonsey dy gheddyn bit dy vee,Hie Alphonsey dy gheddyn bit dy vee.,,2706.87,2709.03,asr,89,2706.87,2709.03
@@ -992,7 +992,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09060-s991,Speaker 1,as nish shen eh voish abbyr shen reesht,as nish shen eh voish Abbyr shen reesht.,,3966.26,3968.39,asr,97,3966.26,3968.39
 09060-s992,Speaker 1,beggan smoo y cheayrt shoh slane lhiu sessal,"Beggan smoo y cheayrt shoh, Slane lhiu sessal.",,3968.39,3971.63,asr,91,3968.39,3971.63
 09060-s993,Speaker 19,"Don't sit in the slow lane, join the fast lane right now with Shure's all-new Superfast Plus Broadband.","Don't sit in the slow lane, join the fast lane right now with Shure's all-new Superfast Plus Broadband.",en,3976.96,3983.56,asr,,3976.96,3983.56
-09060-s994,Speaker 19,"Enjoy more bandwidth, amazing speeds and the best value on the island from just mee dy.","Enjoy more bandwidth, amazing speeds and the best value on the island from just mee dy.",en,3984.04,3989.74,asr,46,3984.04,3989.74
+09060-s994,Speaker 19,"Enjoy more bandwidth, amazing speeds and the best value on the island from just mee dy.","Enjoy more bandwidth, amazing speeds and the best value on the island from just mee dy.",en,3984.04,3989.74,asr,,3984.04,3989.74
 09060-s995,Speaker 19,"So don't be left behind, get a piece of the high-speed action with Superfast Plus Broadband from Shure.","So don't be left behind, get a piece of the high-speed action with Superfast Plus Broadband from Shure.",en,3990.64,3996.73,asr,,3990.64,3996.73
 09060-s996,Speaker 19,"For details, visit our stores in Douglas, Ramsey and Port Erin or click shure.com.","For details, visit our stores in Douglas, Ramsey and Port Erin or click shure.com.",en,3997.27,4002.01,asr,,3997.27,4002.01
 09060-s997,Speaker 2,logh bee ayns shoh,Logh bee ayns shoh.,,4003.33,4004.47,asr,49,4003.33,4004.47

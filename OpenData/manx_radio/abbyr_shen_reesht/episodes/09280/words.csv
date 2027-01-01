@@ -822,10 +822,10 @@ line,idx,word,start,end,status,confidence
 84,7,veih'n,413.19,413.45,aligned,96
 84,8,albym,413.51,413.85,aligned,96
 84,9,echey,413.85,414.08,aligned,96
-85,0,T'eh,414.12,414.48,aligned,81
-85,1,from,414.48,414.81,aligned,81
-85,2,the,414.81,414.89,aligned,82
-85,3,"North,",414.89,415.50,aligned,80
+85,0,T'eh,414.12,414.48,aligned,
+85,1,from,414.48,414.81,aligned,
+85,2,the,414.81,414.89,aligned,
+85,3,"North,",414.89,415.50,aligned,
 86,0,skeealyn,416.57,417.14,aligned,65
 86,1,y,417.24,417.32,aligned,97
 86,2,twoaie,417.32,417.75,aligned,96
@@ -879,8 +879,8 @@ line,idx,word,start,end,status,confidence
 93,0,Shall,440.52,440.94,aligned,
 93,1,"we,",440.94,441.21,aligned,
 93,2,"Banjo-3,",441.24,441.72,aligned,
-93,3,tree,441.72,442.11,aligned,93
-93,4,lesh,442.53,442.98,aligned,96
+93,3,tree,441.72,442.11,aligned,
+93,4,lesh,442.53,442.98,aligned,
 93,5,"Karen,",443.13,443.70,aligned,
 93,6,old-time,444.21,444.93,aligned,
 93,7,"son,",444.93,445.29,aligned,
@@ -1337,7 +1337,7 @@ line,idx,word,start,end,status,confidence
 145,5,sure.,680.42,680.90,aligned,
 146,0,By,681.14,681.35,aligned,
 146,1,album,681.41,681.80,aligned,
-146,2,enmyssit,681.83,682.16,aligned,95
+146,2,enmyssit,681.83,682.16,aligned,
 146,3,Russell's,682.19,682.67,aligned,
 146,4,"House,",682.67,683.09,aligned,
 146,5,sure,683.27,683.60,aligned,
@@ -3340,8 +3340,8 @@ line,idx,word,start,end,status,confidence
 329,11,island,1602.40,1602.64,aligned,
 329,12,from,1602.83,1602.94,aligned,
 329,13,just,1602.94,1603.15,aligned,
-329,14,mee,1604.09,1604.17,aligned,70
-329,15,dy.,1604.54,1604.62,aligned,77
+329,14,mee,1604.09,1604.17,aligned,
+329,15,dy.,1604.54,1604.62,aligned,
 330,0,So,1605.53,1605.73,aligned,
 330,1,don't,1605.86,1606.04,aligned,
 330,2,be,1606.04,1606.15,aligned,

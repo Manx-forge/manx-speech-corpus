@@ -56,9 +56,9 @@ line,idx,word,start,end,status,confidence
 6,8,er,25.81,25.93,aligned,97
 6,9,radio,25.93,26.26,aligned,97
 6,10,vannin,26.26,26.65,aligned,97
-7,0,Am,27.04,27.16,aligned,97
-7,1,threejeig,27.16,27.76,aligned,96
-7,2,sheyadhoght.,27.76,28.57,aligned,95
+7,0,Am,27.04,27.16,aligned,
+7,1,threejeig,27.16,27.76,aligned,
+7,2,sheyadhoght.,27.76,28.57,aligned,
 8,0,ta,29.08,29.17,aligned,97
 8,1,jamys,29.17,29.53,aligned,97
 8,2,jeheiney,29.53,30.01,aligned,96
@@ -314,8 +314,8 @@ line,idx,word,start,end,status,confidence
 36,4,yn,146.89,146.95,aligned,23
 36,5,aer,146.95,147.04,aligned,12
 36,6,dy,147.88,147.94,aligned,31
-37,0,am.,151.69,151.75,aligned,60
-38,0,Sorry.,152.20,152.74,aligned,55
+37,0,am.,151.69,151.75,aligned,
+38,0,Sorry.,152.20,152.74,aligned,
 39,0,va,153.28,153.37,aligned,34
 40,0,cha,154.59,154.71,aligned,68
 40,1,nel,155.03,155.12,aligned,50
@@ -3631,8 +3631,8 @@ line,idx,word,start,end,status,confidence
 386,11,island,1744.42,1744.66,aligned,
 386,12,from,1744.85,1744.96,aligned,
 386,13,just,1744.96,1745.17,aligned,
-386,14,mee,1746.08,1746.16,aligned,70
-386,15,dy.,1746.53,1746.62,aligned,92
+386,14,mee,1746.08,1746.16,aligned,
+386,15,dy.,1746.53,1746.62,aligned,
 387,0,So,1747.55,1747.72,aligned,
 387,1,don't,1747.85,1748.03,aligned,
 387,2,be,1748.03,1748.17,aligned,

@@ -209,8 +209,8 @@ line,idx,word,start,end,status,confidence
 47,0,Thummy.,108.73,109.16,aligned,
 48,0,shooyl,110.02,110.35,aligned,62
 49,0,yindyssagh,110.64,111.27,aligned,93
-50,0,Va,111.36,111.57,aligned,96
-50,1,"mee,",111.57,111.72,aligned,96
+50,0,Va,111.36,111.57,aligned,
+50,1,"mee,",111.57,111.72,aligned,
 50,2,How,111.78,111.87,aligned,
 50,3,would,111.87,112.05,aligned,
 50,4,you,112.41,112.56,aligned,
@@ -328,8 +328,8 @@ line,idx,word,start,end,status,confidence
 68,0,v'eh,163.52,163.73,aligned,44
 68,1,feer,163.91,164.18,aligned,91
 68,2,vie,164.18,164.48,aligned,92
-69,0,was,165.74,166.04,aligned,50
-69,1,running.,166.07,166.43,aligned,55
+69,0,was,165.74,166.04,aligned,
+69,1,running.,166.07,166.43,aligned,
 70,0,va,167.53,167.74,aligned,85
 70,1,mee,167.74,167.95,aligned,86
 70,2,roie,167.95,168.28,aligned,73
@@ -484,8 +484,8 @@ line,idx,word,start,end,status,confidence
 104,3,ayns,271.29,271.58,aligned,95
 104,4,purt,271.80,272.10,aligned,83
 104,5,chiarn,272.19,272.61,aligned,96
-105,0,Just,273.68,273.92,aligned,50
-105,1,say,273.92,274.25,aligned,48
+105,0,Just,273.68,273.92,aligned,
+105,1,say,273.92,274.25,aligned,
 106,0,I,274.88,275.15,aligned,
 106,1,am,275.24,275.48,aligned,
 106,2,drinking,275.75,276.32,aligned,

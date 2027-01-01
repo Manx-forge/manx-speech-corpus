@@ -48,8 +48,8 @@ line,idx,word,start,end,status,confidence
 9,3,ayns,28.73,29.18,aligned,96
 9,4,purt,29.39,29.57,aligned,97
 9,5,chiarn,29.57,30.20,aligned,97
-10,0,Port,31.68,31.95,aligned,57
-10,1,Erin.,31.95,32.37,aligned,57
+10,0,Port,31.68,31.95,aligned,
+10,1,Erin.,31.95,32.37,aligned,
 11,0,purt,33.14,33.29,aligned,84
 11,1,chiarn,33.29,33.77,aligned,93
 12,0,purt,34.99,35.27,aligned,93
@@ -80,7 +80,7 @@ line,idx,word,start,end,status,confidence
 23,0,skylley,57.40,58.12,aligned,63
 23,1,maayl,58.12,58.63,aligned,72
 24,0,rhumsaa,60.88,61.66,aligned,95
-25,0,Ramsey.,62.94,63.51,aligned,97
+25,0,Ramsey.,62.94,63.51,aligned,
 26,0,rhumsaa,64.32,65.04,aligned,95
 27,0,kiondroghad,67.01,68.12,aligned,68
 28,0,ankyn,69.23,69.78,aligned,28
@@ -88,8 +88,8 @@ line,idx,word,start,end,status,confidence
 29,0,mwyllin,72.98,73.58,aligned,55
 29,1,doo,73.58,73.91,aligned,87
 29,2,aah,73.91,74.36,aligned,66
-30,0,Union,75.49,75.88,aligned,72
-30,1,Mills.,75.88,76.45,aligned,72
+30,0,Union,75.49,75.88,aligned,
+30,1,Mills.,75.88,76.45,aligned,
 31,0,mwyllin,77.13,77.64,aligned,59
 31,1,doo,77.64,77.97,aligned,91
 32,0,aah,77.97,78.30,aligned,69

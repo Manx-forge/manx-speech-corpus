@@ -16,7 +16,7 @@ line,idx,word,start,end,status,confidence
 3,0,v'ou,8.65,8.80,aligned,63
 3,1,brishtaghey,8.80,9.31,aligned,25
 3,2,moon,9.31,9.64,aligned,31
-4,0,Biscuits,10.72,11.32,aligned,38
+4,0,Biscuits,10.72,11.32,aligned,
 5,0,ta,12.07,12.19,aligned,90
 5,1,ny,12.19,12.34,aligned,96
 5,2,braghtanyn,12.34,13.00,aligned,91
@@ -38,10 +38,10 @@ line,idx,word,start,end,status,confidence
 9,1,shoh,21.57,21.87,aligned,95
 9,2,feer,21.87,22.08,aligned,96
 9,3,vie,22.08,22.41,aligned,96
-10,0,This,23.10,23.22,aligned,61
-10,1,is,23.22,23.43,aligned,71
-10,2,very,23.43,23.67,aligned,77
-10,3,good.,23.67,24.03,aligned,68
+10,0,This,23.10,23.22,aligned,
+10,1,is,23.22,23.43,aligned,
+10,2,very,23.43,23.67,aligned,
+10,3,good.,23.67,24.03,aligned,
 11,0,ta,24.79,24.88,aligned,84
 11,1,shoh,24.88,25.15,aligned,92
 11,2,feer,25.15,25.39,aligned,91

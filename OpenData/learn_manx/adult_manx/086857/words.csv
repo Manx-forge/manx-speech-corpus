@@ -375,9 +375,9 @@ line,idx,word,start,end,status,confidence
 70,4,er,330.96,331.08,aligned,97
 70,5,daa,331.08,331.35,aligned,97
 70,6,cheayrt,331.35,331.92,aligned,96
-71,0,"Aw,",334.21,334.48,aligned,25
-71,1,just,334.48,334.78,aligned,87
-71,2,"say,",334.78,335.20,aligned,89
+71,0,"Aw,",334.21,334.48,aligned,
+71,1,just,334.48,334.78,aligned,
+71,2,"say,",334.78,335.20,aligned,
 72,0,He,336.06,336.39,aligned,
 72,1,sent,336.39,336.99,aligned,
 72,2,you,337.14,337.41,aligned,
@@ -878,10 +878,10 @@ line,idx,word,start,end,status,confidence
 136,1,would,752.40,752.58,aligned,
 136,2,you,752.70,752.85,aligned,
 136,3,ask,752.91,753.39,aligned,
-137,0,Cooid,754.82,755.17,aligned,54
-137,1,you,755.41,755.65,aligned,65
-137,2,have,755.89,756.16,aligned,55
-137,3,seen?,756.23,756.91,aligned,63
+137,0,Cooid,754.82,755.17,aligned,
+137,1,you,755.41,755.65,aligned,
+137,2,have,755.89,756.16,aligned,
+137,3,seen?,756.23,756.91,aligned,
 138,0,noddagh,765.54,766.17,aligned,89
 138,1,shiu,766.17,766.71,aligned,97
 138,2,er,767.43,767.58,aligned,92
@@ -1057,7 +1057,7 @@ line,idx,word,start,end,status,confidence
 168,1,would,920.31,920.55,aligned,
 168,2,you,920.55,920.64,aligned,
 168,3,say...,920.64,921.18,aligned,
-169,0,Breeshey,922.86,923.49,aligned,47
+169,0,Breeshey,922.86,923.49,aligned,
 169,1,could,923.67,923.91,aligned,
 169,2,have,923.91,924.21,aligned,
 169,3,sent,924.21,924.54,aligned,
@@ -1079,7 +1079,7 @@ line,idx,word,start,end,status,confidence
 172,1,would,945.10,945.28,aligned,
 172,2,you,945.28,945.37,aligned,
 172,3,say?,945.37,945.76,aligned,
-173,0,Breeshey,946.36,946.78,aligned,73
+173,0,Breeshey,946.36,946.78,aligned,
 173,1,could,946.78,946.96,aligned,
 173,2,have,946.96,947.08,aligned,
 173,3,sent,947.08,947.44,aligned,

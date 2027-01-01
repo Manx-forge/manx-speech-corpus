@@ -1161,7 +1161,7 @@ line,idx,word,start,end,status,confidence
 95,12,mie,505.00,505.48,aligned,90
 95,13,dooyrt,505.99,506.32,aligned,96
 95,14,ee,506.32,506.53,aligned,48
-96,0,Jonathan.,507.48,508.08,aligned,57
+96,0,Jonathan.,507.48,508.08,aligned,
 97,0,baillym,509.04,509.61,aligned,92
 97,1,dy,509.61,509.75,aligned,97
 97,2,jean,509.79,510.02,aligned,93
@@ -2313,8 +2313,8 @@ line,idx,word,start,end,status,confidence
 197,3,lane,1056.59,1056.92,aligned,
 197,4,right,1056.98,1057.25,aligned,
 197,5,now,1057.25,1057.49,aligned,
-197,6,Shoh,1057.49,1057.67,aligned,6
-197,7,vees,1057.85,1058.03,aligned,6
+197,6,Shoh,1057.49,1057.67,aligned,
+197,7,vees,1057.85,1058.03,aligned,
 197,8,Superfast,1058.93,1059.59,aligned,
 197,9,Plus,1059.59,1059.95,aligned,
 197,10,Broadband.,1059.95,1060.67,aligned,

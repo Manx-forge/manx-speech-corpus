@@ -48,7 +48,7 @@ line,idx,word,start,end,status,confidence
 7,2,quailed,27.30,27.78,aligned,
 7,3,to,27.84,27.99,aligned,
 7,4,the,27.99,28.14,aligned,
-7,5,chebbal.,28.14,28.56,aligned,95
+7,5,chebbal.,28.14,28.56,aligned,
 8,0,fastyr,33.33,33.69,aligned,93
 8,1,mie,33.69,34.02,aligned,97
 8,2,as,34.14,34.41,aligned,98
@@ -425,10 +425,10 @@ line,idx,word,start,end,status,confidence
 44,9,raa,234.15,235.38,aligned,12
 44,10,er,235.44,235.59,aligned,13
 45,0,yn,235.59,235.71,aligned,13
-46,0,Well,248.40,248.52,aligned,65
-46,1,it's,248.52,248.73,aligned,56
-46,2,all,248.73,248.82,aligned,36
-46,3,right,248.82,248.97,aligned,26
+46,0,Well,248.40,248.52,aligned,
+46,1,it's,248.52,248.73,aligned,
+46,2,all,248.73,248.82,aligned,
+46,3,right,248.82,248.97,aligned,
 47,0,oc,258.89,259.07,aligned,21
 48,0,shen,274.62,274.95,aligned,75
 48,1,ny,274.95,275.01,aligned,80
@@ -3282,8 +3282,8 @@ line,idx,word,start,end,status,confidence
 346,11,island,1658.02,1658.26,aligned,
 346,12,from,1658.41,1658.53,aligned,
 346,13,just,1658.53,1658.77,aligned,
-346,14,mee,1659.67,1659.76,aligned,44
-346,15,yn.,1660.48,1660.57,aligned,46
+346,14,mee,1659.67,1659.76,aligned,
+346,15,yn.,1660.48,1660.57,aligned,
 347,0,So,1661.11,1661.32,aligned,
 347,1,don't,1661.44,1661.62,aligned,
 347,2,be,1661.62,1661.74,aligned,

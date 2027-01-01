@@ -48,10 +48,10 @@ line,idx,word,start,end,status,confidence
 13,0,she,35.53,35.84,aligned,93
 14,0,gobbag,35.92,36.44,aligned,92
 14,1,mish,36.44,37.06,aligned,96
-15,0,"Yes,",38.11,38.59,aligned,89
-15,1,"Aye,",39.04,39.34,aligned,59
-15,2,my,39.34,39.49,aligned,91
-15,3,"gobbag,",39.49,40.03,aligned,86
+15,0,"Yes,",38.11,38.59,aligned,
+15,1,"Aye,",39.04,39.34,aligned,
+15,2,my,39.34,39.49,aligned,
+15,3,"gobbag,",39.49,40.03,aligned,
 16,0,she,40.74,41.46,aligned,90
 17,0,she,41.82,42.03,aligned,88
 18,0,gobbag,42.15,42.60,aligned,96

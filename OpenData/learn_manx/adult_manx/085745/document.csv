@@ -1,6 +1,6 @@
 Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
 085745-s001,,kys t'ou,Kys t'ou?,,1.05,1.80,asr,96,1.05,1.80
-085745-s002,,Vision?,Vision?,en,3.15,3.45,asr,77,3.15,3.45
+085745-s002,,Vision?,Vision?,en,3.15,3.45,asr,,3.15,3.45
 085745-s003,,seshoon,Seshoon?,,3.45,3.99,asr,87,3.45,3.99
 085745-s004,,va keim kiare lessoon feed,Va keim kiare lessoon feed,,4.32,7.23,asr,94,4.32,7.23
 085745-s005,,yn lessoon sjerree,yn lessoon sjerree.,,8.56,10.09,asr,83,8.56,10.09
@@ -82,7 +82,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 085745-s081,,"Oh yes, you're right, but I don't know where her house is at all.","Oh yes, you're right, but I don't know where her house is at all.",en,410.52,414.27,asr,,410.52,414.27
 085745-s082,,oh ta t'ou kiart agh cha nel fys aym c'raad ta'n thie echey da,"Oh ta, t'ou kiart, agh cha nel fys aym c'raad ta'n thie echey da.",,426.25,431.11,asr,90,426.25,431.11
 085745-s083,,oh ta t'ou kiart c'raad ta'n thie echey da,"Oh ta, t'ou kiart, c'raad ta'n thie echey da?",,432.12,435.62,asr,79,432.12,435.62
-085745-s084,,Just say.,Just say.,en,437.45,438.12,asr,58,437.45,438.12
+085745-s084,,Just say.,Just say.,en,437.45,438.12,asr,,437.45,438.12
 085745-s085,,"Well, I don't know either.","Well, I don't know either.",en,438.79,439.87,asr,,438.79,439.87
 085745-s086,,well cha nel fys ayms noadyr,"Well, cha nel fys ayms noadyr.",,446.70,448.80,asr,94,446.70,448.80
 085745-s087,,well cha s'aym's noadyr,"Well, cha s'aym's noadyr.",,450.00,450.90,asr,84,450.00,450.90
@@ -264,9 +264,9 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 085745-s263,,choud's and so,Choud's and so,mixed,1306.16,1307.30,asr,32,1306.16,1307.30
 085745-s264,,Smashing.,Smashing.,en,1308.13,1308.67,asr,,1308.13,1308.67
 085745-s265,,s'mie shen s'mie shen,"S'mie shen, S'mie shen,",,1311.90,1313.88,asr,94,1311.90,1313.88
-085745-s266,,How just say?,How just say?,en,1315.12,1315.90,asr,23,1315.12,1315.90
-085745-s267,,Smashan?,Smashan?,en,1316.29,1316.98,asr,49,1316.29,1316.98
-085745-s268,,Thanks.,Thanks.,en,1316.98,1317.52,asr,67,1316.98,1317.52
+085745-s266,,How just say?,How just say?,en,1315.12,1315.90,asr,,1315.12,1315.90
+085745-s267,,Smashan?,Smashan?,en,1316.29,1316.98,asr,,1316.29,1316.98
+085745-s268,,Thanks.,Thanks.,en,1316.98,1317.52,asr,,1316.98,1317.52
 085745-s269,,s'mie shen gura mie ayd,"S'mie shen, gura mie ayd.",,1324.06,1325.86,asr,96,1324.06,1325.86
 085745-s270,,s'mie shen gura mie ayd,"S'mie shen, gura mie ayd.",,1326.58,1327.69,asr,93,1326.58,1327.69
 085745-s271,,How would you say smashing thanks?,How would you say smashing thanks?,en,1328.78,1330.67,asr,,1328.78,1330.67
@@ -297,7 +297,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 085745-s296,,ta graih echey er y ven,"ta graih echey er y ven,",,1437.67,1439.81,asr,91,1437.67,1439.81
 085745-s297,,ta beaghey ayns y cholloo,Ta beaghey ayns y cholloo.,,1440.50,1442.60,asr,71,1440.50,1442.60
 085745-s298,,t'eh mie dy liooar ta graih echey er y ven ta beaghey ayns y chondoo,"T'eh mie dy liooar, ta graih echey er y ven, ta beaghey ayns y chondoo.",,1444.05,1448.61,asr,95,1444.05,1448.61
-085745-s299,,"Aw, just say,","Aw, just say,",en,1450.74,1451.64,asr,65,1450.74,1451.64
+085745-s299,,"Aw, just say,","Aw, just say,",en,1450.74,1451.64,asr,,1450.74,1451.64
 085745-s300,,He's good enough.,He's good enough.,en,1452.85,1453.87,asr,,1452.85,1453.87
 085745-s301,,He loves the woman who lives in the condo above him.,He loves the woman who lives in the condo above him.,en,1454.63,1457.76,asr,,1454.63,1457.76
 085745-s302,,t'eh mie dy liooar,"T'eh mie dy liooar,",,1470.42,1471.62,asr,92,1470.42,1471.62

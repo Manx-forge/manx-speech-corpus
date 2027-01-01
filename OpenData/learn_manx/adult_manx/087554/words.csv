@@ -5,8 +5,8 @@ line,idx,word,start,end,status,confidence
 0,3,revision,2.98,3.43,aligned,
 0,4,session,3.43,3.91,aligned,
 0,5,for,4.18,4.33,aligned,
-0,6,keim,4.39,4.84,aligned,91
-0,7,jees,4.84,5.26,aligned,96
+0,6,keim,4.39,4.84,aligned,
+0,7,jees,4.84,5.26,aligned,
 0,8,Lazun,5.38,5.95,aligned,
 0,9,"Nenjegg,",5.95,6.55,aligned,
 0,10,Lesson,7.27,7.57,aligned,
@@ -637,9 +637,9 @@ line,idx,word,start,end,status,confidence
 100,2,costal,532.69,533.20,aligned,93
 101,0,choud's,535.65,536.25,aligned,27
 101,1,eh,536.25,536.61,aligned,22
-102,0,It,537.41,537.53,aligned,72
-102,1,cost,537.56,537.92,aligned,93
-102,2,pound.,538.46,539.06,aligned,81
+102,0,It,537.41,537.53,aligned,
+102,1,cost,537.56,537.92,aligned,
+102,2,pound.,538.46,539.06,aligned,
 103,0,te,546.19,546.40,aligned,37
 103,1,costal,546.46,547.06,aligned,93
 103,2,tree,547.18,547.57,aligned,86
@@ -1845,7 +1845,7 @@ line,idx,word,start,end,status,confidence
 296,4,yes?,1549.93,1550.56,aligned,
 297,0,ta,1553.80,1554.31,aligned,96
 297,1,ta,1554.94,1555.39,aligned,96
-298,0,Yes.,1557.10,1557.64,aligned,63
+298,0,Yes.,1557.10,1557.64,aligned,
 299,0,but,1558.03,1558.18,aligned,63
 299,1,we,1558.18,1558.27,aligned,18
 299,2,want,1558.27,1558.60,aligned,58

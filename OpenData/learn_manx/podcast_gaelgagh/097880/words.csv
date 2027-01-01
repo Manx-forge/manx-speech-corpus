@@ -15,7 +15,7 @@ line,idx,word,start,end,status,confidence
 1,1,mee,7.81,8.11,aligned,94
 1,2,cheh,8.11,8.68,aligned,81
 2,0,jea,10.41,10.80,aligned,92
-3,0,Eeap.,11.23,11.56,aligned,16
+3,0,Eeap.,11.23,11.56,aligned,
 4,0,agh,11.98,12.46,aligned,90
 4,1,ta,13.09,13.30,aligned,95
 4,2,mee,13.30,13.78,aligned,94
@@ -221,7 +221,7 @@ line,idx,word,start,end,status,confidence
 42,5,hinshey,117.47,117.98,aligned,93
 43,0,ec,118.12,118.30,aligned,96
 43,1,slaynt,118.30,118.72,aligned,89
-44,0,"So,",119.08,119.44,aligned,98
+44,0,"So,",119.08,119.44,aligned,
 45,0,How,120.56,120.69,aligned,
 45,1,would,120.69,120.83,aligned,
 45,2,you,121.14,121.38,aligned,
@@ -284,7 +284,7 @@ line,idx,word,start,end,status,confidence
 52,6,bridge,149.66,150.05,aligned,
 52,7,end,150.32,150.47,aligned,
 53,0,So,150.71,150.89,aligned,
-53,1,droghad,150.89,151.34,aligned,95
+53,1,droghad,150.89,151.34,aligned,
 53,2,is,151.73,151.91,aligned,
 53,3,bridge,151.91,152.39,aligned,
 53,4,and,152.57,152.96,aligned,
@@ -494,7 +494,7 @@ line,idx,word,start,end,status,confidence
 88,5,as,280.55,280.73,aligned,21
 88,6,thie-lhionney,280.82,281.69,aligned,81
 89,0,thie-lhionney,282.55,283.48,aligned,85
-90,0,Liona.,283.84,284.32,aligned,30
+90,0,Liona.,283.84,284.32,aligned,
 91,0,shen,284.49,284.73,aligned,95
 91,1,eh,284.73,284.88,aligned,95
 91,2,thie,285.21,285.66,aligned,96

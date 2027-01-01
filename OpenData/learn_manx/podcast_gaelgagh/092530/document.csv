@@ -24,7 +24,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 092530-s023,Speaker 1,ta,Ta.,,55.20,55.65,asr,86,55.20,55.65
 092530-s024,Speaker 1,yes,Yes.,,56.48,56.88,asr,29,56.48,56.88
 092530-s025,Speaker 1,vel ta good ta,"Vel, ta good, ta,",,58.03,60.28,asr,63,58.03,60.28
-092530-s026,Speaker 1,Its very big.,Its very big.,en,61.65,62.58,asr,93,61.65,62.58
+092530-s026,Speaker 1,Its very big.,Its very big.,en,61.65,62.58,asr,,61.65,62.58
 092530-s027,Speaker 2,ta,Ta,,63.27,63.69,asr,47,63.27,63.69
 092530-s028,Speaker 1,gard,"Gard,",mixed,63.94,64.33,asr,15,63.94,64.33
 092530-s029,Speaker 1,Very big?,Very big?,en,64.99,65.62,asr,,64.99,65.62
@@ -79,10 +79,10 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 092530-s078,Speaker 2,erlhiam dy,Erlhiam dy,,163.39,164.05,asr,74,163.39,164.05
 092530-s079,Speaker 1,Good.,Good.,en,164.35,164.71,asr,,164.35,164.71
 092530-s080,Speaker 1,I think that it is.,I think that it is.,en,165.19,166.75,asr,,165.19,166.75
-092530-s081,Speaker 1,Eyes but the queshtion foym.,Eyes but the queshtion foym.,en,167.64,169.50,asr,84,167.64,169.50
+092530-s081,Speaker 1,Eyes but the queshtion foym.,Eyes but the queshtion foym.,en,167.64,169.50,asr,,167.64,169.50
 092530-s082,Speaker 2,er lhiam dy vel,Er lhiam dy vel.,,173.14,175.12,asr,60,173.14,175.12
-092530-s083,Speaker 1,"Beat,","Beat,",en,175.71,175.98,asr,13,175.71,175.98
-092530-s084,Speaker 1,White.,White.,en,178.03,178.45,asr,23,178.03,178.45
+092530-s083,Speaker 1,"Beat,","Beat,",en,175.71,175.98,asr,,175.71,175.98
+092530-s084,Speaker 1,White.,White.,en,178.03,178.45,asr,,178.03,178.45
 092530-s085,Speaker 2,ben,Ben.,,178.92,179.25,asr,74,178.92,179.25
 092530-s086,Speaker 1,Excellent.,Excellent.,en,179.70,180.30,asr,,179.70,180.30
 092530-s087,Speaker 1,So I think that it's white.,So I think that it's white.,en,180.45,181.86,asr,,180.45,181.86
@@ -119,7 +119,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 092530-s118,Speaker 1,ec slaynt nagh vel thie eck ayns jurby,"Ec slaynt, Nagh vel thie eck ayns Jurby?",,237.85,240.43,asr,95,237.85,240.43
 092530-s119,Speaker 1,How would you apply?,How would you apply?,en,241.73,242.30,asr,,241.73,242.30
 092530-s120,Speaker 1,"Yes, she works in Port St Mary now, but she's still got a house in Jerby.","Yes, she works in Port St Mary now, but she's still got a house in Jerby.",en,243.59,248.15,asr,,243.59,248.15
-092530-s121,Speaker 1,Yes.,Yes.,en,250.01,250.43,asr,72,250.01,250.43
+092530-s121,Speaker 1,Yes.,Yes.,en,250.01,250.43,asr,,250.01,250.43
 092530-s122,Speaker 3,ta,Ta.,,251.00,251.15,asr,62,251.00,251.15
 092530-s123,Speaker 1,She works in Port St Mary now.,She works in Port St Mary now.,en,251.85,253.77,asr,,251.85,253.77
 092530-s124,Speaker 3,t'ee gobbragh ayns purt le moirrey nish,T'ee gobbragh ayns Purt le Moirrey nish.,,254.94,258.03,asr,94,254.94,258.03
@@ -134,8 +134,8 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 092530-s133,Speaker 3,ta t'ee gobbragh ayns purt le moirrey nish,"Ta, T'ee gobbragh ayns Purt le Moirrey nish.",,275.33,278.72,asr,96,275.33,278.72
 092530-s134,Speaker 3,agh ta thie ta foast thie ayns jurby,Agh ta thie ta foast thie ayns Jurby,,279.75,285.81,asr,77,279.75,285.81
 092530-s135,Speaker 1,gard agh ta foast thie eck ayns jurby,"Gard, agh ta foast thie eck ayns Jurby.",,285.98,289.01,asr,94,285.98,289.01
-092530-s136,Speaker 1,Howt ask dys coffee is wanting coffee?,Howt ask dys coffee is wanting coffee?,en,289.49,292.64,asr,76,289.49,292.64
-092530-s137,Speaker 3,Well.,Well.,en,294.04,294.37,asr,57,294.04,294.37
+092530-s136,Speaker 1,Howt ask dys coffee is wanting coffee?,Howt ask dys coffee is wanting coffee?,en,289.49,292.64,asr,,289.49,292.64
+092530-s137,Speaker 3,Well.,Well.,en,294.04,294.37,asr,,294.04,294.37
 092530-s138,Speaker 1,she,She,,294.60,294.90,asr,89,294.60,294.90
 092530-s139,Speaker 1,wanting,wanting,,295.66,296.05,asr,38,295.66,296.05
 092530-s140,Speaker 3,geearree caffee,Geearree caffee?,,296.56,298.06,asr,87,296.56,298.06
@@ -162,7 +162,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 092530-s161,Speaker 1,Is she drinking?,Is she drinking?,en,328.23,328.89,asr,,328.23,328.89
 092530-s162,Speaker 1,How would you reply?,How would you reply?,en,329.61,330.36,asr,,329.61,330.36
 092530-s163,Speaker 1,"No, she hasn't got a drink.","No, she hasn't got a drink.",en,330.60,333.36,asr,,330.60,333.36
-092530-s164,Speaker 1,"Now the word for a drink, a noun in Manx is Jough.","Now the word for a drink, a noun in Manx is Jough.",en,333.96,337.92,asr,96,333.96,337.92
+092530-s164,Speaker 1,"Now the word for a drink, a noun in Manx is Jough.","Now the word for a drink, a noun in Manx is Jough.",en,333.96,337.92,asr,,333.96,337.92
 092530-s165,Speaker 1,yn awin,yn awin.,,338.76,340.47,asr,11,338.76,340.47
 092530-s166,Speaker 1,jough,Jough.,,341.16,341.64,asr,96,341.16,341.64
 092530-s167,Speaker 1,"Okay, so how would you reply, ""No, she hasn't got a drink""?","Okay, so how would you reply, ""No, she hasn't got a drink""?",en,342.50,346.19,asr,,342.50,346.19
@@ -180,7 +180,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 092530-s179,Speaker 2,ta,Ta.,,368.82,369.27,asr,62,368.82,369.27
 092530-s180,Speaker 2,ta mee cappan jannoo,Ta mee cappan jannoo.,,372.07,373.75,asr,66,372.07,373.75
 092530-s181,Speaker 1,well tammy cappan would mean i am cappan,"Well, Tammy Cappan would mean I am cappan.",mixed,374.20,376.78,asr,37,374.20,376.78
-092530-s182,Speaker 1,You want to say I've got a cappan.,You want to say I've got a cappan.,en,376.78,378.73,asr,63,376.78,378.73
+092530-s182,Speaker 1,You want to say I've got a cappan.,You want to say I've got a cappan.,en,376.78,378.73,asr,,376.78,378.73
 092530-s183,Speaker 1,ta mee at me,ta mee at me.,mixed,379.66,380.77,asr,24,379.66,380.77
 092530-s184,Speaker 1,"Te cappuccino, Em.","Te cappuccino, Em.",en,382.45,383.56,asr,,382.45,383.56
 092530-s185,Speaker 1,Good.,Good.,en,383.74,384.13,asr,,383.74,384.13

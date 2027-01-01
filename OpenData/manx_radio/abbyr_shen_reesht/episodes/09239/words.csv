@@ -963,9 +963,9 @@ line,idx,word,start,end,status,confidence
 108,11,shen,503.24,503.45,aligned,97
 108,12,ellyneyryn,503.51,504.14,aligned,96
 108,13,ta,504.35,504.77,aligned,83
-109,0,new,506.06,506.33,aligned,58
-109,1,ellyneyryn,506.54,507.32,aligned,95
-109,2,laaoil.,507.71,508.34,aligned,96
+109,0,new,506.06,506.33,aligned,
+109,1,ellyneyryn,506.54,507.32,aligned,
+109,2,laaoil.,507.71,508.34,aligned,
 110,0,cha,508.34,508.58,aligned,97
 110,1,nee,508.58,508.85,aligned,97
 110,2,shen,508.97,509.33,aligned,96
@@ -1042,8 +1042,8 @@ line,idx,word,start,end,status,confidence
 117,2,challo,540.74,541.19,aligned,21
 117,3,aym,541.34,541.64,aligned,95
 118,0,mandela,541.79,542.54,aligned,96
-119,0,the,544.98,545.16,aligned,24
-119,1,Wiggynnagh.,545.16,545.70,aligned,66
+119,0,the,544.98,545.16,aligned,
+119,1,Wiggynnagh.,545.16,545.70,aligned,
 120,0,fod,545.82,546.39,aligned,45
 120,1,gra,546.45,546.87,aligned,96
 120,2,aym,547.32,547.80,aligned,96
@@ -1317,7 +1317,7 @@ line,idx,word,start,end,status,confidence
 150,9,drushtey,699.77,700.13,aligned,48
 150,10,son,700.16,700.43,aligned,77
 150,11,sambyl,700.43,700.94,aligned,79
-151,0,Liverpool.,702.17,702.59,aligned,88
+151,0,Liverpool.,702.17,702.59,aligned,
 152,0,fillym,702.59,702.89,aligned,96
 152,1,annagh,702.89,703.13,aligned,29
 152,2,olkys,703.13,703.46,aligned,78
@@ -3691,8 +3691,8 @@ line,idx,word,start,end,status,confidence
 382,11,island,1811.07,1811.34,aligned,
 382,12,from,1811.49,1811.61,aligned,
 382,13,just,1811.61,1811.82,aligned,
-382,14,ta,1811.97,1812.06,aligned,6
-382,15,mee.,1812.75,1812.84,aligned,5
+382,14,ta,1811.97,1812.06,aligned,
+382,15,mee.,1812.75,1812.84,aligned,
 383,0,So,1814.19,1814.40,aligned,
 383,1,don't,1814.52,1814.70,aligned,
 383,2,be,1814.70,1814.82,aligned,

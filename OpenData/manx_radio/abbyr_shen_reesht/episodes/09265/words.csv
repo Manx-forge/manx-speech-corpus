@@ -61,7 +61,7 @@ line,idx,word,start,end,status,confidence
 7,0,oo,42.41,42.53,aligned,17
 7,1,geaishtagh,42.53,43.13,aligned,92
 7,2,rish,43.13,43.31,aligned,95
-8,0,Skiaull.,43.08,43.68,aligned,26
+8,0,Skiaull.,43.08,43.68,aligned,
 9,0,ta,50.95,51.01,aligned,79
 9,1,kiaull,51.22,51.58,aligned,96
 9,2,as,51.58,51.76,aligned,97
@@ -3362,8 +3362,8 @@ line,idx,word,start,end,status,confidence
 360,4,right,1605.80,1606.10,aligned,
 360,5,now,1606.10,1606.48,aligned,
 360,6,with,1606.69,1606.85,aligned,
-360,7,va,1606.85,1606.90,aligned,72
-360,8,shoh,1606.90,1607.09,aligned,72
+360,7,va,1606.85,1606.90,aligned,
+360,8,shoh,1606.90,1607.09,aligned,
 360,9,Superfast,1607.78,1608.43,aligned,
 360,10,Plus,1608.43,1608.64,aligned,
 360,11,Broadband.,1608.83,1609.52,aligned,
@@ -3381,8 +3381,8 @@ line,idx,word,start,end,status,confidence
 361,11,island,1613.47,1613.71,aligned,
 361,12,from,1613.89,1614.02,aligned,
 361,13,just,1614.02,1614.22,aligned,
-361,14,mee,1614.94,1615.12,aligned,70
-361,15,dy.,1615.12,1615.21,aligned,8
+361,14,mee,1614.94,1615.12,aligned,
+361,15,dy.,1615.12,1615.21,aligned,
 362,0,So,1616.60,1616.81,aligned,
 362,1,don't,1616.92,1617.11,aligned,
 362,2,be,1617.11,1617.22,aligned,

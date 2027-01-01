@@ -2542,9 +2542,9 @@ line,idx,word,start,end,status,confidence
 190,7,er,1057.75,1057.90,aligned,97
 190,8,radio,1057.90,1058.29,aligned,97
 190,9,vannin,1058.29,1058.68,aligned,97
-191,0,Am,1058.98,1059.19,aligned,97
-191,1,threejeig,1059.19,1059.76,aligned,96
-191,2,Sheyadhoght.,1059.76,1060.57,aligned,95
+191,0,Am,1058.98,1059.19,aligned,
+191,1,threejeig,1059.19,1059.76,aligned,
+191,2,Sheyadhoght.,1059.76,1060.57,aligned,
 192,0,ta,1062.35,1062.46,aligned,90
 192,1,chyndaays,1062.46,1063.01,aligned,95
 192,2,sy,1063.01,1063.12,aligned,97
@@ -3988,8 +3988,8 @@ line,idx,word,start,end,status,confidence
 301,11,island,1698.19,1698.43,aligned,
 301,12,from,1698.61,1698.73,aligned,
 301,13,just,1698.73,1698.94,aligned,
-301,14,ny,1699.66,1699.78,aligned,17
-301,15,hie.,1700.08,1700.23,aligned,62
+301,14,ny,1699.66,1699.78,aligned,
+301,15,hie.,1700.08,1700.23,aligned,
 302,0,So,1701.28,1701.49,aligned,
 302,1,don't,1701.64,1701.82,aligned,
 302,2,be,1701.82,1701.94,aligned,

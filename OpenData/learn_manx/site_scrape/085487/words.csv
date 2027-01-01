@@ -2,8 +2,8 @@ line,idx,word,start,end,status,confidence
 0,0,lessoon,0.30,0.75,aligned,87
 0,1,tree,0.75,1.05,aligned,85
 0,2,feed,1.05,1.50,aligned,91
-1,0,Lesson,2.42,2.66,aligned,41
-1,1,sichtee.,2.66,3.20,aligned,9
+1,0,Lesson,2.42,2.66,aligned,
+1,1,sichtee.,2.66,3.20,aligned,
 2,0,my,4.35,4.50,aligned,96
 2,1,hwoaie,4.50,4.89,aligned,73
 3,0,my,6.03,6.21,aligned,82
@@ -94,7 +94,7 @@ line,idx,word,start,end,status,confidence
 30,4,nakin,63.80,64.28,aligned,95
 31,0,ching,66.86,67.25,aligned,69
 32,0,shiar,68.26,68.80,aligned,74
-33,0,symoneeal.,70.33,71.02,aligned,14
+33,0,symoneeal.,70.33,71.02,aligned,
 34,0,vel,73.44,73.62,aligned,97
 34,1,fys,73.62,73.86,aligned,97
 34,2,ayd,73.86,74.01,aligned,96

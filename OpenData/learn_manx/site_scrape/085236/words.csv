@@ -76,7 +76,7 @@ line,idx,word,start,end,status,confidence
 13,3,ee,47.35,47.53,aligned,68
 13,4,ceau,47.68,48.13,aligned,95
 13,5,sniaghtey,48.13,49.03,aligned,93
-14,0,Anyway.,50.53,50.98,aligned,48
+14,0,Anyway.,50.53,50.98,aligned,
 15,0,It's,51.63,51.78,aligned,
 15,1,not,51.78,52.14,aligned,
 15,2,snowing.,52.14,52.59,aligned,
@@ -89,8 +89,8 @@ line,idx,word,start,end,status,confidence
 17,0,bwooise,58.45,58.81,aligned,59
 17,1,da,58.93,59.05,aligned,70
 17,2,jee,59.05,59.62,aligned,68
-18,0,Thank,61.08,61.32,aligned,25
-18,1,"god,",61.44,61.80,aligned,60
+18,0,Thank,61.08,61.32,aligned,
+18,1,"god,",61.44,61.80,aligned,
 19,0,bwooise,62.65,63.01,aligned,83
 19,1,da,63.13,63.22,aligned,78
 19,2,jee,63.22,63.70,aligned,77

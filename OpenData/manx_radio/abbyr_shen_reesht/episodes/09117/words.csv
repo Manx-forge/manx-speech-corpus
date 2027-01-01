@@ -2717,7 +2717,7 @@ line,idx,word,start,end,status,confidence
 356,5,nollick,1479.71,1480.46,aligned,96
 357,0,All,1483.65,1483.80,aligned,
 357,1,right.,1483.80,1484.13,aligned,
-358,0,Now.,1485.03,1485.33,aligned,79
+358,0,Now.,1485.03,1485.33,aligned,
 359,0,y,1485.63,1485.72,aligned,46
 360,0,cha,1487.11,1487.20,aligned,93
 360,1,nel,1487.20,1487.29,aligned,91
@@ -3578,7 +3578,7 @@ line,idx,word,start,end,status,confidence
 535,2,liooar,2082.69,2083.17,aligned,95
 535,3,ayns,2083.29,2083.53,aligned,96
 535,4,baarle,2083.53,2084.04,aligned,92
-536,0,So,2086.72,2087.09,aligned,97
+536,0,So,2086.72,2087.09,aligned,
 537,0,ta,2088.48,2088.66,aligned,94
 537,1,dagh,2088.66,2089.14,aligned,97
 537,2,cloieder,2089.20,2089.92,aligned,94
@@ -5813,8 +5813,8 @@ line,idx,word,start,end,status,confidence
 806,7,lhiu,3228.72,3228.93,aligned,75
 807,0,seshoonyn,3232.99,3233.32,aligned,28
 807,1,ashoon,3233.32,3233.50,aligned,53
-808,0,Radio,3237.52,3237.67,aligned,55
-808,1,bayrnane,3237.67,3237.94,aligned,6
+808,0,Radio,3237.52,3237.67,aligned,
+808,1,bayrnane,3237.67,3237.94,aligned,
 809,0,Don't,3238.83,3239.04,aligned,
 809,1,sit,3239.25,3239.34,aligned,
 809,2,in,3239.34,3239.46,aligned,
@@ -5847,7 +5847,7 @@ line,idx,word,start,end,status,confidence
 811,11,island,3249.42,3249.66,aligned,
 811,12,from,3249.84,3249.96,aligned,
 811,13,just,3249.96,3250.17,aligned,
-811,14,mee,3251.07,3251.16,aligned,70
+811,14,mee,3251.07,3251.16,aligned,
 812,0,dy,3252.57,3252.63,aligned,93
 813,0,So,3252.63,3252.72,aligned,
 813,1,don't,3252.87,3253.05,aligned,

@@ -8,8 +8,8 @@ line,idx,word,start,end,status,confidence
 2,2,nane,5.81,6.23,aligned,96
 2,3,lessoon,6.41,6.86,aligned,95
 2,4,queig-jeig,6.86,7.55,aligned,92
-3,0,Lesson,8.38,8.68,aligned,89
-3,1,fifteen.,8.68,9.37,aligned,85
+3,0,Lesson,8.38,8.68,aligned,
+3,1,fifteen.,8.68,9.37,aligned,
 4,0,How,12.03,12.18,aligned,
 4,1,would,12.18,12.36,aligned,
 4,2,you,12.36,12.45,aligned,
@@ -760,7 +760,7 @@ line,idx,word,start,end,status,confidence
 104,2,jeeaghyn,627.09,627.45,aligned,96
 104,3,er,627.45,627.63,aligned,97
 104,4,top,627.63,627.93,aligned,95
-105,0,Gear.,627.93,628.35,aligned,88
+105,0,Gear.,627.93,628.35,aligned,
 106,0,How,629.70,629.82,aligned,
 106,1,would,629.82,629.97,aligned,
 106,2,you,629.97,630.06,aligned,
@@ -776,11 +776,11 @@ line,idx,word,start,end,status,confidence
 107,2,jeeaghyn,644.86,645.28,aligned,95
 107,3,er,645.28,645.58,aligned,97
 107,4,top,645.58,645.88,aligned,95
-108,0,Gear.,645.88,646.30,aligned,95
+108,0,Gear.,645.88,646.30,aligned,
 109,0,jeeaghyn,647.02,647.53,aligned,90
 109,1,er,647.53,647.68,aligned,93
 109,2,top,647.68,647.92,aligned,84
-110,0,Gear.,647.92,648.31,aligned,80
+110,0,Gear.,647.92,648.31,aligned,
 111,0,How,649.62,649.77,aligned,
 111,1,to,649.77,649.86,aligned,
 111,2,"say,",649.86,650.25,aligned,

@@ -5,9 +5,9 @@ line,idx,word,start,end,status,confidence
 0,3,symoil,4.27,4.84,aligned,93
 0,4,nagh,4.84,5.11,aligned,97
 0,5,vel,5.11,5.41,aligned,97
-1,0,The,5.92,6.04,aligned,41
-1,1,Early,6.04,6.34,aligned,40
-1,2,Link,6.37,6.64,aligned,12
+1,0,The,5.92,6.04,aligned,
+1,1,Early,6.04,6.34,aligned,
+1,2,Link,6.37,6.64,aligned,
 2,0,county,6.65,7.31,aligned,58
 2,1,setters,7.88,8.36,aligned,13
 2,2,voish,8.36,8.72,aligned,91
@@ -197,7 +197,7 @@ line,idx,word,start,end,status,confidence
 54,2,erlhiam,121.61,122.09,aligned,61
 54,3,dy,122.64,122.72,aligned,95
 54,4,vel,122.72,122.94,aligned,95
-55,0,"So,",123.14,123.62,aligned,64
+55,0,"So,",123.14,123.62,aligned,
 56,0,ta,125.04,125.19,aligned,72
 56,1,ta,125.19,125.37,aligned,41
 57,0,shen,127.23,127.65,aligned,96
@@ -248,7 +248,7 @@ line,idx,word,start,end,status,confidence
 64,2,ta,158.91,159.03,aligned,93
 64,3,mee,159.03,159.18,aligned,92
 64,4,toiggal,159.18,159.57,aligned,90
-65,0,"Yeah,",159.57,159.69,aligned,64
+65,0,"Yeah,",159.57,159.69,aligned,
 66,0,dy,160.71,160.83,aligned,71
 66,1,row,161.49,161.88,aligned,93
 66,2,ooilley,162.00,162.48,aligned,66
@@ -291,7 +291,7 @@ line,idx,word,start,end,status,confidence
 71,3,cleveland,184.31,184.85,aligned,55
 72,0,"Yeah,",185.01,185.22,aligned,
 72,1,yeah.,185.55,185.70,aligned,
-73,0,"Yes,",187.08,187.32,aligned,36
+73,0,"Yes,",187.08,187.32,aligned,
 74,0,gura,189.22,189.34,aligned,63
 74,1,mie,189.34,189.47,aligned,71
 74,2,ayd,189.47,189.56,aligned,24

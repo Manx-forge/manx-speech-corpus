@@ -455,8 +455,8 @@ line,idx,word,start,end,status,confidence
 66,0,goll,263.30,263.51,aligned,67
 66,1,as,263.51,263.69,aligned,84
 66,2,gac,263.69,264.11,aligned,66
-67,0,Back,263.72,264.05,aligned,12
-67,1,in.,264.05,264.20,aligned,14
+67,0,Back,263.72,264.05,aligned,
+67,1,in.,264.05,264.20,aligned,
 68,0,ta,273.19,273.34,aligned,97
 68,1,mee,273.34,273.52,aligned,97
 68,2,jeeaghyn,273.64,274.06,aligned,96
@@ -1929,7 +1929,7 @@ line,idx,word,start,end,status,confidence
 227,11,island,944.90,945.14,aligned,
 227,12,from,945.32,945.44,aligned,
 227,13,just,945.44,945.65,aligned,
-227,14,mee,946.55,946.64,aligned,68
+227,14,mee,946.55,946.64,aligned,
 228,0,dy,948.02,948.08,aligned,72
 229,0,So,948.08,948.20,aligned,
 229,1,don't,948.35,948.53,aligned,

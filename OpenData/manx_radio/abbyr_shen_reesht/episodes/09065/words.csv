@@ -458,7 +458,7 @@ line,idx,word,start,end,status,confidence
 45,7,eu,255.81,255.99,aligned,97
 46,0,inshyms,257.49,258.00,aligned,39
 46,1,doo,258.06,258.48,aligned,80
-47,0,Syree.,259.14,259.80,aligned,35
+47,0,Syree.,259.14,259.80,aligned,
 48,0,reddyn,261.24,261.62,aligned,88
 49,0,haghyr,263.45,263.84,aligned,73
 49,1,jees,264.68,265.04,aligned,97
@@ -1797,8 +1797,8 @@ line,idx,word,start,end,status,confidence
 250,4,slattyn,1085.44,1086.25,aligned,47
 250,5,jannoo,1086.52,1087.00,aligned,95
 250,6,rea,1087.00,1087.57,aligned,97
-251,0,So,1089.18,1089.78,aligned,88
-251,1,"lhannee,",1090.38,1091.13,aligned,22
+251,0,So,1089.18,1089.78,aligned,
+251,1,"lhannee,",1090.38,1091.13,aligned,
 252,0,shoh,1092.59,1092.94,aligned,97
 252,1,seyrey,1093.04,1093.61,aligned,74
 252,2,lhannee,1094.30,1094.92,aligned,95
@@ -4696,7 +4696,7 @@ line,idx,word,start,end,status,confidence
 595,3,berchid,2636.93,2637.59,aligned,77
 595,4,dauesyn,2637.59,2638.10,aligned,50
 595,5,reesht,2638.10,2638.64,aligned,96
-596,0,"Ohrinnagh,",2640.02,2640.92,aligned,20
+596,0,"Ohrinnagh,",2640.02,2640.92,aligned,
 597,0,insh,2641.86,2642.28,aligned,95
 597,1,dooin,2642.37,2642.70,aligned,97
 598,0,cha,2643.27,2643.42,aligned,68
@@ -4869,7 +4869,7 @@ line,idx,word,start,end,status,confidence
 618,11,or,2724.92,2725.13,aligned,
 618,12,click,2725.25,2725.46,aligned,
 618,13,shure.com.,2725.46,2726.06,aligned,
-619,0,Oh.,2728.91,2728.97,aligned,17
+619,0,Oh.,2728.91,2728.97,aligned,
 620,0,Terms,2729.37,2729.61,aligned,
 620,1,and,2729.61,2729.70,aligned,
 620,2,conditions,2729.70,2730.12,aligned,

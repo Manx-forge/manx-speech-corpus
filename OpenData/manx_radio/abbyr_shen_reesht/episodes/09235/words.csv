@@ -937,9 +937,9 @@ line,idx,word,start,end,status,confidence
 106,2,albym,468.12,468.45,aligned,96
 106,3,noa,468.45,468.75,aligned,97
 106,4,enmyssit,468.78,469.50,aligned,92
-107,0,Too,471.18,471.45,aligned,95
-107,1,doss,471.45,471.87,aligned,95
-107,2,Down.,471.87,472.23,aligned,95
+107,0,Too,471.18,471.45,aligned,
+107,1,doss,471.45,471.87,aligned,
+107,2,Down.,471.87,472.23,aligned,
 108,0,erlhiams,472.62,473.07,aligned,92
 108,1,red,473.43,473.61,aligned,87
 108,2,ennagh,473.61,473.85,aligned,84
@@ -3770,8 +3770,8 @@ line,idx,word,start,end,status,confidence
 380,11,island,1769.52,1769.73,aligned,
 380,12,from,1769.91,1770.03,aligned,
 380,13,just,1770.03,1770.27,aligned,
-380,14,y,1771.23,1771.26,aligned,6
-380,15,slane.,1771.92,1772.10,aligned,5
+380,14,y,1771.23,1771.26,aligned,
+380,15,slane.,1771.92,1772.10,aligned,
 381,0,So,1772.61,1772.82,aligned,
 381,1,don't,1772.94,1773.12,aligned,
 381,2,be,1773.12,1773.27,aligned,

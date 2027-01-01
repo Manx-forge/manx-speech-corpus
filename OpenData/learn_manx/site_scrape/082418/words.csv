@@ -15,7 +15,7 @@ line,idx,word,start,end,status,confidence
 3,0,by,8.76,8.88,aligned,77
 3,1,vie,8.88,9.21,aligned,75
 3,2,lhiam,9.23,9.60,aligned,84
-4,0,Yes.,10.66,11.11,aligned,66
+4,0,Yes.,10.66,11.11,aligned,
 5,0,by,12.26,12.32,aligned,61
 5,1,vie,12.32,12.62,aligned,63
 5,2,lhiam,12.62,12.92,aligned,86
@@ -78,8 +78,8 @@ line,idx,word,start,end,status,confidence
 16,0,she,52.88,53.27,aligned,84
 16,1,dty,53.27,53.42,aligned,80
 16,2,vea,53.42,53.84,aligned,92
-17,0,You're,55.07,55.25,aligned,22
-17,1,welcome.,55.25,55.61,aligned,26
+17,0,You're,55.07,55.25,aligned,
+17,1,welcome.,55.25,55.61,aligned,
 18,0,she,56.82,57.21,aligned,50
 18,1,dty,57.21,57.33,aligned,50
 18,2,vea,57.33,57.72,aligned,64

@@ -47,7 +47,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09021-s046,Speaker 2,creneash,Creneash?,,155.89,156.40,asr,92,155.89,156.40
 09021-s047,Speaker 2,ta,Ta.,,156.40,156.79,asr,95,156.40,156.79
 09021-s048,Speaker 2,kitty ealish,Kitty Ealish.,,156.94,158.11,asr,93,156.94,158.11
-09021-s049,Speaker 5,Oh,Oh,en,160.50,160.56,asr,31,160.50,160.56
+09021-s049,Speaker 5,Oh,Oh,en,160.50,160.56,asr,,160.50,160.56
 09021-s050,Speaker 2,jus nane t'ou mooar nagh vel,"Jus nane, t'ou mooar, Nagh vel?",,160.74,163.65,asr,90,160.74,163.65
 09021-s051,Speaker 5,well,Well.,,164.44,165.01,asr,29,164.44,165.01
 09021-s052,Speaker 2,feer vie,Feer vie.,,166.32,166.92,asr,96,166.32,166.92
@@ -55,7 +55,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09021-s054,Speaker 2,ta gaelg eck,Ta Gaelg eck.,,170.73,171.45,asr,96,170.73,171.45
 09021-s055,Speaker 2,vel,Vel?,,171.45,171.72,asr,96,171.45,171.72
 09021-s056,Speaker 2,cre oddys oo gra,Cre oddys oo gra,,171.96,172.95,asr,96,171.96,172.95
-09021-s057,Speaker 3,Tripoli?,Tripoli?,en,172.99,173.59,asr,35,172.99,173.59
+09021-s057,Speaker 3,Tripoli?,Tripoli?,en,172.99,173.59,asr,,172.99,173.59
 09021-s058,Speaker 2,row,Row?,,174.99,175.31,asr,21,174.99,175.31
 09021-s059,Speaker 3,t'ou jannoo obbyr feer vie,T'ou jannoo obbyr feer vie.,,176.22,179.97,asr,87,176.22,179.97
 09021-s060,Speaker 3,ta mee toiggal,Ta mee toiggal.,,180.96,181.77,asr,96,180.96,181.77
@@ -168,7 +168,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09021-s167,Speaker 2,cre'n fillym s'laik lhiat,Cre'n fillym s'laik lhiat?,,443.26,444.79,asr,96,443.26,444.79
 09021-s168,Speaker 2,vel oo er nakin mie erbee er y gherrid,Vel oo er nakin mie erbee er y gherrid?,,445.24,447.13,asr,95,445.24,447.13
 09021-s169,Speaker 4,foddee eh,Foddee eh,,451.33,451.81,asr,58,451.33,451.81
-09021-s170,Speaker 2,Home.,Home.,en,453.63,454.17,asr,69,453.63,454.17
+09021-s170,Speaker 2,Home.,Home.,en,453.63,454.17,asr,,453.63,454.17
 09021-s171,Speaker 2,cha nel mee er nakin shen,Cha nel mee er nakin shen.,,456.18,457.11,asr,93,456.18,457.11
 09021-s172,Speaker 3,vel shen,Vel shen?,,457.39,457.93,asr,64,457.39,457.93
 09021-s173,Speaker 3,nee carton tayrn,Nee Carton tayrn,,458.14,459.40,asr,56,458.14,459.40
@@ -219,7 +219,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09021-s218,Speaker 2,cre'n fillym mie dy liooar,Cre'n fillym mie dy liooar?,,604.97,606.53,asr,96,604.97,606.53
 09021-s219,Speaker 2,ta fys ayd cren aght t'eh gobbragh,Ta fys ayd cren aght t'eh gobbragh?,,607.34,609.08,asr,91,607.34,609.08
 09021-s220,Speaker 2,ealish,Ealish,,609.08,609.74,asr,96,609.08,609.74
-09021-s221,Speaker 2,the Mike.,the Mike.,en,611.01,611.61,asr,54,611.01,611.61
+09021-s221,Speaker 2,the Mike.,the Mike.,en,611.01,611.61,asr,,611.01,611.61
 09021-s222,Speaker 2,so ren mee cur gaelg,So ren mee cur Gaelg,,612.18,613.17,asr,94,612.18,613.17
 09021-s223,Speaker 2,lhiam yn chied seen reesht,lhiam yn chied seen reesht.,,617.04,619.56,asr,95,617.04,619.56
 09021-s224,Speaker 2,hug eh,Hug eh,,619.56,619.92,asr,38,619.56,619.92
@@ -258,7 +258,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09021-s257,Speaker 2,t'eh spooillit ee giu jee lhiams as ta patlag gra rieugh,"T'eh spooillit ee giu, Jee lhiams, as ta patlag gra, rieugh.",,736.53,743.94,asr,90,736.53,743.94
 09021-s258,Speaker 2,cha nel mee shickyr nee eh reagh lhisagh ve ayn agh t'eh red ennagh myr,"Cha nel mee shickyr, Nee eh reagh lhisagh ve ayn, agh t'eh red ennagh myr",,744.69,749.25,asr,94,744.69,749.25
 09021-s259,Speaker 2,shen t'eh meanal er reill,shen t'eh meanal er reill.,,750.66,754.98,asr,65,750.66,754.98
-09021-s260,Speaker 2,Actual rieugh.,Actual rieugh.,en,756.42,758.31,asr,71,756.42,758.31
+09021-s260,Speaker 2,Actual rieugh.,Actual rieugh.,en,756.42,758.31,asr,,756.42,758.31
 09021-s261,Speaker 2,cha nel shoh jeant jeh limonyn rieugh,Cha nel shoh jeant jeh Limonyn Rieugh?,,760.10,762.88,asr,81,760.10,762.88
 09021-s262,Speaker 2,ta,Ta.,,763.70,764.02,asr,97,763.70,764.02
 09021-s263,Speaker 2,s'laik lhiam bee as jough dooghyssagh,"S'laik lhiam, bee as jough dooghyssagh.",,765.08,767.48,asr,96,765.08,767.48
@@ -325,7 +325,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09021-s324,Speaker 3,va mee just clashtyn yn jees jeh ny,Va mee just clashtyn yn jees jeh ny,,945.42,948.66,asr,95,945.42,948.66
 09021-s325,Speaker 3,paart ayns shoh jannoo yn shenn shen,paart ayns shoh jannoo yn shenn shen.,,948.98,951.95,asr,57,948.98,951.95
 09021-s326,Speaker 2,well cha nel eh,"Well, cha nel eh.",,952.07,953.84,asr,36,952.07,953.84
-09021-s327,Speaker 3,Is,Is,en,953.74,953.86,asr,15,953.74,953.86
+09021-s327,Speaker 3,Is,Is,en,953.74,953.86,asr,,953.74,953.86
 09021-s328,Speaker 2,the ve jeant ve jeant ny share lhiam tra nagh row shiu geaishtagh,The ve jeant ve jeant ny share lhiam tra nagh row shiu geaishtagh.,,954.86,959.57,asr,93,954.86,959.57
 09021-s329,Speaker 2,agh neeym neeym cliaghtey as nee'm jeeaghyn er doo reesht,"Agh neeym neeym cliaghtey, as nee'm jeeaghyn er doo reesht.",,959.80,964.22,asr,92,959.80,964.22
 09021-s330,Speaker 2,tra v'eh ny share,Tra v'eh ny share.,,964.78,965.77,asr,85,964.78,965.77
@@ -346,7 +346,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09021-s345,Speaker 2,feer vie yindyssagh,Feer vie yindyssagh.,,1009.24,1010.89,asr,96,1009.24,1010.89
 09021-s346,Speaker 2,cre elley ayn ny cur vel enn ayds er,Cre elley ayn ny cur vel enn ayds er,,1011.71,1014.38,asr,54,1011.71,1014.38
 09021-s347,Speaker 2,cha nhione dhyt,Cha nhione dhyt?,,1015.27,1016.12,asr,71,1015.27,1016.12
-09021-s348,Speaker 3,"Well hop toonay, put in the Foddee.","Well hop toonay, put in the Foddee.",en,1016.49,1019.07,asr,4,1016.49,1019.07
+09021-s348,Speaker 3,"Well hop toonay, put in the Foddee.","Well hop toonay, put in the Foddee.",en,1016.49,1019.07,asr,,1016.49,1019.07
 09021-s349,Speaker 2,yn fer shen feer liauyr shen,"Yn fer shen feer liauyr, Shen",,1019.79,1021.32,asr,70,1019.79,1021.32
 09021-s350,Speaker 3,radio,Radio.,mixed,1023.07,1023.37,asr,90,1023.07,1023.37
 09021-s351,Speaker 2,shen eh,Shen eh.,,1023.51,1024.05,asr,80,1023.51,1024.05
@@ -363,7 +363,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09021-s362,Speaker 4,cha nel,Cha nel.,,1054.13,1054.37,asr,44,1054.13,1054.37
 09021-s363,Speaker 2,cha nel,Cha nel.,,1054.49,1054.82,asr,97,1054.49,1054.82
 09021-s364,Speaker 2,well ta shen meanal graveyard,"Well, ta shen Meanal Graveyard",,1055.09,1057.67,asr,94,1055.09,1057.67
-09021-s365,Speaker 4,Preacheen.,Preacheen.,en,1058.99,1059.33,asr,20,1058.99,1059.33
+09021-s365,Speaker 4,Preacheen.,Preacheen.,en,1058.99,1059.33,asr,,1058.99,1059.33
 09021-s366,Speaker 2,ta'n fillym shoh feer chooie son yn imbagh shoh son te,"Ta'n fillym shoh feer chooie son yn imbagh shoh, son te.",,1061.14,1066.81,asr,97,1061.14,1066.81
 09021-s367,Speaker 2,kind of spoyrt keayrt,Kind of spoyrt keayrt,mixed,1067.23,1068.91,asr,54,1067.23,1068.91
 09021-s368,Speaker 2,And film.,And film.,en,1070.30,1070.81,asr,,1070.30,1070.81
@@ -386,7 +386,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09021-s385,Speaker 2,cho aalin neeal as folliaghtagh,cho aalin neeal as folliaghtagh.,,1125.08,1128.20,asr,96,1125.08,1128.20
 09021-s386,Speaker 2,nagh ren peiagh erbee jeeaghyn er varroo,Nagh ren peiagh erbee jeeaghyn er varroo,,1128.53,1131.29,asr,97,1128.53,1131.29
 09021-s387,Speaker 2,yn vooinjer ayd,yn vooinjer ayd?,,1132.98,1133.82,asr,95,1132.98,1133.82
-09021-s388,Speaker 2,Balkazar.,Balkazar.,en,1134.30,1135.11,asr,15,1134.30,1135.11
+09021-s388,Speaker 2,Balkazar.,Balkazar.,en,1134.30,1135.11,asr,,1134.30,1135.11
 09021-s389,Speaker 2,va foast ourys ort,Va foast ourys ort.,,1136.38,1137.58,asr,97,1136.38,1137.58
 09021-s390,Speaker 2,cha dod cha dod mee tayrn my hooillyn vod feiy'n iu-jee dty hooillyn enmys dashed dy gheiney,"Cha dod, cha dod mee tayrn my hooillyn, vod feiy'n iu-jee dty hooillyn enmys dashed dy gheiney.",,1138.36,1147.03,asr,94,1138.36,1147.03
 09021-s391,Speaker 2,ren oo cur mee fo obbeeys,Ren oo cur mee fo obbeeys.,,1149.02,1150.61,asr,97,1149.02,1150.61
@@ -411,7 +411,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09021-s410,Speaker 3,baghey goll dys yn balley noght,baghey goll dys yn balley noght.,,1212.59,1214.66,asr,76,1212.59,1214.66
 09021-s411,Speaker 3,so erlhiam dy,So erlhiam dy,,1214.96,1217.93,asr,63,1214.96,1217.93
 09021-s412,Speaker 3,bee ad trimshagh nagh row ad son yn gamman lesh yn nah freggyrt,bee ad trimshagh nagh row ad son yn gamman lesh yn nah freggyrt.,,1219.04,1223.63,asr,89,1219.04,1223.63
-09021-s413,Speaker 2,Prosifer?,Prosifer?,en,1224.92,1225.16,asr,13,1224.92,1225.16
+09021-s413,Speaker 2,Prosifer?,Prosifer?,en,1224.92,1225.16,asr,,1224.92,1225.16
 09021-s414,Speaker 2,va,Va.,,1225.16,1225.32,asr,95,1225.16,1225.32
 09021-s415,Speaker 2,fer t'ou toiggal foddee,"Fer t'ou toiggal, Foddee",,1225.32,1226.90,asr,94,1225.32,1226.90
 09021-s416,Speaker 3,ren oo yn film johanna,Ren oo yn film Johanna,mixed,1227.09,1228.41,asr,90,1227.09,1228.41
@@ -489,12 +489,12 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09021-s488,Speaker 2,now player fys ec peiagh erbee,Now player fys ec peiagh erbee.,,1437.21,1439.82,asr,86,1437.21,1439.82
 09021-s489,Speaker 2,sailliu,Sailliu.,,1445.91,1446.48,asr,89,1445.91,1446.48
 09021-s490,Speaker 2,y boayl ennagh ayns shoh ta chris gra well c'red t'ou smooinaghtyn michael,"Y boayl ennagh ayns shoh, ta Chris gra, Well, c'red t'ou smooinaghtyn Michael",,1448.16,1453.95,asr,80,1448.16,1453.95
-09021-s491,Speaker 4,Adam's,Adam's,en,1455.92,1456.40,asr,14,1455.92,1456.40
+09021-s491,Speaker 4,Adam's,Adam's,en,1455.92,1456.40,asr,,1455.92,1456.40
 09021-s492,Speaker 2,un addam family,Un Addam family?,mixed,1456.51,1457.65,asr,59,1456.51,1457.65
 09021-s493,Speaker 2,vel uss rieau er nakin shen,Vel uss rieau er nakin shen?,,1457.68,1458.76,asr,90,1457.68,1458.76
 09021-s494,Speaker 2,ealish,Ealish?,,1458.76,1459.15,asr,96,1458.76,1459.15
 09021-s495,Speaker 4,cha nee,Cha nee?,,1460.06,1460.51,asr,52,1460.06,1460.51
-09021-s496,Speaker 2,Well.,Well.,en,1460.80,1461.19,asr,86,1460.80,1461.19
+09021-s496,Speaker 2,Well.,Well.,en,1460.80,1461.19,asr,,1460.80,1461.19
 09021-s497,Speaker 4,ta mee geearree,Ta mee geearree.,,1461.29,1461.92,asr,45,1461.29,1461.92
 09021-s498,Speaker 2,ta shen kiart dy liooar er,Ta shen kiart dy liooar er.,,1462.87,1464.79,asr,92,1462.87,1464.79
 09021-s499,Speaker 2,ta chris gra shen neesht,Ta Chris gra shen neesht.,,1465.77,1469.01,asr,95,1465.77,1469.01

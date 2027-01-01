@@ -722,8 +722,8 @@ line,idx,word,start,end,status,confidence
 68,6,Sullivan,355.36,355.78,aligned,
 68,7,as,355.81,356.08,aligned,
 68,8,Paul,356.08,356.38,aligned,
-68,9,Costain,356.38,356.95,aligned,96
-68,10,"lesh,",357.07,357.49,aligned,97
+68,9,Costain,356.38,356.95,aligned,
+68,10,"lesh,",357.07,357.49,aligned,
 68,11,Naomi,357.58,358.24,aligned,
 68,12,Cole.,358.27,358.69,aligned,
 69,0,the,358.65,358.74,aligned,81
@@ -885,7 +885,7 @@ line,idx,word,start,end,status,confidence
 86,4,ny,437.77,437.92,aligned,97
 86,5,dooyrt,437.92,438.31,aligned,97
 86,6,eh,438.31,438.52,aligned,97
-87,0,"Well,",439.12,439.42,aligned,97
+87,0,"Well,",439.12,439.42,aligned,
 88,0,my,440.18,440.36,aligned,70
 88,1,she,440.36,440.57,aligned,95
 88,2,shen,440.57,440.96,aligned,95
@@ -2069,9 +2069,9 @@ line,idx,word,start,end,status,confidence
 198,11,er,1010.46,1010.63,aligned,97
 198,12,radio,1010.63,1011.00,aligned,97
 198,13,vannin,1011.00,1011.38,aligned,97
-199,0,Am,1011.77,1011.87,aligned,97
-199,1,threejeig,1011.87,1012.40,aligned,95
-199,2,sheyadhoght,1012.40,1013.25,aligned,88
+199,0,Am,1011.77,1011.87,aligned,
+199,1,threejeig,1011.87,1012.40,aligned,
+199,2,sheyadhoght,1012.40,1013.25,aligned,
 200,0,va,1014.50,1014.59,aligned,89
 200,1,simon,1014.59,1014.98,aligned,96
 200,2,clarke,1014.98,1015.55,aligned,96
@@ -3611,8 +3611,8 @@ line,idx,word,start,end,status,confidence
 320,4,right,1673.47,1673.74,aligned,
 320,5,now,1673.74,1674.16,aligned,
 320,6,with,1674.34,1674.49,aligned,
-320,7,shoh,1674.49,1674.70,aligned,68
-320,8,as,1674.70,1674.79,aligned,81
+320,7,shoh,1674.49,1674.70,aligned,
+320,8,as,1674.70,1674.79,aligned,
 320,9,Superfast,1675.42,1676.08,aligned,
 320,10,Plus,1676.08,1676.29,aligned,
 320,11,Broadband.,1676.47,1677.16,aligned,

@@ -5,9 +5,9 @@ line,idx,word,start,end,status,confidence
 1,0,powered,2.04,2.40,aligned,
 1,1,by,2.43,2.67,aligned,
 1,2,shure,2.67,3.00,aligned,
-2,0,Reading,4.07,4.43,aligned,14
-2,1,over,4.43,4.55,aligned,17
-2,2,the,5.39,5.48,aligned,18
+2,0,Reading,4.07,4.43,aligned,
+2,1,over,4.43,4.55,aligned,
+2,2,the,5.39,5.48,aligned,
 3,0,shoh,7.28,7.55,aligned,97
 3,1,dy,7.76,7.82,aligned,56
 3,2,podcast,7.82,8.45,aligned,88
@@ -1890,8 +1890,8 @@ line,idx,word,start,end,status,confidence
 155,11,island,845.69,845.93,aligned,
 155,12,from,846.08,846.20,aligned,
 155,13,just,846.20,846.47,aligned,
-155,14,mee,846.47,846.56,aligned,73
-155,15,dy.,846.56,846.65,aligned,66
+155,14,mee,846.47,846.56,aligned,
+155,15,dy.,846.56,846.65,aligned,
 156,0,So,846.89,847.04,aligned,
 156,1,don't,849.11,849.29,aligned,
 156,2,be,849.29,849.41,aligned,

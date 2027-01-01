@@ -5,7 +5,7 @@ line,idx,word,start,end,status,confidence
 1,0,powered,2.07,2.43,aligned,
 1,1,by,2.46,2.70,aligned,
 1,2,shure,2.70,3.03,aligned,
-2,0,Ah.,8.72,8.84,aligned,22
+2,0,Ah.,8.72,8.84,aligned,
 3,0,shoh,14.13,14.61,aligned,97
 3,1,abbyr,14.76,15.03,aligned,97
 3,2,shen,15.03,15.33,aligned,97
@@ -658,9 +658,9 @@ line,idx,word,start,end,status,confidence
 86,2,er,490.13,490.28,aligned,98
 86,3,radio,490.28,490.64,aligned,97
 86,4,vannin,490.64,491.06,aligned,97
-87,0,Am,491.48,491.57,aligned,98
-87,1,threejeig,491.57,492.17,aligned,96
-87,2,sheyadhoght.,492.17,492.98,aligned,89
+87,0,Am,491.48,491.57,aligned,
+87,1,threejeig,491.57,492.17,aligned,
+87,2,sheyadhoght.,492.17,492.98,aligned,
 88,0,va,493.89,493.98,aligned,86
 88,1,jamys,493.98,494.34,aligned,97
 88,2,kinry,494.34,494.76,aligned,96
@@ -962,7 +962,7 @@ line,idx,word,start,end,status,confidence
 140,2,well,650.75,651.08,aligned,97
 140,3,aym,651.08,651.44,aligned,97
 141,0,loshtaghyn,652.79,653.60,aligned,88
-142,0,Milley,653.84,654.38,aligned,11
+142,0,Milley,653.84,654.38,aligned,
 143,0,boshtaghyn,654.60,655.05,aligned,21
 143,1,mooarey,655.05,655.62,aligned,85
 144,0,nee,656.07,656.16,aligned,21
@@ -1051,7 +1051,7 @@ line,idx,word,start,end,status,confidence
 172,0,nalbin,701.36,701.89,aligned,96
 172,1,lostey,701.92,702.62,aligned,96
 172,2,ny,702.71,702.83,aligned,82
-173,0,"Well,",704.36,704.60,aligned,77
+173,0,"Well,",704.36,704.60,aligned,
 174,0,oh,705.64,705.82,aligned,57
 174,1,well,705.82,706.09,aligned,97
 174,2,foddee,706.09,706.45,aligned,97
@@ -1191,8 +1191,8 @@ line,idx,word,start,end,status,confidence
 193,2,lhie,774.87,775.11,aligned,64
 193,3,sheese,775.13,776.12,aligned,96
 193,4,er,776.34,776.51,aligned,95
-194,0,Laal,776.51,776.90,aligned,90
-194,1,"Valentine,",776.90,777.77,aligned,22
+194,0,Laal,776.51,776.90,aligned,
+194,1,"Valentine,",776.90,777.77,aligned,
 195,0,nuy,778.79,779.06,aligned,96
 195,1,cheead,779.06,779.33,aligned,95
 195,2,jeig,779.33,779.78,aligned,92
@@ -1754,7 +1754,7 @@ line,idx,word,start,end,status,confidence
 289,2,ve,1053.19,1053.40,aligned,95
 289,3,kiart,1053.40,1053.86,aligned,94
 290,0,cha,1054.28,1054.52,aligned,90
-291,0,phlann.,1054.88,1055.27,aligned,9
+291,0,phlann.,1054.88,1055.27,aligned,
 292,0,son,1055.27,1055.72,aligned,87
 292,1,va,1055.81,1055.90,aligned,62
 293,0,cha,1058.02,1058.17,aligned,95
@@ -1933,9 +1933,9 @@ line,idx,word,start,end,status,confidence
 321,1,nee,1145.20,1145.50,aligned,94
 322,0,cha,1145.60,1145.72,aligned,59
 322,1,nel,1145.72,1145.81,aligned,49
-323,0,The,1146.14,1146.23,aligned,76
-323,1,family,1146.23,1146.56,aligned,88
-323,2,Library.,1146.56,1146.98,aligned,87
+323,0,The,1146.14,1146.23,aligned,
+323,1,family,1146.23,1146.56,aligned,
+323,2,Library.,1146.56,1146.98,aligned,
 324,0,cha,1147.16,1147.58,aligned,78
 324,1,nee,1147.58,1147.94,aligned,58
 324,2,shoh,1148.72,1149.11,aligned,46
@@ -1989,7 +1989,7 @@ line,idx,word,start,end,status,confidence
 332,7,dy,1178.19,1178.31,aligned,60
 332,8,sym,1178.31,1178.49,aligned,29
 332,9,apollo,1178.49,1178.97,aligned,55
-333,0,Its,1178.97,1179.33,aligned,52
+333,0,Its,1178.97,1179.33,aligned,
 334,0,shen,1180.16,1180.38,aligned,95
 334,1,ny,1180.38,1180.49,aligned,84
 334,2,ta,1180.49,1180.64,aligned,97
@@ -2452,7 +2452,7 @@ line,idx,word,start,end,status,confidence
 411,9,orroo,1409.80,1410.07,aligned,95
 412,0,nee,1412.01,1412.31,aligned,58
 412,1,eh,1412.85,1413.00,aligned,43
-413,0,"Well,",1414.29,1414.62,aligned,86
+413,0,"Well,",1414.29,1414.62,aligned,
 414,0,cha,1415.30,1415.48,aligned,79
 414,1,nee,1415.48,1415.90,aligned,79
 414,2,inshyms,1416.11,1416.50,aligned,74
@@ -3063,7 +3063,7 @@ line,idx,word,start,end,status,confidence
 504,1,mie,1727.25,1727.64,aligned,90
 505,0,son,1727.63,1727.81,aligned,71
 505,1,ennym,1727.84,1728.20,aligned,91
-506,0,Band.,1728.11,1728.74,aligned,75
+506,0,Band.,1728.11,1728.74,aligned,
 507,0,oh,1729.07,1729.58,aligned,37
 507,1,as,1730.27,1730.60,aligned,93
 507,2,cre,1731.29,1731.80,aligned,92
@@ -3760,7 +3760,7 @@ line,idx,word,start,end,status,confidence
 621,0,I'm,2058.25,2058.34,aligned,
 621,1,"sorry,",2058.34,2058.88,aligned,
 621,2,"but,",2058.91,2059.03,aligned,
-621,3,lhiah,2059.42,2059.63,aligned,5
+621,3,lhiah,2059.42,2059.63,aligned,
 621,4,"humour,",2059.63,2060.35,aligned,
 621,5,I,2060.35,2060.47,aligned,
 621,6,love,2060.47,2060.80,aligned,

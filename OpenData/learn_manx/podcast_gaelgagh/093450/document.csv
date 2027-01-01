@@ -1,5 +1,5 @@
 Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-093450-s001,Speaker 1,The word for money in Manx is argid.,The word for money in Manx is argid.,en,2.19,4.86,asr,91,2.19,4.86
+093450-s001,Speaker 1,The word for money in Manx is argid.,The word for money in Manx is argid.,en,2.19,4.86,asr,,2.19,4.86
 093450-s002,Speaker 1,argid,argid.,,5.65,6.07,asr,94,5.65,6.07
 093450-s003,Speaker 1,ok,Ok.,,6.73,6.85,asr,26,6.73,6.85
 093450-s004,Speaker 1,"How are you going to ask, do you have money?","How are you going to ask, do you have money?",en,7.98,10.29,asr,,7.98,10.29
@@ -32,8 +32,8 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 093450-s031,Speaker 1,Isn't the money at me?,Isn't the money at me?,en,74.38,75.22,asr,,74.38,75.22
 093450-s032,Speaker 2,nagh vel argid aym,Nagh vel argid aym,,77.64,80.40,asr,92,77.64,80.40
 093450-s033,Speaker 1,gard nagh vel argid aym,Gard nagh vel argid aym,,80.55,82.31,asr,85,80.55,82.31
-093450-s034,Speaker 1,supply?,supply?,en,83.65,84.46,asr,73,83.65,84.46
-093450-s035,Speaker 1,"Now,","Now,",en,84.82,85.18,asr,94,84.82,85.18
+093450-s034,Speaker 1,supply?,supply?,en,83.65,84.46,asr,,83.65,84.46
+093450-s035,Speaker 1,"Now,","Now,",en,84.82,85.18,asr,,84.82,85.18
 093450-s036,Speaker 1,You haven't got money now.,You haven't got money now.,en,85.82,88.04,asr,,85.82,88.04
 093450-s037,Speaker 1,"No, you haven't got money now.","No, you haven't got money now.",en,88.25,89.90,asr,,88.25,89.90
 093450-s038,Speaker 1,cha nel,Cha nel.,,90.80,91.37,asr,96,90.80,91.37
@@ -58,7 +58,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 093450-s057,Speaker 2,ta argid eck agh cha nel cabbyl eck,"Ta argid eck, agh cha nel cabbyl eck.",,140.14,148.36,asr,86,140.14,148.36
 093450-s058,Speaker 1,She hasn't got the horse.,She hasn't got the horse.,en,148.97,150.32,asr,,148.97,150.32
 093450-s059,Speaker 2,cha nel tan cabbyl er,Cha nel tan cabbyl er.,,153.44,155.57,asr,74,153.44,155.57
-093450-s060,Speaker 1,"Well,","Well,",en,156.69,156.84,asr,36,156.69,156.84
+093450-s060,Speaker 1,"Well,","Well,",en,156.69,156.84,asr,,156.69,156.84
 093450-s061,Speaker 1,Good.,Good.,en,158.56,158.80,asr,,158.56,158.80
 093450-s062,Speaker 1,so cha nel,"So, cha nel.",mixed,159.25,160.51,asr,95,159.25,160.51
 093450-s063,Speaker 2,cha nel yn cabbyl eck,Cha nel yn cabbyl eck.,,160.55,161.84,asr,78,160.55,161.84
@@ -96,7 +96,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 093450-s095,Speaker 1,He has the golf.,He has the golf.,en,227.64,228.36,asr,,227.64,228.36
 093450-s096,Speaker 2,well golf,"Well, golf",mixed,229.94,232.72,asr,96,229.94,232.72
 093450-s097,Speaker 2,echey agh cha nel yn buggansee echey,"echey, agh cha nel yn buggansee echey.",,234.37,240.49,asr,77,234.37,240.49
-093450-s098,Speaker 1,Guard.,Guard.,en,240.74,241.16,asr,21,240.74,241.16
+093450-s098,Speaker 1,Guard.,Guard.,en,240.74,241.16,asr,,240.74,241.16
 093450-s099,Speaker 1,ta,Ta.,,241.79,242.27,asr,89,241.79,242.27
 093450-s100,Speaker 1,well ta'n golf echey agh cha nel yn giu caffee echey,"Well ta'n golf echey, agh cha nel yn giu caffee echey.",,242.91,246.27,asr,95,242.91,246.27
 093450-s101,Speaker 1,how would dys ealee,How would dys Ealee?,mixed,247.52,249.14,asr,86,247.52,249.14
@@ -180,7 +180,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 093450-s179,Speaker 1,"How, would you ask, do you have a drink?","How, would you ask, do you have a drink?",en,452.57,454.94,asr,,452.57,454.94
 093450-s180,Speaker 1,Here's a drink at you.,Here's a drink at you.,en,455.98,456.82,asr,,455.98,456.82
 093450-s181,Speaker 2,vel jough ayd,Vel jough ayd?,,457.83,458.79,asr,85,457.83,458.79
-093450-s182,Speaker 1,Guard?,Guard?,en,458.89,459.23,asr,20,458.89,459.23
+093450-s182,Speaker 1,Guard?,Guard?,en,458.89,459.23,asr,,458.89,459.23
 093450-s183,Speaker 1,vel jough ayd,Vel jough ayd?,,459.23,460.19,asr,93,459.23,460.19
 093450-s184,Speaker 1,How do you reply?,How do you reply?,en,461.44,462.22,asr,,461.44,462.22
 093450-s185,Speaker 1,"No, the drink is at the house.","No, the drink is at the house.",en,462.52,465.13,asr,,462.52,465.13

@@ -226,7 +226,7 @@ line,idx,word,start,end,status,confidence
 43,1,beggan,120.94,121.42,aligned,86
 44,0,hot,122.78,123.05,aligned,47
 45,0,cheh,123.49,124.00,aligned,68
-46,0,And,124.53,124.92,aligned,91
+46,0,And,124.53,124.92,aligned,
 47,0,as,125.29,125.80,aligned,75
 48,0,Tired.,126.73,127.09,aligned,
 49,0,skee,127.47,127.86,aligned,36
@@ -330,7 +330,7 @@ line,idx,word,start,end,status,confidence
 66,3,liooar,179.62,180.01,aligned,96
 66,4,ayns,180.10,180.34,aligned,96
 66,5,fuirreyder,180.34,180.79,aligned,93
-67,0,Hot.,182.89,183.34,aligned,96
+67,0,Hot.,182.89,183.34,aligned,
 68,0,ta,184.81,184.93,aligned,92
 68,1,mee,184.96,185.20,aligned,95
 68,2,cheh,185.20,185.53,aligned,74
@@ -419,7 +419,7 @@ line,idx,word,start,end,status,confidence
 88,3,nel,219.88,220.06,aligned,94
 88,4,eh,220.06,220.16,aligned,66
 88,5,cheh,220.16,220.49,aligned,72
-89,0,Hot.,222.47,223.12,aligned,91
+89,0,Hot.,222.47,223.12,aligned,
 90,0,vel,224.58,224.85,aligned,97
 90,1,oo,224.85,224.97,aligned,89
 90,2,cheh,224.97,225.39,aligned,86
@@ -481,9 +481,9 @@ line,idx,word,start,end,status,confidence
 104,0,t'ee,252.04,252.46,aligned,77
 104,1,beggan,252.52,253.00,aligned,95
 104,2,skee,253.00,253.60,aligned,92
-105,0,But,256.24,256.42,aligned,66
-105,1,she's,256.42,256.66,aligned,14
-105,2,ok.,256.66,256.84,aligned,23
+105,0,But,256.24,256.42,aligned,
+105,1,she's,256.42,256.66,aligned,
+105,2,ok.,256.66,256.84,aligned,
 106,0,hoght,258.54,259.11,aligned,87
 106,1,tee,259.23,260.01,aligned,28
 106,2,dy,260.19,260.28,aligned,97
@@ -549,8 +549,8 @@ line,idx,word,start,end,status,confidence
 121,1,nel,287.83,288.13,aligned,74
 121,2,eh,288.13,288.43,aligned,80
 121,3,rhumsaa,288.55,289.21,aligned,89
-122,0,In,289.88,290.00,aligned,80
-122,1,Ramsey.,290.00,290.32,aligned,90
+122,0,In,289.88,290.00,aligned,
+122,1,Ramsey.,290.00,290.32,aligned,
 123,0,cha,291.38,291.50,aligned,97
 123,1,nel,291.50,291.74,aligned,97
 123,2,eh,291.74,291.92,aligned,96

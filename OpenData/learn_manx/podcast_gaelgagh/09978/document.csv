@@ -5,7 +5,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09978-s004,Speaker 1,What about he likes apples?,What about he likes apples?,en,16.25,17.86,asr,,16.25,17.86
 09978-s005,Speaker 2,s'mie lesh,S'mie lesh,,19.24,20.11,asr,57,19.24,20.11
 09978-s006,Speaker 1,shen eh,Shen eh.,,20.43,20.79,asr,94,20.43,20.79
-09978-s007,Speaker 1,Like,Like,en,21.77,22.05,asr,66,21.77,22.05
+09978-s007,Speaker 1,Like,Like,en,21.77,22.05,asr,,21.77,22.05
 09978-s008,Speaker 2,yn,Yn,,23.07,23.19,asr,39,23.07,23.19
 09978-s009,Speaker 1,v'eh son,V'eh son,,23.48,23.84,asr,49,23.48,23.84
 09978-s010,Speaker 2,lesh shooyl,Lesh shooyl,,24.02,24.56,asr,69,24.02,24.56
@@ -28,7 +28,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09978-s027,Speaker 1,How would you say he prefers this car?,How would you say he prefers this car?,en,69.83,72.42,asr,,69.83,72.42
 09978-s028,Speaker 1,He prefers this car.,He prefers this car.,en,72.50,73.86,asr,,72.50,73.86
 09978-s029,Speaker 3,share lhiat glashtin shoh,Share lhiat Glashtin Shoh.,,74.39,77.86,asr,52,74.39,77.86
-09978-s030,Speaker 1,Tardis.,Tardis.,en,78.70,79.45,asr,58,78.70,79.45
+09978-s030,Speaker 1,Tardis.,Tardis.,en,78.70,79.45,asr,,78.70,79.45
 09978-s031,Speaker 3,shen yiass,Shen Yiass.,,81.71,82.67,asr,34,81.71,82.67
 09978-s032,Speaker 3,yn gleashtan shoh,Yn gleashtan shoh,,83.78,85.40,asr,73,83.78,85.40
 09978-s033,Speaker 1,yindyssagh,Yindyssagh.,,85.52,86.21,asr,89,85.52,86.21
@@ -42,12 +42,12 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09978-s041,Speaker 2,shen,shen.,,107.56,107.86,asr,96,107.56,107.86
 09978-s042,Speaker 1,feer vie,Feer vie.,,108.21,109.05,asr,96,108.21,109.05
 09978-s043,Speaker 1,share lesh snaue,Share lesh snaue.,,109.59,111.75,asr,96,109.59,111.75
-09978-s044,Speaker 1,He prefers swimming in that lake.,He prefers swimming in that lake.,en,112.74,115.26,asr,82,112.74,115.26
+09978-s044,Speaker 1,He prefers swimming in that lake.,He prefers swimming in that lake.,en,112.74,115.26,asr,,112.74,115.26
 09978-s045,Speaker 1,"How would you ask, does he prefer?","How would you ask, does he prefer?",en,116.94,119.28,asr,,116.94,119.28
 09978-s046,Speaker 1,Does he prefer?,Does he prefer?,en,119.55,120.63,asr,,119.55,120.63
 09978-s047,Speaker 2,nhare lesh,"Nhare, lesh",,123.76,125.05,asr,38,123.76,125.05
 09978-s048,Speaker 1,eh,Eh.,,124.96,125.14,asr,64,124.96,125.14
-09978-s049,Speaker 1,"Nhare, lesh So how would you say, does he prefer apples or Toblerone?","Nhare, lesh So how would you say, does he prefer apples or Toblerone?",en,125.65,130.75,asr,88,125.65,130.75
+09978-s049,Speaker 1,"Nhare, lesh So how would you say, does he prefer apples or Toblerone?","Nhare, lesh So how would you say, does he prefer apples or Toblerone?",en,125.65,130.75,asr,,125.65,130.75
 09978-s050,Speaker 2,nhare lesh boaylyn ny toboryn,"Nhare, lesh boaylyn ny toboryn.",,132.94,137.26,asr,71,132.94,137.26
 09978-s051,Speaker 1,feer vie,Feer vie.,,137.58,138.03,asr,74,137.58,138.03
 09978-s052,Speaker 1,nhare lesh ooyllyn ny table ayn,"Nhare, lesh ooyllyn ny table ayn.",,138.18,140.34,asr,81,138.18,140.34
@@ -130,7 +130,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09978-s129,Speaker 2,jannoo,jannoo?,,350.39,350.78,asr,72,350.39,350.78
 09978-s130,Speaker 1,Swimming or playing curling?,Swimming or playing curling?,en,352.37,354.02,asr,,352.37,354.02
 09978-s131,Speaker 2,snaue ny cloie,Snaue ny cloie.,,354.24,356.79,asr,89,354.24,356.79
-09978-s132,Speaker 2,Cairlinn.,Cairlinn.,en,357.15,357.60,asr,26,357.15,357.60
+09978-s132,Speaker 2,Cairlinn.,Cairlinn.,en,357.15,357.60,asr,,357.15,357.60
 09978-s133,Speaker 1,shen eh,Shen eh.,,357.88,358.31,asr,94,357.88,358.31
 09978-s134,Speaker 1,c'red,C'red?,,359.02,359.24,asr,96,359.02,359.24
 09978-s135,Speaker 1,share lesh jannoo,Share lesh jannoo?,,359.24,360.11,asr,96,359.24,360.11
@@ -160,7 +160,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09978-s159,Speaker 1,He prefers playing curling.,He prefers playing curling.,en,412.46,414.02,asr,,412.46,414.02
 09978-s160,Speaker 3,share liorish,Share liorish,,414.55,415.60,asr,40,414.55,415.60
 09978-s161,Speaker 3,cloie,cloie,,416.59,417.07,asr,95,416.59,417.07
-09978-s162,Speaker 3,telling.,telling.,en,418.14,418.59,asr,19,418.14,418.59
+09978-s162,Speaker 3,telling.,telling.,en,418.14,418.59,asr,,418.14,418.59
 09978-s163,Speaker 1,"So, he prefers swimming when he's in Tahiti.","So, he prefers swimming when he's in Tahiti.",en,419.76,422.37,asr,,419.76,422.37
 09978-s164,Speaker 1,share lesh snaue tra t'eh ayns ee but when he's yn oslo,"Share lesh snaue tra t'eh ayns ee, But when he's yn Oslo?",mixed,422.79,426.72,asr,90,422.79,426.72
 09978-s165,Speaker 1,agh tra t'eh ayns oslo he prefers blein cairlinn share lesh cloie curling,"Agh tra t'eh ayns Oslo, he prefers blein Cairlinn, Share lesh cloie curling.",mixed,426.96,432.21,asr,96,426.96,432.21
@@ -168,7 +168,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09978-s167,Speaker 2,c'red share lesh,C'red share lesh,,440.74,443.47,asr,69,440.74,443.47
 09978-s168,Speaker 2,jannoo ayns toiggal,jannoo ayns toiggal?,,445.79,447.35,asr,70,445.79,447.35
 09978-s169,Speaker 1,When he's in Tokyo.,When he's in Tokyo.,en,448.06,448.99,asr,,448.06,448.99
-09978-s170,Speaker 2,"Oh,","Oh,",en,449.34,449.52,asr,90,449.34,449.52
+09978-s170,Speaker 2,"Oh,","Oh,",en,449.34,449.52,asr,,449.34,449.52
 09978-s171,Speaker 2,c'red,c'red?,,451.08,451.56,asr,93,451.08,451.56
 09978-s172,Speaker 2,share lesh jannoo,Share lesh jannoo,,452.64,454.29,asr,94,452.64,454.29
 09978-s173,Speaker 2,tra t'eh ayns toiggal,tra t'eh ayns toiggal?,,455.50,457.63,asr,79,455.50,457.63

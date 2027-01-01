@@ -185,7 +185,7 @@ line,idx,word,start,end,status,confidence
 35,6,mychione,127.68,128.10,aligned,58
 35,7,laa,128.10,128.28,aligned,66
 35,8,tinvaal,128.28,128.61,aligned,60
-36,0,Oh.,128.82,128.91,aligned,32
+36,0,Oh.,128.82,128.91,aligned,
 37,0,yn,129.98,130.04,aligned,66
 37,1,sleih,130.04,130.91,aligned,61
 37,2,as,131.24,131.36,aligned,66
@@ -511,7 +511,7 @@ line,idx,word,start,end,status,confidence
 86,6,is,291.03,291.18,aligned,
 86,7,"Lawrence,",291.18,291.66,aligned,
 86,8,my,291.66,291.72,aligned,
-86,9,"cloie,",291.72,291.96,aligned,41
+86,9,"cloie,",291.72,291.96,aligned,
 86,10,and,291.96,292.08,aligned,
 86,11,my,292.50,292.56,aligned,
 86,12,name,292.56,292.68,aligned,
@@ -1382,8 +1382,8 @@ line,idx,word,start,end,status,confidence
 270,0,ta,786.47,786.59,aligned,96
 270,1,mee,786.59,786.71,aligned,96
 270,2,cummal,786.71,787.01,aligned,95
-271,0,Hunts,787.55,787.82,aligned,13
-271,1,Americaan,787.82,788.09,aligned,9
+271,0,Hunts,787.55,787.82,aligned,
+271,1,Americaan,787.82,788.09,aligned,
 272,0,america,788.59,788.92,aligned,69
 272,1,shen,789.19,789.40,aligned,86
 272,2,kiart,789.40,789.76,aligned,82

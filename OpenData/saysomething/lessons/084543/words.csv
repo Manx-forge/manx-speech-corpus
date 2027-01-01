@@ -866,7 +866,7 @@ line,idx,word,start,end,status,confidence
 187,8,this.,657.58,657.91,aligned,
 188,0,E.,659.69,659.72,aligned,
 189,0,oie,661.19,661.55,aligned,59
-190,0,Night.,662.97,663.50,aligned,33
+190,0,Night.,662.97,663.50,aligned,
 191,0,oie,666.30,666.66,aligned,69
 192,0,oie,668.12,668.46,aligned,61
 193,0,Saturday,669.88,670.42,aligned,
@@ -1055,7 +1055,7 @@ line,idx,word,start,end,status,confidence
 241,6,say...,829.66,830.05,aligned,
 242,0,fuirraghtyn,831.47,832.12,aligned,82
 243,0,fuirraghtyn,833.51,834.17,aligned,76
-244,0,Waiting.,835.58,836.18,aligned,37
+244,0,Waiting.,835.58,836.18,aligned,
 245,0,fuirraghtyn,839.72,840.62,aligned,31
 246,0,fuirraghtyn,842.04,842.67,aligned,82
 247,0,Are,844.10,844.22,aligned,
@@ -1159,7 +1159,7 @@ line,idx,word,start,end,status,confidence
 270,3,rhyt,922.39,922.72,aligned,97
 271,0,oie,922.99,923.17,aligned,97
 271,1,jesarn,923.17,923.80,aligned,96
-272,0,Night?,925.20,925.74,aligned,34
+272,0,Night?,925.20,925.74,aligned,
 273,0,oie,928.57,928.93,aligned,64
 274,0,oie,930.35,930.71,aligned,59
 275,0,Saturday,932.15,932.66,aligned,
@@ -1591,7 +1591,7 @@ line,idx,word,start,end,status,confidence
 358,10,is...,1257.00,1257.27,aligned,
 359,0,dys,1258.69,1259.03,aligned,69
 360,0,dys,1260.52,1260.88,aligned,88
-361,0,"too,",1262.38,1262.83,aligned,19
+361,0,"too,",1262.38,1262.83,aligned,
 362,0,dys,1265.83,1266.34,aligned,59
 363,0,dys,1267.78,1268.14,aligned,61
 364,0,Would,1269.61,1269.76,aligned,
@@ -1812,7 +1812,7 @@ line,idx,word,start,end,status,confidence
 409,3,shen,1440.73,1441.15,aligned,96
 409,4,y,1441.30,1441.45,aligned,70
 409,5,yien,1441.45,1442.08,aligned,35
-410,0,Walter.,1443.74,1444.02,aligned,11
+410,0,Walter.,1443.74,1444.02,aligned,
 411,0,-,,,unaligned,
 411,1,A,1443.78,1443.81,aligned,
 411,2,cup,1444.05,1444.19,aligned,
@@ -1941,7 +1941,7 @@ line,idx,word,start,end,status,confidence
 441,2,goll,1554.76,1555.03,aligned,93
 441,3,dys,1555.03,1555.21,aligned,91
 441,4,shoh,1555.21,1555.78,aligned,87
-442,0,"too,",1557.04,1557.49,aligned,56
+442,0,"too,",1557.04,1557.49,aligned,
 443,0,dys,1560.49,1561.01,aligned,61
 444,0,dys,1562.47,1562.80,aligned,61
 445,0,Would,1564.29,1564.44,aligned,
@@ -1997,9 +1997,9 @@ line,idx,word,start,end,status,confidence
 455,1,jesarn,1604.21,1604.90,aligned,95
 456,0,oie,1606.35,1606.56,aligned,96
 456,1,jesarn,1606.56,1607.21,aligned,96
-457,0,He's,1608.49,1608.82,aligned,28
-457,1,going,1608.82,1609.27,aligned,33
-458,0,Quickly.,1609.23,1609.74,aligned,44
+457,0,He's,1608.49,1608.82,aligned,
+457,1,going,1608.82,1609.27,aligned,
+458,0,Quickly.,1609.23,1609.74,aligned,
 459,0,t'eh,1614.28,1614.52,aligned,61
 459,1,goll,1614.52,1614.79,aligned,88
 459,2,dy,1614.79,1614.91,aligned,97

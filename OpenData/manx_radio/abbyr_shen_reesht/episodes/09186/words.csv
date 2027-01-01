@@ -974,10 +974,10 @@ line,idx,word,start,end,status,confidence
 109,4,rain,519.25,519.55,aligned,
 109,5,by,520.09,520.15,aligned,
 109,6,complaining.,520.15,520.78,aligned,
-110,0,Cosam,522.47,523.34,aligned,40
-110,1,"free,",523.61,523.82,aligned,59
-110,2,nothing's,526.40,527.00,aligned,7
-110,3,worth.,527.00,527.15,aligned,18
+110,0,Cosam,522.47,523.34,aligned,
+110,1,"free,",523.61,523.82,aligned,
+110,2,nothing's,526.40,527.00,aligned,
+110,3,worth.,527.00,527.15,aligned,
 111,0,as,534.12,534.96,aligned,93
 112,0,shen,536.41,536.77,aligned,97
 113,0,rheynn,536.96,537.38,aligned,92
@@ -4528,7 +4528,7 @@ line,idx,word,start,end,status,confidence
 449,4,right,2132.48,2132.75,aligned,
 449,5,now,2132.75,2133.17,aligned,
 449,6,with,2133.35,2133.50,aligned,
-449,7,Spoyrt,2133.50,2133.83,aligned,6
+449,7,Spoyrt,2133.50,2133.83,aligned,
 449,8,Superfast,2134.43,2135.09,aligned,
 449,9,Plus,2135.09,2135.45,aligned,
 449,10,Broadband.,2135.45,2136.17,aligned,

@@ -111,9 +111,9 @@ line,idx,word,start,end,status,confidence
 16,12,ec,66.69,66.90,aligned,97
 16,13,yn,66.90,67.02,aligned,97
 16,14,sleih,67.02,67.44,aligned,97
-17,0,"Beeker,",67.44,67.89,aligned,39
-17,1,beeker,68.55,68.82,aligned,39
-17,2,people.,68.82,69.24,aligned,94
+17,0,"Beeker,",67.44,67.89,aligned,
+17,1,beeker,68.55,68.82,aligned,
+17,2,people.,68.82,69.24,aligned,
 18,0,as,70.02,70.23,aligned,97
 18,1,er,70.50,70.65,aligned,97
 18,2,y,70.65,70.71,aligned,97
@@ -683,8 +683,8 @@ line,idx,word,start,end,status,confidence
 103,5,ny,355.78,355.93,aligned,13
 104,0,red,357.64,357.79,aligned,78
 104,1,eh,357.79,357.88,aligned,71
-105,0,Bradda,358.27,358.54,aligned,19
-105,1,Head.,358.54,358.87,aligned,32
+105,0,Bradda,358.27,358.54,aligned,
+105,1,Head.,358.54,358.87,aligned,
 106,0,well,360.54,360.72,aligned,72
 106,1,cha,360.72,360.84,aligned,95
 106,2,nel,360.84,361.11,aligned,95
@@ -710,6 +710,6 @@ line,idx,word,start,end,status,confidence
 110,8,lesh,369.18,369.45,aligned,95
 111,0,kione,369.45,369.93,aligned,95
 111,1,lesh,372.09,372.21,aligned,75
-112,0,Well,372.77,372.89,aligned,43
+112,0,Well,372.77,372.89,aligned,
 113,0,v'ad,372.99,373.11,aligned,25
 113,1,shen,373.17,373.47,aligned,66

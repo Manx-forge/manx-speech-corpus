@@ -208,8 +208,8 @@ line,idx,word,start,end,status,confidence
 33,1,mee,140.10,140.28,aligned,97
 33,2,geearree,140.28,140.88,aligned,95
 33,3,unnish,141.42,141.93,aligned,75
-34,0,"Cassidyn,",142.88,143.48,aligned,60
-34,1,"Napin,",144.14,144.80,aligned,57
+34,0,"Cassidyn,",142.88,143.48,aligned,
+34,1,"Napin,",144.14,144.80,aligned,
 35,0,as,145.98,146.16,aligned,80
 35,1,ooyllyn,146.37,146.94,aligned,95
 35,2,graih,146.94,147.54,aligned,96
@@ -1713,8 +1713,8 @@ line,idx,word,start,end,status,confidence
 195,11,island,834.54,834.78,aligned,
 195,12,from,834.96,835.08,aligned,
 195,13,just,835.08,835.29,aligned,
-195,14,mee,836.19,836.28,aligned,70
-195,15,dy.,836.64,836.73,aligned,77
+195,14,mee,836.19,836.28,aligned,
+195,15,dy.,836.64,836.73,aligned,
 196,0,So,837.63,837.84,aligned,
 196,1,don't,837.96,838.17,aligned,
 196,2,be,838.17,838.29,aligned,

@@ -36,12 +36,12 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09192-s035,Speaker 2,so shoh ny arraneyn,So shoh ny arraneyn.,,128.44,130.36,asr,91,128.44,130.36
 09192-s036,Speaker 2,keeayll shin yn chiaghtin shoh chaie shoh er unnane,Keeayll shin yn chiaghtin shoh chaie shoh er unnane.,,130.54,133.84,asr,92,130.54,133.84
 09192-s037,Speaker 2,shen eh mie jannoo rishyn veih,Shen eh mie jannoo rishyn veih.,,144.31,147.01,asr,91,144.31,147.01
-09192-s038,Speaker 2,Hoo.,Hoo.,en,147.44,147.79,asr,80,147.44,147.79
+09192-s038,Speaker 2,Hoo.,Hoo.,en,147.44,147.79,asr,,147.44,147.79
 09192-s039,Speaker 2,as lurg shen cheayll shin ny raaghyn shoh,As lurg shen cheayll shin ny raaghyn shoh.,,148.69,151.03,asr,94,148.69,151.03
 09192-s040,Speaker 3,as v'eh ny hoght day as nuy as,"As v'eh ny hoght day as nuy, as",,153.83,156.11,asr,51,153.83,156.11
 09192-s041,Speaker 2,y hardinge naight,"Y hardinge naight,",,159.82,161.08,asr,66,159.82,161.08
 09192-s042,Speaker 2,as shoh yn arrane sjerree cheayll shin,As shoh yn arrane sjerree cheayll shin.,,163.33,165.52,asr,94,163.33,165.52
-09192-s043,Speaker 3,Oh.,Oh.,en,174.05,174.29,asr,37,174.05,174.29
+09192-s043,Speaker 3,Oh.,Oh.,en,174.05,174.29,asr,,174.05,174.29
 09192-s044,Speaker 2,as erlhiams dy jeanym geddyn earishyn as shen,As erlhiams dy jeanym geddyn earishyn as shen.,,176.91,180.15,asr,62,176.91,180.15
 09192-s045,Speaker 2,ga baie yalloo brick royd,Ga baie yalloo Brick Royd.,,181.07,182.60,asr,90,181.07,182.60
 09192-s046,Speaker 2,va mee aym cloie ny harraneyn echey derrey va,Va mee aym cloie ny harraneyn echey derrey va,,183.35,185.81,asr,88,183.35,185.81
@@ -51,7 +51,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09192-s050,Speaker 2,shoh yn chied arrane everything eh doo eh dooyrt,"Shoh yn chied arrane Everything eh, doo eh, dooyrt",,199.31,202.82,asr,91,199.31,202.82
 09192-s051,Speaker 3,I could help,I could help,en,210.31,210.67,asr,,210.31,210.67
 09192-s052,Speaker 3,"it, there's nothing I won't want.","it, there's nothing I won't want.",en,212.41,214.24,asr,,212.41,214.24
-09192-s053,Speaker 3,Do it for you.,Do it for you.,en,224.47,225.65,asr,36,224.47,225.65
+09192-s053,Speaker 3,Do it for you.,Do it for you.,en,224.47,225.65,asr,,224.47,225.65
 09192-s054,Speaker 2,it's ta shen,It's ta shen.,mixed,228.75,229.59,asr,74,228.75,229.59
 09192-s055,Speaker 2,brian adams as yn arrane,Brian Adams as yn arrane.,,229.76,231.35,asr,73,229.76,231.35
 09192-s056,Speaker 2,"Everything I do, I do it for you.","Everything I do, I do it for you.",en,231.81,234.59,asr,,231.81,234.59
@@ -100,10 +100,10 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09192-s099,Speaker 2,lhig dooin clashtyn shoh nish,Lhig dooin clashtyn shoh nish.,,414.23,415.67,asr,96,414.23,415.67
 09192-s100,Speaker 2,shoh my guint veih better veih dy daink eh vieys as,Shoh my guint veih better veih dy daink eh vieys as,,416.09,419.72,asr,76,416.09,419.72
 09192-s101,Speaker 3,We're going to Ibiza,We're going to Ibiza,en,420.92,421.88,asr,,420.92,421.88
-09192-s102,Speaker 3,to the Island.,to the Island.,en,425.81,427.31,asr,31,425.81,427.31
+09192-s102,Speaker 3,to the Island.,to the Island.,en,425.81,427.31,asr,,425.81,427.31
 09192-s103,Speaker 3,We're gonna have a party,We're gonna have a party,en,429.61,431.71,asr,,429.61,431.71
-09192-s104,Speaker 3,merit raaneynsee.,merit raaneynsee.,en,434.18,434.81,asr,14,434.18,434.81
-09192-s105,Speaker 3,We're going Twoaie Pizza,We're going Twoaie Pizza,en,438.80,440.42,asr,48,438.80,440.42
+09192-s104,Speaker 3,merit raaneynsee.,merit raaneynsee.,en,434.18,434.81,asr,,434.18,434.81
+09192-s105,Speaker 3,We're going Twoaie Pizza,We're going Twoaie Pizza,en,438.80,440.42,asr,,438.80,440.42
 09192-s106,Speaker 2,dy daink eh boy lesh yn arrane sjerree ayns y ghamman ain kianglaghyn kiaullee yn chiaghtin shoh,Dy daink eh boy lesh yn arrane sjerree ayns y ghamman ain kianglaghyn kiaullee yn chiaghtin shoh.,,442.46,447.47,asr,93,442.46,447.47
 09192-s107,Speaker 2,so cha nel mish shickyr firrinagh,So cha nel mish shickyr firrinagh.,,448.43,450.47,asr,96,448.43,450.47
 09192-s108,Speaker 2,cha nel mee shickyr,Cha nel mee shickyr.,,450.53,451.22,asr,97,450.53,451.22
@@ -280,7 +280,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09192-s279,Speaker 3,yn,Yn,,1251.81,1251.87,asr,20,1251.81,1251.87
 09192-s280,Speaker 4,Don't sit in the slow lane.,Don't sit in the slow lane.,en,1254.33,1255.74,asr,,1254.33,1255.74
 09192-s281,Speaker 4,Join the fast lane right now with Shure's all-new Superfast Plus Broadband.,Join the fast lane right now with Shure's all-new Superfast Plus Broadband.,en,1255.95,1260.96,asr,,1255.95,1260.96
-09192-s282,Speaker 4,"Enjoy more bandwidth, amazing speeds and the best value on the island from just mee dy.","Enjoy more bandwidth, amazing speeds and the best value on the island from just mee dy.",en,1261.44,1266.66,asr,46,1261.44,1266.66
+09192-s282,Speaker 4,"Enjoy more bandwidth, amazing speeds and the best value on the island from just mee dy.","Enjoy more bandwidth, amazing speeds and the best value on the island from just mee dy.",en,1261.44,1266.66,asr,,1261.44,1266.66
 09192-s283,Speaker 4,So don't be left behind.,So don't be left behind.,en,1268.04,1269.39,asr,,1268.04,1269.39
 09192-s284,Speaker 4,Get a piece of the high-speed action with Superfast Plus Broadband from Shure.,Get a piece of the high-speed action with Superfast Plus Broadband from Shure.,en,1269.60,1274.10,asr,,1269.60,1274.10
 09192-s285,Speaker 4,"For details, visit our stores in Douglas, Ramsey and Port Erin or click shure.com.","For details, visit our stores in Douglas, Ramsey and Port Erin or click shure.com.",en,1274.67,1279.38,asr,,1274.67,1279.38

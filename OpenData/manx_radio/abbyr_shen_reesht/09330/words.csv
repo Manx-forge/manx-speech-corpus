@@ -146,7 +146,7 @@ line,idx,word,start,end,status,confidence
 21,1,er,78.63,78.69,aligned,56
 21,2,roddan,78.69,79.17,aligned,52
 21,3,birragh,79.17,79.59,aligned,59
-22,0,Well.,80.72,80.84,aligned,28
+22,0,Well.,80.72,80.84,aligned,
 23,0,raa,82.75,83.05,aligned,63
 23,1,as,83.05,83.20,aligned,65
 23,2,feed,83.95,84.07,aligned,61
@@ -1533,8 +1533,8 @@ line,idx,word,start,end,status,confidence
 227,1,my,915.14,915.26,aligned,73
 227,2,vees,915.26,915.44,aligned,71
 227,3,skee,915.44,915.71,aligned,77
-228,0,Dreamers,918.43,918.85,aligned,30
-228,1,"Arkys,",919.06,919.69,aligned,28
+228,0,Dreamers,918.43,918.85,aligned,
+228,1,"Arkys,",919.06,919.69,aligned,
 229,0,gow,923.53,923.71,aligned,96
 229,1,shiu,923.71,923.89,aligned,96
 229,2,soylley,923.89,924.28,aligned,95
@@ -3070,8 +3070,8 @@ line,idx,word,start,end,status,confidence
 343,11,island,1570.04,1570.28,aligned,
 343,12,from,1570.45,1570.58,aligned,
 343,13,just,1570.58,1570.79,aligned,
-343,14,mee,1571.68,1571.78,aligned,65
-343,15,dy.,1572.13,1572.22,aligned,86
+343,14,mee,1571.68,1571.78,aligned,
+343,15,dy.,1572.13,1572.22,aligned,
 344,0,So,1573.12,1573.34,aligned,
 344,1,don't,1573.45,1573.66,aligned,
 344,2,be,1573.66,1573.79,aligned,

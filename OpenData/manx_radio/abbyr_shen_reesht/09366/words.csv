@@ -146,9 +146,9 @@ line,idx,word,start,end,status,confidence
 11,9,er,62.91,63.06,aligned,97
 11,10,radio,63.06,63.45,aligned,97
 11,11,vannin,63.45,63.84,aligned,97
-12,0,Am,63.93,64.35,aligned,97
-12,1,threejeig,64.35,64.98,aligned,96
-12,2,sheyadhoght,64.98,65.79,aligned,95
+12,0,Am,63.93,64.35,aligned,
+12,1,threejeig,64.35,64.98,aligned,
+12,2,sheyadhoght,64.98,65.79,aligned,
 13,0,ta,66.43,66.49,aligned,42
 13,1,shiu,66.49,66.67,aligned,46
 13,2,geaishtagh,66.67,67.30,aligned,88
@@ -3521,7 +3521,7 @@ line,idx,word,start,end,status,confidence
 282,11,island,1476.74,1476.98,aligned,
 282,12,from,1477.16,1477.28,aligned,
 282,13,just,1477.28,1477.49,aligned,
-282,14,Ronsee.,1478.27,1478.48,aligned,6
+282,14,Ronsee.,1478.27,1478.48,aligned,
 283,0,So,1479.83,1480.04,aligned,
 283,1,don't,1480.16,1480.37,aligned,
 283,2,be,1480.37,1480.49,aligned,

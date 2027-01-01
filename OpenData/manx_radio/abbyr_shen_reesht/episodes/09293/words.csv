@@ -6,7 +6,7 @@ line,idx,word,start,end,status,confidence
 0,4,by,2.43,2.67,aligned,
 0,5,Shure.,2.67,3.00,aligned,
 1,0,seshtallyn,3.41,4.10,aligned,6
-2,0,Oh,6.40,6.58,aligned,26
+2,0,Oh,6.40,6.58,aligned,
 3,0,she,8.45,8.72,aligned,91
 3,1,abbyr,8.81,9.08,aligned,97
 3,2,shen,9.08,9.35,aligned,97
@@ -1440,8 +1440,8 @@ line,idx,word,start,end,status,confidence
 165,2,danvarg,748.42,749.02,aligned,96
 165,3,shen,749.02,749.29,aligned,97
 165,4,andreays,749.32,750.01,aligned,56
-166,0,But,750.52,750.64,aligned,82
-166,1,piece,750.79,751.27,aligned,91
+166,0,But,750.52,750.64,aligned,
+166,1,piece,750.79,751.27,aligned,
 167,0,aym,751.98,752.34,aligned,82
 168,0,cha,752.88,752.97,aligned,96
 168,1,nel,752.97,753.09,aligned,96
@@ -3397,8 +3397,8 @@ line,idx,word,start,end,status,confidence
 351,11,island,1672.16,1672.40,aligned,
 351,12,from,1672.55,1672.67,aligned,
 351,13,just,1672.67,1672.91,aligned,
-351,14,mee,1673.81,1673.90,aligned,81
-351,15,dy.,1674.26,1674.35,aligned,41
+351,14,mee,1673.81,1673.90,aligned,
+351,15,dy.,1674.26,1674.35,aligned,
 352,0,So,1675.25,1675.46,aligned,
 352,1,don't,1675.58,1675.76,aligned,
 352,2,be,1675.76,1675.91,aligned,

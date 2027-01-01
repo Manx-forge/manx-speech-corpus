@@ -281,8 +281,8 @@ line,idx,word,start,end,status,confidence
 28,4,Wingfield,161.57,162.35,aligned,
 28,5,"Barnes,",162.35,162.95,aligned,
 28,6,"Sheffield,",163.52,164.63,aligned,
-28,7,ayns,165.08,165.26,aligned,96
-28,8,y,165.26,165.32,aligned,97
+28,7,ayns,165.08,165.26,aligned,
+28,8,y,165.26,165.32,aligned,
 28,9,Firth,165.32,165.65,aligned,
 28,10,"Hall,",165.65,166.04,aligned,
 28,11,"Saltaire,",166.13,167.12,aligned,
@@ -478,9 +478,9 @@ line,idx,word,start,end,status,confidence
 48,4,lesh,279.09,279.30,aligned,97
 48,5,troggit,279.30,279.60,aligned,43
 48,6,noa,279.60,279.84,aligned,97
-49,0,She,280.20,280.41,aligned,84
-49,1,got,280.41,280.62,aligned,82
-49,2,away.,280.62,281.01,aligned,78
+49,0,She,280.20,280.41,aligned,
+49,1,got,280.41,280.62,aligned,
+49,2,away.,280.62,281.01,aligned,
 50,0,veih'n,281.13,281.34,aligned,96
 50,1,albym,281.37,281.73,aligned,96
 50,2,scoonytown,281.73,282.66,aligned,21
@@ -974,7 +974,7 @@ line,idx,word,start,end,status,confidence
 110,4,jeh'n,560.31,560.64,aligned,78
 110,5,phossan,560.76,561.12,aligned,96
 111,0,as,561.78,562.38,aligned,97
-112,0,"well,",563.56,563.83,aligned,63
+112,0,"well,",563.56,563.83,aligned,
 113,0,ta,565.32,565.38,aligned,84
 113,1,mee,565.41,565.56,aligned,97
 113,2,coontey,565.56,565.89,aligned,96
@@ -3102,7 +3102,7 @@ line,idx,word,start,end,status,confidence
 312,4,right,1564.40,1564.67,aligned,
 312,5,now,1564.67,1565.06,aligned,
 312,6,with,1565.27,1565.42,aligned,
-312,7,reddyn,1565.57,1565.75,aligned,76
+312,7,reddyn,1565.57,1565.75,aligned,
 312,8,Superfast,1566.35,1567.01,aligned,
 312,9,Plus,1567.01,1567.31,aligned,
 312,10,Broadband.,1567.40,1568.09,aligned,

@@ -45,13 +45,13 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 094025-s044,Speaker 1,cha nel mee geearree ushtey feayr,Cha nel mee geearree Ushtey feayr.,,110.05,111.94,asr,96,110.05,111.94
 094025-s045,Speaker 1,ta mee geearree hollick,Ta mee geearree Hollick.,,112.75,114.10,asr,75,112.75,114.10
 094025-s046,Speaker 1,smooinaghtyn,Smooinaghtyn.,,115.15,115.72,asr,6,115.15,115.72
-094025-s047,Speaker 1,House.,House.,en,116.17,116.44,asr,10,116.17,116.44
-094025-s048,Speaker 1,Do you want?,Do you want?,en,117.01,117.85,asr,29,117.01,117.85
+094025-s047,Speaker 1,House.,House.,en,116.17,116.44,asr,,116.17,116.44
+094025-s048,Speaker 1,Do you want?,Do you want?,en,117.01,117.85,asr,,117.01,117.85
 094025-s049,Speaker 1,t'ee,T'ee?,,118.27,118.69,asr,10,118.27,118.69
 094025-s050,Speaker 1,t'ee in manx is t'ee eeast,"T'ee, in Manx is t'ee eeast.",mixed,119.68,121.87,asr,15,119.68,121.87
-094025-s051,Speaker 1,Remember?,Remember?,en,121.87,122.26,asr,37,121.87,122.26
+094025-s051,Speaker 1,Remember?,Remember?,en,121.87,122.26,asr,,121.87,122.26
 094025-s052,Speaker 1,t'eh vod oo,"T'eh, vod oo.",,122.35,123.43,asr,11,122.35,123.43
-094025-s053,Speaker 1,As do you want t'ee?,As do you want t'ee?,en,123.43,125.56,asr,56,123.43,125.56
+094025-s053,Speaker 1,As do you want t'ee?,As do you want t'ee?,en,123.43,125.56,asr,,123.43,125.56
 094025-s054,Speaker 1,Are you wanting tea?,Are you wanting tea?,en,126.94,128.29,asr,,126.94,128.29
 094025-s055,Speaker 3,vel oo,Vel oo,,129.49,130.00,asr,92,129.49,130.00
 094025-s056,Speaker 3,geearree,geearree?,,131.55,132.15,asr,76,131.55,132.15
@@ -77,10 +77,10 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 094025-s076,Speaker 1,Does he want lasagna?,Does he want lasagna?,en,181.29,182.34,asr,,181.29,182.34
 094025-s077,Speaker 2,vel eh geearree lesson,Vel eh geearree lesson,,184.79,186.32,asr,73,184.79,186.32
 094025-s078,Speaker 1,dy vel eh geearree bainney,Dy vel eh geearree bainney?,,186.75,188.58,asr,65,186.75,188.58
-094025-s079,Speaker 1,"How would you reply, yes, he wants lesh anney, and he wants it now.","How would you reply, yes, he wants lesh anney, and he wants it now.",en,189.23,193.40,asr,66,189.23,193.40
+094025-s079,Speaker 1,"How would you reply, yes, he wants lesh anney, and he wants it now.","How would you reply, yes, he wants lesh anney, and he wants it now.",en,189.23,193.40,asr,,189.23,193.40
 094025-s080,Speaker 3,t'ou geearree lesh anney,T'ou geearree lesh anney.,,195.60,197.19,asr,83,195.60,197.19
 094025-s081,Speaker 3,as,As.,,197.61,197.82,asr,44,197.61,197.82
-094025-s082,Speaker 1,And.,And.,en,197.62,198.01,asr,30,197.62,198.01
+094025-s082,Speaker 1,And.,And.,en,197.62,198.01,asr,,197.62,198.01
 094025-s083,Speaker 3,as,As,,198.19,198.67,asr,77,198.19,198.67
 094025-s084,Speaker 1,He wants it now.,He wants it now.,en,199.47,200.40,asr,,199.47,200.40
 094025-s085,Speaker 3,ta geearree,Ta geearree,,201.11,202.01,asr,77,201.11,202.01
@@ -94,8 +94,8 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 094025-s093,Speaker 1,jamys yn juan want vindaloo,Jamys yn Juan want Vindaloo?,mixed,218.88,221.22,asr,87,218.88,221.22
 094025-s094,Speaker 2,To Jameis as June.,To Jameis as June.,en,223.75,225.82,asr,,223.75,225.82
 094025-s095,Speaker 2,geearree,Geearree,,226.97,227.72,asr,64,226.97,227.72
-094025-s096,Speaker 2,Vindaloo.,Vindaloo.,en,228.45,228.87,asr,42,228.45,228.87
-094025-s097,Speaker 2,Was it,Was it,en,228.87,229.17,asr,30,228.87,229.17
+094025-s096,Speaker 2,Vindaloo.,Vindaloo.,en,228.45,228.87,asr,,228.45,228.87
+094025-s097,Speaker 2,Was it,Was it,en,228.87,229.17,asr,,228.87,229.17
 094025-s098,Speaker 1,Should I?,Should I?,en,229.43,229.82,asr,,229.43,229.82
 094025-s099,Speaker 1,Yeah.,Yeah.,en,229.94,230.15,asr,,229.94,230.15
 094025-s100,Speaker 1,ta jamys as juan geearree vindaloo,"Ta, Jamys as Juan geearree Vindaloo.",,230.76,233.25,asr,94,230.76,233.25
@@ -105,11 +105,11 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 094025-s104,Speaker 2,geearree bobbyl,geearree bobbyl,,242.60,244.13,asr,62,242.60,244.13
 094025-s105,Speaker 2,rish,rish,,245.80,246.28,asr,57,245.80,246.28
 094025-s106,Speaker 1,reesht,Reesht?,,246.71,247.10,asr,94,246.71,247.10
-094025-s107,Speaker 1,Good?,Good?,en,247.10,247.37,asr,71,247.10,247.37
+094025-s107,Speaker 1,Good?,Good?,en,247.10,247.37,asr,,247.10,247.37
 094025-s108,Speaker 1,vel ad geearree,Vel ad geearree?,,247.70,248.84,asr,95,247.70,248.84
 094025-s109,Speaker 1,bobbyl reesht,Bobbyl reesht?,,248.96,250.13,asr,62,248.96,250.13
-094025-s110,Speaker 1,Wanting Bobbyl again?,Wanting Bobbyl again?,en,250.67,251.78,asr,35,250.67,251.78
-094025-s111,Speaker 1,Now,Now,en,252.89,253.34,asr,85,252.89,253.34
+094025-s110,Speaker 1,Wanting Bobbyl again?,Wanting Bobbyl again?,en,250.67,251.78,asr,,250.67,251.78
+094025-s111,Speaker 1,Now,Now,en,252.89,253.34,asr,,252.89,253.34
 094025-s112,Speaker 1,They want cold water.,They want cold water.,en,253.98,255.15,asr,,253.98,255.15
 094025-s113,Speaker 3,cha nel,Cha nel.,,256.63,257.06,asr,93,256.63,257.06
 094025-s114,Speaker 1,Good.,Good.,en,257.49,257.73,asr,,257.49,257.73
@@ -125,7 +125,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 094025-s124,Speaker 1,What does he want?,What does he want?,en,272.52,274.05,asr,,272.52,274.05
 094025-s125,Speaker 1,What does he want?,What does he want?,en,274.50,275.52,asr,,274.50,275.52
 094025-s126,Speaker 3,c'red t'eh,C'red t'eh,,277.41,278.16,asr,92,277.41,278.16
-094025-s127,Speaker 1,Wanting?,Wanting?,en,278.85,279.21,asr,27,278.85,279.21
+094025-s127,Speaker 1,Wanting?,Wanting?,en,278.85,279.21,asr,,278.85,279.21
 094025-s128,Speaker 3,geearree,Geearree,,280.15,280.51,asr,45,280.15,280.51
 094025-s129,Speaker 1,"Excellent, so what does he want?","Excellent, so what does he want?",en,280.78,282.10,asr,,280.78,282.10
 094025-s130,Speaker 3,currit er gheddyn eh,Currit er gheddyn eh.,,283.33,284.17,asr,55,283.33,284.17

@@ -1,8 +1,8 @@
 Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-085224-s001,Speaker 1,The weather.,The weather.,en,1.07,1.61,asr,56,1.07,1.61
+085224-s001,Speaker 1,The weather.,The weather.,en,1.07,1.61,asr,,1.07,1.61
 085224-s002,Speaker 2,yn emshyr the weather,"Yn emshyr, the weather.",mixed,2.12,3.50,asr,90,2.12,3.50
 085224-s003,Speaker 1,feayr,Feayr.,,4.89,5.61,asr,87,4.89,5.61
-085224-s004,Speaker 1,Cold.,Cold.,en,6.60,7.26,asr,39,6.60,7.26
+085224-s004,Speaker 1,Cold.,Cold.,en,6.60,7.26,asr,,6.60,7.26
 085224-s005,Speaker 2,feer cold,"Feer, cold.",,7.61,9.08,asr,45,7.61,9.08
 085224-s006,Speaker 1,cheh hot,"Cheh, Hot",,9.50,11.33,asr,86,9.50,11.33
 085224-s007,Speaker 2,cheh,Cheh.,,11.72,12.18,asr,87,11.72,12.18
@@ -10,25 +10,25 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 085224-s009,Speaker 1,fliugh,Fliugh.,,13.99,14.89,asr,45,13.99,14.89
 085224-s010,Speaker 1,wet,Wet,,15.40,15.79,asr,71,15.40,15.79
 085224-s011,Speaker 2,fliugh,Fliugh.,,16.25,16.82,asr,87,16.25,16.82
-085224-s012,Speaker 2,Wet,Wet,en,17.63,18.02,asr,62,17.63,18.02
+085224-s012,Speaker 2,Wet,Wet,en,17.63,18.02,asr,,17.63,18.02
 085224-s013,Speaker 1,chirrym,Chirrym.,,20.09,20.57,asr,92,20.09,20.57
-085224-s014,Speaker 1,Dry,Dry,en,21.20,21.75,asr,66,21.20,21.75
+085224-s014,Speaker 1,Dry,Dry,en,21.20,21.75,asr,,21.20,21.75
 085224-s015,Speaker 2,chirrym,Chirrym.,,22.17,22.65,asr,95,22.17,22.65
-085224-s016,Speaker 2,Dry,Dry,en,23.25,23.64,asr,62,23.25,23.64
+085224-s016,Speaker 2,Dry,Dry,en,23.25,23.64,asr,,23.25,23.64
 085224-s017,Speaker 1,geayagh,Geayagh.,,26.09,26.86,asr,87,26.09,26.86
-085224-s018,Speaker 1,Windy,Windy,en,27.11,27.77,asr,93,27.11,27.77
+085224-s018,Speaker 1,Windy,Windy,en,27.11,27.77,asr,,27.11,27.77
 085224-s019,Speaker 2,geayagh,Geayagh.,,28.37,28.85,asr,36,28.37,28.85
-085224-s020,Speaker 2,Windy.,Windy.,en,29.12,29.57,asr,93,29.12,29.57
+085224-s020,Speaker 2,Windy.,Windy.,en,29.12,29.57,asr,,29.12,29.57
 085224-s021,Speaker 1,kiune calm,"Kiune, Calm.",,31.61,33.77,asr,84,31.61,33.77
 085224-s022,Speaker 2,kiune calm,"Kiune, Calm.",,34.17,35.79,asr,71,34.17,35.79
 085224-s023,Speaker 1,fliaghey,Fliaghey.,,37.91,38.75,asr,31,37.91,38.75
-085224-s024,Speaker 1,Rain,Rain,en,39.42,39.99,asr,32,39.42,39.99
+085224-s024,Speaker 1,Rain,Rain,en,39.42,39.99,asr,,39.42,39.99
 085224-s025,Speaker 2,fliaghey,Fliaghey.,,40.17,41.01,asr,86,40.17,41.01
 085224-s026,Speaker 2,rain,Rain,,41.55,42.03,asr,34,41.55,42.03
 085224-s027,Speaker 1,after snow,After snow.,,42.69,44.61,asr,20,42.69,44.61
 085224-s028,Speaker 2,sniaghtey snow,Sniaghtey snow.,,44.76,46.35,asr,86,44.76,46.35
 085224-s029,Speaker 1,tayrnagh,Tayrnagh.,,48.97,49.78,asr,20,48.97,49.78
-085224-s030,Speaker 1,Sander,Sander,en,50.61,51.21,asr,8,50.61,51.21
+085224-s030,Speaker 1,Sander,Sander,en,50.61,51.21,asr,,50.61,51.21
 085224-s031,Speaker 2,turnaght dunnal,"Turnaght, dunnal.",,51.62,53.06,asr,26,51.62,53.06
 085224-s032,Speaker 1,sniaghtey garroo,Sniaghtey garroo.,,55.49,56.84,asr,75,55.49,56.84
 085224-s033,Speaker 1,heill,Heill,,57.79,58.24,asr,80,57.79,58.24
@@ -42,7 +42,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 085224-s041,Speaker 2,kay,Kay.,,73.89,74.31,asr,33,73.89,74.31
 085224-s042,Speaker 2,mist,Mist.,,74.88,75.36,asr,37,74.88,75.36
 085224-s043,Speaker 1,froghe,Froghe.,,77.67,78.24,asr,35,77.67,78.24
-085224-s044,Speaker 1,Fog,Fog,en,79.25,79.72,asr,80,79.25,79.72
+085224-s044,Speaker 1,Fog,Fog,en,79.25,79.72,asr,,79.25,79.72
 085224-s045,Speaker 2,frog,Frog.,,80.06,80.47,asr,17,80.06,80.47
 085224-s046,Speaker 2,hog,Hog,,81.25,81.61,asr,24,81.25,81.61
 085224-s047,Speaker 1,dorrin,Dorrin.,,84.43,84.94,asr,93,84.43,84.94
@@ -65,7 +65,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 085224-s064,Speaker 1,t'eh grianagh,T'eh grianagh.,,115.29,116.25,asr,88,115.29,116.25
 085224-s065,Speaker 1,It is sunny.,It is sunny.,en,116.72,117.41,asr,,116.72,117.41
 085224-s066,Speaker 2,t'eh grianagh,T'eh grianagh.,,117.86,118.67,asr,95,117.86,118.67
-085224-s067,Speaker 2,It's Sunny.,It's Sunny.,en,118.80,119.45,asr,86,118.80,119.45
+085224-s067,Speaker 2,It's Sunny.,It's Sunny.,en,118.80,119.45,asr,,118.80,119.45
 085224-s068,Speaker 1,t'eh geayagh,T'eh geayagh.,,120.32,121.37,asr,54,120.32,121.37
-085224-s069,Speaker 1,It's windy.,It's windy.,en,121.37,122.03,asr,62,121.37,122.03
+085224-s069,Speaker 1,It's windy.,It's windy.,en,121.37,122.03,asr,,121.37,122.03
 085224-s070,Speaker 2,v'eh geayagh it's windy,V'eh geayagh it's windy.,mixed,122.37,124.14,asr,80,122.37,124.14

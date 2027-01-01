@@ -680,7 +680,7 @@ line,idx,word,start,end,status,confidence
 88,0,agh,385.63,385.90,aligned,61
 88,1,gamman,385.90,386.86,aligned,56
 88,2,feer,387.22,387.85,aligned,70
-89,0,Hmm.,387.85,387.94,aligned,10
+89,0,Hmm.,387.85,387.94,aligned,
 90,0,well,391.07,391.38,aligned,94
 90,1,cre,392.31,392.51,aligned,97
 90,2,oddagh,392.51,392.79,aligned,96
@@ -691,7 +691,7 @@ line,idx,word,start,end,status,confidence
 90,7,y,394.80,394.86,aligned,97
 90,8,traa,394.86,395.19,aligned,97
 90,9,t'ayn,395.19,395.61,aligned,95
-91,0,Multitone?,396.52,397.31,aligned,49
+91,0,Multitone?,396.52,397.31,aligned,
 92,0,red,398.98,399.19,aligned,96
 92,1,ennagh,399.19,399.55,aligned,94
 92,2,elley,399.55,399.91,aligned,96
@@ -1386,8 +1386,8 @@ line,idx,word,start,end,status,confidence
 222,2,like,866.06,866.21,aligned,
 222,3,rhyming,866.21,866.78,aligned,
 222,4,slang,866.81,867.47,aligned,
-223,0,So,868.43,868.79,aligned,72
-223,1,we,868.79,868.88,aligned,33
+223,0,So,868.43,868.79,aligned,
+223,1,we,868.79,868.88,aligned,
 224,0,neeym,870.44,870.71,aligned,96
 224,1,faagym,871.34,871.91,aligned,76
 224,2,shen,871.91,872.48,aligned,81
@@ -2282,7 +2282,7 @@ line,idx,word,start,end,status,confidence
 398,2,"melancholy,",1442.62,1443.13,aligned,
 398,3,okay?,1443.16,1443.37,aligned,
 399,0,Melancholy.,1443.49,1443.97,aligned,
-400,0,Merrin.,1444.35,1444.56,aligned,15
+400,0,Merrin.,1444.35,1444.56,aligned,
 401,0,cullee,1444.56,1444.97,aligned,89
 402,0,"Ha,",1447.30,1447.78,aligned,
 402,1,"boo-hoo,",1447.96,1448.71,aligned,
@@ -5387,7 +5387,7 @@ line,idx,word,start,end,status,confidence
 790,4,right,3127.50,3127.77,aligned,
 790,5,now,3127.77,3128.19,aligned,
 790,6,with,3128.37,3128.55,aligned,
-790,7,boayl,3128.91,3129.12,aligned,66
+790,7,boayl,3128.91,3129.12,aligned,
 790,8,Superfast,3129.45,3130.11,aligned,
 790,9,Plus,3130.11,3130.47,aligned,
 790,10,Broadband.,3130.47,3131.19,aligned,

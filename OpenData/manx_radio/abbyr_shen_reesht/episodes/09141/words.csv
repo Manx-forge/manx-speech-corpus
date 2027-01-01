@@ -1,7 +1,7 @@
 line,idx,word,start,end,status,confidence
-0,0,Manx,0.00,0.51,aligned,88
-0,1,Radio,0.54,0.96,aligned,89
-0,2,Podcasts,0.96,1.89,aligned,18
+0,0,Manx,0.00,0.51,aligned,
+0,1,Radio,0.54,0.96,aligned,
+0,2,Podcasts,0.96,1.89,aligned,
 1,0,powered,2.06,2.42,aligned,
 1,1,by,2.45,2.72,aligned,
 1,2,shure,2.72,3.05,aligned,
@@ -786,8 +786,8 @@ line,idx,word,start,end,status,confidence
 104,4,foddee,532.17,532.62,aligned,75
 104,5,caa,532.62,533.19,aligned,91
 105,0,cammag,533.88,534.57,aligned,94
-106,0,very,536.10,536.34,aligned,67
-106,1,"crammag,",536.34,536.90,aligned,96
+106,0,very,536.10,536.34,aligned,
+106,1,"crammag,",536.34,536.90,aligned,
 107,0,bleeaney,537.85,538.18,aligned,64
 107,1,crammag,538.18,538.60,aligned,96
 107,2,don,538.60,538.87,aligned,97
@@ -1282,7 +1282,7 @@ line,idx,word,start,end,status,confidence
 186,13,shen,840.23,840.68,aligned,97
 186,14,boayl,840.89,841.16,aligned,97
 186,15,ennagh,841.16,841.58,aligned,97
-187,0,So,842.95,843.25,aligned,96
+187,0,So,842.95,843.25,aligned,
 188,0,ta'n,845.38,845.59,aligned,77
 188,1,sorch,845.59,846.19,aligned,97
 188,2,dy,846.25,846.34,aligned,97
@@ -1575,8 +1575,8 @@ line,idx,word,start,end,status,confidence
 240,0,queig,1037.02,1037.44,aligned,75
 241,0,by,1038.73,1038.82,aligned,51
 241,1,harmer,1038.82,1039.39,aligned,73
-242,0,King,1041.34,1041.67,aligned,93
-242,1,William,1041.70,1042.15,aligned,95
+242,0,King,1041.34,1041.67,aligned,
+242,1,William,1041.70,1042.15,aligned,
 243,0,as,1043.65,1043.86,aligned,65
 243,1,balley,1043.86,1044.25,aligned,70
 243,2,casht,1044.25,1044.88,aligned,53
@@ -1878,10 +1878,10 @@ line,idx,word,start,end,status,confidence
 293,4,as,1236.67,1236.79,aligned,97
 293,5,queig,1236.82,1237.09,aligned,70
 293,6,jeig,1237.09,1237.57,aligned,59
-294,0,The,1237.90,1237.99,aligned,67
-294,1,Manx,1238.20,1238.80,aligned,32
-294,2,is,1238.80,1238.92,aligned,28
-294,3,gra,1239.10,1239.88,aligned,94
+294,0,The,1237.90,1237.99,aligned,
+294,1,Manx,1238.20,1238.80,aligned,
+294,2,is,1238.80,1238.92,aligned,
+294,3,gra,1239.10,1239.88,aligned,
 295,0,dy,1241.03,1241.12,aligned,67
 295,1,nee,1241.12,1241.42,aligned,66
 295,2,da'n,1241.66,1241.84,aligned,67
@@ -2612,7 +2612,7 @@ line,idx,word,start,end,status,confidence
 409,7,underwear,1691.45,1692.09,aligned,
 409,8,on,1692.30,1692.47,aligned,
 409,9,eBay.,1692.89,1693.22,aligned,
-410,0,Right.,1695.66,1696.20,aligned,63
+410,0,Right.,1695.66,1696.20,aligned,
 411,0,"Oh,",1697.73,1697.85,aligned,
 411,1,I,1698.51,1698.69,aligned,
 411,2,just,1698.69,1698.99,aligned,
@@ -4806,8 +4806,8 @@ line,idx,word,start,end,status,confidence
 639,4,right,2775.13,2775.40,aligned,
 639,5,now,2775.40,2775.82,aligned,
 639,6,with,2776.00,2776.18,aligned,
-639,7,mee,2776.81,2776.93,aligned,70
-639,8,dy,2776.93,2776.99,aligned,71
+639,7,mee,2776.81,2776.93,aligned,
+639,8,dy,2776.93,2776.99,aligned,
 639,9,Superfast,2776.99,2777.74,aligned,
 639,10,Plus,2777.74,2778.10,aligned,
 639,11,Broadband.,2778.10,2778.82,aligned,

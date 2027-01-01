@@ -1,5 +1,5 @@
 line,idx,word,start,end,status,confidence
-0,0,picture.,7.44,7.89,aligned,78
+0,0,picture.,7.44,7.89,aligned,
 1,0,jalloo,8.85,9.39,aligned,93
 2,0,jalloo,12.80,13.31,aligned,93
 3,0,this,18.54,18.72,aligned,61
@@ -10,8 +10,8 @@ line,idx,word,start,end,status,confidence
 4,0,y,23.86,23.92,aligned,92
 4,1,jalloo,23.92,24.37,aligned,95
 4,2,shoh,24.37,24.88,aligned,97
-5,0,Aye.,28.97,29.18,aligned,30
-6,0,Like.,29.18,29.60,aligned,90
+5,0,Aye.,28.97,29.18,aligned,
+6,0,Like.,29.18,29.60,aligned,
 7,0,s'mie,30.35,30.95,aligned,96
 7,1,lhiam,30.95,31.28,aligned,96
 8,0,s'mie,34.27,34.93,aligned,94
@@ -35,9 +35,9 @@ line,idx,word,start,end,status,confidence
 12,3,yialloo,52.59,53.16,aligned,71
 13,0,t'eh,56.03,56.16,aligned,53
 13,1,yialloo,56.16,56.70,aligned,73
-14,0,Like,61.40,61.67,aligned,89
-14,1,your,61.70,61.85,aligned,77
-14,2,picture.,61.85,62.36,aligned,72
+14,0,Like,61.40,61.67,aligned,
+14,1,your,61.70,61.85,aligned,
+14,2,picture.,61.85,62.36,aligned,
 15,0,s'mie,63.17,63.59,aligned,95
 15,1,lhiam,63.59,63.83,aligned,95
 15,2,the,63.83,63.98,aligned,63

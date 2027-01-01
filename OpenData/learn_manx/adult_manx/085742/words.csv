@@ -516,7 +516,7 @@ line,idx,word,start,end,status,confidence
 81,6,er,436.70,436.82,aligned,96
 81,7,y,436.82,436.92,aligned,96
 81,8,traie,436.92,437.45,aligned,95
-82,0,"now,",440.44,440.89,aligned,96
+82,0,"now,",440.44,440.89,aligned,
 83,0,But,441.55,441.70,aligned,
 83,1,she,441.70,441.85,aligned,
 83,2,was,441.85,442.03,aligned,
@@ -525,7 +525,7 @@ line,idx,word,start,end,status,confidence
 83,5,the,442.48,442.57,aligned,
 83,6,beach,442.57,443.23,aligned,
 83,7,with,443.59,443.80,aligned,
-83,8,Breeshey.,443.80,444.40,aligned,77
+83,8,Breeshey.,443.80,444.40,aligned,
 84,0,cha,457.52,457.70,aligned,77
 84,1,vaik,457.70,458.24,aligned,80
 84,2,hoght,458.81,459.14,aligned,85
@@ -559,7 +559,7 @@ line,idx,word,start,end,status,confidence
 86,10,the,470.12,470.21,aligned,
 86,11,beach,470.24,470.63,aligned,
 86,12,with,470.96,471.14,aligned,
-86,13,Breeshey,471.14,471.62,aligned,94
+86,13,Breeshey,471.14,471.62,aligned,
 86,14,yesterday.,471.65,472.22,aligned,
 87,0,cha,486.22,486.37,aligned,92
 87,1,vaik,486.37,486.85,aligned,91
@@ -828,7 +828,7 @@ line,idx,word,start,end,status,confidence
 126,6,be,691.78,691.90,aligned,
 126,7,seen,691.90,692.33,aligned,
 126,8,by,692.33,692.53,aligned,
-126,9,Breeshey,692.57,692.96,aligned,71
+126,9,Breeshey,692.57,692.96,aligned,
 126,10,and,692.96,693.04,aligned,
 126,11,her,693.04,693.13,aligned,
 126,12,friends.,693.13,693.67,aligned,
@@ -1071,9 +1071,9 @@ line,idx,word,start,end,status,confidence
 157,10,er,871.66,871.88,aligned,97
 157,11,nyn,871.88,872.05,aligned,97
 157,12,glashtin,872.05,872.72,aligned,68
-158,0,Howl?,874.90,875.14,aligned,45
-159,0,Just,875.14,875.38,aligned,45
-159,1,"say,",875.38,875.71,aligned,53
+158,0,Howl?,874.90,875.14,aligned,
+159,0,Just,875.14,875.38,aligned,
+159,1,"say,",875.38,875.71,aligned,
 160,0,They,877.06,877.18,aligned,
 160,1,don't,877.18,877.39,aligned,
 160,2,want,877.39,877.57,aligned,
@@ -1999,7 +1999,7 @@ line,idx,word,start,end,status,confidence
 301,3,vel,1647.45,1647.72,aligned,95
 301,4,ee,1647.72,1647.84,aligned,91
 301,5,laccal,1647.93,1648.53,aligned,93
-302,0,Airnabeyrey.,1649.07,1650.06,aligned,11
+302,0,Airnabeyrey.,1649.07,1650.06,aligned,
 303,0,ferlhee,1651.33,1651.63,aligned,44
 303,1,nagh,1651.63,1651.90,aligned,95
 303,2,vel,1651.90,1652.05,aligned,95
@@ -2310,7 +2310,7 @@ line,idx,word,start,end,status,confidence
 357,4,the,1892.72,1892.84,aligned,
 357,5,river,1892.84,1893.11,aligned,
 357,6,by,1893.14,1893.35,aligned,
-357,7,Breeshey.,1893.38,1893.89,aligned,93
+357,7,Breeshey.,1893.38,1893.89,aligned,
 358,0,ve,1905.00,1905.33,aligned,81
 358,1,er,1905.33,1905.63,aligned,93
 358,2,ny,1905.69,1905.87,aligned,66
@@ -2472,8 +2472,8 @@ line,idx,word,start,end,status,confidence
 380,4,ad,2033.18,2033.30,aligned,95
 380,5,feer,2033.30,2033.63,aligned,93
 380,6,vie,2033.63,2033.96,aligned,97
-381,0,Just,2035.71,2035.89,aligned,33
-381,1,"say,",2035.89,2036.25,aligned,35
+381,0,Just,2035.71,2035.89,aligned,
+381,1,"say,",2035.89,2036.25,aligned,
 382,0,It's,2036.96,2037.17,aligned,
 382,1,said,2037.17,2037.53,aligned,
 382,2,that,2037.53,2037.71,aligned,

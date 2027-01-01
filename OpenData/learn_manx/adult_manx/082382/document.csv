@@ -1,7 +1,7 @@
 Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
 082382-s001,,kys t'ou vision seshoon,Kys t'ou vision seshoon?,,0.96,3.51,asr,82,0.96,3.51
 082382-s002,,va three lessoon shey,"Va Three lessoon shey,",,3.60,5.67,asr,94,3.60,5.67
-082382-s003,,lesson sic.,lesson sic.,en,6.49,6.97,asr,74,6.49,6.97
+082382-s003,,lesson sic.,lesson sic.,en,6.49,6.97,asr,,6.49,6.97
 082382-s004,,How would you say?,How would you say?,en,9.23,10.13,asr,,9.23,10.13
 082382-s005,,I got them.,I got them.,en,10.86,11.97,asr,,10.86,11.97
 082382-s006,,ren mee geddyn at,Ren mee geddyn at.,,18.01,19.51,asr,91,18.01,19.51
@@ -106,7 +106,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 082382-s105,,cre'n oyr,"Cre'n oyr,",,507.24,507.90,asr,85,507.24,507.90
 082382-s106,,oh cre'n oyr,Oh cre'n oyr,,508.89,509.79,asr,57,508.89,509.79
 082382-s107,,choud's eh,choud's eh?,,512.04,512.73,asr,16,512.04,512.73
-082382-s108,,Oh,Oh,en,512.88,513.30,asr,40,512.88,513.30
+082382-s108,,Oh,Oh,en,512.88,513.30,asr,,512.88,513.30
 082382-s109,,Why will he come to see us?,Why will he come to see us?,en,514.00,515.38,asr,,514.00,515.38
 082382-s110,,oh cre'n oyr nee eh cheet dy akin shin,Oh cre'n oyr nee eh cheet dy akin shin?,,526.42,529.82,asr,80,526.42,529.82
 082382-s111,,oh cre'n oyr nee eh cheet dy akin shin,Oh cre'n oyr nee eh cheet dy akin shin?,,531.05,533.48,asr,90,531.05,533.48
@@ -149,7 +149,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 082382-s148,,How would you respond no?,How would you respond no?,en,745.69,746.77,asr,,745.69,746.77
 082382-s149,,cha nel cha nel,"Cha nel, cha nel.",,749.22,750.90,asr,94,749.22,750.90
 082382-s150,,How would you say no?,How would you say no?,en,752.13,753.60,asr,,752.13,753.60
-082382-s151,,But Breeshey has given us one.,But Breeshey has given us one.,en,754.46,756.92,asr,95,754.46,756.92
+082382-s151,,But Breeshey has given us one.,But Breeshey has given us one.,en,754.46,756.92,asr,,754.46,756.92
 082382-s152,,cha nel agh ta breeshey er choyrt nane doo,"Cha nel, agh ta Breeshey er choyrt nane doo.",,769.45,774.43,asr,89,769.45,774.43
 082382-s153,,cha nel loghtey breeshey er choyrt dooin,"Cha nel, Loghtey, Breeshey er choyrt dooin.",,775.36,777.76,asr,89,775.36,777.76
 082382-s154,,How would you say?,How would you say?,en,779.32,780.04,asr,,779.32,780.04
@@ -173,14 +173,14 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 082382-s172,,The woman who lives close to Brigitte.,The woman who lives close to Brigitte.,en,870.05,872.69,asr,,870.05,872.69
 082382-s173,,yn ven ta beaghey faggys da breeshey,Yn ven ta beaghey faggys da Breeshey.,,885.78,889.47,asr,95,885.78,889.47
 082382-s174,,yn ven ta beaghey faggys da breeshey,Yn ven ta beaghey faggys da Breeshey.,,890.27,892.16,asr,90,890.27,892.16
-082382-s175,,"Just say,","Just say,",en,894.38,894.98,asr,69,894.38,894.98
+082382-s175,,"Just say,","Just say,",en,894.38,894.98,asr,,894.38,894.98
 082382-s176,,The woman who lives close to Brice,The woman who lives close to Brice,en,895.65,897.24,asr,,895.65,897.24
 082382-s177,,The woman who has a poodle.,The woman who has a poodle.,en,898.35,899.58,asr,,898.35,899.58
 082382-s178,,yn ven ta beaghey faggys da breeshey,Yn ven ta beaghey faggys da Breeshey.,,911.82,914.52,asr,92,911.82,914.52
 082382-s179,,yn ven ta pooar dy laa,Yn ven ta pooar dy laa.,,915.40,916.93,asr,80,915.40,916.93
 082382-s180,,yn ven ta beaghey faggys da breeshey,Yn ven ta beaghey faggys da Breeshey.,,918.42,920.25,asr,87,918.42,920.25
 082382-s181,,yn ven ta pooaral eck,Yn ven ta pooaral eck.,,920.76,922.02,asr,95,920.76,922.02
-082382-s182,,"Just say,","Just say,",en,923.88,924.45,asr,78,923.88,924.45
+082382-s182,,"Just say,","Just say,",en,923.88,924.45,asr,,923.88,924.45
 082382-s183,,The woman who lives close to Brescia,The woman who lives close to Brescia,en,925.07,926.72,asr,,925.07,926.72
 082382-s184,,The woman who has two poodles.,The woman who has two poodles.,en,927.50,928.97,asr,,927.50,928.97
 082382-s185,,yn ven ta beaghey faggys da breeshey,Yn ven ta beaghey faggys da Breeshey.,,943.70,946.46,asr,95,943.70,946.46
@@ -238,7 +238,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 082382-s237,,s'mie shen juan cheet,"S'mie shen, Juan cheet.",,1190.87,1192.93,asr,96,1190.87,1192.93
 082382-s238,,s'mie shen va juan laccal cheet,"S'mie shen, Va Juan laccal cheet.",,1193.82,1195.68,asr,72,1193.82,1195.68
 082382-s239,,I would respond:,I would respond:,en,1196.84,1197.70,asr,,1196.84,1197.70
-082382-s240,,Probably not.,Probably not.,en,1198.29,1199.16,asr,96,1198.29,1199.16
+082382-s240,,Probably not.,Probably not.,en,1198.29,1199.16,asr,,1198.29,1199.16
 082382-s241,,t'eh licklee nagh vel,"T'eh licklee, nagh vel,",,1206.58,1208.20,asr,94,1206.58,1208.20
 082382-s242,,t'eh licklee nagh vel,"T'eh licklee, nagh vel?",,1209.03,1209.96,asr,94,1209.03,1209.96
 082382-s243,,"I would just say, probably not.","I would just say, probably not.",en,1211.13,1212.54,asr,,1211.13,1212.54
@@ -300,11 +300,11 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 082382-s299,,nee juan geddyn yn moddey mairagh,Nee Juan geddyn yn moddey mairagh.,,1458.76,1461.34,asr,90,1458.76,1461.34
 082382-s300,,juan geddyn yn moddey mairagh,Juan geddyn yn moddey mairagh.,,1462.33,1463.98,asr,94,1462.33,1463.98
 082382-s301,,How would you say,How would you say,en,1466.47,1467.28,asr,,1466.47,1467.28
-082382-s302,,Juan will get the dog tomorrow?,Juan will get the dog tomorrow?,en,1468.00,1469.80,asr,60,1468.00,1469.80
+082382-s302,,Juan will get the dog tomorrow?,Juan will get the dog tomorrow?,en,1468.00,1469.80,asr,,1468.00,1469.80
 082382-s303,,shey juan geddyn yn moddey mairagh,Shey Juan geddyn yn moddey mairagh.,,1480.72,1484.05,asr,92,1480.72,1484.05
 082382-s304,,she juan geddyn yn moddey mairagh,She Juan geddyn yn moddey mairagh,,1484.83,1486.96,asr,95,1484.83,1486.96
 082382-s305,,choud's eh,choud's eh.,,1488.12,1488.72,asr,73,1488.12,1488.72
-082382-s306,,"Tewin will get the dog tomorrow, not Breeshey.","Tewin will get the dog tomorrow, not Breeshey.",en,1489.67,1492.55,asr,92,1489.67,1492.55
+082382-s306,,"Tewin will get the dog tomorrow, not Breeshey.","Tewin will get the dog tomorrow, not Breeshey.",en,1489.67,1492.55,asr,,1489.67,1492.55
 082382-s307,,she juan geddyn yn moddey mairagh,She Juan geddyn yn moddey mairagh.,,1502.23,1505.38,asr,78,1502.23,1505.38
 082382-s308,,cha nee breeshey,Cha nee Breeshey.,,1505.97,1507.20,asr,94,1505.97,1507.20
 082382-s309,,she juan geddyn yn moddey mairagh,She Juan geddyn yn moddey mairagh.,,1508.22,1510.20,asr,95,1508.22,1510.20

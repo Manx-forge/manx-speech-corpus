@@ -50,10 +50,10 @@ line,idx,word,start,end,status,confidence
 12,3,argid,48.06,48.39,aligned,94
 12,4,echey,48.39,48.69,aligned,94
 13,0,queig,50.62,51.01,aligned,57
-14,0,The,52.16,52.25,aligned,59
-14,1,man,52.25,52.52,aligned,48
-14,2,has,52.52,52.73,aligned,55
-14,3,Manx.,52.73,53.00,aligned,59
+14,0,The,52.16,52.25,aligned,
+14,1,man,52.25,52.52,aligned,
+14,2,has,52.52,52.73,aligned,
+14,3,Manx.,52.73,53.00,aligned,
 15,0,ta,58.12,58.27,aligned,85
 15,1,gaelg,58.27,58.66,aligned,96
 15,2,ec,58.66,58.78,aligned,88
@@ -425,8 +425,8 @@ line,idx,word,start,end,status,confidence
 113,0,hoght-jeig,443.67,444.18,aligned,83
 113,1,as,444.18,444.30,aligned,98
 113,2,feed,444.30,444.72,aligned,97
-114,0,Drink,446.15,446.39,aligned,37
-114,1,coffee?,446.39,446.81,aligned,57
+114,0,Drink,446.15,446.39,aligned,
+114,1,coffee?,446.39,446.81,aligned,
 115,0,vel,452.90,453.05,aligned,97
 115,1,oo,453.05,453.14,aligned,98
 115,2,geearree,453.14,453.53,aligned,96

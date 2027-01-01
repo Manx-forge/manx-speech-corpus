@@ -2,9 +2,9 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 091522-s001,Speaker 1,The word for 'drinking' in Manx is 'gu'.,The word for 'drinking' in Manx is 'gu'.,en,2.80,6.16,asr,,2.80,6.16
 091522-s002,Speaker 1,giu so gee,"Giu so gee,",,7.88,9.32,asr,93,7.88,9.32
 091522-s003,Speaker 1,eating giu so how echey,"eating, Giu so how echey?",mixed,10.05,14.73,asr,83,10.05,14.73
-091522-s004,Speaker 1,Ask.,Ask.,en,14.76,15.18,asr,74,14.76,15.18
-091522-s005,Speaker 1,What are you drinking water?,What are you drinking water?,en,15.33,17.34,asr,47,15.33,17.34
-091522-s006,Speaker 1,Drinking?,Drinking?,en,17.34,17.91,asr,94,17.34,17.91
+091522-s004,Speaker 1,Ask.,Ask.,en,14.76,15.18,asr,,14.76,15.18
+091522-s005,Speaker 1,What are you drinking water?,What are you drinking water?,en,15.33,17.34,asr,,15.33,17.34
+091522-s006,Speaker 1,Drinking?,Drinking?,en,17.34,17.91,asr,,17.34,17.91
 091522-s007,Speaker 2,c'red t'ou giu,C'red t'ou giu?,,19.71,22.02,asr,92,19.71,22.02
 091522-s008,Speaker 1,shen eh,Shen eh.,,22.31,22.73,asr,96,22.31,22.73
 091522-s009,Speaker 1,c'red t'ou giu,C'red t'ou giu?,,22.73,23.63,asr,95,22.73,23.63
@@ -25,7 +25,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 091522-s024,Speaker 1,"How would you ask, where do you drink smoothie?","How would you ask, where do you drink smoothie?",en,58.13,61.49,asr,,58.13,61.49
 091522-s025,Speaker 2,cre,Cre,,64.01,64.55,asr,31,64.01,64.55
 091522-s026,Speaker 2,t'ou goo,t'ou goo?,,65.64,67.14,asr,72,65.64,67.14
-091522-s027,Speaker 2,Smoodee.,Smoodee.,en,67.14,67.83,asr,50,67.14,67.83
+091522-s027,Speaker 2,Smoodee.,Smoodee.,en,67.14,67.83,asr,,67.14,67.83
 091522-s028,Speaker 1,feer vie,Feer vie.,,68.02,68.68,asr,97,68.02,68.68
 091522-s029,Speaker 1,c'raad t'ou giu smoodee yindyssagh,C'raad t'ou giu smoodee yindyssagh?,,68.74,71.56,asr,92,68.74,71.56
 091522-s030,Speaker 1,How do you apply a drink smoothie in Port Erin now and again?,How do you apply a drink smoothie in Port Erin now and again?,en,72.38,76.46,asr,,72.38,76.46
@@ -46,7 +46,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 091522-s045,Speaker 1,shen eh,Shen eh.,,116.77,117.13,asr,96,116.77,117.13
 091522-s046,Speaker 1,kys t'ou giu,Kys t'ou giu?,,117.43,118.90,asr,96,117.43,118.90
 091522-s047,Speaker 1,eh,Eh?,,119.05,119.32,asr,96,119.05,119.32
-091522-s048,Speaker 1,How are you drinking it?,How are you drinking it?,en,119.59,121.42,asr,83,119.59,121.42
+091522-s048,Speaker 1,How are you drinking it?,How are you drinking it?,en,119.59,121.42,asr,,119.59,121.42
 091522-s049,Speaker 1,hadith drink as hillie,"Hadith, drink as hillie.",mixed,122.08,123.13,asr,72,122.08,123.13
 091522-s050,Speaker 1,drinking as hadith,Drinking as hadith.,mixed,123.13,124.21,asr,80,123.13,124.21
 091522-s051,Speaker 1,drink as kys t'ou giu,Drink as kys t'ou giu?,,124.21,126.01,asr,87,124.21,126.01
@@ -66,7 +66,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 091522-s065,Speaker 1,quoi ta shen eh,Quoi ta shen eh?,,157.48,158.74,asr,96,157.48,158.74
 091522-s066,Speaker 3,quoi ta,Quoi ta,,159.00,159.69,asr,96,159.00,159.69
 091522-s067,Speaker 3,giu,giu,,161.10,161.46,asr,89,161.10,161.46
-091522-s068,Speaker 1,In Laksey?,In Laksey?,en,162.33,162.84,asr,72,162.33,162.84
+091522-s068,Speaker 1,In Laksey?,In Laksey?,en,162.33,162.84,asr,,162.33,162.84
 091522-s069,Speaker 3,ayns laksaa,Ayns Laksaa,,163.58,164.54,asr,92,163.58,164.54
 091522-s070,Speaker 1,now ny,"Now, ny",,164.81,165.78,asr,62,164.81,165.78
 091522-s071,Speaker 1,Finish.,Finish.,en,165.62,166.07,asr,,165.62,166.07
@@ -80,10 +80,10 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 091522-s079,Speaker 2,ayns laksaa,ayns Laksaa.,,192.79,193.87,asr,92,192.79,193.87
 091522-s080,Speaker 1,shen eh,Shen eh.,,194.08,194.50,asr,94,194.08,194.50
 091522-s081,Speaker 1,ta juan foast giu ayns laksaa,"Ta Juan foast giu ayns Laksaa,",,194.50,196.57,asr,96,194.50,196.57
-091522-s082,Speaker 1,"but Ealish yn Breeshey, Drink in Port St Mary now.","but Ealish yn Breeshey, Drink in Port St Mary now.",en,197.16,201.12,asr,94,197.16,201.12
+091522-s082,Speaker 1,"but Ealish yn Breeshey, Drink in Port St Mary now.","but Ealish yn Breeshey, Drink in Port St Mary now.",en,197.16,201.12,asr,,197.16,201.12
 091522-s083,Speaker 2,agh ta ealish as breeshey,Agh ta Ealish as Breeshey,,202.99,206.11,asr,91,202.99,206.11
 091522-s084,Speaker 2,giu,giu,,208.59,209.07,asr,75,208.59,209.07
-091522-s085,Speaker 1,In Port St,In Port St,en,210.43,211.24,asr,71,210.43,211.24
+091522-s085,Speaker 1,In Port St,In Port St,en,210.43,211.24,asr,,210.43,211.24
 091522-s086,Speaker 2,ayns purt le moirrey nish,Ayns Purt le Moirrey Nish.,,210.82,212.56,asr,80,210.82,212.56
 091522-s087,Speaker 1,feer vie,Feer vie.,,212.66,213.56,asr,96,212.66,213.56
 091522-s088,Speaker 1,ta juan foast giu ayns laksaa agh ta ealish as breeshey giu ayns purt le moirrey nish,"Ta Juan foast giu ayns Laksaa, agh ta Ealish as Breeshey giu ayns Purt le Moirrey nish.",,214.13,220.46,asr,97,214.13,220.46
@@ -111,7 +111,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 091522-s110,Speaker 1,"No, I'm drinking cocoa.","No, I'm drinking cocoa.",en,265.46,267.59,asr,,265.46,267.59
 091522-s111,Speaker 3,cha nel,"Cha nel,",,269.18,269.78,asr,96,269.18,269.78
 091522-s112,Speaker 3,ta mee giu,ta mee giu,,271.33,273.07,asr,97,271.33,273.07
-091522-s113,Speaker 3,cockle.,cockle.,en,274.42,274.84,asr,15,274.42,274.84
+091522-s113,Speaker 3,cockle.,cockle.,en,274.42,274.84,asr,,274.42,274.84
 091522-s114,Speaker 1,shen eh,Shen eh.,,275.01,275.55,asr,96,275.01,275.55
 091522-s115,Speaker 1,cha nel ta mee giu cochoyl,"Cha nel, ta mee giu cochoyl.",,275.88,278.04,asr,83,275.88,278.04
 091522-s116,Speaker 1,How would you ask,How would you ask,en,279.37,280.39,asr,,279.37,280.39

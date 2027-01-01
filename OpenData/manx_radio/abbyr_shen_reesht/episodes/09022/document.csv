@@ -62,7 +62,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09022-s061,Speaker 4,agh cha mie lhiam croo as cha nel eh scanshoil neesht,"Agh cha mie lhiam croo, as cha nel eh scanshoil neesht",,185.33,188.81,asr,93,185.33,188.81
 09022-s062,Speaker 3,feer vie,Feer vie.,,188.92,189.58,asr,97,188.92,189.58
 09022-s063,Speaker 4,as she ynseyder mish ayns y baarle,As she ynseyder mish ayns y Baarle,,190.01,192.56,asr,54,190.01,192.56
-09022-s064,Speaker 3,Mice.,Mice.,en,192.80,193.07,asr,14,192.80,193.07
+09022-s064,Speaker 3,Mice.,Mice.,en,192.80,193.07,asr,,192.80,193.07
 09022-s065,Speaker 4,as ta mee gobbragh ec y traa ayns chassaghstaan,As ta mee gobbragh ec y traa ayns chassaghstaan,,193.54,196.81,asr,90,193.54,196.81
 09022-s066,Speaker 4,as ta mee ayns chassaghstaan jeih bleeaney'n,as ta mee ayns chassaghstaan jeih bleeaney'n,,198.03,200.43,asr,73,198.03,200.43
 09022-s067,Speaker 3,tree,Tree,,200.72,200.94,asr,33,200.72,200.94
@@ -204,7 +204,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09022-s203,Speaker 4,nee shass rish,nee shass rish.,,503.68,504.43,asr,24,503.68,504.43
 09022-s204,Speaker 4,s'mie lhiam loayrt baarle,S'mie lhiam loayrt Baarle,,504.43,505.48,asr,64,504.43,505.48
 09022-s205,Speaker 3,feer vie,Feer vie.,,506.70,507.27,asr,94,506.70,507.27
-09022-s206,Speaker 3,"Well,","Well,",en,508.80,509.04,asr,83,508.80,509.04
+09022-s206,Speaker 3,"Well,","Well,",en,508.80,509.04,asr,,508.80,509.04
 09022-s207,Speaker 3,cha nel mee er chlashtyn jeh peiagh erbee,cha nel mee er chlashtyn jeh peiagh erbee,,510.71,513.48,asr,97,510.71,513.48
 09022-s208,Speaker 3,gynsagh gaelg fegooish oyr erbee roie,gynsagh Gaelg fegooish oyr erbee roie.,,514.83,518.73,asr,91,514.83,518.73
 09022-s209,Speaker 3,as ta shen ta shen braew,"As ta shen, ta shen braew",,518.93,520.52,asr,96,518.93,520.52
@@ -216,7 +216,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09022-s215,Speaker 3,as nish t'ou er claare radio kiongoyrt ayns mannin,As nish t'ou er claare radio kiongoyrt ayns Mannin.,,544.14,548.82,asr,88,544.14,548.82
 09022-s216,Speaker 3,cha,Cha,,549.24,549.33,asr,80,549.24,549.33
 09022-s217,Speaker 4,va mee er y chellveeish ayns e vac va mee,Va mee er y chellveeish ayns e vac va mee,,551.35,554.08,asr,80,551.35,554.08
-09022-s218,Speaker 4,present television present.,present television present.,en,556.15,558.04,asr,72,556.15,558.04
+09022-s218,Speaker 4,present television present.,present television present.,en,556.15,558.04,asr,,556.15,558.04
 09022-s219,Speaker 4,dy jarroo,Dy jarroo.,,558.25,558.64,asr,83,558.25,558.64
 09022-s220,Speaker 4,standard,Standard.,,558.70,559.18,asr,69,558.70,559.18
 09022-s221,Speaker 4,jarroo,Jarroo.,,559.18,559.51,asr,81,559.18,559.51
@@ -288,7 +288,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09022-s287,Speaker 3,boiragh,boiragh.,,737.09,737.81,asr,35,737.09,737.81
 09022-s288,Speaker 3,foddee dy yannoo shen yn ynrican red ta'n chooid smoo dy leih er chlashtyn my,"Foddee dy yannoo shen, yn ynrican red ta'n chooid smoo dy leih er chlashtyn my",,738.72,742.95,asr,88,738.72,742.95
 09022-s289,Speaker 4,beeym,Beeym.,,742.92,743.19,asr,13,742.92,743.19
-09022-s290,Speaker 4,Just,Just,en,743.88,744.00,asr,8,743.88,744.00
+09022-s290,Speaker 4,Just,Just,en,743.88,744.00,asr,,743.88,744.00
 09022-s291,Speaker 4,cha mie dy liooar boirit,cha mie dy liooar boirit.,,746.69,748.13,asr,40,746.69,748.13
 09022-s292,Speaker 4,cha nel mee cha nel mee,"Cha nel mee, cha nel mee",,749.45,751.28,asr,62,749.45,751.28
 09022-s293,Speaker 4,get,get.,,752.39,752.54,asr,8,752.39,752.54
@@ -364,13 +364,13 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09022-s363,Speaker 3,ren,Ren?,,971.21,971.54,asr,94,971.21,971.54
 09022-s364,Speaker 3,as cre v'ayndoo,As cre v'ayndoo?,,972.32,973.22,asr,91,972.32,973.22
 09022-s365,Speaker 6,Sweet.,Sweet.,en,974.21,974.87,asr,,974.21,974.87
-09022-s366,Speaker 3,"Maitanyn, Sweeteners?","Maitanyn, Sweeteners?",en,975.12,976.62,asr,30,975.12,976.62
+09022-s366,Speaker 3,"Maitanyn, Sweeteners?","Maitanyn, Sweeteners?",en,975.12,976.62,asr,,975.12,976.62
 09022-s367,Speaker 6,spoyrt claare as harry baarle,"Spoyrt, Claare as Harry Baarle.",,976.34,979.19,asr,46,976.34,979.19
 09022-s368,Speaker 3,nuy as cha nod mayd clashtyn oo ayns shen,Nuy As cha nod mayd clashtyn oo ayns shen.,,979.96,983.53,asr,85,979.96,983.53
 09022-s369,Speaker 3,michael annil cha yannoo,Michael Annil cha yannoo.,,983.53,985.81,asr,72,983.53,985.81
 09022-s370,Speaker 3,my t'ou geearree loss,My t'ou geearree loss.,,987.52,988.69,asr,76,987.52,988.69
 09022-s371,Speaker 3,sullyr tar dys shoh,Sullyr tar dys shoh.,,988.81,989.98,asr,59,988.81,989.98
-09022-s372,Speaker 3,Michael,Michael,en,991.01,991.25,asr,20,991.01,991.25
+09022-s372,Speaker 3,Michael,Michael,en,991.01,991.25,asr,,991.01,991.25
 09022-s373,Speaker 6,lesh goll dys,Lesh goll dys,,992.51,994.82,asr,44,992.51,994.82
 09022-s374,Speaker 6,c'raad,C'raad?,,997.37,997.73,asr,42,997.37,997.73
 09022-s375,Speaker 3,corran,Corran?,,1000.94,1001.36,asr,93,1000.94,1001.36
@@ -414,7 +414,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09022-s413,Speaker 3,argid,Argid.,,1130.61,1131.09,asr,80,1130.61,1131.09
 09022-s414,Speaker 6,ta'n vagher elley lesh miljanyn ayn,"Ta'n vagher elley lesh miljanyn ayn,",,1133.34,1136.37,asr,58,1133.34,1136.37
 09022-s415,Speaker 6,t'ou abyl dy cheet,t'ou abyl dy cheet.,,1136.92,1138.48,asr,51,1136.92,1138.48
-09022-s416,Speaker 3,Snies,Snies,en,1139.03,1139.63,asr,15,1139.03,1139.63
+09022-s416,Speaker 3,Snies,Snies,en,1139.03,1139.63,asr,,1139.03,1139.63
 09022-s417,Speaker 6,argid,Argid,,1139.75,1140.17,asr,68,1139.75,1140.17
 09022-s418,Speaker 3,feer vie,Feer vie.,,1140.62,1141.25,asr,97,1140.62,1141.25
 09022-s419,Speaker 3,as cha row eh fliugh,As cha row eh fliugh.,,1141.46,1142.39,asr,95,1141.46,1142.39
@@ -537,9 +537,9 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09022-s536,Speaker 4,veagh as cha nel gollrish persoon as ragh metragh mayrt,"veagh as cha nel gollrish persoon, as ragh Metragh mayrt.",,1432.04,1437.02,asr,70,1432.04,1437.02
 09022-s537,Speaker 4,yn,Yn,,1437.46,1437.53,asr,69,1437.46,1437.53
 09022-s538,Speaker 3,hooar ad yn fockle shen mysh persoon,Hooar ad yn fockle shen mysh persoon,,1437.66,1439.55,asr,91,1437.66,1439.55
-09022-s539,Speaker 4,Stand.,Stand.,en,1441.63,1442.20,asr,41,1441.63,1442.20
+09022-s539,Speaker 4,Stand.,Stand.,en,1441.63,1442.20,asr,,1441.63,1442.20
 09022-s540,Speaker 4,son shickyrys cha row mee toiggal tadjin as dooyrt mee ragh mayrt,"Son shickyrys, cha row mee toiggal tadjin, as dooyrt mee, Ragh mayrt",,1443.26,1448.96,asr,93,1443.26,1448.96
-09022-s541,Speaker 4,"the Shop, as","the Shop, as",en,1450.21,1451.44,asr,89,1450.21,1451.44
+09022-s541,Speaker 4,"the Shop, as","the Shop, as",en,1450.21,1451.44,asr,,1450.21,1451.44
 09022-s542,Speaker 4,toiggal dy moghrey phadeyragh metragh ayns cassagh ragh ny,toiggal dy moghrey phadeyragh metragh ayns cassagh Ragh ny,,1452.61,1456.15,asr,70,1452.61,1456.15
 09022-s543,Speaker 3,ta shen symoil,Ta shen symoil,,1456.63,1457.44,asr,96,1456.63,1457.44
 09022-s544,Speaker 4,as vie,As vie.,,1457.69,1458.71,asr,82,1457.69,1458.71
@@ -562,7 +562,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09022-s561,Speaker 4,sauboam as sliennoo,sauboam as sliennoo.,,1488.31,1492.75,asr,61,1488.31,1492.75
 09022-s562,Speaker 3,abbyr shen reesht,Abbyr shen reesht.,,1493.93,1495.05,asr,96,1493.93,1495.05
 09022-s563,Speaker 4,sow boayl ayns,Sow boayl ayns,,1495.21,1496.71,asr,25,1495.21,1496.71
-09022-s564,Speaker 3,Saauebom.,Saauebom.,en,1497.35,1498.55,asr,16,1497.35,1498.55
+09022-s564,Speaker 3,Saauebom.,Saauebom.,en,1497.35,1498.55,asr,,1497.35,1498.55
 09022-s565,Speaker 4,ayns obbyr,Ayns obbyr,,1498.50,1499.70,asr,32,1498.50,1499.70
 09022-s566,Speaker 3,bob,Bob.,,1500.01,1500.37,asr,12,1500.01,1500.37
 09022-s567,Speaker 4,cha row yn eirinys,Cha row yn eirinys.,,1501.81,1504.00,asr,53,1501.81,1504.00
@@ -698,7 +698,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09022-s697,Speaker 2,fakin,fakin.,,2142.13,2142.28,asr,42,2142.13,2142.28
 09022-s698,Speaker 8,Don't sit in the slow lane.,Don't sit in the slow lane.,en,2144.76,2146.17,asr,,2144.76,2146.17
 09022-s699,Speaker 8,Join the fast lane right now with Shure's all-new Superfast Plus Broadband.,Join the fast lane right now with Shure's all-new Superfast Plus Broadband.,en,2146.38,2151.36,asr,,2146.38,2151.36
-09022-s700,Speaker 8,"Enjoy more bandwidth, amazing speeds and the best value on the island from just mee dy.","Enjoy more bandwidth, amazing speeds and the best value on the island from just mee dy.",en,2151.87,2157.39,asr,70,2151.87,2157.39
+09022-s700,Speaker 8,"Enjoy more bandwidth, amazing speeds and the best value on the island from just mee dy.","Enjoy more bandwidth, amazing speeds and the best value on the island from just mee dy.",en,2151.87,2157.39,asr,,2151.87,2157.39
 09022-s701,Speaker 8,So don't be left behind.,So don't be left behind.,en,2158.47,2159.82,asr,,2158.47,2159.82
 09022-s702,Speaker 8,Get a piece of the high-speed action with Superfast Plus Broadband from Shure.,Get a piece of the high-speed action with Superfast Plus Broadband from Shure.,en,2160.03,2164.53,asr,,2160.03,2164.53
 09022-s703,Speaker 8,"For details, visit our stores in Douglas, Ramsey and Port Erin or click shure.com.","For details, visit our stores in Douglas, Ramsey and Port Erin or click shure.com.",en,2165.10,2169.66,asr,,2165.10,2169.66

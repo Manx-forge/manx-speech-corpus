@@ -44,7 +44,7 @@ line,idx,word,start,end,status,confidence
 7,0,ta,26.36,26.57,aligned,92
 7,1,mee,26.57,27.02,aligned,88
 8,0,feer,29.96,30.41,aligned,90
-9,0,scurt.,31.49,32.00,aligned,25
+9,0,scurt.,31.49,32.00,aligned,
 10,0,cha,32.20,32.38,aligned,96
 10,1,nel,32.38,32.65,aligned,96
 10,2,mee,32.65,32.86,aligned,96
@@ -56,9 +56,9 @@ line,idx,word,start,end,status,confidence
 11,3,scooyrit,35.50,36.16,aligned,95
 11,4,choud's,36.58,37.00,aligned,50
 11,5,eh,37.00,37.30,aligned,78
-12,0,Iam,37.42,37.90,aligned,38
-12,1,in,38.17,38.29,aligned,78
-12,2,Manx.,38.29,38.53,aligned,75
+12,0,Iam,37.42,37.90,aligned,
+12,1,in,38.17,38.29,aligned,
+12,2,Manx.,38.29,38.53,aligned,
 13,0,ta,39.19,39.34,aligned,78
 14,0,ta,39.20,39.35,aligned,92
 14,1,mee,39.35,39.56,aligned,91
@@ -504,10 +504,10 @@ line,idx,word,start,end,status,confidence
 97,5,scruit,282.24,282.75,aligned,59
 97,6,choud's,283.35,283.74,aligned,60
 97,7,eh,283.74,283.98,aligned,89
-98,0,He's,284.25,284.58,aligned,77
-98,1,a,284.58,284.64,aligned,74
-98,2,bit,284.64,284.82,aligned,75
-98,3,drunk.,284.82,285.21,aligned,96
+98,0,He's,284.25,284.58,aligned,
+98,1,a,284.58,284.64,aligned,
+98,2,bit,284.64,284.82,aligned,
+98,3,drunk.,284.82,285.21,aligned,
 99,0,t'eh,286.40,286.70,aligned,83
 99,1,beggan,286.70,287.09,aligned,84
 99,2,scruit,287.09,287.60,aligned,23

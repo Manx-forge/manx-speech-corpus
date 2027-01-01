@@ -207,7 +207,7 @@ line,idx,word,start,end,status,confidence
 47,3,yn,111.75,111.83,aligned,53
 47,4,mac,111.83,112.11,aligned,96
 47,5,echey,112.11,112.44,aligned,96
-48,0,Yes.,115.17,115.38,aligned,21
+48,0,Yes.,115.17,115.38,aligned,
 49,0,as,116.82,117.03,aligned,90
 49,1,va,117.03,117.12,aligned,75
 49,2,mee,117.18,117.30,aligned,91
@@ -239,7 +239,7 @@ line,idx,word,start,end,status,confidence
 52,1,creck,128.19,128.46,aligned,39
 52,2,yn,128.46,128.60,aligned,44
 52,3,derrey,128.60,128.81,aligned,34
-53,0,Oh,129.56,129.78,aligned,34
+53,0,Oh,129.56,129.78,aligned,
 54,0,v'eh,129.75,129.87,aligned,61
 54,1,er,130.17,130.29,aligned,68
 54,2,y,130.29,130.35,aligned,89
@@ -251,10 +251,10 @@ line,idx,word,start,end,status,confidence
 54,8,as,132.24,132.39,aligned,68
 54,9,ooilley,132.60,133.02,aligned,53
 54,10,yn,133.98,134.13,aligned,18
-55,0,The,134.92,135.22,aligned,56
-55,1,ennym,135.22,135.40,aligned,76
-55,2,is,136.75,136.84,aligned,32
-55,3,the.,136.84,136.93,aligned,37
+55,0,The,134.92,135.22,aligned,
+55,1,ennym,135.22,135.40,aligned,
+55,2,is,136.75,136.84,aligned,
+55,3,the.,136.84,136.93,aligned,
 56,0,ta,136.67,136.79,aligned,52
 56,1,paart,136.97,137.27,aligned,52
 56,2,jeu,137.27,137.63,aligned,66
@@ -352,8 +352,8 @@ line,idx,word,start,end,status,confidence
 80,7,ain,192.15,192.39,aligned,28
 81,0,cha,193.24,193.33,aligned,69
 81,1,nel,193.33,193.69,aligned,69
-82,0,Oh.,195.04,195.25,aligned,29
-83,0,Well.,195.40,195.52,aligned,14
+82,0,Oh.,195.04,195.25,aligned,
+83,0,Well.,195.40,195.52,aligned,
 84,0,foddey,197.67,198.00,aligned,64
 85,0,lesh,200.69,201.08,aligned,73
 86,0,ta,201.14,201.20,aligned,96
@@ -718,7 +718,7 @@ line,idx,word,start,end,status,confidence
 156,3,aynshen,402.04,402.46,aligned,29
 157,0,daa,402.34,402.49,aligned,31
 157,1,seihll,402.76,402.97,aligned,26
-158,0,Aye.,402.97,403.33,aligned,10
+158,0,Aye.,402.97,403.33,aligned,
 159,0,ta,403.85,403.94,aligned,63
 159,1,mish,405.23,405.44,aligned,51
 160,0,well,407.77,407.95,aligned,62

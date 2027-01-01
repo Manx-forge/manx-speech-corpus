@@ -710,7 +710,7 @@ line,idx,word,start,end,status,confidence
 65,1,arree,334.18,334.66,aligned,82
 66,0,goll,336.00,336.21,aligned,61
 66,1,as,336.21,336.60,aligned,88
-67,0,"Gac,",336.28,336.82,aligned,21
+67,0,"Gac,",336.28,336.82,aligned,
 68,0,goll,337.82,338.06,aligned,97
 68,1,as,338.12,338.30,aligned,97
 68,2,gaccan,338.30,338.78,aligned,96
@@ -2173,7 +2173,7 @@ line,idx,word,start,end,status,confidence
 198,11,island,970.50,970.74,aligned,
 198,12,from,970.92,971.04,aligned,
 198,13,just,971.04,971.25,aligned,
-198,14,mee,972.18,972.27,aligned,70
+198,14,mee,972.18,972.27,aligned,
 199,0,dy,973.62,973.68,aligned,72
 200,0,So,973.68,973.83,aligned,
 200,1,don't,973.95,974.13,aligned,

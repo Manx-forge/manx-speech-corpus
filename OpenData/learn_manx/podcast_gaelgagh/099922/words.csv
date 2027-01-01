@@ -19,7 +19,7 @@ line,idx,word,start,end,status,confidence
 1,1,yes.,8.31,8.73,aligned,
 2,0,"HAREN,",9.06,9.48,aligned,
 2,1,no.,9.81,10.08,aligned,
-3,0,So,10.75,11.14,aligned,91
+3,0,So,10.75,11.14,aligned,
 4,0,We'll,11.91,12.09,aligned,
 4,1,ask,12.09,12.30,aligned,
 4,2,the,12.30,12.39,aligned,
@@ -60,7 +60,7 @@ line,idx,word,start,end,status,confidence
 14,0,cha,32.16,32.31,aligned,45
 14,1,ren,32.31,32.55,aligned,45
 15,0,No.,33.27,33.54,aligned,
-16,0,Reply.,35.25,36.00,aligned,25
+16,0,Reply.,35.25,36.00,aligned,
 17,0,"Yes,",36.38,37.06,aligned,
 17,1,but,37.73,38.12,aligned,
 17,2,I,38.62,38.80,aligned,
@@ -256,7 +256,7 @@ line,idx,word,start,end,status,confidence
 55,1,oo,146.54,146.66,aligned,95
 55,2,cloie,146.81,147.47,aligned,96
 56,0,jeu,149.42,149.66,aligned,16
-57,0,Yesterday?,150.40,150.88,aligned,22
+57,0,Yesterday?,150.40,150.88,aligned,
 58,0,jea,151.09,151.43,aligned,82
 59,0,ren,152.73,152.91,aligned,96
 59,1,oo,152.91,153.00,aligned,96
@@ -393,12 +393,12 @@ line,idx,word,start,end,status,confidence
 93,2,varroose,220.40,221.06,aligned,44
 94,0,feer,221.19,221.43,aligned,95
 94,1,vie,221.43,221.70,aligned,95
-95,0,But,223.44,223.62,aligned,93
-95,1,Juan,223.74,224.16,aligned,94
-95,2,went,224.49,224.88,aligned,94
-95,3,in,224.88,225.00,aligned,73
-95,4,the,225.00,225.12,aligned,71
-95,5,car.,225.12,225.51,aligned,71
+95,0,But,223.44,223.62,aligned,
+95,1,Juan,223.74,224.16,aligned,
+95,2,went,224.49,224.88,aligned,
+95,3,in,224.88,225.00,aligned,
+95,4,the,225.00,225.12,aligned,
+95,5,car.,225.12,225.51,aligned,
 96,0,ren,226.48,226.63,aligned,28
 97,0,agh,228.38,228.62,aligned,70
 98,0,ta,230.92,231.10,aligned,91

@@ -38,7 +38,7 @@ line,idx,word,start,end,status,confidence
 4,19,claare,17.47,17.83,aligned,96
 4,20,ny,17.83,17.92,aligned,97
 4,21,gael,17.92,18.25,aligned,97
-5,0,Oh.,21.42,21.51,aligned,13
+5,0,Oh.,21.42,21.51,aligned,
 6,0,ta,24.26,24.35,aligned,96
 6,1,juan,24.35,24.68,aligned,97
 6,2,y,24.68,24.77,aligned,98
@@ -529,8 +529,8 @@ line,idx,word,start,end,status,confidence
 85,1,chiaghtin,294.89,295.37,aligned,93
 85,2,shoh,295.37,295.85,aligned,97
 86,0,dorryssyn,297.41,297.95,aligned,80
-87,0,Three,298.67,298.97,aligned,76
-87,1,queshtionyn.,299.03,299.60,aligned,82
+87,0,Three,298.67,298.97,aligned,
+87,1,queshtionyn.,299.03,299.60,aligned,
 88,0,bayrnyn,300.85,301.51,aligned,46
 89,0,oddagh,303.11,303.44,aligned,96
 89,1,oo,303.44,303.53,aligned,97
@@ -1895,7 +1895,7 @@ line,idx,word,start,end,status,confidence
 273,0,three,988.28,988.70,aligned,81
 273,1,mychione,989.90,990.53,aligned,92
 273,2,oieghyn,990.86,991.40,aligned,94
-274,0,split.,993.27,994.11,aligned,14
+274,0,split.,993.27,994.11,aligned,
 275,0,O-A-I-E.,996.54,997.05,aligned,
 276,0,yn,998.45,998.57,aligned,95
 276,1,fockle,998.57,999.05,aligned,82
@@ -1937,7 +1937,7 @@ line,idx,word,start,end,status,confidence
 280,5,vie,1021.09,1021.51,aligned,97
 280,6,dy,1022.56,1022.68,aligned,97
 280,7,oieghyn,1022.74,1023.37,aligned,96
-281,0,Greaves.,1024.38,1025.13,aligned,24
+281,0,Greaves.,1024.38,1025.13,aligned,
 282,0,ta,1026.57,1026.66,aligned,69
 282,1,shin,1026.66,1026.84,aligned,70
 282,2,er,1026.84,1026.90,aligned,87
@@ -4478,8 +4478,8 @@ line,idx,word,start,end,status,confidence
 565,11,island,2220.20,2220.43,aligned,
 565,12,from,2220.59,2220.70,aligned,
 565,13,just,2220.70,2220.95,aligned,
-565,14,mee,2221.64,2221.82,aligned,70
-565,15,dy.,2221.82,2221.93,aligned,72
+565,14,mee,2221.64,2221.82,aligned,
+565,15,dy.,2221.82,2221.93,aligned,
 566,0,So,2223.28,2223.49,aligned,
 566,1,don't,2223.61,2223.80,aligned,
 566,2,be,2223.80,2223.91,aligned,

@@ -1,5 +1,5 @@
 line,idx,word,start,end,status,confidence
-0,0,story.,7.54,8.20,aligned,97
+0,0,story.,7.54,8.20,aligned,
 1,0,skeeal,8.98,9.61,aligned,93
 2,0,skeeal,12.47,13.10,aligned,91
 3,0,Would,18.01,18.19,aligned,
@@ -130,8 +130,8 @@ line,idx,word,start,end,status,confidence
 44,1,lhiam,116.81,117.02,aligned,96
 45,0,s'mie,120.21,120.60,aligned,97
 45,1,lhiam,120.60,120.81,aligned,96
-46,0,the,125.42,125.51,aligned,67
-46,1,story.,125.51,126.23,aligned,96
+46,0,the,125.42,125.51,aligned,
+46,1,story.,125.51,126.23,aligned,
 47,0,y,127.69,127.75,aligned,81
 47,1,skeeal,127.75,128.14,aligned,96
 47,2,shoh,128.14,128.65,aligned,96

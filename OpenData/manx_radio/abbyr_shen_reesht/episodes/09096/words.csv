@@ -295,8 +295,8 @@ line,idx,word,start,end,status,confidence
 42,6,dorraghys,176.10,176.67,aligned,94
 42,7,eh,176.67,176.91,aligned,94
 43,0,ayns,178.68,179.13,aligned,63
-44,0,"oanym,",180.30,180.90,aligned,9
-44,1,oanym,181.32,181.77,aligned,13
+44,0,"oanym,",180.30,180.90,aligned,
+44,1,oanym,181.32,181.77,aligned,
 45,0,aynid,183.31,183.85,aligned,25
 46,0,aynyd,184.39,184.93,aligned,30
 47,0,ayn,186.42,186.60,aligned,65
@@ -2414,7 +2414,7 @@ line,idx,word,start,end,status,confidence
 290,11,island,1275.22,1275.46,aligned,
 290,12,from,1275.64,1275.76,aligned,
 290,13,just,1275.76,1275.97,aligned,
-290,14,mee,1276.87,1276.96,aligned,75
+290,14,mee,1276.87,1276.96,aligned,
 291,0,dy,1278.34,1278.40,aligned,92
 292,0,So,1278.40,1278.52,aligned,
 292,1,don't,1278.64,1278.85,aligned,

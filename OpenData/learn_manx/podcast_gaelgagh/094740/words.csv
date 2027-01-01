@@ -230,7 +230,7 @@ line,idx,word,start,end,status,confidence
 52,4,y,129.06,129.09,aligned,95
 52,5,thie,129.09,129.42,aligned,96
 52,6,aym,129.42,129.66,aligned,97
-53,0,So,131.33,131.57,aligned,96
+53,0,So,131.33,131.57,aligned,
 54,0,If,132.44,132.74,aligned,
 54,1,I,132.89,133.16,aligned,
 54,2,went...,133.19,133.61,aligned,
@@ -288,7 +288,7 @@ line,idx,word,start,end,status,confidence
 69,0,doolish,163.30,163.81,aligned,78
 69,1,feer,163.96,164.29,aligned,94
 69,2,vie,164.29,164.68,aligned,96
-70,0,Bus?,167.29,167.62,aligned,70
+70,0,Bus?,167.29,167.62,aligned,
 71,0,ren,169.02,169.29,aligned,95
 71,1,oo,169.29,169.41,aligned,95
 71,2,goll,169.41,169.77,aligned,94
@@ -353,11 +353,11 @@ line,idx,word,start,end,status,confidence
 87,0,t'er,212.62,212.74,aligned,62
 87,1,y,213.04,213.25,aligned,96
 87,2,varroose,213.25,213.85,aligned,94
-88,0,So,214.60,214.87,aligned,96
-88,1,Douglas,215.53,215.80,aligned,48
-88,2,on,215.80,215.92,aligned,66
-88,3,the,215.92,216.01,aligned,64
-88,4,bus.,216.01,216.34,aligned,78
+88,0,So,214.60,214.87,aligned,
+88,1,Douglas,215.53,215.80,aligned,
+88,2,on,215.80,215.92,aligned,
+88,3,the,215.92,216.01,aligned,
+88,4,bus.,216.01,216.34,aligned,
 89,0,goll,217.72,218.05,aligned,97
 89,1,dys,218.98,219.46,aligned,96
 90,0,doolish,220.93,221.65,aligned,92
@@ -465,7 +465,7 @@ line,idx,word,start,end,status,confidence
 110,2,ren,286.56,286.74,aligned,94
 110,3,oo,286.74,286.86,aligned,94
 110,4,gee,286.86,287.31,aligned,96
-111,0,"Yeah,",287.37,287.55,aligned,51
+111,0,"Yeah,",287.37,287.55,aligned,
 112,0,yn,288.38,288.56,aligned,95
 112,1,pizza,288.62,289.01,aligned,38
 112,2,feer,289.01,289.34,aligned,95

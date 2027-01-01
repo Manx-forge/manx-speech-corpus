@@ -144,7 +144,7 @@ line,idx,word,start,end,status,confidence
 24,1,jus,87.15,87.36,aligned,67
 24,2,geearree,87.36,87.72,aligned,95
 24,3,shooyl,87.72,88.23,aligned,96
-25,0,Aye.,88.58,88.85,aligned,65
+25,0,Aye.,88.58,88.85,aligned,
 26,0,hie,92.59,92.86,aligned,96
 26,1,eh,92.86,93.07,aligned,96
 26,2,roish,93.07,93.40,aligned,92
@@ -289,7 +289,7 @@ line,idx,word,start,end,status,confidence
 50,1,braar,181.08,181.41,aligned,94
 50,2,jack,182.67,183.18,aligned,89
 50,3,awin,183.99,184.38,aligned,83
-51,0,Aye.,184.83,185.10,aligned,64
+51,0,Aye.,184.83,185.10,aligned,
 52,0,as,185.70,185.85,aligned,81
 52,1,ta'n,185.85,186.09,aligned,95
 52,2,ennym,186.09,186.36,aligned,94

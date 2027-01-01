@@ -700,8 +700,8 @@ line,idx,word,start,end,status,confidence
 109,1,va,380.45,380.63,aligned,91
 109,2,goll,380.63,380.90,aligned,96
 109,3,mygeayrt,380.90,381.41,aligned,95
-110,0,Walter,383.66,383.99,aligned,85
-110,1,Clarke,383.99,384.41,aligned,85
+110,0,Walter,383.66,383.99,aligned,
+110,1,Clarke,383.99,384.41,aligned,
 111,0,gra,385.15,385.39,aligned,95
 111,1,shen,385.39,385.66,aligned,97
 111,2,ta,385.66,385.84,aligned,97
@@ -980,8 +980,8 @@ line,idx,word,start,end,status,confidence
 182,2,as,544.27,544.57,aligned,64
 182,3,the,544.66,545.05,aligned,58
 183,0,eer,546.54,546.72,aligned,15
-184,0,walk,547.90,548.17,aligned,37
-184,1,walk.,548.68,548.98,aligned,16
+184,0,walk,547.90,548.17,aligned,
+184,1,walk.,548.68,548.98,aligned,
 185,0,she,549.16,549.55,aligned,85
 186,0,It,549.49,549.55,aligned,
 186,1,has,549.73,549.88,aligned,
@@ -1015,9 +1015,9 @@ line,idx,word,start,end,status,confidence
 191,5,English,564.62,565.16,aligned,
 191,6,now?,565.16,565.52,aligned,
 192,0,laue,566.35,566.95,aligned,19
-193,0,"Oh,",569.52,569.70,aligned,56
-193,1,"Heaven,",571.02,571.26,aligned,24
-193,2,"English,",571.26,571.74,aligned,23
+193,0,"Oh,",569.52,569.70,aligned,
+193,1,"Heaven,",571.02,571.26,aligned,
+193,2,"English,",571.26,571.74,aligned,
 194,0,eu,572.53,572.83,aligned,44
 194,1,eu,573.58,573.97,aligned,33
 195,0,t'offisaid,574.72,575.17,aligned,12
@@ -1141,7 +1141,7 @@ line,idx,word,start,end,status,confidence
 220,2,yn,650.69,650.81,aligned,95
 220,3,jerrey,650.81,651.20,aligned,73
 220,4,jeu,651.20,651.59,aligned,92
-221,0,biochial.,652.45,653.20,aligned,7
+221,0,biochial.,652.45,653.20,aligned,
 222,0,ta,655.91,656.03,aligned,93
 222,1,mee,656.03,656.18,aligned,94
 222,2,er,656.18,656.25,aligned,95

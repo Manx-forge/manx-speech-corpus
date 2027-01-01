@@ -2028,9 +2028,9 @@ line,idx,word,start,end,status,confidence
 226,3,ta,1013.39,1013.49,aligned,97
 226,4,mee,1013.49,1013.58,aligned,96
 226,5,smooinaghtyn,1013.58,1014.09,aligned,93
-227,0,Hooyl,1014.30,1014.54,aligned,81
-227,1,and,1014.54,1014.81,aligned,92
-227,2,battle,1014.87,1015.20,aligned,18
+227,0,Hooyl,1014.30,1014.54,aligned,
+227,1,and,1014.54,1014.81,aligned,
+227,2,battle,1014.87,1015.20,aligned,
 228,0,lhiam,1015.72,1016.05,aligned,89
 228,1,as,1016.11,1016.32,aligned,95
 228,2,shen,1016.32,1016.77,aligned,75
@@ -3518,7 +3518,7 @@ line,idx,word,start,end,status,confidence
 381,12,geearree,1710.53,1710.92,aligned,96
 381,13,fakin,1710.92,1711.37,aligned,97
 381,14,shiu,1711.37,1711.67,aligned,94
-382,0,Mini.,1712.71,1712.95,aligned,10
+382,0,Mini.,1712.71,1712.95,aligned,
 383,0,va,1715.98,1716.07,aligned,97
 383,1,tostid,1716.07,1716.64,aligned,97
 383,2,ayn,1716.64,1717.03,aligned,97
@@ -4444,7 +4444,7 @@ line,idx,word,start,end,status,confidence
 479,11,island,2106.36,2106.60,aligned,
 479,12,from,2106.78,2106.90,aligned,
 479,13,just,2106.90,2107.11,aligned,
-479,14,Ronsee.,2107.89,2108.10,aligned,6
+479,14,Ronsee.,2107.89,2108.10,aligned,
 480,0,So,2109.45,2109.66,aligned,
 480,1,don't,2109.78,2109.96,aligned,
 480,2,be,2109.96,2110.11,aligned,

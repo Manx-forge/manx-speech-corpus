@@ -46,9 +46,9 @@ line,idx,word,start,end,status,confidence
 6,9,er,21.53,21.74,aligned,96
 6,10,radio,21.74,22.16,aligned,97
 6,11,vannin,22.16,22.55,aligned,97
-7,0,Am,22.70,23.12,aligned,97
-7,1,threejeig,23.12,23.66,aligned,96
-7,2,sheyadhoght.,23.66,24.50,aligned,95
+7,0,Am,22.70,23.12,aligned,
+7,1,threejeig,23.12,23.66,aligned,
+7,2,sheyadhoght.,23.66,24.50,aligned,
 8,0,ta,25.04,25.16,aligned,97
 8,1,claare,25.16,25.58,aligned,97
 8,2,enmyssit,25.70,26.27,aligned,96
@@ -2744,8 +2744,8 @@ line,idx,word,start,end,status,confidence
 233,1,agh,1142.41,1142.78,aligned,69
 233,2,syn,1142.78,1143.11,aligned,40
 234,0,Chris,1143.35,1143.59,aligned,
-234,1,shoh,1143.59,1144.07,aligned,96
-234,2,"liorish,",1144.15,1144.63,aligned,95
+234,1,shoh,1143.59,1144.07,aligned,
+234,2,"liorish,",1144.15,1144.63,aligned,
 234,3,the,1144.72,1144.82,aligned,
 234,4,Peat,1144.82,1145.03,aligned,
 234,5,Bog,1145.03,1145.27,aligned,

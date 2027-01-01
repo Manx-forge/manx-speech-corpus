@@ -7,8 +7,8 @@ line,idx,word,start,end,status,confidence
 2,1,three,4.11,4.77,aligned,91
 2,2,lessoon,4.92,5.55,aligned,94
 2,3,jeh,5.55,6.03,aligned,86
-3,0,Lesson,6.95,7.37,aligned,92
-3,1,ten.,7.37,7.85,aligned,91
+3,0,Lesson,6.95,7.37,aligned,
+3,1,ten.,7.37,7.85,aligned,
 4,0,How,9.13,9.31,aligned,
 4,1,would,9.31,9.46,aligned,
 4,2,you,9.46,9.55,aligned,
@@ -782,9 +782,9 @@ line,idx,word,start,end,status,confidence
 118,1,would,593.03,593.21,aligned,
 118,2,you,593.21,593.30,aligned,
 118,3,say?,593.30,593.69,aligned,
-119,0,It,594.28,594.40,aligned,93
-119,1,was,594.52,594.82,aligned,94
-119,2,Sunny?,594.85,595.18,aligned,80
+119,0,It,594.28,594.40,aligned,
+119,1,was,594.52,594.82,aligned,
+119,2,Sunny?,594.85,595.18,aligned,
 120,0,v'eh,599.91,600.39,aligned,62
 120,1,grianagh,600.48,601.38,aligned,84
 121,0,ve,601.98,602.22,aligned,49
@@ -1038,8 +1038,8 @@ line,idx,word,start,end,status,confidence
 152,3,grianagh,796.06,796.54,aligned,92
 153,0,moghrey,796.54,796.78,aligned,95
 153,1,jiu,796.78,797.08,aligned,96
-154,0,Just,799.09,799.33,aligned,31
-154,1,"say,",799.33,799.69,aligned,40
+154,0,Just,799.09,799.33,aligned,
+154,1,"say,",799.33,799.69,aligned,
 155,0,I,800.55,800.70,aligned,
 155,1,don't,800.70,801.00,aligned,
 155,2,know,801.00,801.30,aligned,
@@ -1463,7 +1463,7 @@ line,idx,word,start,end,status,confidence
 218,2,dy,1140.34,1140.49,aligned,98
 218,3,akin,1140.52,1141.00,aligned,97
 218,4,mee,1141.00,1141.27,aligned,71
-219,0,Jannoo,1141.83,1142.07,aligned,70
+219,0,Jannoo,1141.83,1142.07,aligned,
 219,1,Tit,1142.07,1142.25,aligned,
 219,2,the,1142.25,1142.37,aligned,
 219,3,Ag,1142.40,1142.67,aligned,

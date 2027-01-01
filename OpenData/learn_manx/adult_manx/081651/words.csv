@@ -11,8 +11,8 @@ line,idx,word,start,end,status,confidence
 1,7,and,5.06,5.36,aligned,
 1,8,Luzon,5.42,5.93,aligned,
 1,9,Feed.,5.93,6.44,aligned,
-2,0,Lesson,7.06,7.33,aligned,60
-2,1,twenty.,7.33,7.78,aligned,86
+2,0,Lesson,7.06,7.33,aligned,
+2,1,twenty.,7.33,7.78,aligned,
 3,0,How,9.35,9.49,aligned,
 3,1,would,9.49,9.68,aligned,
 3,2,you,9.68,9.77,aligned,
@@ -1287,8 +1287,8 @@ line,idx,word,start,end,status,confidence
 188,1,would,916.22,916.37,aligned,
 188,2,you,916.37,916.46,aligned,
 188,3,"say,",916.46,916.73,aligned,
-188,4,Dy,917.36,917.45,aligned,8
-188,5,"nod,",917.45,917.57,aligned,8
+188,4,Dy,917.36,917.45,aligned,
+188,5,"nod,",917.45,917.57,aligned,
 188,6,his,917.75,917.90,aligned,
 188,7,brother,917.90,918.29,aligned,
 188,8,were,918.29,918.47,aligned,
@@ -1382,7 +1382,7 @@ line,idx,word,start,end,status,confidence
 203,6,"know,",987.39,987.75,aligned,
 203,7,Brisha,988.23,988.53,aligned,
 203,8,likes,988.53,988.83,aligned,
-203,9,spollag.,988.83,989.22,aligned,58
+203,9,spollag.,988.83,989.22,aligned,
 204,0,ta,998.19,998.70,aligned,96
 204,1,ta,999.18,999.33,aligned,96
 204,2,fys,999.33,999.60,aligned,96

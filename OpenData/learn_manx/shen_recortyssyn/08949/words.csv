@@ -53,11 +53,11 @@ line,idx,word,start,end,status,confidence
 12,2,be,35.83,35.92,aligned,
 12,3,sunny,35.92,36.19,aligned,
 12,4,tomorrow?,36.19,36.64,aligned,
-13,0,Will,40.16,40.34,aligned,62
-13,1,it,40.34,40.40,aligned,69
-13,2,be,40.40,40.55,aligned,69
-13,3,sunny,40.55,40.85,aligned,93
-13,4,tomorrow?,40.85,41.39,aligned,62
+13,0,Will,40.16,40.34,aligned,
+13,1,it,40.34,40.40,aligned,
+13,2,be,40.40,40.55,aligned,
+13,3,sunny,40.55,40.85,aligned,
+13,4,tomorrow?,40.85,41.39,aligned,
 14,0,bee,41.81,41.96,aligned,94
 14,1,eh,41.96,42.08,aligned,96
 14,2,grianagh,42.08,42.74,aligned,95

@@ -19,9 +19,9 @@ line,idx,word,start,end,status,confidence
 2,0,shin,14.55,15.27,aligned,32
 2,1,ayns,16.29,16.62,aligned,95
 2,2,doolish,16.62,17.19,aligned,94
-3,0,Still,17.32,17.62,aligned,27
-3,1,in,17.62,17.68,aligned,58
-3,2,Douglas,17.68,18.04,aligned,53
+3,0,Still,17.32,17.62,aligned,
+3,1,in,17.62,17.68,aligned,
+3,2,Douglas,17.68,18.04,aligned,
 4,0,foast,18.86,19.37,aligned,39
 4,1,ayns,19.43,19.73,aligned,95
 4,2,doolish,19.73,20.06,aligned,93
@@ -188,7 +188,7 @@ line,idx,word,start,end,status,confidence
 36,4,in,114.79,114.94,aligned,
 36,5,Manx,114.94,115.21,aligned,
 36,6,is,115.48,115.72,aligned,
-36,7,Caffee.,115.72,116.17,aligned,92
+36,7,Caffee.,115.72,116.17,aligned,
 37,0,caffee,117.95,118.34,aligned,92
 38,0,So,119.35,119.47,aligned,
 38,1,how,119.47,119.56,aligned,
@@ -244,7 +244,7 @@ line,idx,word,start,end,status,confidence
 48,0,beaghey,141.49,142.06,aligned,63
 49,0,Good.,142.28,142.55,aligned,
 50,0,ayns,143.78,144.26,aligned,67
-51,0,Johns.,144.77,145.16,aligned,44
+51,0,Johns.,144.77,145.16,aligned,
 52,0,balley,145.44,145.74,aligned,97
 52,1,keeill,145.77,146.22,aligned,96
 52,2,eoin,146.22,146.52,aligned,97

@@ -119,15 +119,15 @@ line,idx,word,start,end,status,confidence
 22,8,beach...,79.97,80.60,aligned,
 23,0,tra,80.30,80.84,aligned,49
 23,1,te,80.96,81.08,aligned,32
-24,0,Wanting.,83.29,83.68,aligned,16
+24,0,Wanting.,83.29,83.68,aligned,
 25,0,tra,84.96,85.29,aligned,82
 25,1,ta,85.29,85.50,aligned,87
 25,2,mee,85.50,85.83,aligned,77
 25,3,geearree,86.64,87.15,aligned,75
 26,0,Playing.,87.49,87.88,aligned,
 27,0,cloie,88.88,89.39,aligned,91
-28,0,Volleyball,90.08,90.61,aligned,20
-29,0,Volleyball,90.93,91.53,aligned,7
+28,0,Volleyball,90.08,90.61,aligned,
+29,0,Volleyball,90.93,91.53,aligned,
 30,0,On,92.03,92.33,aligned,
 30,1,the,92.45,92.81,aligned,
 30,2,beach.,93.08,93.59,aligned,
@@ -156,7 +156,7 @@ line,idx,word,start,end,status,confidence
 37,2,Beach.,112.61,113.06,aligned,
 38,0,yn,113.24,113.39,aligned,72
 38,1,fuirreyder,113.39,113.78,aligned,38
-39,0,Fuirreyder,114.74,115.37,aligned,51
+39,0,Fuirreyder,114.74,115.37,aligned,
 40,0,yn,115.59,115.74,aligned,55
 40,1,voirrey,115.74,116.13,aligned,19
 41,0,"Unce,",117.30,117.72,aligned,
@@ -241,7 +241,7 @@ line,idx,word,start,end,status,confidence
 52,0,share,159.41,159.83,aligned,92
 52,1,lhee,159.83,160.25,aligned,66
 52,2,gee,160.49,160.91,aligned,60
-53,0,Caviar?,162.76,163.33,aligned,34
+53,0,Caviar?,162.76,163.33,aligned,
 54,0,lesh,166.29,166.53,aligned,28
 55,0,feer,166.76,167.24,aligned,97
 55,1,vie,167.24,167.60,aligned,97
@@ -387,7 +387,7 @@ line,idx,word,start,end,status,confidence
 92,0,share,269.57,269.94,aligned,91
 92,1,lhiam,269.94,270.26,aligned,35
 92,2,ooyllyn,270.71,271.13,aligned,67
-93,0,Oh,272.83,272.89,aligned,18
+93,0,Oh,272.83,272.89,aligned,
 94,0,ny,273.56,273.71,aligned,71
 94,1,share,273.80,274.10,aligned,95
 94,2,lesh,274.10,274.58,aligned,88
@@ -472,7 +472,7 @@ line,idx,word,start,end,status,confidence
 113,1,nel,326.26,326.44,aligned,20
 114,0,share,331.08,331.53,aligned,55
 114,1,lesh,331.53,332.10,aligned,61
-115,0,Caviar.,333.36,333.81,aligned,72
+115,0,Caviar.,333.36,333.81,aligned,
 116,0,shen,334.04,334.28,aligned,96
 116,1,eh,334.28,334.46,aligned,96
 117,0,cha,334.55,334.70,aligned,96

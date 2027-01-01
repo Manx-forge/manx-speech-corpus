@@ -8,8 +8,8 @@ line,idx,word,start,end,status,confidence
 1,2,nane,4.83,5.25,aligned,97
 1,3,lessoon,5.42,5.91,aligned,96
 1,4,nuy-jeig,5.91,6.50,aligned,94
-2,0,Lesson,7.08,7.38,aligned,53
-2,1,for.,7.53,7.62,aligned,15
+2,0,Lesson,7.08,7.38,aligned,
+2,1,for.,7.53,7.62,aligned,
 3,0,How,9.45,9.60,aligned,
 3,1,would,9.60,9.75,aligned,
 3,2,you,9.75,9.84,aligned,
@@ -365,9 +365,9 @@ line,idx,word,start,end,status,confidence
 82,1,would,303.02,303.17,aligned,
 82,2,you,303.17,303.26,aligned,
 82,3,ask,303.29,303.68,aligned,
-83,0,Was,304.28,304.49,aligned,38
-83,1,Breeshey,304.49,304.94,aligned,82
-83,2,ill?,305.00,305.30,aligned,56
+83,0,Was,304.28,304.49,aligned,
+83,1,Breeshey,304.49,304.94,aligned,
+83,2,ill?,305.00,305.30,aligned,
 84,0,row,310.15,310.45,aligned,39
 85,0,breeshey,310.45,311.08,aligned,93
 85,1,ching,311.08,311.50,aligned,96
@@ -844,10 +844,10 @@ line,idx,word,start,end,status,confidence
 177,1,would,699.43,699.58,aligned,
 177,2,you,699.58,699.73,aligned,
 177,3,ask,699.73,699.97,aligned,
-178,0,Dys,700.64,700.85,aligned,95
-178,1,Juan,700.85,701.30,aligned,97
-178,2,like,701.30,701.63,aligned,79
-178,3,Shopping.,701.66,702.29,aligned,96
+178,0,Dys,700.64,700.85,aligned,
+178,1,Juan,700.85,701.30,aligned,
+178,2,like,701.30,701.63,aligned,
+178,3,Shopping.,701.66,702.29,aligned,
 179,0,laik,707.94,708.36,aligned,97
 179,1,lesh,708.36,708.72,aligned,97
 180,0,Lachles-Dewan-Shapel.,710.22,711.33,aligned,
@@ -1319,7 +1319,7 @@ line,idx,word,start,end,status,confidence
 258,6,in,1110.00,1110.09,aligned,
 258,7,"Moscow,",1110.09,1110.72,aligned,
 258,8,because,1111.32,1111.68,aligned,
-258,9,breeshey,1111.68,1112.07,aligned,82
+258,9,breeshey,1111.68,1112.07,aligned,
 258,10,doesn't,1112.07,1112.37,aligned,
 258,11,like,1112.37,1112.64,aligned,
 258,12,being,1112.64,1113.03,aligned,
@@ -1511,7 +1511,7 @@ line,idx,word,start,end,status,confidence
 293,2,you,1261.72,1261.81,aligned,
 293,3,answer,1261.87,1262.38,aligned,
 293,4,no?,1262.95,1263.31,aligned,
-294,0,Breeshey,1263.99,1264.32,aligned,93
+294,0,Breeshey,1263.99,1264.32,aligned,
 294,1,doesn't,1264.32,1264.62,aligned,
 294,2,know,1264.62,1264.83,aligned,
 294,3,where,1264.83,1265.19,aligned,
@@ -1841,7 +1841,7 @@ line,idx,word,start,end,status,confidence
 356,4,"yes,",1510.55,1510.96,aligned,
 356,5,she,1510.99,1511.17,aligned,
 356,6,has,1511.17,1511.38,aligned,
-356,7,Choud's?,1511.81,1512.02,aligned,5
+356,7,Choud's?,1511.81,1512.02,aligned,
 357,0,ta,1519.12,1519.63,aligned,93
 358,0,ta,1520.20,1520.36,aligned,88
 358,1,kiare-jeig,1520.36,1521.13,aligned,62

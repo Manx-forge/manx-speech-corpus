@@ -1223,8 +1223,8 @@ line,idx,word,start,end,status,confidence
 165,4,mychione,735.04,735.70,aligned,96
 165,5,recortyssyn,735.94,736.90,aligned,90
 165,6,bieauid,736.93,737.50,aligned,96
-166,0,Speed,739.00,739.42,aligned,97
-166,1,Records,739.42,740.02,aligned,96
+166,0,Speed,739.00,739.42,aligned,
+166,1,Records,739.42,740.02,aligned,
 167,0,"Care,",742.21,742.72,aligned,
 167,1,Ren.,742.99,743.32,aligned,
 168,0,donald,743.89,744.40,aligned,
@@ -1383,8 +1383,8 @@ line,idx,word,start,end,status,confidence
 192,3,ennym,851.99,852.38,aligned,97
 192,4,yn,852.50,852.62,aligned,93
 192,5,etlan,852.71,853.25,aligned,96
-193,0,so,854.75,854.96,aligned,51
-193,1,long.,854.96,855.56,aligned,68
+193,0,so,854.75,854.96,aligned,
+193,1,long.,854.96,855.56,aligned,
 194,0,donnag,857.28,857.64,aligned,30
 194,1,campal,857.64,858.21,aligned,62
 195,0,cre'n,860.19,860.73,aligned,93
@@ -1491,8 +1491,8 @@ line,idx,word,start,end,status,confidence
 210,3,mychione,926.75,927.38,aligned,96
 210,4,recortyssyn,927.53,928.67,aligned,90
 210,5,bieauid,928.70,929.30,aligned,96
-211,0,Speed,930.04,930.55,aligned,96
-211,1,"Records,",930.55,931.24,aligned,95
+211,0,Speed,930.04,930.55,aligned,
+211,1,"Records,",930.55,931.24,aligned,
 212,0,y,932.75,932.84,aligned,83
 212,1,nah,932.84,933.23,aligned,97
 212,2,ayrn,933.23,933.47,aligned,97
@@ -2266,8 +2266,8 @@ line,idx,word,start,end,status,confidence
 337,0,as,1391.39,1391.63,aligned,97
 337,1,prinse,1391.63,1392.08,aligned,93
 337,2,stermagh,1392.08,1392.77,aligned,96
-338,0,So,1392.77,1393.01,aligned,94
-338,1,"we,",1393.01,1393.07,aligned,54
+338,0,So,1392.77,1393.01,aligned,
+338,1,"we,",1393.01,1393.07,aligned,
 339,0,va,1394.17,1394.29,aligned,97
 340,0,o,1394.35,1394.53,aligned,71
 340,1,inneen,1394.53,1394.98,aligned,83
@@ -4605,8 +4605,8 @@ line,idx,word,start,end,status,confidence
 600,11,island,2534.04,2534.28,aligned,
 600,12,from,2534.46,2534.58,aligned,
 600,13,just,2534.58,2534.79,aligned,
-600,14,mee,2535.72,2535.81,aligned,65
-600,15,dy.,2536.02,2536.08,aligned,43
+600,14,mee,2535.72,2535.81,aligned,
+600,15,dy.,2536.02,2536.08,aligned,
 601,0,So,2537.13,2537.34,aligned,
 601,1,don't,2537.49,2537.67,aligned,
 601,2,be,2537.67,2537.79,aligned,

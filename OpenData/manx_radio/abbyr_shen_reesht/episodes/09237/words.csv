@@ -1629,12 +1629,12 @@ line,idx,word,start,end,status,confidence
 173,9,norlannish,812.26,812.92,aligned,95
 173,10,martin,813.58,814.12,aligned,75
 173,11,seberg,814.12,814.87,aligned,75
-174,0,Loss,815.55,815.88,aligned,96
-174,1,"Varver,",816.06,816.63,aligned,57
-174,2,Jacob,816.84,817.44,aligned,54
-174,3,Mad,818.31,818.67,aligned,94
-174,4,Hillar,818.85,819.51,aligned,72
-174,5,"Henderson,",820.14,820.77,aligned,67
+174,0,Loss,815.55,815.88,aligned,
+174,1,"Varver,",816.06,816.63,aligned,
+174,2,Jacob,816.84,817.44,aligned,
+174,3,Mad,818.31,818.67,aligned,
+174,4,Hillar,818.85,819.51,aligned,
+174,5,"Henderson,",820.14,820.77,aligned,
 175,0,syryn,821.49,821.97,aligned,73
 175,1,vinter,822.15,822.84,aligned,42
 175,2,raaghyn,823.26,823.80,aligned,95
@@ -3581,7 +3581,7 @@ line,idx,word,start,end,status,confidence
 338,13,reesht,1735.11,1735.53,aligned,97
 339,0,slane,1736.01,1736.28,aligned,95
 339,1,lhiu,1736.28,1736.49,aligned,85
-340,0,Well.,1739.87,1739.99,aligned,27
+340,0,Well.,1739.87,1739.99,aligned,
 341,0,Don't,1742.23,1742.41,aligned,
 341,1,sit,1742.57,1742.71,aligned,
 341,2,in,1742.71,1742.84,aligned,
@@ -3614,7 +3614,7 @@ line,idx,word,start,end,status,confidence
 343,11,island,1752.80,1753.04,aligned,
 343,12,from,1753.21,1753.34,aligned,
 343,13,just,1753.34,1753.55,aligned,
-343,14,mee,1754.44,1754.57,aligned,70
+343,14,mee,1754.44,1754.57,aligned,
 344,0,dy,1755.94,1756.01,aligned,72
 345,0,So,1756.01,1756.10,aligned,
 345,1,don't,1756.24,1756.42,aligned,

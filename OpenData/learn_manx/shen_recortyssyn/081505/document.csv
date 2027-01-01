@@ -49,7 +49,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 081505-s048,Speaker 2,taittyn,Taittyn?,,115.10,115.49,asr,13,115.10,115.49
 081505-s049,Speaker 2,taittyn mee said ta,"Taittyn mee said, Ta",,116.84,117.95,asr,41,116.84,117.95
 081505-s050,Speaker 2,tayrtyn,tayrtyn.,,121.66,122.08,asr,59,121.66,122.08
-081505-s051,Speaker 2,You say tayrtyn.,You say tayrtyn.,en,123.07,124.06,asr,45,123.07,124.06
+081505-s051,Speaker 2,You say tayrtyn.,You say tayrtyn.,en,123.07,124.06,asr,,123.07,124.06
 081505-s052,Speaker 3,s'liklee dy vel paart dy kiart shen,S'liklee dy vel paart dy kiart shen,,125.20,127.30,asr,76,125.20,127.30
 081505-s053,Speaker 3,va cur nenee skeddan,va cur nenee skeddan,,128.56,129.85,asr,48,128.56,129.85
 081505-s054,Speaker 1,twoaie v'ad gra patttyn as v'ad er y jiass tayrtyn,Twoaie v'ad gra patttyn as v'ad er y jiass tayrtyn.,,130.12,134.02,asr,74,130.12,134.02
@@ -73,7 +73,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 081505-s072,Speaker 1,vel,Vel,,169.48,169.69,asr,26,169.48,169.69
 081505-s073,Speaker 2,jeh bee shin,Jeh bee shin,,171.25,172.12,asr,49,171.25,172.12
 081505-s074,Speaker 2,cheet thie mayd,cheet thie mayd?,,174.62,175.57,asr,58,174.62,175.57
-081505-s075,Speaker 2,Aye.,Aye.,en,182.40,182.58,asr,22,182.40,182.58
+081505-s075,Speaker 2,Aye.,Aye.,en,182.40,182.58,asr,,182.40,182.58
 081505-s076,Speaker 1,purt,Purt.,,185.05,185.17,asr,21,185.05,185.17
 081505-s077,Speaker 1,purt le moirrey as purt le moirrey,Purt le Moirrey as Purt le Moirrey.,,186.52,188.56,asr,83,186.52,188.56
 081505-s078,Speaker 1,she,She.,,188.62,188.86,asr,81,188.62,188.86
@@ -196,7 +196,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 081505-s195,Speaker 2,gagh gagh,Gagh gagh.,,441.36,444.00,asr,18,441.36,444.00
 081505-s196,Speaker 3,as cre,As cre,,445.70,446.00,asr,40,445.70,446.00
 081505-s197,Speaker 2,shen gart,Shen gart?,,446.10,447.21,asr,63,446.10,447.21
-081505-s198,Speaker 2,Anything is gart is very fou smell You get yannoo ooilley ooilley from the pipe,Anything is gart is very fou smell You get yannoo ooilley ooilley from the pipe,en,447.48,453.51,asr,76,447.48,453.51
+081505-s198,Speaker 2,Anything is gart is very fou smell You get yannoo ooilley ooilley from the pipe,Anything is gart is very fou smell You get yannoo ooilley ooilley from the pipe,en,447.48,453.51,asr,,447.48,453.51
 081505-s199,Speaker 1,ort,Ort,,456.51,456.78,asr,63,456.51,456.78
 081505-s200,Speaker 2,farkan,Farkan.,,461.59,462.10,asr,42,461.59,462.10
 081505-s201,Speaker 1,aw dy row eh,Aw dy row eh.,,462.31,462.85,asr,64,462.31,462.85
@@ -218,8 +218,8 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 081505-s217,Speaker 1,cha row,Cha row.,,520.67,521.12,asr,62,520.67,521.12
 081505-s218,Speaker 2,cha row ad ooilley,Cha row ad ooilley,,521.93,522.74,asr,51,521.93,522.74
 081505-s219,Speaker 2,gaelg,Gaelg.,,525.00,525.18,asr,27,525.00,525.18
-081505-s220,Speaker 2,Gaelic.,Gaelic.,en,525.42,525.84,asr,35,525.42,525.84
-081505-s221,Speaker 2,Gaelic,Gaelic,en,525.93,526.26,asr,23,525.93,526.26
+081505-s220,Speaker 2,Gaelic.,Gaelic.,en,525.42,525.84,asr,,525.42,525.84
+081505-s221,Speaker 2,Gaelic,Gaelic,en,525.93,526.26,asr,,525.93,526.26
 081505-s222,Speaker 3,ta,Ta.,,526.72,526.87,asr,19,526.72,526.87
 081505-s223,Speaker 3,ec y traa shen,Ec y traa shen.,,527.26,528.10,asr,71,527.26,528.10
 081505-s224,Speaker 2,cha row cha row ad gra veg,"Cha row, cha row ad gra veg",,529.48,531.19,asr,79,529.48,531.19
@@ -231,11 +231,11 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 081505-s230,Speaker 2,bunnys,bunnys,,550.54,550.84,asr,65,550.54,550.84
 081505-s231,Speaker 2,gollrish yn ghaelg aym enninagh ta,gollrish yn Ghaelg aym Enninagh ta,,552.12,555.41,asr,62,552.12,555.41
 081505-s232,Speaker 2,lesh three ealish lesh ny old eilish,"lesh three Ealish lesh ny old Eilish,",,560.88,564.68,asr,52,560.88,564.68
-081505-s233,Speaker 2,The Irish and the Modern Irish.,The Irish and the Modern Irish.,en,566.36,568.64,asr,44,566.36,568.64
+081505-s233,Speaker 2,The Irish and the Modern Irish.,The Irish and the Modern Irish.,en,566.36,568.64,asr,,566.36,568.64
 081505-s234,Speaker 2,"The old Irish is the real, is very near the sea of the main.","The old Irish is the real, is very near the sea of the main.",en,569.94,574.50,asr,,569.94,574.50
 081505-s235,Speaker 2,loayrt,Loayrt,,575.63,575.81,asr,53,575.63,575.81
 081505-s236,Speaker 2,gaelg ghooinney loayrt gaelg as y ghaelg as y ghaelg,"Gaelg, ghooinney loayrt Gaelg as y Ghaelg as y Ghaelg",,579.50,583.01,asr,58,579.50,583.01
-081505-s237,Speaker 3,Office,Office,en,584.07,584.40,asr,16,584.07,584.40
+081505-s237,Speaker 3,Office,Office,en,584.07,584.40,asr,,584.07,584.40
 081505-s238,Speaker 2,shoh c'raad neesht,Shoh c'raad neesht?,,584.90,585.89,asr,55,584.90,585.89
 081505-s239,Speaker 2,cha nel eh,Cha nel eh,,586.79,587.57,asr,77,586.79,587.57
 081505-s240,Speaker 2,ginsh eh cha mie,ginsh eh cha mie,,588.77,590.09,asr,66,588.77,590.09
@@ -269,8 +269,8 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 081505-s268,Speaker 2,yn ard-scoill ayns ayns y university ayns,"yn ard-scoill ayns, ayns y university, ayns",,690.19,693.37,asr,57,690.19,693.37
 081505-s269,Speaker 1,v'eh,V'eh,,693.44,693.56,asr,28,693.44,693.56
 081505-s270,Speaker 2,hom,Hom.,,693.60,693.93,asr,35,693.60,693.93
-081505-s271,Speaker 1,Oh.,Oh.,en,695.42,695.66,asr,32,695.42,695.66
-081505-s272,Speaker 2,Oh,Oh,en,696.44,696.56,asr,37,696.44,696.56
+081505-s271,Speaker 1,Oh.,Oh.,en,695.42,695.66,asr,,695.42,695.66
+081505-s272,Speaker 2,Oh,Oh,en,696.44,696.56,asr,,696.44,696.56
 081505-s273,Speaker 1,shen agh ta'n baarle caghlaa neesht,"Shen, agh ta'n Baarle caghlaa neesht.",,698.96,702.02,asr,58,698.96,702.02
 081505-s274,Speaker 1,nagh vel,Nagh vel?,,702.08,702.44,asr,80,702.08,702.44
 081505-s275,Speaker 1,ta'n baarle caghlaa neesht,Ta'n Baarle caghlaa neesht.,,703.10,704.93,asr,69,703.10,704.93

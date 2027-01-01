@@ -62,9 +62,9 @@ line,idx,word,start,end,status,confidence
 6,2,er,43.03,43.15,aligned,98
 6,3,radio,43.15,43.51,aligned,97
 6,4,vannin,43.51,43.84,aligned,97
-7,0,Am,44.23,44.38,aligned,98
-7,1,threejeig,44.62,45.19,aligned,96
-7,2,sheyadhoght,45.19,46.03,aligned,95
+7,0,Am,44.23,44.38,aligned,
+7,1,threejeig,44.62,45.19,aligned,
+7,2,sheyadhoght,45.19,46.03,aligned,
 8,0,shoh,46.77,47.04,aligned,70
 8,1,dooin,47.04,47.31,aligned,65
 8,2,juan,47.43,47.70,aligned,92
@@ -1719,7 +1719,7 @@ line,idx,word,start,end,status,confidence
 277,1,qui,1004.63,1004.87,aligned,
 277,2,est,1004.87,1005.41,aligned,
 277,3,faber.,1005.59,1006.25,aligned,
-278,0,"Now,",1007.53,1007.87,aligned,79
+278,0,"Now,",1007.53,1007.87,aligned,
 279,0,mannagh,1009.70,1010.12,aligned,94
 279,1,vel,1010.12,1010.36,aligned,97
 279,2,ladjin,1010.48,1011.13,aligned,82
@@ -2538,8 +2538,8 @@ line,idx,word,start,end,status,confidence
 415,0,eisht,1492.66,1493.11,aligned,97
 416,0,feer,1494.10,1494.46,aligned,97
 416,1,vie,1494.46,1494.85,aligned,97
-417,0,Three,1496.29,1496.56,aligned,96
-417,1,queshtionyn.,1496.56,1497.22,aligned,36
+417,0,Three,1496.29,1496.56,aligned,
+417,1,queshtionyn.,1496.56,1497.22,aligned,
 418,0,my,1497.22,1497.34,aligned,64
 418,1,hiarn,1497.34,1497.73,aligned,59
 418,2,gleckeyderyn,1497.73,1498.63,aligned,62
@@ -2951,9 +2951,9 @@ line,idx,word,start,end,status,confidence
 472,2,er,1714.58,1714.73,aligned,98
 472,3,radio,1714.73,1715.09,aligned,97
 472,4,vannin,1715.09,1715.48,aligned,97
-473,0,Am,1715.78,1715.93,aligned,98
-473,1,threejeig,1715.93,1716.53,aligned,96
-473,2,sheyadhoght.,1716.53,1717.37,aligned,95
+473,0,Am,1715.78,1715.93,aligned,
+473,1,threejeig,1715.93,1716.53,aligned,
+473,2,sheyadhoght.,1716.53,1717.37,aligned,
 474,0,ta,1719.20,1719.47,aligned,79
 474,1,arraneyn,1719.54,1720.05,aligned,90
 474,2,beggey,1720.05,1720.56,aligned,96
@@ -4457,7 +4457,7 @@ line,idx,word,start,end,status,confidence
 637,11,island,2503.73,2503.97,aligned,
 637,12,from,2504.15,2504.27,aligned,
 637,13,just,2504.27,2504.48,aligned,
-637,14,mee,2505.38,2505.50,aligned,70
+637,14,mee,2505.38,2505.50,aligned,
 638,0,dy,2506.88,2506.94,aligned,25
 639,0,So,2506.94,2507.03,aligned,
 639,1,don't,2507.18,2507.36,aligned,

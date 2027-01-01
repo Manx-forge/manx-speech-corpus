@@ -58,7 +58,7 @@ line,idx,word,start,end,status,confidence
 5,1,shiu,43.42,43.60,aligned,53
 5,2,geaishtagh,43.60,44.23,aligned,92
 5,3,rish,44.23,44.41,aligned,95
-6,0,Skiaull.,44.16,44.76,aligned,17
+6,0,Skiaull.,44.16,44.76,aligned,
 7,0,fastyr,51.25,51.58,aligned,96
 7,1,mie,51.58,52.00,aligned,97
 7,2,ta,52.66,52.75,aligned,97
@@ -1120,7 +1120,7 @@ line,idx,word,start,end,status,confidence
 121,0,eeastym,653.80,654.25,aligned,22
 122,0,Leamington,655.30,655.78,aligned,
 122,1,Spa,655.81,656.11,aligned,
-123,0,"Bristol,",657.09,657.57,aligned,68
+123,0,"Bristol,",657.09,657.57,aligned,
 124,0,bradford-on-avon,658.31,659.36,aligned,
 124,1,lunnin,659.84,660.35,aligned,95
 124,2,bury,660.98,661.37,aligned,
@@ -1515,11 +1515,11 @@ line,idx,word,start,end,status,confidence
 176,0,t'ee,878.20,878.41,aligned,64
 176,1,dur,878.53,878.86,aligned,48
 177,0,barrool,882.39,882.96,aligned,56
-178,0,Cosoyllys,883.26,883.92,aligned,52
-178,1,"dynney,",883.92,884.25,aligned,61
-178,2,as,884.85,885.12,aligned,93
-178,3,Mum,885.45,886.14,aligned,66
-178,4,Myluck.,886.17,886.68,aligned,61
+178,0,Cosoyllys,883.26,883.92,aligned,
+178,1,"dynney,",883.92,884.25,aligned,
+178,2,as,884.85,885.12,aligned,
+178,3,Mum,885.45,886.14,aligned,
+178,4,Myluck.,886.17,886.68,aligned,
 179,0,mie,887.46,887.85,aligned,66
 179,1,ad,887.85,887.97,aligned,30
 179,2,gauehannyn,888.06,888.69,aligned,8

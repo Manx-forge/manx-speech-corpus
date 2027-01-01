@@ -850,8 +850,8 @@ line,idx,word,start,end,status,confidence
 134,0,ta,736.51,736.60,aligned,69
 134,1,moddey,736.60,736.93,aligned,62
 134,2,echey,736.96,737.26,aligned,89
-135,0,Just,739.23,739.53,aligned,70
-135,1,say,739.53,739.92,aligned,82
+135,0,Just,739.23,739.53,aligned,
+135,1,say,739.53,739.92,aligned,
 136,0,If,740.74,740.83,aligned,
 136,1,he,740.83,740.98,aligned,
 136,2,has,740.98,741.10,aligned,
@@ -930,8 +930,8 @@ line,idx,word,start,end,status,confidence
 148,5,c'red,800.10,800.34,aligned,69
 148,6,t'eh,800.34,800.49,aligned,86
 148,7,nish,800.49,800.97,aligned,94
-149,0,Just,802.71,802.92,aligned,72
-149,1,say,802.92,803.31,aligned,79
+149,0,Just,802.71,802.92,aligned,
+149,1,say,802.92,803.31,aligned,
 150,0,If,804.49,804.67,aligned,
 150,1,he,804.67,804.79,aligned,
 150,2,had,804.79,804.97,aligned,
@@ -1490,9 +1490,9 @@ line,idx,word,start,end,status,confidence
 239,0,orrym,1252.01,1252.31,aligned,94
 239,1,goll,1252.31,1252.61,aligned,96
 239,2,nish,1252.61,1253.06,aligned,96
-240,0,"Howl,",1254.07,1254.37,aligned,39
-240,1,just,1254.37,1254.61,aligned,78
-240,2,"say,",1254.61,1255.00,aligned,82
+240,0,"Howl,",1254.07,1254.37,aligned,
+240,1,just,1254.37,1254.61,aligned,
+240,2,"say,",1254.61,1255.00,aligned,
 241,0,I'd,1255.61,1255.79,aligned,
 241,1,have,1255.79,1256.03,aligned,
 241,2,to,1256.06,1256.15,aligned,
@@ -2144,9 +2144,9 @@ line,idx,word,start,end,status,confidence
 337,1,beagh,1794.87,1795.16,aligned,86
 337,2,eh,1795.16,1795.26,aligned,91
 337,3,grianagh,1795.26,1796.04,aligned,95
-338,0,"Howl,",1797.95,1798.28,aligned,37
-338,1,Just,1798.28,1798.52,aligned,68
-338,2,"say,",1798.52,1798.94,aligned,65
+338,0,"Howl,",1797.95,1798.28,aligned,
+338,1,Just,1798.28,1798.52,aligned,
+338,2,"say,",1798.52,1798.94,aligned,
 339,0,If,1799.71,1799.89,aligned,
 339,1,it,1799.89,1799.98,aligned,
 339,2,was,1799.98,1800.25,aligned,

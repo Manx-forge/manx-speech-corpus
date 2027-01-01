@@ -118,7 +118,7 @@ line,idx,word,start,end,status,confidence
 18,0,kiart,77.91,78.21,aligned,89
 18,1,dy,78.21,78.30,aligned,96
 18,2,liooar,78.30,78.57,aligned,94
-19,0,Yeah.,79.02,79.23,aligned,66
+19,0,Yeah.,79.02,79.23,aligned,
 20,0,ayns,79.11,79.41,aligned,20
 20,1,shiaghtin,79.41,79.83,aligned,73
 21,0,dy,80.44,80.53,aligned,97
@@ -1497,10 +1497,10 @@ line,idx,word,start,end,status,confidence
 234,1,ain,688.07,688.31,aligned,76
 234,2,son,688.34,688.73,aligned,94
 234,3,aym,688.73,689.18,aligned,66
-235,0,This,689.54,689.69,aligned,60
-235,1,is,689.69,689.90,aligned,75
-235,2,this,689.90,690.11,aligned,26
-235,3,is,690.11,690.23,aligned,36
+235,0,This,689.54,689.69,aligned,
+235,1,is,689.69,689.90,aligned,
+235,2,this,689.90,690.11,aligned,
+235,3,is,690.11,690.23,aligned,
 236,0,tree,691.00,691.15,aligned,21
 236,1,yn,692.38,692.53,aligned,26
 236,2,obbyr,692.53,692.87,aligned,67
@@ -3898,8 +3898,8 @@ line,idx,word,start,end,status,confidence
 502,4,right,1782.44,1782.71,aligned,
 502,5,now,1782.71,1783.13,aligned,
 502,6,with,1783.31,1783.46,aligned,
-502,7,shoh,1783.46,1783.70,aligned,65
-502,8,as,1783.70,1783.79,aligned,71
+502,7,shoh,1783.46,1783.70,aligned,
+502,8,as,1783.70,1783.79,aligned,
 502,9,Superfast,1784.39,1785.05,aligned,
 502,10,Plus,1785.05,1785.41,aligned,
 502,11,Broadband.,1785.41,1786.13,aligned,
@@ -3917,7 +3917,7 @@ line,idx,word,start,end,status,confidence
 503,11,island,1790.12,1790.36,aligned,
 503,12,from,1790.51,1790.63,aligned,
 503,13,just,1790.63,1790.87,aligned,
-503,14,Ronsee.,1791.62,1791.86,aligned,4
+503,14,Ronsee.,1791.62,1791.86,aligned,
 504,0,So,1793.21,1793.42,aligned,
 504,1,don't,1793.54,1793.72,aligned,
 504,2,be,1793.72,1793.87,aligned,

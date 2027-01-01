@@ -8,8 +8,8 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 091506-s007,Speaker 1,He's a drunkard.,He's a drunkard.,en,17.94,18.72,asr,,17.94,18.72
 091506-s008,Speaker 2,she meshtallagh eh,She meshtallagh eh.,,20.58,22.89,asr,94,20.58,22.89
 091506-s009,Speaker 1,feer vie she meshtallagh eh choud's eh,"Feer vie, She meshtallagh eh choud's eh.",,23.82,27.57,asr,84,23.82,27.57
-091506-s010,Speaker 1,He's drunk.,He's drunk.,en,27.98,28.59,asr,84,27.98,28.59
-091506-s011,Speaker 1,"He's drinking again, so he's drunk.","He's drinking again, so he's drunk.",en,28.98,31.11,asr,78,28.98,31.11
+091506-s010,Speaker 1,He's drunk.,He's drunk.,en,27.98,28.59,asr,,27.98,28.59
+091506-s011,Speaker 1,"He's drinking again, so he's drunk.","He's drinking again, so he's drunk.",en,28.98,31.11,asr,,28.98,31.11
 091506-s012,Speaker 3,fea,Fea.,,32.84,33.23,asr,85,32.84,33.23
 091506-s013,Speaker 3,meshtallagh eh,Meshtallagh eh.,,33.23,34.78,asr,78,33.23,34.78
 091506-s014,Speaker 1,He is drinking again.,He is drinking again.,en,35.32,36.82,asr,,35.32,36.82
@@ -25,12 +25,12 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 091506-s024,Speaker 2,she meshtallagh,"She, meshtallagh",,58.55,60.11,asr,65,58.55,60.11
 091506-s025,Speaker 1,"Vivi, he's drinking again.","Vivi, he's drinking again.",en,62.45,64.31,asr,,62.45,64.31
 091506-s026,Speaker 2,t'eh,T'eh,,65.37,65.94,asr,55,65.37,65.94
-091506-s027,Speaker 1,Years.,Years.,en,66.67,66.94,asr,20,66.67,66.94
+091506-s027,Speaker 1,Years.,Years.,en,66.67,66.94,asr,,66.67,66.94
 091506-s028,Speaker 2,t'eh,T'eh,,67.47,67.92,asr,88,67.47,67.92
 091506-s029,Speaker 2,giu,giu,,69.23,69.59,asr,83,69.23,69.59
-091506-s030,Speaker 1,Again,Again,en,70.18,70.51,asr,27,70.18,70.51
+091506-s030,Speaker 1,Again,Again,en,70.18,70.51,asr,,70.18,70.51
 091506-s031,Speaker 2,reesht,Reesht.,,74.33,74.78,asr,86,74.33,74.78
-091506-s032,Speaker 1,And he is drunk,And he is drunk,en,76.51,78.40,asr,45,76.51,78.40
+091506-s032,Speaker 1,And he is drunk,And he is drunk,en,76.51,78.40,asr,,76.51,78.40
 091506-s033,Speaker 2,as,As,,78.84,79.41,asr,96,78.84,79.41
 091506-s034,Speaker 2,t'eh scooyrit,t'eh scooyrit,,81.74,84.14,asr,76,81.74,84.14
 091506-s035,Speaker 1,that as t'eh scruit as t'eh scruit v'eh vie ta drunk,"That, As t'eh scruit, as t'eh scruit, V'eh vie, Ta drunk.",,83.97,89.10,asr,41,83.97,89.10
@@ -52,7 +52,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 091506-s051,Speaker 1,And he's drunk.,And he's drunk.,en,127.10,127.91,asr,,127.10,127.91
 091506-s052,Speaker 3,as t'eh scruit,As t'eh scruit.,,128.37,129.90,asr,79,128.37,129.90
 091506-s053,Speaker 1,feer vie,Feer vie.,,130.28,130.91,asr,96,130.28,130.91
-091506-s054,Speaker 1,Drunk.,Drunk.,en,132.38,132.74,asr,37,132.38,132.74
+091506-s054,Speaker 1,Drunk.,Drunk.,en,132.38,132.74,asr,,132.38,132.74
 091506-s055,Speaker 3,she,She.,mixed,134.76,135.15,asr,69,134.76,135.15
 091506-s056,Speaker 3,meshtallagh eh,Meshtallagh eh.,,135.27,136.50,asr,80,135.27,136.50
 091506-s057,Speaker 1,He's drinking that drink again.,He's drinking that drink again.,en,137.14,138.82,asr,,137.14,138.82
@@ -138,7 +138,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 091506-s137,Speaker 2,t'eh,T'eh,,326.19,326.85,asr,60,326.19,326.85
 091506-s138,Speaker 1,yn shee as,"Yn shee, as",,326.79,327.48,asr,63,326.79,327.48
 091506-s139,Speaker 2,t'ee,T'ee,,330.23,330.65,asr,82,330.23,330.65
-091506-s140,Speaker 1,Living,Living,en,333.53,333.86,asr,65,333.53,333.86
+091506-s140,Speaker 1,Living,Living,en,333.53,333.86,asr,,333.53,333.86
 091506-s141,Speaker 2,beaghey,Beaghey,,335.13,335.67,asr,51,335.13,335.67
 091506-s142,Speaker 1,In Ports of Mary.,In Ports of Mary.,en,336.97,337.72,asr,,336.97,337.72
 091506-s143,Speaker 2,ayns yn,Ayns yn,,338.24,339.53,asr,44,338.24,339.53

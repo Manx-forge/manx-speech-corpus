@@ -1462,7 +1462,7 @@ line,idx,word,start,end,status,confidence
 196,8,fa,832.56,832.74,aligned,97
 196,9,ta,832.74,832.86,aligned,97
 196,10,foalsey,832.86,833.31,aligned,96
-197,0,"Well,",834.46,834.73,aligned,38
+197,0,"Well,",834.46,834.73,aligned,
 198,0,verrym,835.47,835.80,aligned,93
 198,1,fys,835.80,835.98,aligned,95
 198,2,diu,835.98,836.19,aligned,80
@@ -3406,8 +3406,8 @@ line,idx,word,start,end,status,confidence
 378,3,lane,1707.00,1707.30,aligned,
 378,4,right,1707.36,1707.66,aligned,
 378,5,now,1707.66,1708.05,aligned,
-378,6,Daa,1708.29,1708.38,aligned,5
-378,7,stoo,1708.38,1708.56,aligned,5
+378,6,Daa,1708.29,1708.38,aligned,
+378,7,stoo,1708.38,1708.56,aligned,
 378,8,Superfast,1709.34,1710.00,aligned,
 378,9,Plus,1710.00,1710.33,aligned,
 378,10,Broadband.,1710.33,1711.05,aligned,
@@ -3425,8 +3425,8 @@ line,idx,word,start,end,status,confidence
 379,11,island,1715.04,1715.28,aligned,
 379,12,from,1715.46,1715.58,aligned,
 379,13,just,1715.58,1715.79,aligned,
-379,14,"ta'n,",1716.27,1716.39,aligned,25
-379,15,nah.,1716.51,1716.66,aligned,27
+379,14,"ta'n,",1716.27,1716.39,aligned,
+379,15,nah.,1716.51,1716.66,aligned,
 380,0,So,1718.13,1718.34,aligned,
 380,1,don't,1718.49,1718.67,aligned,
 380,2,be,1718.67,1718.79,aligned,

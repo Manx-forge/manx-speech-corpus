@@ -1029,9 +1029,9 @@ line,idx,word,start,end,status,confidence
 150,2,gra,648.30,648.63,aligned,96
 150,3,molteyryssyn,648.63,649.50,aligned,92
 150,4,reesht,649.50,650.01,aligned,77
-151,0,Well,650.43,650.94,aligned,94
-151,1,"yes,",651.15,651.69,aligned,48
-151,2,Amen.,651.99,652.71,aligned,73
+151,0,Well,650.43,650.94,aligned,
+151,1,"yes,",651.15,651.69,aligned,
+151,2,Amen.,651.99,652.71,aligned,
 152,0,agh,654.04,654.34,aligned,95
 152,1,shiu,654.91,655.39,aligned,94
 152,2,cur,655.51,655.72,aligned,97

@@ -441,9 +441,9 @@ line,idx,word,start,end,status,confidence
 103,5,row,335.69,335.90,aligned,66
 103,6,shen,335.90,336.11,aligned,65
 103,7,meeting,336.23,336.68,aligned,19
-104,0,She,336.95,337.13,aligned,48
-104,1,is,337.46,337.52,aligned,17
-104,2,She.,337.64,337.88,aligned,48
+104,0,She,336.95,337.13,aligned,
+104,1,is,337.46,337.52,aligned,
+104,2,She.,337.64,337.88,aligned,
 105,0,well,338.24,338.60,aligned,82
 105,1,tra,338.60,338.81,aligned,66
 105,2,t'ou,338.81,339.02,aligned,65

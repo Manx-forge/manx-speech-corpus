@@ -14,7 +14,7 @@ line,idx,word,start,end,status,confidence
 5,1,shen,10.29,10.53,aligned,91
 5,2,ooilley,10.53,10.80,aligned,89
 6,0,she,10.98,11.19,aligned,17
-7,0,Oh,13.97,14.27,aligned,21
+7,0,Oh,13.97,14.27,aligned,
 8,0,oh,14.42,14.48,aligned,28
 8,1,ta,15.05,15.29,aligned,71
 9,0,ta,15.29,15.41,aligned,69
@@ -445,7 +445,7 @@ line,idx,word,start,end,status,confidence
 92,4,v'ad,237.28,237.43,aligned,90
 92,5,cur,237.43,237.88,aligned,87
 92,6,lots,238.87,239.23,aligned,56
-93,0,Oh.,239.10,239.16,aligned,23
+93,0,Oh.,239.10,239.16,aligned,
 94,0,breddan,241.67,242.00,aligned,39
 94,1,creggan,242.27,242.48,aligned,44
 94,2,as,242.48,242.63,aligned,37

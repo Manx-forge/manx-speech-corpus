@@ -1,7 +1,7 @@
 line,idx,word,start,end,status,confidence
-0,0,How,7.42,7.63,aligned,35
-0,1,are,7.63,7.87,aligned,52
-0,2,you?,7.87,8.17,aligned,59
+0,0,How,7.42,7.63,aligned,
+0,1,are,7.63,7.87,aligned,
+0,2,you?,7.87,8.17,aligned,
 1,0,kys,8.86,9.13,aligned,89
 1,1,t'ou,9.13,9.49,aligned,81
 2,0,kys,12.20,12.47,aligned,97
@@ -73,7 +73,7 @@ line,idx,word,start,end,status,confidence
 24,0,vel,87.45,87.66,aligned,97
 24,1,oo,87.66,87.78,aligned,98
 24,2,aarloo,87.78,88.26,aligned,88
-25,0,Indeed?,92.96,93.65,aligned,62
+25,0,Indeed?,92.96,93.65,aligned,
 26,0,dy,94.46,94.55,aligned,96
 26,1,jarroo,94.55,95.03,aligned,94
 27,0,dy,98.49,98.55,aligned,97

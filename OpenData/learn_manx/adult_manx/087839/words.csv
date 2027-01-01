@@ -10,8 +10,8 @@ line,idx,word,start,end,status,confidence
 1,6,jees,4.40,4.91,aligned,89
 1,7,luzon,4.91,5.45,aligned,
 1,8,shea,5.45,6.05,aligned,
-2,0,Lesson,6.86,7.13,aligned,61
-2,1,sets.,7.13,7.76,aligned,25
+2,0,Lesson,6.86,7.13,aligned,
+2,1,sets.,7.13,7.76,aligned,
 3,0,How,9.11,9.23,aligned,
 3,1,would,9.23,9.38,aligned,
 3,2,you,9.38,9.47,aligned,
@@ -638,11 +638,11 @@ line,idx,word,start,end,status,confidence
 82,1,would,463.05,463.20,aligned,
 82,2,you,463.20,463.29,aligned,
 82,3,ask?,463.35,463.74,aligned,
-83,0,What,464.41,464.65,aligned,40
-83,1,time,464.89,465.37,aligned,43
-83,2,dys,465.46,465.70,aligned,92
-83,3,Juan,465.70,466.15,aligned,93
-83,4,eat?,466.27,466.75,aligned,26
+83,0,What,464.41,464.65,aligned,
+83,1,time,464.89,465.37,aligned,
+83,2,dys,465.46,465.70,aligned,
+83,3,Juan,465.70,466.15,aligned,
+83,4,eat?,466.27,466.75,aligned,
 84,0,cre'n,473.94,474.39,aligned,76
 84,1,traa,474.51,475.08,aligned,86
 84,2,ta,475.23,475.38,aligned,84

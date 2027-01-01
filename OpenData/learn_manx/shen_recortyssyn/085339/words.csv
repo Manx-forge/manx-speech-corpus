@@ -4503,9 +4503,9 @@ line,idx,word,start,end,status,confidence
 396,12,shen,1998.43,1998.80,aligned,97
 397,0,cha,2005.39,2005.51,aligned,15
 397,1,row,2005.90,2006.02,aligned,15
-398,0,The,2025.03,2025.12,aligned,87
-398,1,Manx,2025.12,2025.24,aligned,86
-398,2,Is.,2025.24,2025.30,aligned,88
+398,0,The,2025.03,2025.12,aligned,
+398,1,Manx,2025.12,2025.24,aligned,
+398,2,Is.,2025.24,2025.30,aligned,
 399,0,as,2060.99,2061.29,aligned,81
 399,1,bee,2061.29,2061.50,aligned,80
 399,2,eh,2061.50,2061.65,aligned,81
@@ -6329,7 +6329,7 @@ line,idx,word,start,end,status,confidence
 558,8,Hall.,3004.54,3004.66,aligned,
 559,0,yn,3008.26,3008.44,aligned,24
 560,0,ec,3018.51,3018.60,aligned,33
-561,0,Oh.,3022.77,3022.83,aligned,37
+561,0,Oh.,3022.77,3022.83,aligned,
 562,0,ren,3042.92,3043.10,aligned,69
 562,1,ny,3043.13,3043.25,aligned,92
 562,2,fee,3043.25,3043.61,aligned,94

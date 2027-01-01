@@ -138,7 +138,7 @@ line,idx,word,start,end,status,confidence
 27,1,drinks,63.86,64.25,aligned,
 27,2,every,64.34,64.70,aligned,
 27,3,day.,64.70,65.06,aligned,
-28,0,Yes.,66.16,66.52,aligned,75
+28,0,Yes.,66.16,66.52,aligned,
 29,0,shey,66.78,67.31,aligned,59
 30,0,He's,67.92,68.06,aligned,
 30,1,a,68.06,68.12,aligned,
@@ -297,7 +297,7 @@ line,idx,word,start,end,status,confidence
 69,15,with,168.81,169.08,aligned,
 69,16,the,169.47,169.56,aligned,
 69,17,name,169.56,169.83,aligned,
-69,18,Unnane.,170.01,170.22,aligned,7
+69,18,Unnane.,170.01,170.22,aligned,
 70,0,"Dewan"".",172.38,172.65,aligned,
 71,0,sheese,174.39,174.75,aligned,9
 71,1,me,175.08,175.41,aligned,
@@ -420,7 +420,7 @@ line,idx,word,start,end,status,confidence
 98,4,house,242.35,242.74,aligned,
 98,5,in,242.80,242.98,aligned,
 98,6,Ballywattleworth.,243.01,244.03,aligned,
-99,0,Yes.,244.76,245.12,aligned,78
+99,0,Yes.,244.76,245.12,aligned,
 100,0,she,247.30,247.69,aligned,70
 101,0,gobbag,248.57,248.93,aligned,72
 102,0,she,249.72,250.26,aligned,94
@@ -463,9 +463,9 @@ line,idx,word,start,end,status,confidence
 110,1,thie,264.04,264.46,aligned,96
 110,2,mooar,264.46,264.91,aligned,96
 110,3,echey,265.21,265.57,aligned,96
-111,0,In,267.87,267.99,aligned,68
-111,1,Ballaugh,267.99,268.41,aligned,25
-111,2,with.,268.41,268.71,aligned,73
+111,0,In,267.87,267.99,aligned,
+111,1,Ballaugh,267.99,268.41,aligned,
+111,2,with.,268.41,268.71,aligned,
 112,0,ayns,268.83,269.19,aligned,51
 112,1,balley,269.19,269.55,aligned,65
 112,2,balloo,270.09,270.33,aligned,33
@@ -537,7 +537,7 @@ line,idx,word,start,end,status,confidence
 129,7,she,303.50,303.65,aligned,
 129,8,drinks,303.65,303.98,aligned,
 129,9,milk.,303.98,304.37,aligned,
-130,0,Now.,305.58,305.88,aligned,74
+130,0,Now.,305.58,305.88,aligned,
 131,0,cha,307.14,307.29,aligned,88
 131,1,nel,307.29,307.65,aligned,42
 132,0,She,308.27,308.54,aligned,
@@ -589,11 +589,11 @@ line,idx,word,start,end,status,confidence
 144,1,y,337.19,337.22,aligned,75
 144,2,thie,338.36,338.96,aligned,95
 144,3,lhionney,339.47,339.98,aligned,80
-145,0,Every,340.65,341.01,aligned,93
-145,1,day.,341.01,341.34,aligned,94
+145,0,Every,340.65,341.01,aligned,
+145,1,day.,341.01,341.34,aligned,
 146,0,dagh,343.30,343.51,aligned,63
 146,1,laa,343.51,343.81,aligned,67
-147,0,But,344.50,344.77,aligned,64
+147,0,But,344.50,344.77,aligned,
 148,0,agh,345.62,345.86,aligned,41
 149,0,She,346.98,347.28,aligned,
 149,1,drinks,347.28,347.82,aligned,
@@ -602,7 +602,7 @@ line,idx,word,start,end,status,confidence
 151,0,Cheers.,352.90,353.23,aligned,
 152,0,t'ee,353.73,354.27,aligned,59
 153,0,giu,356.28,356.73,aligned,82
-154,0,Milk,357.63,358.11,aligned,59
+154,0,Milk,357.63,358.11,aligned,
 155,0,bainney,359.20,359.71,aligned,88
 156,0,shen,360.08,360.29,aligned,68
 156,1,eh,360.29,360.41,aligned,71

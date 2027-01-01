@@ -625,7 +625,7 @@ line,idx,word,start,end,status,confidence
 63,0,son,265.76,266.00,aligned,93
 63,1,lieh,266.00,266.27,aligned,80
 63,2,oor,266.27,266.57,aligned,96
-64,0,Just.,266.63,266.85,aligned,94
+64,0,Just.,266.63,266.85,aligned,
 65,0,bee,268.43,268.55,aligned,25
 65,1,veih,268.55,268.76,aligned,69
 65,2,ec,269.24,269.48,aligned,93
@@ -1450,7 +1450,7 @@ line,idx,word,start,end,status,confidence
 154,14,ny,651.22,651.43,aligned,97
 154,15,jeigeyryn,651.64,652.39,aligned,95
 155,0,at,653.14,653.20,aligned,14
-156,0,Oh.,653.65,653.86,aligned,20
+156,0,Oh.,653.65,653.86,aligned,
 157,0,as,653.91,654.09,aligned,97
 157,1,goaill,654.99,655.26,aligned,94
 157,2,toshiaght,655.89,656.34,aligned,91
@@ -1904,7 +1904,7 @@ line,idx,word,start,end,status,confidence
 204,14,bee,869.62,869.92,aligned,97
 205,0,nyn,870.95,871.18,aligned,97
 205,1,golf,871.30,871.66,aligned,83
-206,0,Oh.,872.34,872.58,aligned,31
+206,0,Oh.,872.34,872.58,aligned,
 207,0,rygheddyn,872.98,873.43,aligned,47
 207,1,neesht,873.43,873.73,aligned,64
 207,2,veih,874.09,874.36,aligned,91
@@ -2307,7 +2307,7 @@ line,idx,word,start,end,status,confidence
 254,2,heet,1073.71,1074.16,aligned,76
 254,3,as,1074.49,1074.67,aligned,49
 254,4,oo,1074.67,1074.91,aligned,53
-255,0,"Oh,",1076.27,1076.33,aligned,44
+255,0,"Oh,",1076.27,1076.33,aligned,
 256,0,mannagh,1077.64,1077.97,aligned,96
 256,1,vel,1077.97,1078.15,aligned,97
 256,2,oo,1078.15,1078.24,aligned,94
@@ -4419,8 +4419,8 @@ line,idx,word,start,end,status,confidence
 502,11,island,2030.62,2030.87,aligned,
 502,12,from,2031.05,2031.16,aligned,
 502,13,just,2031.16,2031.38,aligned,
-502,14,mee,2032.31,2032.39,aligned,27
-502,15,yn.,2033.12,2033.20,aligned,43
+502,14,mee,2032.31,2032.39,aligned,
+502,15,yn.,2033.12,2033.20,aligned,
 503,0,So,2033.74,2033.92,aligned,
 503,1,don't,2034.08,2034.26,aligned,
 503,2,be,2034.26,2034.38,aligned,

@@ -460,8 +460,8 @@ line,idx,word,start,end,status,confidence
 77,1,lhiam,384.33,384.60,aligned,97
 77,2,yn,384.60,384.72,aligned,97
 77,3,daa-wheeyl,384.72,385.38,aligned,51
-78,0,Just,387.01,387.23,aligned,78
-78,1,"say,",387.23,387.58,aligned,87
+78,0,Just,387.01,387.23,aligned,
+78,1,"say,",387.23,387.58,aligned,
 79,0,I,388.32,388.47,aligned,
 79,1,prefer,388.50,388.95,aligned,
 79,2,the,389.01,389.13,aligned,
@@ -766,8 +766,8 @@ line,idx,word,start,end,status,confidence
 135,1,mee,625.02,625.17,aligned,97
 135,2,fakin,625.17,625.68,aligned,97
 135,3,dooinney,625.68,626.07,aligned,95
-136,0,Just,627.97,628.15,aligned,27
-136,1,"say,",628.15,628.51,aligned,40
+136,0,Just,627.97,628.15,aligned,
+136,1,"say,",628.15,628.51,aligned,
 137,0,I,629.29,629.41,aligned,
 137,1,saw,629.45,629.72,aligned,
 137,2,a,629.72,629.75,aligned,
@@ -1384,8 +1384,8 @@ line,idx,word,start,end,status,confidence
 239,1,jesarn,1118.50,1119.04,aligned,96
 240,0,yn,1119.31,1119.52,aligned,97
 240,1,moddey,1119.55,1120.06,aligned,96
-241,0,Just,1123.12,1123.30,aligned,77
-241,1,say,1123.30,1123.69,aligned,82
+241,0,Just,1123.12,1123.30,aligned,
+241,1,say,1123.30,1123.69,aligned,
 242,0,The,1124.56,1124.74,aligned,
 242,1,cat,1124.74,1125.22,aligned,
 242,2,drinks,1125.31,1125.79,aligned,

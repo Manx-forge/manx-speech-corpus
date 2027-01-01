@@ -195,7 +195,7 @@ line,idx,word,start,end,status,confidence
 47,0,share,190.27,190.78,aligned,90
 47,1,lhee,190.81,191.14,aligned,92
 47,2,ushtey,191.26,191.71,aligned,97
-48,0,Tonic.,191.71,192.28,aligned,92
+48,0,Tonic.,191.71,192.28,aligned,
 49,0,er-lhiam,193.58,193.97,aligned,67
 49,1,nagh,193.97,194.30,aligned,97
 49,2,laik,194.30,194.51,aligned,97
@@ -706,8 +706,8 @@ line,idx,word,start,end,status,confidence
 147,1,would,636.31,636.46,aligned,
 147,2,you,636.46,636.55,aligned,
 147,3,answer,636.58,637.18,aligned,
-148,0,Its,637.85,638.06,aligned,82
-148,1,Juan.,638.06,638.51,aligned,97
+148,0,Its,637.85,638.06,aligned,
+148,1,Juan.,638.06,638.51,aligned,
 149,0,shee,643.94,644.42,aligned,49
 150,0,juan,644.48,644.90,aligned,95
 150,1,t'ayn,644.90,645.41,aligned,85
@@ -766,9 +766,9 @@ line,idx,word,start,end,status,confidence
 165,0,she,696.39,696.66,aligned,96
 165,1,juan,696.66,697.11,aligned,97
 165,2,voyn,697.11,697.62,aligned,65
-166,0,He,699.36,699.42,aligned,44
-166,1,was,700.38,700.56,aligned,66
-166,2,Juan.,700.56,701.07,aligned,94
+166,0,He,699.36,699.42,aligned,
+166,1,was,700.38,700.56,aligned,
+166,2,Juan.,700.56,701.07,aligned,
 167,0,He,701.65,701.80,aligned,
 167,1,came,701.80,702.13,aligned,
 167,2,to,702.13,702.28,aligned,
@@ -1126,8 +1126,8 @@ line,idx,word,start,end,status,confidence
 229,0,she,1002.58,1002.79,aligned,97
 229,1,booa,1002.79,1003.09,aligned,91
 229,2,t'ayn,1003.09,1003.54,aligned,95
-230,0,Just,1004.98,1005.19,aligned,19
-230,1,"say,",1005.19,1005.55,aligned,28
+230,0,Just,1004.98,1005.19,aligned,
+230,1,"say,",1005.19,1005.55,aligned,
 231,0,It's,1006.40,1006.67,aligned,
 231,1,not,1006.67,1006.91,aligned,
 231,2,a,1006.91,1006.95,aligned,
@@ -1186,7 +1186,7 @@ line,idx,word,start,end,status,confidence
 248,1,eating,1057.92,1058.22,aligned,
 248,2,ravioli.,1058.25,1058.94,aligned,
 249,0,gee,1067.20,1067.50,aligned,96
-250,0,Radio-oaylee.,1067.50,1068.31,aligned,79
+250,0,Radio-oaylee.,1067.50,1068.31,aligned,
 251,0,t'ou,1068.91,1069.06,aligned,55
 251,1,gee,1069.06,1069.30,aligned,54
 251,2,radio-oaylee,1069.30,1069.99,aligned,29
@@ -1222,7 +1222,7 @@ line,idx,word,start,end,status,confidence
 257,1,oo,1101.09,1101.27,aligned,97
 257,2,er,1101.39,1101.63,aligned,98
 257,3,nakin,1101.63,1102.29,aligned,96
-258,0,Batman?,1102.41,1102.98,aligned,69
+258,0,Batman?,1102.41,1102.98,aligned,
 259,0,vel,1103.67,1103.79,aligned,69
 259,1,oo,1103.79,1103.88,aligned,70
 259,2,er,1103.88,1104.03,aligned,90
@@ -1355,8 +1355,8 @@ line,idx,word,start,end,status,confidence
 286,6,gee,1209.85,1210.06,aligned,78
 286,7,yn,1210.06,1210.18,aligned,82
 286,8,peetsey,1210.18,1210.60,aligned,94
-287,0,Just,1212.35,1212.53,aligned,40
-287,1,say.,1212.53,1212.83,aligned,35
+287,0,Just,1212.35,1212.53,aligned,
+287,1,say.,1212.53,1212.83,aligned,
 288,0,Do,1213.65,1213.74,aligned,
 288,1,you,1213.74,1213.86,aligned,
 288,2,like,1213.86,1214.19,aligned,
@@ -1516,9 +1516,9 @@ line,idx,word,start,end,status,confidence
 312,1,would,1344.83,1344.97,aligned,
 312,2,you,1344.97,1345.07,aligned,
 312,3,respond?,1345.07,1345.66,aligned,
-313,0,The,1347.14,1347.27,aligned,56
-313,1,Muslim's,1347.27,1347.62,aligned,20
-313,2,Ringi?,1347.62,1348.05,aligned,38
+313,0,The,1347.14,1347.27,aligned,
+313,1,Muslim's,1347.27,1347.62,aligned,
+313,2,Ringi?,1347.62,1348.05,aligned,
 314,0,bwo,1348.05,1348.19,aligned,62
 315,0,cha,1355.68,1355.86,aligned,96
 315,1,nee,1355.86,1356.40,aligned,95
@@ -1954,8 +1954,8 @@ line,idx,word,start,end,status,confidence
 392,4,gee,1713.83,1714.10,aligned,97
 392,5,muc,1714.10,1714.34,aligned,97
 392,6,veg,1714.34,1714.76,aligned,88
-393,0,Just,1716.08,1716.26,aligned,39
-393,1,"say,",1716.26,1716.65,aligned,47
+393,0,Just,1716.08,1716.26,aligned,
+393,1,"say,",1716.26,1716.65,aligned,
 394,0,My,1717.36,1717.51,aligned,
 394,1,dog,1717.51,1717.84,aligned,
 394,2,ate,1717.84,1718.08,aligned,

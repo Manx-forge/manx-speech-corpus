@@ -49,7 +49,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09037-s048,Speaker 4,ta,Ta.,,210.02,210.32,asr,78,210.02,210.32
 09037-s049,Speaker 3,Yeah.,Yeah.,en,210.62,210.94,asr,,210.62,210.94
 09037-s050,Speaker 3,feer so hooar mish cre erbee ta goll mygeayrt mannagh feill,Feer so hooar mish cre erbee ta goll mygeayrt mannagh feill?,,211.99,217.15,asr,83,211.99,217.15
-09037-s051,Speaker 3,So,So,en,218.93,219.38,asr,95,218.93,219.38
+09037-s051,Speaker 3,So,So,en,218.93,219.38,asr,,218.93,219.38
 09037-s052,Speaker 3,ta mee er chlashtyn dy ren shiuish goll dys sorch dy aghin protest,ta mee er chlashtyn dy ren shiuish goll dys sorch dy aghin protest.,,220.95,228.69,asr,95,220.95,228.69
 09037-s053,Speaker 4,ta,Ta.,,229.09,229.39,asr,62,229.09,229.39
 09037-s054,Speaker 3,fastyr jiu,Fastyr jiu.,,229.57,230.47,asr,92,229.57,230.47
@@ -163,7 +163,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09037-s162,Speaker 3,va shen,Va shen.,,524.88,525.36,asr,90,524.88,525.36
 09037-s163,Speaker 4,cha nel big as,Cha nel big as,,526.24,527.17,asr,45,526.24,527.17
 09037-s164,Speaker 4,kuse ta sleih gra as eisht,"kuse ta sleih gra, as eisht",,528.10,531.04,asr,87,528.10,531.04
-09037-s165,Speaker 3,Snia,Snia,en,530.86,531.31,asr,14,530.86,531.31
+09037-s165,Speaker 3,Snia,Snia,en,530.86,531.31,asr,,530.86,531.31
 09037-s166,Speaker 4,ta sleih elley ga,"Ta sleih elley, ga",,531.14,533.36,asr,72,531.14,533.36
 09037-s167,Speaker 3,clieau clieau,"Clieau, clieau",,534.21,534.57,asr,18,534.21,534.57
 09037-s168,Speaker 4,kiare,Kiare.,,534.91,535.30,asr,11,534.91,535.30
@@ -185,7 +185,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09037-s184,Speaker 4,ait as craaue ad fakin isaiah,"Ait, as craaue ad fakin Isaiah",,574.73,577.91,asr,57,574.73,577.91
 09037-s185,Speaker 4,ayns,ayns.,,579.20,579.35,asr,57,579.20,579.35
 09037-s186,Speaker 5,as va'n,As va'n,,579.21,579.69,asr,47,579.21,579.69
-09037-s187,Speaker 4,Penn kuse is in the middle finger.,Penn kuse is in the middle finger.,en,579.92,582.41,asr,36,579.92,582.41
+09037-s187,Speaker 4,Penn kuse is in the middle finger.,Penn kuse is in the middle finger.,en,579.92,582.41,asr,,579.92,582.41
 09037-s188,Speaker 4,she,She.,mixed,582.99,583.28,asr,28,582.99,583.28
 09037-s189,Speaker 3,beredit ta,Beredit Ta.,,583.72,584.29,asr,32,583.72,584.29
 09037-s190,Speaker 3,ayns firrinys ta,Ayns firrinys ta,,585.70,587.32,asr,84,585.70,587.32
@@ -338,7 +338,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09037-s337,Speaker 3,t'eh gra shen,"T'eh gra, shen,",,1050.62,1051.62,asr,89,1050.62,1051.62
 09037-s338,Speaker 3,brein fynn olley,"brein, fynn Olley,",mixed,1052.77,1054.18,asr,77,1052.77,1054.18
 09037-s339,Speaker 3,brian finola tigraen shen,brian finola tigraen shen.,mixed,1055.46,1057.14,asr,96,1055.46,1057.14
-09037-s340,Speaker 3,"Agh t'eh gra, finely powdered sea-shell which when blown through a tube into the eye cures eye trouble in horses cattle and human beings","Agh t'eh gra, finely powdered sea-shell which when blown through a tube into the eye cures eye trouble in horses cattle and human beings",en,1057.14,1065.93,asr,96,1057.14,1065.93
+09037-s340,Speaker 3,"Agh t'eh gra, finely powdered sea-shell which when blown through a tube into the eye cures eye trouble in horses cattle and human beings","Agh t'eh gra, finely powdered sea-shell which when blown through a tube into the eye cures eye trouble in horses cattle and human beings",en,1057.14,1065.93,asr,,1057.14,1065.93
 09037-s341,Speaker 5,er y fa dy vel eaddeeyn ayn,Er y fa dy vel eaddeeyn ayn.,,1066.26,1067.61,asr,57,1066.26,1067.61
 09037-s342,Speaker 3,foddee,Foddee.,,1068.13,1068.43,asr,79,1068.13,1068.43
 09037-s343,Speaker 3,dy jarroo,Dy jarroo.,,1070.07,1070.46,asr,95,1070.07,1070.46
@@ -379,11 +379,11 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09037-s378,Speaker 3,v'ad gra sinkit peccee,V'ad gra Sinkit Peccee.,,1189.28,1190.62,asr,38,1189.28,1190.62
 09037-s379,Speaker 3,sinking peccee rish,Sinking Peccee rish,,1190.62,1193.03,asr,56,1190.62,1193.03
 09037-s380,Speaker 3,rish quiltal fish,"rish Quiltal fish,",mixed,1194.35,1196.41,asr,65,1194.35,1196.41
-09037-s381,Speaker 3,my sweet.,my sweet.,en,1197.43,1197.97,asr,22,1197.43,1197.97
+09037-s381,Speaker 3,my sweet.,my sweet.,en,1197.43,1197.97,asr,,1197.43,1197.97
 09037-s382,Speaker 3,as ta fockle elley neesht,As ta fockle elley neesht.,,1200.32,1201.90,asr,96,1200.32,1201.90
 09037-s383,Speaker 3,ta ayns syn aer fockleyr y vel vanninagh,Ta ayns syn aer fockleyr y Vel Vanninagh?,,1202.14,1204.52,asr,86,1202.14,1204.52
 09037-s384,Speaker 3,piece,Piece?,,1204.52,1204.93,asr,68,1204.52,1204.93
-09037-s385,Speaker 3,Vroghe Dirty Peggy.,Vroghe Dirty Peggy.,en,1204.93,1206.73,asr,93,1204.93,1206.73
+09037-s385,Speaker 3,Vroghe Dirty Peggy.,Vroghe Dirty Peggy.,en,1204.93,1206.73,asr,,1204.93,1206.73
 09037-s386,Speaker 5,ren mee bunnys shennayr thie frogh,Ren mee bunnys shennayr thie frogh.,,1208.08,1211.17,asr,79,1208.08,1211.17
 09037-s387,Speaker 3,the only son jinnair as laik,The only son jinnair as laik.,mixed,1211.98,1214.35,asr,82,1211.98,1214.35
 09037-s388,Speaker 3,lhiam shin,Lhiam shin.,,1214.35,1214.86,asr,87,1214.35,1214.86
@@ -420,7 +420,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09037-s419,Speaker 3,cha nel fys aym cre lhisagh shin gra as son y traa t'ayn ta mee jus gra scruit,"Cha nel fys aym cre lhisagh shin gra, as son y traa t'ayn, ta mee jus gra scruit.",,1312.63,1317.46,asr,90,1312.63,1317.46
 09037-s420,Speaker 4,spoyrt,Spoyrt.,,1318.77,1319.34,asr,16,1318.77,1319.34
 09037-s421,Speaker 3,cha nod mayd clashtyn eh,Cha nod mayd clashtyn eh.,,1319.47,1320.52,asr,90,1319.47,1320.52
-09037-s422,Speaker 5,If,If,en,1321.28,1321.55,asr,20,1321.28,1321.55
+09037-s422,Speaker 5,If,If,en,1321.28,1321.55,asr,,1321.28,1321.55
 09037-s423,Speaker 3,cha nel fys elley ny erlhiam dy vel eshyn gra piece vennys,"Cha nel fys elley, ny erlhiam dy vel eshyn gra Piece vennys.",,1321.98,1325.10,asr,73,1321.98,1325.10
 09037-s424,Speaker 3,yeah,Yeah.,,1326.42,1326.72,asr,46,1326.42,1326.72
 09037-s425,Speaker 3,agh t'eh sheeanal gollrish far ennym as cha nee ennym,"Agh t'eh sheeanal gollrish far ennym, as cha nee ennym",,1327.14,1330.44,asr,96,1327.14,1330.44
@@ -435,7 +435,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09037-s434,Speaker 3,ta'n chied fillym,Ta'n chied fillym,,1352.96,1353.89,asr,83,1352.96,1353.89
 09037-s435,Speaker 3,enmyssit,enmyssit,,1355.67,1356.24,asr,95,1355.67,1356.24
 09037-s436,Speaker 3,Max Neptune and the Menacing Squid,Max Neptune and the Menacing Squid,en,1357.10,1360.43,asr,,1357.10,1360.43
-09037-s437,Speaker 4,Maxx out.,Maxx out.,en,1362.91,1363.88,asr,20,1362.91,1363.88
+09037-s437,Speaker 4,Maxx out.,Maxx out.,en,1362.91,1363.88,asr,,1362.91,1363.88
 09037-s438,Speaker 3,Max Neptune and the Menacing Squid,Max Neptune and the Menacing Squid,en,1364.40,1367.37,asr,,1364.40,1367.37
 09037-s439,Speaker 4,ayns kiare ta mee kiart,Ayns kiare ta mee kiart.,,1367.88,1369.68,asr,54,1367.88,1369.68
 09037-s440,Speaker 3,well,"Well,",,1369.76,1370.21,asr,96,1369.76,1370.21
@@ -470,7 +470,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09037-s469,Speaker 4,lhiam snaue,Lhiam snaue.,,1461.19,1462.33,asr,19,1461.19,1462.33
 09037-s470,Speaker 5,ta mee laccal clashtyn,Ta mee laccal clashtyn.,,1463.70,1464.90,asr,82,1463.70,1464.90
 09037-s471,Speaker 4,t'eh daa fillym,T'eh daa fillym.,,1465.86,1466.88,asr,56,1465.86,1466.88
-09037-s472,Speaker 3,"Oh,","Oh,",en,1468.04,1468.19,asr,35,1468.04,1468.19
+09037-s472,Speaker 3,"Oh,","Oh,",en,1468.04,1468.19,asr,,1468.04,1468.19
 09037-s473,Speaker 3,son cha nel earroo t'eh,"son cha nel earroo t'eh,",,1470.84,1473.81,asr,79,1470.84,1473.81
 09037-s474,Speaker 3,derrey vees shiu er chlashtyn mychione ooilley ny fillymyn mie,derrey vees shiu er chlashtyn mychione ooilley ny fillymyn mie.,,1475.18,1479.68,asr,93,1475.18,1479.68
 09037-s475,Speaker 3,so ta baillym elley dy,So ta baillym elley dy,,1481.48,1483.67,asr,89,1481.48,1483.67
@@ -528,7 +528,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09037-s527,Speaker 3,hie offis goaill stiagh,Hie Offis goaill stiagh,,1636.74,1639.59,asr,94,1636.74,1639.59
 09037-s528,Speaker 3,yn thie bane hene,yn thie bane hene.,,1640.54,1642.34,asr,95,1640.54,1642.34
 09037-s529,Speaker 3,c'red ta'n thie-bane ayns americanagh,C'red ta'n thie-bane ayns Americanagh?,,1642.79,1645.10,asr,88,1642.79,1645.10
-09037-s530,Speaker 4,With howl?,With howl?,en,1645.51,1645.93,asr,40,1645.51,1645.93
+09037-s530,Speaker 4,With howl?,With howl?,en,1645.51,1645.93,asr,,1645.51,1645.93
 09037-s531,Speaker 3,gys quoi ta beaghey ayns shen,Gys quoi ta beaghey ayns shen?,,1646.91,1648.53,asr,90,1646.91,1648.53
 09037-s532,Speaker 4,yn president,Yn President?,,1649.15,1650.11,asr,67,1649.15,1650.11
 09037-s533,Speaker 3,dy jarroo,Dy jarroo.,,1650.29,1650.83,asr,90,1650.29,1650.83
@@ -536,7 +536,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09037-s535,Speaker 4,vel oo tra,Vel oo tra,,1652.59,1653.19,asr,38,1652.59,1653.19
 09037-s536,Speaker 3,bee eshyn,Bee eshyn?,,1653.41,1653.92,asr,48,1653.41,1653.92
 09037-s537,Speaker 3,er y laa shoh tammylt beg er dy henney,Er y laa shoh tammylt beg er dy henney.,,1653.92,1655.76,asr,91,1653.92,1655.76
-09037-s538,Speaker 4,How to.,How to.,en,1657.87,1658.68,asr,18,1657.87,1658.68
+09037-s538,Speaker 4,How to.,How to.,en,1657.87,1658.68,asr,,1657.87,1658.68
 09037-s539,Speaker 3,va mee loayrt rish,Va mee loayrt rish.,,1659.44,1661.42,asr,95,1659.44,1661.42
 09037-s540,Speaker 4,cha row,Cha row.,,1662.39,1662.90,asr,71,1662.39,1662.90
 09037-s541,Speaker 3,vel oo laccal clashtyn aym er,Vel oo laccal clashtyn aym er?,,1665.81,1667.07,asr,83,1665.81,1667.07
@@ -574,7 +574,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09037-s573,Speaker 3,foddee son ta jeeaghyn feer joarree as quaagh nagh vel swaidyn,"foddee, son ta jeeaghyn feer joarree as quaagh nagh vel swaidyn",,1780.60,1784.38,asr,87,1780.60,1784.38
 09037-s574,Speaker 4,er y fa v'ou jannoo,Er y fa v'ou jannoo.,,1784.66,1786.34,asr,53,1784.66,1786.34
 09037-s575,Speaker 4,just copy eh veih jannoo eh ayns spoar,Just copy eh veih jannoo eh ayns spoar,,1786.91,1791.26,asr,60,1786.91,1791.26
-09037-s576,Speaker 4,paar dys copy of the idea on,paar dys copy of the idea on,en,1792.47,1795.74,asr,54,1792.47,1795.74
+09037-s576,Speaker 4,paar dys copy of the idea on,paar dys copy of the idea on,en,1792.47,1795.74,asr,,1792.47,1795.74
 09037-s577,Speaker 3,vel,Vel?,,1796.15,1796.30,asr,69,1796.15,1796.30
 09037-s578,Speaker 3,well shegin dooys ayndiuish jannoo seose ny aignaghyn eu hene,"Well, shegin dooys ayndiuish jannoo seose ny aignaghyn eu hene.",,1796.63,1801.04,asr,91,1796.63,1801.04
 09037-s579,Speaker 3,aynshen,Aynshen.,,1801.28,1801.64,asr,58,1801.28,1801.64
@@ -595,7 +595,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09037-s594,Speaker 3,oyr,Oyr,,1843.01,1843.55,asr,60,1843.01,1843.55
 09037-s595,Speaker 3,yn aght ta shoh,yn aght ta shoh,,1844.79,1845.66,asr,66,1844.79,1845.66
 09037-s596,Speaker 3,gyn oltee scuir dagh,gyn oltee scuir dagh,,1847.10,1848.69,asr,94,1847.10,1848.69
-09037-s597,Speaker 5,Camastal in,Camastal in,en,1849.73,1850.51,asr,19,1849.73,1850.51
+09037-s597,Speaker 5,Camastal in,Camastal in,en,1849.73,1850.51,asr,,1849.73,1850.51
 09037-s598,Speaker 3,Bye.,Bye.,en,1850.67,1850.91,asr,,1850.67,1850.91
 09037-s599,Speaker 5,y fa row ec sheean jannoo studeyrys mooar ayns,Y fa row ec sheean jannoo studeyrys mooar ayns,,1851.25,1857.34,asr,43,1851.25,1857.34
 09037-s600,Speaker 3,Yeah.,Yeah.,en,1858.00,1858.30,asr,,1858.00,1858.30
@@ -648,7 +648,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09037-s647,Speaker 3,firrinagh firrinagh foalsey,"Firrinagh, firrinagh foalsey.",,1989.17,1991.18,asr,95,1989.17,1991.18
 09037-s648,Speaker 3,as ta chris gra,"As ta Chris gra,",,1991.63,1992.71,asr,97,1991.63,1992.71
 09037-s649,Speaker 3,feer feer foalsey neesht,Feer feer foalsey neesht.,,1993.58,1995.02,asr,96,1993.58,1995.02
-09037-s650,Speaker 3,So we had.,So we had.,en,1995.02,1995.77,asr,92,1995.02,1995.77
+09037-s650,Speaker 3,So we had.,So we had.,en,1995.02,1995.77,asr,,1995.02,1995.77
 09037-s651,Speaker 3,t'ad smooinaghtyn dy ren mish scrieu,T'ad smooinaghtyn dy ren mish scrieu,,1995.77,1998.02,asr,86,1995.77,1998.02
 09037-s652,Speaker 3,Deadly squids from beyond Saturn.,Deadly squids from beyond Saturn.,en,1999.06,2001.13,asr,,1999.06,2001.13
 09037-s653,Speaker 3,c'red ta shiuish muinaghan,C'red ta shiuish Muinaghan?,,2002.23,2003.52,asr,92,2002.23,2003.52
@@ -664,7 +664,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09037-s663,Speaker 5,t'ou laccal jeeaghyn,T'ou laccal jeeaghyn?,,2022.07,2023.09,asr,86,2022.07,2023.09
 09037-s664,Speaker 3,Yeah.,Yeah.,en,2023.72,2023.99,asr,,2023.72,2023.99
 09037-s665,Speaker 3,Max Neptune and the menacing squid.,Max Neptune and the menacing squid.,en,2024.59,2027.14,asr,,2024.59,2027.14
-09037-s666,Speaker 3,"So, ren mish screeu Quid Pro Quo, Invasion of the Squid Pro Quo, Invasion of the Squid People.","So, ren mish screeu Quid Pro Quo, Invasion of the Squid Pro Quo, Invasion of the Squid People.",en,2028.11,2035.01,asr,87,2028.11,2035.01
+09037-s666,Speaker 3,"So, ren mish screeu Quid Pro Quo, Invasion of the Squid Pro Quo, Invasion of the Squid People.","So, ren mish screeu Quid Pro Quo, Invasion of the Squid Pro Quo, Invasion of the Squid People.",en,2028.11,2035.01,asr,,2028.11,2035.01
 09037-s667,Speaker 3,as t'eh ready to go abbas len liu,"As t'eh ready to go, Abbas Len Liu?",mixed,2035.16,2037.08,asr,95,2035.16,2037.08
 09037-s668,Speaker 4,slane,Slane.,,2037.54,2037.87,asr,26,2037.54,2037.87
 09037-s669,Speaker 1,she jamys kinry va stiurey chlaare shen,She Jamys Kinry va stiurey chlaare shen.,,2045.00,2047.85,asr,93,2045.00,2047.85
@@ -802,7 +802,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09037-s801,Speaker 2,radio vannin,Radio Vannin.,,2727.67,2728.57,asr,54,2727.67,2728.57
 09037-s802,Speaker 7,Don't sit in the slow lane.,Don't sit in the slow lane.,en,2730.27,2731.65,asr,,2730.27,2731.65
 09037-s803,Speaker 7,Join the fast lane right now with Shure's all-new Superfast Plus Broadband.,Join the fast lane right now with Shure's all-new Superfast Plus Broadband.,en,2731.86,2736.87,asr,,2731.86,2736.87
-09037-s804,Speaker 7,"Enjoy more bandwidth, amazing speeds, and the best value on the island from just mee dy.","Enjoy more bandwidth, amazing speeds, and the best value on the island from just mee dy.",en,2737.35,2741.82,asr,74,2737.35,2741.82
+09037-s804,Speaker 7,"Enjoy more bandwidth, amazing speeds, and the best value on the island from just mee dy.","Enjoy more bandwidth, amazing speeds, and the best value on the island from just mee dy.",en,2737.35,2741.82,asr,,2737.35,2741.82
 09037-s805,Speaker 7,So don't be left behind.,So don't be left behind.,en,2742.06,2745.30,asr,,2742.06,2745.30
 09037-s806,Speaker 7,Get a piece of the high-speed action with Superfast Plus Broadband from Shure.,Get a piece of the high-speed action with Superfast Plus Broadband from Shure.,en,2745.51,2750.04,asr,,2745.51,2750.04
 09037-s807,Speaker 7,"For details, visit our stores in Douglas, Ramsey, and Port Erin, or click shure.com.","For details, visit our stores in Douglas, Ramsey, and Port Erin, or click shure.com.",en,2750.58,2755.32,asr,,2750.58,2755.32

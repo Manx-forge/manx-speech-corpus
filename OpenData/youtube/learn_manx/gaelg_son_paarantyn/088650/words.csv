@@ -72,7 +72,7 @@ line,idx,word,start,end,status,confidence
 23,1,feeal,84.66,85.11,aligned,96
 24,0,cloie,87.83,88.16,aligned,95
 24,1,feeal,88.16,88.61,aligned,91
-25,0,Skip.,93.01,93.46,aligned,64
+25,0,Skip.,93.01,93.46,aligned,
 26,0,skibbylt,94.72,95.23,aligned,48
 27,0,skibbylt,98.23,98.80,aligned,67
 28,0,Bicycle.,103.69,104.29,aligned,
@@ -105,9 +105,9 @@ line,idx,word,start,end,status,confidence
 37,3,magh,132.06,132.48,aligned,97
 37,4,er,132.66,132.75,aligned,94
 38,0,daawheeyl,132.75,133.38,aligned,39
-39,0,Inside,135.89,136.58,aligned,52
-39,1,now,136.58,136.88,aligned,85
-39,2,please.,136.88,137.39,aligned,77
+39,0,Inside,135.89,136.58,aligned,
+39,1,now,136.58,136.88,aligned,
+39,2,please.,136.88,137.39,aligned,
 40,0,stiagh,138.17,138.74,aligned,96
 40,1,nish,138.95,139.34,aligned,96
 40,2,my,139.55,139.64,aligned,97
@@ -116,9 +116,9 @@ line,idx,word,start,end,status,confidence
 41,1,nish,142.40,142.73,aligned,96
 42,0,my,142.73,142.85,aligned,97
 42,1,sailt,142.85,143.33,aligned,67
-43,0,Outside,146.50,147.13,aligned,64
-43,1,now,147.13,147.38,aligned,81
-43,2,please.,147.38,147.79,aligned,72
+43,0,Outside,146.50,147.13,aligned,
+43,1,now,147.13,147.38,aligned,
+43,2,please.,147.38,147.79,aligned,
 44,0,magh,148.46,148.84,aligned,95
 44,1,nish,149.15,149.50,aligned,95
 44,2,my,149.66,149.75,aligned,96
@@ -127,9 +127,9 @@ line,idx,word,start,end,status,confidence
 45,1,nish,152.50,152.87,aligned,97
 45,2,my,153.01,153.10,aligned,96
 45,3,saillt,153.10,153.62,aligned,64
-46,0,Take,157.41,157.68,aligned,49
-46,1,care,157.68,158.01,aligned,49
-46,2,please?,158.01,158.61,aligned,72
+46,0,Take,157.41,157.68,aligned,
+46,1,care,157.68,158.01,aligned,
+46,2,please?,158.01,158.61,aligned,
 47,0,gow,159.36,159.72,aligned,96
 47,1,kiarail,159.72,160.20,aligned,94
 47,2,my,160.20,160.32,aligned,97

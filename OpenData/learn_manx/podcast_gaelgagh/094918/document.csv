@@ -1,6 +1,6 @@
 Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
 094918-s001,Speaker 1,"Okay, can you remember the word for 'what'?","Okay, can you remember the word for 'what'?",en,1.08,3.72,asr,,1.08,3.72
-094918-s002,Speaker 1,Wat?,Wat?,en,4.51,5.05,asr,11,4.51,5.05
+094918-s002,Speaker 1,Wat?,Wat?,en,4.51,5.05,asr,,4.51,5.05
 094918-s003,Speaker 2,c'red,C'red?,,6.70,7.12,asr,92,6.70,7.12
 094918-s004,Speaker 1,c'red,C'red?,,7.34,7.67,asr,94,7.34,7.67
 094918-s005,Speaker 1,shen eh,Shen eh.,,7.82,8.21,asr,85,7.82,8.21
@@ -43,14 +43,14 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 094918-s042,Speaker 3,s'mie lhiam giu bushes,"S'mie lhiam, Giu, bushes.",,84.73,87.34,asr,91,84.73,87.34
 094918-s043,Speaker 1,feer vie,Feer vie.,,87.42,87.84,asr,96,87.42,87.84
 094918-s044,Speaker 1,s'mie lhiam giu bushes,"S'mie lhiam, Giu bushes.",,88.17,89.40,asr,95,88.17,89.40
-094918-s045,Speaker 1,Like drinking bushes.,Like drinking bushes.,en,91.26,92.97,asr,89,91.26,92.97
+094918-s045,Speaker 1,Like drinking bushes.,Like drinking bushes.,en,91.26,92.97,asr,,91.26,92.97
 094918-s046,Speaker 2,c'raad s'mie lhiat,C'raad s'mie lhiat?,,94.67,96.08,asr,95,94.67,96.08
 094918-s047,Speaker 2,goo bushes,Goo bushes.,,96.20,97.76,asr,83,96.20,97.76
 094918-s048,Speaker 1,v'eh veih,V'eh veih.,,98.09,98.48,asr,90,98.09,98.48
 094918-s049,Speaker 1,c'raad s'mie lhiat,C'raad s'mie lhiat?,,98.64,99.33,asr,96,98.64,99.33
 094918-s050,Speaker 1,giu bushes jannoo bushes,"Giu bushes, Jannoo bushes.",,99.36,101.12,asr,86,99.36,101.12
-094918-s051,Speaker 1,Respond Like drinking bushes in the town.,Respond Like drinking bushes in the town.,en,101.64,105.00,asr,77,101.64,105.00
-094918-s052,Speaker 1,Like drinking bushes in the town.,Like drinking bushes in the town.,en,105.66,107.88,asr,78,105.66,107.88
+094918-s051,Speaker 1,Respond Like drinking bushes in the town.,Respond Like drinking bushes in the town.,en,101.64,105.00,asr,,101.64,105.00
+094918-s052,Speaker 1,Like drinking bushes in the town.,Like drinking bushes in the town.,en,105.66,107.88,asr,,105.66,107.88
 094918-s053,Speaker 3,s'mie lhiam goo bushes ayns whitehouse,"S'mie lhiam, Goo bushes ayns Whitehouse.",,107.81,112.11,asr,73,107.81,112.11
 094918-s054,Speaker 1,Do you like how to say White House in Manx?,Do you like how to say White House in Manx?,en,112.63,114.01,asr,,112.63,114.01
 094918-s055,Speaker 3,thie-bane,Thie-bane?,,116.12,116.69,asr,92,116.12,116.69
@@ -58,8 +58,8 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 094918-s057,Speaker 3,s'mie lhiam giu bushes ayns thie-bane,"S'mie lhiam, giu, bushes ayns thie-bane.",,119.65,124.51,asr,84,119.65,124.51
 094918-s058,Speaker 1,feer vie,Feer vie.,,124.68,125.43,asr,96,124.68,125.43
 094918-s059,Speaker 1,s'mie lhiam giu bushes ayns y thie-bane,"S'mie lhiam, giu, bushes ayns y thie-bane.",,125.82,128.40,asr,94,125.82,128.40
-094918-s060,Speaker 1,What do you like eating?,What do you like eating?,en,129.03,131.88,asr,66,129.03,131.88
-094918-s061,Speaker 1,What do you like eating?,What do you like eating?,en,132.09,133.50,asr,55,132.09,133.50
+094918-s060,Speaker 1,What do you like eating?,What do you like eating?,en,129.03,131.88,asr,,129.03,131.88
+094918-s061,Speaker 1,What do you like eating?,What do you like eating?,en,132.09,133.50,asr,,132.09,133.50
 094918-s062,Speaker 3,c'raad,C'raad?,,135.72,136.17,asr,62,135.72,136.17
 094918-s063,Speaker 3,s'mie lhiam s'mie lhiat currit s'mie lhiat gee,"S'mie lhiam, S'mie lhiat currit, S'mie lhiat gee.",,138.45,143.61,asr,89,138.45,143.61
 094918-s064,Speaker 1,shen eh,Shen eh.,,143.82,144.24,asr,94,143.82,144.24
@@ -93,18 +93,18 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 094918-s092,Speaker 1,te jiarg,Te jiarg.,mixed,221.03,222.09,asr,68,221.03,222.09
 094918-s093,Speaker 1,i like drinking campari,I like drinking Campari.,mixed,222.44,224.66,asr,96,222.44,224.66
 094918-s094,Speaker 1,It is red.,It is red.,en,225.26,226.38,asr,,225.26,226.38
-094918-s095,Speaker 1,"How do you ask, do you like drinking Campari?","How do you ask, do you like drinking Campari?",en,229.24,232.09,asr,95,229.24,232.09
+094918-s095,Speaker 1,"How do you ask, do you like drinking Campari?","How do you ask, do you like drinking Campari?",en,229.24,232.09,asr,,229.24,232.09
 094918-s096,Speaker 3,mie lhiat gee,Mie lhiat gee?,,234.85,237.25,asr,97,234.85,237.25
 094918-s097,Speaker 3,now mie lhiat giu,"Now, mie lhiat, Giu.",,237.76,239.50,asr,94,237.76,239.50
 094918-s098,Speaker 3,campari,Campari.,,241.04,241.62,asr,41,241.04,241.62
-094918-s099,Speaker 1,"Shene, how would you answer, no, I don't like Campari at all?","Shene, how would you answer, no, I don't like Campari at all?",en,241.70,246.80,asr,94,241.70,246.80
+094918-s099,Speaker 1,"Shene, how would you answer, no, I don't like Campari at all?","Shene, how would you answer, no, I don't like Campari at all?",en,241.70,246.80,asr,,241.70,246.80
 094918-s100,Speaker 2,cha mie cha mie lhiam campari,"Cha mie, cha mie lhiam, Campari.",,248.55,251.31,asr,78,248.55,251.31
 094918-s101,Speaker 2,eddyr,Eddyr.,,252.29,252.53,asr,31,252.29,252.53
 094918-s102,Speaker 1,shen eh,Shen eh.,,252.84,253.19,asr,96,252.84,253.19
 094918-s103,Speaker 1,cha mie cha mie lhiam campari,"Cha mie, Cha mie lhiam, Campari.",,253.31,255.12,asr,97,253.31,255.12
 094918-s104,Speaker 1,eddyr as moot,Eddyr as moot.,,255.29,257.51,asr,76,255.29,257.51
-094918-s105,Speaker 1,Like plaiynt.,Like plaiynt.,en,257.79,258.75,asr,94,257.79,258.75
-094918-s106,Speaker 1,Like plaiynt.,Like plaiynt.,en,259.13,259.76,asr,84,259.13,259.76
+094918-s105,Speaker 1,Like plaiynt.,Like plaiynt.,en,257.79,258.75,asr,,257.79,258.75
+094918-s106,Speaker 1,Like plaiynt.,Like plaiynt.,en,259.13,259.76,asr,,259.13,259.76
 094918-s107,Speaker 2,c'red,C'red?,,260.85,261.36,asr,43,260.85,261.36
 094918-s108,Speaker 2,s'mie lhiat cloie,"S'mie lhiat, cloie.",,261.36,262.62,asr,94,261.36,262.62
 094918-s109,Speaker 1,Hmm.,Hmm.,en,262.95,263.10,asr,,262.95,263.10
@@ -116,17 +116,17 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 094918-s115,Speaker 1,"How would you ask, do you like playing Space Invaders?","How would you ask, do you like playing Space Invaders?",en,276.58,279.13,asr,,276.58,279.13
 094918-s116,Speaker 1,Do you like playing Space Invaders?,Do you like playing Space Invaders?,en,279.52,281.17,asr,,279.52,281.17
 094918-s117,Speaker 2,mie lhiat cloie,"Mie lhiat, cloie.",,282.50,283.91,asr,91,282.50,283.91
-094918-s118,Speaker 2,Spisyn readers,Spisyn readers,en,284.30,285.11,asr,23,284.30,285.11
+094918-s118,Speaker 2,Spisyn readers,Spisyn readers,en,284.30,285.11,asr,,284.30,285.11
 094918-s119,Speaker 1,"If you write, how would you answer?","If you write, how would you answer?",en,285.93,287.07,asr,,285.93,287.07
 094918-s120,Speaker 1,"Yes, I like playing Space Invaders and Pac-Man.","Yes, I like playing Space Invaders and Pac-Man.",en,287.16,290.73,asr,,287.16,290.73
 094918-s121,Speaker 3,s'mie s'mie lhiat s'mie lhiam cloie space invaders,"S'mie, s'mie lhiat, S'mie lhiam, cloie, Space Invaders.",mixed,292.69,298.75,asr,78,292.69,298.75
-094918-s122,Speaker 1,And.,And.,en,298.96,299.36,asr,61,298.96,299.36
+094918-s122,Speaker 1,And.,And.,en,298.96,299.36,asr,,298.96,299.36
 094918-s123,Speaker 3,as,As,,299.67,300.15,asr,93,299.67,300.15
 094918-s124,Speaker 3,s'mie lhiam,"s'mie lhiam,",,302.16,302.88,asr,96,302.16,302.88
 094918-s125,Speaker 3,Pac-Man.,Pac-Man.,en,305.25,305.61,asr,,305.25,305.61
 094918-s126,Speaker 1,Fee-vi.,Fee-vi.,en,305.95,306.55,asr,,305.95,306.55
 094918-s127,Speaker 1,Yep.,Yep.,en,306.97,307.18,asr,,306.97,307.18
-094918-s128,Speaker 1,"lhiam, Clay, Space Invaders as Smileyam Pac-Man.","lhiam, Clay, Space Invaders as Smileyam Pac-Man.",en,308.47,312.34,asr,96,308.47,312.34
+094918-s128,Speaker 1,"lhiam, Clay, Space Invaders as Smileyam Pac-Man.","lhiam, Clay, Space Invaders as Smileyam Pac-Man.",en,308.47,312.34,asr,,308.47,312.34
 094918-s129,Speaker 1,I like playing Space Invaders and I like Pac-Man.,I like playing Space Invaders and I like Pac-Man.,en,312.70,315.76,asr,,312.70,315.76
 094918-s130,Speaker 1,"How would you ask, do you like playing World of Warcraft?","How would you ask, do you like playing World of Warcraft?",en,316.33,319.30,asr,,316.33,319.30
 094918-s131,Speaker 1,Do,Do,en,319.51,319.93,asr,,319.51,319.93

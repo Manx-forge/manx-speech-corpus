@@ -5,9 +5,9 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 081226-s004,Speaker 2,kayt,Kayt.,,9.77,10.19,asr,79,9.77,10.19
 081226-s005,Speaker 2,cat,Cat.,,10.79,11.18,asr,89,10.79,11.18
 081226-s006,Speaker 1,moddey,Moddey,,12.33,12.93,asr,64,12.33,12.93
-081226-s007,Speaker 1,Dog.,Dog.,en,13.93,14.38,asr,83,13.93,14.38
+081226-s007,Speaker 1,Dog.,Dog.,en,13.93,14.38,asr,,13.93,14.38
 081226-s008,Speaker 2,moddey,Moddey,,15.02,15.53,asr,65,15.02,15.53
-081226-s009,Speaker 2,Dog.,Dog.,en,16.38,16.71,asr,64,16.38,16.71
+081226-s009,Speaker 2,Dog.,Dog.,en,16.38,16.71,asr,,16.38,16.71
 081226-s010,Speaker 1,Coo.,Coo.,en,17.65,18.25,asr,,17.65,18.25
 081226-s011,Speaker 1,Hound.,Hound.,en,19.09,19.78,asr,,19.09,19.78
 081226-s012,Speaker 2,coo,Coo,,20.28,20.61,asr,39,20.28,20.61
@@ -17,7 +17,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 081226-s016,Speaker 1,booa,Booa.,,27.10,27.58,asr,47,27.10,27.58
 081226-s017,Speaker 1,cow,Cow,,28.43,28.98,asr,82,28.43,28.98
 081226-s018,Speaker 2,mooar,Mooar.,,29.32,29.71,asr,79,29.32,29.71
-081226-s019,Speaker 2,Cow,Cow,en,30.38,30.80,asr,91,30.38,30.80
+081226-s019,Speaker 2,Cow,Cow,en,30.38,30.80,asr,,30.38,30.80
 081226-s020,Speaker 1,tarroo,Tarroo.,,31.78,32.38,asr,92,31.78,32.38
 081226-s021,Speaker 1,bow,Bow.,,33.04,33.49,asr,17,33.04,33.49
 081226-s022,Speaker 2,garroo,Garroo.,,34.05,34.50,asr,43,34.05,34.50
@@ -28,9 +28,9 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 081226-s027,Speaker 1,muc pig,"Muc, pig.",,40.99,42.64,asr,55,40.99,42.64
 081226-s028,Speaker 2,mugh hig,Mugh hig.,,43.02,44.25,asr,60,43.02,44.25
 081226-s029,Speaker 1,goair,Goair.,,45.49,46.06,asr,33,45.49,46.06
-081226-s030,Speaker 1,Goat,Goat,en,46.66,47.08,asr,34,46.66,47.08
-081226-s031,Speaker 2,Goyr.,Goyr.,en,47.55,48.00,asr,48,47.55,48.00
-081226-s032,Speaker 2,Got.,Got.,en,48.57,48.93,asr,26,48.57,48.93
+081226-s030,Speaker 1,Goat,Goat,en,46.66,47.08,asr,,46.66,47.08
+081226-s031,Speaker 2,Goyr.,Goyr.,en,47.55,48.00,asr,,47.55,48.00
+081226-s032,Speaker 2,Got.,Got.,en,48.57,48.93,asr,,48.57,48.93
 081226-s033,Speaker 1,conning,Conning.,,49.87,50.38,asr,88,49.87,50.38
 081226-s034,Speaker 1,Rabbit.,Rabbit.,en,51.04,51.61,asr,,51.04,51.61
 081226-s035,Speaker 2,conning,Conning.,,52.04,52.52,asr,94,52.04,52.52
@@ -52,11 +52,11 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 081226-s051,Speaker 1,shirragh fo,Shirragh fo.,,78.08,79.82,asr,79,78.08,79.82
 081226-s052,Speaker 2,shirragh foill,Shirragh foill.,,80.17,81.61,asr,43,80.17,81.61
 081226-s053,Speaker 1,craitnag,Craitnag.,mixed,82.66,83.50,asr,82,82.66,83.50
-081226-s054,Speaker 1,Bat.,Bat.,en,84.22,84.67,asr,50,84.22,84.67
+081226-s054,Speaker 1,Bat.,Bat.,en,84.22,84.67,asr,,84.22,84.67
 081226-s055,Speaker 2,craitnag,Craitnag.,,85.00,85.84,asr,58,85.00,85.84
 081226-s056,Speaker 2,bat,Bat,,86.20,86.56,asr,47,86.20,86.56
 081226-s057,Speaker 1,nieu,Nieu.,,87.75,88.50,asr,52,87.75,88.50
-081226-s058,Speaker 1,Snake,Snake,en,88.95,89.64,asr,15,88.95,89.64
+081226-s058,Speaker 1,Snake,Snake,en,88.95,89.64,asr,,88.95,89.64
 081226-s059,Speaker 2,niau,Niau.,,89.92,90.40,asr,65,89.92,90.40
 081226-s060,Speaker 2,snake,Snake,,90.76,91.33,asr,18,90.76,91.33
 081226-s061,Speaker 2,shynnagh,Shynnagh.,,92.65,93.43,asr,36,92.65,93.43

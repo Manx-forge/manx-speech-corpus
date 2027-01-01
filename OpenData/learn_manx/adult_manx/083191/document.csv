@@ -1,6 +1,6 @@
 Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
 083191-s001,,this is the revision session for va tree luzoon feed,This is the revision session for Va tree Luzoon Feed.,mixed,2.38,6.64,asr,96,2.38,6.64
-083191-s002,,Lesson twenty.,Lesson twenty.,en,7.42,8.32,asr,94,7.42,8.32
+083191-s002,,Lesson twenty.,Lesson twenty.,en,7.42,8.32,asr,,7.42,8.32
 083191-s003,,How would you say?,How would you say?,en,10.05,10.86,asr,,10.05,10.86
 083191-s004,,I can swim.,I can swim.,en,11.45,12.47,asr,,11.45,12.47
 083191-s005,,Fathom Snow.,Fathom Snow.,en,17.13,18.45,asr,,17.13,18.45
@@ -116,8 +116,8 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 083191-s115,,Who can sing?,Who can sing?,en,583.88,585.05,asr,,583.88,585.05
 083191-s116,,quoi oddys goaill arrane,Quoi oddys goaill arrane?,,592.78,594.83,asr,96,592.78,594.83
 083191-s117,,quoi oddys goaill arrane,Quoi oddys goaill arrane?,,595.68,596.94,asr,95,595.68,596.94
-083191-s118,,He was.,He was.,en,598.81,599.14,asr,24,598.81,599.14
-083191-s119,,And so every can sing.,And so every can sing.,en,599.29,601.48,asr,76,599.29,601.48
+083191-s118,,He was.,He was.,en,598.81,599.14,asr,,598.81,599.14
+083191-s119,,And so every can sing.,And so every can sing.,en,599.29,601.48,asr,,599.29,601.48
 083191-s120,,va,Va.,,601.48,601.72,asr,77,601.48,601.72
 083191-s121,,foddee dy chooilley pheiagh goaill arrane,"Foddee dy chooilley pheiagh, goaill arrane?",,611.65,614.32,asr,90,611.65,614.32
 083191-s122,,bwa,Bwa.,,614.32,614.59,asr,47,614.32,614.59
@@ -128,7 +128,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 083191-s127,,foddee dy chooilley pheiagh agh,"Foddee dy chooilley pheiagh, agh",,636.82,639.16,asr,89,636.82,639.16
 083191-s128,,cha nod dy chooilley pheiagh goaill arrane dy mie,cha nod dy chooilley pheiagh goaill arrane dy mie.,,640.60,643.39,asr,94,640.60,643.39
 083191-s129,,foddee dy chooilley pheiagh goaill arrane agh cha nod dy chooilley pheiagh goaill arrane dy mie,"Foddee dy chooilley pheiagh, goaill arrane, agh cha nod dy chooilley pheiagh goaill arrane dy mie.",,644.40,648.63,asr,95,644.40,648.63
-083191-s130,,"How would you ask, when can Breeshey go?","How would you ask, when can Breeshey go?",en,650.72,653.51,asr,89,650.72,653.51
+083191-s130,,"How would you ask, when can Breeshey go?","How would you ask, when can Breeshey go?",en,650.72,653.51,asr,,650.72,653.51
 083191-s131,,cuin oddys breeshey goll,Cuin oddys Breeshey goll?,,662.01,664.41,asr,94,662.01,664.41
 083191-s132,,oddys breeshey goll,Oddys Breeshey goll?,,665.80,666.79,asr,90,665.80,666.79
 083191-s133,,"How would you ask, when can Brita go to the town?","How would you ask, when can Brita go to the town?",en,668.67,671.28,asr,,668.67,671.28
@@ -183,7 +183,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 083191-s182,,choud's breeshaghyn drive,Choud's breeshaghyn Drive?,mixed,957.96,960.09,asr,39,957.96,960.09
 083191-s183,,foddee gimman foddee breeshey gimman,"Foddee gimman, Foddee breeshey gimman.",,970.73,973.79,asr,92,970.73,973.79
 083191-s184,,how choud's eh,How choud's eh?,mixed,975.50,976.25,asr,70,975.50,976.25
-083191-s185,,"Breeshey can drive, but Dewan's faster than her?","Breeshey can drive, but Dewan's faster than her?",en,976.37,979.13,asr,80,976.37,979.13
+083191-s185,,"Breeshey can drive, but Dewan's faster than her?","Breeshey can drive, but Dewan's faster than her?",en,976.37,979.13,asr,,976.37,979.13
 083191-s186,,foddee breeshey gimman,"Foddee breeshey gimman,",,991.63,993.01,asr,79,991.63,993.01
 083191-s187,,agh ta juan ny stappee nish,agh ta Juan ny stappee nish.,,993.73,995.89,asr,94,993.73,995.89
 083191-s188,,foddee breeshey gimman agh ta juan ny stappee nish,"Foddee breeshey gimman, agh ta Juan ny stappee nish.",,996.87,1000.02,asr,86,996.87,1000.02
@@ -255,7 +255,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 083191-s254,,"How would you say, eat that pizza if you can't get ravioli?","How would you say, eat that pizza if you can't get ravioli?",en,1331.25,1334.70,asr,,1331.25,1334.70
 083191-s255,,jean-jee gee peetsey shen mannagh nod shiu geddyn radio-oaylee,"Jean-jee gee peetsey shen, mannagh nod shiu geddyn radio-oaylee.",,1347.30,1352.43,asr,92,1347.30,1352.43
 083191-s256,,jeeigean peetsey shen mannagh nod shiu geddyn radio-oaylee,"Jeeigean peetsey shen, mannagh nod shiu geddyn radio-oaylee.",,1353.28,1356.13,asr,81,1353.28,1356.13
-083191-s257,,"Just say,","Just say,",en,1357.80,1358.37,asr,76,1357.80,1358.37
+083191-s257,,"Just say,","Just say,",en,1357.80,1358.37,asr,,1357.80,1358.37
 083191-s258,,Eat that pizza if you can't get any ravioli.,Eat that pizza if you can't get any ravioli.,en,1359.17,1361.69,asr,,1359.17,1361.69
 083191-s259,,jeanjee gee peetsey shen mannagh nod shiu geddyn radio-oaylee erbee,"Jeanjee gee peetsey shen, mannagh nod shiu geddyn radio-oaylee erbee",,1373.69,1378.70,asr,89,1373.69,1378.70
 083191-s260,,ayns shen mannagh nod shiu geddyn radio-oaylee erbee,"ayns shen, mannagh nod shiu geddyn radio-oaylee erbee.",,1380.04,1382.83,asr,80,1380.04,1382.83

@@ -146,10 +146,10 @@ line,idx,word,start,end,status,confidence
 23,1,dy,74.29,74.44,aligned,97
 23,2,vel,75.25,75.64,aligned,97
 23,3,eh,75.67,76.09,aligned,86
-24,0,Still,77.65,78.07,aligned,55
+24,0,Still,77.65,78.07,aligned,
 25,0,foast,78.78,79.38,aligned,96
-26,0,In,79.73,79.85,aligned,83
-26,1,Ramsey,79.85,80.30,aligned,93
+26,0,In,79.73,79.85,aligned,
+26,1,Ramsey,79.85,80.30,aligned,
 27,0,ayns,81.00,81.51,aligned,97
 27,1,rhumsaa,81.96,82.53,aligned,96
 28,0,yindyssagh,82.67,83.45,aligned,79
@@ -191,7 +191,7 @@ line,idx,word,start,end,status,confidence
 36,2,vel,105.82,106.18,aligned,97
 36,3,ayd,106.18,106.60,aligned,88
 37,0,gee,108.23,108.65,aligned,29
-38,0,Drink.,109.03,109.30,aligned,89
+38,0,Drink.,109.03,109.30,aligned,
 39,0,goo,110.06,110.42,aligned,31
 40,0,Good.,112.31,112.58,aligned,
 41,0,How,113.62,113.81,aligned,
@@ -570,10 +570,10 @@ line,idx,word,start,end,status,confidence
 109,5,John's.,302.59,303.04,aligned,
 110,0,foddee,303.31,303.85,aligned,91
 110,1,dy,303.94,304.09,aligned,54
-111,0,Question,305.35,305.68,aligned,11
-111,1,from,305.68,305.92,aligned,11
-111,2,the,305.92,306.04,aligned,12
-111,3,Bird.,306.04,306.31,aligned,32
+111,0,Question,305.35,305.68,aligned,
+111,1,from,305.68,305.92,aligned,
+111,2,the,305.92,306.04,aligned,
+111,3,Bird.,306.04,306.31,aligned,
 112,0,vel,306.70,306.97,aligned,92
 112,1,ayd,306.97,307.27,aligned,89
 112,2,ayns,307.66,308.14,aligned,70

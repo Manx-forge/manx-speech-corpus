@@ -3825,7 +3825,7 @@ line,idx,word,start,end,status,confidence
 390,10,shoh,1813.78,1814.14,aligned,97
 390,11,slane,1814.38,1814.74,aligned,97
 390,12,lhiu,1814.74,1814.95,aligned,94
-391,0,Well.,1818.54,1818.66,aligned,13
+391,0,Well.,1818.54,1818.66,aligned,
 392,0,Don't,1820.65,1820.83,aligned,
 392,1,sit,1821.01,1821.13,aligned,
 392,2,in,1821.13,1821.22,aligned,
@@ -3858,8 +3858,8 @@ line,idx,word,start,end,status,confidence
 394,11,island,1831.24,1831.48,aligned,
 394,12,from,1831.63,1831.75,aligned,
 394,13,just,1831.75,1831.99,aligned,
-394,14,ny,1832.68,1832.80,aligned,9
-394,15,slane.,1833.64,1833.82,aligned,6
+394,14,ny,1832.68,1832.80,aligned,
+394,15,slane.,1833.64,1833.82,aligned,
 395,0,So,1834.33,1834.54,aligned,
 395,1,don't,1834.66,1834.84,aligned,
 395,2,be,1834.84,1834.96,aligned,

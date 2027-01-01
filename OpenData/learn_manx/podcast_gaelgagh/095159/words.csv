@@ -6,7 +6,7 @@ line,idx,word,start,end,status,confidence
 0,4,in,1.71,1.86,aligned,
 0,5,Manx,1.86,2.13,aligned,
 0,6,is,2.46,2.67,aligned,
-0,7,Garaghtee.,3.00,3.87,aligned,90
+0,7,Garaghtee.,3.00,3.87,aligned,
 1,0,garaghtee,4.72,5.65,aligned,91
 2,0,garaghtee,6.28,6.97,aligned,91
 3,0,So,7.85,7.97,aligned,
@@ -17,7 +17,7 @@ line,idx,word,start,end,status,confidence
 3,5,I,8.63,8.81,aligned,
 3,6,am,8.81,8.87,aligned,
 3,7,laughing?,8.87,9.29,aligned,
-4,0,Garic?,10.24,10.78,aligned,10
+4,0,Garic?,10.24,10.78,aligned,
 5,0,oh,11.20,11.32,aligned,61
 5,1,ta,11.41,11.59,aligned,93
 5,2,mee,11.59,11.83,aligned,92
@@ -136,9 +136,9 @@ line,idx,word,start,end,status,confidence
 28,5,yn,73.89,74.00,aligned,95
 28,6,peetsey,74.00,74.45,aligned,95
 29,0,juan,77.36,77.78,aligned,78
-30,0,Kill,78.27,78.47,aligned,30
-30,1,the,78.47,78.56,aligned,32
-30,2,Wallady.,78.56,78.95,aligned,12
+30,0,Kill,78.27,78.47,aligned,
+30,1,the,78.47,78.56,aligned,
+30,2,Wallady.,78.56,78.95,aligned,
 31,0,erlhiam,80.08,80.95,aligned,67
 31,1,nagh,81.46,81.85,aligned,96
 31,2,ren,81.85,82.24,aligned,89
@@ -293,8 +293,8 @@ line,idx,word,start,end,status,confidence
 65,1,ren,176.93,177.23,aligned,78
 65,2,ad,177.23,177.56,aligned,82
 66,0,goll,179.16,179.55,aligned,83
-67,0,Your,180.49,180.88,aligned,26
-67,1,house,180.88,181.30,aligned,28
+67,0,Your,180.49,180.88,aligned,
+67,1,house,180.88,181.30,aligned,
 68,0,dys,181.60,181.97,aligned,72
 68,1,yn,182.06,182.24,aligned,96
 68,2,thie,182.24,182.84,aligned,96
@@ -393,10 +393,10 @@ line,idx,word,start,end,status,confidence
 90,4,eh,235.97,236.18,aligned,87
 91,0,gee,237.63,237.96,aligned,67
 91,1,lullaby,238.20,238.62,aligned,44
-92,0,So,238.91,239.06,aligned,70
-92,1,if,239.09,239.36,aligned,19
-92,2,the,239.36,239.45,aligned,82
-92,3,restaurant?,240.41,240.95,aligned,75
+92,0,So,238.91,239.06,aligned,
+92,1,if,239.09,239.36,aligned,
+92,2,the,239.36,239.45,aligned,
+92,3,restaurant?,240.41,240.95,aligned,
 93,0,erlhiam,241.58,242.12,aligned,93
 93,1,dy,242.27,242.36,aligned,97
 93,2,ren,242.36,242.51,aligned,96

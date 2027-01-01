@@ -1100,7 +1100,7 @@ line,idx,word,start,end,status,confidence
 129,4,geaishtagh,553.56,554.07,aligned,95
 129,5,rish,554.07,554.19,aligned,96
 129,6,shen,554.19,554.43,aligned,81
-130,0,Oh.,555.50,555.71,aligned,70
+130,0,Oh.,555.50,555.71,aligned,
 131,0,mie,557.42,557.72,aligned,63
 131,1,dy,557.72,557.84,aligned,67
 131,2,liooar,557.84,558.44,aligned,61
@@ -1750,10 +1750,10 @@ line,idx,word,start,end,status,confidence
 198,3,the,896.73,896.85,aligned,10
 198,4,sun,896.88,897.33,aligned,10
 198,5,rubbey,897.60,898.08,aligned,12
-199,0,Shen,898.11,898.59,aligned,96
-199,1,like,898.95,899.40,aligned,96
-199,2,Ocs,899.52,899.91,aligned,48
-199,3,Project.,900.06,900.90,aligned,95
+199,0,Shen,898.11,898.59,aligned,
+199,1,like,898.95,899.40,aligned,
+199,2,Ocs,899.52,899.91,aligned,
+199,3,Project.,900.06,900.90,aligned,
 200,0,possan,902.28,902.64,aligned,95
 200,1,noa,902.64,902.91,aligned,94
 200,2,dy,902.94,903.06,aligned,96
@@ -2047,9 +2047,9 @@ line,idx,word,start,end,status,confidence
 227,17,er,1035.87,1036.02,aligned,97
 227,18,y,1036.02,1036.08,aligned,84
 227,19,voggyl,1036.08,1036.47,aligned,96
-228,0,Am,1036.89,1036.98,aligned,97
-228,1,threejeig,1036.98,1037.58,aligned,95
-228,2,sheyadhoght,1037.58,1038.39,aligned,95
+228,0,Am,1036.89,1036.98,aligned,
+228,1,threejeig,1036.98,1037.58,aligned,
+228,2,sheyadhoght,1037.58,1038.39,aligned,
 229,0,ayns,1040.02,1040.32,aligned,97
 229,1,goll,1040.32,1040.62,aligned,97
 229,2,as,1040.62,1040.77,aligned,97

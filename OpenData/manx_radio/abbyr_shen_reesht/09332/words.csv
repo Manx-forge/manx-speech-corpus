@@ -1343,7 +1343,7 @@ line,idx,word,start,end,status,confidence
 130,1,she,672.38,672.62,aligned,97
 130,2,uss,672.72,673.01,aligned,97
 130,3,ny,673.11,673.50,aligned,83
-131,0,"Caradat,",674.45,675.14,aligned,23
+131,0,"Caradat,",674.45,675.14,aligned,
 132,0,ny,676.13,676.46,aligned,95
 132,1,oltey,677.42,677.81,aligned,96
 132,2,jeh'n,677.84,678.23,aligned,96
@@ -2434,11 +2434,11 @@ line,idx,word,start,end,status,confidence
 223,2,geearree,1188.14,1188.56,aligned,95
 223,3,ooilley,1188.56,1188.86,aligned,85
 223,4,v'ayn,1188.86,1189.40,aligned,96
-224,0,Queer,1190.54,1190.98,aligned,28
-224,1,the,1190.98,1191.08,aligned,82
-224,2,lord,1191.11,1191.53,aligned,80
-224,3,us,1191.53,1191.73,aligned,80
-224,4,buiggey?,1191.73,1192.10,aligned,63
+224,0,Queer,1190.54,1190.98,aligned,
+224,1,the,1190.98,1191.08,aligned,
+224,2,lord,1191.11,1191.53,aligned,
+224,3,us,1191.53,1191.73,aligned,
+224,4,buiggey?,1191.73,1192.10,aligned,
 225,0,agh,1192.63,1192.99,aligned,96
 225,1,ren,1193.20,1193.44,aligned,96
 225,2,eh,1193.44,1193.54,aligned,97
@@ -3482,8 +3482,8 @@ line,idx,word,start,end,status,confidence
 306,4,right,1649.82,1650.12,aligned,
 306,5,now,1650.12,1650.51,aligned,
 306,6,with,1650.72,1650.87,aligned,
-306,7,va,1650.87,1650.93,aligned,85
-306,8,shoh,1650.93,1651.11,aligned,48
+306,7,va,1650.87,1650.93,aligned,
+306,8,shoh,1650.93,1651.11,aligned,
 306,9,Superfast,1651.80,1652.46,aligned,
 306,10,Plus,1652.46,1652.67,aligned,
 306,11,Broadband.,1652.85,1653.51,aligned,
@@ -3501,7 +3501,7 @@ line,idx,word,start,end,status,confidence
 307,11,island,1657.50,1657.74,aligned,
 307,12,from,1657.92,1658.04,aligned,
 307,13,just,1658.04,1658.25,aligned,
-307,14,mee,1659.15,1659.27,aligned,70
+307,14,mee,1659.15,1659.27,aligned,
 308,0,dy,1660.65,1660.71,aligned,41
 309,0,So,1660.71,1660.80,aligned,
 309,1,don't,1660.95,1661.13,aligned,

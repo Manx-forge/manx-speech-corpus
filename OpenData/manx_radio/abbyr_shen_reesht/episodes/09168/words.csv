@@ -151,13 +151,13 @@ line,idx,word,start,end,status,confidence
 26,0,ribbit,105.24,105.72,aligned,56
 26,1,rish,106.11,106.38,aligned,96
 26,2,moddey,106.38,106.98,aligned,72
-27,0,Ribbent.,107.42,107.90,aligned,11
+27,0,Ribbent.,107.42,107.90,aligned,
 28,0,dooyrt,109.60,109.84,aligned,96
 28,1,rannag,109.84,110.14,aligned,96
 28,2,rellick,110.14,110.47,aligned,67
 28,3,rish,110.47,110.68,aligned,73
 28,4,moddey,110.68,111.13,aligned,79
-29,0,Ribbit.,111.75,112.05,aligned,16
+29,0,Ribbit.,111.75,112.05,aligned,
 30,0,dy,113.71,113.83,aligned,57
 30,1,rannag,113.86,114.25,aligned,95
 30,2,ribbit,114.25,114.55,aligned,51
@@ -169,7 +169,7 @@ line,idx,word,start,end,status,confidence
 32,2,jannoo,118.93,119.47,aligned,73
 32,3,er,119.56,119.74,aligned,95
 32,4,moddey,119.74,120.28,aligned,70
-33,0,Ribbent.,120.73,121.24,aligned,15
+33,0,Ribbent.,120.73,121.24,aligned,
 34,0,dooyrt,128.50,128.71,aligned,89
 34,1,ren,128.83,129.04,aligned,35
 34,2,eh,129.34,129.43,aligned,41
@@ -227,7 +227,7 @@ line,idx,word,start,end,status,confidence
 50,0,v'ad,192.80,192.92,aligned,23
 50,1,gorrym,193.49,193.76,aligned,58
 50,2,gerrid,193.76,193.97,aligned,35
-51,0,Garit.,198.58,199.09,aligned,37
+51,0,Garit.,198.58,199.09,aligned,
 52,0,t'ee,199.29,199.71,aligned,38
 52,1,er,199.71,199.89,aligned,37
 52,2,muckyn,200.01,200.28,aligned,49
@@ -1165,7 +1165,7 @@ line,idx,word,start,end,status,confidence
 154,13,croshaid,705.36,705.99,aligned,80
 154,14,gollroo,705.99,706.35,aligned,94
 154,15,hene,706.35,706.71,aligned,96
-155,0,Pilomeadar.,707.85,708.66,aligned,25
+155,0,Pilomeadar.,707.85,708.66,aligned,
 156,0,abbyr,708.81,709.17,aligned,79
 156,1,rish,709.41,709.62,aligned,96
 156,2,fer,709.62,709.95,aligned,97

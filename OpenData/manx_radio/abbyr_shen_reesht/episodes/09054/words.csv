@@ -331,9 +331,9 @@ line,idx,word,start,end,status,confidence
 42,0,goll,210.06,210.63,aligned,63
 43,0,as,210.15,210.44,aligned,63
 43,1,gaccan,210.44,211.10,aligned,55
-44,0,Skeealaght,211.93,212.71,aligned,68
-44,1,Lewis,213.31,213.58,aligned,97
-44,2,"Crellin,",213.61,214.06,aligned,96
+44,0,Skeealaght,211.93,212.71,aligned,
+44,1,Lewis,213.31,213.58,aligned,
+44,2,"Crellin,",213.61,214.06,aligned,
 45,0,shenn,215.00,215.45,aligned,93
 45,1,dooinney,215.45,215.90,aligned,96
 45,2,as,216.26,216.44,aligned,96
@@ -1857,8 +1857,8 @@ line,idx,word,start,end,status,confidence
 208,11,island,917.52,917.76,aligned,
 208,12,from,917.94,918.06,aligned,
 208,13,just,918.06,918.27,aligned,
-208,14,mee,918.99,919.17,aligned,70
-208,15,dy.,919.17,919.26,aligned,72
+208,14,mee,918.99,919.17,aligned,
+208,15,dy.,919.17,919.26,aligned,
 209,0,So,920.61,920.82,aligned,
 209,1,don't,920.97,921.15,aligned,
 209,2,be,921.15,921.27,aligned,

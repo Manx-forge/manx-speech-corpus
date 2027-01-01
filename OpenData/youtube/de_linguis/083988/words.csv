@@ -19,7 +19,7 @@ line,idx,word,start,end,status,confidence
 1,8,balley,11.14,11.45,aligned,80
 1,9,loayrt,11.47,11.74,aligned,95
 1,10,mychione,11.74,12.22,aligned,95
-2,0,fockleyryn.,13.39,14.29,aligned,62
+2,0,fockleyryn.,13.39,14.29,aligned,
 3,0,ta,16.02,16.07,aligned,73
 3,1,mee,16.07,16.16,aligned,72
 3,2,goll,16.16,16.32,aligned,76
@@ -783,9 +783,9 @@ line,idx,word,start,end,status,confidence
 110,2,fakin,460.90,461.50,aligned,95
 111,0,feer,463.55,464.00,aligned,67
 111,1,yennal,464.30,464.75,aligned,63
-112,0,Very,465.38,465.71,aligned,89
-112,1,glad,465.74,466.13,aligned,40
-112,2,free,466.73,467.00,aligned,16
+112,0,Very,465.38,465.71,aligned,
+112,1,glad,465.74,466.13,aligned,
+112,2,free,466.73,467.00,aligned,
 113,0,yennallys,468.16,468.91,aligned,54
 113,1,vees,469.30,469.51,aligned,88
 113,2,cheet,469.51,469.75,aligned,67

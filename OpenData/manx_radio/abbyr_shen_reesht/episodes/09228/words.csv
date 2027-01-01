@@ -1727,7 +1727,7 @@ line,idx,word,start,end,status,confidence
 168,11,geaishtagh,814.55,815.03,aligned,95
 168,12,lesh,815.03,815.21,aligned,96
 168,13,clooisaneyn,815.21,815.90,aligned,55
-169,0,"Now,",817.75,818.00,aligned,66
+169,0,"Now,",817.75,818.00,aligned,
 170,0,ta,819.60,819.80,aligned,90
 170,1,raaue,819.89,820.43,aligned,89
 170,2,bwee,820.52,821.03,aligned,97
@@ -2095,7 +2095,7 @@ line,idx,word,start,end,status,confidence
 215,1,mie,1014.78,1015.02,aligned,74
 216,0,quoi,1015.02,1015.20,aligned,52
 216,1,tayn,1015.20,1015.47,aligned,14
-217,0,clit?,1017.05,1017.23,aligned,36
+217,0,clit?,1017.05,1017.23,aligned,
 218,0,ta,1019.06,1019.15,aligned,91
 218,1,kiaull,1019.15,1019.48,aligned,80
 218,2,ain,1019.48,1019.69,aligned,53
@@ -3001,8 +3001,8 @@ line,idx,word,start,end,status,confidence
 321,0,goll,1469.51,1469.71,aligned,96
 321,1,as,1469.71,1469.89,aligned,97
 321,2,gaccan,1469.89,1470.59,aligned,97
-322,0,Jonee,1470.97,1471.45,aligned,97
-322,1,lauee.,1471.45,1471.93,aligned,92
+322,0,Jonee,1470.97,1471.45,aligned,
+322,1,lauee.,1471.45,1471.93,aligned,
 323,0,va,1472.17,1472.23,aligned,93
 323,1,shee,1472.23,1472.60,aligned,81
 323,2,paitchyn,1472.60,1473.19,aligned,96
@@ -4481,8 +4481,8 @@ line,idx,word,start,end,status,confidence
 452,11,island,2139.41,2139.66,aligned,
 452,12,from,2139.80,2139.93,aligned,
 452,13,just,2139.93,2140.20,aligned,
-452,14,mee,2140.20,2140.28,aligned,58
-452,15,dy.,2140.28,2140.38,aligned,56
+452,14,mee,2140.20,2140.28,aligned,
+452,15,dy.,2140.28,2140.38,aligned,
 453,0,So,2142.51,2142.72,aligned,
 453,1,don't,2142.84,2143.01,aligned,
 453,2,be,2143.01,2143.16,aligned,

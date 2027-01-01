@@ -297,7 +297,7 @@ line,idx,word,start,end,status,confidence
 69,8,t'ou,228.59,228.98,aligned,95
 69,9,daunsey,229.28,229.85,aligned,82
 70,0,kys,232.99,233.32,aligned,42
-71,0,tomorrow?,235.24,235.63,aligned,12
+71,0,tomorrow?,235.24,235.63,aligned,
 72,0,My,240.02,240.08,aligned,
 72,1,name,240.11,240.29,aligned,
 72,2,is,241.34,241.40,aligned,
@@ -468,7 +468,7 @@ line,idx,word,start,end,status,confidence
 103,6,gyn,350.16,350.25,aligned,25
 104,0,sterrym,352.02,352.29,aligned,18
 105,0,kiare,352.50,352.65,aligned,34
-106,0,Guardian,354.90,355.29,aligned,22
+106,0,Guardian,354.90,355.29,aligned,
 107,0,as,357.38,357.59,aligned,92
 108,0,mee,360.85,360.97,aligned,21
 108,1,dellal,360.97,361.30,aligned,13

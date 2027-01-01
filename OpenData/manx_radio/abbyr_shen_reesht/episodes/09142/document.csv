@@ -1,7 +1,7 @@
 Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
 09142-s001,Speaker 1,Manx Radio Podcasts.,Manx Radio Podcasts.,en,0.12,1.89,asr,,0.12,1.89
 09142-s002,Speaker 1,powered by shure,Powered by Shure.,mixed,2.07,3.03,asr,,2.07,3.03
-09142-s003,Speaker 2,Ah.,Ah.,en,8.72,8.84,asr,22,8.72,8.84
+09142-s003,Speaker 2,Ah.,Ah.,en,8.72,8.84,asr,,8.72,8.84
 09142-s004,Speaker 1,shoh abbyr shen reesht,"Shoh, abbyr shen reesht.",,14.13,15.81,asr,97,14.13,15.81
 09142-s005,Speaker 1,chaglym cooidjagh meeryn sy ghaelg va ry chlashtyn ayns claareyn radio vannin er yn chiaghtin shoh chaie,Chaglym cooidjagh meeryn sy Ghaelg va ry chlashtyn ayns claareyn Radio Vannin er yn chiaghtin shoh chaie.,,16.26,22.14,asr,95,16.26,22.14
 09142-s006,Speaker 1,lhig dooin toshiaght y ghoaill lesh shiaght laa,Lhig dooin toshiaght y ghoaill lesh shiaght laa.,,23.08,25.48,asr,94,23.08,25.48
@@ -86,7 +86,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09142-s085,Speaker 1,fastyr beg jerdein,Fastyr beg Jerdein.,,482.78,484.16,asr,97,482.78,484.16
 09142-s086,Speaker 1,ta'n claare jamys jeheiney ry chlashtyn,Ta'n claare Jamys Jeheiney ry chlashtyn.,,485.75,488.81,asr,95,485.75,488.81
 09142-s087,Speaker 1,fastyr jeheiney er radio vannin,Fastyr Jeheiney er Radio Vannin.,,488.81,491.06,asr,97,488.81,491.06
-09142-s088,Speaker 1,Am threejeig sheyadhoght.,Am threejeig sheyadhoght.,en,491.48,492.98,asr,94,491.48,492.98
+09142-s088,Speaker 1,Am threejeig sheyadhoght.,Am threejeig sheyadhoght.,en,491.48,492.98,asr,,491.48,492.98
 09142-s089,Speaker 1,va jamys kinry ayn as va quiss echey agh cha row eh ny lomarcan,"Va Jamys Kinry ayn, as va quiss echey, agh cha row eh ny lomarcan",,493.89,498.15,asr,94,493.89,498.15
 09142-s090,Speaker 7,Right.,Right.,en,504.83,505.17,asr,,504.83,505.17
 09142-s091,Speaker 7,fastyr mie er enn aym,Fastyr mie er enn aym,,506.60,509.84,asr,75,506.60,509.84
@@ -141,7 +141,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09142-s140,Speaker 7,ga ta'n chied ayrn jehn quiss mychione aym aile,"ga ta'n chied ayrn jehn quiss mychione aym Aile,",,643.64,647.66,asr,86,643.64,647.66
 09142-s141,Speaker 7,ainlyn ainlyn well aym,"Ainlyn ainlyn, well aym.",,648.89,651.44,asr,90,648.89,651.44
 09142-s142,Speaker 7,loshtaghyn,Loshtaghyn,,652.79,653.60,asr,88,652.79,653.60
-09142-s143,Speaker 8,Milley,Milley,en,653.84,654.38,asr,11,653.84,654.38
+09142-s143,Speaker 8,Milley,Milley,en,653.84,654.38,asr,,653.84,654.38
 09142-s144,Speaker 7,boshtaghyn mooarey,Boshtaghyn mooarey.,,654.60,655.62,asr,53,654.60,655.62
 09142-s145,Speaker 7,nee,Nee,,656.07,656.16,asr,21,656.07,656.16
 09142-s146,Speaker 8,ny reddyn ter ve losht sheese gollrish shen,Ny reddyn ter ve losht sheese gollrish shen.,,656.36,661.25,asr,94,656.36,661.25
@@ -172,7 +172,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09142-s171,Speaker 7,v'ad giare,V'ad giare.,,698.23,699.73,asr,78,698.23,699.73
 09142-s172,Speaker 7,ta,Ta,,700.66,700.75,asr,86,700.66,700.75
 09142-s173,Speaker 7,nalbin lostey ny,Nalbin lostey ny.,,701.36,702.83,asr,91,701.36,702.83
-09142-s174,Speaker 7,"Well,","Well,",en,704.36,704.60,asr,77,704.36,704.60
+09142-s174,Speaker 7,"Well,","Well,",en,704.36,704.60,asr,,704.36,704.60
 09142-s175,Speaker 7,oh well foddee dy bee oo mie ec yn ayrn shoh,"oh well, foddee dy bee oo mie ec yn ayrn shoh.",,705.64,708.85,asr,93,705.64,708.85
 09142-s176,Speaker 7,eisht,Eisht,,708.85,709.15,asr,85,708.85,709.15
 09142-s177,Speaker 7,ta mayrn jinnagh as mychione myney,ta mayrn jinnagh as mychione myney,,710.78,714.12,asr,82,710.78,714.12
@@ -193,7 +193,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09142-s192,Speaker 7,so s'cummey lhiam quoi ec ta fys braew ve ayns shoh as erlhiam dy jean mayd just goaill toshiaght nish lesh agh as cha,"So s'cummey lhiam quoi ec ta fys braew ve ayns shoh, as erlhiam dy jean mayd just goaill toshiaght nish lesh, Agh as cha",,759.21,767.97,asr,89,759.21,767.97
 09142-s193,Speaker 7,van erbee ayns divlyn,van erbee ayns Divlyn,,770.36,773.03,asr,86,770.36,773.03
 09142-s194,Speaker 7,er ny lhie sheese er,er ny lhie sheese er.,,774.48,776.51,asr,90,774.48,776.51
-09142-s195,Speaker 7,"Laal Valentine,","Laal Valentine,",en,776.51,777.77,asr,56,776.51,777.77
+09142-s195,Speaker 7,"Laal Valentine,","Laal Valentine,",en,776.51,777.77,asr,,776.51,777.77
 09142-s196,Speaker 7,nuy cheead jeig kiare feed as nane,"nuy cheead jeig, kiare feed as nane.",,778.79,781.07,asr,95,778.79,781.07
 09142-s197,Speaker 7,cre'n ennym verragh lurg,Cre'n ennym verragh lurg?,,781.79,783.17,asr,81,781.79,783.17
 09142-s198,Speaker 7,well kys nee shoh gobbragh,"Well, kys nee shoh gobbragh?",,785.30,787.43,asr,92,785.30,787.43
@@ -290,7 +290,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09142-s289,Speaker 7,pooar,Pooar.,,1051.88,1052.03,asr,13,1051.88,1052.03
 09142-s290,Speaker 7,oddagh eh ve kiart,Oddagh eh ve kiart.,,1052.81,1053.86,asr,94,1052.81,1053.86
 09142-s291,Speaker 7,cha,Cha,,1054.28,1054.52,asr,90,1054.28,1054.52
-09142-s292,Speaker 7,phlann.,phlann.,en,1054.88,1055.27,asr,9,1054.88,1055.27
+09142-s292,Speaker 7,phlann.,phlann.,en,1054.88,1055.27,asr,,1054.88,1055.27
 09142-s293,Speaker 7,son va,"Son va,",,1055.27,1055.90,asr,74,1055.27,1055.90
 09142-s294,Speaker 7,cha nel fys aym,"cha nel fys aym,",,1058.02,1058.65,asr,94,1058.02,1058.65
 09142-s295,Speaker 7,cha nel faggys dy liooar stayd eeast,"Cha nel, faggys dy liooar stayd eeast.",,1058.89,1062.55,asr,70,1058.89,1062.55
@@ -322,7 +322,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09142-s321,Speaker 8,enmyn nee henry bleeantyn noble,Enmyn Nee Henry bleeantyn Noble?,,1142.26,1144.60,asr,77,1142.26,1144.60
 09142-s322,Speaker 8,nagh nee,Nagh nee?,,1144.81,1145.50,asr,82,1144.81,1145.50
 09142-s323,Speaker 7,cha nel,Cha nel,,1145.60,1145.81,asr,54,1145.60,1145.81
-09142-s324,Speaker 8,The family Library.,The family Library.,en,1146.14,1146.98,asr,84,1146.14,1146.98
+09142-s324,Speaker 8,The family Library.,The family Library.,en,1146.14,1146.98,asr,,1146.14,1146.98
 09142-s325,Speaker 8,cha nee shoh family library,Cha nee shoh family library,,1147.16,1149.89,asr,56,1147.16,1149.89
 09142-s326,Speaker 7,yn thie,Yn thie,,1150.50,1150.95,asr,77,1150.50,1150.95
 09142-s327,Speaker 7,lioragh troailtagh goll,lioragh troailtagh goll.,,1150.92,1153.68,asr,52,1150.92,1153.68
@@ -332,7 +332,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09142-s331,Speaker 7,as t'eh kiart cha mie dooin jus shooyl lesh nish,"as t'eh kiart, Cha mie dooin jus shooyl lesh nish.",,1169.60,1172.39,asr,96,1169.60,1172.39
 09142-s332,Speaker 7,erlhiams dy bieau,Erlhiams dy bieau,,1172.39,1173.62,asr,92,1172.39,1173.62
 09142-s333,Speaker 7,red y yannoo roie gys yn soilshey dy sym apollo,red y yannoo roie gys yn soilshey dy sym Apollo.,,1174.74,1178.97,asr,68,1174.74,1178.97
-09142-s334,Speaker 7,Its,Its,en,1178.97,1179.33,asr,52,1178.97,1179.33
+09142-s334,Speaker 7,Its,Its,en,1178.97,1179.33,asr,,1178.97,1179.33
 09142-s335,Speaker 7,shen ny ta mee smooinaghtyn er,shen ny ta mee smooinaghtyn er,,1180.16,1182.60,asr,93,1180.16,1182.60
 09142-s336,Speaker 8,foddey,Foddey.,,1182.45,1182.69,asr,68,1182.45,1182.69
 09142-s337,Speaker 8,vel yn lieh ve scooyrit ec pokerst,Vel yn lieh ve scooyrit ec pokerst?,,1182.69,1184.58,asr,66,1182.69,1184.58
@@ -412,7 +412,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09142-s411,Speaker 7,well infection ennaghtyn,Well infection ennaghtyn,mixed,1401.76,1404.10,asr,57,1401.76,1404.10
 09142-s412,Speaker 7,er ynrican dy ventyn rish sleih myr shoh jannoo orroo,er ynrican dy ventyn rish sleih myr shoh jannoo orroo.,,1405.30,1410.07,asr,86,1405.30,1410.07
 09142-s413,Speaker 7,nee eh,Nee eh.,,1412.01,1413.00,asr,50,1412.01,1413.00
-09142-s414,Speaker 7,"Well,","Well,",en,1414.29,1414.62,asr,86,1414.29,1414.62
+09142-s414,Speaker 7,"Well,","Well,",en,1414.29,1414.62,asr,,1414.29,1414.62
 09142-s415,Speaker 7,cha nee inshyms shen dhyt nish,cha nee inshyms shen dhyt nish.,,1415.30,1417.28,asr,87,1415.30,1417.28
 09142-s416,Speaker 7,ansherbee chamoo lectro-tonnagh red ennagh elley,"Ansherbee, chamoo lectro-tonnagh red ennagh elley.",,1417.28,1419.95,asr,79,1417.28,1419.95
 09142-s417,Speaker 7,my ennym feer vie echey,My ennym feer vie echey.,,1421.42,1422.77,asr,84,1421.42,1422.77
@@ -505,7 +505,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09142-s504,Speaker 8,ta karracteyr duc ta feer,"Ta karracteyr duc, ta feer",,1723.71,1727.10,asr,55,1723.71,1727.10
 09142-s505,Speaker 7,cha mie,Cha mie,,1727.16,1727.64,asr,67,1727.16,1727.64
 09142-s506,Speaker 8,son ennym,Son ennym,,1727.63,1728.20,asr,81,1727.63,1728.20
-09142-s507,Speaker 7,Band.,Band.,en,1728.11,1728.74,asr,75,1728.11,1728.74
+09142-s507,Speaker 7,Band.,Band.,en,1728.11,1728.74,asr,,1728.11,1728.74
 09142-s508,Speaker 7,oh as cre cre ny symtymyn,"Oh, As cre cre ny symtymyn?",,1729.07,1732.91,asr,69,1729.07,1732.91
 09142-s509,Speaker 7,well she aym t'eshyn jeh,"Well she aym, t'eshyn jeh.",,1733.70,1736.55,asr,82,1733.70,1736.55
 09142-s510,Speaker 7,ta paart kelloo sy steaoin cha mie lhiat ayn,Ta paart kelloo sy steaoin cha mie lhiat ayn.,,1737.03,1739.94,asr,64,1737.03,1739.94
@@ -620,7 +620,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09142-s619,Speaker 7,v'ee,V'ee.,,2050.82,2050.97,asr,60,2050.82,2050.97
 09142-s620,Speaker 7,foddee dy baillish ooilley yn sleih ta geaishtagh er clashtyn eh reesht,Foddee dy baillish ooilley yn sleih ta geaishtagh er clashtyn eh reesht.,,2051.09,2056.19,asr,93,2051.09,2056.19
 09142-s621,Speaker 9,Bottoms make me laugh.,Bottoms make me laugh.,en,2057.02,2058.25,asr,,2057.02,2058.25
-09142-s622,Speaker 9,"I'm sorry, but, lhiah humour, I love it.","I'm sorry, but, lhiah humour, I love it.",en,2058.25,2060.86,asr,5,2058.25,2060.86
+09142-s622,Speaker 9,"I'm sorry, but, lhiah humour, I love it.","I'm sorry, but, lhiah humour, I love it.",en,2058.25,2060.86,asr,,2058.25,2060.86
 09142-s623,Speaker 7,veih jeeaghyn enney as cloieym y nah choraa,"Veih jeeaghyn enney, as cloieym y nah choraa.",,2062.34,2066.63,asr,82,2062.34,2066.63
 09142-s624,Speaker 10,"She examined me, my front body and my back body.","She examined me, my front body and my back body.",en,2068.34,2072.78,asr,,2068.34,2072.78
 09142-s625,Speaker 10,"And, of course, they thought I wouldn't like it.","And, of course, they thought I wouldn't like it.",en,2074.17,2077.26,asr,,2074.17,2077.26

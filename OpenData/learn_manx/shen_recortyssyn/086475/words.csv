@@ -273,8 +273,8 @@ line,idx,word,start,end,status,confidence
 21,13,chaghteraght,320.60,321.20,aligned,94
 22,0,Bloomsday,,,unaligned,
 22,1,"morning,",,,unaligned,
-22,2,ro,,,unaligned,21
-22,3,claghyn,,,unaligned,4
+22,2,ro,,,unaligned,
+22,3,claghyn,,,unaligned,
 22,4,sun,,,unaligned,
 22,5,is,,,unaligned,
 22,6,"bright,",,,unaligned,
@@ -362,8 +362,8 @@ line,idx,word,start,end,status,confidence
 32,3,Church,,,unaligned,
 32,4,of,,,unaligned,
 32,5,"Charity,",,,unaligned,
-32,6,as,,,unaligned,69
-32,7,feed,,,unaligned,57
+32,6,as,,,unaligned,
+32,7,feed,,,unaligned,
 32,8,Chalice,,,unaligned,
 32,9,But,,,unaligned,
 32,10,now,,,unaligned,
@@ -534,7 +534,7 @@ line,idx,word,start,end,status,confidence
 48,2,beyond,494.93,495.14,aligned,
 48,3,glass,495.14,495.38,aligned,
 48,4,never,495.38,495.53,aligned,
-49,0,Aw.,510.00,510.18,aligned,18
+49,0,Aw.,510.00,510.18,aligned,
 50,0,ugh,515.41,515.53,aligned,28
 51,0,You'll,518.89,519.13,aligned,
 51,1,meet,519.13,519.40,aligned,
@@ -847,7 +847,7 @@ line,idx,word,start,end,status,confidence
 97,8,ec,783.28,783.52,aligned,49
 97,9,speak,783.73,784.06,aligned,73
 97,10,bee,784.06,784.21,aligned,94
-98,0,Can,784.21,784.87,aligned,44
+98,0,Can,784.21,784.87,aligned,
 99,0,yn,792.72,792.78,aligned,97
 99,1,chiaghtoo,792.78,793.17,aligned,95
 99,2,laa,793.17,793.38,aligned,97
@@ -1210,8 +1210,8 @@ line,idx,word,start,end,status,confidence
 139,13,all,,,unaligned,
 139,14,"around,",,,unaligned,
 139,15,baby,,,unaligned,
-140,0,Ta,1364.17,1364.23,aligned,76
-140,1,"shen,",1364.32,1364.86,aligned,95
+140,0,Ta,1364.17,1364.23,aligned,
+140,1,"shen,",1364.32,1364.86,aligned,
 140,2,kishmove,1365.46,1366.12,aligned,
 140,3,as,1366.18,1366.42,aligned,
 140,4,I'm,1366.51,1366.72,aligned,
@@ -1500,7 +1500,7 @@ line,idx,word,start,end,status,confidence
 174,13,a,1515.73,1515.76,aligned,
 174,14,linn,1515.85,1516.00,aligned,
 174,15,"má,",1516.30,1516.36,aligned,
-174,16,"freayll,",1516.36,1516.57,aligned,12
+174,16,"freayll,",1516.36,1516.57,aligned,
 175,0,s'gá,1517.59,1517.77,aligned,
 175,1,"fír,",1517.77,1517.98,aligned,
 175,2,a,1517.98,1518.10,aligned,
@@ -1546,9 +1546,9 @@ line,idx,word,start,end,status,confidence
 183,0,y,1552.29,1552.38,aligned,54
 183,1,traa,1555.14,1555.53,aligned,45
 183,2,shen,1556.70,1556.88,aligned,14
-184,0,The,1629.65,1629.77,aligned,88
-184,1,Manx,1629.77,1629.98,aligned,87
-184,2,is.,1629.98,1630.04,aligned,88
+184,0,The,1629.65,1629.77,aligned,
+184,1,Manx,1629.77,1629.98,aligned,
+184,2,is.,1629.98,1630.04,aligned,
 185,0,s'mie,1739.61,1739.97,aligned,97
 185,1,shen,1739.97,1740.33,aligned,97
 186,0,hoshiaght,1740.45,1740.78,aligned,95
@@ -2923,7 +2923,7 @@ line,idx,word,start,end,status,confidence
 395,8,des,2608.28,2608.40,aligned,
 395,9,canards,2608.58,2609.09,aligned,
 395,10,Et,2609.99,2610.05,aligned,
-395,11,shamyr.,2610.05,2610.23,aligned,33
+395,11,shamyr.,2610.05,2610.23,aligned,
 396,0,d'abord,2611.49,2611.94,aligned,
 396,1,Les,2612.15,2612.27,aligned,
 396,2,copains,2612.42,2612.84,aligned,
@@ -2948,7 +2948,7 @@ line,idx,word,start,end,status,confidence
 400,2,franco,2634.41,2634.80,aligned,
 400,3,de,2634.95,2635.01,aligned,
 400,4,port,2635.01,2635.34,aligned,
-400,5,Captan.,2635.34,2635.70,aligned,5
+400,5,Captan.,2635.34,2635.70,aligned,
 401,0,d'abord,2636.80,2637.28,aligned,
 402,0,lheid,2639.44,2639.62,aligned,5
 402,1,pas,2639.80,2640.07,aligned,
@@ -2981,7 +2981,7 @@ line,idx,word,start,end,status,confidence
 404,11,le,2657.49,2657.55,aligned,
 404,12,ventre,2657.55,2657.73,aligned,
 404,13,ils,2657.73,2657.82,aligned,
-404,14,balley,2657.82,2658.09,aligned,55
+404,14,balley,2657.82,2658.09,aligned,
 405,0,fort,2659.26,2659.62,aligned,
 405,1,les,2659.80,2659.92,aligned,
 405,2,copains,2660.04,2660.46,aligned,
@@ -2999,8 +2999,8 @@ line,idx,word,start,end,status,confidence
 406,10,"lu,",2667.80,2667.86,aligned,
 406,11,mais,2668.78,2669.14,aligned,
 406,12,il,2669.14,2669.20,aligned,
-406,13,baghey,2669.20,2669.39,aligned,40
-406,14,as,2669.39,2669.62,aligned,38
+406,13,baghey,2669.20,2669.39,aligned,
+406,14,as,2669.39,2669.62,aligned,
 407,0,"dehors,",2671.03,2671.51,aligned,
 407,1,toute,2672.18,2672.36,aligned,
 407,2,voile,2672.36,2672.68,aligned,
@@ -3092,7 +3092,7 @@ line,idx,word,start,end,status,confidence
 416,8,des,2749.86,2750.01,aligned,
 416,9,canards,2750.13,2750.67,aligned,
 416,10,Et,2751.27,2751.48,aligned,
-416,11,cheet.,2751.48,2751.63,aligned,67
+416,11,cheet.,2751.48,2751.63,aligned,
 417,0,d'abord,2752.92,2753.31,aligned,
 417,1,Les,2753.52,2753.61,aligned,
 417,2,copains,2753.76,2754.21,aligned,

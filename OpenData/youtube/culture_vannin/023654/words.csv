@@ -198,10 +198,10 @@ line,idx,word,start,end,status,confidence
 14,0,t'eh,97.29,97.44,aligned,76
 14,1,feer,97.53,97.68,aligned,55
 14,2,aitt,97.68,97.98,aligned,55
-15,0,The,99.14,99.29,aligned,87
-15,1,Killing,100.04,100.25,aligned,83
-15,2,Manx,100.25,100.52,aligned,86
-15,3,is.,100.52,100.58,aligned,87
+15,0,The,99.14,99.29,aligned,
+15,1,Killing,100.04,100.25,aligned,
+15,2,Manx,100.25,100.52,aligned,
+15,3,is.,100.52,100.58,aligned,
 16,0,well,102.68,102.95,aligned,75
 16,1,ta,103.64,103.70,aligned,77
 16,2,shin,103.70,103.82,aligned,75

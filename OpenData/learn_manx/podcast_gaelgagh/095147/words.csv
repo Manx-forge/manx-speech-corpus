@@ -226,8 +226,8 @@ line,idx,word,start,end,status,confidence
 53,2,ad,117.84,118.20,aligned,98
 53,3,shickyr,118.47,119.01,aligned,95
 53,4,jea,119.88,120.27,aligned,92
-54,0,Gaard,120.39,120.72,aligned,28
-54,1,boat.,120.87,121.17,aligned,91
+54,0,Gaard,120.39,120.72,aligned,
+54,1,boat.,120.87,121.17,aligned,
 55,0,agh,121.85,122.36,aligned,61
 56,0,I,122.59,122.81,aligned,
 56,1,think,123.02,123.41,aligned,
@@ -311,7 +311,7 @@ line,idx,word,start,end,status,confidence
 67,3,ayns,162.21,162.39,aligned,60
 67,4,y,162.39,162.42,aligned,65
 67,5,thie-bane,162.42,163.02,aligned,51
-68,0,House,167.43,167.97,aligned,93
+68,0,House,167.43,167.97,aligned,
 69,0,Was,168.62,168.93,aligned,
 69,1,the,168.93,169.01,aligned,
 69,2,dog,169.01,169.44,aligned,
@@ -335,12 +335,12 @@ line,idx,word,start,end,status,confidence
 72,3,thie,177.25,177.76,aligned,97
 72,4,choud's,178.27,178.63,aligned,44
 72,5,supply,178.63,179.23,aligned,60
-73,0,The,179.59,179.68,aligned,91
-73,1,dog,179.74,180.07,aligned,97
-73,2,was,180.19,180.52,aligned,97
-73,3,in,180.70,180.88,aligned,97
-73,4,the,181.03,181.12,aligned,97
-73,5,pub.,181.12,181.48,aligned,97
+73,0,The,179.59,179.68,aligned,
+73,1,dog,179.74,180.07,aligned,
+73,2,was,180.19,180.52,aligned,
+73,3,in,180.70,180.88,aligned,
+73,4,the,181.03,181.12,aligned,
+73,5,pub.,181.12,181.48,aligned,
 74,0,they,183.50,183.62,aligned,
 74,1,more,183.62,183.87,aligned,
 74,2,the,183.87,183.96,aligned,
@@ -516,7 +516,7 @@ line,idx,word,start,end,status,confidence
 116,0,well,263.53,264.04,aligned,63
 116,1,ayns,264.46,264.85,aligned,91
 116,2,thie,265.06,265.63,aligned,97
-117,0,Loss.,266.10,266.40,aligned,16
+117,0,Loss.,266.10,266.40,aligned,
 118,0,row,267.52,267.94,aligned,90
 118,1,yn,268.03,268.33,aligned,96
 118,2,thie,268.96,269.50,aligned,97

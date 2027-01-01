@@ -9,7 +9,7 @@ line,idx,word,start,end,status,confidence
 2,0,mie,6.20,6.41,aligned,72
 2,1,dy,6.41,6.47,aligned,73
 2,2,liooar,6.56,6.77,aligned,67
-3,0,So,6.89,7.04,aligned,79
+3,0,So,6.89,7.04,aligned,
 4,0,t'ou,7.45,7.72,aligned,70
 4,1,ayns,7.72,7.96,aligned,61
 4,2,mannin,7.96,8.32,aligned,57
@@ -111,8 +111,8 @@ line,idx,word,start,end,status,confidence
 23,0,dy-nsee,57.56,57.86,aligned,46
 23,1,gaelg,58.04,58.49,aligned,91
 23,2,leoghrey,58.82,59.15,aligned,18
-24,0,"Yeah,",59.58,59.73,aligned,24
-24,1,"well,",60.02,60.45,aligned,24
+24,0,"Yeah,",59.58,59.73,aligned,
+24,1,"well,",60.02,60.45,aligned,
 25,0,s'mie,61.03,61.57,aligned,64
 25,1,lhiam,61.60,61.84,aligned,60
 26,0,s'mie,63.10,63.61,aligned,94
@@ -427,7 +427,7 @@ line,idx,word,start,end,status,confidence
 91,9,happeeyn,267.17,267.56,aligned,10
 91,10,elley,267.56,267.80,aligned,87
 91,11,like,268.37,268.49,aligned,49
-92,0,"Yeah,",268.96,269.12,aligned,61
+92,0,"Yeah,",268.96,269.12,aligned,
 93,0,thie,269.43,270.12,aligned,52
 93,1,smooinaghtyn,270.78,271.38,aligned,71
 93,2,dy,271.38,271.50,aligned,92

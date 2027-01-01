@@ -402,9 +402,9 @@ line,idx,word,start,end,status,confidence
 69,4,doo,187.28,187.60,aligned,97
 70,0,dooyrt,188.38,188.68,aligned,38
 71,0,agh,190.57,191.02,aligned,72
-72,0,Cha,192.31,192.40,aligned,82
-72,1,black,192.40,192.76,aligned,93
-72,2,dog.,192.76,193.03,aligned,94
+72,0,Cha,192.31,192.40,aligned,
+72,1,black,192.40,192.76,aligned,
+72,2,dog.,192.76,193.03,aligned,
 73,0,ta,193.64,193.73,aligned,68
 73,1,moddey,193.73,194.24,aligned,85
 73,2,doo,194.24,194.63,aligned,92
@@ -641,7 +641,7 @@ line,idx,word,start,end,status,confidence
 112,5,word,305.35,305.56,aligned,
 112,6,for,305.56,305.71,aligned,
 112,7,big?,305.89,306.31,aligned,
-113,0,Big,307.80,308.19,aligned,71
+113,0,Big,307.80,308.19,aligned,
 114,0,More.,308.52,308.82,aligned,
 115,0,shen,309.13,309.37,aligned,97
 115,1,eh,309.37,309.58,aligned,98

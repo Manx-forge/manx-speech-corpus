@@ -938,8 +938,8 @@ line,idx,word,start,end,status,confidence
 173,5,erskyn,804.52,804.85,aligned,91
 173,6,ny,804.85,804.97,aligned,97
 173,7,bodjallyn,804.97,805.51,aligned,94
-174,0,Just,807.39,807.57,aligned,30
-174,1,say.,807.57,807.93,aligned,40
+174,0,Just,807.39,807.57,aligned,
+174,1,say.,807.57,807.93,aligned,
 175,0,I,808.88,809.03,aligned,
 175,1,think,809.03,809.30,aligned,
 175,2,it's,809.30,809.45,aligned,
@@ -1305,7 +1305,7 @@ line,idx,word,start,end,status,confidence
 240,2,you,1108.92,1109.01,aligned,
 240,3,ask,1109.04,1109.37,aligned,
 240,4,our,1109.76,1110.03,aligned,
-240,5,shuyr?,1110.03,1110.45,aligned,93
+240,5,shuyr?,1110.03,1110.45,aligned,
 241,0,vel,1115.55,1115.76,aligned,85
 241,1,oo,1115.76,1115.97,aligned,90
 241,2,shickyr,1115.97,1116.48,aligned,96
@@ -1596,8 +1596,8 @@ line,idx,word,start,end,status,confidence
 292,1,nel,1364.25,1364.37,aligned,87
 292,2,mee,1364.37,1364.46,aligned,87
 292,3,shickyr,1364.46,1364.88,aligned,96
-293,0,Just,1366.42,1366.60,aligned,59
-293,1,"say,",1366.60,1366.93,aligned,57
+293,0,Just,1366.42,1366.60,aligned,
+293,1,"say,",1366.60,1366.93,aligned,
 294,0,"""'I'm",1367.69,1367.81,aligned,
 294,1,not,1367.81,1368.14,aligned,
 294,2,"sure,",1368.14,1368.29,aligned,
@@ -2089,7 +2089,7 @@ line,idx,word,start,end,status,confidence
 376,4,no?,1778.26,1778.62,aligned,
 377,0,Have,1782.71,1782.98,aligned,
 377,1,back.,1782.98,1783.25,aligned,
-378,0,Harbour.,1784.18,1784.69,aligned,26
+378,0,Harbour.,1784.18,1784.69,aligned,
 379,0,How,1787.11,1787.23,aligned,
 379,1,would,1787.23,1787.41,aligned,
 379,2,you,1787.41,1787.50,aligned,

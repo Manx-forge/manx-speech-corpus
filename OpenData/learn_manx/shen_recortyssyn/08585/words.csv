@@ -122,7 +122,7 @@ line,idx,word,start,end,status,confidence
 27,2,driven,102.06,102.36,aligned,
 27,3,fast,102.36,102.72,aligned,
 27,4,and,102.72,102.81,aligned,
-27,5,Maghal.,102.81,103.19,aligned,96
+27,5,Maghal.,102.81,103.19,aligned,
 28,0,cha,109.33,109.45,aligned,97
 28,1,nel,109.45,109.66,aligned,97
 28,2,mee,109.66,109.84,aligned,97
@@ -217,10 +217,10 @@ line,idx,word,start,end,status,confidence
 48,5,smoo,193.52,193.82,aligned,96
 48,6,feayr,193.82,194.27,aligned,96
 49,0,shey-jeig,195.77,196.43,aligned,82
-50,0,Will,197.71,197.89,aligned,61
-50,1,you,197.89,197.98,aligned,63
-50,2,driveyn,197.98,198.34,aligned,24
-50,3,fast?,198.34,198.88,aligned,64
+50,0,Will,197.71,197.89,aligned,
+50,1,you,197.89,197.98,aligned,
+50,2,driveyn,197.98,198.34,aligned,
+50,3,fast?,198.34,198.88,aligned,
 51,0,I've,199.86,199.98,aligned,
 51,1,driven,200.01,200.28,aligned,
 51,2,faster.,200.28,200.79,aligned,

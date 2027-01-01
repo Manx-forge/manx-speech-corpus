@@ -486,7 +486,7 @@ line,idx,word,start,end,status,confidence
 93,1,nel,409.39,409.81,aligned,92
 93,2,cha,410.62,410.80,aligned,96
 93,3,nel,410.80,411.19,aligned,96
-94,0,"Now,",413.50,413.89,aligned,94
+94,0,"Now,",413.50,413.89,aligned,
 95,0,I,414.56,414.68,aligned,
 95,1,don't,414.68,414.98,aligned,
 95,2,have,414.98,415.13,aligned,
@@ -727,7 +727,7 @@ line,idx,word,start,end,status,confidence
 135,4,no?,597.61,597.97,aligned,
 136,0,cha,601.66,601.82,aligned,54
 136,1,laik,601.82,602.09,aligned,56
-137,0,Hallah.,602.98,603.40,aligned,21
+137,0,Hallah.,602.98,603.40,aligned,
 138,0,How,604.78,604.87,aligned,
 138,1,would,604.87,605.02,aligned,
 138,2,you,605.02,605.11,aligned,

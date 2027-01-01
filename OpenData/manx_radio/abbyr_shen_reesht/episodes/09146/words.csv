@@ -2514,7 +2514,7 @@ line,idx,word,start,end,status,confidence
 264,3,fa,1205.37,1205.73,aligned,23
 264,4,ny,1205.73,1205.94,aligned,24
 265,0,liauyn,1206.86,1207.40,aligned,11
-266,0,Unjin,1208.38,1208.83,aligned,72
+266,0,Unjin,1208.38,1208.83,aligned,
 267,0,cowle,1209.77,1210.24,aligned,25
 268,0,driving,1211.16,1211.67,aligned,15
 269,0,baie,1212.55,1213.00,aligned,89
@@ -2540,8 +2540,8 @@ line,idx,word,start,end,status,confidence
 274,0,skeeal,1245.20,1245.77,aligned,96
 274,1,my,1245.77,1245.95,aligned,97
 274,2,vea,1245.95,1246.37,aligned,96
-275,0,Brian,1247.04,1247.37,aligned,95
-275,1,Stowell.,1247.37,1247.88,aligned,94
+275,0,Brian,1247.04,1247.37,aligned,
+275,1,Stowell.,1247.37,1247.88,aligned,
 276,0,va,1248.93,1249.02,aligned,68
 276,1,my,1249.02,1249.17,aligned,97
 276,2,voir,1249.17,1249.68,aligned,97
@@ -4163,7 +4163,7 @@ line,idx,word,start,end,status,confidence
 403,11,island,1942.54,1942.78,aligned,
 403,12,from,1942.96,1943.08,aligned,
 403,13,just,1943.08,1943.29,aligned,
-403,14,mee,1944.19,1944.31,aligned,68
+403,14,mee,1944.19,1944.31,aligned,
 404,0,dy,1945.69,1945.75,aligned,93
 405,0,So,1945.75,1945.84,aligned,
 405,1,don't,1945.99,1946.17,aligned,

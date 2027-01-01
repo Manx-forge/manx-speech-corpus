@@ -149,8 +149,8 @@ line,idx,word,start,end,status,confidence
 27,1,nagh,86.62,87.19,aligned,96
 27,2,mie,87.94,88.24,aligned,87
 27,3,lhiam,88.24,88.69,aligned,87
-28,0,The,89.55,89.64,aligned,60
-28,1,wallness.,89.64,90.24,aligned,7
+28,0,The,89.55,89.64,aligned,
+28,1,wallness.,89.64,90.24,aligned,
 29,0,yn,93.67,93.94,aligned,76
 29,1,fa,94.03,94.60,aligned,88
 30,0,shoh,95.68,96.10,aligned,87
@@ -312,8 +312,8 @@ line,idx,word,start,end,status,confidence
 62,6,prefers,196.42,196.99,aligned,
 62,7,eating,197.05,197.41,aligned,
 62,8,in,197.56,197.74,aligned,
-62,9,mac,197.74,197.98,aligned,93
-62,10,Yee?,197.98,198.07,aligned,90
+62,9,mac,197.74,197.98,aligned,
+62,10,Yee?,197.98,198.07,aligned,
 63,0,D's?,198.07,198.22,aligned,
 64,0,foddee,199.58,200.24,aligned,59
 64,1,dy,201.35,201.50,aligned,52

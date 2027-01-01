@@ -1101,8 +1101,8 @@ line,idx,word,start,end,status,confidence
 172,6,thie,871.60,871.93,aligned,92
 172,7,ayns,871.93,872.05,aligned,92
 172,8,colby,872.05,872.53,aligned,97
-173,0,Just,874.33,874.51,aligned,49
-173,1,"say,",874.51,874.84,aligned,51
+173,0,Just,874.33,874.51,aligned,
+173,1,"say,",874.51,874.84,aligned,
 174,0,We,875.73,875.82,aligned,
 174,1,saw,875.82,876.00,aligned,
 174,2,him,876.02,876.12,aligned,
@@ -1457,7 +1457,7 @@ line,idx,word,start,end,status,confidence
 229,3,bee,1142.12,1142.66,aligned,97
 230,0,choud's,1143.77,1144.40,aligned,21
 230,1,eh,1144.40,1144.67,aligned,12
-231,0,"Now,",1145.30,1145.72,aligned,66
+231,0,"Now,",1145.30,1145.72,aligned,
 232,0,We'll,1146.38,1146.59,aligned,
 232,1,be,1146.59,1146.74,aligned,
 232,2,at,1146.74,1146.95,aligned,
@@ -2192,8 +2192,8 @@ line,idx,word,start,end,status,confidence
 337,5,thie,1724.32,1724.59,aligned,80
 337,6,aym,1724.59,1724.71,aligned,68
 337,7,mairagh,1724.71,1725.28,aligned,95
-338,0,Just,1727.43,1727.70,aligned,79
-338,1,say,1727.70,1728.06,aligned,76
+338,0,Just,1727.43,1727.70,aligned,
+338,1,say,1727.70,1728.06,aligned,
 339,0,We,1729.01,1729.12,aligned,
 339,1,came,1729.12,1729.42,aligned,
 339,2,to,1729.42,1729.55,aligned,

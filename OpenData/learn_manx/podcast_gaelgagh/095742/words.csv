@@ -9,7 +9,7 @@ line,idx,word,start,end,status,confidence
 0,7,is,6.84,6.99,aligned,
 0,8,apple.,7.11,7.38,aligned,
 1,0,ooyl,9.02,9.44,aligned,54
-2,0,Oh,11.45,11.90,aligned,18
+2,0,Oh,11.45,11.90,aligned,
 3,0,So,12.62,12.77,aligned,
 3,1,how,12.77,12.86,aligned,
 3,2,would,12.86,13.04,aligned,
@@ -213,9 +213,9 @@ line,idx,word,start,end,status,confidence
 53,1,jeant,135.07,135.34,aligned,95
 53,2,dy,135.34,135.43,aligned,96
 53,3,mie,135.43,135.70,aligned,96
-54,0,Aye,135.70,135.79,aligned,10
-54,1,Yellow,135.79,136.09,aligned,95
-54,2,houses.,136.12,136.54,aligned,95
+54,0,Aye,135.70,135.79,aligned,
+54,1,Yellow,135.79,136.09,aligned,
+54,2,houses.,136.12,136.54,aligned,
 55,0,share,137.53,137.74,aligned,76
 55,1,lhiam,138.13,138.52,aligned,76
 55,2,thieyn,141.01,141.52,aligned,74
@@ -267,7 +267,7 @@ line,idx,word,start,end,status,confidence
 68,2,gleashtanyn,183.08,183.86,aligned,87
 68,3,so,184.16,184.37,aligned,97
 68,4,gleashtan,184.37,185.03,aligned,84
-69,0,car.,185.78,186.17,aligned,34
+69,0,car.,185.78,186.17,aligned,
 70,0,gleashtanyn,186.69,187.31,aligned,89
 71,0,Cars.,188.05,188.50,aligned,
 72,0,How,189.28,189.37,aligned,

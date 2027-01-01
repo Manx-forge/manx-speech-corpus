@@ -432,7 +432,7 @@ line,idx,word,start,end,status,confidence
 81,0,ta,206.02,206.20,aligned,93
 81,1,mee,206.20,206.44,aligned,96
 81,2,braew,206.44,207.01,aligned,78
-82,0,Boat,209.32,209.65,aligned,27
+82,0,Boat,209.32,209.65,aligned,
 83,0,agh,210.05,210.50,aligned,56
 84,0,I,210.85,211.03,aligned,
 84,1,am.,211.03,211.27,aligned,
@@ -891,8 +891,8 @@ line,idx,word,start,end,status,confidence
 176,0,skee,475.78,476.20,aligned,57
 177,0,And...,476.85,477.30,aligned,
 178,0,as,477.54,478.02,aligned,75
-179,0,Very,478.50,478.83,aligned,92
-179,1,sic.,478.83,479.16,aligned,78
+179,0,Very,478.50,478.83,aligned,
+179,1,sic.,478.83,479.16,aligned,
 180,0,feer,480.05,480.71,aligned,95
 180,1,ching,480.83,481.25,aligned,96
 181,0,So,481.39,481.63,aligned,

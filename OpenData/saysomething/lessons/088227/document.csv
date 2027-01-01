@@ -1,7 +1,7 @@
 Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
 088227-s001,Speaker 1,ta cummal ayns yn jeh shoh marish roosyn lhaih cummal ayns ain ny manninee,ta cummal ayns yn jeh shoh marish roosyn lhaih cummal ayns ain ny Manninee.,,0.21,4.41,asr,56,0.21,4.41
 088227-s002,Speaker 1,ta cummal ayns yn jeh shoh marish roosyn lhaih cummal ayns ain ny manninee,Ta cummal ayns yn jeh shoh marish roosyn lhaih cummal ayns ain ny Manninee.,,4.80,8.97,asr,57,4.80,8.97
-088227-s003,Speaker 2,"So here's Chalse level 2, and you're almost at the point where we know you'd survive if we threw you in at the deep end and forced you to spend a week speaking only Manx.","So here's Chalse level 2, and you're almost at the point where we know you'd survive if we threw you in at the deep end and forced you to spend a week speaking only Manx.",en,10.19,19.27,asr,24,10.19,19.27
+088227-s003,Speaker 2,"So here's Chalse level 2, and you're almost at the point where we know you'd survive if we threw you in at the deep end and forced you to spend a week speaking only Manx.","So here's Chalse level 2, and you're almost at the point where we know you'd survive if we threw you in at the deep end and forced you to spend a week speaking only Manx.",en,10.19,19.27,asr,,10.19,19.27
 088227-s004,Speaker 2,"Right, the way you're going to say 'to be able' is:","Right, the way you're going to say 'to be able' is:",en,20.70,24.03,asr,,20.70,24.03
 088227-s005,Speaker 2,v'eh er,V'eh er.,,25.47,25.98,asr,53,25.47,25.98
 088227-s006,Speaker 3,v'eh abyl,"V'eh abyl,",,27.67,28.54,asr,84,27.67,28.54
@@ -27,7 +27,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 088227-s026,Speaker 3,He'd like to be able to do that today.,He'd like to be able to do that today.,en,109.33,111.28,asr,,109.33,111.28
 088227-s027,Speaker 4,by vie lesh v'eh abyl jannoo shen jiu,"By vie lesh v'eh abyl, jannoo shen jiu?",,117.85,120.25,asr,78,117.85,120.25
 088227-s028,Speaker 5,by vie lesh va abyl jannoo shen jiu,"By vie lesh va abyl, jannoo shen jiu.",,121.65,123.78,asr,95,121.65,123.78
-088227-s029,Speaker 5,"Today,","Today,",en,125.02,125.56,asr,59,125.02,125.56
+088227-s029,Speaker 5,"Today,","Today,",en,125.02,125.56,asr,,125.02,125.56
 088227-s030,Speaker 5,jiu,Jiu.,,128.16,128.61,asr,78,128.16,128.61
 088227-s031,Speaker 3,jiu,Jiu.,,130.02,130.47,asr,88,130.02,130.47
 088227-s032,Speaker 3,I know it.,I know it.,en,131.89,132.49,asr,,131.89,132.49
@@ -43,7 +43,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 088227-s042,Speaker 5,You've done very well.,You've done very well.,en,164.31,165.56,asr,,164.31,165.56
 088227-s043,Speaker 4,t'ou er n'yannoo feer vie,T'ou er n'yannoo feer vie.,,170.08,171.79,asr,78,170.08,171.79
 088227-s044,Speaker 2,ta er n'yannoo feer vie,"Ta, er, n'yannoo feer vie.",,173.19,174.57,asr,78,173.19,174.57
-088227-s045,Speaker 2,"OK, now you already know how to say 'I want', which is ta mee.","OK, now you already know how to say 'I want', which is ta mee.",en,175.94,180.10,asr,94,175.94,180.10
+088227-s045,Speaker 2,"OK, now you already know how to say 'I want', which is ta mee.","OK, now you already know how to say 'I want', which is ta mee.",en,175.94,180.10,asr,,175.94,180.10
 088227-s046,Speaker 2,The way you're going to say 'I don't want' is:,The way you're going to say 'I don't want' is:,en,180.79,183.38,asr,,180.79,183.38
 088227-s047,Speaker 2,cha nel mee geearree,Cha nel mee geearree.,,184.71,185.64,asr,95,184.71,185.64
 088227-s048,Speaker 3,cha nel mee geearree,Cha nel mee geearree.,,186.87,187.83,asr,95,186.87,187.83
@@ -138,7 +138,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 088227-s137,Speaker 2,"Okay, let's get you using you feel, which is...","Okay, let's get you using you feel, which is...",en,546.39,549.51,asr,,546.39,549.51
 088227-s138,Speaker 2,t'ou gennaghtyn,T'ou gennaghtyn?,,550.88,551.90,asr,90,550.88,551.90
 088227-s139,Speaker 3,t'ou gennaghtyn,T'ou gennaghtyn?,,553.15,554.20,asr,90,553.15,554.20
-088227-s140,Speaker 3,You feel?,You feel?,en,555.47,556.22,asr,48,555.47,556.22
+088227-s140,Speaker 3,You feel?,You feel?,en,555.47,556.22,asr,,555.47,556.22
 088227-s141,Speaker 4,t'ou gennaghtyn,T'ou gennaghtyn.,,560.28,561.33,asr,93,560.28,561.33
 088227-s142,Speaker 3,t'ou gennaghtyn,T'ou gennaghtyn.,,562.71,563.73,asr,92,562.71,563.73
 088227-s143,Speaker 3,How do you feel?,How do you feel?,en,564.97,565.87,asr,,564.97,565.87
@@ -159,7 +159,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 088227-s158,Speaker 5,t'ou gennaghtyn,T'ou gennaghtyn,,621.39,622.17,asr,80,621.39,622.17
 088227-s159,Speaker 3,feer vie,Feer vie.,,622.18,622.87,asr,97,622.18,622.87
 088227-s160,Speaker 5,"You are feeling very well, but...","You are feeling very well, but...",en,624.25,626.23,asr,,624.25,626.23
-088227-s161,Speaker 3,Boat.,Boat.,en,625.73,626.24,asr,24,625.73,626.24
+088227-s161,Speaker 3,Boat.,Boat.,en,625.73,626.24,asr,,625.73,626.24
 088227-s162,Speaker 4,t'ou gennaghtyn feer vie,T'ou gennaghtyn feer vie.,,631.66,633.23,asr,96,631.66,633.23
 088227-s163,Speaker 4,agh,Agh,,633.25,633.74,asr,95,633.25,633.74
 088227-s164,Speaker 5,t'ou gennaghtyn feer vie,T'ou gennaghtyn feer vie.,,635.15,636.50,asr,95,635.15,636.50
@@ -185,7 +185,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 088227-s184,Speaker 2,"Okay, the way I want you to say 'the moment' as in 'at the moment' is:","Okay, the way I want you to say 'the moment' as in 'at the moment' is:",en,705.12,709.74,asr,,705.12,709.74
 088227-s185,Speaker 2,y traa t'ayn,y traa t'ayn.,,711.16,712.18,asr,91,711.16,712.18
 088227-s186,Speaker 3,y traa t'ayn,Y traa t'ayn.,,713.62,714.64,asr,91,713.62,714.64
-088227-s187,Speaker 3,The moment.,The moment.,en,716.08,716.77,asr,66,716.08,716.77
+088227-s187,Speaker 3,The moment.,The moment.,en,716.08,716.77,asr,,716.08,716.77
 088227-s188,Speaker 4,y traa t'ayn,Y traa t'ayn.,,721.04,722.10,asr,92,721.04,722.10
 088227-s189,Speaker 3,yn traa t'ayn,Yn traa t'ayn.,,723.50,724.54,asr,75,723.50,724.54
 088227-s190,Speaker 3,It is nice at the moment.,It is nice at the moment.,en,725.96,727.25,asr,,725.96,727.25
@@ -205,7 +205,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 088227-s204,Speaker 3,How do you feel at the moment?,How do you feel at the moment?,en,784.90,786.10,asr,,784.90,786.10
 088227-s205,Speaker 4,kys t'ou gennaghtyn ec y traa t'ayn,Kys t'ou gennaghtyn ec y traa t'ayn?,,792.46,794.74,asr,94,792.46,794.74
 088227-s206,Speaker 5,kys t'ou gennaghtyn ec y traa t'ayn,Kys t'ou gennaghtyn ec y traa t'ayn?,,796.11,798.15,asr,95,796.11,798.15
-088227-s207,Speaker 5,He was feeling.,He was feeling.,en,799.40,800.18,asr,41,799.40,800.18
+088227-s207,Speaker 5,He was feeling.,He was feeling.,en,799.40,800.18,asr,,799.40,800.18
 088227-s208,Speaker 3,I'm feeling great at the moment.,I'm feeling great at the moment.,en,799.77,801.21,asr,,799.77,801.21
 088227-s209,Speaker 4,t'ou gennaghtyn yindyssagh ec y traa t'ayn,T'ou gennaghtyn yindyssagh ec y traa t'ayn?,,808.44,811.05,asr,94,808.44,811.05
 088227-s210,Speaker 3,t'ou gennaghtyn yindyssagh ec y traa t'ayn,T'ou gennaghtyn yindyssagh ec y traa t'ayn.,,812.46,814.77,asr,94,812.46,814.77
@@ -257,7 +257,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 088227-s256,Speaker 5,You are feeling tired at the moment.,You are feeling tired at the moment.,en,979.86,981.60,asr,,979.86,981.60
 088227-s257,Speaker 4,t'ou gennaghtyn skee ec y traa t'ayn,T'ou gennaghtyn skee ec y traa t'ayn.,,987.96,990.45,asr,94,987.96,990.45
 088227-s258,Speaker 5,t'ou gennaghtyn skee ec y traa t'ayn,T'ou gennaghtyn skee ec y traa t'ayn.,,991.89,994.11,asr,95,991.89,994.11
-088227-s259,Speaker 3,The moment.,The moment.,en,995.48,996.14,asr,68,995.48,996.14
+088227-s259,Speaker 3,The moment.,The moment.,en,995.48,996.14,asr,,995.48,996.14
 088227-s260,Speaker 4,y traa t'ayn,Y traa t'ayn.,,1000.43,1001.48,asr,94,1000.43,1001.48
 088227-s261,Speaker 3,y traa t'ayn,Y traa t'ayn.,,1002.89,1004.03,asr,91,1002.89,1004.03
 088227-s262,Speaker 3,I don't want to ask you.,I don't want to ask you.,en,1005.33,1006.47,asr,,1005.33,1006.47
@@ -276,7 +276,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 088227-s275,Speaker 4,yn toiggal dy chliaghtey loayrt gaelg,Yn toiggal dy chliaghtey loayrt Gaelg.,,1054.02,1056.30,asr,81,1054.02,1056.30
 088227-s276,Speaker 2,ta shen symoil ta goll dy cliaghtey loayrt gaelg,Ta shen symoil ta goll dy cliaghtey loayrt Gaelg.,,1057.70,1061.85,asr,95,1057.70,1061.85
 088227-s277,Speaker 2,"Okay, let's get you using","Okay, let's get you using",en,1063.29,1064.76,asr,,1063.29,1064.76
-088227-s278,Speaker 5,Little bit,Little bit,en,1065.09,1065.81,asr,32,1065.09,1065.81
+088227-s278,Speaker 5,Little bit,Little bit,en,1065.09,1065.81,asr,,1065.09,1065.81
 088227-s279,Speaker 5,beggan,Beggan.,,1067.61,1068.03,asr,86,1067.61,1068.03
 088227-s280,Speaker 3,beggan,Beggan.,,1069.40,1069.82,asr,51,1069.40,1069.82
 088227-s281,Speaker 3,A little.,A little.,en,1071.20,1071.84,asr,,1071.20,1071.84
@@ -316,7 +316,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 088227-s315,Speaker 5,I had a glass of wine.,I had a glass of wine.,en,1194.31,1195.54,asr,,1194.31,1195.54
 088227-s316,Speaker 4,fa glass dy eayn aym,Fa glass dy eayn aym.,,1199.56,1201.00,asr,70,1199.56,1201.00
 088227-s317,Speaker 3,va glassey ean aym,Va glassey ean aym.,,1202.27,1203.53,asr,82,1202.27,1203.53
-088227-s318,Speaker 3,Every one,Every one,en,1204.79,1205.48,asr,62,1204.79,1205.48
+088227-s318,Speaker 3,Every one,Every one,en,1204.79,1205.48,asr,,1204.79,1205.48
 088227-s319,Speaker 4,dagh ooilley pheiagh,Dagh ooilley pheiagh.,,1209.37,1210.69,asr,95,1209.37,1210.69
 088227-s320,Speaker 3,dy chooilley pheiagh,Dy chooilley pheiagh.,,1212.09,1213.08,asr,95,1212.09,1213.08
 088227-s321,Speaker 3,I'd like to practice speaking Manx.,I'd like to practice speaking Manx.,en,1214.52,1216.23,asr,,1214.52,1216.23
@@ -463,7 +463,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 088227-s462,Speaker 4,ren oo jeeaghyn er yn fillym shen er y chellveeish jesarn,Ren oo jeeaghyn er yn fillym shen er y chellveeish Jesarn?,,1756.83,1760.28,asr,95,1756.83,1760.28
 088227-s463,Speaker 2,ren ee jeeaghyn er yn fillym shen er y chellveeish jesarn,Ren ee jeeaghyn er yn fillym shen er y chellveeish Jesarn.,,1761.66,1764.51,asr,95,1761.66,1764.51
 088227-s464,Speaker 2,I really do take my hat off to you for getting this far.,I really do take my hat off to you for getting this far.,en,1765.65,1768.35,asr,,1765.65,1768.35
-088227-s465,Speaker 2,"And do please remember, as you use your mee doo, and more often, I'd love to hear about your experiences and give you a high five or two on the forum.","And do please remember, as you use your mee doo, and more often, I'd love to hear about your experiences and give you a high five or two on the forum.",en,1768.74,1777.50,asr,59,1768.74,1777.50
+088227-s465,Speaker 2,"And do please remember, as you use your mee doo, and more often, I'd love to hear about your experiences and give you a high five or two on the forum.","And do please remember, as you use your mee doo, and more often, I'd love to hear about your experiences and give you a high five or two on the forum.",en,1768.74,1777.50,asr,,1768.74,1777.50
 088227-s466,Speaker 2,"Well, it's almost time for the last challenge of level two already.","Well, it's almost time for the last challenge of level two already.",en,1778.16,1780.74,asr,,1778.16,1780.74
 088227-s467,Speaker 2,See you there.,See you there.,en,1781.22,1781.76,asr,,1781.22,1781.76
 088227-s468,Speaker 2,Ymirish!,Ymirish!,en,1782.18,1782.81,asr,,1782.18,1782.81

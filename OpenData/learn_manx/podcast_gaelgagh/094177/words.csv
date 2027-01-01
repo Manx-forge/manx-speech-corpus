@@ -65,7 +65,7 @@ line,idx,word,start,end,status,confidence
 15,0,Chloe,34.34,34.94,aligned,
 15,1,Twister,35.21,35.75,aligned,
 16,0,Yep.,36.10,36.37,aligned,
-17,0,Yesterday.,37.32,37.83,aligned,84
+17,0,Yesterday.,37.32,37.83,aligned,
 18,0,jea,38.79,39.12,aligned,79
 18,1,feer,39.39,39.60,aligned,94
 18,2,vie,39.60,39.87,aligned,96
@@ -120,9 +120,9 @@ line,idx,word,start,end,status,confidence
 27,5,means,67.19,67.55,aligned,
 27,6,"""I",67.61,67.76,aligned,
 27,7,"went""",67.76,68.18,aligned,
-28,0,If,69.33,69.51,aligned,86
-28,1,you,69.69,69.90,aligned,85
-28,2,want?,69.90,70.32,aligned,80
+28,0,If,69.33,69.51,aligned,
+28,1,you,69.69,69.90,aligned,
+28,2,want?,69.90,70.32,aligned,
 29,0,as,70.80,71.07,aligned,89
 29,1,ren,71.22,71.43,aligned,96
 29,2,oo,71.43,71.52,aligned,96
@@ -225,10 +225,10 @@ line,idx,word,start,end,status,confidence
 51,0,ren,120.99,121.38,aligned,97
 51,1,eh,121.56,121.83,aligned,97
 51,2,giu,122.04,122.31,aligned,97
-52,0,Drank,126.48,127.11,aligned,62
-53,0,beer,127.94,128.27,aligned,13
-53,1,with,128.90,129.50,aligned,48
-53,2,lhune,129.62,130.19,aligned,63
+52,0,Drank,126.48,127.11,aligned,
+53,0,beer,127.94,128.27,aligned,
+53,1,with,128.90,129.50,aligned,
+53,2,lhune,129.62,130.19,aligned,
 54,0,noon,131.27,131.60,aligned,74
 55,0,ren,132.95,133.16,aligned,97
 55,1,eh,133.16,133.55,aligned,95
@@ -328,7 +328,7 @@ line,idx,word,start,end,status,confidence
 76,5,y,205.02,205.08,aligned,59
 76,6,laa,205.08,205.47,aligned,93
 77,0,blah,205.83,206.34,aligned,26
-78,0,Velah.,206.53,206.89,aligned,9
+78,0,Velah.,206.53,206.89,aligned,
 79,0,shen,207.07,207.25,aligned,83
 79,1,eh,207.25,207.44,aligned,89
 80,0,ren,208.16,208.37,aligned,97
@@ -349,7 +349,7 @@ line,idx,word,start,end,status,confidence
 84,0,cha,219.01,219.19,aligned,94
 84,1,ren,219.19,219.52,aligned,96
 84,2,eh,219.52,219.85,aligned,91
-85,0,gay.,222.85,223.27,aligned,16
+85,0,gay.,222.85,223.27,aligned,
 86,0,shen,224.25,224.43,aligned,97
 86,1,eh,224.43,224.55,aligned,98
 86,2,cha,225.15,225.30,aligned,97

@@ -708,9 +708,9 @@ line,idx,word,start,end,status,confidence
 115,1,aym,436.92,437.10,aligned,76
 115,2,feer,438.27,438.90,aligned,96
 115,3,during,439.86,440.43,aligned,96
-116,0,during,441.51,441.90,aligned,78
-116,1,the,441.90,441.99,aligned,82
-116,2,been?,441.99,442.50,aligned,67
+116,0,during,441.51,441.90,aligned,
+116,1,the,441.90,441.99,aligned,
+116,2,been?,441.99,442.50,aligned,
 117,0,v'eh,442.50,442.71,aligned,96
 117,1,enmyssit,442.71,443.31,aligned,95
 117,2,neesht,443.31,443.67,aligned,96
@@ -1648,7 +1648,7 @@ line,idx,word,start,end,status,confidence
 258,12,y,1074.38,1074.50,aligned,97
 258,13,characteyr,1074.50,1075.04,aligned,95
 259,0,nuy,1076.15,1076.57,aligned,57
-260,0,Cammid.,1077.67,1078.21,aligned,15
+260,0,Cammid.,1077.67,1078.21,aligned,
 261,0,My,1079.02,1079.11,aligned,
 261,1,"goodness,",1079.14,1079.56,aligned,
 261,2,what,1079.56,1079.74,aligned,
@@ -1783,7 +1783,7 @@ line,idx,word,start,end,status,confidence
 281,2,laa,1161.73,1162.01,aligned,69
 281,3,shen,1162.01,1162.34,aligned,94
 282,0,eu,1163.93,1163.99,aligned,11
-283,0,"Oh,",1165.22,1165.28,aligned,34
+283,0,"Oh,",1165.22,1165.28,aligned,
 284,0,And,1167.81,1168.02,aligned,
 284,1,"now,",1168.02,1168.38,aligned,
 284,2,when,1168.44,1168.74,aligned,
@@ -1981,7 +1981,7 @@ line,idx,word,start,end,status,confidence
 307,1,shoh,1268.57,1268.87,aligned,81
 307,2,eh,1268.87,1268.99,aligned,96
 307,3,ansherbee,1268.99,1269.56,aligned,96
-308,0,Oh,1273.24,1273.30,aligned,59
+308,0,Oh,1273.24,1273.30,aligned,
 309,0,nish,1282.04,1282.39,aligned,57
 310,0,shen,1296.52,1296.85,aligned,97
 310,1,ooilley,1296.85,1297.12,aligned,74
@@ -2665,7 +2665,7 @@ line,idx,word,start,end,status,confidence
 385,2,stoo,1680.54,1681.11,aligned,97
 385,3,nuy,1681.11,1681.56,aligned,89
 385,4,doghan,1681.65,1682.28,aligned,97
-386,0,alcoal.,1683.22,1684.06,aligned,92
+386,0,alcoal.,1683.22,1684.06,aligned,
 387,0,including,1684.48,1685.23,aligned,52
 387,1,soaryn,1685.80,1686.46,aligned,89
 387,2,ro,1686.64,1687.15,aligned,74
@@ -4194,8 +4194,8 @@ line,idx,word,start,end,status,confidence
 572,4,right,2506.45,2506.72,aligned,
 572,5,now,2506.72,2507.14,aligned,
 572,6,with,2507.32,2507.50,aligned,
-572,7,mee,2508.13,2508.25,aligned,70
-572,8,dy,2508.25,2508.31,aligned,77
+572,7,mee,2508.13,2508.25,aligned,
+572,8,dy,2508.25,2508.31,aligned,
 572,9,Superfast,2508.31,2509.06,aligned,
 572,10,Plus,2509.06,2509.42,aligned,
 572,11,Broadband.,2509.42,2510.14,aligned,

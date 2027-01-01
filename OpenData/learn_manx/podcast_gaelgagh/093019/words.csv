@@ -202,9 +202,9 @@ line,idx,word,start,end,status,confidence
 40,12,hot,120.52,120.79,aligned,
 40,13,in,120.85,121.00,aligned,
 40,14,Patagonia.,121.00,121.75,aligned,
-41,0,She's,122.85,123.15,aligned,29
-41,1,very,123.15,123.42,aligned,89
-41,2,hot.,123.45,123.75,aligned,87
+41,0,She's,122.85,123.15,aligned,
+41,1,very,123.15,123.42,aligned,
+41,2,hot.,123.45,123.75,aligned,
 42,0,t'ee,125.77,126.22,aligned,83
 42,1,feer,126.37,126.91,aligned,93
 42,2,cheh,127.57,127.99,aligned,83
@@ -387,8 +387,8 @@ line,idx,word,start,end,status,confidence
 74,3,shein,228.23,228.74,aligned,46
 75,0,agh,230.05,230.44,aligned,93
 75,1,t'eh,231.31,231.88,aligned,47
-76,0,Very,233.55,233.85,aligned,30
-76,1,hot.,233.88,234.12,aligned,73
+76,0,Very,233.55,233.85,aligned,
+76,1,hot.,233.88,234.12,aligned,
 77,0,feer,234.45,234.93,aligned,95
 77,1,cheh,235.38,235.80,aligned,78
 78,0,And,236.40,236.64,aligned,
@@ -478,9 +478,9 @@ line,idx,word,start,end,status,confidence
 94,0,agh,275.83,276.25,aligned,83
 94,1,feer,277.15,277.73,aligned,97
 94,2,cheh,277.88,278.32,aligned,97
-95,0,Its,278.68,278.95,aligned,38
-95,1,very,278.95,279.19,aligned,72
-95,2,hot.,279.22,279.46,aligned,78
+95,0,Its,278.68,278.95,aligned,
+95,1,very,278.95,279.19,aligned,
+95,2,hot.,279.22,279.46,aligned,
 96,0,t'eh,280.31,280.73,aligned,88
 97,0,t'eh,282.81,283.25,aligned,87
 97,1,feer,283.82,284.45,aligned,97

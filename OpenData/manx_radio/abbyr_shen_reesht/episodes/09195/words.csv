@@ -955,8 +955,8 @@ line,idx,word,start,end,status,confidence
 99,3,phossan,438.46,438.88,aligned,96
 99,4,as,439.45,439.63,aligned,97
 99,5,canada,439.63,440.17,aligned,44
-100,0,bees,441.00,441.30,aligned,24
-100,1,keintys,441.30,441.87,aligned,15
+100,0,bees,441.00,441.30,aligned,
+100,1,keintys,441.30,441.87,aligned,
 101,0,nish,442.93,443.26,aligned,92
 101,1,my,443.53,443.65,aligned,96
 101,2,vees,443.65,443.86,aligned,97
@@ -1045,10 +1045,10 @@ line,idx,word,start,end,status,confidence
 108,7,cliaghtit,479.71,480.37,aligned,95
 108,8,rish,480.46,480.76,aligned,97
 108,9,gra,480.76,481.18,aligned,97
-109,0,at,481.98,482.28,aligned,52
-109,1,Jamys,482.28,482.58,aligned,96
-109,2,Jeheiney.,482.58,483.00,aligned,95
-110,0,So,483.63,483.93,aligned,89
+109,0,at,481.98,482.28,aligned,
+109,1,Jamys,482.28,482.58,aligned,
+109,2,Jeheiney.,482.58,483.00,aligned,
+110,0,So,483.63,483.93,aligned,
 111,0,ta,485.60,485.75,aligned,95
 111,1,shiuish,485.75,486.08,aligned,96
 111,2,coontey,486.08,486.41,aligned,96
@@ -2789,7 +2789,7 @@ line,idx,word,start,end,status,confidence
 295,4,"five,",1395.27,1395.39,aligned,
 295,5,"six,",1396.11,1396.29,aligned,
 295,6,"seven,",1396.35,1396.50,aligned,
-295,7,"Hiarn,",1396.50,1396.71,aligned,17
+295,7,"Hiarn,",1396.50,1396.71,aligned,
 295,8,"11,",1397.13,1397.19,aligned,
 295,9,"12,",1397.19,1397.22,aligned,
 295,10,"13,",1397.22,1397.25,aligned,
@@ -4731,7 +4731,7 @@ line,idx,word,start,end,status,confidence
 489,11,island,2294.50,2294.74,aligned,
 489,12,from,2294.92,2295.04,aligned,
 489,13,just,2295.04,2295.25,aligned,
-489,14,mee,2296.15,2296.24,aligned,73
+489,14,mee,2296.15,2296.24,aligned,
 490,0,dy,2297.62,2297.68,aligned,10
 491,0,So,2297.68,2297.80,aligned,
 491,1,don't,2297.92,2298.13,aligned,

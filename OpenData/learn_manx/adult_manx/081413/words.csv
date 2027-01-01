@@ -8,7 +8,7 @@ line,idx,word,start,end,status,confidence
 3,0,jees,9.40,9.76,aligned,92
 3,1,lessoon,10.21,10.69,aligned,83
 3,2,jeh,10.69,11.11,aligned,93
-4,0,Lesson?,11.80,12.13,aligned,80
+4,0,Lesson?,11.80,12.13,aligned,
 5,0,ta,12.13,12.43,aligned,81
 6,0,How,14.09,14.24,aligned,
 6,1,would,14.24,14.39,aligned,
@@ -399,7 +399,7 @@ line,idx,word,start,end,status,confidence
 77,4,geaishtagh,275.42,275.96,aligned,94
 77,5,rish,275.96,276.14,aligned,96
 77,6,pop,276.14,276.47,aligned,81
-78,0,Now?,277.35,277.65,aligned,49
+78,0,Now?,277.35,277.65,aligned,
 79,0,cha,281.07,281.19,aligned,96
 79,1,nel,281.19,281.49,aligned,96
 80,0,Hanel.,282.30,282.72,aligned,
@@ -999,7 +999,7 @@ line,idx,word,start,end,status,confidence
 184,3,edyr,711.70,712.00,aligned,73
 185,0,cha,712.82,712.94,aligned,59
 185,1,laik,712.94,713.30,aligned,61
-186,0,Back.,713.05,713.29,aligned,49
+186,0,Back.,713.05,713.29,aligned,
 187,0,cha,713.59,713.68,aligned,96
 187,1,laik,713.68,713.95,aligned,96
 187,2,lhiam,713.95,714.19,aligned,95
@@ -1976,7 +1976,7 @@ line,idx,word,start,end,status,confidence
 337,5,gobbragh,1374.40,1375.07,aligned,86
 338,0,oddys,1375.88,1376.17,aligned,53
 338,1,eh,1376.17,1376.36,aligned,90
-339,0,Yes.,1376.50,1376.89,aligned,35
+339,0,Yes.,1376.50,1376.89,aligned,
 340,0,But,1377.34,1377.52,aligned,
 340,1,I,1377.52,1377.55,aligned,
 340,2,don't,1377.55,1377.82,aligned,
@@ -2098,7 +2098,7 @@ line,idx,word,start,end,status,confidence
 357,1,would,1449.07,1449.22,aligned,
 357,2,you,1449.22,1449.31,aligned,
 357,3,say?,1449.31,1449.64,aligned,
-358,0,Understand?,1450.28,1450.97,aligned,83
+358,0,Understand?,1450.28,1450.97,aligned,
 359,0,ta,1455.45,1455.54,aligned,94
 359,1,mee,1455.54,1455.69,aligned,97
 359,2,toiggal,1455.69,1456.02,aligned,96

@@ -2249,9 +2249,9 @@ line,idx,word,start,end,status,confidence
 246,7,er,1091.47,1091.65,aligned,97
 246,8,radio,1091.65,1092.01,aligned,97
 246,9,vannin,1092.01,1092.40,aligned,96
-247,0,Am,1092.49,1092.88,aligned,97
-247,1,threejeig,1092.88,1093.45,aligned,96
-247,2,sheyadhoght,1093.45,1094.26,aligned,95
+247,0,Am,1092.49,1092.88,aligned,
+247,1,threejeig,1092.88,1093.45,aligned,
+247,2,sheyadhoght,1093.45,1094.26,aligned,
 248,0,david,1095.71,1096.01,aligned,96
 248,1,kilgallon,1096.01,1096.67,aligned,96
 248,2,marish,1096.67,1097.00,aligned,97
@@ -3746,7 +3746,7 @@ line,idx,word,start,end,status,confidence
 377,11,island,1749.61,1749.85,aligned,
 377,12,from,1750.03,1750.15,aligned,
 377,13,just,1750.15,1750.36,aligned,
-377,14,mee,1751.26,1751.38,aligned,70
+377,14,mee,1751.26,1751.38,aligned,
 378,0,dy,1752.73,1752.79,aligned,59
 379,0,So,1752.79,1752.91,aligned,
 379,1,don't,1753.06,1753.24,aligned,

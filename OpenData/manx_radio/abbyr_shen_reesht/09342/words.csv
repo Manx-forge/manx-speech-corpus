@@ -178,10 +178,10 @@ line,idx,word,start,end,status,confidence
 23,4,er,121.67,121.82,aligned,93
 23,5,gerrey,121.88,122.15,aligned,42
 23,6,king,122.18,122.60,aligned,46
-24,0,veih,123.08,123.41,aligned,96
-24,1,at,123.50,123.71,aligned,96
-24,2,First,123.71,124.13,aligned,96
-24,3,Light.,124.13,124.58,aligned,96
+24,0,veih,123.08,123.41,aligned,
+24,1,at,123.50,123.71,aligned,
+24,2,First,123.71,124.13,aligned,
+24,3,Light.,124.13,124.58,aligned,
 25,0,john,124.91,125.24,aligned,96
 25,1,mec,125.33,125.54,aligned,96
 25,2,sherree,125.54,126.02,aligned,92
@@ -1251,7 +1251,7 @@ line,idx,word,start,end,status,confidence
 148,11,yn,654.10,654.25,aligned,95
 148,12,lhiettrimys,654.46,655.00,aligned,72
 148,13,eddyr,655.06,655.42,aligned,97
-149,0,Albym,656.26,656.95,aligned,67
+149,0,Albym,656.26,656.95,aligned,
 150,0,solo,657.75,658.41,aligned,47
 150,1,as,658.71,659.19,aligned,97
 150,2,jeant,659.22,659.88,aligned,96

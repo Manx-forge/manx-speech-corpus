@@ -10,9 +10,9 @@ line,idx,word,start,end,status,confidence
 3,0,kayt,9.77,10.19,aligned,79
 4,0,cat,10.79,11.18,aligned,89
 5,0,moddey,12.33,12.93,aligned,64
-6,0,Dog.,13.93,14.38,aligned,83
+6,0,Dog.,13.93,14.38,aligned,
 7,0,moddey,15.02,15.53,aligned,65
-8,0,Dog.,16.38,16.71,aligned,64
+8,0,Dog.,16.38,16.71,aligned,
 9,0,Coo.,17.65,18.25,aligned,
 10,0,Hound.,19.09,19.78,aligned,
 11,0,coo,20.28,20.61,aligned,39
@@ -23,7 +23,7 @@ line,idx,word,start,end,status,confidence
 15,0,booa,27.10,27.58,aligned,47
 16,0,cow,28.43,28.98,aligned,82
 17,0,mooar,29.32,29.71,aligned,79
-18,0,Cow,30.38,30.80,aligned,91
+18,0,Cow,30.38,30.80,aligned,
 19,0,tarroo,31.78,32.38,aligned,92
 20,0,bow,33.04,33.49,aligned,17
 21,0,garroo,34.05,34.50,aligned,43
@@ -37,9 +37,9 @@ line,idx,word,start,end,status,confidence
 27,0,mugh,43.02,43.44,aligned,68
 27,1,hig,43.89,44.25,aligned,53
 28,0,goair,45.49,46.06,aligned,33
-29,0,Goat,46.66,47.08,aligned,34
-30,0,Goyr.,47.55,48.00,aligned,48
-31,0,Got.,48.57,48.93,aligned,26
+29,0,Goat,46.66,47.08,aligned,
+30,0,Goyr.,47.55,48.00,aligned,
+31,0,Got.,48.57,48.93,aligned,
 32,0,conning,49.87,50.38,aligned,88
 33,0,Rabbit.,51.04,51.61,aligned,
 34,0,conning,52.04,52.52,aligned,94
@@ -69,11 +69,11 @@ line,idx,word,start,end,status,confidence
 51,0,shirragh,80.17,80.77,aligned,67
 51,1,foill,81.13,81.61,aligned,19
 52,0,craitnag,82.66,83.50,aligned,82
-53,0,Bat.,84.22,84.67,aligned,50
+53,0,Bat.,84.22,84.67,aligned,
 54,0,craitnag,85.00,85.84,aligned,58
 55,0,bat,86.20,86.56,aligned,47
 56,0,nieu,87.75,88.50,aligned,52
-57,0,Snake,88.95,89.64,aligned,15
+57,0,Snake,88.95,89.64,aligned,
 58,0,niau,89.92,90.40,aligned,65
 59,0,snake,90.76,91.33,aligned,18
 60,0,shynnagh,92.65,93.43,aligned,36

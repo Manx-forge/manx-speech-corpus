@@ -107,7 +107,7 @@ line,idx,word,start,end,status,confidence
 24,6,drink,66.57,67.02,aligned,
 24,7,cold?,67.38,67.83,aligned,
 25,0,vel,70.26,70.74,aligned,91
-26,0,Drink?,72.27,72.62,aligned,95
+26,0,Drink?,72.27,72.62,aligned,
 27,0,vel,73.32,73.62,aligned,97
 27,1,jough,74.46,75.00,aligned,84
 28,0,feayr,77.34,77.73,aligned,53
@@ -308,8 +308,8 @@ line,idx,word,start,end,status,confidence
 71,1,you,196.27,196.57,aligned,
 71,2,said,196.57,196.84,aligned,
 71,3,was,196.93,197.23,aligned,
-71,4,Ta'n,197.38,197.65,aligned,95
-71,5,gleashtan,197.86,198.58,aligned,95
+71,4,Ta'n,197.38,197.65,aligned,
+71,5,gleashtan,197.86,198.58,aligned,
 71,6,jarg,198.85,199.45,aligned,
 71,7,"eic,",199.90,200.23,aligned,
 71,8,she,200.71,201.13,aligned,
@@ -486,7 +486,7 @@ line,idx,word,start,end,status,confidence
 100,2,house,293.83,294.40,aligned,
 100,3,is,294.61,294.79,aligned,
 100,4,in,294.79,294.94,aligned,
-100,5,Balley.,294.94,295.66,aligned,76
+100,5,Balley.,294.94,295.66,aligned,
 101,0,Yes.,296.62,297.13,aligned,
 102,0,The,298.79,298.88,aligned,
 102,1,house,298.88,299.18,aligned,
@@ -626,7 +626,7 @@ line,idx,word,start,end,status,confidence
 131,2,horse,379.52,379.85,aligned,
 131,3,at,379.85,379.91,aligned,
 131,4,me?,379.94,380.18,aligned,
-132,0,"Black,",380.88,381.27,aligned,89
+132,0,"Black,",380.88,381.27,aligned,
 133,0,so,382.51,382.75,aligned,97
 133,1,as,382.87,383.14,aligned,84
 134,0,vel,384.22,384.61,aligned,96
@@ -757,7 +757,7 @@ line,idx,word,start,end,status,confidence
 167,1,ta'n,466.78,467.11,aligned,53
 167,2,gleashtan,467.26,467.83,aligned,94
 167,3,eck,467.92,468.28,aligned,97
-168,0,"Black,",469.99,470.50,aligned,96
+168,0,"Black,",469.99,470.50,aligned,
 169,0,ta,471.45,471.57,aligned,96
 169,1,mee,471.57,471.75,aligned,97
 169,2,doo,471.75,472.08,aligned,95

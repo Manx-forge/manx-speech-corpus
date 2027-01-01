@@ -1,7 +1,7 @@
 Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
 095742-s001,Speaker 1,"Okay, the word for apple in Manx is apple.","Okay, the word for apple in Manx is apple.",en,4.05,7.38,asr,,4.05,7.38
 095742-s002,Speaker 1,ooyl,Ooyl.,,9.02,9.44,asr,54,9.02,9.44
-095742-s003,Speaker 1,Oh,Oh,en,11.45,11.90,asr,18,11.45,11.90
+095742-s003,Speaker 1,Oh,Oh,en,11.45,11.90,asr,,11.45,11.90
 095742-s004,Speaker 1,"So how would you say, I prefer the apple?","So how would you say, I prefer the apple?",en,12.62,15.22,asr,,12.62,15.22
 095742-s005,Speaker 1,I prefer the apple.,I prefer the apple.,en,15.68,16.79,asr,,15.68,16.79
 095742-s006,Speaker 2,share lhiam,Share lhiam,,17.17,18.16,asr,94,17.17,18.16
@@ -53,7 +53,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 095742-s052,Speaker 2,share lhiam,"Share lhiam,",,129.63,130.65,asr,84,129.63,130.65
 095742-s053,Speaker 2,thieyn bwee,thieyn bwee.,,132.33,133.80,asr,96,132.33,133.80
 095742-s054,Speaker 1,yindyssagh jeant dy mie,Yindyssagh jeant dy mie.,,134.05,135.70,asr,95,134.05,135.70
-095742-s055,Speaker 1,Aye Yellow houses.,Aye Yellow houses.,en,135.70,136.54,asr,67,135.70,136.54
+095742-s055,Speaker 1,Aye Yellow houses.,Aye Yellow houses.,en,135.70,136.54,asr,,135.70,136.54
 095742-s056,Speaker 1,share lhiam thieyn bwee,Share lhiam thieyn bwee.,,137.53,142.21,asr,76,137.53,142.21
 095742-s057,Speaker 1,so thie the house thie-yn house as,"So thie the house, Thie-yn house, As",mixed,142.36,148.18,asr,39,142.36,148.18
 095742-s058,Speaker 3,s'mie lhiam thie-yn,S'mie lhiam thie-yn,,152.16,154.47,asr,79,152.16,154.47
@@ -68,7 +68,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 095742-s067,Speaker 3,share lhiam gleashtanyn,Share lhiam gleashtanyn.,,178.72,180.46,asr,81,178.72,180.46
 095742-s068,Speaker 1,feer vie,Feer vie.,,180.83,181.52,asr,96,180.83,181.52
 095742-s069,Speaker 1,share lhiam gleashtanyn so gleashtan,Share lhiam gleashtanyn so gleashtan,,181.91,185.03,asr,92,181.91,185.03
-095742-s070,Speaker 1,car.,car.,en,185.78,186.17,asr,34,185.78,186.17
+095742-s070,Speaker 1,car.,car.,en,185.78,186.17,asr,,185.78,186.17
 095742-s071,Speaker 1,gleashtanyn,Gleashtanyn,,186.69,187.31,asr,89,186.69,187.31
 095742-s072,Speaker 1,Cars.,Cars.,en,188.05,188.50,asr,,188.05,188.50
 095742-s073,Speaker 1,"How do you say, I like cars, but I prefer walking to the pub?","How do you say, I like cars, but I prefer walking to the pub?",en,189.28,193.33,asr,,189.28,193.33

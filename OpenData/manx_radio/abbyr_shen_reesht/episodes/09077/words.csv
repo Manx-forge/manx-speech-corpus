@@ -1149,8 +1149,8 @@ line,idx,word,start,end,status,confidence
 184,11,mychione,689.83,690.22,aligned,96
 184,12,shen,690.22,690.52,aligned,97
 185,0,ansherbee,690.61,691.15,aligned,96
-186,0,Shout,692.81,693.23,aligned,22
-186,1,out,693.23,693.59,aligned,19
+186,0,Shout,692.81,693.23,aligned,
+186,1,out,693.23,693.59,aligned,
 187,0,vees,694.90,695.21,aligned,19
 187,1,got,695.48,695.92,aligned,87
 187,2,but,696.79,697.58,aligned,97
@@ -1462,9 +1462,9 @@ line,idx,word,start,end,status,confidence
 247,6,right,,,unaligned,
 247,7,beside,,,unaligned,
 247,8,you.,,,unaligned,
-248,0,She,847.19,847.58,aligned,83
-248,1,will,848.06,848.33,aligned,96
-248,2,Smith,848.33,848.75,aligned,96
+248,0,She,847.19,847.58,aligned,
+248,1,will,848.06,848.33,aligned,
+248,2,Smith,848.33,848.75,aligned,
 249,0,ayns,849.78,850.32,aligned,96
 249,1,independent,850.47,851.16,aligned,49
 249,2,day,851.16,851.46,aligned,75
@@ -4852,7 +4852,7 @@ line,idx,word,start,end,status,confidence
 712,11,island,2771.02,2771.26,aligned,
 712,12,from,2771.44,2771.56,aligned,
 712,13,just,2771.56,2771.77,aligned,
-712,14,mee,2772.67,2772.76,aligned,70
+712,14,mee,2772.67,2772.76,aligned,
 713,0,dy,2774.14,2774.20,aligned,64
 714,0,So,2774.20,2774.32,aligned,
 714,1,don't,2774.44,2774.62,aligned,

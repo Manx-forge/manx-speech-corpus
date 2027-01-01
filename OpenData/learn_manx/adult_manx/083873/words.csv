@@ -7,8 +7,8 @@ line,idx,word,start,end,status,confidence
 1,1,three,4.24,4.57,aligned,96
 1,2,lessoon,4.57,5.08,aligned,95
 1,3,ghaa-yeig,5.08,5.68,aligned,94
-2,0,lesson.,6.36,6.68,aligned,89
-3,0,"Well,",6.80,7.17,aligned,18
+2,0,lesson.,6.36,6.68,aligned,
+3,0,"Well,",6.80,7.17,aligned,
 4,0,How,8.96,9.11,aligned,
 4,1,would,9.11,9.26,aligned,
 4,2,you,9.26,9.35,aligned,
@@ -543,8 +543,8 @@ line,idx,word,start,end,status,confidence
 99,1,would,514.20,514.41,aligned,
 99,2,you,514.41,514.50,aligned,
 99,3,say...,514.50,514.98,aligned,
-100,0,Its,516.45,516.78,aligned,32
-100,1,wonderful.,516.90,517.50,aligned,60
+100,0,Its,516.45,516.78,aligned,
+100,1,wonderful.,516.90,517.50,aligned,
 101,0,t'eh,524.37,524.79,aligned,51
 101,1,yindyssagh,524.79,525.75,aligned,95
 101,2,t'eh,526.23,526.41,aligned,85
@@ -1279,8 +1279,8 @@ line,idx,word,start,end,status,confidence
 201,5,oo,1138.48,1138.54,aligned,93
 201,6,meeteil,1138.54,1138.96,aligned,90
 201,7,rish,1138.96,1139.35,aligned,96
-202,0,Just,1140.96,1141.14,aligned,38
-202,1,"say,",1141.14,1141.53,aligned,50
+202,0,Just,1140.96,1141.14,aligned,
+202,1,"say,",1141.14,1141.53,aligned,
 203,0,He's,1142.40,1142.79,aligned,
 203,1,stranger,1142.79,1143.39,aligned,
 203,2,than,1143.39,1143.54,aligned,

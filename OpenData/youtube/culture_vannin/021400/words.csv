@@ -25,7 +25,7 @@ line,idx,word,start,end,status,confidence
 5,0,oh,15.12,15.51,aligned,88
 5,1,shen,15.69,16.11,aligned,57
 5,2,eh,16.11,16.29,aligned,60
-6,0,Aye.,16.29,16.59,aligned,36
+6,0,Aye.,16.29,16.59,aligned,
 7,0,the,16.59,16.71,aligned,33
 7,1,skeeal,16.71,17.28,aligned,53
 8,0,my,17.98,18.10,aligned,64
@@ -544,7 +544,7 @@ line,idx,word,start,end,status,confidence
 106,7,c'red,348.20,348.38,aligned,96
 106,8,v'eh,348.38,348.62,aligned,96
 106,9,jannoo,348.62,349.01,aligned,95
-107,0,Bwooish?,348.72,349.47,aligned,21
+107,0,Bwooish?,348.72,349.47,aligned,
 108,0,quoi,350.66,351.08,aligned,51
 108,1,my,351.53,351.68,aligned,96
 108,2,jus,351.68,351.95,aligned,74

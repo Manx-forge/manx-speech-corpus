@@ -649,10 +649,10 @@ line,idx,word,start,end,status,confidence
 58,4,veih'n,301.56,301.83,aligned,95
 58,5,albym,301.89,302.19,aligned,96
 58,6,echey,302.19,302.52,aligned,96
-59,0,If,303.15,303.33,aligned,78
-59,1,wishes,303.33,303.87,aligned,72
-59,2,was,304.02,304.56,aligned,34
-59,3,as,304.56,304.80,aligned,93
+59,0,If,303.15,303.33,aligned,
+59,1,wishes,303.33,303.87,aligned,
+59,2,was,304.02,304.56,aligned,
+59,3,as,304.56,304.80,aligned,
 60,0,goll,306.26,306.38,aligned,50
 60,1,as,306.38,306.44,aligned,57
 61,0,as,307.42,307.96,aligned,97
@@ -2530,9 +2530,9 @@ line,idx,word,start,end,status,confidence
 277,9,un,1204.07,1204.45,aligned,89
 277,10,ain,1204.45,1204.82,aligned,57
 277,11,as,1205.33,1205.89,aligned,66
-278,0,the,1206.90,1206.99,aligned,69
-278,1,very,1207.11,1207.41,aligned,52
-278,2,keintee.,1207.89,1208.31,aligned,31
+278,0,the,1206.90,1206.99,aligned,
+278,1,very,1207.11,1207.41,aligned,
+278,2,keintee.,1207.89,1208.31,aligned,
 279,0,ta'n,1208.64,1208.85,aligned,97
 279,1,pobble,1208.94,1209.21,aligned,32
 279,2,enmyssit,1209.42,1209.78,aligned,96

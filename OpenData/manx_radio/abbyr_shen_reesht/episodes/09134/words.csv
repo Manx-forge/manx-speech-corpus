@@ -1906,13 +1906,13 @@ line,idx,word,start,end,status,confidence
 307,5,nagh,1215.33,1215.60,aligned,96
 307,6,vel,1215.60,1215.84,aligned,96
 307,7,ayn,1215.84,1216.32,aligned,77
-308,0,Bit,1218.16,1218.43,aligned,36
-308,1,"Mountain,",1218.43,1219.03,aligned,69
+308,0,Bit,1218.16,1218.43,aligned,
+308,1,"Mountain,",1218.43,1219.03,aligned,
 309,0,brown,1219.78,1220.23,aligned,96
 309,1,willie,1220.23,1220.65,aligned,95
 309,2,ny,1221.28,1221.61,aligned,96
-310,0,bit,1222.93,1223.41,aligned,76
-310,1,Mantan.,1223.47,1224.43,aligned,72
+310,0,bit,1222.93,1223.41,aligned,
+310,1,Mantan.,1223.47,1224.43,aligned,
 311,0,brown,1224.43,1224.73,aligned,73
 311,1,willie,1224.73,1225.15,aligned,72
 311,2,as,1225.15,1225.33,aligned,95
@@ -3515,7 +3515,7 @@ line,idx,word,start,end,status,confidence
 502,10,gys,2052.55,2052.80,aligned,97
 502,11,y,2052.80,2052.95,aligned,77
 502,12,chiollagh,2052.97,2053.55,aligned,96
-503,0,Mary.,2055.28,2055.67,aligned,82
+503,0,Mary.,2055.28,2055.67,aligned,
 504,0,ren,2056.82,2057.00,aligned,60
 504,1,ee,2057.00,2057.15,aligned,87
 504,2,moostey,2057.15,2057.78,aligned,95
@@ -4216,8 +4216,8 @@ line,idx,word,start,end,status,confidence
 588,11,island,2401.96,2402.20,aligned,
 588,12,from,2402.38,2402.50,aligned,
 588,13,just,2402.50,2402.71,aligned,
-588,14,mee,2403.61,2403.73,aligned,70
-588,15,dy.,2404.06,2404.18,aligned,94
+588,14,mee,2403.61,2403.73,aligned,
+588,15,dy.,2404.06,2404.18,aligned,
 589,0,So,2405.08,2405.26,aligned,
 589,1,don't,2405.41,2405.59,aligned,
 589,2,be,2405.59,2405.71,aligned,

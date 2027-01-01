@@ -331,7 +331,7 @@ line,idx,word,start,end,status,confidence
 48,0,nod,240.84,241.08,aligned,94
 48,1,oo,241.08,241.17,aligned,94
 48,2,snaue,241.17,241.80,aligned,87
-49,0,Choud's,243.71,244.04,aligned,42
+49,0,Choud's,243.71,244.04,aligned,
 49,1,"answer,",244.07,244.58,aligned,
 49,2,I,244.94,245.06,aligned,
 49,3,can,245.06,245.21,aligned,
@@ -1270,9 +1270,9 @@ line,idx,word,start,end,status,confidence
 176,1,would,841.49,841.64,aligned,
 176,2,you,841.64,841.73,aligned,
 176,3,ask?,841.76,842.09,aligned,
-177,0,Ooilley,842.89,843.13,aligned,31
-177,1,sister,843.13,843.59,aligned,67
-177,2,Drive,843.59,844.25,aligned,36
+177,0,Ooilley,842.89,843.13,aligned,
+177,1,sister,843.13,843.59,aligned,
+177,2,Drive,843.59,844.25,aligned,
 178,0,jeh,851.80,851.95,aligned,65
 178,1,nyn,851.95,852.10,aligned,74
 178,2,shuyr,852.10,852.46,aligned,25
@@ -2459,7 +2459,7 @@ line,idx,word,start,end,status,confidence
 363,2,thie,1670.60,1670.78,aligned,58
 363,3,ny,1670.78,1670.90,aligned,95
 363,4,ben-ynsee,1670.90,1671.53,aligned,63
-364,0,"Now,",1673.98,1674.49,aligned,93
+364,0,"Now,",1673.98,1674.49,aligned,
 365,0,She's,1675.04,1675.28,aligned,
 365,1,a,1675.28,1675.34,aligned,
 365,2,teacher.,1675.34,1675.91,aligned,

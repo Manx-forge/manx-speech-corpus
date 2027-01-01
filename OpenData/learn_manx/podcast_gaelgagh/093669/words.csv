@@ -70,7 +70,7 @@ line,idx,word,start,end,status,confidence
 14,4,we,36.44,36.65,aligned,
 14,5,were...,36.65,36.95,aligned,
 15,0,vac,37.31,37.67,aligned,26
-16,0,fashion?,38.78,39.38,aligned,35
+16,0,fashion?,38.78,39.38,aligned,
 17,0,ayns,40.36,40.72,aligned,97
 17,1,y,40.72,40.78,aligned,94
 17,2,thie-lhionney,40.78,41.80,aligned,83
@@ -130,10 +130,10 @@ line,idx,word,start,end,status,confidence
 24,4,thie-lhionney,64.94,65.84,aligned,91
 25,0,moghrey,66.53,66.86,aligned,95
 25,1,jiu,66.86,67.28,aligned,92
-26,0,But,67.65,67.95,aligned,80
-26,1,agh,68.40,68.85,aligned,96
-26,2,we,69.00,69.24,aligned,82
-26,3,are,69.33,69.84,aligned,81
+26,0,But,67.65,67.95,aligned,
+26,1,agh,68.40,68.85,aligned,
+26,2,we,69.00,69.24,aligned,
+26,3,are,69.33,69.84,aligned,
 27,0,In,71.46,71.58,aligned,
 27,1,my,71.58,71.79,aligned,
 27,2,house,71.82,72.24,aligned,
@@ -618,8 +618,8 @@ line,idx,word,start,end,status,confidence
 121,1,doo,346.26,346.59,aligned,97
 121,2,as,346.68,346.92,aligned,97
 121,3,bane,346.92,347.40,aligned,92
-122,0,This,348.52,348.70,aligned,28
-122,1,morning.,348.70,349.06,aligned,24
+122,0,This,348.52,348.70,aligned,
+122,1,morning.,348.70,349.06,aligned,
 123,0,moghrey,349.85,350.21,aligned,96
 123,1,jiu,350.21,350.57,aligned,96
 124,0,feer,350.85,351.18,aligned,87

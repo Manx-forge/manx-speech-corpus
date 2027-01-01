@@ -703,7 +703,7 @@ line,idx,word,start,end,status,confidence
 76,1,diu,365.13,365.43,aligned,92
 76,2,boayl,365.46,365.88,aligned,49
 76,3,lesh,366.15,366.42,aligned,91
-77,0,Lhomee.,367.62,368.13,aligned,15
+77,0,Lhomee.,367.62,368.13,aligned,
 78,0,ren,369.10,369.25,aligned,95
 78,1,shin,369.25,369.37,aligned,94
 78,2,geaishtagh,369.37,369.91,aligned,92
@@ -1683,10 +1683,10 @@ line,idx,word,start,end,status,confidence
 191,16,wilfred,869.11,869.62,aligned,37
 191,17,lorree,869.68,870.04,aligned,83
 191,18,eh,870.04,870.25,aligned,87
-192,0,"Timber-town,",870.76,871.45,aligned,20
-192,1,S'lik,872.35,872.65,aligned,9
-192,2,break,872.65,872.95,aligned,9
-192,3,down.,872.95,873.25,aligned,46
+192,0,"Timber-town,",870.76,871.45,aligned,
+192,1,S'lik,872.35,872.65,aligned,
+192,2,break,872.65,872.95,aligned,
+192,3,down.,872.95,873.25,aligned,
 193,0,as,873.31,873.55,aligned,49
 194,0,as,876.61,876.76,aligned,49
 194,1,ta'n,876.76,876.91,aligned,46
@@ -3836,7 +3836,7 @@ line,idx,word,start,end,status,confidence
 372,11,island,1843.17,1843.41,aligned,
 372,12,from,1843.56,1843.68,aligned,
 372,13,just,1843.68,1843.92,aligned,
-372,14,Ronsee.,1844.67,1844.91,aligned,6
+372,14,Ronsee.,1844.67,1844.91,aligned,
 373,0,So,1846.26,1846.47,aligned,
 373,1,don't,1846.59,1846.77,aligned,
 373,2,be,1846.77,1846.89,aligned,

@@ -68,9 +68,9 @@ line,idx,word,start,end,status,confidence
 14,0,nagh,32.05,32.41,aligned,97
 14,1,mie,32.41,32.65,aligned,97
 14,2,lhiat,32.65,33.04,aligned,96
-15,0,Don't,33.52,33.79,aligned,41
-15,1,you,33.79,33.88,aligned,38
-15,2,"like,",33.91,34.27,aligned,89
+15,0,Don't,33.52,33.79,aligned,
+15,1,you,33.79,33.88,aligned,
+15,2,"like,",33.91,34.27,aligned,
 16,0,nagh,34.91,35.18,aligned,97
 16,1,mie,35.18,35.42,aligned,97
 16,2,lhiat,35.42,35.75,aligned,97
@@ -184,7 +184,7 @@ line,idx,word,start,end,status,confidence
 35,5,you,101.45,101.54,aligned,
 35,6,like,101.54,101.78,aligned,
 35,7,drinking,101.78,102.17,aligned,
-35,8,campari?,102.17,102.80,aligned,94
+35,8,campari?,102.17,102.80,aligned,
 36,0,nagh,103.90,104.35,aligned,96
 36,1,mie,104.53,104.74,aligned,97
 36,2,lhiat,104.74,105.37,aligned,93
@@ -287,7 +287,7 @@ line,idx,word,start,end,status,confidence
 60,1,vie,164.87,165.17,aligned,97
 60,2,mie,165.29,165.47,aligned,97
 60,3,lhiam,165.47,165.74,aligned,96
-61,0,Batman.,165.74,166.37,aligned,23
+61,0,Batman.,165.74,166.37,aligned,
 62,0,Do,167.07,167.13,aligned,
 62,1,I,167.25,167.31,aligned,
 62,2,like,167.31,167.58,aligned,

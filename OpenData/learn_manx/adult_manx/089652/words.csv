@@ -11,8 +11,8 @@ line,idx,word,start,end,status,confidence
 1,7,jees,4.91,5.33,aligned,96
 1,8,lessoon,5.33,5.96,aligned,95
 1,9,queig-jeig,6.05,6.62,aligned,91
-2,0,Lesson,7.25,7.58,aligned,58
-2,1,fifteen.,7.58,8.27,aligned,73
+2,0,Lesson,7.25,7.58,aligned,
+2,1,fifteen.,7.58,8.27,aligned,
 3,0,How,10.31,10.55,aligned,
 3,1,would,10.55,10.76,aligned,
 3,2,you,10.76,10.85,aligned,
@@ -704,8 +704,8 @@ line,idx,word,start,end,status,confidence
 105,6,ooilley,573.33,573.57,aligned,76
 105,7,ny,573.57,573.68,aligned,86
 105,8,doolish,573.68,574.28,aligned,96
-106,0,Just,576.70,576.88,aligned,85
-106,1,"say,",576.88,577.27,aligned,85
+106,0,Just,576.70,576.88,aligned,
+106,1,"say,",576.88,577.27,aligned,
 107,0,Douglas,578.26,578.62,aligned,
 107,1,is,578.62,578.80,aligned,
 107,2,bigger,578.80,579.13,aligned,

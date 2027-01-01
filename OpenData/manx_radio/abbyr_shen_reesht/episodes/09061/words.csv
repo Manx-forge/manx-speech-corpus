@@ -937,8 +937,8 @@ line,idx,word,start,end,status,confidence
 146,0,King,570.36,570.77,aligned,
 146,1,of,570.77,570.92,aligned,
 146,2,Saxony.,570.92,571.62,aligned,
-147,0,Clinkal,573.17,573.68,aligned,67
-147,1,"Collins,",573.68,574.25,aligned,49
+147,0,Clinkal,573.17,573.68,aligned,
+147,1,"Collins,",573.68,574.25,aligned,
 148,0,glossy,575.30,575.87,aligned,
 148,1,mantled,575.87,576.62,aligned,
 148,2,as,577.34,577.64,aligned,
@@ -3096,7 +3096,7 @@ line,idx,word,start,end,status,confidence
 454,0,shen,1828.60,1828.84,aligned,94
 454,1,yn,1828.84,1828.93,aligned,90
 454,2,laa,1828.93,1829.23,aligned,76
-455,0,Time.,1830.74,1831.08,aligned,14
+455,0,Time.,1830.74,1831.08,aligned,
 456,0,vel,1834.63,1834.75,aligned,41
 456,1,eh,1834.75,1834.87,aligned,43
 456,2,cordail,1835.89,1836.28,aligned,63
@@ -3354,7 +3354,7 @@ line,idx,word,start,end,status,confidence
 522,0,shen,2024.99,2025.17,aligned,64
 522,1,eh,2025.50,2025.56,aligned,68
 523,0,kitty,2025.68,2025.92,aligned,62
-524,0,Oh,2026.47,2026.59,aligned,26
+524,0,Oh,2026.47,2026.59,aligned,
 525,0,kitty,2029.67,2029.88,aligned,
 525,1,baby,2029.88,2030.00,aligned,
 525,2,je,2030.00,2030.06,aligned,
@@ -4016,7 +4016,7 @@ line,idx,word,start,end,status,confidence
 672,1,lhiam,2623.66,2624.17,aligned,59
 673,0,feie,2625.02,2625.29,aligned,20
 673,1,lhiat,2625.53,2625.92,aligned,55
-674,0,crhym.,2626.09,2626.30,aligned,10
+674,0,crhym.,2626.09,2626.30,aligned,
 675,0,by,2627.05,2627.17,aligned,85
 675,1,vie,2627.17,2627.62,aligned,85
 675,2,lhiam,2627.62,2628.07,aligned,83
@@ -4848,8 +4848,8 @@ line,idx,word,start,end,status,confidence
 769,11,island,3091.59,3091.83,aligned,
 769,12,from,3092.01,3092.13,aligned,
 769,13,just,3092.13,3092.34,aligned,
-769,14,mee,3093.24,3093.36,aligned,70
-769,15,dy.,3093.57,3093.63,aligned,77
+769,14,mee,3093.24,3093.36,aligned,
+769,15,dy.,3093.57,3093.63,aligned,
 770,0,So,3094.71,3094.89,aligned,
 770,1,don't,3095.04,3095.22,aligned,
 770,2,be,3095.22,3095.34,aligned,

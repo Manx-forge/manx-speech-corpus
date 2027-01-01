@@ -40,9 +40,9 @@ line,idx,word,start,end,status,confidence
 6,2,er,24.16,24.28,aligned,97
 6,3,radio,24.28,24.64,aligned,97
 6,4,vannin,24.64,25.00,aligned,97
-7,0,Am,25.06,25.45,aligned,97
-7,1,threejeig,25.45,25.96,aligned,96
-7,2,sheyadhoght.,25.96,26.80,aligned,95
+7,0,Am,25.06,25.45,aligned,
+7,1,threejeig,25.45,25.96,aligned,
+7,2,sheyadhoght.,25.96,26.80,aligned,
 8,0,ta,27.28,27.40,aligned,97
 8,1,traa,27.40,27.67,aligned,97
 8,2,dy,27.67,27.79,aligned,97
@@ -778,9 +778,9 @@ line,idx,word,start,end,status,confidence
 115,8,er,440.10,440.25,aligned,98
 115,9,radio,440.25,440.58,aligned,97
 115,10,vannin,440.58,440.97,aligned,97
-116,0,Am,441.30,441.42,aligned,95
-116,1,threejeig,441.42,441.96,aligned,95
-116,2,sheyadhoght,441.96,442.74,aligned,87
+116,0,Am,441.30,441.42,aligned,
+116,1,threejeig,441.42,441.96,aligned,
+116,2,sheyadhoght,441.96,442.74,aligned,
 117,0,aynsyn,443.56,444.07,aligned,81
 117,1,ta,444.07,444.25,aligned,97
 117,2,jamys,444.25,444.70,aligned,97
@@ -861,7 +861,7 @@ line,idx,word,start,end,status,confidence
 127,4,echey,494.17,494.44,aligned,88
 128,0,wheesh,494.47,494.80,aligned,91
 128,1,shoh,494.80,495.22,aligned,97
-129,0,hybridyn,496.59,497.40,aligned,19
+129,0,hybridyn,496.59,497.40,aligned,
 130,0,thammag,500.44,500.68,aligned,29
 130,1,dys,501.52,501.70,aligned,91
 130,2,three,501.70,501.94,aligned,90
@@ -962,7 +962,7 @@ line,idx,word,start,end,status,confidence
 150,1,thieyn-aaght,572.43,573.21,aligned,81
 150,2,yn,573.69,573.90,aligned,67
 150,3,ayrn,573.90,574.41,aligned,78
-151,0,hotels,575.91,576.69,aligned,17
+151,0,hotels,575.91,576.69,aligned,
 152,0,as,577.88,578.46,aligned,85
 152,1,three,579.45,579.92,aligned,85
 153,0,coraaghyn,580.58,581.39,aligned,72
@@ -1130,8 +1130,8 @@ line,idx,word,start,end,status,confidence
 184,2,jeu,670.42,670.72,aligned,96
 184,3,shoh,670.72,671.11,aligned,84
 184,4,magh,671.11,671.59,aligned,35
-185,0,Really,673.57,673.99,aligned,47
-185,1,oarn,674.11,674.53,aligned,50
+185,0,Really,673.57,673.99,aligned,
+185,1,oarn,674.11,674.53,aligned,
 186,0,va,677.61,677.76,aligned,81
 186,1,lheid,677.76,678.15,aligned,95
 186,2,y,678.27,678.39,aligned,97
@@ -1987,7 +1987,7 @@ line,idx,word,start,end,status,confidence
 353,2,nollick,1244.65,1245.13,aligned,78
 353,3,ayns,1245.22,1245.43,aligned,97
 353,4,new,1245.43,1245.61,aligned,94
-354,0,York.,1245.61,1246.06,aligned,93
+354,0,York.,1245.61,1246.06,aligned,
 355,0,agh,1247.39,1247.60,aligned,88
 355,1,cren,1247.60,1248.02,aligned,83
 355,2,thie,1248.32,1248.65,aligned,97
@@ -2938,7 +2938,7 @@ line,idx,word,start,end,status,confidence
 513,3,ayns,1831.87,1832.02,aligned,61
 513,4,y,1832.02,1832.05,aligned,66
 513,5,yeti,1832.32,1832.71,aligned,13
-514,0,"Now,",1834.96,1835.14,aligned,63
+514,0,"Now,",1834.96,1835.14,aligned,
 515,0,she,1836.35,1836.62,aligned,97
 515,1,karracteyr,1836.65,1837.19,aligned,81
 515,2,tom,1837.19,1837.55,aligned,71
@@ -3284,8 +3284,8 @@ line,idx,word,start,end,status,confidence
 570,2,a,2023.50,2023.56,aligned,
 570,3,film,2023.56,2023.98,aligned,
 570,4,Germanach.,2024.07,2024.67,aligned,
-571,0,ren,2025.99,2026.17,aligned,94
-571,1,stiurey,2026.17,2026.59,aligned,94
+571,0,ren,2025.99,2026.17,aligned,
+571,1,stiurey,2026.17,2026.59,aligned,
 571,2,film,2026.59,2026.92,aligned,
 571,3,and,2026.92,2027.04,aligned,
 571,4,did,2027.07,2027.31,aligned,
@@ -3346,9 +3346,9 @@ line,idx,word,start,end,status,confidence
 578,6,er,2060.11,2060.26,aligned,98
 578,7,radio,2060.26,2060.66,aligned,97
 578,8,vannin,2060.66,2061.05,aligned,97
-579,0,Am,2061.43,2061.55,aligned,97
-579,1,threejeig,2061.55,2062.18,aligned,96
-579,2,sheyadhoght,2062.18,2062.99,aligned,95
+579,0,Am,2061.43,2061.55,aligned,
+579,1,threejeig,2061.55,2062.18,aligned,
+579,2,sheyadhoght,2062.18,2062.99,aligned,
 580,0,reesht,2064.16,2064.55,aligned,94
 580,1,ayns,2064.55,2064.79,aligned,97
 580,2,goll,2064.79,2065.00,aligned,97

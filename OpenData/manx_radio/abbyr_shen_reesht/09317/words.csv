@@ -67,9 +67,9 @@ line,idx,word,start,end,status,confidence
 7,17,er,32.95,33.10,aligned,97
 7,18,radio,33.10,33.49,aligned,97
 7,19,vannin,33.49,33.88,aligned,96
-8,0,Am,33.95,34.37,aligned,97
-8,1,threejeig,34.37,34.97,aligned,95
-8,2,sheyadhoght,34.97,35.80,aligned,95
+8,0,Am,33.95,34.37,aligned,
+8,1,threejeig,34.37,34.97,aligned,
+8,2,sheyadhoght,34.97,35.80,aligned,
 9,0,aynshoh,36.67,37.06,aligned,79
 9,1,sy,37.06,37.21,aligned,97
 9,2,phodcast,37.21,37.87,aligned,96
@@ -189,9 +189,9 @@ line,idx,word,start,end,status,confidence
 22,2,jeu,86.82,87.03,aligned,97
 22,3,cloie,87.03,87.36,aligned,94
 22,4,ayns,87.42,87.75,aligned,96
-23,0,Dooinish,88.77,89.22,aligned,24
-23,1,String,89.31,89.82,aligned,80
-23,2,Quartet.,89.82,90.42,aligned,68
+23,0,Dooinish,88.77,89.22,aligned,
+23,1,String,89.31,89.82,aligned,
+23,2,Quartet.,89.82,90.42,aligned,
 24,0,ta,90.51,90.60,aligned,97
 24,1,mee,90.60,90.75,aligned,97
 24,2,credjal,90.75,91.14,aligned,95
@@ -3181,8 +3181,8 @@ line,idx,word,start,end,status,confidence
 321,4,right,1530.69,1530.96,aligned,
 321,5,now,1530.96,1531.38,aligned,
 321,6,with,1531.56,1531.71,aligned,
-321,7,va,1531.71,1531.77,aligned,71
-321,8,"shoh,",1531.77,1531.98,aligned,71
+321,7,va,1531.71,1531.77,aligned,
+321,8,"shoh,",1531.77,1531.98,aligned,
 321,9,Superfast,1532.64,1533.30,aligned,
 321,10,Plus,1533.30,1533.60,aligned,
 321,11,Broadband.,1533.69,1534.38,aligned,
@@ -3200,8 +3200,8 @@ line,idx,word,start,end,status,confidence
 322,11,island,1538.37,1538.61,aligned,
 322,12,from,1538.76,1538.88,aligned,
 322,13,just,1538.88,1539.15,aligned,
-322,14,mee,1539.15,1539.24,aligned,70
-322,15,dy.,1539.24,1539.33,aligned,8
+322,14,mee,1539.15,1539.24,aligned,
+322,15,dy.,1539.24,1539.33,aligned,
 323,0,So,1539.57,1539.72,aligned,
 323,1,don't,1541.79,1541.97,aligned,
 323,2,be,1541.97,1542.09,aligned,

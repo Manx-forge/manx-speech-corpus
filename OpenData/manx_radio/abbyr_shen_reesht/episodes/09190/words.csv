@@ -6,7 +6,7 @@ line,idx,word,start,end,status,confidence
 1,1,by,2.46,2.70,aligned,
 1,2,shure,2.70,3.03,aligned,
 2,0,stationyn,3.46,4.12,aligned,10
-3,0,Oh.,6.47,6.62,aligned,24
+3,0,Oh.,6.47,6.62,aligned,
 4,0,ayns,8.55,8.76,aligned,97
 4,1,abbyr,8.76,9.00,aligned,97
 4,2,shen,9.00,9.24,aligned,97
@@ -159,8 +159,8 @@ line,idx,word,start,end,status,confidence
 23,1,y,81.39,81.48,aligned,79
 23,2,thammag,81.48,81.90,aligned,94
 23,3,dhone,81.90,82.35,aligned,78
-24,0,Lussmarrey,83.78,84.59,aligned,59
-24,1,Newderbrank.,84.80,85.52,aligned,13
+24,0,Lussmarrey,83.78,84.59,aligned,
+24,1,Newderbrank.,84.80,85.52,aligned,
 25,0,ta,86.09,86.24,aligned,97
 25,1,rygheddyn,86.24,86.69,aligned,85
 25,2,ayns,86.69,86.93,aligned,96
@@ -1084,7 +1084,7 @@ line,idx,word,start,end,status,confidence
 119,1,need,539.00,539.42,aligned,79
 119,2,y,539.72,539.81,aligned,49
 119,3,dolley,539.81,540.26,aligned,57
-120,0,Band,540.43,540.88,aligned,14
+120,0,Band,540.43,540.88,aligned,
 121,0,yn,547.59,547.65,aligned,35
 122,0,t'eh,550.49,550.61,aligned,60
 122,1,ayns,551.69,551.87,aligned,97
@@ -2297,8 +2297,8 @@ line,idx,word,start,end,status,confidence
 264,1,yn,1180.13,1180.25,aligned,97
 264,2,chied,1180.25,1180.61,aligned,96
 264,3,cheayrt,1180.70,1181.12,aligned,92
-265,0,haink,1183.30,1183.57,aligned,95
-265,1,ny,1183.60,1183.72,aligned,96
+265,0,haink,1183.30,1183.57,aligned,
+265,1,ny,1183.60,1183.72,aligned,
 265,2,"Filomen,",1183.72,1184.20,aligned,
 265,3,the,1184.35,1184.47,aligned,
 265,4,sound,1184.50,1184.98,aligned,

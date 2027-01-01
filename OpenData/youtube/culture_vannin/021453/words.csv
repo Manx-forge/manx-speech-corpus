@@ -8,8 +8,8 @@ line,idx,word,start,end,status,confidence
 1,0,ritchie,3.67,3.97,aligned,90
 1,1,dy,3.97,4.12,aligned,72
 1,2,robin,4.12,4.42,aligned,45
-2,0,"Well,",4.42,4.63,aligned,25
-3,0,"well,",8.05,8.26,aligned,25
+2,0,"Well,",4.42,4.63,aligned,
+3,0,"well,",8.05,8.26,aligned,
 4,0,ritchie,11.56,11.86,aligned,28
 4,1,dy,11.86,11.98,aligned,89
 5,0,robin,17.95,18.25,aligned,79
@@ -294,7 +294,7 @@ line,idx,word,start,end,status,confidence
 53,3,daink,156.54,157.05,aligned,55
 53,4,oo,157.05,157.17,aligned,60
 53,5,geddyn,157.17,157.44,aligned,16
-54,0,Trade.,157.73,158.30,aligned,27
+54,0,Trade.,157.73,158.30,aligned,
 55,0,There.,159.86,160.13,aligned,
 56,0,shen,160.48,160.69,aligned,90
 56,1,eh,160.69,160.90,aligned,95

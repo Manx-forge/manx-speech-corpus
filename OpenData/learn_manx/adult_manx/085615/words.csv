@@ -289,7 +289,7 @@ line,idx,word,start,end,status,confidence
 46,1,oyr,257.36,257.54,aligned,96
 46,2,t'eh,257.54,257.75,aligned,91
 46,3,gee,257.75,257.99,aligned,96
-47,0,Radio-oaylee?,257.99,258.68,aligned,21
+47,0,Radio-oaylee?,257.99,258.68,aligned,
 48,0,How,260.55,260.67,aligned,
 48,1,would,260.67,260.82,aligned,
 48,2,you,260.82,260.91,aligned,
@@ -1597,7 +1597,7 @@ line,idx,word,start,end,status,confidence
 231,1,would,1389.87,1390.02,aligned,
 231,2,you,1390.02,1390.11,aligned,
 231,3,answer?,1390.14,1390.65,aligned,
-232,0,"Yes,",1391.32,1391.83,aligned,43
+232,0,"Yes,",1391.32,1391.83,aligned,
 233,0,The,1392.67,1392.79,aligned,
 233,1,house,1392.85,1393.24,aligned,
 233,2,is,1393.24,1393.36,aligned,
@@ -1670,8 +1670,8 @@ line,idx,word,start,end,status,confidence
 245,0,vel,1467.42,1467.54,aligned,91
 245,1,yn,1467.54,1467.63,aligned,92
 245,2,thie-bane,1467.63,1468.41,aligned,81
-246,0,Just,1470.17,1470.41,aligned,40
-246,1,say?,1470.41,1470.74,aligned,61
+246,0,Just,1470.17,1470.41,aligned,
+246,1,say?,1470.41,1470.74,aligned,
 247,0,No.,1471.71,1472.01,aligned,
 248,0,My,1472.96,1473.09,aligned,
 248,1,house,1473.23,1473.71,aligned,
@@ -2283,8 +2283,8 @@ line,idx,word,start,end,status,confidence
 357,1,ta'n,2025.39,2025.57,aligned,97
 357,2,kayt,2025.57,2025.87,aligned,96
 357,3,echey,2025.87,2026.14,aligned,97
-358,0,Just,2029.07,2029.34,aligned,76
-358,1,"say,",2029.34,2029.67,aligned,70
+358,0,Just,2029.07,2029.34,aligned,
+358,1,"say,",2029.34,2029.67,aligned,
 359,0,His,2030.23,2030.47,aligned,
 359,1,cat,2030.47,2031.01,aligned,
 359,2,is,2031.34,2031.52,aligned,
@@ -2466,8 +2466,8 @@ line,idx,word,start,end,status,confidence
 391,3,eck,2196.23,2196.62,aligned,96
 391,4,dy,2197.22,2197.34,aligned,57
 391,5,vel,2197.37,2197.55,aligned,32
-392,0,Just,2200.30,2200.57,aligned,54
-392,1,"say,",2200.57,2200.93,aligned,56
+392,0,Just,2200.30,2200.57,aligned,
+392,1,"say,",2200.57,2200.93,aligned,
 393,0,I,2201.90,2202.11,aligned,
 393,1,want,2202.26,2202.68,aligned,
 393,2,to,2202.68,2202.80,aligned,
@@ -2542,7 +2542,7 @@ line,idx,word,start,end,status,confidence
 403,0,No.,2265.31,2265.70,aligned,
 404,0,Hanel.,2268.86,2269.34,aligned,
 405,0,Hanel.,2270.03,2270.51,aligned,
-406,0,"Now,",2273.09,2273.57,aligned,98
+406,0,"Now,",2273.09,2273.57,aligned,
 407,0,But,2274.22,2274.37,aligned,
 407,1,I,2274.40,2274.52,aligned,
 407,2,want,2274.52,2274.91,aligned,
@@ -2699,8 +2699,8 @@ line,idx,word,start,end,status,confidence
 435,3,ta,2421.95,2422.07,aligned,95
 435,4,moddey,2422.07,2422.40,aligned,95
 435,5,doo,2422.70,2422.94,aligned,96
-436,0,Dog,2426.25,2426.61,aligned,46
-436,1,"black,",2426.61,2426.97,aligned,63
+436,0,Dog,2426.25,2426.61,aligned,
+436,1,"black,",2426.61,2426.97,aligned,
 437,0,But,2427.60,2427.75,aligned,
 437,1,her,2427.75,2427.84,aligned,
 437,2,cat's,2427.96,2428.50,aligned,

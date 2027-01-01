@@ -75,9 +75,9 @@ line,idx,word,start,end,status,confidence
 8,18,er,44.33,44.42,aligned,97
 8,19,radio,44.42,44.75,aligned,97
 8,20,vannin,44.75,45.08,aligned,97
-9,0,Am,45.32,45.74,aligned,97
-9,1,threejeig,45.74,46.37,aligned,96
-9,2,sheyadhoght,46.37,47.33,aligned,95
+9,0,Am,45.32,45.74,aligned,
+9,1,threejeig,45.74,46.37,aligned,
+9,2,sheyadhoght,46.37,47.33,aligned,
 10,0,claare,48.07,48.61,aligned,80
 10,1,vees,48.61,48.85,aligned,97
 10,2,goll,48.85,49.09,aligned,97
@@ -2766,9 +2766,9 @@ line,idx,word,start,end,status,confidence
 234,11,er,1258.14,1258.29,aligned,97
 234,12,radio,1258.29,1258.68,aligned,97
 234,13,vannin,1258.68,1259.07,aligned,96
-235,0,Am,1259.16,1259.52,aligned,97
-235,1,threejeig,1259.52,1260.15,aligned,96
-235,2,sheyadhoght,1260.15,1261.02,aligned,93
+235,0,Am,1259.16,1259.52,aligned,
+235,1,threejeig,1259.52,1260.15,aligned,
+235,2,sheyadhoght,1260.15,1261.02,aligned,
 236,0,fastyr,1262.53,1263.07,aligned,97
 236,1,jedoonee,1263.07,1263.85,aligned,96
 236,2,va,1263.85,1264.03,aligned,98
@@ -4377,8 +4377,8 @@ line,idx,word,start,end,status,confidence
 413,4,right,2081.85,2082.15,aligned,
 413,5,now,2082.15,2082.54,aligned,
 413,6,with,2082.75,2082.90,aligned,
-413,7,ayns,2083.62,2083.77,aligned,43
-413,8,ny,2083.77,2083.83,aligned,22
+413,7,ayns,2083.62,2083.77,aligned,
+413,8,ny,2083.77,2083.83,aligned,
 413,9,Superfast,2083.83,2084.49,aligned,
 413,10,Plus,2084.49,2084.70,aligned,
 413,11,Broadband.,2084.88,2085.54,aligned,

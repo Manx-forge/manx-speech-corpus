@@ -6,8 +6,8 @@ line,idx,word,start,end,status,confidence
 2,0,powered,2.07,2.43,aligned,
 2,1,by,2.46,2.70,aligned,
 2,2,shure,2.70,3.03,aligned,
-3,0,Ready,20.10,20.46,aligned,15
-3,1,over,20.46,20.58,aligned,38
+3,0,Ready,20.10,20.46,aligned,
+3,1,over,20.46,20.58,aligned,
 4,0,shoh,23.41,23.66,aligned,97
 4,1,diu,23.66,23.86,aligned,97
 4,2,kuse,23.86,24.25,aligned,97
@@ -449,7 +449,7 @@ line,idx,word,start,end,status,confidence
 53,1,the,312.63,312.78,aligned,
 53,2,Air,312.90,313.17,aligned,
 53,3,"Tonight,",313.17,313.77,aligned,
-53,4,liorish,314.01,314.46,aligned,95
+53,4,liorish,314.01,314.46,aligned,
 53,5,Phil,314.58,314.85,aligned,
 53,6,Collins.,314.85,315.36,aligned,
 54,0,eru,316.23,316.44,aligned,
@@ -459,7 +459,7 @@ line,idx,word,start,end,status,confidence
 55,1,Over,318.66,318.87,aligned,
 55,2,Troubled,318.87,319.26,aligned,
 55,3,"Water,",319.26,319.71,aligned,
-55,4,liorish,320.04,320.52,aligned,95
+55,4,liorish,320.04,320.52,aligned,
 55,5,Simon,320.61,321.09,aligned,
 55,6,Asgarfunkel.,321.15,321.90,aligned,
 56,0,as,322.71,323.07,aligned,
@@ -470,7 +470,7 @@ line,idx,word,start,end,status,confidence
 57,1,Balls,324.96,325.32,aligned,
 57,2,of,325.32,325.41,aligned,
 57,3,"Fire,",325.44,325.92,aligned,
-57,4,liorish,326.46,326.82,aligned,95
+57,4,liorish,326.46,326.82,aligned,
 57,5,Gerry,326.82,327.27,aligned,
 57,6,Lee,327.30,327.51,aligned,
 57,7,Lewis.,327.51,327.90,aligned,
@@ -899,7 +899,7 @@ line,idx,word,start,end,status,confidence
 116,0,yn,514.06,514.81,aligned,95
 116,1,cruinnaght,514.81,515.35,aligned,38
 117,0,yindys,515.74,516.10,aligned,65
-118,0,Billaragh,515.93,516.41,aligned,7
+118,0,Billaragh,515.93,516.41,aligned,
 119,0,bentyn,516.61,516.85,aligned,21
 119,1,da,516.85,516.97,aligned,18
 119,2,hene,517.18,517.42,aligned,44
@@ -2324,8 +2324,8 @@ line,idx,word,start,end,status,confidence
 263,11,island,1188.28,1188.52,aligned,
 263,12,from,1188.70,1188.82,aligned,
 263,13,just,1188.82,1189.03,aligned,
-263,14,mee,1189.93,1190.05,aligned,70
-263,15,dy.,1190.26,1190.32,aligned,65
+263,14,mee,1189.93,1190.05,aligned,
+263,15,dy.,1190.26,1190.32,aligned,
 264,0,So,1191.40,1191.58,aligned,
 264,1,don't,1191.73,1191.91,aligned,
 264,2,be,1191.91,1192.03,aligned,

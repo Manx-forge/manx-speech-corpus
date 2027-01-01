@@ -395,9 +395,9 @@ line,idx,word,start,end,status,confidence
 64,0,ta,446.89,447.17,aligned,60
 64,1,mee,447.17,447.76,aligned,59
 64,2,braew,447.76,448.21,aligned,88
-65,0,The,449.31,449.58,aligned,70
-65,1,first,450.00,450.30,aligned,18
-65,2,bee.,450.30,450.48,aligned,44
+65,0,The,449.31,449.58,aligned,
+65,1,first,450.00,450.30,aligned,
+65,2,bee.,450.30,450.48,aligned,
 66,0,heill,450.51,450.87,aligned,27
 66,1,the,451.32,451.41,aligned,30
 66,2,buggane,451.41,452.07,aligned,92
@@ -424,8 +424,8 @@ line,idx,word,start,end,status,confidence
 71,3,mie,464.30,464.51,aligned,64
 72,0,moghrey,465.68,465.95,aligned,46
 72,1,mie,466.31,466.40,aligned,54
-73,0,Moghreymie,466.40,466.76,aligned,4
-73,1,again.,466.91,467.18,aligned,50
+73,0,Moghreymie,466.40,466.76,aligned,
+73,1,again.,466.91,467.18,aligned,
 74,0,seose,468.33,468.90,aligned,62
 74,1,lesh,468.93,469.23,aligned,91
 74,2,doarn,469.23,469.62,aligned,40
@@ -1859,8 +1859,8 @@ line,idx,word,start,end,status,confidence
 220,4,right,1487.62,1487.92,aligned,
 220,5,now,1487.92,1488.31,aligned,
 220,6,with,1488.52,1488.67,aligned,
-220,7,va,1488.67,1488.73,aligned,71
-220,8,shoh,1488.73,1488.91,aligned,68
+220,7,va,1488.67,1488.73,aligned,
+220,8,shoh,1488.73,1488.91,aligned,
 220,9,Superfast,1489.60,1490.26,aligned,
 220,10,Plus,1490.26,1490.47,aligned,
 220,11,Broadband.,1490.65,1491.31,aligned,

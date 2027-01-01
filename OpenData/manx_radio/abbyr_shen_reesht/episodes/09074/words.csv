@@ -691,7 +691,7 @@ line,idx,word,start,end,status,confidence
 95,5,laccal,395.06,395.45,aligned,96
 96,0,s'cummey,396.34,396.76,aligned,95
 96,1,lhiams,396.79,397.15,aligned,95
-97,0,Really.,397.15,397.51,aligned,95
+97,0,Really.,397.15,397.51,aligned,
 98,0,foddee,397.54,397.75,aligned,86
 98,1,oo,397.75,397.84,aligned,90
 98,2,dys,397.84,398.02,aligned,96
@@ -1468,12 +1468,12 @@ line,idx,word,start,end,status,confidence
 216,7,scream,823.49,823.94,aligned,
 216,8,your,823.94,824.06,aligned,
 216,9,name?,824.06,824.48,aligned,
-217,0,Maral,825.00,825.24,aligned,38
-217,1,Strepe,825.24,825.87,aligned,17
-217,2,ayns,825.99,826.32,aligned,85
-217,3,Devil,826.68,826.95,aligned,74
-217,4,was,826.95,827.31,aligned,77
-217,5,Proddey,827.31,827.94,aligned,60
+217,0,Maral,825.00,825.24,aligned,
+217,1,Strepe,825.24,825.87,aligned,
+217,2,ayns,825.99,826.32,aligned,
+217,3,Devil,826.68,826.95,aligned,
+217,4,was,826.95,827.31,aligned,
+217,5,Proddey,827.31,827.94,aligned,
 218,0,magher,829.05,829.44,aligned,95
 218,1,miranda,829.71,830.22,aligned,94
 218,2,creestee,830.22,830.79,aligned,90
@@ -3696,7 +3696,7 @@ line,idx,word,start,end,status,confidence
 489,3,loayrt,1944.47,1944.77,aligned,92
 489,4,mychione,1944.95,1945.70,aligned,60
 489,5,ta,1945.70,1946.06,aligned,13
-490,0,"Pavement,",1945.78,1946.59,aligned,7
+490,0,"Pavement,",1945.78,1946.59,aligned,
 491,0,as,1948.33,1948.63,aligned,81
 491,1,ta,1949.23,1949.50,aligned,79
 491,2,mee,1949.50,1949.74,aligned,78
@@ -4289,8 +4289,8 @@ line,idx,word,start,end,status,confidence
 590,11,island,2328.39,2328.62,aligned,
 590,12,from,2328.80,2328.93,aligned,
 590,13,just,2328.93,2329.14,aligned,
-590,14,mee,2330.03,2330.16,aligned,65
-590,15,dy.,2330.49,2330.57,aligned,57
+590,14,mee,2330.03,2330.16,aligned,
+590,15,dy.,2330.49,2330.57,aligned,
 591,0,So,2331.51,2331.68,aligned,
 591,1,don't,2331.84,2332.01,aligned,
 591,2,be,2332.01,2332.14,aligned,

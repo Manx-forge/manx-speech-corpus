@@ -144,11 +144,11 @@ line,idx,word,start,end,status,confidence
 22,18,shinyn,94.94,95.27,aligned,62
 22,19,gra,95.36,95.59,aligned,70
 22,20,wheeyl,95.59,96.11,aligned,41
-23,0,Was,97.06,97.27,aligned,23
-23,1,"war,",97.33,97.81,aligned,40
-23,2,war,98.05,98.41,aligned,25
-23,3,and,98.62,98.71,aligned,43
-23,4,war.,99.01,99.10,aligned,26
+23,0,Was,97.06,97.27,aligned,
+23,1,"war,",97.33,97.81,aligned,
+23,2,war,98.05,98.41,aligned,
+23,3,and,98.62,98.71,aligned,
+23,4,war.,99.01,99.10,aligned,
 24,0,as,99.64,99.85,aligned,88
 24,1,as,100.00,100.27,aligned,35
 24,2,erlhiams,100.39,100.93,aligned,21

@@ -373,7 +373,7 @@ line,idx,word,start,end,status,confidence
 76,1,would,182.49,182.64,aligned,
 76,2,you,182.64,182.73,aligned,
 76,3,answer?,182.73,183.12,aligned,
-77,0,Yes.,183.56,184.06,aligned,16
+77,0,Yes.,183.56,184.06,aligned,
 78,0,"Yes,",183.60,184.11,aligned,
 78,1,it,184.74,184.86,aligned,
 78,2,was,184.86,184.98,aligned,
@@ -723,7 +723,7 @@ line,idx,word,start,end,status,confidence
 171,5,now?,353.61,354.00,aligned,
 172,0,c'raad,354.94,355.21,aligned,62
 172,1,t'ou,355.33,355.85,aligned,63
-173,0,Now,356.41,356.74,aligned,89
+173,0,Now,356.41,356.74,aligned,
 174,0,nish,357.02,357.44,aligned,88
 175,0,good,357.60,357.84,aligned,70
 175,1,c'raad,358.32,358.74,aligned,94
@@ -858,7 +858,7 @@ line,idx,word,start,end,status,confidence
 205,4,eh,435.45,435.63,aligned,97
 205,5,ayns,435.69,435.99,aligned,96
 205,6,ms,436.11,436.74,aligned,91
-206,0,"now,",438.43,438.76,aligned,91
+206,0,"now,",438.43,438.76,aligned,
 207,0,But,439.79,440.00,aligned,
 207,1,he,440.00,440.12,aligned,
 207,2,was,440.12,440.60,aligned,

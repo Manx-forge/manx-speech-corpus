@@ -19,8 +19,8 @@ line,idx,word,start,end,status,confidence
 3,1,c'raad,10.18,10.54,aligned,93
 3,2,t'ou,10.54,10.84,aligned,95
 3,3,cloie,10.84,11.23,aligned,95
-4,0,Watch,12.67,13.03,aligned,42
-4,1,play.,13.42,13.78,aligned,44
+4,0,Watch,12.67,13.03,aligned,
+4,1,play.,13.42,13.78,aligned,
 5,0,c'raad,15.04,15.40,aligned,89
 5,1,t'ou,15.49,15.82,aligned,73
 5,2,cloie,16.24,16.66,aligned,55
@@ -541,4 +541,4 @@ line,idx,word,start,end,status,confidence
 110,4,vel,278.89,279.44,aligned,97
 110,5,ad,279.52,279.82,aligned,89
 110,6,ching,279.92,280.21,aligned,90
-111,0,"Good,",280.41,280.71,aligned,25
+111,0,"Good,",280.41,280.71,aligned,

@@ -3,9 +3,9 @@ line,idx,word,start,end,status,confidence
 0,1,queig,1.21,1.54,aligned,96
 0,2,as,1.54,1.72,aligned,97
 0,3,feed,1.72,2.05,aligned,97
-1,0,Lesson,3.15,3.51,aligned,96
-1,1,twenty,3.51,3.93,aligned,76
-1,2,feie.,3.93,4.44,aligned,81
+1,0,Lesson,3.15,3.51,aligned,
+1,1,twenty,3.51,3.93,aligned,
+1,2,feie.,3.93,4.44,aligned,
 2,0,cre'n,6.83,7.07,aligned,96
 2,1,traa,7.07,7.34,aligned,81
 2,2,haink,7.34,7.61,aligned,94
@@ -157,7 +157,7 @@ line,idx,word,start,end,status,confidence
 33,0,va'n,100.98,101.25,aligned,84
 33,1,clag,101.25,101.67,aligned,72
 33,2,leah,101.67,101.97,aligned,59
-34,0,Scosoylagh.,102.02,102.80,aligned,55
+34,0,Scosoylagh.,102.02,102.80,aligned,
 35,0,cha,103.53,103.67,aligned,64
 35,1,row,103.67,103.89,aligned,61
 35,2,noadyr,103.89,104.42,aligned,87

@@ -261,7 +261,7 @@ line,idx,word,start,end,status,confidence
 21,18,almond,130.27,130.69,aligned,55
 22,0,shen,132.25,132.67,aligned,92
 22,1,aym,132.79,133.24,aligned,81
-23,0,"Well,",133.78,133.96,aligned,69
+23,0,"Well,",133.78,133.96,aligned,
 24,0,mekdor,135.32,135.80,aligned,18
 24,1,braagey,135.95,136.52,aligned,40
 24,2,lesh,136.73,137.12,aligned,89
@@ -316,7 +316,7 @@ line,idx,word,start,end,status,confidence
 31,10,clashtyn,161.83,162.22,aligned,96
 31,11,red,162.22,162.37,aligned,97
 31,12,ennagh,162.37,162.70,aligned,96
-32,0,migey.,164.10,164.49,aligned,21
+32,0,migey.,164.10,164.49,aligned,
 33,0,c'red,166.25,166.61,aligned,53
 33,1,ta,166.76,166.85,aligned,56
 33,2,goll,166.88,167.27,aligned,67
@@ -3282,7 +3282,7 @@ line,idx,word,start,end,status,confidence
 301,11,island,1613.34,1613.58,aligned,
 301,12,from,1613.73,1613.85,aligned,
 301,13,just,1613.85,1614.09,aligned,
-301,14,Ronsee.,1614.84,1615.08,aligned,6
+301,14,Ronsee.,1614.84,1615.08,aligned,
 302,0,So,1616.43,1616.64,aligned,
 302,1,don't,1616.76,1616.94,aligned,
 302,2,be,1616.94,1617.06,aligned,

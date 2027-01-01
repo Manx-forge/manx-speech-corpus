@@ -148,9 +148,9 @@ line,idx,word,start,end,status,confidence
 21,3,vrian,78.05,78.38,aligned,18
 21,4,eu,78.38,78.74,aligned,57
 22,0,vreh,81.58,82.06,aligned,9
-23,0,Erbre,82.84,83.30,aligned,15
-23,1,in,83.56,83.72,aligned,31
-23,2,"Ou,",84.14,84.64,aligned,31
+23,0,Erbre,82.84,83.30,aligned,
+23,1,in,83.56,83.72,aligned,
+23,2,"Ou,",84.14,84.64,aligned,
 24,0,son,85.39,85.72,aligned,94
 24,1,va,86.65,86.74,aligned,95
 24,2,tom,86.74,87.16,aligned,87

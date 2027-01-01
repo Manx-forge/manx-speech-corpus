@@ -555,8 +555,8 @@ line,idx,word,start,end,status,confidence
 51,7,dy,285.27,285.66,aligned,80
 51,8,earish,286.32,286.71,aligned,92
 51,9,shoh,286.71,287.13,aligned,94
-52,0,So,288.98,289.37,aligned,73
-52,1,we,289.37,289.55,aligned,55
+52,0,So,288.98,289.37,aligned,
+52,1,we,289.37,289.55,aligned,
 53,0,ver,291.36,291.63,aligned,95
 53,1,mayd,291.63,291.81,aligned,94
 53,2,shaghey,291.81,292.29,aligned,82
@@ -1869,10 +1869,10 @@ line,idx,word,start,end,status,confidence
 269,8,ny,1113.63,1113.81,aligned,97
 269,9,reddyn,1113.81,1114.17,aligned,96
 269,10,shoh,1114.17,1114.56,aligned,97
-270,0,What,1115.04,1115.31,aligned,31
-270,1,is,1115.34,1115.88,aligned,31
-270,2,in,1116.18,1116.33,aligned,96
-270,3,common?,1116.33,1116.87,aligned,96
+270,0,What,1115.04,1115.31,aligned,
+270,1,is,1115.34,1115.88,aligned,
+270,2,in,1116.18,1116.33,aligned,
+270,3,common?,1116.33,1116.87,aligned,
 271,0,c'red,1118.16,1118.46,aligned,96
 271,1,t'ou,1118.46,1118.94,aligned,96
 271,2,cosoylagh,1119.90,1120.80,aligned,95
@@ -1955,7 +1955,7 @@ line,idx,word,start,end,status,confidence
 292,3,doo,1195.41,1195.71,aligned,97
 293,0,moal,1196.94,1197.57,aligned,96
 294,0,moghrey,1197.69,1198.35,aligned,71
-295,0,Minnag.,1199.78,1200.43,aligned,57
+295,0,Minnag.,1199.78,1200.43,aligned,
 296,0,millish,1203.72,1204.44,aligned,96
 297,0,ny,1204.56,1204.74,aligned,91
 297,1,yinnagh,1204.86,1205.49,aligned,85
@@ -4616,7 +4616,7 @@ line,idx,word,start,end,status,confidence
 623,11,island,2642.93,2643.18,aligned,
 623,12,from,2643.36,2643.47,aligned,
 623,13,just,2643.47,2643.68,aligned,
-623,14,mee,2644.59,2644.70,aligned,70
+623,14,mee,2644.59,2644.70,aligned,
 624,0,dy,2646.05,2646.11,aligned,81
 625,0,So,2646.11,2646.24,aligned,
 625,1,don't,2646.39,2646.57,aligned,

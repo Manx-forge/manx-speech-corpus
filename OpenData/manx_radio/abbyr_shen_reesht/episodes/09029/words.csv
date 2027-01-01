@@ -760,7 +760,7 @@ line,idx,word,start,end,status,confidence
 85,1,ooilley,382.01,382.28,aligned,47
 85,2,foast,382.28,382.55,aligned,96
 85,3,gynsagh,382.55,383.00,aligned,95
-86,0,So,383.00,383.27,aligned,95
+86,0,So,383.00,383.27,aligned,
 87,0,ta,384.37,384.49,aligned,96
 87,1,reddyn,384.49,384.79,aligned,97
 87,2,myr,384.79,384.94,aligned,96
@@ -887,7 +887,7 @@ line,idx,word,start,end,status,confidence
 113,0,fastyr,470.57,470.90,aligned,95
 113,1,mie,470.90,471.17,aligned,97
 113,2,chris,471.17,471.50,aligned,92
-114,0,Now,471.59,472.01,aligned,94
+114,0,Now,471.59,472.01,aligned,
 115,0,elley,473.31,473.67,aligned,54
 115,1,y,473.79,473.85,aligned,96
 115,2,nah,473.85,474.18,aligned,97
@@ -2281,11 +2281,11 @@ line,idx,word,start,end,status,confidence
 344,4,tar,1305.60,1305.93,aligned,97
 344,5,stiagh,1305.93,1306.65,aligned,97
 344,6,ee,1306.98,1307.25,aligned,95
-345,0,ec,1308.89,1309.07,aligned,81
-345,1,set,1309.07,1309.40,aligned,82
-345,2,Light,1309.40,1309.85,aligned,80
-345,3,into,1310.24,1310.72,aligned,75
-345,4,Might.,1310.78,1311.17,aligned,75
+345,0,ec,1308.89,1309.07,aligned,
+345,1,set,1309.07,1309.40,aligned,
+345,2,Light,1309.40,1309.85,aligned,
+345,3,into,1310.24,1310.72,aligned,
+345,4,Might.,1310.78,1311.17,aligned,
 346,0,oddagh,1311.41,1311.77,aligned,96
 346,1,oo,1311.77,1311.89,aligned,97
 346,2,chyndaa,1311.89,1312.34,aligned,95
@@ -4052,7 +4052,7 @@ line,idx,word,start,end,status,confidence
 551,4,wyllin,2210.92,2211.34,aligned,63
 551,5,gheay,2211.34,2211.79,aligned,83
 551,6,ain,2211.79,2212.12,aligned,97
-552,0,Snob,2213.29,2213.92,aligned,31
+552,0,Snob,2213.29,2213.92,aligned,
 553,0,boayl,2213.83,2214.25,aligned,59
 553,1,ren,2214.43,2214.61,aligned,87
 553,2,eh,2214.61,2214.73,aligned,32
@@ -4168,8 +4168,8 @@ line,idx,word,start,end,status,confidence
 564,4,right,2268.36,2268.66,aligned,
 564,5,now,2268.66,2269.05,aligned,
 564,6,with,2269.26,2269.41,aligned,
-564,7,va,2269.41,2269.47,aligned,59
-564,8,shoh,2269.47,2269.65,aligned,56
+564,7,va,2269.41,2269.47,aligned,
+564,8,shoh,2269.47,2269.65,aligned,
 564,9,Superfast,2270.34,2271.00,aligned,
 564,10,Plus,2271.00,2271.21,aligned,
 564,11,Broadband.,2271.39,2272.08,aligned,
@@ -4187,8 +4187,8 @@ line,idx,word,start,end,status,confidence
 565,11,island,2276.07,2276.31,aligned,
 565,12,from,2276.46,2276.58,aligned,
 565,13,just,2276.58,2276.82,aligned,
-565,14,mee,2276.82,2276.94,aligned,73
-565,15,dy.,2276.94,2277.03,aligned,13
+565,14,mee,2276.82,2276.94,aligned,
+565,15,dy.,2276.94,2277.03,aligned,
 566,0,So,2277.27,2277.42,aligned,
 566,1,don't,2279.49,2279.67,aligned,
 566,2,be,2279.67,2279.79,aligned,

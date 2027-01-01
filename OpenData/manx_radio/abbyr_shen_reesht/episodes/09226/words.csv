@@ -3054,8 +3054,8 @@ line,idx,word,start,end,status,confidence
 313,0,lucky,1547.55,1547.94,aligned,9
 313,1,beggey,1547.97,1548.33,aligned,42
 314,0,daunleyn,1548.33,1548.87,aligned,38
-315,0,Little,1549.35,1549.65,aligned,42
-315,1,Mice.,1549.65,1550.01,aligned,9
+315,0,Little,1549.35,1549.65,aligned,
+315,1,Mice.,1549.65,1550.01,aligned,
 316,0,va,1550.01,1550.13,aligned,10
 316,1,daunsin,1550.13,1550.64,aligned,7
 316,2,as,1551.09,1551.27,aligned,49
@@ -4564,8 +4564,8 @@ line,idx,word,start,end,status,confidence
 450,4,right,2259.49,2259.76,aligned,
 450,5,now,2259.76,2260.18,aligned,
 450,6,with,2260.39,2260.55,aligned,
-450,7,shoh,2260.55,2260.76,aligned,36
-450,8,as,2260.76,2260.84,aligned,84
+450,7,shoh,2260.55,2260.76,aligned,
+450,8,as,2260.76,2260.84,aligned,
 450,9,Superfast,2261.45,2262.14,aligned,
 450,10,Plus,2262.14,2262.41,aligned,
 450,11,Broadband.,2262.53,2263.18,aligned,

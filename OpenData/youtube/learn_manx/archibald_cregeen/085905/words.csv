@@ -2,11 +2,11 @@ line,idx,word,start,end,status,confidence
 0,0,s'mie,4.43,5.00,aligned,52
 1,0,sleeragh,8.03,8.75,aligned,10
 2,0,fraggym,11.52,11.94,aligned,35
-3,0,smissagh,15.25,15.82,aligned,23
+3,0,smissagh,15.25,15.82,aligned,
 4,0,accyrys,19.20,19.83,aligned,46
 5,0,boddagh,22.74,23.16,aligned,90
 6,0,fannaghtagh,26.60,27.38,aligned,34
-7,0,Gaveigey,29.93,30.56,aligned,41
+7,0,Gaveigey,29.93,30.56,aligned,
 8,0,mooaraghey,33.61,34.09,aligned,74
 9,0,noid,37.27,37.69,aligned,67
 9,1,ny,37.72,37.87,aligned,66
@@ -14,8 +14,8 @@ line,idx,word,start,end,status,confidence
 10,0,markymjeelym,40.75,41.71,aligned,39
 11,0,scammyltagh,44.58,45.30,aligned,91
 12,0,scarr,48.07,48.58,aligned,17
-13,0,Amglass.,51.56,52.31,aligned,47
-14,0,Tappag,55.44,55.91,aligned,55
+13,0,Amglass.,51.56,52.31,aligned,
+14,0,Tappag,55.44,55.91,aligned,
 15,0,sayntoilagh,58.24,59.12,aligned,76
 16,0,sthowran,62.27,63.02,aligned,68
 17,0,boiraneys,66.11,66.86,aligned,48
@@ -25,7 +25,7 @@ line,idx,word,start,end,status,confidence
 20,0,slattyr,77.38,77.95,aligned,18
 21,0,tweet,80.74,81.16,aligned,14
 22,0,ronniaght,84.57,85.11,aligned,59
-23,0,Ynsaghliorey,88.14,89.25,aligned,17
+23,0,Ynsaghliorey,88.14,89.25,aligned,
 24,0,beishtyn,91.76,92.24,aligned,18
 25,0,lewin,95.35,95.59,aligned,39
 26,0,creeblagh,98.83,99.49,aligned,11

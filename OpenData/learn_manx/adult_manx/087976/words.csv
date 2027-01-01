@@ -13,7 +13,7 @@ line,idx,word,start,end,status,confidence
 2,6,lessoon,9.19,9.55,aligned,73
 2,7,ny,9.55,9.61,aligned,77
 2,8,ghaa-yeig,9.61,10.18,aligned,93
-3,0,Lesson?,10.75,11.11,aligned,62
+3,0,Lesson?,10.75,11.11,aligned,
 4,0,How,13.04,13.20,aligned,
 4,1,would,13.20,13.35,aligned,
 4,2,you,13.35,13.44,aligned,
@@ -1647,7 +1647,7 @@ line,idx,word,start,end,status,confidence
 272,1,would,1246.44,1246.59,aligned,
 272,2,you,1246.59,1246.68,aligned,
 272,3,ask?,1246.71,1247.07,aligned,
-273,0,Well.,1247.67,1248.06,aligned,67
+273,0,Well.,1247.67,1248.06,aligned,
 274,0,Where,1247.78,1247.93,aligned,
 274,1,will,1247.93,1248.11,aligned,
 274,2,you,1248.11,1248.26,aligned,

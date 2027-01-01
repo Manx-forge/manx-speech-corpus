@@ -62,8 +62,8 @@ line,idx,word,start,end,status,confidence
 15,1,lieh,44.31,44.64,aligned,91
 15,2,ard-lurg,44.64,45.21,aligned,42
 15,3,jees,45.27,45.81,aligned,84
-16,0,It's,46.50,46.65,aligned,60
-16,1,"late,",46.65,47.04,aligned,75
+16,0,It's,46.50,46.65,aligned,
+16,1,"late,",46.65,47.04,aligned,
 17,0,It's,50.23,50.47,aligned,
 17,1,late.,50.47,50.86,aligned,
 18,0,te,51.76,52.00,aligned,

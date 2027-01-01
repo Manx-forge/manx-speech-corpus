@@ -990,7 +990,7 @@ line,idx,word,start,end,status,confidence
 95,0,bree,1310.29,1310.47,aligned,34
 96,0,son,1314.37,1314.61,aligned,50
 96,1,ta,1314.91,1315.00,aligned,60
-97,0,Oh,1317.35,1317.47,aligned,29
+97,0,Oh,1317.35,1317.47,aligned,
 98,0,oh,1326.43,1326.61,aligned,27
 98,1,bee,1326.61,1326.70,aligned,54
 98,2,bea,1326.70,1326.79,aligned,33
@@ -999,7 +999,7 @@ line,idx,word,start,end,status,confidence
 99,2,goll,1344.76,1344.88,aligned,28
 100,0,sallid,1346.31,1346.49,aligned,11
 100,1,goll,1347.03,1347.18,aligned,50
-101,0,Baby.,1347.84,1347.99,aligned,44
+101,0,Baby.,1347.84,1347.99,aligned,
 102,0,sallid,1350.72,1350.96,aligned,11
 102,1,goll,1350.96,1351.08,aligned,57
 103,0,kys,1351.59,1351.77,aligned,17
@@ -2694,11 +2694,11 @@ line,idx,word,start,end,status,confidence
 331,1,mee,2325.55,2325.88,aligned,96
 331,2,ayns,2326.12,2326.39,aligned,23
 331,3,liverpool,2326.39,2326.96,aligned,17
-332,0,Get,2327.26,2327.53,aligned,73
-332,1,mee,2327.53,2327.71,aligned,24
-332,2,out,2327.71,2327.95,aligned,73
-332,3,of,2327.95,2328.07,aligned,75
-332,4,here.,2328.07,2328.34,aligned,95
+332,0,Get,2327.26,2327.53,aligned,
+332,1,mee,2327.53,2327.71,aligned,
+332,2,out,2327.71,2327.95,aligned,
+332,3,of,2327.95,2328.07,aligned,
+332,4,here.,2328.07,2328.34,aligned,
 333,0,honnick,2328.67,2328.91,aligned,94
 333,1,mish,2328.91,2329.15,aligned,94
 333,2,shen,2329.15,2329.39,aligned,95
@@ -3087,7 +3087,7 @@ line,idx,word,start,end,status,confidence
 377,0,jim,2701.97,2702.27,aligned,69
 377,1,dty,2702.36,2702.45,aligned,75
 377,2,vraar,2702.45,2702.87,aligned,89
-378,0,"Oh,",2703.35,2703.56,aligned,56
+378,0,"Oh,",2703.35,2703.56,aligned,
 379,0,va,2704.35,2704.44,aligned,82
 379,1,shen,2704.44,2704.68,aligned,95
 379,2,ooilley,2704.68,2705.01,aligned,94

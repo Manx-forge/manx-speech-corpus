@@ -736,8 +736,8 @@ line,idx,word,start,end,status,confidence
 121,6,cragh,430.98,431.34,aligned,81
 121,7,ad,431.34,431.43,aligned,84
 121,8,aile,431.43,431.91,aligned,96
-122,0,Tick,433.21,433.57,aligned,58
-122,1,t'oc,433.57,433.93,aligned,71
+122,0,Tick,433.21,433.57,aligned,
+122,1,t'oc,433.57,433.93,aligned,
 123,0,ayns,437.58,438.06,aligned,59
 124,0,Filmin'.,439.28,439.94,aligned,
 125,0,as,441.13,441.43,aligned,97
@@ -2128,7 +2128,7 @@ line,idx,word,start,end,status,confidence
 343,1,are,1290.87,1290.99,aligned,
 343,2,the,1290.99,1291.11,aligned,
 343,3,key.,1291.14,1291.62,aligned,
-344,0,Phatroon?,1292.57,1293.29,aligned,20
+344,0,Phatroon?,1292.57,1293.29,aligned,
 345,0,quoi,1294.16,1294.37,aligned,92
 345,1,jeu,1294.37,1294.61,aligned,96
 345,2,shen,1294.61,1294.85,aligned,97
@@ -2786,7 +2786,7 @@ line,idx,word,start,end,status,confidence
 435,4,mychione,1646.05,1646.41,aligned,96
 435,5,abbyr,1646.41,1646.71,aligned,96
 436,0,shiaght,1648.29,1648.74,aligned,75
-437,0,Dockle.,1649.89,1650.49,aligned,46
+437,0,Dockle.,1649.89,1650.49,aligned,
 438,0,abbyr,1650.88,1651.34,aligned,82
 438,1,magh,1651.34,1651.93,aligned,76
 439,0,dy,1652.62,1652.71,aligned,85
@@ -3206,7 +3206,7 @@ line,idx,word,start,end,status,confidence
 510,3,shen,1902.91,1903.24,aligned,97
 510,4,ayns,1903.30,1903.84,aligned,97
 510,5,s'lheeish,1903.93,1904.53,aligned,89
-511,0,"Now,",1907.15,1907.55,aligned,93
+511,0,"Now,",1907.15,1907.55,aligned,
 512,0,queshtan,1909.29,1909.70,aligned,70
 512,1,nee,1909.70,1910.28,aligned,80
 512,2,ayns,1910.61,1910.85,aligned,96

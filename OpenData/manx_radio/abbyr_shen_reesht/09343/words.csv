@@ -2550,7 +2550,7 @@ line,idx,word,start,end,status,confidence
 209,9,reesht,1158.54,1158.93,aligned,97
 210,0,slane,1159.14,1159.50,aligned,97
 210,1,ayd,1159.50,1159.71,aligned,96
-211,0,Well.,1163.39,1163.51,aligned,15
+211,0,Well.,1163.39,1163.51,aligned,
 212,0,Don't,1165.63,1165.81,aligned,
 212,1,sit,1166.05,1166.14,aligned,
 212,2,in,1166.14,1166.26,aligned,
@@ -2564,8 +2564,8 @@ line,idx,word,start,end,status,confidence
 213,4,right,1168.54,1168.81,aligned,
 213,5,now,1168.81,1169.23,aligned,
 213,6,with,1169.41,1169.56,aligned,
-213,7,shoh,1169.56,1169.80,aligned,68
-213,8,as,1169.80,1169.89,aligned,84
+213,7,shoh,1169.56,1169.80,aligned,
+213,8,as,1169.80,1169.89,aligned,
 213,9,Superfast,1170.49,1171.15,aligned,
 213,10,Plus,1171.15,1171.51,aligned,
 213,11,Broadband.,1171.51,1172.23,aligned,
@@ -2583,8 +2583,8 @@ line,idx,word,start,end,status,confidence
 214,11,island,1176.22,1176.46,aligned,
 214,12,from,1176.61,1176.73,aligned,
 214,13,just,1176.73,1176.97,aligned,
-214,14,ny,1177.66,1177.81,aligned,8
-214,15,slane.,1178.62,1178.80,aligned,6
+214,14,ny,1177.66,1177.81,aligned,
+214,15,slane.,1178.62,1178.80,aligned,
 215,0,So,1179.31,1179.52,aligned,
 215,1,don't,1179.64,1179.82,aligned,
 215,2,be,1179.82,1179.97,aligned,

@@ -780,7 +780,7 @@ line,idx,word,start,end,status,confidence
 75,5,king,414.26,414.65,aligned,97
 75,6,sy,414.65,414.77,aligned,97
 75,7,vlein,414.77,415.16,aligned,88
-76,0,section.,424.58,425.15,aligned,52
+76,0,section.,424.58,425.15,aligned,
 77,0,feiyr,425.15,425.63,aligned,81
 77,1,veih,425.63,425.90,aligned,85
 78,0,king,425.95,426.22,aligned,46
@@ -1808,8 +1808,8 @@ line,idx,word,start,end,status,confidence
 203,9,taste,,,unaligned,
 203,10,of,,,unaligned,
 203,11,her,,,unaligned,
-203,12,Kys,,,unaligned,38
-204,0,ta'n,,,unaligned,36
+203,12,Kys,,,unaligned,
+204,0,ta'n,,,unaligned,
 204,1,a,,,unaligned,
 204,2,girl,,,unaligned,
 204,3,just,,,unaligned,

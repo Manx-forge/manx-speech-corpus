@@ -26,8 +26,8 @@ line,idx,word,start,end,status,confidence
 1,6,"1974,",10.23,10.29,aligned,
 1,7,a,11.94,12.03,aligned,
 1,8,Dürer,12.03,12.57,aligned,
-2,0,"Lenvein,",13.93,14.47,aligned,24
-2,1,"Park,",14.47,14.98,aligned,77
+2,0,"Lenvein,",13.93,14.47,aligned,
+2,1,"Park,",14.47,14.98,aligned,
 3,0,mouraun,16.23,16.74,aligned,11
 3,1,isle,16.89,17.13,aligned,62
 3,2,of,17.13,17.19,aligned,66
@@ -185,7 +185,7 @@ line,idx,word,start,end,status,confidence
 28,1,yn,117.42,117.54,aligned,95
 28,2,ayr,117.60,117.78,aligned,64
 28,3,echey,118.11,118.53,aligned,94
-29,0,Edgar.,118.83,119.34,aligned,66
+29,0,Edgar.,118.83,119.34,aligned,
 30,0,phoose,120.51,121.02,aligned,66
 30,1,yn,121.08,121.23,aligned,95
 30,2,ree,121.23,121.62,aligned,95

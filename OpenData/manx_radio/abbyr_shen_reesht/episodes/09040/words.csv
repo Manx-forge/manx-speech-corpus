@@ -3213,7 +3213,7 @@ line,idx,word,start,end,status,confidence
 440,5,three,1966.47,1966.92,aligned,46
 440,6,skeealyn,1968.03,1968.57,aligned,67
 440,7,ain,1968.57,1968.87,aligned,96
-441,0,Lenin.,1970.73,1971.33,aligned,63
+441,0,Lenin.,1970.73,1971.33,aligned,
 442,0,yn,1972.35,1972.68,aligned,97
 442,1,shalmane,1972.86,1973.55,aligned,90
 443,0,Shotton,1974.87,1975.53,aligned,
@@ -3262,7 +3262,7 @@ line,idx,word,start,end,status,confidence
 452,2,jannoo,2007.23,2007.47,aligned,78
 452,3,siyr,2007.47,2007.92,aligned,81
 452,4,er,2008.64,2008.76,aligned,29
-453,0,Lenin.,2009.50,2009.95,aligned,77
+453,0,Lenin.,2009.50,2009.95,aligned,
 454,0,yn,2009.95,2010.10,aligned,81
 454,1,shalmane,2010.10,2010.94,aligned,95
 454,2,shiaghtin,2011.51,2012.08,aligned,94
@@ -3504,7 +3504,7 @@ line,idx,word,start,end,status,confidence
 489,1,veanagh,2127.71,2128.34,aligned,88
 489,2,yn,2128.43,2128.58,aligned,90
 489,3,arree,2128.58,2129.09,aligned,63
-490,0,Immannt,2130.89,2131.61,aligned,15
+490,0,Immannt,2130.89,2131.61,aligned,
 491,0,mee,2132.88,2133.24,aligned,92
 491,1,ny,2133.24,2133.39,aligned,97
 491,2,mannan,2133.39,2133.87,aligned,96
@@ -5038,8 +5038,8 @@ line,idx,word,start,end,status,confidence
 625,4,right,2840.05,2840.35,aligned,
 625,5,now,2840.35,2840.74,aligned,
 625,6,with,2840.95,2841.10,aligned,
-625,7,va,2841.10,2841.16,aligned,52
-625,8,"shoh,",2841.16,2841.34,aligned,52
+625,7,va,2841.10,2841.16,aligned,
+625,8,"shoh,",2841.16,2841.34,aligned,
 625,9,Superfast,2842.03,2842.69,aligned,
 625,10,Plus,2842.69,2842.90,aligned,
 625,11,Broadband.,2843.08,2843.77,aligned,
@@ -5057,8 +5057,8 @@ line,idx,word,start,end,status,confidence
 626,11,island,2847.76,2848.00,aligned,
 626,12,from,2848.15,2848.27,aligned,
 626,13,just,2848.27,2848.48,aligned,
-626,14,mee,2849.41,2849.50,aligned,73
-626,15,dy.,2849.86,2849.95,aligned,16
+626,14,mee,2849.41,2849.50,aligned,
+626,15,dy.,2849.86,2849.95,aligned,
 627,0,So,2850.85,2851.06,aligned,
 627,1,don't,2851.18,2851.36,aligned,
 627,2,be,2851.36,2851.48,aligned,

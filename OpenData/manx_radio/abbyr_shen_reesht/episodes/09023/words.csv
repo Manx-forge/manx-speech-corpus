@@ -1597,7 +1597,7 @@ line,idx,word,start,end,status,confidence
 252,0,vannin,891.31,891.64,aligned,56
 253,0,t'ou,891.64,891.91,aligned,59
 253,1,charles,891.91,892.42,aligned,49
-254,0,Charles.,893.25,893.64,aligned,64
+254,0,Charles.,893.25,893.64,aligned,
 255,0,ta,893.64,893.76,aligned,96
 255,1,mac,893.76,894.03,aligned,97
 255,2,laccal,894.03,894.39,aligned,96
@@ -3333,8 +3333,8 @@ line,idx,word,start,end,status,confidence
 453,11,island,1729.52,1729.76,aligned,
 453,12,from,1729.94,1730.06,aligned,
 453,13,just,1730.06,1730.27,aligned,
-453,14,ayns,1730.33,1730.45,aligned,54
-453,15,yn.,1730.45,1730.51,aligned,28
+453,14,ayns,1730.33,1730.45,aligned,
+453,15,yn.,1730.45,1730.51,aligned,
 454,0,So,1730.75,1730.87,aligned,
 454,1,don't,1732.97,1733.15,aligned,
 454,2,be,1733.15,1733.27,aligned,

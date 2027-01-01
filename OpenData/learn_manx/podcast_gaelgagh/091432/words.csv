@@ -64,7 +64,7 @@ line,idx,word,start,end,status,confidence
 10,6,you're,28.34,28.57,aligned,
 10,7,not,28.57,28.73,aligned,
 10,8,a,28.73,28.79,aligned,
-10,9,butty?,28.79,29.09,aligned,19
+10,9,butty?,28.79,29.09,aligned,
 11,0,cha,30.41,30.53,aligned,90
 11,1,nee,30.53,30.83,aligned,72
 11,2,butty,30.83,31.19,aligned,19
@@ -123,7 +123,7 @@ line,idx,word,start,end,status,confidence
 23,0,What,49.66,49.78,aligned,
 23,1,about,49.78,49.94,aligned,
 23,2,you?,49.94,50.02,aligned,
-24,0,But,50.23,50.53,aligned,70
+24,0,But,50.23,50.53,aligned,
 25,0,Good.,51.20,51.44,aligned,
 26,0,In,51.95,52.01,aligned,
 26,1,a,52.01,52.04,aligned,
@@ -173,7 +173,7 @@ line,idx,word,start,end,status,confidence
 39,0,ayms,84.46,84.79,aligned,30
 39,1,she,84.91,85.21,aligned,97
 39,2,gobbag,85.21,85.69,aligned,97
-40,0,heeast.,87.89,88.42,aligned,14
+40,0,heeast.,87.89,88.42,aligned,
 41,0,gobbag,89.20,89.56,aligned,89
 42,0,she,91.99,92.38,aligned,94
 42,1,gobbag,92.47,92.95,aligned,91
@@ -507,8 +507,8 @@ line,idx,word,start,end,status,confidence
 122,8,and,279.07,279.46,aligned,94
 122,9,cha,279.52,279.67,aligned,94
 122,10,nee,279.67,279.97,aligned,94
-123,0,"Yes,",280.94,281.30,aligned,31
-123,1,"she,",281.42,281.90,aligned,70
+123,0,"Yes,",280.94,281.30,aligned,
+123,1,"she,",281.42,281.90,aligned,
 124,0,now,282.75,283.11,aligned,40
 124,1,cha,283.38,283.53,aligned,94
 124,2,nee,283.53,283.98,aligned,92
@@ -641,9 +641,9 @@ line,idx,word,start,end,status,confidence
 153,4,ayns,347.44,347.74,aligned,96
 153,5,doolish,347.74,348.31,aligned,96
 153,6,as,348.94,349.21,aligned,97
-154,0,is,350.32,350.50,aligned,84
-154,1,here,350.50,350.74,aligned,41
-154,2,but,350.74,351.04,aligned,60
+154,0,is,350.32,350.50,aligned,
+154,1,here,350.50,350.74,aligned,
+154,2,but,350.74,351.04,aligned,
 155,0,nuy,354.42,354.84,aligned,59
 155,1,butty,354.93,355.32,aligned,28
 155,2,ee,355.41,355.62,aligned,63
@@ -766,7 +766,7 @@ line,idx,word,start,end,status,confidence
 182,3,mie,409.46,409.76,aligned,97
 182,4,dy,409.76,409.88,aligned,97
 182,5,liooar,409.88,410.30,aligned,96
-183,0,Now,410.51,410.75,aligned,42
-183,1,she,410.84,411.02,aligned,17
-183,2,is,411.02,411.17,aligned,16
-183,3,ok.,411.17,411.32,aligned,27
+183,0,Now,410.51,410.75,aligned,
+183,1,she,410.84,411.02,aligned,
+183,2,is,411.02,411.17,aligned,
+183,3,ok.,411.17,411.32,aligned,

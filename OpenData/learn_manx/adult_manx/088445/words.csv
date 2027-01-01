@@ -12,8 +12,8 @@ line,idx,word,start,end,status,confidence
 1,8,Zoon,4.92,5.37,aligned,
 1,9,Shach,5.37,5.84,aligned,
 1,10,Jegg.,5.84,6.17,aligned,
-2,0,Lesson,6.89,7.20,aligned,65
-2,1,seventeen.,7.20,7.97,aligned,66
+2,0,Lesson,6.89,7.20,aligned,
+2,1,seventeen.,7.20,7.97,aligned,
 3,0,How,10.19,10.34,aligned,
 3,1,would,10.34,10.52,aligned,
 3,2,you,10.52,10.61,aligned,
@@ -1124,7 +1124,7 @@ line,idx,word,start,end,status,confidence
 221,1,would,1014.27,1014.45,aligned,
 221,2,you,1014.45,1014.54,aligned,
 221,3,say?,1014.54,1015.11,aligned,
-222,0,Top,1016.09,1016.36,aligned,31
+222,0,Top,1016.09,1016.36,aligned,
 223,0,mullagh,1022.23,1023.16,aligned,90
 224,0,mullagh,1023.85,1024.78,aligned,89
 225,0,How,1026.07,1026.22,aligned,

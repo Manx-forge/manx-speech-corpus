@@ -283,10 +283,10 @@ line,idx,word,start,end,status,confidence
 28,1,clarkson,135.13,135.56,aligned,95
 28,2,ayns,136.00,136.28,aligned,54
 28,3,here,136.28,136.43,aligned,81
-29,0,Good,136.43,136.54,aligned,81
-29,1,afternoon,136.54,137.06,aligned,95
-29,2,to,137.06,137.18,aligned,83
-29,3,him.,137.18,137.44,aligned,82
+29,0,Good,136.43,136.54,aligned,
+29,1,afternoon,136.54,137.06,aligned,
+29,2,to,137.06,137.18,aligned,
+29,3,him.,137.18,137.44,aligned,
 30,0,dy,138.04,138.10,aligned,97
 30,1,beagh,138.10,138.41,aligned,96
 30,2,jeremy,138.41,138.76,aligned,96
@@ -367,7 +367,7 @@ line,idx,word,start,end,status,confidence
 38,6,are,167.12,167.21,aligned,
 38,7,you,167.21,167.30,aligned,
 38,8,doing,167.30,167.60,aligned,
-38,9,Yeesey?,167.60,167.93,aligned,57
+38,9,Yeesey?,167.60,167.93,aligned,
 39,0,If,172.80,172.89,aligned,
 39,1,Tony,172.92,173.22,aligned,
 39,2,Brown,173.22,173.49,aligned,
@@ -379,7 +379,7 @@ line,idx,word,start,end,status,confidence
 39,8,to,174.51,174.60,aligned,
 39,9,"him,",174.60,174.84,aligned,
 39,10,how,174.96,175.11,aligned,
-39,11,Jedoonee?,175.11,175.62,aligned,54
+39,11,Jedoonee?,175.11,175.62,aligned,
 40,0,as,175.62,175.68,aligned,61
 41,0,dy,177.22,177.28,aligned,94
 41,1,beagh,177.28,177.55,aligned,96

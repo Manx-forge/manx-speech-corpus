@@ -11,8 +11,8 @@ line,idx,word,start,end,status,confidence
 1,7,jees,4.54,4.99,aligned,95
 1,8,lessoon,4.99,5.47,aligned,88
 1,9,feed,5.47,6.01,aligned,
-2,0,Lesson,6.75,7.08,aligned,59
-2,1,twenty.,7.08,7.62,aligned,86
+2,0,Lesson,6.75,7.08,aligned,
+2,1,twenty.,7.08,7.62,aligned,
 3,0,How,9.73,9.88,aligned,
 3,1,would,9.88,10.09,aligned,
 3,2,you,10.09,10.18,aligned,
@@ -135,7 +135,7 @@ line,idx,word,start,end,status,confidence
 27,7,two?,95.34,95.70,aligned,
 28,0,One's,96.38,96.73,aligned,
 28,1,called,96.73,97.22,aligned,
-28,2,"Breeshey,",97.31,97.91,aligned,87
+28,2,"Breeshey,",97.31,97.91,aligned,
 28,3,and,98.20,98.47,aligned,
 28,4,one's,98.69,98.98,aligned,
 28,5,called,98.98,99.50,aligned,
@@ -1583,8 +1583,8 @@ line,idx,word,start,end,status,confidence
 244,10,aym,1177.42,1177.60,aligned,97
 244,11,kionnagh,1177.60,1178.02,aligned,92
 244,12,dauesyn,1178.02,1178.53,aligned,80
-245,0,Just,1181.20,1181.41,aligned,69
-245,1,"say,",1181.41,1181.77,aligned,62
+245,0,Just,1181.20,1181.41,aligned,
+245,1,"say,",1181.41,1181.77,aligned,
 246,0,You've,1182.52,1182.70,aligned,
 246,1,been,1182.70,1182.88,aligned,
 246,2,eating,1182.88,1183.15,aligned,
@@ -2755,8 +2755,8 @@ line,idx,word,start,end,status,confidence
 407,6,ching,2125.61,2125.94,aligned,97
 407,7,as,2125.94,2126.12,aligned,97
 407,8,geayagh,2126.12,2126.66,aligned,96
-408,0,Just,2128.06,2128.24,aligned,72
-408,1,"say,",2128.24,2128.60,aligned,82
+408,0,Just,2128.06,2128.24,aligned,
+408,1,"say,",2128.24,2128.60,aligned,
 409,0,How,2129.96,2130.08,aligned,
 409,1,would,2130.08,2130.23,aligned,
 409,2,you,2130.23,2130.32,aligned,

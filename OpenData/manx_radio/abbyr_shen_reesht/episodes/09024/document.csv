@@ -20,14 +20,14 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09024-s019,Speaker 4,granganagh,Granganagh.,,64.57,65.41,asr,80,64.57,65.41
 09024-s020,Speaker 4,cre'n fa tou granganagh,Cre'n fa tou granganagh,,65.80,67.12,asr,86,65.80,67.12
 09024-s021,Speaker 2,theihll,Theihll?,,69.23,69.68,asr,42,69.23,69.68
-09024-s022,Speaker 4,"Well,","Well,",en,70.24,70.66,asr,31,70.24,70.66
+09024-s022,Speaker 4,"Well,","Well,",en,70.24,70.66,asr,,70.24,70.66
 09024-s023,Speaker 4,well neesht,"well, neesht.",,72.07,73.42,asr,94,72.07,73.42
 09024-s024,Speaker 4,bollagh screeuyn ve ayns shoh va ginsh dooin,Bollagh screeuyn ve ayns shoh va ginsh dooin,,77.41,80.41,asr,85,77.41,80.41
 09024-s025,Speaker 4,cre'n traa as cre'n laa v'ayn,cre'n traa as cre'n laa v'ayn.,,82.72,84.55,asr,97,82.72,84.55
 09024-s026,Speaker 4,agh cha nel eh,Agh cha nel eh,,84.55,85.12,asr,91,84.55,85.12
 09024-s027,Speaker 2,mie,Mie.,,85.83,86.00,asr,24,85.83,86.00
 09024-s028,Speaker 4,cha nel eh gobbraghey t'eh gra shoh,Cha nel eh gobbraghey t'eh gra shoh.,,86.13,87.96,asr,60,86.13,87.96
-09024-s029,Speaker 2,Oh,Oh,en,88.05,88.23,asr,16,88.05,88.23
+09024-s029,Speaker 2,Oh,Oh,en,88.05,88.23,asr,,88.05,88.23
 09024-s030,Speaker 4,vel eh ta gra ayns shoh c'red ta shen,"Vel eh, ta gra ayns shoh C'red ta shen?",,88.17,92.04,asr,82,88.17,92.04
 09024-s031,Speaker 4,jeheiney,Jeheiney?,,92.46,93.21,asr,95,92.46,93.21
 09024-s032,Speaker 4,jeheiney,Jeheiney?,,93.87,94.50,asr,95,93.87,94.50
@@ -66,13 +66,13 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09024-s065,Speaker 2,agh er yn oyr nagh vel dulliag erbee er nakin ennagh jeeaghyn jiass,"Agh, er yn oyr nagh vel dulliag erbee er nakin ennagh jeeaghyn jiass",,174.22,178.90,asr,82,174.22,178.90
 09024-s066,Speaker 4,t'ou fakin,T'ou fakin,,178.93,179.56,asr,43,178.93,179.56
 09024-s067,Speaker 2,veih'n jalloo,Veih'n jalloo.,,179.97,182.25,asr,42,179.97,182.25
-09024-s068,Speaker 2,Filley at.,Filley at.,en,182.54,183.03,asr,34,182.54,183.03
+09024-s068,Speaker 2,Filley at.,Filley at.,en,182.54,183.03,asr,,182.54,183.03
 09024-s069,Speaker 4,t'ou feer ghraih,T'ou feer ghraih,,184.03,186.25,asr,52,184.03,186.25
 09024-s070,Speaker 2,brick,Brick.,,185.98,186.28,asr,23,185.98,186.28
 09024-s071,Speaker 2,shen eh,Shen eh.,,186.67,187.09,asr,68,186.67,187.09
 09024-s072,Speaker 2,as,As,,187.39,187.45,asr,48,187.39,187.45
 09024-s073,Speaker 4,dooyrt chris,Dooyrt Chris,,187.72,188.86,asr,91,187.72,188.86
-09024-s074,Speaker 4,"Williamson,","Williamson,",en,193.92,194.55,asr,89,193.92,194.55
+09024-s074,Speaker 4,"Williamson,","Williamson,",en,193.92,194.55,asr,,193.92,194.55
 09024-s075,Speaker 4,quilliam oddagh shin gra rish,"Quilliam, oddagh shin gra rish.",,197.02,199.21,asr,88,197.02,199.21
 09024-s076,Speaker 4,nagh voddagh,Nagh voddagh?,,199.21,199.78,asr,96,199.21,199.78
 09024-s077,Speaker 2,cha s'aym,Cha s'aym.,,200.60,200.96,asr,45,200.60,200.96
@@ -81,7 +81,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09024-s080,Speaker 2,quilliam,Quilliam.,,205.15,205.60,asr,81,205.15,205.60
 09024-s081,Speaker 4,ta,Ta.,,205.85,206.19,asr,71,205.85,206.19
 09024-s082,Speaker 4,well mac william,"Well, Mac William,",mixed,206.19,207.50,asr,96,206.19,207.50
-09024-s083,Speaker 4,"Cust, Custal Quilliam.","Cust, Custal Quilliam.",en,211.47,212.78,asr,81,211.47,212.78
+09024-s083,Speaker 4,"Cust, Custal Quilliam.","Cust, Custal Quilliam.",en,211.47,212.78,asr,,211.47,212.78
 09024-s084,Speaker 4,oddagh shin gra rish,Oddagh shin gra rish.,,213.21,214.22,asr,91,213.21,214.22
 09024-s085,Speaker 2,vel fys aym er shen,Vel fys aym er shen?,,214.46,215.78,asr,57,214.46,215.78
 09024-s086,Speaker 2,shen ennym myr,Shen ennym myr,,215.78,217.22,asr,63,215.78,217.22
@@ -154,7 +154,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09024-s153,Speaker 2,purt ny hinshey,Purt ny Hinshey.,,350.65,352.25,asr,52,350.65,352.25
 09024-s154,Speaker 2,shee nel feer,Shee nel feer.,,353.83,354.50,asr,48,353.83,354.50
 09024-s155,Speaker 2,ta,Ta.,,354.50,354.58,asr,71,354.50,354.58
-09024-s156,Speaker 4,Yes.,Yes.,en,354.83,355.07,asr,72,354.83,355.07
+09024-s156,Speaker 4,Yes.,Yes.,en,354.83,355.07,asr,,354.83,355.07
 09024-s157,Speaker 4,va mee prowal dy row nagh row,Va mee prowal dy row nagh row,,355.07,357.41,asr,92,355.07,357.41
 09024-s158,Speaker 4,y gerrey gerroo ardyn ayd woois ayns shoh,y gerrey gerroo ardyn ayd woois ayns shoh?,,358.67,361.94,asr,58,358.67,361.94
 09024-s159,Speaker 2,well cha nel mee prowal,"Well, cha nel mee prowal",,362.11,363.37,asr,59,362.11,363.37
@@ -196,14 +196,14 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09024-s195,Speaker 2,as bane ben aeg,As bane ben aeg,,489.26,491.36,asr,64,489.26,491.36
 09024-s196,Speaker 2,goan,goan.,,493.72,494.02,asr,11,493.72,494.02
 09024-s197,Speaker 2,as will keayrt dy row eh,As will keayrt dy row eh.,,494.02,495.10,asr,56,494.02,495.10
-09024-s198,Speaker 2,Allah Flower?,Allah Flower?,en,495.85,496.90,asr,42,495.85,496.90
+09024-s198,Speaker 2,Allah Flower?,Allah Flower?,en,495.85,496.90,asr,,495.85,496.90
 09024-s199,Speaker 4,ta ennym son yn red shen,Ta ennym son yn red shen.,,498.77,500.78,asr,88,498.77,500.78
 09024-s200,Speaker 4,nagh vel,Nagh vel?,,500.78,501.23,asr,96,500.78,501.23
 09024-s201,Speaker 2,well,Well.,,501.82,502.21,asr,29,501.82,502.21
 09024-s202,Speaker 4,well,"Well,",,502.43,502.67,asr,91,502.43,502.67
 09024-s203,Speaker 4,theayr dy vel oo ny s'liklee dy heet dy ve aym yannoo,theayr dy vel oo ny s'liklee dy heet dy ve aym yannoo.,,503.57,508.43,asr,86,503.57,508.43
 09024-s204,Speaker 4,red ennagh ta bentyn rish yn yn ennym ayd,"Red ennagh ta bentyn rish yn, yn ennym ayd.",,510.51,513.12,asr,90,510.51,513.12
-09024-s205,Speaker 2,Well.,Well.,en,513.70,514.00,asr,15,513.70,514.00
+09024-s205,Speaker 2,Well.,Well.,en,513.70,514.00,asr,,513.70,514.00
 09024-s206,Speaker 4,cha nel mee shickyr cren,Cha nel mee shickyr Cren,,514.33,515.26,asr,87,514.33,515.26
 09024-s207,Speaker 4,dy vel firrinys erbee ayns shoh na ny red,dy vel firrinys erbee ayns shoh na ny red,,516.10,518.47,asr,88,516.10,518.47
 09024-s208,Speaker 4,ennagh mychione echey,ennagh mychione echey.,,519.61,520.54,asr,93,519.61,520.54
@@ -216,7 +216,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09024-s215,Speaker 2,mie,Mie?,,539.14,539.44,asr,66,539.14,539.44
 09024-s216,Speaker 4,big mac yiarn,Big mac Yiarn.,,539.48,540.74,asr,22,539.48,540.74
 09024-s217,Speaker 2,ta,Ta.,,540.85,541.30,asr,64,540.85,541.30
-09024-s218,Speaker 4,Well,Well,en,541.95,542.28,asr,80,541.95,542.28
+09024-s218,Speaker 4,Well,Well,en,541.95,542.28,asr,,541.95,542.28
 09024-s219,Speaker 2,t'eh er ny,T'eh er ny,,542.68,543.70,asr,67,542.68,543.70
 09024-s220,Speaker 2,hoghtinyn,hoghtinyn.,,545.74,546.25,asr,13,545.74,546.25
 09024-s221,Speaker 4,t'eh ny haaue,T'eh ny haaue.,,546.66,547.71,asr,92,546.66,547.71
@@ -228,7 +228,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09024-s227,Speaker 4,cre oddym cree,Cre oddym cree?,,561.54,562.92,asr,85,561.54,562.92
 09024-s228,Speaker 4,cre inshym doo hoshiaght mychione echey,Cre inshym doo hoshiaght mychione echey?,,563.85,567.54,asr,91,563.85,567.54
 09024-s229,Speaker 4,veg erlhiams,Veg Erlhiams,,569.45,570.74,asr,86,569.45,570.74
-09024-s230,Speaker 2,Fill.,Fill.,en,571.02,571.32,asr,13,571.02,571.32
+09024-s230,Speaker 2,Fill.,Fill.,en,571.02,571.32,asr,,571.02,571.32
 09024-s231,Speaker 4,well cha jirym veg,"Well, cha jirym veg",,572.00,574.23,asr,86,572.00,574.23
 09024-s232,Speaker 4,agh foddee eh,agh foddee eh.,,576.24,577.50,asr,91,576.24,577.50
 09024-s233,Speaker 4,myr shoh yn chied ta fys eu cren aght t'eh gobbragh,Myr shoh yn chied ta fys eu cren aght t'eh gobbragh.,,577.50,582.05,asr,91,577.50,582.05
@@ -278,8 +278,8 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09024-s277,Speaker 4,green,Green.,,724.89,725.31,asr,75,724.89,725.31
 09024-s278,Speaker 4,cre ta mee sheean dy nee shen yn aght ta,Cre ta mee sheean dy nee shen yn aght ta,,725.61,728.88,asr,84,725.61,728.88
 09024-s279,Speaker 4,gra,gra?,,730.33,730.72,asr,96,730.33,730.72
-09024-s280,Speaker 4,Green.,Green.,en,731.47,731.89,asr,72,731.47,731.89
-09024-s281,Speaker 4,Reehollys Moon Might.,Reehollys Moon Might.,en,733.39,735.67,asr,61,733.39,735.67
+09024-s280,Speaker 4,Green.,Green.,en,731.47,731.89,asr,,731.47,731.89
+09024-s281,Speaker 4,Reehollys Moon Might.,Reehollys Moon Might.,en,733.39,735.67,asr,,733.39,735.67
 09024-s282,Speaker 4,mish y fer share lesh beganeeb with hardly any effort at all,"Mish y fer share lesh, Beganeeb, with hardly any effort at all.",mixed,737.44,741.49,asr,96,737.44,741.49
 09024-s283,Speaker 4,beggan eab,Beggan eab.,,742.57,743.17,asr,56,742.57,743.17
 09024-s284,Speaker 4,ta beggan my vees eh meanal,ta beggan my vees eh meanal.,,744.38,745.70,asr,81,744.38,745.70
@@ -313,7 +313,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09024-s312,Speaker 4,va shen yn chied red yn chied,"Va shen yn chied red, yn chied",,802.91,807.02,asr,97,802.91,807.02
 09024-s313,Speaker 4,clieau,clieau.,,812.05,812.44,asr,85,812.05,812.44
 09024-s314,Speaker 4,phrow yn fockle millish,Phrow yn fockle millish.,,814.17,816.42,asr,79,814.17,816.42
-09024-s315,Speaker 4,Hinchyn suggestion.,Hinchyn suggestion.,en,818.16,819.54,asr,72,818.16,819.54
+09024-s315,Speaker 4,Hinchyn suggestion.,Hinchyn suggestion.,en,818.16,819.54,asr,,818.16,819.54
 09024-s316,Speaker 4,as nee clieau,As nee clieau.,,819.54,820.50,asr,96,819.54,820.50
 09024-s317,Speaker 4,oddagh oo cur fo cur clieau da,"Oddagh oo cur fo, cur clieau da.",,821.13,823.23,asr,94,821.13,823.23
 09024-s318,Speaker 4,agh cha nel eh meanal er my,Agh cha nel eh meanal er my,,823.23,824.82,asr,89,823.23,824.82
@@ -360,7 +360,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09024-s359,Speaker 2,Yeah.,Yeah.,en,925.94,926.06,asr,,925.94,926.06
 09024-s360,Speaker 4,ren,Ren.,,928.36,928.45,asr,18,928.36,928.45
 09024-s361,Speaker 4,as cha nel fys aym cre,As cha nel fys aym cre,,928.45,929.68,asr,36,928.45,929.68
-09024-s362,Speaker 2,Fegra its good but its not.,Fegra its good but its not.,en,929.46,931.35,asr,53,929.46,931.35
+09024-s362,Speaker 2,Fegra its good but its not.,Fegra its good but its not.,en,929.46,931.35,asr,,929.46,931.35
 09024-s363,Speaker 4,oh aym cre'n ennym yernagh,"Oh aym, cre'n ennym Yernagh",,931.97,934.88,asr,75,931.97,934.88
 09024-s364,Speaker 2,kiart,Kiart,,935.69,936.26,asr,68,935.69,936.26
 09024-s365,Speaker 4,giare,Giare.,,936.61,937.12,asr,47,936.61,937.12
@@ -377,7 +377,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09024-s376,Speaker 4,yn claare eddyr vershion oc gee narn,Yn claare eddyr vershion oc gee narn,,972.06,974.34,asr,60,972.06,974.34
 09024-s377,Speaker 2,lesh sleih lesh feeacklyn feer jiass,"Lesh sleih, lesh feeacklyn feer jiass.",,974.82,978.42,asr,84,974.82,978.42
 09024-s378,Speaker 4,ta mee just goaill jee my lheiney aym son t'eh foddey ro heh,"Ta mee just goaill Jee my lheiney aym, son t'eh foddey ro heh.",,978.59,981.65,asr,89,978.59,981.65
-09024-s379,Speaker 2,Aw.,Aw.,en,982.52,982.58,asr,31,982.52,982.58
+09024-s379,Speaker 2,Aw.,Aw.,en,982.52,982.58,asr,,982.52,982.58
 09024-s380,Speaker 4,yeah aym,"Yeah, aym",,984.44,986.03,asr,62,984.44,986.03
 09024-s381,Speaker 4,fynney nagh row messyn,fynney nagh row messyn,,988.60,990.04,asr,76,988.60,990.04
 09024-s382,Speaker 4,craa yn laue echey ayns fer jeh ny son t'ou t'ad geddyn magh ayns nane jeh ny runtyn fer jeh ny reddyn,"craa yn laue echey Ayns fer jeh ny son t'ou, T'ad geddyn magh ayns nane jeh ny runtyn, fer jeh ny reddyn",,992.20,1001.53,asr,82,992.20,1001.53
@@ -429,7 +429,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09024-s428,Speaker 4,rieau er nakin veg jeh ny fillymyn shoh,rieau er nakin veg jeh ny fillymyn shoh?,,1150.18,1152.22,asr,96,1150.18,1152.22
 09024-s429,Speaker 4,s'ayms cre vel oo jeeaghyn er fillymyn,S'ayms cre vel oo jeeaghyn er fillymyn?,,1152.70,1154.65,asr,92,1152.70,1154.65
 09024-s430,Speaker 4,t'eh jeeaghyn orroo,T'eh jeeaghyn orroo.,,1154.65,1155.49,asr,95,1154.65,1155.49
-09024-s431,Speaker 4,Fungys The Manx.,Fungys The Manx.,en,1156.21,1157.41,asr,80,1156.21,1157.41
+09024-s431,Speaker 4,Fungys The Manx.,Fungys The Manx.,en,1156.21,1157.41,asr,,1156.21,1157.41
 09024-s432,Speaker 2,foddee,Foddee.,,1157.63,1157.90,asr,39,1157.63,1157.90
 09024-s433,Speaker 4,cha nel,Cha nel,,1158.36,1158.60,asr,35,1158.36,1158.60
 09024-s434,Speaker 2,cheet,Cheet.,,1159.12,1159.63,asr,24,1159.12,1159.63
@@ -507,14 +507,14 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09024-s506,Speaker 2,foddee mee dy beagh agh lesh,Foddee mee dy beagh agh lesh,,1346.92,1348.72,asr,75,1346.92,1348.72
 09024-s507,Speaker 2,yn skimmee son son sostyn,yn skimmee son son Sostyn.,,1350.22,1352.62,asr,67,1350.22,1352.62
 09024-s508,Speaker 2,red shen ta faagail eh,Red shen ta faagail eh.,,1352.62,1354.18,asr,63,1352.62,1354.18
-09024-s509,Speaker 2,Must be dreamen spaal?,Must be dreamen spaal?,en,1354.42,1356.19,asr,47,1354.42,1356.19
+09024-s509,Speaker 2,Must be dreamen spaal?,Must be dreamen spaal?,en,1354.42,1356.19,asr,,1354.42,1356.19
 09024-s510,Speaker 2,ta'n meanal eh,Ta'n meanal eh.,,1356.56,1357.58,asr,37,1356.56,1357.58
 09024-s511,Speaker 2,shen,Shen.,,1358.90,1359.26,asr,89,1358.90,1359.26
 09024-s512,Speaker 2,cha nel eh cha nel ad gra,"Cha nel eh, cha nel ad gra.",,1359.26,1360.97,asr,93,1359.26,1360.97
 09024-s513,Speaker 2,ta mee my chadley nagh vel,Ta mee my chadley nagh vel?,,1360.97,1362.44,asr,90,1360.97,1362.44
 09024-s514,Speaker 4,erlhiam dy vel,Erlhiam dy vel.,,1362.55,1363.57,asr,70,1362.55,1363.57
 09024-s515,Speaker 2,ta mee dy row eddyr lake with,Ta mee dy row eddyr Lake with,,1364.04,1366.89,asr,77,1364.04,1366.89
-09024-s516,Speaker 4,Office,Office,en,1366.97,1367.36,asr,40,1366.97,1367.36
+09024-s516,Speaker 4,Office,Office,en,1366.97,1367.36,asr,,1366.97,1367.36
 09024-s517,Speaker 2,sorch dy heloo,Sorch dy heloo.,,1367.55,1368.09,asr,49,1367.55,1368.09
 09024-s518,Speaker 2,cha nee,Cha nee,,1368.18,1368.45,asr,23,1368.18,1368.45
 09024-s519,Speaker 4,ny erlhiam pene dy vel,Ny erlhiam pene dy vel.,,1368.56,1369.55,asr,87,1368.56,1369.55
@@ -663,7 +663,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09024-s662,Speaker 4,ta,Ta.,,1758.62,1758.80,asr,82,1758.62,1758.80
 09024-s663,Speaker 2,smooinee mee dy row laccal,Smooinee mee dy row laccal.,,1759.43,1760.90,asr,93,1759.43,1760.90
 09024-s664,Speaker 4,cha nel cha nel mee,"Cha nel, cha nel mee",,1761.38,1762.34,asr,83,1761.38,1762.34
-09024-s665,Speaker 2,Pisharrey.,Pisharrey.,en,1762.24,1762.90,asr,10,1762.24,1762.90
+09024-s665,Speaker 2,Pisharrey.,Pisharrey.,en,1762.24,1762.90,asr,,1762.24,1762.90
 09024-s666,Speaker 4,ta mee jus soilshagh red ny jees,Ta mee jus soilshagh red ny jees,,1763.76,1765.44,asr,93,1763.76,1765.44
 09024-s667,Speaker 4,oddagh cooney lesh,oddagh cooney lesh.,,1766.21,1767.44,asr,95,1766.21,1767.44
 09024-s668,Speaker 2,ta,Ta.,,1767.79,1768.18,asr,94,1767.79,1768.18
@@ -692,13 +692,13 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09024-s691,Speaker 4,cre shen,Cre shen?,,1825.22,1825.91,asr,96,1825.22,1825.91
 09024-s692,Speaker 4,cha nel mish fakin oo,Cha nel mish fakin oo,,1828.67,1830.02,asr,96,1828.67,1830.02
 09024-s693,Speaker 4,co-chaslys as moyll erbee ayn,co-chaslys as moyll erbee ayn.,,1832.69,1834.43,asr,79,1832.69,1834.43
-09024-s694,Speaker 2,Minchangaroo.,Minchangaroo.,en,1835.07,1835.90,asr,4,1835.07,1835.90
+09024-s694,Speaker 2,Minchangaroo.,Minchangaroo.,en,1835.07,1835.90,asr,,1835.07,1835.90
 09024-s695,Speaker 4,cha nee shen cooinaghtyn,Cha nee shen cooinaghtyn.,,1836.41,1837.76,asr,76,1836.41,1837.76
 09024-s696,Speaker 4,ta'n fockle shen meelowit ennagh laa shoh yn as boayl as dy chooilley voayl ennagh,"Ta'n fockle shen meelowit ennagh Laa shoh yn, as boayl as dy chooilley voayl ennagh.",,1838.51,1842.95,asr,92,1838.51,1842.95
 09024-s697,Speaker 4,cre'n fillym t'ayn,Cre'n fillym t'ayn?,,1843.55,1844.33,asr,68,1843.55,1844.33
 09024-s698,Speaker 4,michael,Michael,,1844.33,1844.54,asr,48,1844.33,1844.54
 09024-s699,Speaker 2,The Nightmare Before Christmas.,The Nightmare Before Christmas.,en,1845.33,1846.59,asr,,1845.33,1846.59
-09024-s700,Speaker 4,Christmas.,Christmas.,en,1847.20,1847.95,asr,94,1847.20,1847.95
+09024-s700,Speaker 4,Christmas.,Christmas.,en,1847.20,1847.95,asr,,1847.20,1847.95
 09024-s701,Speaker 4,scruit liorish timber-toes,"Scruit liorish Timber-toes,",,1851.22,1852.69,asr,95,1851.22,1852.69
 09024-s702,Speaker 4,kiaull liorish daniels ren jannoo yn kiaull son ram filmyn elley edwards amazon into,"kiaull liorish Daniels ren jannoo yn kiaull son ram filmyn elley, Edwards Amazon into",,1854.37,1861.42,asr,95,1854.37,1861.42
 09024-s703,Speaker 4,the simpsons as v'eh ayns band enmyssit uingey bingey,"the Simpsons, as v'eh ayns band enmyssit Uingey bingey",,1862.68,1866.61,asr,84,1862.68,1866.61
@@ -707,7 +707,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09024-s706,Speaker 4,chris sarandon version jack skellington,Chris Sarandon version Jack Skellington.,mixed,1875.67,1877.89,asr,,1875.67,1877.89
 09024-s707,Speaker 2,ta mee,Ta mee.,,1881.29,1881.98,asr,76,1881.29,1881.98
 09024-s708,Speaker 2,cha nel mee er nakin eh agh un cheer marish my inneenyn ayns,Cha nel mee er nakin eh agh un cheer marish my inneenyn ayns,,1882.67,1886.66,asr,91,1882.67,1886.66
-09024-s709,Speaker 4,"Cammah, really.","Cammah, really.",en,1887.39,1888.11,asr,32,1887.39,1888.11
+09024-s709,Speaker 4,"Cammah, really.","Cammah, really.",en,1887.39,1888.11,asr,,1887.39,1888.11
 09024-s710,Speaker 2,by yiass,By yiass.,,1887.81,1888.47,asr,42,1887.81,1888.47
 09024-s711,Speaker 2,s'laik lesh my inneenyn eh,S'laik lesh my inneenyn eh,,1888.98,1890.45,asr,85,1888.98,1890.45
 09024-s712,Speaker 4,ny feer,Ny feer.,,1890.39,1891.38,asr,56,1890.39,1891.38
@@ -754,7 +754,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09024-s753,Speaker 2,well er lhiam tra,Well er lhiam tra,,1984.70,1985.78,asr,81,1984.70,1985.78
 09024-s754,Speaker 2,va mee tra haink eh magh bleeantyn er dy henney oc,va mee tra haink eh magh bleeantyn er dy henney oc.,,1989.41,1992.50,asr,83,1989.41,1992.50
 09024-s755,Speaker 2,cha nel mee cooinaghtyn monney,Cha nel mee cooinaghtyn monney.,,1993.71,1994.97,asr,84,1993.71,1994.97
-09024-s756,Speaker 4,"Well, hmm.","Well, hmm.",en,1996.38,1997.55,asr,74,1996.38,1997.55
+09024-s756,Speaker 4,"Well, hmm.","Well, hmm.",en,1996.38,1997.55,asr,,1996.38,1997.55
 09024-s757,Speaker 4,ta fillym nollick cagh elley,Ta Fillym Nollick cagh elley.,,1999.22,2000.79,asr,85,1999.22,2000.79
 09024-s758,Speaker 4,va,Va.,,2001.12,2001.20,asr,49,2001.12,2001.20
 09024-s759,Speaker 2,vel eh,Vel eh,,2001.13,2001.52,asr,70,2001.13,2001.52

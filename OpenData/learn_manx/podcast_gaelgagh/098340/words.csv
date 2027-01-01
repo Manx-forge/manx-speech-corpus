@@ -139,10 +139,10 @@ line,idx,word,start,end,status,confidence
 24,1,moddey,77.48,77.87,aligned,88
 25,0,mooar,79.04,79.52,aligned,57
 26,0,aym,80.67,81.03,aligned,94
-27,0,"And,",82.80,83.16,aligned,73
-27,1,as,83.61,84.15,aligned,95
-27,2,it's,84.72,84.93,aligned,66
-27,3,white,84.93,85.29,aligned,34
+27,0,"And,",82.80,83.16,aligned,
+27,1,as,83.61,84.15,aligned,
+27,2,it's,84.72,84.93,aligned,
+27,3,white,84.93,85.29,aligned,
 28,0,bane,85.70,86.16,aligned,37
 29,0,It,86.88,87.00,aligned,
 29,1,is,87.00,87.18,aligned,
@@ -412,8 +412,8 @@ line,idx,word,start,end,status,confidence
 86,1,doo,228.78,229.13,aligned,95
 86,2,aym,229.25,229.62,aligned,95
 86,3,as,230.49,231.41,aligned,97
-87,0,Its,232.11,232.32,aligned,58
-87,1,in,232.32,232.59,aligned,60
+87,0,Its,232.11,232.32,aligned,
+87,1,in,232.32,232.59,aligned,
 88,0,colby,232.45,232.72,aligned,24
 89,0,ta,234.15,234.54,aligned,95
 89,1,ayns,235.08,235.44,aligned,67
@@ -557,8 +557,8 @@ line,idx,word,start,end,status,confidence
 123,1,got,306.58,306.85,aligned,
 123,2,black,306.91,307.36,aligned,
 123,3,coffee.,307.48,307.90,aligned,
-124,0,So,308.73,308.97,aligned,73
-124,1,now.,309.03,309.33,aligned,83
+124,0,So,308.73,308.97,aligned,
+124,1,now.,309.03,309.33,aligned,
 125,0,cha,309.89,310.01,aligned,90
 125,1,nel,310.01,310.31,aligned,91
 126,0,I,310.63,310.78,aligned,

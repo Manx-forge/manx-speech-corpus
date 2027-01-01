@@ -1554,7 +1554,7 @@ line,idx,word,start,end,status,confidence
 198,0,goll,870.23,870.47,aligned,67
 198,1,as,870.47,870.62,aligned,73
 198,2,gaccan,870.62,871.31,aligned,60
-199,0,With,871.64,871.85,aligned,71
+199,0,With,871.64,871.85,aligned,
 200,0,Behind,,,unaligned,
 200,1,"me,",,,unaligned,
 200,2,"Matt,",,,unaligned,
@@ -1571,7 +1571,7 @@ line,idx,word,start,end,status,confidence
 202,1,"me,",,,unaligned,
 202,2,"Anna,",,,unaligned,
 202,3,take,,,unaligned,
-202,4,echey,,,unaligned,64
+202,4,echey,,,unaligned,
 202,5,and,,,unaligned,
 202,6,down.,,,unaligned,
 203,0,as,903.06,903.18,aligned,64
@@ -1592,7 +1592,7 @@ line,idx,word,start,end,status,confidence
 206,5,ta,911.66,911.82,aligned,42
 206,6,brishey'n,911.82,912.21,aligned,51
 206,7,laa,912.21,912.29,aligned,66
-207,0,Oh,916.79,916.91,aligned,22
+207,0,Oh,916.79,916.91,aligned,
 208,0,vel,949.81,950.02,aligned,20
 209,0,Behind,954.50,954.71,aligned,
 209,1,"me,",954.71,954.92,aligned,

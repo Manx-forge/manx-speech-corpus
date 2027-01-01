@@ -1024,8 +1024,8 @@ line,idx,word,start,end,status,confidence
 83,7,aeg,483.62,483.99,aligned,89
 83,8,er,484.17,484.31,aligned,59
 83,9,ny,484.31,484.46,aligned,59
-84,0,Villa,484.83,485.31,aligned,83
-84,1,Marina.,485.44,486.10,aligned,83
+84,0,Villa,484.83,485.31,aligned,
+84,1,Marina.,485.44,486.10,aligned,
 85,0,foddee,488.11,488.46,aligned,96
 85,1,dy,488.62,488.70,aligned,97
 85,2,jeanym,488.70,489.00,aligned,88
@@ -1679,9 +1679,9 @@ line,idx,word,start,end,status,confidence
 158,7,veih'n,819.96,820.29,aligned,94
 158,8,albym,820.35,820.74,aligned,95
 158,9,ock,820.74,821.04,aligned,77
-159,0,What,821.64,821.97,aligned,76
-159,1,makes,822.45,822.87,aligned,67
-159,2,you?,822.87,823.14,aligned,77
+159,0,What,821.64,821.97,aligned,
+159,1,makes,822.45,822.87,aligned,
+159,2,you?,822.87,823.14,aligned,
 160,0,cha,824.31,824.40,aligned,82
 160,1,nel,824.40,824.49,aligned,82
 160,2,mee,824.49,824.58,aligned,82

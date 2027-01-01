@@ -5,7 +5,7 @@ line,idx,word,start,end,status,confidence
 1,0,powered,2.07,2.43,aligned,
 1,1,by,2.46,2.70,aligned,
 1,2,shure,2.70,3.03,aligned,
-2,0,Oh.,6.43,6.61,aligned,37
+2,0,Oh.,6.43,6.61,aligned,
 3,0,as,8.70,8.91,aligned,93
 3,1,shoh,8.91,9.21,aligned,96
 3,2,dooin,9.21,9.48,aligned,93
@@ -458,11 +458,11 @@ line,idx,word,start,end,status,confidence
 54,3,laa,241.12,241.21,aligned,15
 54,4,as,241.21,241.45,aligned,63
 54,5,bee,241.45,241.57,aligned,57
-55,0,We,243.17,243.23,aligned,26
-55,1,believe,243.23,243.44,aligned,15
-55,2,you,245.51,245.60,aligned,40
-55,3,are,245.60,245.75,aligned,19
-55,4,the,245.75,245.84,aligned,19
+55,0,We,243.17,243.23,aligned,
+55,1,believe,243.23,243.44,aligned,
+55,2,you,245.51,245.60,aligned,
+55,3,are,245.60,245.75,aligned,
+55,4,the,245.75,245.84,aligned,
 56,0,bee,248.26,248.53,aligned,73
 56,1,jees,248.53,249.10,aligned,96
 57,0,bee,249.85,250.09,aligned,97

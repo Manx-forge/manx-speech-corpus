@@ -1639,7 +1639,7 @@ line,idx,word,start,end,status,confidence
 229,0,yn,829.83,829.98,aligned,90
 229,1,thalloo,830.15,830.39,aligned,51
 229,2,yiarkee,830.75,831.24,aligned,11
-230,0,upon,834.93,835.23,aligned,21
+230,0,upon,834.93,835.23,aligned,
 231,0,loght,836.75,837.08,aligned,14
 232,0,lus,838.05,838.23,aligned,63
 232,1,dty,838.47,838.59,aligned,66
@@ -1682,7 +1682,7 @@ line,idx,word,start,end,status,confidence
 238,13,the,860.29,860.38,aligned,
 238,14,rain.,860.47,860.80,aligned,
 239,0,lubberlub,861.85,862.21,aligned,22
-240,0,"Oh,",863.44,863.59,aligned,20
+240,0,"Oh,",863.44,863.59,aligned,
 241,0,myr,865.56,865.68,aligned,63
 241,1,dooin,866.10,866.34,aligned,41
 241,2,ooilley,866.91,867.27,aligned,81
@@ -2392,7 +2392,7 @@ line,idx,word,start,end,status,confidence
 339,0,ribbit,1229.47,1229.77,aligned,20
 339,1,rish,1229.77,1230.04,aligned,64
 339,2,moddey,1230.10,1230.64,aligned,61
-340,0,Ribbit.,1231.42,1231.93,aligned,23
+340,0,Ribbit.,1231.42,1231.93,aligned,
 341,0,dooyrt,1233.66,1233.84,aligned,61
 341,1,raining,1234.20,1234.68,aligned,10
 342,0,ribbit,1234.68,1234.98,aligned,45
@@ -2422,7 +2422,7 @@ line,idx,word,start,end,status,confidence
 347,2,ribbit,1260.35,1260.65,aligned,47
 347,3,rish,1260.65,1260.95,aligned,61
 347,4,moddey,1260.95,1261.22,aligned,57
-348,0,ribbit.,1262.24,1262.78,aligned,52
+348,0,ribbit.,1262.24,1262.78,aligned,
 349,0,dooyrt,1264.54,1264.75,aligned,57
 349,1,rannag,1264.84,1265.17,aligned,61
 349,2,ribbit,1265.56,1265.92,aligned,12
@@ -2476,13 +2476,13 @@ line,idx,word,start,end,status,confidence
 360,2,rhymmit,1314.13,1314.49,aligned,11
 360,3,rish,1314.49,1314.73,aligned,55
 360,4,moddey,1314.80,1315.34,aligned,51
-361,0,"Rhymmit,",1316.09,1316.54,aligned,15
+361,0,"Rhymmit,",1316.09,1316.54,aligned,
 362,0,dooyrt,1318.33,1318.51,aligned,49
 362,1,frannag,1318.90,1319.20,aligned,12
 363,0,ribbit,1319.38,1319.65,aligned,35
 363,1,rish,1319.65,1319.95,aligned,57
 363,2,moddey,1319.95,1320.22,aligned,53
-364,0,Ribbit.,1321.27,1321.81,aligned,53
+364,0,Ribbit.,1321.27,1321.81,aligned,
 365,0,dooyrt,1323.55,1323.76,aligned,57
 365,1,rannag,1323.85,1324.18,aligned,61
 366,0,ribbit,1324.57,1324.93,aligned,16
@@ -4021,8 +4021,8 @@ line,idx,word,start,end,status,confidence
 524,3,lane,2008.64,2008.94,aligned,
 524,4,right,2009.00,2009.30,aligned,
 524,5,now,2009.30,2009.54,aligned,
-524,6,Shoh,2009.54,2009.69,aligned,6
-524,7,vees,2009.90,2010.08,aligned,6
+524,6,Shoh,2009.54,2009.69,aligned,
+524,7,vees,2009.90,2010.08,aligned,
 524,8,Superfast,2010.98,2011.64,aligned,
 524,9,Plus,2011.64,2011.97,aligned,
 524,10,Broadband.,2011.97,2012.69,aligned,

@@ -401,7 +401,7 @@ line,idx,word,start,end,status,confidence
 78,1,tree,252.81,253.08,aligned,69
 78,2,pingyn,253.17,253.59,aligned,90
 79,0,argid,253.80,254.19,aligned,67
-80,0,Corpyl,255.74,256.28,aligned,16
+80,0,Corpyl,255.74,256.28,aligned,
 81,0,ping,257.50,257.77,aligned,88
 82,0,lhieng,258.58,258.98,aligned,90
 83,0,fakin,260.03,260.45,aligned,14
@@ -647,8 +647,8 @@ line,idx,word,start,end,status,confidence
 129,1,ynsaghey,410.16,410.88,aligned,71
 129,2,cair,411.21,411.66,aligned,91
 130,0,jeh,412.40,412.58,aligned,82
-131,0,Said,412.58,413.00,aligned,84
-131,1,Tommy.,413.15,413.54,aligned,34
+131,0,Said,412.58,413.00,aligned,
+131,1,Tommy.,413.15,413.54,aligned,
 132,0,dooyrt,415.85,416.21,aligned,53
 132,1,mee,416.21,416.60,aligned,59
 133,0,dy,417.67,417.76,aligned,64

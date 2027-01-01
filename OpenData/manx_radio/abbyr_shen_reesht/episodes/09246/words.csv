@@ -1573,8 +1573,8 @@ line,idx,word,start,end,status,confidence
 203,1,yn,750.60,750.72,aligned,98
 203,2,nah,750.72,751.11,aligned,97
 203,3,er,751.11,751.38,aligned,83
-204,0,Well,752.23,752.53,aligned,84
-204,1,in,752.83,752.95,aligned,65
+204,0,Well,752.23,752.53,aligned,
+204,1,in,752.83,752.95,aligned,
 205,0,t'ou,753.14,753.32,aligned,70
 205,1,c'red,753.50,753.68,aligned,94
 205,2,t'eh,753.80,754.10,aligned,94
@@ -2132,7 +2132,7 @@ line,idx,word,start,end,status,confidence
 297,4,reih,1022.88,1023.21,aligned,94
 297,5,dy,1023.69,1023.78,aligned,95
 297,6,vel,1023.78,1024.14,aligned,95
-298,0,"Well,",1024.53,1024.94,aligned,73
+298,0,"Well,",1024.53,1024.94,aligned,
 299,0,the,1026.28,1026.37,aligned,52
 299,1,feysht,1026.37,1026.70,aligned,77
 299,2,vie,1026.70,1027.03,aligned,59
@@ -2510,7 +2510,7 @@ line,idx,word,start,end,status,confidence
 347,6,BBC,1228.73,1229.03,aligned,
 347,7,is,1229.24,1229.45,aligned,
 347,8,Radio,1229.45,1229.87,aligned,
-347,9,Vannin.,1229.87,1230.29,aligned,92
+347,9,Vannin.,1229.87,1230.29,aligned,
 348,0,ayns,1231.79,1232.00,aligned,97
 348,1,goll,1232.00,1232.27,aligned,97
 348,2,as,1232.27,1232.42,aligned,97
@@ -4385,8 +4385,8 @@ line,idx,word,start,end,status,confidence
 504,4,right,2087.89,2088.19,aligned,
 504,5,now,2088.19,2088.58,aligned,
 504,6,with,2088.79,2088.94,aligned,
-504,7,va,2088.94,2089.00,aligned,41
-504,8,"shoh,",2089.00,2089.18,aligned,43
+504,7,va,2088.94,2089.00,aligned,
+504,8,"shoh,",2089.00,2089.18,aligned,
 504,9,Superfast,2089.87,2090.53,aligned,
 504,10,Plus,2090.53,2090.74,aligned,
 504,11,Broadband.,2090.92,2091.58,aligned,
@@ -4404,7 +4404,7 @@ line,idx,word,start,end,status,confidence
 505,11,island,2095.57,2095.81,aligned,
 505,12,from,2095.99,2096.11,aligned,
 505,13,just,2096.11,2096.32,aligned,
-505,14,mee,2097.22,2097.34,aligned,68
+505,14,mee,2097.22,2097.34,aligned,
 506,0,dy,2098.72,2098.78,aligned,41
 507,0,So,2098.78,2098.87,aligned,
 507,1,don't,2099.02,2099.20,aligned,

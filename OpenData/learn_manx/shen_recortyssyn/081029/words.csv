@@ -3,7 +3,7 @@ line,idx,word,start,end,status,confidence
 0,1,tree,2.37,2.64,aligned,94
 0,2,as,2.64,2.82,aligned,95
 0,3,feed,2.82,3.33,aligned,94
-1,0,Jeelane.,5.10,5.79,aligned,55
+1,0,Jeelane.,5.10,5.79,aligned,
 2,0,ren,7.98,8.16,aligned,94
 2,1,mee,8.16,8.31,aligned,96
 2,2,doostey,8.31,8.76,aligned,96
@@ -281,8 +281,8 @@ line,idx,word,start,end,status,confidence
 35,1,ren,125.36,125.54,aligned,97
 35,2,mee,125.54,125.69,aligned,97
 35,3,kionnagh,125.69,126.26,aligned,94
-36,0,caashey,127.25,127.83,aligned,80
-36,1,"even,",128.46,128.81,aligned,18
+36,0,caashey,127.25,127.83,aligned,
+36,1,"even,",128.46,128.81,aligned,
 37,0,bainney,129.48,129.99,aligned,96
 37,1,as,130.47,130.65,aligned,92
 37,2,sugar,130.65,131.19,aligned,60

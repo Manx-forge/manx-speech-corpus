@@ -11,8 +11,8 @@ line,idx,word,start,end,status,confidence
 1,7,tree,4.42,4.84,aligned,75
 1,8,lessoon,4.96,5.56,aligned,95
 1,9,tree-jeig,5.56,6.22,aligned,88
-2,0,Lesson,6.91,7.24,aligned,88
-2,1,fifteen.,7.24,7.93,aligned,25
+2,0,Lesson,6.91,7.24,aligned,
+2,1,fifteen.,7.24,7.93,aligned,
 3,0,How,9.60,9.78,aligned,
 3,1,would,9.78,9.93,aligned,
 3,2,you,9.93,10.02,aligned,
@@ -147,7 +147,7 @@ line,idx,word,start,end,status,confidence
 23,6,it?,127.15,127.24,aligned,
 24,0,cre,131.95,132.40,aligned,86
 24,1,t'ayn,132.46,133.06,aligned,86
-25,0,Cretoan?,134.23,134.86,aligned,14
+25,0,Cretoan?,134.23,134.86,aligned,
 26,0,How,136.57,136.75,aligned,
 26,1,would,136.75,136.90,aligned,
 26,2,you,136.90,136.99,aligned,
@@ -528,7 +528,7 @@ line,idx,word,start,end,status,confidence
 107,1,ad,494.05,494.35,aligned,42
 107,2,er,494.35,494.59,aligned,61
 107,3,nakin,494.68,495.34,aligned,70
-108,0,Fannag?,495.34,495.94,aligned,93
+108,0,Fannag?,495.34,495.94,aligned,
 109,0,vel,496.83,496.98,aligned,45
 109,1,ad,496.98,497.10,aligned,66
 109,2,er,497.10,497.31,aligned,73
@@ -655,14 +655,14 @@ line,idx,word,start,end,status,confidence
 131,2,you,605.95,606.04,aligned,
 131,3,say,606.04,606.49,aligned,
 131,4,wind?,606.94,607.51,aligned,
-132,0,"Gyr,",611.70,612.12,aligned,17
+132,0,"Gyr,",611.70,612.12,aligned,
 133,0,geay,613.02,613.44,aligned,16
 134,0,How,614.88,615.09,aligned,
 134,1,would,615.09,615.29,aligned,
 134,2,you,615.29,615.38,aligned,
 134,3,say?,615.38,615.89,aligned,
-135,0,The,616.55,616.64,aligned,34
-135,1,wind?,616.64,617.25,aligned,54
+135,0,The,616.55,616.64,aligned,
+135,1,wind?,616.64,617.25,aligned,
 136,0,yn,622.43,622.61,aligned,92
 136,1,gheay,622.61,623.12,aligned,60
 136,2,yn,623.75,623.90,aligned,75

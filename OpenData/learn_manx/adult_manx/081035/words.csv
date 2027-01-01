@@ -756,8 +756,8 @@ line,idx,word,start,end,status,confidence
 114,1,bee,610.72,610.90,aligned,94
 114,2,eh,610.90,610.99,aligned,96
 114,3,bodjallagh,611.02,611.71,aligned,92
-115,0,Just,613.50,613.71,aligned,41
-115,1,"say,",613.71,614.01,aligned,34
+115,0,Just,613.50,613.71,aligned,
+115,1,"say,",613.71,614.01,aligned,
 116,0,It,614.66,614.85,aligned,
 116,1,won't,615.02,615.36,aligned,
 116,2,be,615.41,615.57,aligned,

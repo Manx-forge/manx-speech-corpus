@@ -11,10 +11,10 @@ line,idx,word,start,end,status,confidence
 1,7,jees,4.55,4.97,aligned,96
 1,8,lessoon,5.06,5.63,aligned,96
 1,9,tree-jeig,5.63,6.32,aligned,88
-2,0,Lesson,6.98,7.31,aligned,63
-2,1,fifteen.,7.52,8.24,aligned,27
-3,0,Just,10.12,10.48,aligned,82
-3,1,say,10.48,10.90,aligned,83
+2,0,Lesson,6.98,7.31,aligned,
+2,1,fifteen.,7.52,8.24,aligned,
+3,0,Just,10.12,10.48,aligned,
+3,1,say,10.48,10.90,aligned,
 4,0,He's,11.64,12.15,aligned,
 4,1,beautiful.,12.33,12.96,aligned,
 5,0,tey,18.33,18.63,aligned,19
@@ -2075,7 +2075,7 @@ line,idx,word,start,end,status,confidence
 338,9,is,1751.12,1751.31,aligned,
 338,10,bigger,1751.55,1751.88,aligned,
 338,11,than,1751.99,1752.14,aligned,
-338,12,choud's?,1752.23,1752.51,aligned,4
+338,12,choud's?,1752.23,1752.51,aligned,
 339,0,gra,1766.35,1766.77,aligned,82
 339,1,dy,1766.77,1766.98,aligned,85
 339,2,vel,1766.98,1767.25,aligned,84
@@ -2220,8 +2220,8 @@ line,idx,word,start,end,status,confidence
 357,11,t'ou,1867.03,1867.24,aligned,97
 357,12,feer,1867.24,1867.45,aligned,95
 357,13,chorree,1867.48,1867.84,aligned,93
-358,0,Just,1869.71,1869.86,aligned,39
-358,1,say,1869.86,1870.16,aligned,44
+358,0,Just,1869.71,1869.86,aligned,
+358,1,say,1869.86,1870.16,aligned,
 359,0,"Yes,",1870.86,1871.31,aligned,
 359,1,I'm,1871.82,1871.97,aligned,
 359,2,listening,1871.97,1872.33,aligned,

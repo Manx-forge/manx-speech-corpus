@@ -1577,7 +1577,7 @@ line,idx,word,start,end,status,confidence
 271,1,jean,1327.23,1327.68,aligned,96
 271,2,cha,1328.16,1328.34,aligned,97
 271,3,jean,1328.34,1328.73,aligned,82
-272,0,"Now,",1330.23,1330.74,aligned,95
+272,0,"Now,",1330.23,1330.74,aligned,
 273,0,because,1331.41,1331.71,aligned,
 273,1,she,1331.71,1331.83,aligned,
 273,2,likes,1331.86,1332.19,aligned,
@@ -1836,8 +1836,8 @@ line,idx,word,start,end,status,confidence
 316,2,ceau,1552.50,1552.71,aligned,97
 316,3,sniaghtey,1552.71,1553.25,aligned,95
 316,4,noght,1553.25,1553.73,aligned,94
-317,0,Just,1555.07,1555.34,aligned,65
-317,1,"say,",1555.34,1555.70,aligned,78
+317,0,Just,1555.07,1555.34,aligned,
+317,1,"say,",1555.34,1555.70,aligned,
 318,0,"Well,",1556.34,1556.52,aligned,
 318,1,it,1556.52,1556.61,aligned,
 318,2,snowed,1556.61,1556.91,aligned,
@@ -1888,8 +1888,8 @@ line,idx,word,start,end,status,confidence
 326,8,ceau,1595.73,1595.91,aligned,97
 326,9,sniaghtey,1595.91,1596.48,aligned,96
 326,10,jiu,1596.48,1596.87,aligned,97
-327,0,Just,1601.41,1601.59,aligned,42
-327,1,say.,1601.59,1601.98,aligned,44
+327,0,Just,1601.41,1601.59,aligned,
+327,1,say.,1601.59,1601.98,aligned,
 328,0,"Well,",1604.37,1604.76,aligned,
 328,1,it,1604.94,1605.09,aligned,
 328,2,snowed,1605.09,1605.60,aligned,
@@ -2623,7 +2623,7 @@ line,idx,word,start,end,status,confidence
 442,0,goll,2184.87,2185.08,aligned,97
 442,1,dys,2185.08,2185.23,aligned,96
 442,2,doolish,2185.23,2185.86,aligned,96
-443,0,"Aw,",2186.91,2187.09,aligned,17
+443,0,"Aw,",2186.91,2187.09,aligned,
 444,0,Will,2188.41,2188.56,aligned,
 444,1,you,2188.56,2188.65,aligned,
 444,2,go,2188.65,2188.80,aligned,

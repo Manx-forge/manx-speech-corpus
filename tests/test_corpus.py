@@ -314,7 +314,8 @@ class SpokenEnglish(CorrectionCase):
         for name, doc, words, message in (
                 ("an unknown language", self.DOC.replace(",en,", ",fr,"), self.WORDS, "line 1"),
                 ("the mean counts the words without one", self.DOC.replace("asr,85", "asr,57"), self.WORDS, "0001-s003"),
-                ("English with a confidence", self.DOC.replace("2.90,asr,,", "2.90,asr,50,"), self.WORDS, "0001-s002")):
+                ("English with a confidence", self.DOC.replace("2.90,asr,,", "2.90,asr,50,"),
+                 self.WORDS.replace("2.40,aligned,", "2.40,aligned,50"), "line 1")):
             with self.subTest(name):
                 self.publish(doc, words)
                 self.assertRefused(self.check(), message)

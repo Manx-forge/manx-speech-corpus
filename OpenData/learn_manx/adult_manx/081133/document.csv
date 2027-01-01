@@ -12,7 +12,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 081133-s011,,How would you say?,How would you say?,en,43.54,44.53,asr,,43.54,44.53
 081133-s012,,My mouth sore because I ate a sausage.,My mouth sore because I ate a sausage.,en,45.45,47.85,asr,,45.45,47.85
 081133-s013,,ta my veeal gonnagh son ren mee gee pronnag,"Ta my veeal gonnagh, Son ren mee gee pronnag.",,57.70,62.38,asr,85,57.70,62.38
-081133-s014,,Just say,Just say,en,64.35,64.95,asr,45,64.35,64.95
+081133-s014,,Just say,Just say,en,64.35,64.95,asr,,64.35,64.95
 081133-s015,,My mouth sore because I ate two sausages.,My mouth sore because I ate two sausages.,en,65.60,68.27,asr,,65.60,68.27
 081133-s016,,ta my veeal gonnagh son ren mee gee daa phronnag,"Ta my veeal gonnagh, Son ren mee gee daa phronnag.",,79.39,83.44,asr,94,79.39,83.44
 081133-s017,,ta my veeal gonnagh son ren mee gee da phronnag,"Ta my veeal gonnagh, son ren mee gee da phronnag.",,84.35,86.90,asr,91,84.35,86.90
@@ -39,7 +39,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 081133-s038,,Wouldn't your mouth be sore?,Wouldn't your mouth be sore?,en,196.23,198.18,asr,,196.23,198.18
 081133-s039,,nagh beagh dty veeal gonnagh,Nagh beagh dty veeal gonnagh?,,206.97,209.73,asr,93,206.97,209.73
 081133-s040,,nagh beagh dty veeal gonnagh,Nagh beagh dty veeal gonnagh?,,210.21,211.74,asr,80,210.21,211.74
-081133-s041,,"Just say,","Just say,",en,214.42,214.99,asr,64,214.42,214.99
+081133-s041,,"Just say,","Just say,",en,214.42,214.99,asr,,214.42,214.99
 081133-s042,,I don't think my mouth would be sore.,I don't think my mouth would be sore.,en,215.81,217.25,asr,,215.81,217.25
 081133-s043,,erlhiam nagh beagh my veeal,Erlhiam nagh beagh my veeal.,,226.43,228.38,asr,87,226.43,228.38
 081133-s044,,erlhiam nagh beagh my gonnagh,Erlhiam nagh beagh my gonnagh.,,229.75,231.56,asr,96,229.75,231.56
@@ -91,7 +91,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 081133-s090,,"How would you say, yes, it was a little bit sore, but my mouth was sorer.","How would you say, yes, it was a little bit sore, but my mouth was sorer.",en,482.81,488.96,asr,,482.81,488.96
 081133-s091,,va red beg gonnagh agh my veeal ny s'connee,"Va red beg gonnagh, agh my veeal ny s'connee.",,503.18,509.36,asr,91,503.18,509.36
 081133-s092,,laa v'eh red beg gonnagh agh va my veeal ny s'connee,"Laa v'eh red beg gonnagh, agh va my veeal ny s'connee",,510.37,513.10,asr,86,510.37,513.10
-081133-s093,,Howl.,Howl.,en,514.90,515.23,asr,31,514.90,515.23
+081133-s093,,Howl.,Howl.,en,514.90,515.23,asr,,514.90,515.23
 081133-s094,,just say eer,"Just say, eer",mixed,515.23,516.91,asr,86,515.23,516.91
 081133-s095,,cleaysh,cleaysh.,,522.37,523.18,asr,55,522.37,523.18
 081133-s096,,cleaysh,Cleaysh.,,524.34,525.21,asr,59,524.34,525.21
@@ -106,7 +106,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 081133-s105,,I like your ears.,I like your ears.,en,558.95,559.88,asr,,558.95,559.88
 081133-s106,,s'laik s'laik lhiam dty chleayshyn,S'laik s'laik lhiam dty chleayshyn.,,567.87,571.02,asr,95,567.87,571.02
 081133-s107,,s'laik s'laik lhiam dty chleayshyn,"S'laik, s'laik lhiam dty chleayshyn.",,571.98,573.66,asr,94,571.98,573.66
-081133-s108,,Just say Yiass.,Just say Yiass.,en,575.17,576.94,asr,78,575.17,576.94
+081133-s108,,Just say Yiass.,Just say Yiass.,en,575.17,576.94,asr,,575.17,576.94
 081133-s109,,I like your ears.,I like your ears.,en,577.82,578.93,asr,,577.82,578.93
 081133-s110,,But I prefer your house.,But I prefer your house.,en,580.12,581.56,asr,,580.12,581.56
 081133-s111,,s'laik s'laik lhiam dty chleayshyn,"S'laik, S'laik lhiam dty chleayshyn,",,592.85,595.13,asr,92,592.85,595.13
@@ -199,7 +199,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 081133-s198,,yinnin cur my laue ayns my veeal,"yinnin cur my laue ayns my veeal,",,1073.15,1075.49,asr,96,1073.15,1075.49
 081133-s199,,agh cha jinnin cur ee ayns my chleaysh,agh cha jinnin cur ee ayns my chleaysh.,,1076.17,1078.87,asr,93,1076.17,1078.87
 081133-s200,,cha jinnagh yinnin cur my laue ayns my veeal agh cha jeanym corree ayns my chleaysh,"Cha jinnagh yinnin cur my laue ayns my veeal, agh cha jeanym corree ayns my chleaysh.",,1079.76,1083.93,asr,95,1079.76,1083.93
-081133-s201,,"Now,","Now,",en,1086.61,1087.09,asr,96,1086.61,1087.09
+081133-s201,,"Now,","Now,",en,1086.61,1087.09,asr,,1086.61,1087.09
 081133-s202,,"I'd put my hand in my mouth, but I wouldn't put it in my ear at all.","I'd put my hand in my mouth, but I wouldn't put it in my ear at all.",en,1087.84,1091.98,asr,,1087.84,1091.98
 081133-s203,,cha jinnagh yinnin cur my laue ayns my veeal,"Cha jinnagh yinnin cur my laue ayns my veeal,",,1101.77,1105.67,asr,96,1101.77,1105.67
 081133-s204,,agh cha jinnin cur eh ayns my chleaysh edyr,agh cha jinnin cur eh ayns my chleaysh edyr.,,1106.30,1108.76,asr,93,1106.30,1108.76

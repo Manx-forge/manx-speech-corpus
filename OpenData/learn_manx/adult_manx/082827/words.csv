@@ -371,9 +371,9 @@ line,idx,word,start,end,status,confidence
 76,8,beg,320.90,321.14,aligned,97
 76,9,ro,321.14,321.41,aligned,96
 76,10,accryssagh,321.41,322.10,aligned,96
-77,0,Howl,324.25,324.58,aligned,22
-77,1,Just,324.58,324.88,aligned,22
-77,2,"say,",324.88,325.27,aligned,48
+77,0,Howl,324.25,324.58,aligned,
+77,1,Just,324.58,324.88,aligned,
+77,2,"say,",324.88,325.27,aligned,
 78,0,You,325.96,326.26,aligned,
 78,1,would,326.29,326.50,aligned,
 78,2,be,326.50,326.71,aligned,
@@ -598,8 +598,8 @@ line,idx,word,start,end,status,confidence
 117,2,oo,509.08,509.17,aligned,94
 117,3,ayns,509.17,509.35,aligned,95
 117,4,laksaa,509.35,509.83,aligned,78
-118,0,Just,511.77,511.98,aligned,75
-118,1,"say,",511.98,512.31,aligned,77
+118,0,Just,511.77,511.98,aligned,
+118,1,"say,",511.98,512.31,aligned,
 119,0,Wouldn't,513.09,513.39,aligned,
 119,1,you,513.39,513.48,aligned,
 119,2,be,513.48,513.69,aligned,

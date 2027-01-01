@@ -313,8 +313,8 @@ line,idx,word,start,end,status,confidence
 28,5,y,167.91,167.97,aligned,94
 28,6,rolley,167.97,168.42,aligned,95
 28,7,mleeaney,168.42,168.96,aligned,91
-29,0,Fiona,170.63,170.96,aligned,97
-29,1,Mcardle.,170.96,171.62,aligned,96
+29,0,Fiona,170.63,170.96,aligned,
+29,1,Mcardle.,170.96,171.62,aligned,
 30,0,sy,171.62,171.86,aligned,96
 30,1,chlaare,171.86,172.25,aligned,95
 30,2,shiaght,172.34,172.82,aligned,96
@@ -4758,7 +4758,7 @@ line,idx,word,start,end,status,confidence
 441,11,island,2184.20,2184.45,aligned,
 441,12,from,2184.62,2184.74,aligned,
 441,13,just,2184.74,2184.95,aligned,
-441,14,mee,2185.86,2185.97,aligned,70
+441,14,mee,2185.86,2185.97,aligned,
 442,0,dy,2187.36,2187.41,aligned,39
 443,0,So,2187.41,2187.51,aligned,
 443,1,don't,2187.66,2187.84,aligned,

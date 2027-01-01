@@ -72,7 +72,7 @@ line,idx,word,start,end,status,confidence
 19,2,cloieder,37.76,38.21,aligned,95
 19,3,share,38.21,38.60,aligned,96
 19,4,son,38.60,38.99,aligned,96
-20,0,Aleksandr,39.09,39.75,aligned,75
+20,0,Aleksandr,39.09,39.75,aligned,
 21,0,eshyn,40.67,40.98,aligned,88
 22,0,va,40.98,41.12,aligned,16
 23,0,as,43.16,43.47,aligned,95
@@ -277,7 +277,7 @@ line,idx,word,start,end,status,confidence
 75,0,vel,133.30,133.42,aligned,76
 75,1,fys,133.42,133.63,aligned,76
 75,2,ayds,133.63,133.84,aligned,79
-76,0,Stand?,134.14,134.50,aligned,15
+76,0,Stand?,134.14,134.50,aligned,
 77,0,shen,134.78,134.96,aligned,81
 77,1,eh,135.83,135.89,aligned,84
 77,2,mie,135.89,136.04,aligned,83

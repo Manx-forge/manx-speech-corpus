@@ -473,9 +473,9 @@ line,idx,word,start,end,status,confidence
 61,0,ta,359.86,360.04,aligned,50
 61,1,copy,360.04,360.52,aligned,57
 61,2,aym,360.52,360.82,aligned,63
-62,0,The,361.74,361.83,aligned,24
-62,1,copy,361.83,362.01,aligned,33
-62,2,of.,362.01,362.07,aligned,33
+62,0,The,361.74,361.83,aligned,
+62,1,copy,361.83,362.01,aligned,
+62,2,of.,362.01,362.07,aligned,
 63,0,How,364.04,364.13,aligned,
 63,1,would,364.13,364.28,aligned,
 63,2,you,364.28,364.37,aligned,
@@ -2325,8 +2325,8 @@ line,idx,word,start,end,status,confidence
 337,2,you,1780.07,1780.15,aligned,
 337,3,answer,1780.21,1780.61,aligned,
 337,4,no?,1780.93,1781.30,aligned,
-338,0,Cha,1783.99,1784.14,aligned,97
-338,1,"nel,",1784.14,1784.47,aligned,97
+338,0,Cha,1783.99,1784.14,aligned,
+338,1,"nel,",1784.14,1784.47,aligned,
 338,2,"Hanel,",1784.92,1785.40,aligned,
 338,3,how,1785.83,1785.94,aligned,
 338,4,do,1785.94,1786.01,aligned,

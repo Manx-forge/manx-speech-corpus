@@ -402,8 +402,8 @@ line,idx,word,start,end,status,confidence
 80,8,Florida?,211.92,212.34,aligned,
 81,0,vel,212.39,212.66,aligned,95
 81,1,ee,212.75,213.05,aligned,72
-82,0,Not?,213.99,214.17,aligned,55
-83,0,But,214.41,214.80,aligned,46
+82,0,Not?,213.99,214.17,aligned,
+83,0,But,214.41,214.80,aligned,
 84,0,vel,215.50,215.80,aligned,97
 84,1,eh,215.86,216.13,aligned,89
 85,0,cheh,217.66,218.05,aligned,72
@@ -487,7 +487,7 @@ line,idx,word,start,end,status,confidence
 98,2,fuirreyder,262.77,263.25,aligned,89
 99,0,agh,263.55,264.00,aligned,61
 100,0,ayns,265.54,266.14,aligned,68
-101,0,Years.,267.07,267.37,aligned,13
+101,0,Years.,267.07,267.37,aligned,
 102,0,t'eh,268.29,268.74,aligned,77
 102,1,ayns,269.64,270.15,aligned,77
 102,2,fuirreyder,270.33,270.90,aligned,49
@@ -498,10 +498,10 @@ line,idx,word,start,end,status,confidence
 104,0,as,274.00,274.54,aligned,41
 105,0,feer,276.44,277.01,aligned,96
 105,1,cheh,277.67,278.03,aligned,80
-106,0,It,279.07,279.19,aligned,17
-106,1,is,279.19,279.52,aligned,17
-106,2,very,279.67,279.91,aligned,43
-106,3,hot.,279.94,280.18,aligned,59
+106,0,It,279.07,279.19,aligned,
+106,1,is,279.19,279.52,aligned,
+106,2,very,279.67,279.91,aligned,
+106,3,hot.,279.94,280.18,aligned,
 107,0,as,282.22,282.67,aligned,96
 107,1,teh,282.85,283.30,aligned,55
 107,2,feer,284.17,284.68,aligned,96

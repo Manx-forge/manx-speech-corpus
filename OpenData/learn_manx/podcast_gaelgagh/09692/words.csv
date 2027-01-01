@@ -19,11 +19,11 @@ line,idx,word,start,end,status,confidence
 3,5,in,16.12,16.42,aligned,
 3,6,Scotland?,16.48,17.14,aligned,
 4,0,logh,18.53,19.01,aligned,81
-5,0,Good,19.25,19.52,aligned,66
-5,1,"logh,",19.67,20.15,aligned,87
-5,2,Simon,20.75,21.26,aligned,54
-5,3,Manx,21.26,21.56,aligned,66
-5,4,Logh.,21.71,22.16,aligned,89
+5,0,Good,19.25,19.52,aligned,
+5,1,"logh,",19.67,20.15,aligned,
+5,2,Simon,20.75,21.26,aligned,
+5,3,Manx,21.26,21.56,aligned,
+5,4,Logh.,21.71,22.16,aligned,
 6,0,How,23.89,24.01,aligned,
 6,1,would,24.01,24.16,aligned,
 6,2,you,24.16,24.25,aligned,
@@ -68,7 +68,7 @@ line,idx,word,start,end,status,confidence
 15,1,lhiat,47.62,48.23,aligned,94
 16,0,smoo,50.05,50.56,aligned,74
 17,0,snaue,50.73,51.33,aligned,47
-18,0,"Well,",51.51,51.74,aligned,13
+18,0,"Well,",51.51,51.74,aligned,
 19,0,ayns,53.15,53.51,aligned,95
 19,1,shoh,54.53,54.95,aligned,97
 20,0,shen,55.11,55.35,aligned,94
@@ -112,8 +112,8 @@ line,idx,word,start,end,status,confidence
 29,3,for,86.87,87.20,aligned,
 29,4,lake,87.26,87.68,aligned,
 29,5,is,87.77,87.98,aligned,
-29,6,"logh,",88.10,88.76,aligned,96
-29,7,as,89.15,89.33,aligned,97
+29,6,"logh,",88.10,88.76,aligned,
+29,7,as,89.15,89.33,aligned,
 29,8,opposed,89.33,89.72,aligned,
 29,9,to,89.72,89.96,aligned,
 29,10,lock.,90.17,90.56,aligned,
@@ -381,8 +381,8 @@ line,idx,word,start,end,status,confidence
 86,2,lhiam,249.40,249.97,aligned,50
 87,0,yn,251.68,251.95,aligned,75
 87,1,thie,251.95,252.61,aligned,92
-88,0,In,253.76,253.88,aligned,80
-88,1,Colby.,253.88,254.27,aligned,87
+88,0,In,253.76,253.88,aligned,
+88,1,Colby.,253.88,254.27,aligned,
 89,0,cha,257.44,257.59,aligned,90
 89,1,mie,257.59,257.83,aligned,65
 89,2,lhiam,257.83,258.40,aligned,75
@@ -661,7 +661,7 @@ line,idx,word,start,end,status,confidence
 154,0,beg,421.96,422.29,aligned,23
 155,0,ayns,424.22,424.49,aligned,94
 155,1,rhumsaa,424.49,425.03,aligned,96
-156,0,Bacsee?,425.35,425.71,aligned,14
+156,0,Bacsee?,425.35,425.71,aligned,
 157,0,mie,426.65,426.89,aligned,95
 157,1,lhiat,426.89,427.10,aligned,95
 157,2,beaghey,427.13,427.79,aligned,91
@@ -675,8 +675,8 @@ line,idx,word,start,end,status,confidence
 159,4,beaghey,431.98,432.43,aligned,94
 159,5,ayns,432.46,432.70,aligned,95
 159,6,laksaa,432.70,433.33,aligned,94
-160,0,Supply.,433.90,434.71,aligned,58
-161,0,Yes.,435.16,435.58,aligned,71
+160,0,Supply.,433.90,434.71,aligned,
+161,0,Yes.,435.16,435.58,aligned,
 162,0,s'mie,436.76,437.21,aligned,65
 163,0,Good.,437.67,437.85,aligned,
 164,0,How,438.12,438.27,aligned,

@@ -1,8 +1,8 @@
 Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
 09258-s001,Speaker 1,Manx Radio Pod,Manx Radio Pod,en,0.09,1.23,asr,,0.09,1.23
-09258-s002,Speaker 2,Podcasts Pound,Podcasts Pound,en,0.96,2.34,asr,44,0.96,2.34
+09258-s002,Speaker 2,Podcasts Pound,Podcasts Pound,en,0.96,2.34,asr,,0.96,2.34
 09258-s003,Speaker 1,powered by shure,Powered by Shure.,mixed,2.02,3.04,asr,,2.02,3.04
-09258-s004,Speaker 3,Reading over the,Reading over the,en,4.08,6.81,asr,12,4.08,6.81
+09258-s004,Speaker 3,Reading over the,Reading over the,en,4.08,6.81,asr,,4.08,6.81
 09258-s005,Speaker 2,ayns shiartanse dy chlaareyn radio vannin er yn chiaghtin va meeryn sy ghaelg ry chlashtyn,Ayns shiartanse dy chlaareyn Radio Vannin er yn chiaghtin va meeryn sy Ghaelg ry chlashtyn.,,7.38,12.36,asr,95,7.38,12.36
 09258-s006,Speaker 2,well dy jarroo ta paart jeh'n ghaelg ry chlashtyn er radio vannin dy mennick as dy reiltagh,"Well, dy jarroo, ta paart jeh'n Ghaelg ry chlashtyn er Radio Vannin dy mennick as dy reiltagh.",,12.54,17.49,asr,97,12.54,17.49
 09258-s007,Speaker 2,agh sy phodcast shoh abbyr shen reesht ta shin chymsaghey cooidjagh meeryn beggan slhiurey,"Agh sy phodcast shoh, abbyr shen reesht ta shin chymsaghey cooidjagh meeryn beggan slhiurey.",,18.09,23.37,asr,96,18.09,23.37
@@ -111,7 +111,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09258-s110,Speaker 1,as feddyn fysseree aynshen shoh gys elley as car enmyssit grianane michael,as feddyn fysseree aynshen shoh gys elley as car enmyssit Grianane Michael.,,565.74,573.96,asr,91,565.74,573.96
 09258-s111,Speaker 1,cha nel mee shickyr cre'n aght ta,Cha nel mee shickyr cre'n aght ta,,574.68,576.66,asr,96,574.68,576.66
 09258-s112,Speaker 1,shiu gra shen dy insh yn irriney,shiu gra shen dy insh yn irriney.,,577.86,580.08,asr,92,577.86,580.08
-09258-s113,Speaker 1,"Well,","Well,",en,581.35,581.65,asr,95,581.35,581.65
+09258-s113,Speaker 1,"Well,","Well,",en,581.35,581.65,asr,,581.35,581.65
 09258-s114,Speaker 1,honnick mee er yn eddyrvoggyl er paart dy naight scanshoil son sleih s'laik lhieu,honnick mee er yn Eddyrvoggyl er paart dy naight scanshoil son sleih s'laik lhieu.,,582.66,589.89,asr,88,582.66,589.89
 09258-s115,Speaker 1,kiaull albinagh,Kiaull Albinagh.,,590.58,592.32,asr,87,590.58,592.32
 09258-s116,Speaker 1,lurg shey bleeaney as feed tayrn barroose creggey er n'yannoo va eshyn er reih dy vel eh son cur seose troailt dy yannoo kiaull,"Lurg shey bleeaney as feed tayrn barroose creggey er n'yannoo, va eshyn er reih dy vel eh son cur seose troailt dy yannoo kiaull.",,593.33,603.20,asr,92,593.33,603.20
@@ -376,7 +376,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09258-s375,Speaker 2,as shirrey eh y cheayrt shoh,as shirrey eh y cheayrt shoh.,,1931.62,1933.09,asr,94,1931.62,1933.09
 09258-s376,Speaker 2,eisht veih abbyr shen reesht as myr shoh slane lhiu,"Eisht veih Abbyr shen reesht, as myr shoh slane lhiu.",,1933.09,1936.27,asr,97,1933.09,1936.27
 09258-s377,Speaker 3,Don't sit in the slow lane.,Don't sit in the slow lane.,en,1953.74,1955.15,asr,,1953.74,1955.15
-09258-s378,Speaker 3,Join the fast lane right now Shoh as Superfast Plus Broadband.,Join the fast lane right now Shoh as Superfast Plus Broadband.,en,1955.36,1960.34,asr,68,1955.36,1960.34
+09258-s378,Speaker 3,Join the fast lane right now Shoh as Superfast Plus Broadband.,Join the fast lane right now Shoh as Superfast Plus Broadband.,en,1955.36,1960.34,asr,,1955.36,1960.34
 09258-s379,Speaker 3,"Enjoy more bandwidth, amazing speeds, and the best value on the island from just","Enjoy more bandwidth, amazing speeds, and the best value on the island from just",en,1960.84,1965.07,asr,,1960.84,1965.07
 09258-s380,Speaker 3,enmys,enmys.,,1966.54,1966.72,asr,50,1966.54,1966.72
 09258-s381,Speaker 3,So don't be left behind.,So don't be left behind.,en,1967.41,1968.79,asr,,1967.41,1968.79

@@ -99,7 +99,7 @@ line,idx,word,start,end,status,confidence
 16,11,I,75.36,75.48,aligned,
 16,12,don't,75.48,75.72,aligned,
 16,13,buy,75.78,76.05,aligned,
-16,14,seose?,76.05,76.35,aligned,70
+16,14,seose?,76.05,76.35,aligned,
 17,0,ta,88.95,89.07,aligned,77
 17,1,mee,89.10,89.25,aligned,93
 17,2,shappal,89.25,89.79,aligned,96
@@ -1289,7 +1289,7 @@ line,idx,word,start,end,status,confidence
 220,3,answer,1129.97,1130.30,aligned,
 220,4,no?,1130.30,1130.63,aligned,
 221,0,halley,1133.17,1133.56,aligned,28
-222,0,Hallah.,1134.82,1135.21,aligned,18
+222,0,Hallah.,1134.82,1135.21,aligned,
 223,0,How,1136.75,1136.87,aligned,
 223,1,would,1136.87,1137.11,aligned,
 223,2,you,1137.11,1137.20,aligned,
@@ -1301,7 +1301,7 @@ line,idx,word,start,end,status,confidence
 223,8,shopping,1139.90,1140.38,aligned,
 223,9,in,1140.38,1140.47,aligned,
 223,10,M&S?,1140.74,1141.13,aligned,
-224,0,Hallah.,1148.84,1149.32,aligned,19
+224,0,Hallah.,1148.84,1149.32,aligned,
 225,0,cha,1150.18,1150.36,aligned,74
 225,1,laik,1150.36,1150.75,aligned,96
 225,2,lhee,1150.75,1151.05,aligned,96
@@ -1954,12 +1954,12 @@ line,idx,word,start,end,status,confidence
 321,1,ta,1670.26,1670.41,aligned,82
 321,2,fys,1670.41,1670.62,aligned,90
 321,3,aym,1670.62,1670.80,aligned,90
-322,0,Ow,1672.01,1672.21,aligned,37
-322,1,Just,1672.21,1672.39,aligned,71
-322,2,say,1672.39,1672.66,aligned,67
-322,3,"yes,",1672.79,1673.03,aligned,75
-322,4,or,1673.03,1673.17,aligned,79
-322,5,no.,1673.17,1673.44,aligned,79
+322,0,Ow,1672.01,1672.21,aligned,
+322,1,Just,1672.21,1672.39,aligned,
+322,2,say,1672.39,1672.66,aligned,
+322,3,"yes,",1672.79,1673.03,aligned,
+322,4,or,1673.03,1673.17,aligned,
+322,5,no.,1673.17,1673.44,aligned,
 323,0,juan,1673.44,1673.81,aligned,89
 323,1,syn,1673.81,1673.98,aligned,90
 323,2,laksey,1673.98,1674.40,aligned,87
@@ -2123,8 +2123,8 @@ line,idx,word,start,end,status,confidence
 350,1,nel,1808.60,1808.81,aligned,97
 350,2,fys,1808.81,1809.02,aligned,97
 350,3,aym,1809.02,1809.23,aligned,97
-351,0,Tee,1810.32,1810.41,aligned,13
-351,1,"yn,",1810.41,1810.47,aligned,14
+351,0,Tee,1810.32,1810.41,aligned,
+351,1,"yn,",1810.41,1810.47,aligned,
 351,2,would,1811.34,1811.58,aligned,
 351,3,you,1811.58,1811.67,aligned,
 351,4,"say,",1811.67,1812.03,aligned,
@@ -2396,7 +2396,7 @@ line,idx,word,start,end,status,confidence
 387,3,aym,2034.91,2035.15,aligned,96
 387,4,oddys,2035.57,2035.87,aligned,65
 387,5,eh,2035.87,2036.14,aligned,96
-388,0,"Now,",2037.01,2037.22,aligned,54
+388,0,"Now,",2037.01,2037.22,aligned,
 389,0,Doesn't,2038.05,2038.29,aligned,
 389,1,she,2038.29,2038.47,aligned,
 389,2,shop,2038.47,2038.95,aligned,
@@ -2510,8 +2510,8 @@ line,idx,word,start,end,status,confidence
 408,1,jonee,2145.09,2145.48,aligned,82
 408,2,gynsagh,2145.48,2146.02,aligned,93
 408,3,gaelg,2146.02,2146.47,aligned,94
-409,0,Just,2148.19,2148.43,aligned,89
-409,1,say,2148.43,2148.79,aligned,91
+409,0,Just,2148.19,2148.43,aligned,
+409,1,say,2148.43,2148.79,aligned,
 410,0,Joanie's,2149.73,2150.39,aligned,
 410,1,Learning,2150.39,2150.93,aligned,
 410,2,Banks,2150.96,2151.38,aligned,

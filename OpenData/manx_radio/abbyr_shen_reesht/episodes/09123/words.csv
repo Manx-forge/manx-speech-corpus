@@ -50,9 +50,9 @@ line,idx,word,start,end,status,confidence
 5,2,er,27.61,27.70,aligned,97
 5,3,radio,27.70,28.06,aligned,97
 5,4,vannin,28.06,28.48,aligned,97
-6,0,Am,28.81,28.93,aligned,97
-6,1,threejeig,28.93,29.56,aligned,96
-6,2,sheyadhoght,29.56,30.40,aligned,91
+6,0,Am,28.81,28.93,aligned,
+6,1,threejeig,28.93,29.56,aligned,
+6,2,sheyadhoght,29.56,30.40,aligned,
 7,0,eisht,36.38,36.86,aligned,93
 7,1,beelzebub,37.52,38.57,aligned,91
 8,0,va,39.24,39.39,aligned,82
@@ -681,9 +681,9 @@ line,idx,word,start,end,status,confidence
 74,2,er,341.36,341.51,aligned,97
 74,3,radio,341.51,341.87,aligned,97
 74,4,vannin,341.87,342.23,aligned,96
-75,0,Am,342.29,342.62,aligned,97
-75,1,threejeig,342.62,343.13,aligned,96
-75,2,sheyadhoght.,343.13,343.91,aligned,95
+75,0,Am,342.29,342.62,aligned,
+75,1,threejeig,342.62,343.13,aligned,
+75,2,sheyadhoght.,343.13,343.91,aligned,
 76,0,ta,344.30,344.42,aligned,97
 76,1,jamys,344.42,344.84,aligned,97
 76,2,kinry,344.84,345.26,aligned,97
@@ -1593,8 +1593,8 @@ line,idx,word,start,end,status,confidence
 241,1,characteyr,990.80,991.31,aligned,71
 241,2,fillym,991.31,991.88,aligned,95
 241,3,piobanagh,991.88,992.81,aligned,28
-242,0,Tony,993.44,993.92,aligned,93
-242,1,Montana.,993.92,994.58,aligned,95
+242,0,Tony,993.44,993.92,aligned,
+242,1,Montana.,993.92,994.58,aligned,
 243,0,tony,996.62,996.92,aligned,86
 243,1,montana,996.92,997.40,aligned,95
 243,2,yn,997.40,997.49,aligned,98
@@ -1788,8 +1788,8 @@ line,idx,word,start,end,status,confidence
 283,3,rieau,1153.50,1153.83,aligned,97
 283,4,ayns,1153.83,1154.04,aligned,97
 283,5,keeper,1154.04,1154.58,aligned,92
-284,0,so,1157.58,1158.03,aligned,96
-284,1,meayllee.,1158.24,1158.72,aligned,95
+284,0,so,1157.58,1158.03,aligned,
+284,1,meayllee.,1158.24,1158.72,aligned,
 285,0,cha,1160.04,1160.16,aligned,97
 285,1,nel,1160.16,1160.34,aligned,97
 285,2,ny,1160.34,1160.46,aligned,97
@@ -2010,7 +2010,7 @@ line,idx,word,start,end,status,confidence
 330,0,nagh,1314.18,1314.39,aligned,97
 330,1,vel,1314.39,1314.60,aligned,97
 330,2,mish,1314.60,1315.02,aligned,97
-331,0,Just,1316.04,1316.34,aligned,94
+331,0,Just,1316.04,1316.34,aligned,
 332,0,yn,1318.34,1318.43,aligned,42
 332,1,aghtal,1318.55,1319.15,aligned,94
 332,2,mirrilagh,1319.57,1320.38,aligned,64
@@ -4519,8 +4519,8 @@ line,idx,word,start,end,status,confidence
 631,4,right,2647.24,2647.54,aligned,
 631,5,now,2647.54,2647.93,aligned,
 631,6,with,2648.14,2648.29,aligned,
-631,7,mee,2648.92,2649.01,aligned,70
-631,8,dy,2649.16,2649.22,aligned,72
+631,7,mee,2648.92,2649.01,aligned,
+631,8,dy,2649.16,2649.22,aligned,
 631,9,Superfast,2649.22,2649.88,aligned,
 631,10,Plus,2649.88,2650.09,aligned,
 631,11,Broadband.,2650.27,2650.96,aligned,

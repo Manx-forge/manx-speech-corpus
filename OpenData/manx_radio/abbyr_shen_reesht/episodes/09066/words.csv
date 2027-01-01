@@ -109,7 +109,7 @@ line,idx,word,start,end,status,confidence
 10,1,William,57.78,58.14,aligned,
 10,2,Walter,58.14,58.47,aligned,
 10,3,"Gill,",58.47,58.89,aligned,
-10,4,ruggit,59.19,59.70,aligned,95
+10,4,ruggit,59.19,59.70,aligned,
 10,5,on,59.70,59.79,aligned,
 10,6,Spurkin,59.79,60.30,aligned,
 10,7,Head.,60.30,60.60,aligned,
@@ -605,7 +605,7 @@ line,idx,word,start,end,status,confidence
 69,4,like...,320.12,320.43,aligned,
 70,0,t'eh,322.77,322.92,aligned,89
 70,1,caghlaa,322.92,323.61,aligned,93
-71,0,grig.,325.46,326.03,aligned,82
+71,0,grig.,325.46,326.03,aligned,
 72,0,paart,326.57,326.78,aligned,66
 72,1,paart,328.16,328.40,aligned,66
 72,2,dy,328.49,328.67,aligned,74
@@ -1442,11 +1442,11 @@ line,idx,word,start,end,status,confidence
 223,2,rish,964.00,964.24,aligned,96
 223,3,er,964.72,964.78,aligned,74
 223,4,va,964.78,964.90,aligned,96
-224,0,enmyssit,966.52,967.81,aligned,95
-224,1,The,970.06,970.39,aligned,96
-224,2,best,970.84,971.35,aligned,96
-224,3,is,971.35,971.53,aligned,46
-224,4,in,971.53,971.83,aligned,46
+224,0,enmyssit,966.52,967.81,aligned,
+224,1,The,970.06,970.39,aligned,
+224,2,best,970.84,971.35,aligned,
+224,3,is,971.35,971.53,aligned,
+224,4,in,971.53,971.83,aligned,
 225,0,vagher,973.60,973.99,aligned,76
 225,1,lum,974.80,975.01,aligned,89
 225,2,lane,975.01,975.31,aligned,88
@@ -4143,7 +4143,7 @@ line,idx,word,start,end,status,confidence
 507,11,island,2262.76,2263.00,aligned,
 507,12,from,2263.18,2263.30,aligned,
 507,13,just,2263.30,2263.51,aligned,
-507,14,mee,2264.41,2264.53,aligned,70
+507,14,mee,2264.41,2264.53,aligned,
 508,0,dy,2265.91,2265.97,aligned,15
 509,0,So,2265.97,2266.06,aligned,
 509,1,don't,2266.21,2266.39,aligned,

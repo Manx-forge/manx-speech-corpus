@@ -2109,7 +2109,7 @@ line,idx,word,start,end,status,confidence
 215,0,son,902.41,902.68,aligned,96
 216,0,bee,902.73,902.97,aligned,95
 216,1,as,903.06,903.45,aligned,94
-217,0,Kibbyl.,903.54,903.84,aligned,31
+217,0,Kibbyl.,903.54,903.84,aligned,
 218,0,t'ad,904.56,904.71,aligned,96
 218,1,ooilley,904.71,905.13,aligned,96
 218,2,t'ad,905.88,906.00,aligned,97
@@ -2420,7 +2420,7 @@ line,idx,word,start,end,status,confidence
 258,11,oc,1034.57,1034.68,aligned,97
 258,12,hene,1034.68,1034.95,aligned,97
 259,0,cha,1036.18,1036.28,aligned,66
-260,0,"Well,",1036.30,1036.66,aligned,83
+260,0,"Well,",1036.30,1036.66,aligned,
 261,0,ayns,1039.15,1039.42,aligned,96
 261,1,yn,1039.42,1039.61,aligned,89
 261,2,nah,1039.61,1040.06,aligned,77
@@ -3451,7 +3451,7 @@ line,idx,word,start,end,status,confidence
 377,5,jeheiney,1481.69,1482.14,aligned,86
 377,6,t'ayn,1482.14,1482.38,aligned,21
 377,7,jiu,1482.38,1482.59,aligned,90
-378,0,Yeah.,1482.70,1483.03,aligned,26
+378,0,Yeah.,1482.70,1483.03,aligned,
 379,0,jerdein,1483.81,1484.29,aligned,91
 379,1,yn,1484.29,1484.41,aligned,97
 379,2,un,1484.41,1484.56,aligned,98
@@ -5197,8 +5197,8 @@ line,idx,word,start,end,status,confidence
 533,11,island,2236.91,2237.16,aligned,
 533,12,from,2237.30,2237.43,aligned,
 533,13,just,2237.43,2237.66,aligned,
-533,14,mee,2237.66,2237.78,aligned,90
-533,15,dy.,2237.78,2237.88,aligned,26
+533,14,mee,2237.66,2237.78,aligned,
+533,15,dy.,2237.78,2237.88,aligned,
 534,0,So,2238.11,2238.26,aligned,
 534,1,don't,2240.34,2240.51,aligned,
 534,2,be,2240.51,2240.64,aligned,

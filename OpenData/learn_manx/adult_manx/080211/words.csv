@@ -7,8 +7,8 @@ line,idx,word,start,end,status,confidence
 1,4,lessons,3.96,4.53,aligned,
 1,5,that,4.64,4.76,aligned,
 1,6,accompany,4.76,5.37,aligned,
-1,7,Keim,5.61,6.08,aligned,95
-1,8,"Nane,",6.08,6.59,aligned,95
+1,7,Keim,5.61,6.08,aligned,
+1,8,"Nane,",6.08,6.59,aligned,
 1,9,Level,7.13,7.46,aligned,
 1,10,1,7.74,7.76,aligned,
 1,11,of,7.86,8.06,aligned,
@@ -1633,7 +1633,7 @@ line,idx,word,start,end,status,confidence
 248,6,colby,1189.72,1190.27,aligned,97
 249,0,choud's,1192.17,1192.68,aligned,26
 249,1,eh,1192.68,1192.98,aligned,46
-250,0,"Now,",1193.43,1193.94,aligned,94
+250,0,"Now,",1193.43,1193.94,aligned,
 251,0,I,1194.61,1194.76,aligned,
 251,1,want,1194.76,1195.03,aligned,
 251,2,to,1195.03,1195.18,aligned,
@@ -1673,7 +1673,7 @@ line,idx,word,start,end,status,confidence
 254,12,corree,1221.24,1221.66,aligned,96
 255,0,choud's,1223.12,1223.60,aligned,38
 255,1,eh,1223.60,1223.90,aligned,48
-256,0,"Now,",1224.35,1224.89,aligned,93
+256,0,"Now,",1224.35,1224.89,aligned,
 257,0,I,1225.53,1225.68,aligned,
 257,1,want,1225.71,1225.95,aligned,
 257,2,to,1225.95,1226.10,aligned,

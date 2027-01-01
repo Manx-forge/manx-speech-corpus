@@ -6,7 +6,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 095012-s005,Speaker 2,erlhiam dy ren,"Erlhiam dy ren,",,15.67,17.05,asr,37,15.67,17.05
 095012-s006,Speaker 2,gee yn pizza,gee yn pizza.,,20.68,22.25,asr,46,20.68,22.25
 095012-s007,Speaker 1,erlhiam dy ren mee gee yn pizza,Erlhiam dy ren mee gee yn pizza.,,22.74,25.20,asr,90,22.74,25.20
-095012-s008,Speaker 1,So the idea is in the news.,So the idea is in the news.,en,26.37,29.34,asr,75,26.37,29.34
+095012-s008,Speaker 1,So the idea is in the news.,So the idea is in the news.,en,26.37,29.34,asr,,26.37,29.34
 095012-s009,Speaker 1,erlhiam if haink eh,Erlhiam if haink eh.,,29.55,31.17,asr,78,29.55,31.17
 095012-s010,Speaker 1,erlhiam dy,"Erlhiam dy,",,31.29,32.16,asr,79,31.29,32.16
 095012-s011,Speaker 1,And then we go into the question form of whatever verb we're using.,And then we go into the question form of whatever verb we're using.,en,32.97,36.06,asr,,32.97,36.06
@@ -44,7 +44,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 095012-s043,Speaker 1,skianagh,Skianagh.,,123.45,123.78,asr,54,123.45,123.78
 095012-s044,Speaker 1,c'raad ren eh cloie rish,C'raad ren eh cloie rish?,,123.87,126.33,asr,86,123.87,126.33
 095012-s045,Speaker 1,oddys eh,Oddys eh?,,126.48,126.99,asr,66,126.48,126.99
-095012-s046,Speaker 1,Hie dy play with in the house.,Hie dy play with in the house.,en,127.41,129.63,asr,44,127.41,129.63
+095012-s046,Speaker 1,Hie dy play with in the house.,Hie dy play with in the house.,en,127.41,129.63,asr,,127.41,129.63
 095012-s047,Speaker 2,erlhiam dy ren eh,Erlhiam dy ren eh,,130.88,132.62,asr,58,130.88,132.62
 095012-s048,Speaker 2,cloie rish,cloie rish,,134.14,136.03,asr,62,134.14,136.03
 095012-s049,Speaker 2,ayns y thie,ayns y thie,,137.25,138.00,asr,85,137.25,138.00
@@ -77,12 +77,12 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 095012-s076,Speaker 3,jonee marroo eh,Jonee marroo eh,,198.48,201.12,asr,93,198.48,201.12
 095012-s077,Speaker 1,feer vie,Feer vie.,,201.32,201.80,asr,96,201.32,201.80
 095012-s078,Speaker 1,so is blink bobbin juan shoh erbee,"So is blink, Bobbin, Juan shoh erbee.",mixed,203.06,205.28,asr,89,203.06,205.28
-095012-s079,Speaker 1,Bride.,Bride.,en,205.94,206.18,asr,76,205.94,206.18
-095012-s080,Speaker 1,Jonee Cailltys.,Jonee Cailltys.,en,206.63,207.68,asr,64,206.63,207.68
+095012-s079,Speaker 1,Bride.,Bride.,en,205.94,206.18,asr,,205.94,206.18
+095012-s080,Speaker 1,Jonee Cailltys.,Jonee Cailltys.,en,206.63,207.68,asr,,206.63,207.68
 095012-s081,Speaker 1,erlhiam dy ren bob as juan fakin yn boayl erbee,"Erlhiam dy ren Bob as Juan fakin yn boayl erbee,",,208.31,210.89,asr,93,208.31,210.89
 095012-s082,Speaker 1,agh erlhiam dy ren jonee marroo eh,agh erlhiam dy ren Jonee marroo eh.,,211.51,214.30,asr,90,211.51,214.30
-095012-s083,Speaker 1,"Hoo, learn Manx in Peel.","Hoo, learn Manx in Peel.",en,214.90,218.35,asr,61,214.90,218.35
-095012-s084,Speaker 1,"Hoo, learn Manx in Peel.","Hoo, learn Manx in Peel.",en,218.83,220.06,asr,59,218.83,220.06
+095012-s083,Speaker 1,"Hoo, learn Manx in Peel.","Hoo, learn Manx in Peel.",en,214.90,218.35,asr,,214.90,218.35
+095012-s084,Speaker 1,"Hoo, learn Manx in Peel.","Hoo, learn Manx in Peel.",en,218.83,220.06,asr,,218.83,220.06
 095012-s085,Speaker 3,quoi ren gynsagh gaelg ayns purt ny hinshey,Quoi ren gynsagh Gaelg ayns Purt ny Hinshey?,,221.05,224.32,asr,93,221.05,224.32
 095012-s086,Speaker 1,quoi ren gynsagh gaelg ayns purt ny hinshey chouds eh,Quoi ren gynsagh Gaelg ayns Purt ny Hinshey Chouds eh?,,225.01,228.97,asr,91,225.01,228.97
 095012-s087,Speaker 1,I think Jameis learned Manx and Peel.,I think Jameis learned Manx and Peel.,en,230.32,233.83,asr,,230.32,233.83
@@ -110,7 +110,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 095012-s109,Speaker 1,ren oo fakin ec y thie-fillym,Ren oo fakin ec y thie-fillym,,294.65,296.66,asr,96,294.65,296.66
 095012-s110,Speaker 1,is,is?,,297.98,298.31,asr,49,297.98,298.31
 095012-s111,Speaker 1,haink sheese shoh,"Haink sheese shoh,",,298.31,299.84,asr,78,298.31,299.84
-095012-s112,Speaker 1,Superman.,Superman.,en,301.05,301.71,asr,54,301.05,301.71
+095012-s112,Speaker 1,Superman.,Superman.,en,301.05,301.71,asr,,301.05,301.71
 095012-s113,Speaker 2,erlhiam dy ren eh dy ren eh,Erlhiam dy ren eh dy ren eh,,302.73,305.58,asr,81,302.73,305.58
 095012-s114,Speaker 2,fakin superman,fakin superman,,306.77,308.57,asr,55,306.77,308.57
 095012-s115,Speaker 1,yindyssagh,Yindyssagh.,,308.73,309.39,asr,94,308.73,309.39

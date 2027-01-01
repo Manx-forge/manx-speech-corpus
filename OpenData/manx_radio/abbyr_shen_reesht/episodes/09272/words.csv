@@ -2299,8 +2299,8 @@ line,idx,word,start,end,status,confidence
 243,0,as,1188.04,1188.16,aligned,95
 243,1,loayr,1188.16,1188.40,aligned,95
 243,2,bnr,1188.40,1188.58,aligned,67
-244,0,Lowey,1188.88,1189.33,aligned,86
-244,1,"rycheilleynt,",1189.33,1189.87,aligned,12
+244,0,Lowey,1188.88,1189.33,aligned,
+244,1,"rycheilleynt,",1189.33,1189.87,aligned,
 245,0,as,1190.52,1190.66,aligned,89
 245,1,ta,1190.66,1190.76,aligned,97
 245,2,shin,1190.76,1190.96,aligned,97
@@ -3808,8 +3808,8 @@ line,idx,word,start,end,status,confidence
 380,11,island,1870.10,1870.34,aligned,
 380,12,from,1870.49,1870.61,aligned,
 380,13,just,1870.61,1870.85,aligned,
-380,14,mee,1871.75,1871.84,aligned,73
-380,15,dy.,1872.20,1872.29,aligned,21
+380,14,mee,1871.75,1871.84,aligned,
+380,15,dy.,1872.20,1872.29,aligned,
 381,0,So,1873.19,1873.40,aligned,
 381,1,don't,1873.52,1873.70,aligned,
 381,2,be,1873.70,1873.82,aligned,

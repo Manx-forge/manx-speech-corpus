@@ -543,9 +543,9 @@ line,idx,word,start,end,status,confidence
 38,6,va'n,238.18,238.36,aligned,75
 38,7,shen,238.36,238.63,aligned,96
 38,8,er,238.63,238.93,aligned,85
-39,0,Ireland,239.21,239.78,aligned,46
-39,1,at,239.84,240.05,aligned,49
-39,2,nis?,240.05,240.62,aligned,43
+39,0,Ireland,239.21,239.78,aligned,
+39,1,at,239.84,240.05,aligned,
+39,2,nis?,240.05,240.62,aligned,
 40,0,mie-reaghit,240.89,241.37,aligned,30
 40,1,mooar,241.37,241.82,aligned,31
 40,2,tom,243.23,243.47,aligned,40
@@ -4601,8 +4601,8 @@ line,idx,word,start,end,status,confidence
 449,10,right,2070.14,2070.45,aligned,
 449,11,now,2070.45,2070.84,aligned,
 449,12,with,2071.05,2071.22,aligned,
-449,13,ayns,2071.38,2071.49,aligned,33
-449,14,ny,2071.82,2071.91,aligned,36
+449,13,ayns,2071.38,2071.49,aligned,
+449,14,ny,2071.82,2071.91,aligned,
 449,15,Superfast,2072.12,2072.78,aligned,
 449,16,Plus,2072.78,2072.99,aligned,
 449,17,Broadband.,2073.18,2073.86,aligned,

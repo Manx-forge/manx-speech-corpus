@@ -125,8 +125,8 @@ line,idx,word,start,end,status,confidence
 18,10,mee,98.15,98.24,aligned,88
 18,11,ayns,98.24,98.39,aligned,94
 18,12,doolish,98.39,98.96,aligned,94
-19,0,Just,102.03,102.27,aligned,41
-19,1,"say,",102.27,102.63,aligned,46
+19,0,Just,102.03,102.27,aligned,
+19,1,"say,",102.27,102.63,aligned,
 20,0,I've,103.39,103.63,aligned,
 20,1,been,103.63,103.87,aligned,
 20,2,ill,103.93,104.23,aligned,

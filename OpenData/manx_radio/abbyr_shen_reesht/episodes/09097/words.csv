@@ -1,7 +1,7 @@
 line,idx,word,start,end,status,confidence
-0,0,Manx,0.12,0.51,aligned,87
-0,1,Radio,0.54,0.96,aligned,89
-0,2,Podcasts,0.96,1.89,aligned,18
+0,0,Manx,0.12,0.51,aligned,
+0,1,Radio,0.54,0.96,aligned,
+0,2,Podcasts,0.96,1.89,aligned,
 1,0,powered,2.06,2.42,aligned,
 1,1,by,2.45,2.72,aligned,
 1,2,shure,2.72,3.05,aligned,
@@ -23,9 +23,9 @@ line,idx,word,start,end,status,confidence
 4,2,er,20.07,20.16,aligned,97
 4,3,radio,20.16,20.55,aligned,97
 4,4,vannin,20.55,20.94,aligned,97
-5,0,Am,21.30,21.39,aligned,97
-5,1,threejeig,21.39,21.90,aligned,96
-5,2,sheyadhoght.,21.90,22.68,aligned,95
+5,0,Am,21.30,21.39,aligned,
+5,1,threejeig,21.39,21.90,aligned,
+5,2,sheyadhoght.,21.90,22.68,aligned,
 6,0,ta,23.10,23.19,aligned,97
 6,1,dooinney,23.19,23.58,aligned,80
 6,2,quaiyl,23.58,23.94,aligned,54
@@ -782,7 +782,7 @@ line,idx,word,start,end,status,confidence
 85,20,as,351.83,351.98,aligned,98
 85,21,insh,351.98,352.28,aligned,97
 85,22,dou,352.28,352.55,aligned,97
-86,0,"wam,",357.51,357.84,aligned,50
+86,0,"wam,",357.51,357.84,aligned,
 87,0,va,359.35,359.44,aligned,96
 87,1,mee,359.44,359.53,aligned,95
 87,2,yn,359.53,359.65,aligned,95
@@ -895,7 +895,7 @@ line,idx,word,start,end,status,confidence
 98,13,instagram,403.13,403.70,aligned,95
 98,14,as,404.54,405.02,aligned,97
 99,0,heemayd,406.06,406.84,aligned,82
-100,0,Right.,408.08,408.42,aligned,22
+100,0,Right.,408.08,408.42,aligned,
 101,0,t'eh,409.83,410.01,aligned,97
 101,1,yindyssagh,410.01,410.55,aligned,96
 101,2,fakin,410.55,410.91,aligned,97
@@ -3497,8 +3497,8 @@ line,idx,word,start,end,status,confidence
 353,11,island,1612.08,1612.32,aligned,
 353,12,from,1612.49,1612.62,aligned,
 353,13,just,1612.62,1612.83,aligned,
-353,14,mee,1613.72,1613.82,aligned,48
-353,15,dy.,1614.17,1614.27,aligned,79
+353,14,mee,1613.72,1613.82,aligned,
+353,15,dy.,1614.17,1614.27,aligned,
 354,0,So,1615.16,1615.38,aligned,
 354,1,don't,1615.53,1615.70,aligned,
 354,2,be,1615.70,1615.83,aligned,
@@ -3513,8 +3513,8 @@ line,idx,word,start,end,status,confidence
 355,6,action,1618.16,1618.67,aligned,
 355,7,with,1618.88,1619.07,aligned,
 355,8,Superfast,1619.07,1619.66,aligned,
-355,9,shoh,1620.06,1620.17,aligned,71
-355,10,va,1620.17,1620.23,aligned,70
+355,9,shoh,1620.06,1620.17,aligned,
+355,10,va,1620.17,1620.23,aligned,
 355,11,from,1620.65,1620.84,aligned,
 355,12,Shure.,1620.84,1621.26,aligned,
 356,0,For,1621.83,1621.91,aligned,

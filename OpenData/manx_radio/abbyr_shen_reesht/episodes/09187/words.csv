@@ -25,8 +25,8 @@ line,idx,word,start,end,status,confidence
 3,16,laa,15.50,15.89,aligned,97
 4,0,shoh,16.59,16.91,aligned,93
 4,1,dooin,16.91,17.25,aligned,88
-5,0,Fiona,17.34,17.79,aligned,97
-5,1,Mcardle.,17.79,18.32,aligned,96
+5,0,Fiona,17.34,17.79,aligned,
+5,1,Mcardle.,17.79,18.32,aligned,
 6,0,heill,24.08,24.32,aligned,41
 6,1,shin,24.32,24.53,aligned,79
 6,2,mychione,24.53,25.04,aligned,95
@@ -493,7 +493,7 @@ line,idx,word,start,end,status,confidence
 55,10,y,246.18,246.27,aligned,96
 55,11,reeriaght,246.27,246.75,aligned,93
 55,12,unnaneysit,246.75,247.32,aligned,91
-56,0,Words,249.06,249.72,aligned,16
+56,0,Words,249.06,249.72,aligned,
 57,0,eu,252.42,252.57,aligned,19
 58,0,Don't,255.28,255.46,aligned,
 58,1,get,255.46,255.58,aligned,
@@ -880,7 +880,7 @@ line,idx,word,start,end,status,confidence
 100,2,talking,473.05,473.44,aligned,96
 100,3,ayds,473.44,473.92,aligned,97
 101,0,hoght,480.57,480.81,aligned,15
-102,0,"Oh,",490.55,490.67,aligned,24
+102,0,"Oh,",490.55,490.67,aligned,
 103,0,"Far,",496.30,496.39,aligned,
 103,1,far,496.39,496.54,aligned,
 103,2,better.,496.54,496.84,aligned,
@@ -3433,8 +3433,8 @@ line,idx,word,start,end,status,confidence
 336,4,right,1698.28,1698.55,aligned,
 336,5,now,1698.55,1698.94,aligned,
 336,6,with,1699.15,1699.30,aligned,
-336,7,shoh,1699.30,1699.54,aligned,61
-336,8,va,1699.54,1699.60,aligned,62
+336,7,shoh,1699.30,1699.54,aligned,
+336,8,va,1699.54,1699.60,aligned,
 336,9,Superfast,1700.23,1700.89,aligned,
 336,10,Plus,1700.89,1701.10,aligned,
 336,11,Broadband.,1701.28,1701.97,aligned,
@@ -3452,8 +3452,8 @@ line,idx,word,start,end,status,confidence
 337,11,island,1705.96,1706.17,aligned,
 337,12,from,1706.35,1706.47,aligned,
 337,13,just,1706.47,1706.71,aligned,
-337,14,mee,1706.71,1706.83,aligned,69
-337,15,dy.,1706.83,1706.92,aligned,12
+337,14,mee,1706.71,1706.83,aligned,
+337,15,dy.,1706.83,1706.92,aligned,
 338,0,So,1707.16,1707.31,aligned,
 338,1,don't,1709.38,1709.56,aligned,
 338,2,be,1709.56,1709.68,aligned,

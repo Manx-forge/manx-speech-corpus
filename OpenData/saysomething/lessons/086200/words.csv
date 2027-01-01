@@ -135,7 +135,7 @@ line,idx,word,start,end,status,confidence
 20,4,dy,67.60,67.66,aligned,83
 20,5,gobbragh,67.66,68.08,aligned,94
 20,6,marish,68.08,68.68,aligned,97
-21,0,Yes.,69.79,70.27,aligned,78
+21,0,Yes.,69.79,70.27,aligned,
 22,0,tar,74.47,74.80,aligned,27
 23,0,ta,75.78,76.14,aligned,72
 24,0,"Yes,",77.16,77.46,aligned,
@@ -170,8 +170,8 @@ line,idx,word,start,end,status,confidence
 29,4,dy,102.92,103.01,aligned,91
 29,5,gobbragh,103.01,103.43,aligned,96
 29,6,marish,103.43,104.00,aligned,97
-30,0,Last,105.12,105.42,aligned,67
-30,1,weeknd.,105.42,105.63,aligned,9
+30,0,Last,105.12,105.42,aligned,
+30,1,weeknd.,105.42,105.63,aligned,
 31,0,y,110.68,110.74,aligned,62
 31,1,jerrey,110.74,111.07,aligned,53
 31,2,shiaghtin,111.07,111.64,aligned,67
@@ -278,7 +278,7 @@ line,idx,word,start,end,status,confidence
 47,9,would,175.72,175.93,aligned,
 47,10,be,175.93,176.05,aligned,
 47,11,great.,176.05,176.20,aligned,
-48,0,Great.,176.05,176.56,aligned,44
+48,0,Great.,176.05,176.56,aligned,
 49,0,my,184.34,184.46,aligned,95
 49,1,oddys,184.49,184.88,aligned,96
 49,2,oo,184.88,185.03,aligned,81
@@ -355,9 +355,9 @@ line,idx,word,start,end,status,confidence
 59,6,er,229.89,229.98,aligned,93
 59,7,ve,229.98,230.28,aligned,93
 59,8,sharaghey,230.28,231.06,aligned,93
-60,0,Oblin.,232.04,232.46,aligned,12
-61,0,Something,232.46,232.91,aligned,48
-61,1,else.,232.91,233.30,aligned,57
+60,0,Oblin.,232.04,232.46,aligned,
+61,0,Something,232.46,232.91,aligned,
+61,1,else.,232.91,233.30,aligned,
 62,0,ta,238.65,238.80,aligned,90
 62,1,mee,238.80,238.98,aligned,87
 62,2,er,238.98,239.16,aligned,94
@@ -530,7 +530,7 @@ line,idx,word,start,end,status,confidence
 97,4,gura,355.12,355.36,aligned,97
 97,5,mie,355.36,355.60,aligned,97
 97,6,ayd,355.60,355.78,aligned,97
-98,0,Yes.,356.80,357.28,aligned,77
+98,0,Yes.,356.80,357.28,aligned,
 99,0,ta,361.48,361.81,aligned,27
 100,0,ta,362.76,363.15,aligned,68
 101,0,"Anyway,",364.15,364.63,aligned,
@@ -1045,9 +1045,9 @@ line,idx,word,start,end,status,confidence
 192,5,y,742.54,742.60,aligned,96
 192,6,jerrey,742.60,742.90,aligned,94
 192,7,shiaghtin,742.90,743.50,aligned,89
-193,0,Boblin.,744.49,744.91,aligned,20
-194,0,Something,744.91,745.36,aligned,43
-194,1,else,745.36,745.75,aligned,52
+193,0,Boblin.,744.49,744.91,aligned,
+194,0,Something,744.91,745.36,aligned,
+194,1,else,745.36,745.75,aligned,
 195,0,ta,751.09,751.27,aligned,91
 195,1,mee,751.27,751.45,aligned,89
 195,2,er,751.45,751.60,aligned,94
@@ -1309,7 +1309,7 @@ line,idx,word,start,end,status,confidence
 248,0,I,939.76,939.86,aligned,
 248,1,want,939.86,940.10,aligned,
 248,2,to.,940.10,940.22,aligned,
-249,0,Start,940.21,940.84,aligned,92
+249,0,Start,940.21,940.84,aligned,
 250,0,ta,945.93,946.08,aligned,95
 250,1,mee,946.08,946.26,aligned,96
 250,2,geearree,946.26,946.68,aligned,94
@@ -1362,8 +1362,8 @@ line,idx,word,start,end,status,confidence
 254,12,y,973.54,973.60,aligned,98
 254,13,jerrey,973.60,973.87,aligned,97
 254,14,shiaghtin,973.87,974.47,aligned,96
-255,0,Baie,975.47,975.68,aligned,26
-255,1,fine,975.68,975.89,aligned,26
+255,0,Baie,975.47,975.68,aligned,
+255,1,fine,975.68,975.89,aligned,
 256,0,That,975.71,975.86,aligned,
 256,1,have,976.04,976.16,aligned,
 256,2,done,976.19,976.43,aligned,
@@ -1692,8 +1692,8 @@ line,idx,word,start,end,status,confidence
 320,13,gynsaghey,1229.27,1229.69,aligned,78
 320,14,gaelg,1229.69,1230.08,aligned,96
 320,15,neesht,1230.08,1230.56,aligned,96
-321,0,So,1231.58,1231.79,aligned,74
-321,1,she.,1231.79,1231.94,aligned,73
+321,0,So,1231.58,1231.79,aligned,
+321,1,she.,1231.79,1231.94,aligned,
 322,0,She,1231.72,1231.93,aligned,
 322,1,said,1231.93,1232.20,aligned,
 322,2,that,1232.20,1232.35,aligned,
@@ -2070,8 +2070,8 @@ line,idx,word,start,end,status,confidence
 388,10,huyr,1485.62,1486.01,aligned,97
 389,0,ee,1486.98,1487.13,aligned,29
 389,1,speeikey,1487.13,1487.52,aligned,25
-390,0,Very,1487.52,1487.76,aligned,64
-390,1,well.,1487.76,1488.09,aligned,64
+390,0,Very,1487.52,1487.76,aligned,
+390,1,well.,1487.76,1488.09,aligned,
 391,0,radio,1488.05,1488.44,aligned,20
 392,0,t'ou,1494.21,1494.48,aligned,68
 392,1,loayrtee,1494.48,1495.05,aligned,64
@@ -2599,7 +2599,7 @@ line,idx,word,start,end,status,confidence
 486,3,glass,1865.44,1865.74,aligned,
 486,4,of,1865.74,1865.80,aligned,
 486,5,wine.,1865.83,1866.31,aligned,
-487,0,Glass.,1871.80,1872.13,aligned,46
+487,0,Glass.,1871.80,1872.13,aligned,
 488,0,fastyr,1871.89,1872.29,aligned,58
 488,1,jedin,1872.43,1872.64,aligned,15
 488,2,aym,1872.64,1872.97,aligned,64
