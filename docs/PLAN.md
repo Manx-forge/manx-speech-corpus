@@ -7,8 +7,9 @@
 Step 2 (punctuation) was accepted and merged on 2026-12-30 (D116, D117).
 Step 3 (confidence) was accepted and merged on 2026-12-30 (D118–D133): results in `reports/confidence.md`. Still open: the Manx text
 of the site's note on confidence (`confidenceText.ts` in the fork), and whether pairs such as *cabbyl*/*cabbil* are spelling variants.
-**Now:** Step 4, better transcripts (D134–D156). The pilot was accepted on 2026-12-31 and the full run started that evening (`work/step4/full/run.log`
-in the data folder; `run.py` there restarts it, `touch STOP` there stops it). Then: text, alignment, segments, confidence, export. The correction tool is Step 5.
+**Now:** Step 4, better transcripts (D134–D156). The full run is done (2027-01-01): all 1,529 recordings, 261,560 lines,
+in `turns/` and, as pages, `work/step4/corrected_full` in the data folder (shown at `localhost:5184`). Waiting for Chris's review. Then: corpus format,
+checks, export, site, monthly job, publish. The correction tool is Step 5.
 `scripts/punctuate.py` must run after every export; the monthly job does it. The model is in `models/punctuation/` in the data folder.
 **Waiting on the licence:** PR #3's converted corrections are in `work/step1/corrections/` in the data folder. They stay out of
 Git until its author and Culture Vannin agree (D73). To publish them then, copy the file to `corrections/` and push.
@@ -282,6 +283,7 @@ phrase). The site hosts no audio, because of storage and licensing.
 | D154 | How a recording's page shows them (Chris, 2026-12-31; changes the label in D140 and the badge in D149) | The speaker is named above their lines, not in them. Language has its own column (Manx, English, Mixed), with every language written alike. An AI line's badge is "AI · 90%", with "90% confidence" on hover; an English line's is "AI", with no percentage. |
 | D155 | Manx inside English speech (2026-12-31) | Where the English recogniser wrote Manx as English ("a Schachtenshaw"), the Manx recogniser's words replace it if they fit the sounds better ("y chiaghtin shoh"). |
 | D156 | The full run (Chris, 2026-12-31) | Approved for all 1,529 AI-transcribed recordings (309 h). It runs in chunks on both GPUs of Titan and gives way to any other job. Publishing is a separate yes. |
+| D157 | The standard Whisper's repeats (2027-01-01) | A clip where it repeats itself is decoded again, stopping at the first finished texts (`turns.py steady`), so a correct English sentence is not lost to its own loop. Error rates are unchanged (interviews 58.0%, Loayr 17.2%). |
 
 ## Design
 
