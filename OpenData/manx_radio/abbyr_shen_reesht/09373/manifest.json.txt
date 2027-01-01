@@ -1,0 +1,19 @@
+{
+  "ident": "speech-09373",
+  "name": "Abbyr Shen Reesht - Say That Again 1ed Mee Houney - 2026 - November 1st",
+  "createdCircaStart": "2026-11-01",
+  "createdCircaEnd": "2026-11-01",
+  "source": "https://www.manxradio.com/podcasts/abbyr-shen-reesht-say-that-again1/episode/abbyr-shen-reesht-say-that-again-1ed-mee-houney-2026-november-1st/",
+  "platform": "manx_radio",
+  "domain": "podcast",
+  "resource_id": "09373",
+  "origin": "asr",
+  "asr_model": "Whisper large-v3 fine-tuned (unfreeze_top12), n-best rescored with TDNN + KenLM (P3b)",
+  "confidence_model": "2026-12-30 Loayr+interviews",
+  "aligner": "timestamper",
+  "duration": 1717.0,
+  "deep_link": "https://episodes.captivate.fm/episode/0a299d88-dcfa-434a-aeff-39aa544a55eb.mp3#t={t}",
+  "alt_urls": [],
+  "link_status": "ok",
+  "punctuation_model": "manx-punctuation 2026-12-30"
+}
