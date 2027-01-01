@@ -7,9 +7,9 @@
 Step 2 (punctuation) was accepted and merged on 2026-12-30 (D116, D117).
 Step 3 (confidence) was accepted and merged on 2026-12-30 (D118–D133): results in `reports/confidence.md`. Still open: the Manx text
 of the site's note on confidence (`confidenceText.ts` in the fork), and whether pairs such as *cabbyl*/*cabbil* are spelling variants.
-**Now:** Step 4, better transcripts (D134–D159). Chris accepted the AI transcripts on 2027-01-01. They are in `OpenData/` on the branch
-`claude/step-4-transcripts` (site: `claude/step-4-site` in the fork), with the checks, the static site and the monthly job changed to match.
-Left: Chris's yes to publish, which merges both; the human transcripts with more than one line (D148); whether to run the Claude pass (D144).
+**Now:** Step 4, better transcripts (D134–D159). The AI transcripts of all 1,541 recordings were accepted and published on 2027-01-01 (Chris),
+with the site and the monthly job, which now uses `turns.py`. Left in Step 4: the human transcripts with more than one line (D148), and
+whether to run the Claude pass (D144). `turns/` in the data folder holds every stage; don't change `turns/segments/`, whose lines have published IDs.
 The correction tool is Step 5.
 `scripts/punctuate.py` must run after every export (for human text); the monthly job does it. The model is in `models/punctuation/` in the data folder.
 **Waiting on the licence:** PR #3's converted corrections are in `work/step1/corrections/` in the data folder. They stay out of
