@@ -9,7 +9,9 @@ Step 3 (confidence) was accepted and merged on 2026-12-30 (D118–D133): results
 of the site's note on confidence (`confidenceText.ts` in the fork), and whether pairs such as *cabbyl*/*cabbil* are spelling variants.
 **Now:** Step 7, machine translation, built before Step 5 (D162–D171; spec in `work/upgrade_step7_spec.md` in the data folder; branches
 `claude/step-7-translation` here and `claude/step-7-site` in the fork). R7 passed its test: BLEU 56.3, TER 30.5 on 4,119 lines. The full run is
-gpusched job 604 (log `work/logs/step7_translate.log`; running `scripts/translate.py` again carries on a stopped run). Then: the local site, and **Chris accepts** before
+gpusched job 605 (log `work/logs/step7_translate_oom_retry.log`; job 604 ran out of GPU memory; running `scripts/translate.py` again carries on a
+stopped run). It writes `MachineEnglish` into this branch's worktree, `da_worktrees/manx-step-7`. Then: `export.py check`, confirm that no other column changed, commit the
+translations on their own, `corrections.py apply work/step7/corrected`, start `work/step7/server` (built) on port 5185 with `Speech__OpenDataPath` set to that folder, measure the static index, and **Chris accepts** before
 anything is merged. Known limit: a spoken-English line corrected to Manx gets no machine English, because a correction cannot change a line's language (for Step 5).
 Step 4, better transcripts (D134–D159). The AI transcripts of all 1,541 recordings were accepted and published on 2027-01-01 (Chris),
 with the site and the monthly job, which now uses `turns.py`. The 280 human transcripts of several lines without English beside them were cut again the same day (D160). Left in Step 4: whether to run the
