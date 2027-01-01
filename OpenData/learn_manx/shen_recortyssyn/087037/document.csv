@@ -1,17 +1,38 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-087037-001,,cur gaelg er ny raaghyn shoh nane,cur Gaelg er ny raaghyn shoh. Nane,1.66,4.90,asr,91,1.42,5.12
-087037-002,,hie the biggest potato erlhiam dy vel ee geearree yn traa smoo,"hie the biggest potato. Erlhiam dy vel ee geearree yn traa smoo,",6.52,14.86,asr,85,6.49,15.08
-087037-003,,jees red as double,"jees, red as double.",16.15,19.45,asr,66,15.94,19.67
-087037-004,,s'mie lhiat yn voayl smoo jiarg three,S'mie lhiat yn voayl smoo jiarg. Three,23.71,27.52,asr,88,23.71,27.77
-087037-005,,dys mannin cha nee eshyn yn dooinney smoo tappee,"dys Mannin. Cha nee eshyn yn dooinney smoo tappee,",29.77,35.83,asr,91,29.56,36.02
-087037-006,,as shoh yn peetsey smoo cheh ayns mannin,As shoh yn peetsey smoo cheh ayns Mannin.,40.06,48.49,asr,74,40.06,48.68
-087037-007,,foddee dy vel eh ny smoo ching nish she,Foddee dy vel eh ny smoo ching nish. She.,58.87,62.35,asr,93,58.63,62.57
-087037-008,,probably yeah s'liklee dy vel ad beggan ny smoo jiu,"Probably. Yeah. S'liklee dy vel ad beggan ny smoo jiu,",64.12,71.44,asr,92,63.88,71.66
-087037-009,,er lhiam dy vel ad ny smoo feayr hoght,Er lhiam dy vel ad ny smoo feayr hoght,80.65,84.88,asr,95,80.44,85.10
-087037-010,,tomorrow ny smoo cheh mairagh,tomorrow ny smoo cheh mairagh.,86.53,93.94,asr,87,86.53,94.13
-087037-011,,vel oo er lhiam nagh vel ee ny share na eshyn,Vel oo? Er lhiam nagh vel ee ny share na eshyn,99.10,106.36,asr,91,98.08,106.58
-087037-012,,jeih foddee dy row ad ny smoo shen adsyn,jeih. Foddee dy row ad ny smoo shen. Adsyn,107.83,118.03,asr,94,107.59,118.22
-087037-013,,nane-jeig,nane-jeig.,119.77,120.40,asr,72,119.56,122.81
-087037-014,,erlhiam dy mie lesh yn voddey gee ny hoohyn smoo,Erlhiam dy mie lesh yn voddey gee ny hoohyn smoo,128.71,131.56,asr,74,128.50,131.78
-087037-015,,daa-yeig it was probably was yesterday,"daa-yeig. It was, probably was yesterday.",134.08,138.19,asr,75,133.87,138.44
-087037-016,,s'liklee dy row eh ny smessey na jeh,S'liklee dy row eh ny smessey na jeh,142.69,144.88,asr,92,142.48,145.13
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+087037-s001,,cur gaelg er ny raaghyn shoh,cur Gaelg er ny raaghyn shoh.,,1.66,3.52,asr,93,1.66,3.52
+087037-s002,,nane,Nane.,,4.47,4.92,asr,57,4.47,4.92
+087037-s003,,I think she wants the biggest potato.,I think she wants the biggest potato.,en,6.53,8.27,asr,,6.53,8.27
+087037-s004,,erlhiam dy vel ee geearree yn traa smoo,Erlhiam dy vel ee geearree yn traa smoo,,12.65,14.84,asr,88,12.65,14.84
+087037-s005,,jees,jees.,,16.18,16.63,asr,59,16.18,16.63
+087037-s006,,Don't you like the reddest apple?,Don't you like the reddest apple?,en,18.29,19.46,asr,,18.29,19.46
+087037-s007,,nagh mie lhiat yn voayl smoo jiarg,Nagh mie lhiat yn voayl smoo jiarg,,23.47,25.39,asr,88,23.47,25.39
+087037-s008,,tree,tree.,,27.16,27.52,asr,91,27.16,27.52
+087037-s009,,He's not the fastest man at all.,He's not the fastest man at all.,en,28.94,30.59,asr,,28.94,30.59
+087037-s010,,cha nee eshyn yn dooinney smoo tappee eddyr,Cha nee eshyn yn dooinney smoo tappee eddyr,,33.94,36.10,asr,90,33.94,36.10
+087037-s011,,kiare,kiare.,,38.00,38.42,asr,64,38.00,38.42
+087037-s012,,this is the hottest peetsey ren mayrn,This is the hottest peetsey ren mayrn.,mixed,39.97,41.59,asr,72,39.97,41.59
+087037-s013,,shoh yn peetsey smoo cheh ayns mannin,Shoh yn peetsey smoo cheh ayns Mannin,,46.44,48.48,asr,94,46.44,48.48
+087037-s014,,queig,queig.,,50.32,50.71,asr,88,50.32,50.71
+087037-s015,,Maybe she's sicker now.,Maybe she's sicker now.,en,52.24,53.41,asr,,52.24,53.41
+087037-s016,,foddee dy vel eh ny smoo ching nish,Foddee dy vel eh ny smoo ching nish.,,58.87,60.79,asr,96,58.87,60.79
+087037-s017,,shey,Shey.,,61.89,62.25,asr,57,61.89,62.25
+087037-s018,,T'ad probably a bit bigger today.,T'ad probably a bit bigger today.,en,63.97,65.53,asr,61,63.97,65.53
+087037-s019,,slickly dy vel ad beggan ny smoo jiu,"Slickly dy vel ad beggan ny smoo jiu,",,69.52,71.44,asr,95,69.52,71.44
+087037-s020,,shiaght,shiaght.,,72.86,73.28,asr,49,72.86,73.28
+087037-s021,,I think that they're colder than they were.,I think that they're colder than they were.,en,75.14,76.82,asr,,75.14,76.82
+087037-s022,,er lhiam dy vel ad ny smoo feayr na vad,Er lhiam dy vel ad ny smoo feayr na vad.,,80.67,82.86,asr,95,80.67,82.86
+087037-s023,,hoght,Hoght.,,84.43,84.70,asr,62,84.43,84.70
+087037-s024,,We'll be hotter tomorrow.,We'll be hotter tomorrow.,en,86.08,87.07,asr,,86.08,87.07
+087037-s025,,gymmyrch ny smoo cheh mairagh,Gymmyrch ny smoo cheh mairagh,,92.35,93.91,asr,82,92.35,93.91
+087037-s026,,nuy,nuy.,,95.98,96.28,asr,70,95.98,96.28
+087037-s027,,I don't think that she's better than him.,I don't think that she's better than him.,en,98.05,99.46,asr,,98.05,99.46
+087037-s028,,illiam nagh vel ee ny share na eshyn,"Illiam, Nagh vel ee ny share na eshyn?",,104.59,106.39,asr,88,104.59,106.39
+087037-s029,,jeih,Jeih.,,107.81,108.17,asr,93,107.81,108.17
+087037-s030,,Maybe they were older than them.,Maybe they were older than them.,en,109.84,111.07,asr,,109.84,111.07
+087037-s031,,foddee dy row ad ny smoo shen adsyn,Foddee dy row ad ny smoo shen adsyn.,,116.03,118.01,asr,95,116.03,118.01
+087037-s032,,nane-jeig,Nane-jeig.,,119.76,120.39,asr,81,119.76,120.39
+087037-s033,,I think the dog likes to eat the biggest eggs.,I think the dog likes to eat the biggest eggs.,en,122.47,124.84,asr,,122.47,124.84
+087037-s034,,erlhiam dy mie lesh yn voddey ny hoohyn smoo,Erlhiam dy mie lesh yn voddey ny hoohyn smoo,,128.72,131.57,asr,77,128.72,131.57
+087037-s035,,daa-yeig,daa-yeig.,,134.10,134.70,asr,93,134.10,134.70
+087037-s036,,It was probably worse than it was yesterday.,It was probably worse than it was yesterday.,en,136.21,138.19,asr,,136.21,138.19
+087037-s037,,s'liklee dy row eh ny smessey na jeh,S'liklee dy row eh ny smessey na jeh.,,142.71,144.90,asr,94,142.71,144.90

@@ -1,70 +1,225 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-027797-001,,t'eh fo raad dy myr dooyrt yn ghaelg as dooyrt uss,"t'eh fo raad dy myr, dooyrt yn Ghaelg. As dooyrt uss,",1.90,8.17,asr,68,1.69,8.39
-027797-002,,t'ad jannoo shen rea cha ren mee shiu clashtyn shen,T'ad jannoo shen rea. Cha ren mee shiu clashtyn shen.,8.89,13.45,asr,77,8.65,13.67
-027797-003,,shen ta jannoo shen dooyrt oo ta jannoo,"Shen ta jannoo shen. Dooyrt oo, Ta jannoo.",15.01,19.30,asr,60,14.77,19.52
-027797-004,,aye,Aye.,22.54,22.87,asr,43,21.43,25.49
-027797-005,,v'ad jannoo y ve ayns creneash,"V'ad jannoo y ve ayns Creneash,",31.09,34.54,asr,65,31.00,34.79
-027797-006,,gra,"gra,",36.25,36.52,asr,85,36.04,39.38
-027797-007,,vel oo er clashtyn,Vel oo er clashtyn,46.42,48.73,asr,49,40.39,48.92
-027797-008,,goll ghooinney ta mee clashtyn shoh ta mee clashtyn,goll ghooinney? Ta mee clashtyn shoh ta mee clashtyn.,53.02,56.86,asr,86,52.87,57.05
-027797-009,,dy jarroo va mish dy jarroo va goaill ghorriaght son yn ellan,"Dy jarroo. Va mish, Dy jarroo. Va goaill ghorriaght son yn Ellan",69.55,74.05,asr,58,69.34,74.24
-027797-010,,er y colloo jesarn shoh chaie,er y colloo Jesarn shoh chaie.,76.78,80.02,asr,65,76.78,80.24
-027797-011,,cloie mygeayrt er y colloo laa,Cloie mygeayrt er y colloo laa,81.19,85.06,asr,82,80.98,85.25
-027797-012,,nish vel well cha nel just un dooinney ayn ta mee credjal well c'red c'red oo jannoo,"nish. Vel? Well, cha nel, just un dooinney ayn, ta mee credjal. Well, c'red c'red oo jannoo?",86.26,91.57,asr,62,86.05,91.79
-027797-013,,hie eirinagh oh nee ansherbee,"Hie eirinagh? Oh nee? Ansherbee,",98.65,101.98,asr,56,98.65,102.20
-027797-014,,cheet magh ass ny oohyn as,cheet magh ass ny oohyn. As,103.66,105.85,asr,74,103.42,106.19
-027797-015,,va shin cloie mygeayrt as juan shimmin as,va shin cloie mygeayrt as Juan. Shimmin as,107.11,111.76,asr,87,106.90,111.95
-027797-016,,ny creggyn as va mee gindys,"ny creggyn, as va mee gindys",117.73,120.94,asr,80,117.64,121.13
-027797-017,,ta ny enmyn ta ny creggyn shoh creggyn er eh oh mygeayrt yn colloo colloo as y cheyllys,"ta ny enmyn ta ny creggyn shoh, creggyn er eh. Oh mygeayrt yn colloo, Colloo as y Cheyllys.",121.90,132.13,asr,64,121.90,132.32
-027797-018,,paart jeu cha row mish dy bragh eeastagh,"Paart jeu, cha row mish dy bragh eeastagh",136.99,142.90,asr,94,136.75,143.12
-027797-019,,mygeayrt yn ellan as shoh oh nagh row shiu kinjagh ersooyl,mygeayrt yn ellan as shoh. Oh nagh row shiu kinjagh ersooyl?,143.59,146.86,asr,69,143.38,146.87
-027797-020,,va mee goll dys ushtey dowin,Va mee goll dys ushtey dowin.,148.75,150.97,asr,71,148.69,151.19
-027797-021,,ushtey ushtey goll ushtey goll,"Ushtey, Ushtey goll. Ushtey. Goll",152.74,155.35,asr,77,152.50,155.36
-027797-022,,theayrt yn ennym cretoor nee mayd goll,theayrt yn ennym. Cretoor nee mayd goll,174.52,176.53,asr,57,174.52,191.00
-027797-023,,foddey ny share na shinyn ta mee,foddey ny share na shinyn? Ta mee.,190.60,201.40,asr,61,190.60,201.59
-027797-024,,ta mee feer bwaagh dy phlaint ooilley as t'eh jannoo foays da my chree dy vel,Ta mee feer bwaagh dy phlaint ooilley as t'eh jannoo foays da my chree dy vel,201.19,205.87,asr,83,201.19,206.06
-027797-025,,sleih bio nish,sleih bio. Nish,207.49,210.82,asr,77,207.49,211.04
-027797-026,,ta abyl y thalloo yn ghuill,ta abyl y thalloo. Yn ghuill.,213.49,216.28,asr,48,213.49,216.50
-027797-027,,bunnys ersooyl monney bunnys ersooyl,"Bunnys ersooyl monney, bunnys ersooyl.",220.21,222.55,asr,60,219.97,222.89
-027797-028,,un ard-ghooinney t'ayn ghooinney s'jerree ayns mannin,Un ard-ghooinney t'ayn. Ghooinney s'jerree ayns Mannin.,235.39,242.08,asr,67,235.15,242.24
-027797-029,,shiuish ta uss yn dooinney s'jerree er yn ellan,Shiuish ta uss yn dooinney s'jerree er yn ellan.,243.31,246.16,asr,86,243.10,246.32
-027797-030,,well ta nish ta loayrt yn ghaelg voish yn domic lhiannoo ta seyr voish y cleayn voish y cleayn ta,"Well, ta, nish ta loayrt yn Ghaelg voish yn domic lhiannoo. Ta seyr voish y cleayn. Voish y cleayn. Ta.",246.76,257.17,asr,69,246.58,257.33
-027797-031,,ta shen kiart dy liooar as yn gioot shiu clashtyn,"Ta shen kiart dy liooar, as yn gioot shiu clashtyn.",256.93,260.38,asr,89,256.93,260.66
-027797-032,,shen yn un shen yn un,"Shen yn un, shen yn un",262.48,268.54,asr,55,261.13,268.55
-027797-033,,v'ou clashtyn nagh row yn chenn naunt gra,v'ou clashtyn nagh row yn chenn naunt gra,279.01,281.38,asr,76,278.98,281.60
-027797-034,,v'eeastey cha row eh as mysh voish,v'eeastey. Cha row eh as mysh voish,287.50,289.90,asr,61,287.50,290.12
-027797-035,,daa ny tree bleeaney,daa ny tree bleeaney.,291.19,293.35,asr,53,290.80,293.36
-027797-036,,shen ooilley yn traa,Shen Ooilley yn traa,297.67,300.64,asr,77,297.43,300.83
-027797-037,,shoh ren shiu tuittym,shoh ren shiu tuittym,302.83,305.20,asr,82,302.62,305.36
-027797-038,,sheese ny greeishyn sheese ny greeishyn she as er,"Sheese ny greeishyn. Sheese ny greeishyn. She, As er",305.74,311.14,asr,65,305.74,311.39
-027797-039,,bradda,Bradda,314.92,315.22,asr,20,311.62,317.84
-027797-040,,er,er.,319.09,319.24,asr,18,319.09,323.78
-027797-041,,ta mee gaelg sheese ny greeishyn as row shiu taghloo gaelg ooilley yn traa rishyn,Ta mee Gaelg Sheese ny greeishyn. As row shiu taghloo Gaelg? Ooilley yn traa rishyn?,329.95,336.46,asr,57,329.95,336.74
-027797-042,,cha row gaelg,"Cha row Gaelg,",337.48,339.88,asr,70,337.21,340.07
-027797-043,,vel eh tra v'ou uss clashtyn ooilley y traa cha row mee gra cha row mee,"Vel eh tra v'ou uss clashtyn ooilley y traa? Cha row mee gra, Cha row mee,",340.84,345.76,asr,60,340.60,345.95
-027797-044,,va mish va mish dy aggle baarle as va'n jeh'n ven,Va mish. Va mish dy aggle Baarle as va'n jeh'n ven,346.51,349.57,asr,60,346.15,349.76
-027797-045,,ansoor ayns gaelg,Ansoor ayns Gaelg.,351.91,354.16,asr,83,351.73,354.17
-027797-046,,vel eh briaght jee c'red va shen as c'red va shoh as,Vel eh briaght Jee C'red va shen? As c'red va shoh? As,357.25,361.06,asr,70,357.16,361.28
-027797-047,,t'eh ginsh da rish shen yn aght,t'eh ginsh da rish shen yn aght.,361.81,364.39,asr,76,361.81,364.58
-027797-048,,as cha row ee shiu taggloo ree,As cha row ee shiu taggloo ree.,369.13,370.93,asr,74,366.70,371.15
-027797-049,,agh va fys aym dy chur dy chooilley nheeghyn gra,Agh va fys aym dy chur dy chooilley nheeghyn gra,373.96,379.33,asr,62,373.75,379.58
-027797-050,,va mee,"va mee,",385.60,386.02,asr,62,382.03,386.21
-027797-051,,as nish,As nish,393.58,394.15,asr,85,391.72,394.34
-027797-052,,my laue t'eh jarroodit aym shen well,my laue t'eh jarroodit aym shen. Well,397.06,400.90,asr,70,396.85,401.15
-027797-053,,ooilley myr shen well foddee dy booise,"ooilley myr shen. Well, foddee dy booise",401.47,409.87,asr,70,401.32,410.09
-027797-054,,shoh neesht tammylt tammylt liauyr ayd son dy gholl,"shoh neesht. Tammylt tammylt liauyr ayd, son dy gholl.",412.63,418.15,asr,65,412.63,418.34
-027797-055,,lieh keead blein she row uss lieh keead blein tra va mish ruggit,Lieh keead blein. She row uss? Lieh keead blein. Tra va mish ruggit.,421.45,428.47,asr,77,421.24,428.66
-027797-056,,jerree va ayns shoh nagh row shen yn laa,"Jerree va ayns shoh, Nagh row? Shen yn laa",432.82,436.84,asr,80,432.52,437.06
-027797-057,,va mee,va mee,442.09,442.96,asr,55,438.58,443.18
-027797-058,,spyrr nuy cheead jeig,"spyrr nuy cheead jeig,",443.77,446.86,asr,48,443.56,447.05
-027797-059,,as brie jim row cooinaghtyn aym's urree agh dooyrt,as brie Jim. Row cooinaghtyn aym's urree? Agh dooyrt,457.60,461.23,asr,59,457.42,461.36
-027797-060,,vel oo,Vel oo,463.24,467.56,asr,56,463.06,470.00
-027797-061,,guilley beg ponniar beg goll dys yn scoill,guilley beg? Ponniar beg goll dys yn scoill?,472.81,476.38,asr,89,472.60,476.57
-027797-062,,cha row gaelg,Cha row Gaelg.,479.26,479.89,asr,83,477.31,480.05
-027797-063,,cha row gaelg ayd ec y traa shen cha row monney,Cha row Gaelg ayd ec y traa shen. Cha row monney,481.12,483.76,asr,64,480.28,483.98
-027797-064,,ec y traa shen cha row shin lesh yn,ec y traa shen. Cha row shin lesh yn,484.39,491.59,asr,69,484.18,491.78
-027797-065,,red shen fo raad shen johnny neen,red shen fo raad. Shen. Johnny Neen,498.67,504.25,asr,68,498.58,504.47
-027797-066,,yn gaaue tra v'eh jeeaghyn er yn red shen v'eh gra vel oo fo raad ghooinney,"Yn Gaaue. Tra v'eh jeeaghyn er yn red shen v'eh gra, Vel oo fo raad ghooinney?",505.24,511.00,asr,69,505.18,511.25
-027797-067,,vel oo fo raad ta shinyn,Vel oo fo raad ta shinyn,513.10,518.74,asr,84,512.89,518.93
-027797-068,,lesh ny shenn laghyn dy gra,lesh ny shenn laghyn dy gra?,525.16,528.40,asr,71,525.13,528.62
-027797-069,,shen laghyn c'red t'ou gra ny shenn laghyn she,Shen laghyn. C'red t'ou gra ny shenn laghyn? She,531.58,534.73,asr,65,531.40,534.98
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+027797-s001,Speaker 1,oh t'ee goll nish t'ee fo raad myr dooyrt yn ghaelg,"Oh t'ee goll nish, t'ee fo raad myr dooyrt yn Ghaelg.",,0.44,3.35,asr,62,0.44,3.35
+027797-s002,Speaker 2,as dooyrt uss,"As dooyrt uss,",,7.36,8.20,asr,71,7.36,8.20
+027797-s003,Speaker 2,t'ad jannoo shen rea,T'ad jannoo shen rea.,,8.87,9.95,asr,70,8.87,9.95
+027797-s004,Speaker 1,cha ren mee shiu clashtyn shen,Cha ren mee shiu clashtyn shen.,,12.23,13.46,asr,64,12.23,13.46
+027797-s005,Speaker 1,shen eh,Shen eh.,,15.01,16.03,asr,64,15.01,16.03
+027797-s006,Speaker 2,t'ou jannoo shen,T'ou jannoo shen,,16.56,17.25,asr,50,16.56,17.25
+027797-s007,Speaker 1,traa dooyrt oo er,Traa dooyrt oo er.,,17.42,18.47,asr,39,17.42,18.47
+027797-s008,Speaker 1,ta jannoo shen foast,Ta jannoo shen foast.,,18.71,19.89,asr,55,18.71,19.89
+027797-s009,Speaker 1,ta,Ta.,,19.89,20.00,asr,36,19.89,20.00
+027797-s010,Speaker 2,as,As,,20.86,21.02,asr,94,20.86,21.02
+027797-s011,Speaker 2,loayr eh,"loayr eh,",,24.38,24.86,asr,39,24.38,24.86
+027797-s012,Speaker 2,v'eh ayns y jiass,v'eh ayns y jiass.,,28.95,31.80,asr,76,28.95,31.80
+027797-s013,Speaker 1,v'ad jannoo y ve,V'ad jannoo y ve,,32.47,33.52,asr,75,32.47,33.52
+027797-s014,Speaker 1,as creneash,as Creneash.,,33.58,34.57,asr,60,33.58,34.57
+027797-s015,Speaker 1,as cre v'ad gra,As cre v'ad gra?,,35.62,36.55,asr,52,35.62,36.55
+027797-s016,Speaker 1,as,As,,36.55,36.76,asr,64,36.55,36.76
+027797-s017,Speaker 2,vel shiu er jeh dy liooar voish,Vel shiu er jeh dy liooar voish?,,37.70,39.62,asr,55,37.70,39.62
+027797-s018,Speaker 1,oh ta gura mie ayd dy liooar,"Oh ta, gura mie ayd dy liooar.",,39.51,40.98,asr,66,39.51,40.98
+027797-s019,Speaker 1,gura mie ayd baaseyn,Gura mie ayd baaseyn.,,40.98,41.85,asr,44,40.98,41.85
+027797-s020,Speaker 1,vel red shen,Vel red shen?,,43.29,43.80,asr,59,43.29,43.80
+027797-s021,Speaker 1,oh vel,Oh vel?,,46.29,46.62,asr,72,46.29,46.62
+027797-s022,Speaker 1,bee obbyr clashtyn as bee as shoh ta,"Bee obbyr clashtyn as bee, as shoh, ta",,48.00,50.25,asr,46,48.00,50.25
+027797-s023,Speaker 1,shen mie as ta'n clag goll ooilley,"shen mie, as ta'n clag goll ooilley.",,51.63,53.73,asr,84,51.63,53.73
+027797-s024,Speaker 1,ta mee clashtyn,Ta mee clashtyn.,,53.73,54.60,asr,95,53.73,54.60
+027797-s025,Speaker 1,yn clag shoh ta mee clashtyn shen ayns africa,"Yn clag shoh, ta mee clashtyn shen ayns Africa.",,54.60,57.87,asr,86,54.60,57.87
+027797-s026,Speaker 1,ren,Ren?,,58.47,58.74,asr,78,58.47,58.74
+027797-s027,Speaker 1,ta'n,"Ta'n,",,67.20,67.35,asr,44,67.20,67.35
+027797-s028,Speaker 1,va mish dy jarroo,va mish dy jarroo.,,69.20,69.89,asr,89,69.20,69.89
+027797-s029,Speaker 1,va mish dy jarroo,Va mish dy jarroo.,,69.89,70.79,asr,86,69.89,70.79
+027797-s030,Speaker 1,va,Va,,71.39,71.45,asr,32,71.39,71.45
+027797-s031,Speaker 1,goaill ghorriaght son yn ellan,goaill ghorriaght son yn Ellan.,,72.78,74.04,asr,61,72.78,74.04
+027797-s032,Speaker 1,well ta mish er y colloo,"Well, ta mish er y colloo.",,75.79,77.41,asr,62,75.79,77.41
+027797-s033,Speaker 1,va jesarn shoh chaie,Va Jesarn shoh chaie.,,78.65,80.00,asr,86,78.65,80.00
+027797-s034,Speaker 1,va mee cloie mygeayrt er y colloo,Va mee cloie mygeayrt er y colloo.,,80.42,82.43,asr,86,80.42,82.43
+027797-s035,Speaker 1,cha nel,Cha nel.,,83.35,83.95,asr,12,83.35,83.95
+027797-s036,Speaker 2,hie,Hie.,,83.38,83.56,asr,60,83.38,83.56
+027797-s037,Speaker 2,cha nel eh sleih beaghey aynshen nish,Cha nel eh sleih beaghey aynshen nish.,,84.30,86.58,asr,66,84.30,86.58
+027797-s038,Speaker 2,vel,Vel?,,86.58,86.88,asr,59,86.58,86.88
+027797-s039,Speaker 1,well cha nel t'ad un dooinney ayn ta mee credjal,"Well, cha nel, t'ad un dooinney ayn ta mee credjal.",,86.68,89.53,asr,62,86.68,89.53
+027797-s040,Speaker 1,well c'red c'red t'eh jannoo,"Well, c'red c'red t'eh jannoo?",,89.53,91.57,asr,68,89.53,91.57
+027797-s041,Speaker 1,oh te jeeaghyn er ny ushagyn ayns shen,Oh te jeeaghyn er ny ushagyn ayns shen.,,91.75,94.09,asr,51,91.75,94.09
+027797-s042,Speaker 1,oh nee,Oh nee?,,94.18,94.63,asr,54,94.18,94.63
+027797-s043,Speaker 1,c'red t'ou beaghey ayns y,C'red t'ou beaghey ayns y,,95.75,97.34,asr,58,95.75,97.34
+027797-s044,Speaker 1,thie eirinagh,thie eirinagh?,,98.75,99.41,asr,66,98.75,99.41
+027797-s045,Speaker 1,oh nee,Oh nee?,,99.47,99.83,asr,70,99.47,99.83
+027797-s046,Speaker 1,ansherbee va mee jeeaghyn er ny guobyn cheet magh ass ny oohyn as,"Ansherbee, va mee jeeaghyn er ny guobyn cheet magh ass ny oohyn, as",,101.48,105.98,asr,76,101.48,105.98
+027797-s047,Speaker 1,va shin cloie mygeayrt as,"va shin cloie mygeayrt, as",,107.12,108.92,asr,95,107.12,108.92
+027797-s048,Speaker 1,juan shimmin as yn mac echey,"Juan, Shimmin as yn mac echey.",,110.39,112.44,asr,81,110.39,112.44
+027797-s049,Speaker 1,Yes.,Yes.,en,115.17,115.38,asr,21,115.17,115.38
+027797-s050,Speaker 1,as va mee jeeaghyn er ny creggyn as va mee,As va mee jeeaghyn er ny creggyn as va mee,,116.82,119.46,asr,66,116.82,119.46
+027797-s051,Speaker 1,gindys rhym cre'n enmyn ta ny creggyn shoh,gindys rhym Cre'n enmyn ta ny creggyn shoh?,,120.53,123.95,asr,62,120.53,123.95
+027797-s052,Speaker 1,vel fys ayd er ny enmyn jeh ny creggyn,Vel fys ayd er ny enmyn jeh ny creggyn?,,125.18,127.31,asr,65,125.18,127.31
+027797-s053,Speaker 2,t'eh creck yn derrey,T'eh creck yn derrey?,,128.06,128.81,asr,48,128.06,128.81
+027797-s054,Speaker 2,Oh,Oh,en,129.56,129.78,asr,34,129.56,129.78
+027797-s055,Speaker 1,v'eh er y colloo colloo as y cheyllys as ooilley yn,"V'eh, er y colloo, Colloo as y Cheyllys, as ooilley yn.",,129.75,134.13,asr,63,129.75,134.13
+027797-s056,Speaker 2,The ennym is the.,The ennym is the.,en,134.92,136.93,asr,50,134.92,136.93
+027797-s057,Speaker 1,ta paart jeu ayn,Ta paart jeu ayn.,,136.67,137.81,asr,52,136.67,137.81
+027797-s058,Speaker 2,cha nel yn ennym er yn,Cha nel yn ennym er Yn.,,137.60,140.18,asr,52,137.60,140.18
+027797-s059,Speaker 2,cha row mish dy bragh eeastagh,Cha row mish dy bragh eeastagh,,140.99,142.91,asr,73,140.99,142.91
+027797-s060,Speaker 2,mygeayrt yn ellan as,mygeayrt yn ellan as,,143.59,144.58,asr,92,143.59,144.58
+027797-s061,Speaker 1,dy row ush dy kinjagh ersooyl,Dy row ush dy kinjagh ersooyl.,,145.24,147.04,asr,57,145.24,147.04
+027797-s062,Speaker 2,va mee goll dys ushtey dowin,Va mee goll dys ushtey dowin.,,148.77,150.99,asr,81,148.77,150.99
+027797-s063,Speaker 2,oh va,Oh va,,151.41,151.74,asr,81,151.41,151.74
+027797-s064,Speaker 1,ushtey,Ushtey.,,152.73,153.09,asr,95,152.73,153.09
+027797-s065,Speaker 1,ushtey,Ushtey.,,153.15,153.45,asr,95,153.15,153.45
+027797-s066,Speaker 1,ushtey dowin,Ushtey dowin.,,154.88,156.59,asr,62,154.88,156.59
+027797-s067,Speaker 1,ushtey dowin dy yannoo,Ushtey dowin dy yannoo.,,156.59,158.28,asr,74,156.59,158.28
+027797-s068,Speaker 1,ushtey dowin,Ushtey dowin.,,158.91,159.32,asr,62,158.91,159.32
+027797-s069,Speaker 1,t'ad geddyn shen,T'ad geddyn shen.,,159.50,160.25,asr,52,159.50,160.25
+027797-s070,Speaker 1,oh ta ushtey dowin,"Oh ta ushtey dowin,",,160.31,161.84,asr,64,160.31,161.84
+027797-s071,Speaker 1,shen dy row feddynus ushtey dowin,"Shen dy row, Feddynus Ushtey dowin.",,163.22,165.38,asr,56,163.22,165.38
+027797-s072,Speaker 2,t'ou toiggal dy,T'ou toiggal dy,,165.77,166.52,asr,73,165.77,166.52
+027797-s073,Speaker 2,"If any of you finds that I make a mistake, don't","If any of you finds that I make a mistake, don't",en,168.58,171.97,asr,,168.58,171.97
+027797-s074,Speaker 2,hesitate in correcting me.,hesitate in correcting me.,en,174.34,176.23,asr,,174.34,176.23
+027797-s075,Speaker 1,ny,Ny,,178.75,178.87,asr,83,178.75,178.87
+027797-s076,Speaker 1,jeeagh sy shuyr,Jeeagh sy shuyr.,,179.02,179.71,asr,83,179.02,179.71
+027797-s077,Speaker 1,cha nel,Cha nel.,,179.71,180.22,asr,54,179.71,180.22
+027797-s078,Speaker 1,shuyr,Shuyr.,,181.09,181.39,asr,21,181.09,181.39
+027797-s079,Speaker 1,cha bieauys daue shen,Cha bieauys daue shen,,184.66,186.04,asr,52,184.66,186.04
+027797-s080,Speaker 2,lioar,Lioar.,,188.17,188.44,asr,62,188.17,188.44
+027797-s081,Speaker 1,t'ou uss foddey ny share na shinyn ain,T'ou uss foddey ny share na shinyn ain?,,190.20,192.39,asr,83,190.20,192.39
+027797-s082,Speaker 2,cha nel,Cha nel.,,193.24,193.69,asr,69,193.24,193.69
+027797-s083,Speaker 1,Oh.,Oh.,en,195.04,195.25,asr,29,195.04,195.25
+027797-s084,Speaker 2,Well.,Well.,en,195.40,195.52,asr,14,195.40,195.52
+027797-s085,Speaker 2,foddey,Foddey,,197.67,198.00,asr,64,197.67,198.00
+027797-s086,Speaker 2,lesh,lesh.,,200.69,201.08,asr,73,200.69,201.08
+027797-s087,Speaker 2,ta mee feer bwaagh dy cheet ooilley as t'eh jannoo foays da my chree dy row gennal tree da sleih bio nish,Ta mee feer bwaagh dy cheet ooilley as t'eh jannoo foays da my chree dy row gennal tree da sleih bio Nish,,201.14,210.80,asr,83,201.14,210.80
+027797-s088,Speaker 2,ta graihagh er y ghaelg ta abyl er thalloo yn ghaelg,ta graihagh er y Ghaelg ta abyl er thalloo yn Ghaelg,,212.57,216.29,asr,66,212.57,216.29
+027797-s089,Speaker 2,chengey ny mayrey ellan vannin,chengey ny mayrey Ellan Vannin.,,217.07,218.93,asr,68,217.07,218.93
+027797-s090,Speaker 1,shen eh,Shen eh.,,219.18,219.39,asr,66,219.18,219.39
+027797-s091,Speaker 2,bunnys ersooyl monney,Bunnys ersooyl monney.,,220.20,221.16,asr,74,220.20,221.16
+027797-s092,Speaker 2,bunnys ersooyl ayn,Bunnys ersooyl ayn.,,221.82,223.44,asr,44,221.82,223.44
+027797-s093,Speaker 1,well cha nel deiney shoh gra monney edyr,Well cha nel deiney shoh gra monney edyr.,,225.82,228.10,asr,68,225.82,228.10
+027797-s094,Speaker 1,cha nel,Cha nel.,,228.31,228.73,asr,55,228.31,228.73
+027797-s095,Speaker 2,cha nel cha nel shin,"Cha nel, cha nel shin",,228.34,229.45,asr,44,228.34,229.45
+027797-s096,Speaker 1,keayshyn gless,Keayshyn gless,,229.87,230.65,asr,32,229.87,230.65
+027797-s097,Speaker 2,ard ayns ny ard,Ard ayns ny ard.,,230.78,231.86,asr,60,230.78,231.86
+027797-s098,Speaker 1,un ardghooinney t'ayn,Un ardghooinney t'ayn.,,235.38,236.97,asr,64,235.38,236.97
+027797-s099,Speaker 1,un,Un,,237.63,237.69,asr,69,237.63,237.69
+027797-s100,Speaker 1,dooinney s'jerree ayns mannin,dooinney s'jerree ayns Mannin.,,240.76,242.08,asr,74,240.76,242.08
+027797-s101,Speaker 1,what shiuish thousyn dooinney s'jerree er yn ellan,What shiuish thousyn dooinney s'jerree er yn Ellan?,,242.77,246.16,asr,79,242.77,246.16
+027797-s102,Speaker 1,well ta nish,"Well, ta nish",,246.76,248.08,asr,76,246.76,248.08
+027797-s103,Speaker 2,bea er loayrt,Bea er loayrt,,248.77,249.67,asr,40,248.77,249.67
+027797-s104,Speaker 1,loayrt yn ghaelg voish yn thammag,"Loayrt yn Ghaelg voish yn thammag,",,249.27,251.37,asr,82,249.27,251.37
+027797-s105,Speaker 1,voish y cleighyn,voish y cleighyn,,252.93,253.89,asr,73,252.93,253.89
+027797-s106,Speaker 1,bleeantyn,bleeantyn,,254.32,254.62,asr,7,254.32,254.62
+027797-s107,Speaker 2,ayns shen,Ayns shen.,,256.11,257.46,asr,73,256.11,257.46
+027797-s108,Speaker 1,kiart dy liooar as yn gioot shiu clashtyn,"Kiart dy liooar, as yn gioot shiu clashtyn.",,257.53,260.38,asr,93,257.53,260.38
+027797-s109,Speaker 1,va shen yn un shen yn un ghow,"Va shen yn un shen, yn un ghow",,261.29,263.81,asr,73,261.29,263.81
+027797-s110,Speaker 2,shen,Shen.,,265.31,265.55,asr,79,265.31,265.55
+027797-s111,Speaker 2,I'd like to see what may be in some of your heads.,I'd like to see what may be in some of your heads.,en,267.61,270.52,asr,,267.61,270.52
+027797-s112,Speaker 2,jeanym,Jeanym.,,271.09,271.51,asr,20,271.09,271.51
+027797-s113,Speaker 1,cha row eh lesh v'eh,Cha row eh lesh v'eh,,272.62,275.86,asr,64,272.62,275.86
+027797-s114,Speaker 1,veih yn chied ghaelg,veih yn chied Ghaelg.,,277.46,278.94,asr,60,277.46,278.94
+027797-s115,Speaker 1,v'ou clashtyn nagh row yn chenn naunt gra shoh eh ghow eh ghow eh,"V'ou clashtyn nagh row yn chenn naunt gra, Shoh eh, ghow eh, Ghow eh",,278.94,285.12,asr,73,278.94,285.12
+027797-s116,Speaker 2,lesh mainshter,Lesh mainshter.,,287.09,287.84,asr,56,287.09,287.84
+027797-s117,Speaker 2,cha row eh mysh gannid,Cha row eh mysh gannid,,287.93,290.33,asr,63,287.93,290.33
+027797-s118,Speaker 2,three bleeaney dy eash echey dy row,three bleeaney dy eash echey dy row.,,292.67,295.01,asr,14,292.67,295.01
+027797-s119,Speaker 2,as ta mee cooinaghtyn er shen,As ta mee cooinaghtyn er shen,,295.46,298.13,asr,77,295.46,298.13
+027797-s120,Speaker 2,ooilley yn traa,Ooilley yn traa,,299.84,300.65,asr,93,299.84,300.65
+027797-s121,Speaker 1,shoh ren shiu tuittym sheese ny greeishyn,Shoh ren shiu tuittym sheese ny greeishyn.,,302.84,306.86,asr,93,302.84,306.86
+027797-s122,Speaker 1,cha ren eh sheese ny greeishyn,Cha ren eh sheese ny greeishyn.,,308.05,310.09,asr,76,308.05,310.09
+027797-s123,Speaker 1,she,She.,,310.33,310.66,asr,78,310.33,310.66
+027797-s124,Speaker 1,as cha,As cha,,310.87,311.14,asr,50,310.87,311.14
+027797-s125,Speaker 2,va mee tuittym sheese ny geayl as va mee geddyn ayns yn bratechuin as,Va mee tuittym sheese ny geayl as va mee geddyn ayns yn bratechuin as,,311.38,315.49,asr,54,311.38,315.49
+027797-s126,Speaker 1,t'eh ooilley,T'eh ooilley,,318.14,319.23,asr,44,318.14,319.23
+027797-s127,Speaker 1,scruit sheese as yn lioar shen,"scruit sheese as yn lioar shen,",,322.50,324.24,asr,80,322.50,324.24
+027797-s128,Speaker 1,as yn lioar,as yn lioar,,326.31,327.38,asr,66,326.31,327.38
+027797-s129,Speaker 2,red whaih,Red whaih.,mixed,327.29,327.76,asr,32,327.29,327.76
+027797-s130,Speaker 2,I was in the third or sixth grade.,I was in the third or sixth grade.,en,328.93,331.99,asr,,328.93,331.99
+027797-s131,Speaker 1,as row shiu taggloo gaelg ooilley yn traa lesh yn chenn,As row shiu taggloo Gaelg ooilley yn traa lesh yn chenn?,,334.03,337.09,asr,69,334.03,337.09
+027797-s132,Speaker 2,cha row cha row,"Cha row, cha row.",,337.21,338.53,asr,83,337.21,338.53
+027797-s133,Speaker 1,cha row mee corroo gaelg,Cha row mee corroo Gaelg.,,338.35,339.85,asr,53,338.35,339.85
+027797-s134,Speaker 1,va,Va.,,340.84,340.93,asr,87,340.84,340.93
+027797-s135,Speaker 1,tra nagh row mee cleaysh,Tra nagh row mee cleaysh.,,341.88,342.95,asr,42,341.88,342.95
+027797-s136,Speaker 2,cha row mee gra cha row mee er,"Cha row mee gra, cha row mee er.",,343.18,346.27,asr,72,343.18,346.27
+027797-s137,Speaker 2,va mish va mish ooilley baarle as va'n jeh'n ven,"Va mish, va mish ooilley Baarle as va'n jeh'n ven",,346.51,349.57,asr,59,346.51,349.57
+027797-s138,Speaker 2,ansoor ayns gaelg,"ansoor ayns Gaelg,",,351.93,354.30,asr,79,351.93,354.30
+027797-s139,Speaker 2,as ny keayrtyn va mee briaght jee,as ny keayrtyn va mee briaght jee.,,356.49,358.17,asr,72,356.49,358.17
+027797-s140,Speaker 2,c'red va shen as c'red va shoh,"C'red va shen, as c'red va shoh?",,358.86,360.93,asr,60,358.86,360.93
+027797-s141,Speaker 2,my yinnagh eh ginsh dou ish,My yinnagh eh ginsh dou ish.,,361.44,362.91,asr,53,361.44,362.91
+027797-s142,Speaker 2,ren mish,Ren mish.,,365.13,365.88,asr,88,365.13,365.88
+027797-s143,Speaker 1,cre yinnagh eh ersooyl,Cre yinnagh eh ersooyl?,,365.78,367.76,asr,29,365.78,367.76
+027797-s144,Speaker 1,vel,Vel?,,367.76,368.09,asr,52,367.76,368.09
+027797-s145,Speaker 1,as cha row ee cha row shiu tayrn yn ree monney,"As cha row ee, Cha row shiu tayrn yn ree monney.",,369.12,371.31,asr,59,369.12,371.31
+027797-s146,Speaker 1,oh cha row,Oh cha row.,,371.31,371.88,asr,50,371.31,371.88
+027797-s147,Speaker 2,cha row va,"Cha row, va.",,372.41,375.71,asr,71,372.41,375.71
+027797-s148,Speaker 1,ta fys aym er dy,Ta fys aym er dy,,375.98,377.90,asr,62,375.98,377.90
+027797-s149,Speaker 2,ta'n,Ta'n.,,378.13,378.25,asr,15,378.13,378.25
+027797-s150,Speaker 1,va kione mie ayd ayns cooinaghtyn,Va kione mie ayd ayns cooinaghtyn.,,379.72,381.82,asr,59,379.72,381.82
+027797-s151,Speaker 2,ta mee coonaghtyn ny reddyn da'n taghyrt dy,Ta mee coonaghtyn ny reddyn da'n taghyrt dy,,383.65,389.26,asr,60,383.65,389.26
+027797-s152,Speaker 2,ta mee gilaig,ta mee gilaig.,,390.55,392.20,asr,40,390.55,392.20
+027797-s153,Speaker 2,as nish my nee'm cur reddyn,"As nish, my nee'm cur reddyn",,393.58,395.98,asr,76,393.58,395.98
+027797-s154,Speaker 2,my laue t'eh jarroodit aym son,"my laue, t'eh jarroodit aym, Son",,397.06,399.07,asr,77,397.06,399.07
+027797-s155,Speaker 1,moghrey,Moghrey.,,400.09,400.48,asr,24,400.09,400.48
+027797-s156,Speaker 2,row,Row?,,400.63,400.90,asr,35,400.63,400.90
+027797-s157,Speaker 2,ta shin ooilley aynshen,Ta shin ooilley aynshen,,401.29,402.46,asr,60,401.29,402.46
+027797-s158,Speaker 1,daa seihll,Daa seihll.,,402.34,402.97,asr,28,402.34,402.97
+027797-s159,Speaker 1,Aye.,Aye.,en,402.97,403.33,asr,10,402.97,403.33
+027797-s160,Speaker 2,ta mish,Ta mish.,,403.85,405.44,asr,57,403.85,405.44
+027797-s161,Speaker 2,well well foddee dy booise,"Well, well, foddee dy booise",,407.77,409.84,asr,65,407.77,409.84
+027797-s162,Speaker 2,myr shen lurg shen neesht,"myr shen, Lurg shen neesht.",,411.36,413.40,asr,50,411.36,413.40
+027797-s163,Speaker 2,tammylt tammylt liauyr ayd son,"Tammylt tammylt liauyr ayd, son",,414.27,416.31,asr,62,414.27,416.31
+027797-s164,Speaker 2,t'eh goll voish maynrey,t'eh goll voish maynrey.,,417.72,418.83,asr,50,417.72,418.83
+027797-s165,Speaker 2,tammylt liauyr,Tammylt liauyr.,,419.22,419.79,asr,60,419.22,419.79
+027797-s166,Speaker 2,lieh cheead,Lieh cheead,,421.47,422.10,asr,22,421.47,422.10
+027797-s167,Speaker 1,lhune lhune cheh ayms,"Lhune, Lhune cheh ayms.",,421.86,423.90,asr,54,421.86,423.90
+027797-s168,Speaker 2,v'eh,V'eh.,,425.35,425.47,asr,57,425.35,425.47
+027797-s169,Speaker 1,v'ou uss daa cheead blein tra va mish ruggit,V'ou uss daa cheead blein tra va mish ruggit.,,426.18,428.46,asr,68,426.18,428.46
+027797-s170,Speaker 1,she va rieau,"She, va rieau.",,428.97,429.54,asr,51,428.97,429.54
+027797-s171,Speaker 1,row oo gee shen,Row oo gee shen?,,429.77,430.76,asr,35,429.77,430.76
+027797-s172,Speaker 1,row,Row?,,430.76,431.03,asr,23,430.76,431.03
+027797-s173,Speaker 2,tra s'jerree,Tra s'jerree.,,432.25,433.09,asr,36,432.25,433.09
+027797-s174,Speaker 2,va oo shoh,Va oo shoh,,433.30,433.90,asr,55,433.30,433.90
+027797-s175,Speaker 2,nagh row,nagh row?,,434.63,435.08,asr,88,434.63,435.08
+027797-s176,Speaker 2,shen yn laa,Shen yn laa,,435.08,436.85,asr,84,435.08,436.85
+027797-s177,Speaker 1,lurg as laa boaldyn mee boaldyn ayms,"Lurg, as laa Boaldyn Mee Boaldyn ayms.",,440.91,443.82,asr,51,440.91,443.82
+027797-s178,Speaker 1,she,She.,,443.82,444.06,asr,68,443.82,444.06
+027797-s179,Speaker 1,as nuy cheead jeig shey as feed,"As nuy cheead jeig, shey as feed.",,445.06,447.52,asr,71,445.06,447.52
+027797-s180,Speaker 1,she,She.,,447.94,448.03,asr,43,447.94,448.03
+027797-s181,Speaker 1,shen myr doardee ta,"Shen myr doardee, Ta",,450.03,451.23,asr,36,450.03,451.23
+027797-s182,Speaker 2,gra dy row ish,"Gra dy row, ish",,451.13,452.66,asr,68,451.13,452.66
+027797-s183,Speaker 1,tra v'ou shey bleeantyn,Tra v'ou shey bleeantyn,,453.19,455.06,asr,51,453.19,455.06
+027797-s184,Speaker 1,as graih,as graih.,,457.61,458.32,asr,73,457.61,458.32
+027797-s185,Speaker 1,jim,Jim.,,458.44,458.99,asr,66,458.44,458.99
+027797-s186,Speaker 1,row cooinaghtyn ayms urree agh dooyrt mee cha row eddyr eh,"Row cooinaghtyn ayms urree, Agh dooyrt mee, Cha row eddyr eh",,459.25,462.35,asr,64,459.25,462.35
+027797-s187,Speaker 2,jeu,Jeu.,,464.37,464.64,asr,48,464.37,464.64
+027797-s188,Speaker 1,cha nel mee agh my lhiannoo ec y traa shen,Cha nel mee agh my lhiannoo ec y traa shen.,,467.17,471.07,asr,81,467.17,471.07
+027797-s189,Speaker 1,she,She,mixed,471.40,471.61,asr,26,471.40,471.61
+027797-s190,Speaker 1,guilley beg,guilley beg,,472.80,473.46,asr,86,472.80,473.46
+027797-s191,Speaker 1,pongey beg goll dys yn scoill,pongey beg goll dys yn scoill.,,474.79,476.35,asr,75,474.79,476.35
+027797-s192,Speaker 1,nish ta murray,Nish ta murray.,,476.92,477.82,asr,24,476.92,477.82
+027797-s193,Speaker 1,va,Va.,,478.36,478.54,asr,65,478.36,478.54
+027797-s194,Speaker 1,cha row gaelg erbee ayms ec y traa shen,Cha row Gaelg erbee ayms ec y traa shen.,,479.26,481.12,asr,66,479.26,481.12
+027797-s195,Speaker 1,cha row,Cha row,,481.12,481.36,asr,50,481.12,481.36
+027797-s196,Speaker 1,gaelg ayd ec y traa shen,Gaelg ayd ec y traa shen.,,481.44,483.27,asr,54,481.44,483.27
+027797-s197,Speaker 1,cha row monney baarle aym ec y traa shen,Cha row monney Baarle aym ec y traa shen.,,483.27,484.98,asr,69,483.27,484.98
+027797-s198,Speaker 1,cha row,Cha row.,,485.01,485.40,asr,64,485.01,485.40
+027797-s199,Speaker 2,cha row cha row,"Cha row, Cha row.",,485.24,486.35,asr,60,485.24,486.35
+027797-s200,Speaker 1,cha row,Cha row.,,486.55,487.06,asr,69,486.55,487.06
+027797-s201,Speaker 1,shen feer aeg,Shen feer aeg.,,491.41,492.13,asr,85,491.41,492.13
+027797-s202,Speaker 1,cha nel mee shiaght kiare bleeaney d'eash,Cha nel mee shiaght kiare bleeaney d'eash.,,492.25,494.08,asr,81,492.25,494.08
+027797-s203,Speaker 1,goll as y scoill,Goll as y scoill.,,495.65,496.37,asr,55,495.65,496.37
+027797-s204,Speaker 1,vel yn red shen fo raad,Vel yn red shen fo raad?,,498.58,499.75,asr,77,498.58,499.75
+027797-s205,Speaker 1,foast,Foast?,,500.65,500.93,asr,70,500.65,500.93
+027797-s206,Speaker 1,ta fo,"Ta, fo.",,500.93,501.19,asr,38,500.93,501.19
+027797-s207,Speaker 2,goll as lhiggey,Goll as lhiggey.,,501.05,501.58,asr,42,501.05,501.58
+027797-s208,Speaker 1,shen ooilley,Shen ooilley.,,502.21,502.75,asr,37,502.21,502.75
+027797-s209,Speaker 2,vel oo,Vel oo,,502.48,502.75,asr,14,502.48,502.75
+027797-s210,Speaker 1,shen,Shen?,,503.20,503.47,asr,91,503.20,503.47
+027797-s211,Speaker 1,johnny neen yn gaaue,Johnny Neen Yn Gaaue,,503.56,505.81,asr,57,503.56,505.81
+027797-s212,Speaker 1,tra v'eh jeeaghyn er yn red shen v'eh gra vel oo fo raad ghooinney,"Tra v'eh jeeaghyn er yn red shen v'eh gra, Vel oo fo raad ghooinney?",,507.76,510.97,asr,72,507.76,510.97
+027797-s213,Speaker 1,vel oo fo raad v'eh gra vel oo fo raad,"Vel oo fo raad v'eh gra, Vel oo fo raad?",,511.30,513.76,asr,56,511.30,513.76
+027797-s214,Speaker 2,raad da,Raad da,,513.88,514.45,asr,44,513.88,514.45
+027797-s215,Speaker 2,jeh,jeh?,,516.05,516.45,asr,17,516.05,516.45
+027797-s216,Speaker 1,raad,Raad,,517.67,517.85,asr,18,517.67,517.85
+027797-s217,Speaker 2,ta shinyn gra fo raad as ta fer raad or,Ta shinyn gra fo raad As ta fer raad or,,518.25,521.52,asr,63,518.25,521.52
+027797-s218,Speaker 2,twoaie fo raad,twoaie fo raad.,,522.66,523.65,asr,55,522.66,523.65
+027797-s219,Speaker 2,aye,Aye.,,523.65,523.86,asr,84,523.65,523.86
+027797-s220,Speaker 1,lesh ny shenn laghyn t'eh gra shenn laghyn ta,"Lesh ny shenn laghyn t'eh gra, Shenn laghyn ta",,525.08,529.70,asr,55,525.08,529.70
+027797-s221,Speaker 1,ayns ny shenn laghyn,ayns ny shenn laghyn.,,531.36,532.50,asr,85,531.36,532.50
+027797-s222,Speaker 1,c'red t'ou gra,C'red t'ou gra?,,532.68,533.10,asr,71,532.68,533.10
+027797-s223,Speaker 1,ny shenn laghyn,Ny shenn laghyn?,,533.22,534.12,asr,72,533.22,534.12
+027797-s224,Speaker 1,she shen laghyn,She Shen laghyn.,,534.99,536.16,asr,59,534.99,536.16

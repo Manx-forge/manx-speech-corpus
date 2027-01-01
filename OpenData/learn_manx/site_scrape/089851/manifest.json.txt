@@ -6,12 +6,12 @@
   "domain": "education",
   "resource_id": "089851",
   "origin": "asr",
-  "asr_model": "Whisper large-v3 fine-tuned (unfreeze_top12), n-best rescored with TDNN + KenLM (P3b)",
-  "confidence_model": "2026-12-30 Loayr+interviews",
+  "asr_model": "Whisper large-v3 fine-tuned (unfreeze_top12), n-best rescored with TDNN + KenLM; spoken English by Whisper large-v3; speakers by pyannote",
+  "confidence_model": "2027-01-01 Loayr+interviews",
+  "punctuation_model": "manx-punctuation 2026-12-30",
   "aligner": "timestamper",
   "duration": 91.43,
   "deep_link": "https://www.learnmanx.com/media/bunneydys/bunneydys%2002.mp3#t={t}",
   "alt_urls": [],
-  "link_status": "ok",
-  "punctuation_model": "manx-punctuation 2026-12-30"
+  "link_status": "ok"
 }

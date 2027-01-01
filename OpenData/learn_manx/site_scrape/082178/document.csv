@@ -1,15 +1,17 @@
 Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-082178-001,,va'n startey aym well she boalleyder cloie as ta mee,"va'n startey aym. Well, she boalleyder cloie as ta mee",0.37,3.79,asr,90,0.16,3.98
-082178-002,,dy hroggal son chooid smoo boallaghyn ny cleighyn,"dy hroggal son chooid smoo, Boallaghyn ny cleighyn",4.51,8.05,asr,88,4.27,8.27
-082178-003,,tradishoonagh ta sorch dy cloie manninagh t'ayn jeant ass,"tradishoonagh. Ta sorch dy cloie Manninagh t'ayn jeant ass,",9.31,14.11,asr,88,9.10,14.30
-082178-004,,claghyn as oor as foaidyn,"claghyn as oor as foaidyn,",16.00,19.21,asr,87,15.79,19.40
-082178-005,,as va mee jannoo shen creneash rish bleeantyn t'eh jeant as harrish nish agh rish ny smoo na jeih bleeaney va mee jannoo shen marish,as va mee jannoo shen Creneash rish bleeantyn t'eh jeant as harrish nish. Agh rish ny smoo na jeih bleeaney va mee jannoo shen marish,20.02,28.45,asr,88,19.84,28.64
-082178-006,,grig joughin son shen,"grig joughin son shen,",28.99,31.09,asr,70,28.75,31.31
-082178-007,,as ec y traa t'ayn ta mee foast jannoo paart va shen y hroggal boalley,"as ec y traa t'ayn ta mee foast jannoo paart va shen y hroggal, boalley,",31.78,37.72,asr,93,31.57,37.94
-082178-008,,boallaghyn cloie as agh nish red ennagh noa rish daa ny tree bleeaney nish ta mee,"Boallaghyn cloie, as agh nish red ennagh noa rish daa ny tree bleeaney Nish ta mee",38.26,44.35,asr,90,38.05,44.60
-082178-009,,hyndaa ta mee chyndaa stoo son y chooid smoo,"hyndaa, ta mee chyndaa stoo son y chooid smoo",45.52,49.78,asr,94,45.28,50.00
-082178-010,,baarle gys gaelg ta mee gobbragh,Baarle gys Gaelg. Ta mee gobbragh,51.58,53.92,asr,92,51.37,54.11
-082178-011,,son y greinneyder obbyr nagh vel traa echey dy yannoo t'eh geddyn ram,son y greinneyder obbyr nagh vel traa echey dy yannoo. T'eh geddyn ram,54.52,58.87,asr,93,54.31,59.09
-082178-012,,yeearreeyn son chyndaayssyn as,"yeearreeyn son chyndaayssyn, as",59.47,61.75,asr,90,59.26,62.00
-082178-013,,dy yannoo chyndaaysyn as ta'n t'eh cur ad er oaie gys,"dy yannoo chyndaaysyn, as ta'n t'eh cur ad er oaie gys",62.35,65.14,asr,94,62.14,65.33
-082178-014,,as ta mee jannoo shen rish laa ny ghaa dagh shiaghtin,as ta mee jannoo shen rish laa ny ghaa dagh shiaghtin,67.24,70.84,asr,92,67.03,71.06
+082178-s001,,startey aym,startey aym.,0.50,1.28,asr,96,0.50,1.28
+082178-s002,,well she boalleyder cloie ta mee er hroggal son chooid smoo boallaghyn ny cleighyn,"Well, she Boalleyder cloie ta mee er hroggal son chooid smoo, Boallaghyn ny cleighyn",1.31,8.03,asr,91,1.31,8.03
+082178-s003,,tradishoonagh,tradishoonagh.,9.32,10.11,asr,79,9.32,10.11
+082178-s004,,ta sorch dy cloie manninagh t'ayn jeant ass cloghyn as,"Ta sorch dy cloie Manninagh t'ayn jeant ass, cloghyn as",10.95,17.09,asr,87,10.95,17.09
+082178-s005,,oor as foaidyn,oor as foaidyn,17.92,19.21,asr,95,17.92,19.21
+082178-s006,,as jeh'n,as jeh'n,20.04,20.61,asr,49,20.04,20.61
+082178-s007,,va mee jannoo shen ec creneash rish bleeantyn t'eh jeant as harrish nish,va mee jannoo shen ec Creneash rish bleeantyn t'eh jeant as harrish nish.,22.01,25.37,asr,92,22.01,25.37
+082178-s008,,agh rish ny smoo na jeih bleeaney va mee jannoo shen marish greg joughin son shen,"Agh rish ny smoo na jeih bleeaney va mee jannoo shen marish Greg Joughin son shen,",25.37,31.10,asr,90,25.37,31.10
+082178-s009,,as ec y traa t'ayn ta mee foast jannoo paart dy obbyr myr shen er hroggal boalley,as ec y traa t'ayn ta mee foast jannoo paart dy obbyr myr shen er hroggal boalley,31.79,37.73,asr,87,31.79,37.73
+082178-s010,,boallaghyn cloie as agh nish red ennagh noa rish daa ny tree bleeaney nish ta mee er ve my hyndaa edyr,"Boallaghyn cloie, as agh nish red ennagh noa rish daa ny tree bleeaney nish ta mee er ve my hyndaa edyr.",38.26,46.21,asr,90,38.26,46.21
+082178-s011,,ta mee chyndaa stoo son y chooid smoo,Ta mee chyndaa stoo son y chooid smoo,46.93,49.78,asr,97,46.93,49.78
+082178-s012,,voish baarle gys gaelg,voish Baarle gys Gaelg.,50.48,52.55,asr,93,50.48,52.55
+082178-s013,,ta mee gobbraghey son y greinneyder obbyr nagh vel traa echey dy yannoo,Ta mee gobbraghey son y greinneyder obbyr nagh vel traa echey dy yannoo.,53.24,57.80,asr,94,53.24,57.80
+082178-s014,,t'eh geddyn ram yeearreeyn son chyndaaysyn as,"T'eh geddyn ram yeearreeyn son chyndaaysyn, as",57.98,61.76,asr,92,57.98,61.76
+082178-s015,,t'eh cur ad er oaie gys hym's,t'eh cur ad er oaie gys hym's.,63.89,66.53,asr,84,63.89,66.53
+082178-s016,,as ta mee jannoo shen rish laa ny ghaa dagh shiaghtin,As ta mee jannoo shen rish laa ny ghaa dagh shiaghtin,67.22,70.85,asr,94,67.22,70.85

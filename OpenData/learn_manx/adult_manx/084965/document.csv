@@ -1,14 +1,29 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-084965-001,,keim nane coloayrtys nane-jeig,"keim, nane, coloayrtys, nane-jeig",1.00,3.25,asr,89,0.76,3.50
-084965-002,,conversational heaven moghrey mie pheddyr,conversational Heaven. Moghrey mie pheddyr.,3.85,8.41,asr,70,3.64,8.66
-084965-003,,kys t'ou jiu laa cha nel mee feer vie,"Kys t'ou jiu laa? Cha nel mee feer vie,",9.19,12.37,asr,92,8.98,12.59
-084965-004,,nagh vel cha nel edyr,nagh vel? Cha nel edyr.,13.33,15.97,asr,73,13.12,16.13
-084965-005,,ta mee feer feayr ren mee cadley ayns rhullick riyr,Ta mee feer feayr. Ren mee cadley ayns rhullick riyr.,16.87,20.26,asr,94,16.66,20.54
-084965-006,,cre'n oyr ren oo shen va mee shooyl dy valley tra ren mee fakin buggane er y traie v'eh feer vooar as v'eh jeeaghyn accryssagh,"Cre'n oyr ren oo shen? Va mee shooyl dy valley tra ren mee fakin buggane er y traie, v'eh feer vooar as v'eh jeeaghyn accryssagh.",21.37,31.54,asr,96,21.13,31.73
-084965-007,,myr shen ren mee roie ersooyl as follaghey ayns yn rullick shee,Myr shen ren mee roie ersooyl as follaghey ayns yn rullick shee.,31.99,35.56,asr,91,31.75,35.75
-084965-008,,cha nel shen feer vie ghooinney cre,Cha nel shen feer vie. Ghooinney. Cre,37.21,40.84,asr,93,37.00,41.03
-084965-009,,shen va mee laccal goll thie agh ren mee fakin scaanjoon as y rullick v'eh bane as agglagh as ren mee goll neeal,"shen va mee laccal goll thie? Agh ren mee fakin scaanjoon as y rullick. V'eh bane as agglagh, as ren mee goll neeal.",42.16,51.73,asr,95,42.16,51.95
-084965-010,,row oo scooyrit va mee red beg scooyrit agh cha row mee scooyrit as ta fys aym dy nee scaanjoon ren mee fakin son va ectoplasm er y yannoo,"Row oo scooyrit? Va mee red beg scooyrit, agh cha row mee scooyrit. As ta fys aym dy nee scaanjoon ren mee fakin, son va ectoplasm er y yannoo",54.22,64.48,asr,92,53.98,64.70
-084965-011,,ansee aym tra ren mee doostey moghrey jiu mie dy liooar vel oo laccal goll dys y thie-lheihys,"ansee aym tra ren mee doostey Moghrey jiu, Mie dy liooar. Vel oo laccal goll dys y thie-lheihys?",64.30,71.80,asr,92,64.30,72.05
-084965-012,,er-lhiam nagh vel bare lhiam goll dys thie-bee ta mee paagh agglagh,"Er-lhiam nagh vel, Bare lhiam goll dys thie-bee. Ta mee paagh agglagh.",72.49,77.17,asr,92,72.28,77.39
-084965-013,,s'mie shen hooin roin,S'mie shen. Hooin roin.,77.98,79.96,asr,71,77.77,80.30
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+084965-s001,Speaker 1,keim nane coloayrtys nane-jeig,"keim, nane, coloayrtys, nane-jeig.",,1.00,3.25,asr,88,1.00,3.25
+084965-s002,Speaker 1,Conversation 11.,Conversation 11.,en,3.85,4.54,asr,,3.85,4.54
+084965-s003,Speaker 2,"More am I, Feather.","More am I, Feather.",en,7.34,8.42,asr,,7.34,8.42
+084965-s004,Speaker 1,kys t'ou jiu laa,Kys t'ou jiu laa?,,9.21,10.35,asr,85,9.21,10.35
+084965-s005,Speaker 1,cha nel mee feer vie nagh vel,"Cha nel mee feer vie, nagh vel?",,11.32,13.96,asr,96,11.32,13.96
+084965-s006,Speaker 1,cha nel edyr,Cha nel edyr.,,15.07,15.97,asr,93,15.07,15.97
+084965-s007,Speaker 1,ta mee feer feayr,Ta mee feer feayr.,,16.89,17.94,asr,97,16.89,17.94
+084965-s008,Speaker 1,ren mee cadley ayns rullick riyr,Ren mee cadley ayns rullick riyr.,,18.48,20.28,asr,87,18.48,20.28
+084965-s009,Speaker 2,cre'n oyr ren oo shen,Cre'n oyr ren oo shen?,,21.35,22.82,asr,78,21.35,22.82
+084965-s010,Speaker 2,va,Va.,,22.82,23.15,asr,29,22.82,23.15
+084965-s011,Speaker 1,well va mee shooyl dy valley tra ren mee fakin buggane er y traie v'eh feer vooar as v'eh jeeaghyn accryssagh,"Well, va mee shooyl dy valley tra ren mee fakin buggane er y traie, v'eh feer vooar as v'eh jeeaghyn accryssagh.",,23.98,31.54,asr,97,23.98,31.54
+084965-s012,Speaker 1,myr shen ren mee roie ersooyl as follaghey ayns y rullick,Myr shen ren mee roie ersooyl as follaghey ayns y rullick.,,31.99,34.57,asr,95,31.99,34.57
+084965-s013,Speaker 1,shee bannee mee,Shee bannee mee.,,34.91,36.35,asr,46,34.91,36.35
+084965-s014,Speaker 1,cha nel shen,Cha nel shen,,37.21,37.87,asr,94,37.21,37.87
+084965-s015,Speaker 2,feer vie,Feer vie,,37.90,38.47,asr,66,37.90,38.47
+084965-s016,Speaker 1,whooinney,Whooinney.,,38.48,38.90,asr,35,38.48,38.90
+084965-s017,Speaker 2,agh cre'n oyr ren oo cadley ayns shen,Agh cre'n oyr ren oo cadley ayns shen?,,40.28,42.74,asr,60,40.28,42.74
+084965-s018,Speaker 1,well va mee laccal goll thie agh ren mee fakin scaanjoon ayns y rullick,"Well, va mee laccal goll thie, agh ren mee fakin scaanjoon ayns y rullick.",,43.84,48.46,asr,95,43.84,48.46
+084965-s019,Speaker 1,v'eh bane as agglagh as ren mee goll neeal,"V'eh bane as agglagh, as ren mee goll neeal.",,48.96,51.72,asr,94,48.96,51.72
+084965-s020,Speaker 1,row oo scooyrit,Row oo scooyrit?,,54.23,55.22,asr,92,54.23,55.22
+084965-s021,Speaker 1,va mee red beg scooyrit agh cha row mee feer scooyrit,"Va mee red beg scooyrit, agh cha row mee feer scooyrit.",,56.29,59.59,asr,95,56.29,59.59
+084965-s022,Speaker 1,as ta fys aym dy nee scaanjoon ren mee fakin son va ectoplasm er y yonsee aym tra ren mee doostey moghrey jiu,"As ta fys aym dy nee scaanjoon ren mee fakin, son va ectoplasm er y yonsee aym tra ren mee doostey Moghrey jiu.",,59.95,66.40,asr,92,59.95,66.40
+084965-s023,Speaker 3,mie dy liooar,Mie dy liooar.,,67.92,68.52,asr,65,67.92,68.52
+084965-s024,Speaker 3,vel oo laccal goll dys y thie-lheihys,Vel oo laccal goll dys y thie-lheihys?,,69.81,71.55,asr,93,69.81,71.55
+084965-s025,Speaker 1,er-lhiam nagh vel bare lhiam goll dys thie-bee,"Er-lhiam nagh vel, Bare lhiam goll dys thie-bee.",,72.49,75.79,asr,90,72.49,75.79
+084965-s026,Speaker 1,ta mee paagh agglagh,Ta mee paagh agglagh.,,75.91,77.14,asr,97,75.91,77.14
+084965-s027,Speaker 1,s'mie shen va,"S'mie shen, va.",,77.98,78.82,asr,83,77.98,78.82
+084965-s028,Speaker 1,hooin roin,Hooin roin.,,79.39,79.96,asr,86,79.39,79.96

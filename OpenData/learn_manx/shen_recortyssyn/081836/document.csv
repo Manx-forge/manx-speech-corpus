@@ -1,23 +1,68 @@
 Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-081836-001,,kys t'ou mie dy liooar gura mie ayd,Kys t'ou mie dy liooar? Gura mie ayd.,0.21,2.43,asr,95,0.00,2.66
-081836-002,,jannoo neeym c'raad nee oo shappal nee'm shappal ayns doolish jannoo,"Jannoo neeym, C'raad nee oo shappal? Nee'm shappal ayns Doolish. Jannoo,",3.01,8.14,asr,81,2.80,8.33
-081836-003,,neeym as uss hene jannoo shappal ayns,neeym as uss hene. Jannoo shappal ayns,9.55,11.77,asr,90,9.34,11.99
-081836-004,,cha jean nee'm shappal fastyr mairagh,cha jean. Nee'm shappal. Fastyr mairagh.,12.76,15.70,asr,92,12.55,15.89
-081836-005,,kys t'ou feer vie gura mie ayd jannoo gee anjeeal mairagh neeym as uss hene cha jeanym nagh jiu nee'm giu caffee son anjeeal,Kys t'ou feer vie? Gura mie ayd. Jannoo gee anjeeal mairagh. Neeym as uss hene. Cha jeanym nagh jiu. Nee'm giu caffee son anjeeal.,17.86,26.17,asr,94,17.65,26.39
-081836-006,,nee yn goo caffee as nee'm gee anjeeal s'mie shen,"Nee yn goo caffee, as nee'm gee anjeeal. S'mie shen.",26.83,29.95,asr,87,26.62,30.17
-081836-007,,kys t'ou braew braew gura mie ayd jannoo jeeaghyn er y chellveeish oie ny vairagh cha jin neem geaishtagh rish yn radio,"Kys t'ou braew braew? Gura mie ayd. Jannoo jeeaghyn er y chellveeish. Oie ny vairagh. Cha jin neem geaishtagh rish yn radio,",31.72,38.41,asr,93,31.48,38.63
-081836-008,,jannoo geaishtagh rish radio vannin cha jin nagh jean cha jin neem geaishtagh rish radio kiare,Jannoo geaishtagh rish Radio Vannin. Cha jin nagh jean. Cha jin neem geaishtagh rish radio kiare.,39.25,45.28,asr,91,39.01,45.47
-081836-009,,kys t'ou goll as gaccan gura mie ayd,Kys t'ou goll as gaccan? Gura mie ayd.,46.99,49.15,asr,95,46.75,49.37
-081836-010,,gimman dys doolish mairagh nee,Gimman dys Doolish Mairagh. Nee,49.93,51.76,asr,93,49.51,52.01
-081836-011,,juan mairagh cha jean juan gimman mairagh jannoo gimman dys shoprite,Juan Mairagh. Cha jean Juan gimman mairagh. Jannoo gimman dys Shoprite?,52.60,56.86,asr,95,52.39,57.05
-081836-012,,nee'm gimman moghrey mairagh agh cha jeanym gimman dy valley,"Nee'm gimman moghrey mairagh, agh cha jeanym gimman dy valley.",58.18,60.82,asr,94,57.97,61.04
-081836-013,,kys t'ou castreycair gura mie ayd,Kys t'ou castreycair? Gura mie ayd.,62.59,64.63,asr,94,62.35,64.85
-081836-014,,jannoo shooyl er y traie mairagh cha jin neem shooyl er ny crink,Jannoo shooyl er y traie mairagh. Cha jin neem shooyl er ny crink.,65.32,69.10,asr,92,65.11,69.29
-081836-015,,c'raad nee oo shooyl er ny crink nee'm shooyl ayns mannin well s'mie shen nee'm shooyl moghrey mairagh agh cha jeanym shooyl oie ny vairagh,"C'raad nee oo shooyl er ny crink? Nee'm shooyl ayns Mannin. Well, s'mie shen, Nee'm shooyl moghrey mairagh, agh cha jeanym shooyl oie ny vairagh.",69.85,77.65,asr,95,69.61,77.75
-081836-016,,kys t'ou mie dy liooar gura mie ayd cre nee oo mairagh,Kys t'ou mie dy liooar? Gura mie ayd. Cre nee oo mairagh?,79.45,83.35,asr,96,79.21,83.63
-081836-017,,cre nee oo jesarn nee'm shappal ayns doolish cre nee oo jedoonee neeym goll dys doolish mie dy liooar,Cre nee oo Jesarn? Nee'm shappal ayns Doolish. Cre nee oo Jedoonee? Neeym goll dys Doolish. Mie dy liooar.,84.82,91.48,asr,95,84.58,91.76
-081836-018,,kys t'ou castreycair gura mie ayd,Kys t'ou castreycair? Gura mie ayd.,93.73,95.80,asr,94,93.49,95.99
-081836-019,,jean oo gobbragh mairagh neeym as uss hene,Jean oo gobbragh mairagh? Neeym as uss hene.,96.55,99.22,asr,87,96.34,99.41
-081836-020,,neeym gobbragh moghrey mairagh agh cha jeanym gobbragh oie ny vairagh nagh jean oo gobbraghey,"Neeym gobbragh moghrey mairagh, agh cha jeanym gobbragh oie ny vairagh. Nagh jean oo gobbraghey?",99.73,104.08,asr,88,99.52,104.27
-081836-021,,cha jeanym mish noadyr kys t'ou mie dy liooar gura mie ayd,Cha jeanym mish noadyr. Kys t'ou mie dy liooar? Gura mie ayd.,104.77,110.47,asr,94,104.56,110.69
-081836-022,,jean oo loayrt rish juan mairagh neeym as uss hene cha jeanym nee'm loayrt rish juan mairagh s'mie shen jean oo loayrt rish juan jesarn cha jeanym,"Jean oo loayrt rish Juan Mairagh? Neeym as uss hene. Cha jeanym nee'm loayrt rish Juan Mairagh. S'mie shen, Jean oo loayrt rish Juan Jesarn? Cha jeanym",111.10,120.19,asr,91,111.07,120.41
+081836-s001,,kys t'ou mie dy liooar,Kys t'ou mie dy liooar?,0.21,1.89,asr,96,0.21,1.89
+081836-s002,,gura mie ayd,Gura mie ayd.,1.89,2.43,asr,89,1.89,2.43
+081836-s003,,jannoo shappal mairagh,Jannoo shappal mairagh?,3.00,3.96,asr,78,3.00,3.96
+081836-s004,,neeym c'raad nee oo shappal,"Neeym, C'raad nee oo shappal?",4.23,6.06,asr,95,4.23,6.06
+081836-s005,,nee'm shappal ayns doolish,Nee'm shappal ayns Doolish.,6.27,7.59,asr,96,6.27,7.59
+081836-s006,,jannoo shappal ayns tesco,Jannoo shappal ayns Tesco.,7.95,9.12,asr,82,7.95,9.12
+081836-s007,,neeym as uss hene,Neeym as uss hene.,9.57,10.77,asr,90,9.57,10.77
+081836-s008,,jannoo shappal ayns francois,Jannoo shappal ayns Francois.,11.07,14.94,asr,78,11.07,14.94
+081836-s009,,fastyr mairagh,Fastyr mairagh.,14.94,15.63,asr,94,14.94,15.63
+081836-s010,,kys t'ou feer vie,Kys t'ou feer vie?,17.87,19.31,asr,96,17.87,19.31
+081836-s011,,gura mie ayd,Gura mie ayd.,19.31,19.85,asr,97,19.31,19.85
+081836-s012,,jannoo gee anjeeal mairagh,Jannoo gee anjeeal mairagh?,20.27,21.62,asr,96,20.27,21.62
+081836-s013,,neeym as uss hene,Neeym as uss hene.,21.80,22.88,asr,94,21.80,22.88
+081836-s014,,cha jeanym nagh jeanym,Cha jeanym nagh jeanym.,23.03,24.38,asr,93,23.03,24.38
+081836-s015,,nee'm giu caffee son anjeeal,Nee'm giu caffee son anjeeal.,24.62,26.18,asr,96,24.62,26.18
+081836-s016,,neeym goo caffee as neeym gee anjeeal,"Neeym goo caffee, as neeym gee anjeeal.",26.84,29.15,asr,89,26.84,29.15
+081836-s017,,s'mie shen,S'mie shen.,29.27,29.96,asr,96,29.27,29.96
+081836-s018,,kys t'ou braew braew,Kys t'ou braew braew?,31.72,33.10,asr,97,31.72,33.10
+081836-s019,,gura mie ayd,Gura mie ayd.,33.10,33.67,asr,97,33.10,33.67
+081836-s020,,jannoo jeeaghyn er y chellveeish,Jannoo jeeaghyn er y chellveeish.,34.15,35.35,asr,92,34.15,35.35
+081836-s021,,oie ny vairagh,Oie ny vairagh.,35.35,36.01,asr,96,35.35,36.01
+081836-s022,,cha jean neem geaishtagh rish yn radio,Cha jean neem geaishtagh rish yn radio.,36.28,38.41,asr,91,36.28,38.41
+081836-s023,,jean oo geaishtagh rish radio vannin,Jean oo geaishtagh rish Radio Vannin?,39.23,40.79,asr,90,39.23,40.79
+081836-s024,,cha jean,Cha jean.,41.00,41.51,asr,86,41.00,41.51
+081836-s025,,nagh jean,Nagh jean.,41.81,42.32,asr,88,41.81,42.32
+081836-s026,,cha jean,Cha jean.,42.62,43.13,asr,92,42.62,43.13
+081836-s027,,neeym geaishtagh rish radio kiare,Neeym geaishtagh rish radio kiare.,43.40,45.29,asr,94,43.40,45.29
+081836-s028,,kys t'ou goll as gaccan,Kys t'ou goll as gaccan?,47.01,48.60,asr,97,47.01,48.60
+081836-s029,,gura mie ayd,Gura mie ayd.,48.60,49.14,asr,97,48.60,49.14
+081836-s030,,jannoo gimman dys doolish mairagh,Jannoo gimman dys Doolish Mairagh.,49.71,51.18,asr,95,49.71,51.18
+081836-s031,,nee,Nee,51.39,51.78,asr,86,51.39,51.78
+081836-s032,,jeh'n juan gimman mairagh,jeh'n Juan gimman mairagh?,52.39,53.62,asr,85,52.39,53.62
+081836-s033,,cha jean juan gimman mairagh,Cha jean Juan gimman mairagh.,53.77,55.24,asr,96,53.77,55.24
+081836-s034,,jean oo gimman dys shoprite,Jean oo gimman dys Shoprite?,55.66,56.86,asr,84,55.66,56.86
+081836-s035,,neen,Neen?,56.98,57.40,asr,89,56.98,57.40
+081836-s036,,neeym gimman moghrey mairagh agh cha jeanym gimman dy valley,"Neeym gimman moghrey mairagh, agh cha jeanym gimman dy valley.",58.18,60.82,asr,92,58.18,60.82
+081836-s037,,kys t'ou castreycair,Kys t'ou castreycair?,62.60,64.07,asr,92,62.60,64.07
+081836-s038,,gura mie ayd,Gura mie ayd.,64.07,64.64,asr,97,64.07,64.64
+081836-s039,,jean oo shooyl er y traie mairagh,Jean oo shooyl er y traie mairagh?,65.34,66.81,asr,90,65.34,66.81
+081836-s040,,cha jean,Cha jean.,67.23,67.74,asr,81,67.23,67.74
+081836-s041,,neeym shooyl er ny crink,Neeym shooyl er ny crink.,67.89,69.09,asr,81,67.89,69.09
+081836-s042,,c'raad nee oo shooyl er ny crink,C'raad nee oo shooyl er ny crink?,69.84,71.34,asr,97,69.84,71.34
+081836-s043,,nee'm shooyl ayns mannin,Nee'm shooyl ayns Mannin?,71.67,72.75,asr,94,71.67,72.75
+081836-s044,,well s'mie shen nee'm shooyl moghrey mairagh agh cha jeanym shooyl oie ny vairagh,"Well, s'mie shen, nee'm shooyl moghrey mairagh, agh cha jeanym shooyl oie ny vairagh.",72.75,77.64,asr,96,72.75,77.64
+081836-s045,,kys t'ou mie dy liooar,Kys t'ou mie dy liooar?,79.44,80.79,asr,96,79.44,80.79
+081836-s046,,gura mie ayd,Gura mie ayd.,80.79,81.33,asr,97,80.79,81.33
+081836-s047,,cre nee oo mairagh veg,Cre nee oo mairagh Veg?,82.41,84.06,asr,93,82.41,84.06
+081836-s048,,cre nee oo jesarn,Cre nee oo Jesarn?,84.81,85.80,asr,97,84.81,85.80
+081836-s049,,nee'm shappal ayns doolish,Nee'm shappal ayns Doolish.,86.22,87.54,asr,88,86.22,87.54
+081836-s050,,cre nee oo jedoonee,Cre nee oo Jedoonee?,88.05,89.07,asr,97,88.05,89.07
+081836-s051,,neeym goll dys doolish,Neeym goll dys Doolish?,89.37,90.63,asr,96,89.37,90.63
+081836-s052,,mie dy liooar,Mie dy liooar.,90.90,91.50,asr,97,90.90,91.50
+081836-s053,,kys t'ou castreycair,Kys t'ou castreycair?,93.72,95.19,asr,90,93.72,95.19
+081836-s054,,gura mie ayd,Gura mie ayd.,95.19,95.79,asr,97,95.19,95.79
+081836-s055,,jean oo gobbragh mairagh,Jean oo gobbragh mairagh?,96.57,97.68,asr,92,96.57,97.68
+081836-s056,,neeym as uss hene,Neeym as uss hene.,98.01,99.21,asr,94,98.01,99.21
+081836-s057,,neeym gobbragh moghrey mairagh agh cha jeanym gobbragh oie ny vairagh,"Neeym gobbragh moghrey mairagh, agh cha jeanym gobbragh oie ny vairagh.",99.75,102.69,asr,89,99.75,102.69
+081836-s058,,nagh jean oo gobbragh oie ny vairagh,Nagh jean oo gobbragh oie ny vairagh?,103.14,104.72,asr,84,103.14,104.72
+081836-s059,,cha jeanym mish noadyr,Cha jeanym mish noadyr.,104.78,106.28,asr,94,104.78,106.28
+081836-s060,,kys t'ou mie dy liooar,Kys t'ou mie dy liooar?,108.52,109.93,asr,97,108.52,109.93
+081836-s061,,gura mie ayd,Gura mie ayd.,109.93,110.50,asr,97,109.93,110.50
+081836-s062,,jannoo loayrt rish juan mairagh,Jannoo loayrt rish Juan Mairagh.,111.07,112.54,asr,91,111.07,112.54
+081836-s063,,neem as uss hene,Neem as uss hene.,112.78,113.89,asr,91,112.78,113.89
+081836-s064,,cha jeanym,Cha jeanym.,114.25,114.70,asr,96,114.25,114.70
+081836-s065,,nee'm loayrt rish juan mairagh,Nee'm loayrt rish Juan Mairagh.,115.24,116.53,asr,96,115.24,116.53
+081836-s066,,s'mie shen jannoo loayrt rish juan jesarn,S'mie shen jannoo loayrt rish Juan Jesarn.,116.74,119.47,asr,96,116.74,119.47
+081836-s067,,cha jeanym agh nee'm loayrt rish juan jedoonee,"Cha jeanym, agh nee'm loayrt rish Juan Jedoonee.",119.71,122.11,asr,94,119.71,122.11

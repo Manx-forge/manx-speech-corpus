@@ -1,12 +1,22 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-082182-001,,mie lhiat cummal ayns regaby,Mie lhiat Cummal ayns regaby?,0.49,2.92,asr,90,0.25,3.14
-082182-002,,yn raad erbee cummal ayns regaby,Yn raad erbee. Cummal ayns Regaby.,4.09,9.07,asr,88,4.06,9.29
-082182-003,,cha mie lhiam cha mie lhiam,"Cha mie lhiam, Cha mie lhiam.",10.57,15.04,asr,95,10.36,15.26
-082182-004,,mie lhiat cummal ayns crosby,Mie lhiat. Cummal ayns Crosby.,16.87,19.06,asr,96,16.66,19.28
-082182-005,,crosby mie lhiat cummal ayns crosby,Crosby. Mie lhiat. Cummal ayns Crosby?,20.89,24.40,asr,88,20.68,24.62
-082182-006,,s'mie lhiam yes,"S'mie lhiam. Yes,",25.81,28.00,asr,86,25.57,28.22
-082182-007,,s'mie lhiam mie lhiat cummal ayns doolish,S'mie lhiam. Mie lhiat. Cummal ayns Doolish.,28.75,33.13,asr,95,28.54,33.35
-082182-008,,in douglas mie lhiat cummal ayns doolish,In Douglas. Mie lhiat cummal ayns Doolish.,34.90,38.53,asr,89,34.84,38.72
-082182-009,,agh share lhiam purt ny hinshey,Agh share lhiam Purt ny Hinshey,41.59,45.46,asr,95,41.38,45.68
-082182-010,,a little but we prefer peel,"a little, but we prefer peel.",46.93,49.63,asr,55,46.60,49.94
-082182-011,,agh share lhiam purt ny hinshey,Agh share lhiam Purt ny Hinshey,51.88,54.07,asr,94,51.67,54.29
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+082182-s001,,mie lhiat cummal ayns regaby,Mie lhiat cummal ayns Regaby?,,0.47,2.93,asr,89,0.47,2.93
+082182-s002,,Do you like living in Regeby?,Do you like living in Regeby?,en,4.00,5.95,asr,,4.00,5.95
+082182-s003,,mie lhiat cummal ayns regaby,Mie lhiat cummal ayns Regaby?,,7.42,9.07,asr,86,7.42,9.07
+082182-s004,,cha mie lhiam,Cha mie lhiam.,,10.58,11.81,asr,96,10.58,11.81
+082182-s005,,No.,No.,en,12.82,13.15,asr,,12.82,13.15
+082182-s006,,cha mie lhiam,Cha mie lhiam.,,14.10,15.03,asr,96,14.10,15.03
+082182-s007,,mie lhiat,Mie lhiat.,,16.89,17.64,asr,97,16.89,17.64
+082182-s008,,cummal ayns crosby,Cummal ayns Crosby.,,17.70,19.05,asr,97,17.70,19.05
+082182-s009,,Do you like living in Crosby?,Do you like living in Crosby?,en,19.84,21.49,asr,,19.84,21.49
+082182-s010,,mie lhiat cummal ayns crosby,Mie lhiat cummal ayns Crosby?,,22.47,24.42,asr,97,22.47,24.42
+082182-s011,,s'mie lhiam,S'mie lhiam.,,25.79,26.80,asr,90,25.79,26.80
+082182-s012,,Yes.,Yes.,en,27.55,28.00,asr,,27.55,28.00
+082182-s013,,s'mie lhiam,S'mie lhiam.,,28.75,29.68,asr,92,28.75,29.68
+082182-s014,,mie lhiat cummal ayns doolish,Mie lhiat cummal ayns Doolish.,,31.10,33.14,asr,96,31.10,33.14
+082182-s015,,Do you like living in Douglas?,Do you like living in Douglas?,en,33.93,35.67,asr,,33.93,35.67
+082182-s016,,mie lhiat cummal ayns doolish,Mie lhiat cummal ayns Doolish.,,36.53,38.54,asr,97,36.53,38.54
+082182-s017,,beggan,"Beggan,",,40.02,40.56,asr,28,40.02,40.56
+082182-s018,,agh,agh,,41.59,42.01,asr,64,41.59,42.01
+082182-s019,,share lhiam purt ny hinshey,share lhiam Purt ny Hinshey,,43.28,45.47,asr,96,43.28,45.47
+082182-s020,,"A little, but I prefer peel.","A little, but I prefer peel.",en,46.83,49.65,asr,,46.83,49.65
+082182-s021,,beggan agh share lhiam purt ny hinshey,"Beggan, agh share lhiam Purt ny Hinshey",,50.79,54.09,asr,93,50.79,54.09

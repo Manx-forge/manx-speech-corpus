@@ -1,229 +1,388 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-085742-001,,kys t'ou vision seshoon,Kys t'ou vision seshoon,0.82,3.25,asr,73,0.58,3.47
-085742-002,,lessoon three-jeig lowal erbee,lessoon three-jeig? Lowal erbee,4.93,10.54,asr,76,4.69,10.76
-085742-003,,y traie ta mee heese er y traie,y traie? Ta mee heese er y traie.,19.15,21.88,asr,90,19.06,22.10
-085742-004,,cha row mee,"Cha row mee,",23.83,34.96,asr,57,23.62,35.15
-085742-005,,bee eh er v'eh akin ta,"Bee eh er, V'eh akin, Ta",34.87,37.18,asr,48,34.87,37.37
-085742-006,,akin choud's eh hie,akin choud's eh. Hie,37.81,40.54,asr,85,37.57,40.70
-085742-007,,ben mee er my akin heese er y traie,"ben mee er my akin heese er y traie,",51.04,54.55,asr,85,51.04,54.80
-085742-008,,dy akin heese er y traie,dy akin heese er y traie,55.48,57.55,asr,94,55.24,57.77
-085742-009,,choud's eh seen down on the beach veih,choud's eh. Seen down on the beach veih,59.11,62.62,asr,58,58.90,62.81
-085742-010,,va mee er my akin traie liorish daa ven,va mee er my akin traie liorish daa ven.,75.76,80.98,asr,91,75.70,81.20
-085742-011,,va mee er my akin heese er y traie liorish daa ven,"Va mee er my akin heese er y traie liorish daa ven,",82.21,85.12,asr,86,81.97,85.34
-085742-012,,non ny bee trooid ynnydyn the,Non ny bee trooid ynnydyn the.,88.96,91.36,asr,65,88.90,91.58
-085742-013,,va mee er my akin traie liorish daa ven vees shooyl dys y,"Va mee er my akin traie liorish daa ven, vees shooyl dys y,",104.77,111.13,asr,95,104.74,111.14
-085742-014,,er y traie liorish daa ven va shooyl dys y,"er y traie, liorish daa ven, va shooyl dys y.",113.77,116.14,asr,88,113.77,116.21
-085742-015,,cha row,Cha row,118.72,129.97,asr,64,118.51,130.19
-085742-016,,er y vullagh rou er y vullagh,er y vullagh. Rou er y vullagh?,130.39,132.85,asr,66,130.15,133.10
-085742-017,,row heose er y vullagh,Row heose er y vullagh?,143.74,145.78,asr,93,143.53,146.00
-085742-018,,derrey vullagh choud,Derrey vullagh? Choud,147.01,149.86,asr,50,146.98,149.87
-085742-019,,row eh dy akin heese er y vullagh,row eh dy akin heese er y vullagh?,163.30,166.66,asr,86,163.06,166.88
-085742-020,,row er dy akin he said,Row er dy akin he said?,167.62,168.97,asr,72,167.38,171.14
-085742-021,,va va,"Va, va,",176.44,176.62,asr,45,176.38,179.15
-085742-022,,hie with seen va,hie with seen. Va,182.26,193.36,asr,49,182.02,193.55
-085742-023,,ayr my akin va mee er my akin,Ayr my akin. Va mee er my akin,194.26,198.28,asr,91,193.78,198.50
-085742-024,,choud's eh yiass va,"choud's eh Yiass. Va,",199.42,212.92,asr,68,199.21,213.14
-085742-025,,er my akin liorish my huyr,er my akin liorish my huyr.,214.06,216.58,asr,92,213.55,216.80
-085742-026,,va mee er my akin liorish my huyr,"Va mee er my akin, liorish my huyr.",217.18,219.43,asr,90,216.97,219.65
-085742-027,,howl just say ny gow-jee,Howl Just say. Ny gow-jee,220.84,232.48,asr,85,220.63,232.67
-085742-028,,ny gow-jee gow-jee,"ny gow-jee, Gow-jee",232.96,235.18,asr,78,232.75,237.86
-085742-029,,gou jee dys doolish ny gow-jee dys doolish,gou jee dys Doolish. Ny gow-jee dys Doolish.,246.88,250.87,asr,87,246.64,251.09
-085742-030,,ny gow-jee,Ny gow-jee,263.50,264.76,asr,42,253.69,264.95
-085742-031,,bee dys doolish noght ny gow-jee dys doolish noght,bee dys Doolish noght? Ny gow-jee dys Doolish noght.,264.55,268.48,asr,88,264.55,268.70
-085742-032,,cre'n oyr,Cre'n oyr?,274.75,275.95,asr,87,269.86,276.17
-085742-033,,cre'n oyr ta,Cre'n oyr ta,276.64,285.40,asr,75,276.40,285.62
-085742-034,,shooyl er nyn vakin,shooyl er nyn vakin?,295.90,298.21,asr,75,295.69,298.43
-085742-035,,veagh shiu er nyn vakin feer,Veagh shiu er nyn vakin. Feer,299.05,315.94,asr,91,298.78,316.04
-085742-036,,beagh shiu er nyn vakin ayns shen,"beagh shiu er nyn vakin ayns shen,",315.85,318.49,asr,73,315.85,318.74
-085742-037,,veagh shiu er nyn vakin as ren,veagh shiu er nyn vakin. As ren.,319.24,324.70,asr,90,319.00,325.37
-085742-038,,bee shiu er nyn vakin ayns shen,"Bee shiu er nyn vakin ayns shen,",337.84,340.81,asr,84,337.84,341.03
-085742-039,,dy jinnagh shiu goll er nyn vakin ayns shen dy jinnagh shiu goll,"Dy jinnagh shiu goll er nyn vakin? Ayns shen, dy jinnagh shiu goll,",341.44,346.33,asr,95,341.20,346.58
-085742-040,,vel,Vel?,352.51,352.63,asr,6,351.79,365.63
-085742-041,,ta shiu er nyn vakin ayns shen dy jinnagh shiu goll nagh,"Ta shiu er nyn vakin? Ayns shen? Dy jinnagh shiu goll, Nagh",365.23,369.64,asr,90,365.23,369.86
-085742-042,,bee shiu er nyn vakin as shen dy jinnagh shiu goll magh,bee shiu er nyn vakin? As shen dy jinnagh shiu goll magh,370.60,373.45,asr,94,370.36,373.67
-085742-043,,jeusyn jonee,jeusyn Jonee.,376.54,377.89,asr,72,375.31,378.11
-085742-044,,goo jonee jonee,Goo Jonee. Jonee.,385.39,389.92,asr,91,384.01,390.11
-085742-045,,boo jonee moghrey jiu moghrey jiu,Boo Jonee. Moghrey jiu. Moghrey jiu.,399.52,402.67,asr,89,399.52,402.92
-085742-046,,cha vaik,Cha vaik.,407.86,408.97,asr,74,403.12,409.16
-085742-047,,now but she was seen un erbee,"Now, but she was seen un erbee.",414.49,416.68,asr,74,414.28,416.87
-085742-048,,cha vaik aigh vie airney,Cha vaik. Aigh vie Airney,428.50,431.47,asr,67,428.26,431.72
-085742-049,,er y traie cha vaik dagh veih ny fakin er y traie,er y traie. Cha vaik dagh veih ny fakin er y traie.,432.73,437.47,asr,92,432.52,437.66
-085742-050,,dy bee with breeshey,Dy bee with Breeshey.,442.45,444.40,asr,79,442.21,444.62
-085742-051,,cha vaik hoght veih eirinys,"Cha vaik, hoght veih eirinys",457.30,460.03,asr,77,457.30,460.19
-085742-052,,er y traie marish breeshey cha vaik dagh veih er y traie marish breeshey,er y traie marish Breeshey. Cha vaik dagh veih er y traie marish Breeshey.,460.84,466.69,asr,90,460.84,466.91
-085742-053,,but shiu as ny bee-jee with breeshey yesterday,But shiu as ny bee-jee with Breeshey yesterday.,469.21,472.21,asr,78,469.03,472.43
-085742-054,,cha vaik agh veih er ny fakin er y traie marish breeshey jeh,Cha vaik agh veih er ny fakin er y traie marish Breeshey jeh.,486.22,491.56,asr,89,486.01,491.78
-085742-055,,cha vaik agh ve er y traie marish breeshey jea,Cha vaik agh ve er y traie marish Breeshey jea.,492.55,496.09,asr,90,492.31,496.31
-085742-056,,craad ta paayl c'raad ta paayl,Craad ta Paayl? C'raad ta Paayl?,504.28,507.34,asr,78,504.07,507.56
-085742-057,,afternoon cre,Afternoon? Cre,511.36,520.42,asr,40,511.36,520.61
-085742-058,,vel fastyr jiu cre ta paayl fastyr jiu,vel fastyr? Jiu? Cre ta Paayl? Fastyr jiu?,521.05,524.32,asr,83,521.02,524.57
-085742-059,,er lhiam dy vel eh er lhiam dy vel as y thie,"Er lhiam dy vel eh. Er lhiam dy vel, as y thie",539.26,544.51,asr,93,539.05,544.73
-085742-060,,the house erlhiam dy vel eh,the house. Erlhiam dy vel eh,548.29,564.10,asr,52,548.20,564.29
-085742-061,,ayns y thie echey erlhiam dy vel ayns y thie echey,ayns y thie echey. Erlhiam dy vel ayns y thie echey.,564.16,567.73,asr,91,563.95,567.95
-085742-062,,cre'n oyr t'eh ayns shen cre'n oyr t'eh ayns shen,Cre'n oyr t'eh ayns shen? Cre'n oyr t'eh ayns shen?,581.29,584.83,asr,93,581.05,585.05
-085742-063,,t'ee da bunnys sunny day,T'ee da. Bunnys Sunny Day.,589.27,591.52,asr,77,589.27,591.68
-085742-064,,yn,Yn,603.07,603.13,asr,18,591.79,603.68
-085742-065,,ben oyr te ayns shen er laa grianagh myr shoh,ben oyr te ayns shen. Er laa grianagh myr shoh.,603.28,608.65,asr,87,603.28,608.87
-085742-066,,cre'n oyr t'eh grianagh myr shoh,Cre'n oyr t'eh grianagh myr shoh,609.70,612.46,asr,92,609.70,612.71
-085742-067,,chouyr just say keead dys,chouyr? Just say keead dys.,615.79,618.01,asr,68,615.79,618.20
-085742-068,,cha nel eh laccal ve er ny akin,Cha nel eh laccal ve er ny akin.,629.35,633.55,asr,89,629.05,633.80
-085742-069,,cha nel eh laccal v'eh er ny akin dy bee,"Cha nel eh laccal, v'eh er ny akin dy bee",634.69,640.21,asr,93,634.48,640.40
-085742-070,,veih breeshey cha,veih Breeshey. Cha,640.75,652.36,asr,48,640.75,652.67
-085742-071,,cha nel eh laccal v'eh er ny akin liorish bree,"cha nel eh laccal, v'eh er ny akin liorish Bree.",652.27,656.14,asr,89,652.27,656.33
-085742-072,,cha nel eh laccal v'eh er ny akin liorish breeshey,"Cha nel eh laccal, v'eh er ny akin liorish Breeshey.",657.22,659.68,asr,93,657.01,659.87
-085742-073,,t'ee dys y want to be seen by breeshey cha,T'ee dys y want to be seen by Breeshey? Cha,662.71,677.62,asr,47,662.71,677.84
-085742-074,,cha nel eh laccal v'eh er ny akin liorish breeshey as ny caarjyn eck,"cha nel eh laccal, v'eh er ny akin liorish Breeshey as ny caarjyn eck.",677.59,683.50,asr,89,677.59,683.69
-085742-075,,cha nel eh laccal v'eh er ny akin liorish breeshey as ny caarjyn eck,"Cha nel eh laccal, v'eh er ny akin liorish Breeshey as ny caarjyn eck.",684.28,687.73,asr,90,684.07,687.95
-085742-076,,hie dooint be seen by breeshey'n as,Hie dooint be seen by Breeshey'n As,690.58,693.13,asr,62,690.34,693.35
-085742-077,,er lhiam nagh vel eh laccal ve er ny akin liorish breeshey as ny caarjyn eck,er lhiam nagh vel eh laccal ve er ny akin liorish Breeshey as ny caarjyn eck.,705.91,713.11,asr,94,705.70,713.30
-085742-078,,er lhiam nagh vel oo laccal v'eh er ny akin liorish breeshey as ny caarjyn eck,Er lhiam nagh vel oo laccal v'eh er ny akin liorish Breeshey as ny caarjyn eck.,714.13,718.00,asr,93,713.92,718.19
-085742-079,,yn guardian,Yn Guardian.,722.59,723.55,asr,38,720.94,723.77
-085742-080,,cur ad sy gharey,"Cur ad sy gharey,",733.93,735.73,asr,94,733.15,735.95
-085742-081,,ny cur ad ayns y gharey choud's eh,ny cur ad ayns y gharey choud's eh.,736.57,740.53,asr,94,736.36,740.72
-085742-082,,guardian ny,Guardian. Ny,741.58,753.34,asr,64,741.25,753.56
-085742-083,,cur ad sy gharey cha bee ad er nyn vakin,"cur ad sy gharey, cha bee ad er nyn vakin,",753.43,758.86,asr,90,753.22,759.08
-085742-084,,ny cur ad ayns y gharey cha bee ad er nyn vakin,ny cur ad ayns y gharey. Cha bee ad er nyn vakin.,760.00,762.46,asr,94,759.79,762.71
-085742-085,,gimman ny gardyn,"Gimman ny gardyn,",765.10,765.97,asr,74,763.60,766.22
-085742-086,,ny cur ad ayns y gharey cha bee ad er nyn vakin ayns shen,"ny cur ad ayns y gharey. Cha bee ad er nyn vakin ayns shen,",780.82,786.34,asr,93,780.64,786.59
-085742-087,,ny cur ad ayns y gharey cha bee ad er nyn vakin as,"ny cur ad ayns y gharey, cha bee ad er nyn vakin. As",787.63,790.12,asr,91,787.42,790.28
-085742-088,,cha nel ad laccal loayrt,cha nel ad laccal loayrt.,802.60,804.76,asr,82,802.36,804.95
-085742-089,,cha nel ad laccal loayrt chouds eh,Cha nel ad laccal loayrt chouds eh.,805.39,808.39,asr,84,805.15,808.61
-085742-090,,cha nel ad laccal loayrt,"Cha nel ad laccal loayrt,",817.27,819.22,asr,79,808.72,819.50
-085742-091,,but cha nel ad laccal loayrt rhyt,but cha nel ad laccal loayrt rhyt.,819.46,821.53,asr,87,819.10,821.72
-085742-092,,just say toiggal,Just say toiggal.,823.33,825.22,asr,47,823.12,826.04
-085742-093,,cha nel ad laccal shoh,"Cha nel ad laccal shoh,",835.18,838.81,asr,95,835.18,839.06
-085742-094,,cha nel ad laccal loayrt red ayns shoh eer,cha nel ad laccal loayrt red ayns shoh. Eer,839.68,845.65,asr,87,839.47,845.87
-085742-095,,bee heard cha,"bee heard, Cha",847.18,861.37,asr,54,846.94,861.68
-085742-096,,cha nel ad laccal loayrt rhyt ayns shoh,"cha nel ad laccal loayrt rhyt ayns shoh,",861.28,864.28,asr,62,861.28,864.53
-085742-097,,son bee shiu er nyn glashtyn,son bee shiu er nyn glashtyn.,865.03,867.70,asr,89,864.79,867.89
-085742-098,,cha nel ad laccal loayrt reddyn shoh son veagh shiu er nyn glashtyn,"Cha nel ad laccal loayrt reddyn shoh, son veagh shiu er nyn glashtyn",868.99,872.71,asr,92,868.78,872.90
-085742-099,,dy veih coayl cha,dy veih coayl. Cha,880.45,896.44,asr,50,880.45,896.72
-085742-100,,cha nel ad laccal loayrt rhyt ayns shoh son shooyl er nyn glashtin liorish paayl,"cha nel ad laccal loayrt rhyt ayns shoh, son shooyl er nyn glashtin liorish Paayl.",896.32,903.13,asr,89,896.32,903.38
-085742-101,,cha nel ad laccal loayrt rhyt ayns shoh son hooar shiu er nyn glashtin liorish paayl,"Cha nel ad laccal loayrt rhyt ayns shoh, son hooar shiu er nyn glashtin liorish Paayl",904.15,907.72,asr,88,903.94,907.97
-085742-102,,choud's eh gow-jee ard,"choud's eh. Gow-jee ard,",909.28,911.80,asr,66,909.07,911.99
-085742-103,,cha bee er my chlashtyn,"cha bee er my chlashtyn,",919.54,922.33,asr,94,919.54,922.55
-085742-104,,cha bee yn shirrym er chlashtyn gow-jee,cha bee yn shirrym er chlashtyn. Gow-jee,923.26,926.08,asr,84,923.02,926.27
-085742-105,,ry chlashtyn eddyr cha beem's er my chlashtyn eddyr,ry chlashtyn eddyr. Cha beem's er my chlashtyn eddyr.,936.76,939.91,asr,85,936.49,940.16
-085742-106,,but jonee would be ard cha,But Jonee would be ard. Cha,944.83,959.38,asr,53,944.83,959.54
-085742-107,,va bee'm er chlashtyn eddyr,"va, bee'm er chlashtyn eddyr.",959.29,961.51,asr,78,959.26,961.70
-085742-108,,hoght veagh jonee ny clashtyn,Hoght veagh Jonee ny clashtyn.,962.08,964.66,asr,81,961.84,964.88
-085742-109,,cha bee'm er my chlashtyn eddyr jonee er ny chlashtyn,Cha bee'm er my chlashtyn eddyr. Jonee er ny chlashtyn.,965.83,969.28,asr,94,965.59,969.50
-085742-110,,how just say ain ta mee feer accryssagh,How just say ain? Ta mee feer accryssagh.,971.74,982.66,asr,87,971.53,982.85
-085742-111,,ta mee feer accryssagh hungry,Ta mee feer accryssagh. Hungry.,983.20,988.06,asr,96,982.96,988.25
-085742-112,,bannaght hebbal ta,"Bannaght hebbal. Ta,",988.63,999.34,asr,46,988.39,999.59
-085742-113,,ta mee ny saggyrt ta mee ny saggyrt ny,"ta mee ny saggyrt, Ta mee ny saggyrt ny",999.19,1003.57,asr,82,999.19,1003.76
-085742-114,,choud's eh hungry eddyr ny hebbal,choud's eh. Hungry eddyr ny hebbal.,1005.94,1009.30,asr,59,1005.73,1009.55
-085742-115,,that was anney ta,That was anney. Ta.,1011.04,1025.02,asr,36,1011.04,1025.30
-085742-116,,ta mee ny saggyrt corrinys sanmee shen dou,Ta mee ny saggyrt corrinys. Sanmee shen dou.,1024.90,1030.78,asr,70,1024.90,1030.97
-085742-117,,ta mee ny saggyrtsee ny hebbal cur yn sonney shen dou,"Ta mee ny saggyrtsee ny hebbal. Cur yn sonney shen dou,",1031.89,1035.25,asr,83,1031.65,1035.47
-085742-118,,hungry eddyr ny,Hungry eddyr ny,1038.49,1039.27,asr,87,1037.08,1039.61
-085742-119,,bainney please ta mee ny,bainney. Please. Ta mee ny,1041.28,1054.72,asr,22,1040.92,1054.85
-085742-120,,as accryssee ny cur,as accryssee ny cur,1054.66,1057.51,asr,40,1054.45,1057.67
-085742-121,,shen dou my sailt ta mee ny saggyrtsee ny hebbal,"shen dou, my sailt. Ta mee ny saggyrtsee ny hebbal.",1058.29,1063.30,asr,80,1058.08,1063.52
-085742-122,,bannee shen dou my sailt sorry,"Bannee shen dou, my sailt. Sorry.",1064.08,1068.73,asr,82,1064.08,1068.95
-085742-123,,gow my leshtal gow my leshtal,"Gow my leshtal, Gow my leshtal,",1073.02,1075.93,asr,96,1072.78,1076.15
-085742-124,,sorry dy reddyn jannoo,sorry dy reddyn jannoo.,1078.60,1080.70,asr,82,1078.36,1080.92
-085742-125,,gow my leshtal cha nel,"Gow my leshtal, Cha nel",1092.76,1095.40,asr,92,1092.52,1095.62
-085742-126,,bee ayns shoh nish gow my leshtal cha nel mee er ve ayns shoh nish,"bee ayns shoh nish. Gow my leshtal, Cha nel mee er ve ayns shoh nish.",1096.27,1101.13,asr,94,1096.27,1101.32
-085742-127,,ow just say sorry as noo feer now,"Ow just say sorry, as noo feer now,",1102.81,1107.19,asr,85,1102.81,1107.41
-085742-128,,tom yesterday gow,Tom yesterday. Gow,1108.06,1120.48,asr,31,1108.06,1120.82
-085742-129,,gow my leshtal cha nel bee erbee ayns shoh nish,"gow my leshtal, Cha nel, bee erbee ayns shoh nish.",1120.51,1125.01,asr,91,1120.42,1125.23
-085742-130,,v'eh er yn oie jeh,V'eh er yn oie jeh.,1125.67,1127.65,asr,69,1125.43,1127.87
-085742-131,,gow my leshtal cha nel bee erbee ayns shoh nish v'eh er ny jeh,"Gow my leshtal, Cha nel bee erbee ayns shoh nish, v'eh er ny jeh.",1128.88,1133.05,asr,96,1128.64,1133.24
-085742-132,,ask where do you get,Ask Where do you get?,1136.92,1139.50,asr,51,1136.71,1139.69
-085742-133,,craad ren eh geddyn yn,Craad ren eh geddyn yn,1148.59,1150.90,asr,89,1148.35,1151.15
-085742-134,,geddyn yn ooyl as,geddyn yn ooyl? As,1153.06,1156.24,asr,70,1152.82,1156.37
-085742-135,,craad ren eh geddyn o vooar shen,craad ren eh geddyn? O vooar shen.,1169.62,1173.10,asr,87,1169.38,1173.32
-085742-136,,c'red ren eh geddyn vooar shen cha,C'red ren eh geddyn vooar shen cha,1174.00,1177.27,asr,79,1173.76,1177.91
-085742-137,,goaill,goaill?,1179.79,1180.00,asr,8,1179.25,1194.08
-085742-138,,vel fys ayd c'raad geddyn oo vooar shen,Vel fys ayd c'raad geddyn oo vooar shen?,1193.68,1197.97,asr,74,1193.68,1198.19
-085742-139,,vel fys ayd c'raad ren eh geddyn vooar shen,Vel fys ayd c'raad ren eh geddyn vooar? Shen?,1199.14,1201.33,asr,95,1198.90,1201.55
-085742-140,,yn carrey echey oie daa,"Yn carrey echey. Oie daa,",1213.99,1221.97,asr,93,1213.75,1222.19
-085742-141,,bee daa haink as,"bee, daa haink as",1223.23,1227.04,asr,60,1223.23,1227.26
-085742-142,,erlhiam dy dug yn carrey echey da,erlhiam dy dug yn carrey echey da.,1239.19,1243.06,asr,89,1238.98,1243.25
-085742-143,,erlhiam dy dug yn carrey echey it was given to him,Erlhiam dy dug yn carrey echey. It was given to him,1243.81,1251.31,asr,90,1243.60,1251.53
-085742-144,,vie da,"vie da,",1261.99,1264.21,asr,58,1261.78,1264.46
-085742-145,,veih er ny oardeyr it was given to him by,veih er ny oardeyr. It was given to him by,1264.84,1269.91,asr,87,1264.60,1269.92
-085742-146,,veih cur da liorish yn charrey echey,veih cur da liorish yn charrey echey.,1282.42,1286.02,asr,91,1282.21,1286.24
-085742-147,,veih er ny coardail liorish yn charrey echey,Veih er ny coardail liorish yn charrey echey.,1286.80,1289.02,asr,91,1286.56,1289.24
-085742-148,,hie was given to him by as ren,"Hie was given to him by, as ren",1291.93,1294.51,asr,67,1291.69,1307.84
-085742-149,,dy row ee er ny oardaghey liorish yn charrey echey,dy row ee er ny oardaghey liorish yn charrey echey.,1307.80,1311.76,asr,93,1307.56,1311.98
-085742-150,,bio dy row eh er ny coardail liorish yn carrey echey,Bio dy row eh er ny coardail liorish yn carrey echey.,1312.84,1315.42,asr,89,1312.84,1315.61
-085742-151,,cha vel fys ayd,"Cha vel fys ayd,",1317.61,1323.37,asr,82,1317.61,1323.56
-085742-152,,vel fys ayd vel,Vel fys ayd? Vel?,1323.94,1341.58,asr,97,1323.70,1341.80
-085742-153,,vel fys ayd vel yn thie shoh ny shinney,Vel fys ayd? Vel yn thie shoh ny shinney?,1341.46,1345.00,asr,93,1341.46,1345.19
-085742-154,,vel fys ayd vel yn thie shoh ny shinney towse,Vel fys ayd? Vel yn thie shoh ny shinney towse?,1345.84,1352.56,asr,95,1345.60,1352.78
-085742-155,,vel fys ayd vel yn thie shoh ny shinney na yn thie shen,Vel fys ayd? Vel yn thie shoh ny shinney na yn thie shen?,1368.64,1372.84,asr,94,1368.37,1373.06
-085742-156,,vel yn thie shoh ny shinyn yn thie shen cha,Vel yn thie shoh ny shinyn? Yn thie shen? Cha,1374.07,1384.75,asr,84,1373.98,1384.91
-085742-157,,cha nel mee shickyr cha nel mee shickyr,"cha nel mee shickyr, Cha nel mee shickyr.",1384.51,1387.06,asr,92,1384.51,1387.28
-085742-158,,connor shuyr my dad built it,Connor. Shuyr. My dad built it.,1389.13,1391.47,asr,66,1388.89,1391.78
-085742-159,,cha nel mee shickyr ren my yishag troggal eh,"Cha nel mee shickyr, Ren my Yishag troggal eh.",1400.08,1404.16,asr,95,1399.87,1404.38
-085742-160,,cha nel mee shickyr my yishag troggal eh,"Cha nel mee shickyr, my yishag troggal eh.",1404.91,1407.13,asr,96,1404.67,1407.32
-085742-161,,yn it was built mie,Yn it was built mie.,1409.08,1412.02,asr,82,1408.63,1412.21
-085742-162,,bee er hroggal liorish my yishag,Bee er hroggal liorish my Yishag.,1423.78,1426.90,asr,89,1423.78,1427.09
-085742-163,,v'eh er ny hroggal liorish my yishag shuyr,V'eh er ny hroggal liorish my yishag. Shuyr,1427.98,1434.94,asr,94,1427.74,1435.13
-085742-164,,bad cha,bad. Cha,1436.89,1447.72,asr,46,1436.65,1448.06
-085742-165,,cha nel mee shickyr y hroggal liorish my yishag,cha nel mee shickyr y hroggal liorish my Yishag.,1447.66,1452.73,asr,91,1447.66,1452.92
-085742-166,,cha nel mee shickyr v'eh er ny hroggal liorish my yishag,Cha nel mee shickyr. V'eh er ny hroggal liorish my yishag.,1453.63,1456.36,asr,94,1453.42,1456.55
-085742-167,,cha nod shuyr young,Cha nod shuyr. Young.,1458.49,1461.46,asr,72,1458.49,1461.65
-085742-168,,cha nel mee shickyr nagh hrog dou liorish my yishag tra v'eh aeg,Cha nel mee shickyr nagh hrog dou liorish my yishag tra v'eh aeg.,1472.92,1480.03,asr,95,1472.92,1480.25
-085742-169,,cha nel mee shickyr y hroggal liorish my yishag tra v'eh aeg,Cha nel mee shickyr y hroggal liorish my yishag tra v'eh aeg.,1481.77,1485.07,asr,92,1481.56,1485.29
-085742-170,,yn jishag ayds ny seyr,Yn jishag ayds ny seyr.,1497.07,1498.93,asr,73,1489.06,1499.12
-085742-171,,vel yn jishig ayds ny seyr younger da'n mie dod,Vel yn jishig ayds ny seyr? Younger da'n mie? Dod,1499.80,1506.37,asr,72,1499.56,1506.56
-085742-172,,yn jishig ayds ny saa yn jishig aym,"yn jishig ayds ny saa, yn jishig aym?",1518.22,1521.22,asr,65,1518.19,1521.44
-085742-173,,think so erlhiam dy vel erlhiam dy vel,"Think so, erlhiam dy vel, Erlhiam dy vel.",1527.28,1537.27,asr,75,1527.28,1537.49
-085742-174,,tar dys my hie tar dys my hie,"Tar dys my hie, Tar dys my hie.",1549.15,1552.54,asr,95,1548.94,1552.76
-085742-175,,tayrn,Tayrn,1570.96,1571.44,asr,15,1556.92,1571.63
-085742-176,,dys my hie as neeym baarey dy gheyrey,dys my hie. As neeym baarey dy gheyrey,1571.56,1575.46,asr,94,1571.23,1575.68
-085742-177,,tard as my hie as neeym baarey dy gheyrey,"tard as my hie, As neeym baarey dy gheyrey",1576.27,1578.28,asr,88,1576.06,1578.50
-085742-178,,ta,"Ta,",1596.10,1596.28,asr,8,1580.11,1596.74
-085742-179,,dys my hie as neeym bare ad y gheyrey son ayd,"dys my hie, as neeym bare ad y gheyrey son ayd.",1596.64,1600.66,asr,90,1596.34,1600.85
-085742-180,,tar dys my hie as neem baghey ayns y gharey son ayd,"Tar dys my hie, As neem baghey ayns y gharey son ayd.",1601.41,1603.87,asr,85,1601.17,1604.06
-085742-181,,hayrn,Hayrn,1621.36,1621.81,asr,26,1607.77,1621.91
-085742-182,,bee laccal ve airney baarey,bee laccal ve airney baarey.,1622.23,1624.99,asr,80,1622.23,1625.18
-085742-183,,cha nel ee laccal v'eh er ny baarey doo,Cha nel ee laccal v'eh er ny baarey doo.,1625.83,1631.92,asr,79,1625.62,1632.14
-085742-184,,er lhiam nagh vel ee laccal ve er ny baarey,Er lhiam nagh vel ee laccal ve er ny baarey.,1646.11,1650.07,asr,91,1645.90,1650.26
-085742-185,,nagh vel eh laccal v'eh er ny baarey eight,Nagh vel eh laccal? V'eh er ny baarey eight.,1651.66,1655.92,asr,78,1651.45,1657.31
-085742-186,,oh,"Oh,",1671.10,1671.40,asr,12,1657.60,1671.59
-085742-187,,er lhiam nagh vel oo laccal ny baarey,er lhiam nagh vel oo laccal ny baarey.,1671.19,1674.73,asr,81,1671.19,1674.95
-085742-188,,gura mie ayd er lhiam nagh vel eh,Gura mie ayd. Er lhiam nagh vel eh.,1675.33,1678.00,asr,80,1675.06,1678.19
-085742-189,,cha ny baarey gura mie ayd as,Cha ny baarey. Gura mie ayd. As,1678.60,1682.29,asr,78,1678.60,1682.45
-085742-190,,cre ny reddyn shen cre ny reddyn shen,cre ny reddyn shen? Cre ny reddyn shen?,1691.05,1694.50,asr,95,1690.81,1694.72
-085742-191,,cre ny reddyn shen heese er mullagh y thie,Cre ny reddyn shen heese er mullagh y thie?,1712.95,1716.10,asr,92,1712.74,1716.32
-085742-192,,ny reddyn shen eh er mullagh y thie now,"Ny reddyn shen eh er mullagh y thie. Now,",1717.39,1722.22,asr,93,1717.18,1722.44
-085742-193,,cha nel fys aym now,"Cha nel fys aym, now,",1727.05,1733.32,asr,89,1727.05,1733.57
-085742-194,,cha nel fys aym vad er nyn gionnagh liorish my vraar,Cha nel fys aym vad er nyn gionnagh liorish my vraar.,1747.99,1753.51,asr,95,1747.78,1753.73
-085742-195,,v'ad er nyn gionnagh liorish my vraar broddey,V'ad er nyn gionnagh liorish my vraar. Broddey.,1755.28,1762.33,asr,95,1755.07,1762.52
-085742-196,,cha nel fys aym va gonnagh liorish my vraar,"Cha nel fys aym, va gonnagh liorish my vraar.",1778.44,1782.49,asr,90,1778.23,1782.71
-085742-197,,t'ad aalin nagh vel v'ad er nyn gionnagh liorish my vraar t'ad aalin nagh vel,T'ad aalin nagh vel? V'ad er nyn gionnagh liorish my vraar. T'ad aalin nagh vel?,1783.24,1789.96,asr,95,1783.00,1790.21
-085742-198,,cha nel cha nel,"Cha nel, Cha nel.",1795.51,1797.82,asr,97,1795.33,1798.04
-085742-199,,choud as cre'n,Choud as cre'n,1799.56,1811.23,asr,68,1799.35,1811.45
-085742-200,,ben oyr ta juan fliugh cre'n oyr ta juan keeagh,ben oyr ta Juan Fliugh? Cre'n oyr ta Juan keeagh,1811.05,1814.92,asr,86,1811.05,1815.11
-085742-201,,mie as juan sy cre'n,mie as Juan. Sy Cre'n,1817.83,1828.51,asr,60,1817.59,1828.73
-085742-202,,ben oyr ta juan cha fliugh,ben oyr ta Juan Cha fliugh?,1828.33,1830.82,asr,70,1828.33,1831.01
-085742-203,,cre'n oyr ta juan y fliugh ansey,Cre'n oyr ta Juan y Fliugh? Ansey.,1831.66,1836.01,asr,76,1831.45,1836.20
-085742-204,,ren eh eh ren eh ceau eh,Ren eh eh. Ren eh ceau eh,1842.82,1845.67,asr,64,1842.61,1845.86
-085742-205,,choud's eh river,choud's eh. River,1846.75,1848.76,asr,82,1846.54,1849.40
-085742-206,,syn awin ren eh ceau ayns yn,syn awin. Ren eh ceau ayns yn,1856.77,1859.89,asr,78,1856.56,1860.08
-085742-207,,the ayr nish t'eh er ny cheau,the ayr Nish. T'eh er ny cheau.,1871.74,1875.01,asr,60,1871.74,1875.23
-085742-208,,bis eh he was troyn y river er ny,Bis eh. He was troyn y River er ny,1876.45,1885.42,asr,73,1876.45,1885.73
-085742-209,,syn awin ny,syn awin. Ny,1886.26,1888.51,asr,96,1886.08,1888.70
-085742-210,,he was trooid ny river-bree yee ayns syn,he was trooid ny river-bree Yee ayns syn,1891.93,1906.99,asr,57,1891.90,1907.21
-085742-211,,syn awin liorish breeshey as yn awin liorish breeshey,"syn awin, liorish Breeshey, as yn awin liorish Breeshey.",1906.81,1911.40,asr,92,1906.81,1911.59
-085742-212,,choud's eh he was troyn y river-bike breeshey yn,Choud's eh. He was troyn y river-bike Breeshey yn,1912.87,1916.26,asr,67,1912.66,1916.45
-085742-213,,syn awin liorish breeshey as ny caarjyn eck,"syn awin, liorish Breeshey as ny caarjyn eck.",1929.64,1933.66,asr,94,1927.90,1933.85
-085742-214,,yn awin liorish bree as ny caarjyn eck,Yn awin liorish bree as ny caarjyn eck,1935.55,1937.77,asr,92,1935.22,1937.96
-085742-215,,howl just do you think,howl. Just do you think?,1940.26,1942.57,asr,55,1940.05,1942.76
-085742-216,,vel oo smooinaght vel oo smooinaght,Vel oo smooinaght? Vel oo smooinaght,1948.51,1952.02,asr,86,1948.21,1952.21
-085742-217,,huc dy vel,huc dy vel?,1956.25,1967.71,asr,37,1956.25,1967.99
-085742-218,,vel oo smooinaght dy vel ad mie,Vel oo smooinaght dy vel ad mie?,1967.65,1970.59,asr,86,1967.59,1970.81
-085742-219,,vel oo smooinaght dy vel ad mie dy,Vel oo smooinaght dy vel ad mie? Dy,1971.61,1977.13,asr,92,1971.37,1977.32
-085742-220,,vel oo smooinaght dy vel ny reddyn shoh mie,vel oo smooinaght dy vel ny reddyn shoh mie?,1989.22,1992.55,asr,94,1989.01,1992.80
-085742-221,,vel oo smooinaght dy vel ny reddyn shoh mie da very good,"Vel oo smooinaght dy vel ny reddyn shoh mie da? Very good,",1993.36,2001.28,asr,90,1993.12,2001.47
-085742-222,,t'ad feer vie feer vie,"T'ad feer vie, feer vie.",2006.77,2009.32,asr,94,2006.56,2009.57
-085742-223,,very good,Very good.,2015.41,2016.07,asr,91,2013.28,2016.26
-085742-224,,te er ny ghra dy vel ad feer vie,Te er ny ghra dy vel ad feer vie.,2026.90,2030.56,asr,95,2026.66,2030.81
-085742-225,,te er ny ghra dy vel ad feer vie,Te er ny ghra dy vel ad feer vie.,2031.97,2033.98,asr,91,2031.73,2034.20
-085742-226,,yeah,"Yeah,",2050.78,2051.02,asr,17,2037.37,2051.03
-085742-227,,gyere ny ghra dy vel ad feer vie dy jarroo,"Gyere ny ghra, dy vel ad feer vie. Dy jarroo.",2050.72,2054.47,asr,88,2050.63,2054.69
-085742-228,,te er ny ghra dy vel ad feer vie dy jarroo,Te er ny ghra dy vel ad feer vie. Dy jarroo.,2055.49,2057.80,asr,90,2055.25,2058.02
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+085742-s001,,kys t'ou vision seshoon,Kys t'ou vision seshoon?,,0.84,3.24,asr,62,0.84,3.24
+085742-s002,,va keim kiare lessoon tree-jeig,Va keim kiare lessoon tree-jeig.,,3.51,6.33,asr,63,3.51,6.33
+085742-s003,,"How would you say, I was down on the beach?","How would you say, I was down on the beach?",en,7.66,10.99,asr,,7.66,10.99
+085742-s004,,va mee heese er y traie,Va mee heese er y traie.,,17.61,19.95,asr,68,17.61,19.95
+085742-s005,,ren mee heese er y traie,Ren mee heese er y traie.,,20.61,21.87,asr,90,20.61,21.87
+085742-s006,,How would you say...,How would you say...,en,23.84,24.77,asr,,23.84,24.77
+085742-s007,,I was seen.,I was seen.,en,25.39,26.47,asr,,25.39,26.47
+085742-s008,,va mee er my akin,"Va mee er my akin,",,34.36,36.19,asr,76,34.36,36.19
+085742-s009,,ta mee er my akin,Ta mee er my akin.,,37.09,38.32,asr,66,37.09,38.32
+085742-s010,,"How would you say, I was seen down on the beach?","How would you say, I was seen down on the beach?",en,39.16,42.43,asr,,39.16,42.43
+085742-s011,,va mee er my akin sheese er y traie,"Va mee er my akin, sheese er y traie.",,50.99,54.56,asr,78,50.99,54.56
+085742-s012,,mee er my akin heese er y traie,"Mee er my akin, heese er y traie.",,55.60,57.55,asr,77,55.60,57.55
+085742-s013,,How would you say I was seen down on the beach by two women?,How would you say I was seen down on the beach by two women?,en,59.11,63.37,asr,,59.11,63.37
+085742-s014,,va mee er my akin,Va mee er my akin,,75.57,77.40,asr,91,75.57,77.40
+085742-s015,,traie liorish daa ven,"traie, liorish daa ven,",,78.45,80.97,asr,96,78.45,80.97
+085742-s016,,ry akin heese er y traie,ry akin heese er y traie.,,82.19,84.08,asr,82,82.19,84.08
+085742-s017,,liorish daa ven,Liorish daa ven.,,84.11,85.14,asr,96,84.11,85.14
+085742-s018,,"How would you say, I was seen down on the beach by two women who were walking to the co-op?","How would you say, I was seen down on the beach by two women who were walking to the co-op?",en,86.72,91.76,asr,,86.72,91.76
+085742-s019,,fer mee er my akin traie liorish daa ven vees shooyl dys y cho,"Fer mee er my akin traie, liorish daa ven, vees shooyl dys y cho.",,104.65,111.28,asr,92,104.65,111.28
+085742-s020,,ta mee er my akin sheese er y traie liorish daa ven va shooyl dys y chooat,"Ta mee er my akin sheese er y traie, liorish daa ven, va shooyl dys y chooat.",,112.50,116.34,asr,87,112.50,116.34
+085742-s021,,How would you ask,How would you ask,en,118.75,119.77,asr,,118.75,119.77
+085742-s022,,Were you on the roof?,Were you on the roof?,en,120.65,121.67,asr,,120.65,121.67
+085742-s023,,row,Row?,,129.23,129.80,asr,77,129.23,129.80
+085742-s024,,er y vullagh,Er y vullagh?,,130.37,131.33,asr,88,130.37,131.33
+085742-s025,,row er y vullagh,Row er y vullagh?,,131.81,132.59,asr,66,131.81,132.59
+085742-s026,,"How would you ask, were you up on the roof?","How would you ask, were you up on the roof?",en,134.78,136.91,asr,,134.78,136.91
+085742-s027,,row heose er y vullagh,Row heose er y vullagh?,,143.75,145.79,asr,85,143.75,145.79
+085742-s028,,row eh er y vullagh,Row eh er y vullagh?,,146.57,147.74,asr,85,146.57,147.74
+085742-s029,,How would you ask,How would you ask,en,149.58,150.45,asr,,149.58,150.45
+085742-s030,,Were you seen upon the roof?,Were you seen upon the roof?,en,151.36,152.83,asr,,151.36,152.83
+085742-s031,,row eh dy akin heese er y vullagh,Row eh dy akin heese er y vullagh?,,163.28,166.67,asr,81,163.28,166.67
+085742-s032,,row er dy akin heese er y vullagh,Row er dy akin heese er y vullagh.,,167.62,169.51,asr,89,167.62,169.51
+085742-s033,,How would you answer yes?,How would you answer yes?,en,170.53,172.19,asr,,170.53,172.19
+085742-s034,,There.,There.,en,176.84,177.08,asr,,176.84,177.08
+085742-s035,,va,Va.,,178.33,178.93,asr,31,178.33,178.93
+085742-s036,,"How would you say, yes, I was seen?","How would you say, yes, I was seen?",en,180.05,183.11,asr,,180.05,183.11
+085742-s037,,va mee er my akin,"Va mee er my akin,",,192.91,195.37,asr,93,192.91,195.37
+085742-s038,,va mee er my akin,va mee er my akin.,,197.25,198.30,asr,96,197.25,198.30
+085742-s039,,"How would you say, yes, I was seen by my sister.","How would you say, yes, I was seen by my sister.",en,199.43,202.97,asr,,199.43,202.97
+085742-s040,,va mee er my akin liorish my huyr,"Va mee er my akin, liorish my huyr.",,212.40,216.60,asr,93,212.40,216.60
+085742-s041,,va mee er my akin liorish my huyr,"Va mee er my akin, liorish my huyr.",,217.19,219.44,asr,91,217.19,219.44
+085742-s042,,How would you say don't go to multiple people?,How would you say don't go to multiple people?,en,220.83,224.61,asr,,220.83,224.61
+085742-s043,,ny gow-jee ny gow-jee,"Ny gow-jee, ny gow-jee,",,231.32,233.66,asr,86,231.32,233.66
+085742-s044,,"How would you say, don't go to Douglas?","How would you say, don't go to Douglas?",en,234.80,237.62,asr,,234.80,237.62
+085742-s045,,ny gow-jee dys doolish,"Ny gow-jee dys Doolish,",,246.54,248.82,asr,88,246.54,248.82
+085742-s046,,ny gow-jee dys doolish,Ny gow-jee dys Doolish.,,249.43,250.87,asr,93,249.43,250.87
+085742-s047,,"How would you say, don't go to Douglas tonight?","How would you say, don't go to Douglas tonight?",en,252.16,254.77,asr,,252.16,254.77
+085742-s048,,ny gow-jee dys doolish noa,"Ny gow-jee dys Doolish noa,",,263.49,265.95,asr,77,263.49,265.95
+085742-s049,,ny gow-jee dys doolish noght,Ny gow-jee dys Doolish Noght.,,266.86,268.48,asr,90,266.86,268.48
+085742-s050,,How would you ask why?,How would you ask why?,en,269.60,270.80,asr,,269.60,270.80
+085742-s051,,cre'n oyr,Cre'n oyr?,,274.77,275.94,asr,94,274.77,275.94
+085742-s052,,cre'n oyr,Cre'n oyr?,,276.63,277.29,asr,94,276.63,277.29
+085742-s053,,How would you say?,How would you say?,en,279.81,280.86,asr,,279.81,280.86
+085742-s054,,You would be seen.,You would be seen.,en,281.88,283.74,asr,,281.88,283.74
+085742-s055,,"If you are speaking to multiple people,","If you are speaking to multiple people,",en,284.56,286.30,asr,,284.56,286.30
+085742-s056,,veagh shiu er nyn vakin,"Veagh shiu er nyn vakin,",,295.41,298.20,asr,90,295.41,298.20
+085742-s057,,veagh shiu er nyn vakin,veagh shiu er nyn vakin.,,299.04,300.72,asr,86,299.04,300.72
+085742-s058,,"I would just say, you would be seen there.","I would just say, you would be seen there.",en,302.08,305.26,asr,,302.08,305.26
+085742-s059,,feer shooyl er nyn vakin,Feer shooyl er nyn vakin.,,315.61,317.89,asr,58,315.61,317.89
+085742-s060,,ayns shen,Ayns shen.,,317.89,318.49,asr,96,317.89,318.49
+085742-s061,,beagh shiu er nyn vakin as shen,Beagh shiu er nyn vakin as shen.,,319.25,320.84,asr,85,319.25,320.84
+085742-s062,,How would you say you'd be seen there if you were to go?,How would you say you'd be seen there if you were to go?,en,322.46,326.30,asr,,322.46,326.30
+085742-s063,,veagh shiu er nyn vakin ayns shen,"Veagh shiu er nyn vakin ayns shen,",,337.62,340.82,asr,94,337.62,340.82
+085742-s064,,dy jinnagh shiu goll,"Dy jinnagh shiu goll,",,341.44,342.80,asr,92,341.44,342.80
+085742-s065,,veagh shiu er nyn vakin ayns shen dy jinnagh shiu goll,"Veagh shiu er nyn vakin ayns shen, Dy jinnagh shiu goll",,343.62,346.32,asr,94,343.62,346.32
+085742-s066,,choud's eh,choud's eh.,,348.25,349.12,asr,36,348.25,349.12
+085742-s067,,You'd be seen there if you were to go tonight.,You'd be seen there if you were to go tonight.,en,350.07,352.44,asr,,350.07,352.44
+085742-s068,,veagh shiu er nyn vakin ayns shen dy jinnagh shiu goll noght,"Veagh shiu er nyn vakin ayns shen, Dy jinnagh shiu goll noght,",,365.02,369.64,asr,92,365.02,369.64
+085742-s069,,beagh shiu er nyn vakin as shen dy jinnagh shiu goll magh,"Beagh shiu er nyn vakin, as shen dy jinnagh shiu goll magh.",,370.60,373.45,asr,95,370.60,373.45
+085742-s070,,"How would you ask, did you see Joanie?","How would you ask, did you see Joanie?",en,375.00,377.88,asr,,375.00,377.88
+085742-s071,,va cooid jonee,Va cooid Jonee.,,383.40,384.87,asr,67,383.40,384.87
+085742-s072,,jonee,Jonee.,mixed,385.47,386.13,asr,95,385.47,386.13
+085742-s073,,How would you ask,How would you ask,en,387.46,388.36,asr,,387.46,388.36
+085742-s074,,Did you see Joanie this morning?,Did you see Joanie this morning?,en,388.93,390.55,asr,,388.93,390.55
+085742-s075,,va jonee,Va Jonee.,,399.10,400.30,asr,74,399.10,400.30
+085742-s076,,moghrey jiu moghrey jiu,"Moghrey jiu, Moghrey jiu.",,400.30,402.67,asr,96,400.30,402.67
+085742-s077,,How would you answer no?,How would you answer no?,en,403.36,404.59,asr,,403.36,404.59
+085742-s078,,Have that.,Have that.,en,407.91,408.21,asr,,407.91,408.21
+085742-s079,,Have fun.,Have fun.,en,410.01,410.37,asr,,410.01,410.37
+085742-s080,,"How would you say, no, but she was seen on the beach?","How would you say, no, but she was seen on the beach?",en,412.81,417.04,asr,,412.81,417.04
+085742-s081,,cha vaik aigh vie airney fakin er y traie,Cha vaik aigh vie airney fakin er y traie.,,428.48,433.82,asr,72,428.48,433.82
+085742-s082,,cha vaik dagh veih ny fakin er y traie,Cha vaik dagh veih ny fakin er y traie,,434.81,437.45,asr,68,434.81,437.45
+085742-s083,,"now,","now,",en,440.44,440.89,asr,96,440.44,440.89
+085742-s084,,But she was seen on the beach with Breeshey.,But she was seen on the beach with Breeshey.,en,441.55,444.40,asr,77,441.55,444.40
+085742-s085,,cha vaik hoght veih airney fakin er y traie marish breeshey,"Cha vaik, hoght veih airney, fakin er y traie marish Breeshey.",,457.52,462.71,asr,76,457.52,462.71
+085742-s086,,cha vaik agh veih er y traie marish breeshey,Cha vaik agh veih er y traie marish Breeshey.,,463.45,466.67,asr,79,463.45,466.67
+085742-s087,,"How would you say, no, but she was seen on the beach with Breeshey yesterday.","How would you say, no, but she was seen on the beach with Breeshey yesterday.",en,467.84,472.22,asr,94,467.84,472.22
+085742-s088,,cha vaik agh veih ny fakin er y traie marish breeshey jea,Cha vaik agh veih ny fakin er y traie marish Breeshey Jea.,,486.22,491.56,asr,92,486.22,491.56
+085742-s089,,cha vaik agh ve er y traie marish breeshey jea,Cha vaik agh ve er y traie marish Breeshey Jea.,,492.53,496.10,asr,86,492.53,496.10
+085742-s090,,How would you ask,How would you ask,en,497.75,498.58,asr,,497.75,498.58
+085742-s091,,Where's Paul?,Where's Paul?,en,499.26,500.19,asr,,499.26,500.19
+085742-s092,,c'raad ta paayl,C'raad ta Paayl?,,504.28,505.81,asr,50,504.28,505.81
+085742-s093,,cre ta paayl,Cre ta Paayl?,,506.47,507.34,asr,51,506.47,507.34
+085742-s094,,How would you ask?,How would you ask?,en,508.96,509.83,asr,,508.96,509.83
+085742-s095,,Where's Paul this afternoon?,Where's Paul this afternoon?,en,510.44,511.86,asr,,510.44,511.86
+085742-s096,,c'raad ta paayl,C'raad ta Paayl?,,519.96,521.19,asr,82,519.96,521.19
+085742-s097,,fastyr jiu,Fastyr jiu?,,521.19,522.12,asr,95,521.19,522.12
+085742-s098,,cre ta paayl,Cre ta Paayl?,,522.99,523.59,asr,80,522.99,523.59
+085742-s099,,fastyr jiu,Fastyr jiu?,,523.59,524.34,asr,94,523.59,524.34
+085742-s100,,"How would you answer, I think he's in the house?","How would you answer, I think he's in the house?",en,526.12,528.76,asr,,526.12,528.76
+085742-s101,,er lhiam dy vel eh ayns thie,Er lhiam dy vel eh ayns thie.,,539.27,542.15,asr,96,539.27,542.15
+085742-s102,,er lhiam dy vel ayns y thie,Er lhiam dy vel ayns y thie.,,542.96,544.52,asr,94,542.96,544.52
+085742-s103,,"How would you say, I think he's in his house?","How would you say, I think he's in his house?",en,546.58,549.07,asr,,546.58,549.07
+085742-s104,,er lhiam dy vel eh ayns y thie echey,Er lhiam dy vel eh ayns y thie echey.,,562.48,565.57,asr,70,562.48,565.57
+085742-s105,,er lhiam dy vel ayns y thie echey,Er lhiam dy vel ayns y thie echey.,,566.17,567.73,asr,93,566.17,567.73
+085742-s106,,How would you say?,How would you say?,en,569.36,570.23,asr,,569.36,570.23
+085742-s107,,Why is he there?,Why is he there?,en,570.96,571.92,asr,,570.96,571.92
+085742-s108,,cre'n oyr t'eh ayns shen,Cre'n oyr t'eh ayns shen?,,581.26,583.09,asr,73,581.26,583.09
+085742-s109,,cre'n oyr t'eh ayns shen,Cre'n oyr t'eh ayns shen?,,583.79,584.84,asr,86,583.79,584.84
+085742-s110,,How would you ask,How would you ask,en,586.64,587.57,asr,,586.64,587.57
+085742-s111,,"Why is he there, on a sunny day like this?","Why is he there, on a sunny day like this?",en,588.90,592.38,asr,,588.90,592.38
+085742-s112,,cre'n oyr t'eh ayns shen,Cre'n oyr t'eh ayns shen?,,603.05,605.24,asr,68,603.05,605.24
+085742-s113,,er laa grianagh myr shoh,Er laa grianagh myr shoh.,,605.94,608.64,asr,92,605.94,608.64
+085742-s114,,cre'n oyr t'eh ayns shen,Cre'n oyr t'eh ayns shen?,,609.93,610.92,asr,56,609.93,610.92
+085742-s115,,er laa grianagh myr shoh,Er laa grianagh myr shoh?,,610.92,612.48,asr,63,610.92,612.48
+085742-s116,,"How would you say, he doesn't want to be seen?","How would you say, he doesn't want to be seen?",en,615.99,619.65,asr,,615.99,619.65
+085742-s117,,cha nel eh laccal ve er ny akin,Cha nel eh laccal ve er ny akin.,,629.10,633.54,asr,92,629.10,633.54
+085742-s118,,cha nel eh laccal v'eh er ny akin,"Cha nel eh laccal, v'eh er ny akin.",,634.70,636.41,asr,85,634.70,636.41
+085742-s119,,how would you say,how would you say,en,637.64,638.51,asr,,637.64,638.51
+085742-s120,,He doesn't want to be seen by Brice.,He doesn't want to be seen by Brice.,en,639.12,641.46,asr,,639.12,641.46
+085742-s121,,cha nel eh laccal v'eh er ny akin liorish breeshey,"Cha nel eh laccal, v'eh er ny akin liorish Breeshey.",,652.02,656.43,asr,92,652.02,656.43
+085742-s122,,cha nel eh er ny akin liorish breeshey,Cha nel eh er ny akin liorish Breeshey.,,657.21,659.67,asr,95,657.21,659.67
+085742-s123,,How would you say he doesn't want to be seen by Brisha and her friends?,How would you say he doesn't want to be seen by Brisha and her friends?,en,661.45,665.53,asr,,661.45,665.53
+085742-s124,,cha nel eh laccal v'eh er ny akin liorish breeshey as ny caarjyn eck,"Cha nel eh laccal, v'eh er ny akin liorish Breeshey as ny caarjyn eck.",,677.16,683.49,asr,92,677.16,683.49
+085742-s125,,cha nel eh laccal v'eh er ny akin liorish breeshey as ny caarjyn eck,"Cha nel eh laccal, v'eh er ny akin liorish Breeshey as ny caarjyn eck.",,684.28,687.73,asr,94,684.28,687.73
+085742-s126,,how would you say,how would you say,en,689.01,689.85,asr,,689.01,689.85
+085742-s127,,I don't think he wants to be seen by Breeshey and her friends.,I don't think he wants to be seen by Breeshey and her friends.,en,690.59,693.67,asr,71,690.59,693.67
+085742-s128,,er lhiam nagh vel eh laccal ve er ny akin liorish breeshey as ny caarjyn eck,Er lhiam nagh vel eh laccal ve er ny akin liorish Breeshey as ny caarjyn eck.,,705.91,713.12,asr,95,705.91,713.12
+085742-s129,,er lhiam nagh vel oo laccal v'eh er ny akin liorish breejey as ny caarjyn eck,"Er lhiam nagh vel oo laccal, v'eh er ny akin liorish Breejey as ny caarjyn eck.",,714.15,717.99,asr,88,714.15,717.99
+085742-s130,,"How would you say, don't put them in the garden?","How would you say, don't put them in the garden?",en,719.73,723.54,asr,,719.73,723.54
+085742-s131,,ny cur ad,Ny cur ad,,733.55,734.60,asr,90,733.55,734.60
+085742-s132,,ny cur ad ayns y gharey,ny cur ad ayns y gharey.,,736.58,737.69,asr,93,736.58,737.69
+085742-s133,,"How would you say, don't put them in the garden, they won't be seen.","How would you say, don't put them in the garden, they won't be seen.",en,739.92,743.43,asr,,739.92,743.43
+085742-s134,,ny cur ad sy gharey,Ny cur ad sy gharey.,,753.04,755.41,asr,89,753.04,755.41
+085742-s135,,cha bee ad er nyn vakin,"Cha bee ad er nyn vakin,",,756.57,758.88,asr,93,756.57,758.88
+085742-s136,,ny cur ad ayns y gharey cha bee ad er nyn vakin,"Ny cur ad ayns y gharey, cha bee ad er nyn vakin.",,760.00,762.46,asr,88,760.00,762.46
+085742-s137,,"How would you say, don't put them in the garden?","How would you say, don't put them in the garden?",en,763.51,765.97,asr,,763.51,765.97
+085742-s138,,They won't be seen there.,They won't be seen there.,en,766.88,768.11,asr,,766.88,768.11
+085742-s139,,ny cur ad sy gharey,Ny cur ad sy gharey.,,780.84,782.79,asr,88,780.84,782.79
+085742-s140,,cha bee ad er nyn vakin ayns shen,"Cha bee ad er nyn vakin ayns shen,",,783.64,786.35,asr,92,783.64,786.35
+085742-s141,,ny cur ad ayns y gharey,ny cur ad ayns y gharey.,,787.65,788.73,asr,86,787.65,788.73
+085742-s142,,cha bee ad er nyn vakin,Cha bee ad er nyn vakin.,,788.76,789.99,asr,97,788.76,789.99
+085742-s143,,as cha,As cha.,,789.99,790.32,asr,74,789.99,790.32
+085742-s144,,"How would you say, they don't want to talk?","How would you say, they don't want to talk?",en,792.55,795.94,asr,,792.55,795.94
+085742-s145,,cha nel ad laccal lord,"Cha nel ad laccal, lord.",,802.60,804.76,asr,84,802.60,804.76
+085742-s146,,cha nel ad laccal loayrt,Cha nel ad laccal loayrt.,,805.37,806.63,asr,89,805.37,806.63
+085742-s147,,"How would you say, they don't want to talk to you?","How would you say, they don't want to talk to you?",en,807.62,809.81,asr,,807.62,809.81
+085742-s148,,cha nel ad laccal,"Cha nel ad laccal,",,817.26,818.82,asr,97,817.26,818.82
+085742-s149,,cha nel ad laccal loayrt rhyt,Cha nel ad laccal loayrt rhyt.,,820.23,821.52,asr,96,820.23,821.52
+085742-s150,,how would you say,how would you say,en,823.04,823.95,asr,,823.04,823.95
+085742-s151,,They don't want to talk to you here.,They don't want to talk to you here.,en,824.89,826.48,asr,,824.89,826.48
+085742-s152,,cha nel ad laccal loayrt rhyt ayns shoh,Cha nel ad laccal loayrt rhyt ayns shoh.,,835.14,838.80,asr,66,835.14,838.80
+085742-s153,,cha nel ad laccal reddyn shoh,Cha nel ad laccal reddyn shoh.,,839.70,841.23,asr,77,839.70,841.23
+085742-s154,,"How would you say, they don't want to talk to you here?","How would you say, they don't want to talk to you here?",en,842.92,845.65,asr,,842.92,845.65
+085742-s155,,because you'd be heard.,because you'd be heard.,en,846.60,847.86,asr,,846.60,847.86
+085742-s156,,cha nel ad laccal loayrt rhyt ayns shoh,"Cha nel ad laccal loayrt rhyt ayns shoh,",,860.98,864.28,asr,61,860.98,864.28
+085742-s157,,son bee shiu er nyn glashtyn,son bee shiu er nyn glashtyn.,,865.03,867.70,asr,88,865.03,867.70
+085742-s158,,cha nel ad laccal loayrt reddyn shoh son veagh shiu er nyn glashtin,"Cha nel ad laccal loayrt reddyn shoh, son veagh shiu er nyn glashtin.",,869.00,872.72,asr,91,869.00,872.72
+085742-s159,,Howl?,Howl?,en,874.90,875.14,asr,45,874.90,875.14
+085742-s160,,"Just say,","Just say,",en,875.14,875.71,asr,49,875.14,875.71
+085742-s161,,They don't want to talk to you here.,They don't want to talk to you here.,en,877.06,878.65,asr,,877.06,878.65
+085742-s162,,because you'd be heard by Paul.,because you'd be heard by Paul.,en,879.25,881.41,asr,,879.25,881.41
+085742-s163,,cha nel ad laccal loayrt rhyt ayns shoh son shooyl er nyn glashtin liorish paayl,"Cha nel ad laccal loayrt rhyt ayns shoh, son shooyl er nyn glashtin liorish Paayl.",,896.30,903.14,asr,90,896.30,903.14
+085742-s164,,cha nel ad laccal loayrt rhyt ayns shoh son er yn glashtin liorish paayl,"Cha nel ad laccal loayrt rhyt ayns shoh, son er yn glashtin liorish Paayl.",,904.15,907.75,asr,85,904.15,907.75
+085742-s165,,"How would you say, I wouldn't be heard?","How would you say, I wouldn't be heard?",en,909.28,911.80,asr,,909.28,911.80
+085742-s166,,cha bee er my chlashtyn,"Cha bee er my chlashtyn,",,919.52,922.34,asr,91,919.52,922.34
+085742-s167,,cha bee yn shirrym er chlashtyn,cha bee yn shirrym er chlashtyn.,,923.26,924.52,asr,75,923.26,924.52
+085742-s168,,"How would you say, I wouldn't be heard at all?","How would you say, I wouldn't be heard at all?",en,925.76,927.74,asr,,925.76,927.74
+085742-s169,,cha bee'm er chlashtyn eddyr,Cha bee'm er chlashtyn eddyr.,,935.62,937.81,asr,86,935.62,937.81
+085742-s170,,cha bee'm er chlashtyn eddyr,Cha bee'm er chlashtyn eddyr.,,938.52,939.90,asr,85,938.52,939.90
+085742-s171,,"How do you say, I wouldn't be heard at all?","How do you say, I wouldn't be heard at all?",en,941.98,944.26,asr,,941.98,944.26
+085742-s172,,But Joanie would be heard.,But Joanie would be heard.,en,944.86,946.15,asr,,944.86,946.15
+085742-s173,,cha bee'm er chlashtyn eddyr,Cha bee'm er chlashtyn eddyr.,,959.09,961.49,asr,86,959.09,961.49
+085742-s174,,hoght veagh jonee ny clashtyn,Hoght veagh Jonee ny clashtyn,,962.06,964.67,asr,81,962.06,964.67
+085742-s175,,insh er my chlashtyn eddyr agh veagh johnny er ny chlashtyn,"insh er my chlashtyn eddyr, agh veagh Johnny er ny chlashtyn.",,965.97,969.27,asr,68,965.97,969.27
+085742-s176,,"How would you say ""I'm very hungry""?","How would you say ""I'm very hungry""?",en,971.75,974.06,asr,,971.75,974.06
+085742-s177,,ta mee feer accryssagh,Ta mee feer accryssagh.,,980.59,982.66,asr,86,980.59,982.66
+085742-s178,,ta mee feer accryssagh,Ta mee feer accryssagh.,,983.20,984.52,asr,88,983.20,984.52
+085742-s179,,"How would you say, I'm hungrier than a hippo?","How would you say, I'm hungrier than a hippo?",en,985.99,989.41,asr,,985.99,989.41
+085742-s180,,ta mee ny saggyrtsee ny hebbal,"Ta mee ny saggyrtsee ny hebbal,",,999.19,1001.65,asr,55,999.19,1001.65
+085742-s181,,ta mee ny accryssee ny hebbal,Ta mee ny accryssee ny hebbal.,,1002.51,1004.01,asr,85,1002.51,1004.01
+085742-s182,,How would you say?,How would you say?,en,1005.96,1006.74,asr,,1005.96,1006.74
+085742-s183,,I'm hungrier than a hippo.,I'm hungrier than a hippo.,en,1007.87,1009.30,asr,,1007.87,1009.30
+085742-s184,,Give me that lasagne.,Give me that lasagne.,en,1010.77,1011.59,asr,,1010.77,1011.59
+085742-s185,,ta mee ny saggyrtsee ny hebbal,Ta mee ny saggyrtsee ny hebbal,,1024.90,1027.42,asr,57,1024.90,1027.42
+085742-s186,,corran as son shen dou,"corran, as son shen dou,",,1028.53,1030.78,asr,58,1028.53,1030.78
+085742-s187,,ta mee ny saggyrtsee ny hebbal,ta mee ny saggyrtsee ny hebbal.,,1031.89,1033.51,asr,67,1031.89,1033.51
+085742-s188,,cur yn dooinney shen dou,Cur yn dooinney shen dou.,,1033.84,1035.25,asr,66,1033.84,1035.25
+085742-s189,,How would you say?,How would you say?,en,1036.66,1037.47,asr,,1036.66,1037.47
+085742-s190,,I'm hungrier than a hippo.,I'm hungrier than a hippo.,en,1038.39,1039.77,asr,,1038.39,1039.77
+085742-s191,,"Give me that lasagna, please.","Give me that lasagna, please.",en,1040.58,1042.02,asr,,1040.58,1042.02
+085742-s192,,ta mee ny saggyrtsee ny hebbal,Ta mee ny saggyrtsee ny hebbal.,,1054.20,1056.36,asr,56,1054.20,1056.36
+085742-s193,,cur yn lesh shen dou my saillt,"Cur yn lesh shen dou, my saillt.",,1057.14,1059.78,asr,86,1057.14,1059.78
+085742-s194,,ta mee ny saggyrt,Ta mee ny saggyrt.,,1061.70,1062.48,asr,83,1061.70,1062.48
+085742-s195,,cur ny sanmee shen dou my saillt,"Cur ny sanmee shen dou, my saillt.",,1063.62,1065.36,asr,83,1063.62,1065.36
+085742-s196,,How would you answer sorry?,How would you answer sorry?,en,1067.00,1068.71,asr,,1067.00,1068.71
+085742-s197,,gow my leshtal,"Gow my leshtal,",,1073.00,1074.14,asr,96,1073.00,1074.14
+085742-s198,,gow my leshtal,Gow my leshtal.,,1074.92,1075.94,asr,97,1074.92,1075.94
+085742-s199,,"How would you say, sorry, there isn't any food here now?","How would you say, sorry, there isn't any food here now?",en,1077.27,1081.59,asr,,1077.27,1081.59
+085742-s200,,gow my leshtal,"Gow my leshtal,",,1092.76,1094.11,asr,92,1092.76,1094.11
+085742-s201,,cha nel bee bee ayns shoh nish,"Cha nel, bee bee ayns shoh nish.",,1094.83,1097.77,asr,90,1094.83,1097.77
+085742-s202,,gow my leshtal cha nel mee er ve ayns shoh nish,"Gow my leshtal, Cha nel mee er ve ayns shoh nish.",,1098.61,1101.13,asr,90,1098.61,1101.13
+085742-s203,,how would you say,how would you say,en,1102.71,1103.67,asr,,1102.71,1103.67
+085742-s204,,sorry,"Sorry,",,1104.35,1104.95,asr,80,1104.35,1104.95
+085742-s205,,There's no food here now.,There's no food here now.,en,1105.73,1107.17,asr,,1105.73,1107.17
+085742-s206,,It was eaten yesterday.,It was eaten yesterday.,en,1107.71,1108.82,asr,,1107.71,1108.82
+085742-s207,,gow my leshtal,"Gow my leshtal,",,1120.36,1121.44,asr,90,1120.36,1121.44
+085742-s208,,cha nel bee erbee ayns shoh nish,"Cha nel, bee erbee ayns shoh nish.",,1122.24,1125.03,asr,95,1122.24,1125.03
+085742-s209,,v'eh er yn oie jeh,V'eh er yn oie jeh.,,1125.68,1127.63,asr,54,1125.68,1127.63
+085742-s210,,gow my leshtal cha nel bee erbee ayns shoh nish,"Gow my leshtal, Cha nel bee erbee ayns shoh nish.",,1128.88,1131.55,asr,97,1128.88,1131.55
+085742-s211,,v'eh er ny yee jeh,V'eh er ny Yee jeh.,,1131.79,1133.05,asr,82,1131.79,1133.05
+085742-s212,,How would you ask?,How would you ask?,en,1136.19,1137.33,asr,,1136.19,1137.33
+085742-s213,,Where did he get the apple?,Where did he get the apple?,en,1138.13,1140.47,asr,,1138.13,1140.47
+085742-s214,,c'raad ren eh geddyn ooh,C'raad ren eh geddyn ooh?,,1148.41,1151.65,asr,69,1148.41,1151.65
+085742-s215,,cre ren eh geddyn yn ooyl,Cre ren eh geddyn yn ooyl?,,1152.49,1153.79,asr,92,1152.49,1153.79
+085742-s216,,How would you ask,How would you ask,en,1155.33,1156.35,asr,,1155.33,1156.35
+085742-s217,,Where did he get that big apple?,Where did he get that big apple?,en,1157.25,1158.87,asr,,1157.25,1158.87
+085742-s218,,c'raad ren eh geddyn yn vooar shen,C'raad ren eh geddyn yn vooar shen?,,1169.42,1173.08,asr,83,1169.42,1173.08
+085742-s219,,cre ren eh geddyn yn ooyl vooar shen,Cre ren eh geddyn yn ooyl vooar shen?,,1173.99,1175.67,asr,76,1173.99,1175.67
+085742-s220,,How would you ask,How would you ask,en,1177.17,1178.25,asr,,1177.17,1178.25
+085742-s221,,Do you know where he got that big apple?,Do you know where he got that big apple?,en,1179.05,1180.85,asr,,1179.05,1180.85
+085742-s222,,vel fys ayd c'raad geddyn ooill vooar shen,Vel fys ayd c'raad geddyn ooill vooar shen?,,1193.53,1197.97,asr,81,1193.53,1197.97
+085742-s223,,vel fys ayd c'raad ren eh geddyn vooar shen,Vel fys ayd c'raad ren eh geddyn vooar shen?,,1199.15,1201.31,asr,94,1199.15,1201.31
+085742-s224,,How would you say,How would you say,en,1203.72,1204.77,asr,,1203.72,1204.77
+085742-s225,,His friend gave it to him.,His friend gave it to him.,en,1205.68,1207.99,asr,,1205.68,1207.99
+085742-s226,,hug yn carrey echey da,Hug yn carrey echey da.,,1218.99,1221.96,asr,74,1218.99,1221.96
+085742-s227,,hug yn carrey echey dy,Hug yn carrey echey dy.,,1222.41,1223.79,asr,75,1222.41,1223.79
+085742-s228,,"How would you say, I think his friend gave it to him.","How would you say, I think his friend gave it to him.",en,1225.11,1228.19,asr,,1225.11,1228.19
+085742-s229,,erlhiam dy dug yn carrey echey da,Erlhiam dy dug yn carrey echey da.,,1239.18,1243.05,asr,87,1239.18,1243.05
+085742-s230,,er lhiam dy dug yn carrey da,Er lhiam dy dug yn carrey da.,,1243.83,1245.63,asr,91,1243.83,1245.63
+085742-s231,,How would you say...,How would you say...,en,1248.11,1249.04,asr,,1248.11,1249.04
+085742-s232,,It was given to him.,It was given to him.,en,1249.84,1251.31,asr,,1249.84,1251.31
+085742-s233,,vie er ny oardaghey,Vie er ny oardaghey,,1262.00,1264.19,asr,55,1262.00,1264.19
+085742-s234,,veih er ny oardaghey,veih er ny oardaghey.,,1264.85,1266.02,asr,60,1264.85,1266.02
+085742-s235,,"How would you say, it was given to him by his friend?","How would you say, it was given to him by his friend?",en,1267.33,1271.05,asr,,1267.33,1271.05
+085742-s236,,veih cur da liorish yn charrey echey,Veih cur da liorish yn charrey echey.,,1282.43,1286.03,asr,81,1282.43,1286.03
+085742-s237,,ny coardail liorish yn charrey echey,Ny coardail liorish yn charrey echey.,,1287.19,1289.02,asr,89,1287.19,1289.02
+085742-s238,,"How would you say, I think it was given to him by his friend?","How would you say, I think it was given to him by his friend?",en,1290.63,1294.53,asr,,1290.63,1294.53
+085742-s239,,er lhiam dy row ee er ny oardaghey liorish yn charrey echey,Er lhiam dy row ee er ny oardaghey liorish yn charrey echey.,,1306.78,1311.76,asr,87,1306.78,1311.76
+085742-s240,,ferlhiam dy row eh er ny coardail liorish yn carrey echey,Ferlhiam dy row eh er ny coardail liorish yn carrey echey.,,1312.55,1315.40,asr,89,1312.55,1315.40
+085742-s241,,"How would you ask, do you know?","How would you ask, do you know?",en,1316.82,1318.47,asr,,1316.82,1318.47
+085742-s242,,vel fys ayd vel fys ayd,"Vel fys ayd, vel fys ayd?",,1322.10,1324.59,asr,94,1322.10,1324.59
+085742-s243,,How would you ask?,How would you ask?,en,1326.68,1327.61,asr,,1326.68,1327.61
+085742-s244,,Do you know if this house is older?,Do you know if this house is older?,en,1328.48,1330.25,asr,,1328.48,1330.25
+085742-s245,,vel fys ayd,Vel fys ayd?,,1341.27,1342.50,asr,97,1341.27,1342.50
+085742-s246,,vel yn thie shoh ny shinney,Vel yn thie shoh ny shinney?,,1342.80,1344.99,asr,96,1342.80,1344.99
+085742-s247,,vel fys ayd,Vel fys ayd?,,1345.83,1346.31,asr,81,1345.83,1346.31
+085742-s248,,vel yn thie shoh ny shinney,Vel yn thie shoh ny shinney?,,1346.31,1347.57,asr,94,1346.31,1347.57
+085742-s249,,"How would you ask, do you know if this house is older than that house?","How would you ask, do you know if this house is older than that house?",en,1348.65,1352.58,asr,,1348.65,1352.58
+085742-s250,,vel fys ayd,Vel fys ayd?,,1368.61,1369.63,asr,95,1368.61,1369.63
+085742-s251,,vel yn thie shoh ny shinney na yn thie shen,Vel yn thie shoh ny shinney na yn thie shen?,,1369.63,1372.84,asr,92,1369.63,1372.84
+085742-s252,,vel fys ayd,Vel fys ayd?,,1373.59,1374.07,asr,74,1373.59,1374.07
+085742-s253,,vel yn thie shoh ny shinney na shen,Vel yn thie shoh ny shinney na shen?,,1374.07,1376.08,asr,82,1374.07,1376.08
+085742-s254,,How would you say?,How would you say?,en,1377.06,1377.90,asr,,1377.06,1377.90
+085742-s255,,I'm not sure.,I'm not sure.,en,1378.41,1378.98,asr,,1378.41,1378.98
+085742-s256,,cha nel mee shickyr cha nel mee shickyr,"Cha nel mee shickyr, Cha nel mee shickyr.",,1384.51,1387.06,asr,94,1384.51,1387.06
+085742-s257,,"How would you say, I'm not sure.","How would you say, I'm not sure.",en,1388.10,1390.14,asr,,1388.10,1390.14
+085742-s258,,My dad built it.,My dad built it.,en,1390.50,1391.46,asr,,1390.50,1391.46
+085742-s259,,cha nel mee shickyr,"Cha nel mee shickyr,",,1400.09,1401.56,asr,97,1400.09,1401.56
+085742-s260,,ren my yishag troggal eh,Ren my yishag troggal eh.,,1402.31,1404.17,asr,94,1402.31,1404.17
+085742-s261,,cha nel mee shickyr my yishag troggal eh,"Cha nel mee shickyr, My yishag troggal eh.",,1404.89,1407.14,asr,96,1404.89,1407.14
+085742-s262,,How would you say?,How would you say?,en,1408.83,1409.79,asr,,1408.83,1409.79
+085742-s263,,It was built by my dad.,It was built by my dad.,en,1410.47,1412.57,asr,,1410.47,1412.57
+085742-s264,,ve er ny hroggal liorish my yishag,Ve er ny hroggal liorish my yishag.,,1423.58,1426.91,asr,90,1423.58,1426.91
+085742-s265,,v'eh er ny hroggal liorish my yishag,"V'eh er ny hroggal, liorish my yishag.",,1427.98,1429.78,asr,79,1427.98,1429.78
+085742-s266,,How would you say...,How would you say...,en,1431.59,1432.88,asr,,1431.59,1432.88
+085742-s267,,I'm not sure.,I'm not sure.,en,1433.95,1434.94,asr,,1433.95,1434.94
+085742-s268,,It was built by my dad.,It was built by my dad.,en,1435.77,1437.03,asr,,1435.77,1437.03
+085742-s269,,cha nel mee shickyr,"Cha nel mee shickyr,",,1447.61,1449.16,asr,96,1447.61,1449.16
+085742-s270,,ve hroggal liorish my yishag,Ve hroggal liorish my yishag.,,1449.83,1452.74,asr,85,1449.83,1452.74
+085742-s271,,cha nel mee shickyr v'eh er ny hroggal liorish my yishag,"Cha nel mee shickyr, v'eh er ny hroggal liorish my yishag.",,1453.63,1456.36,asr,95,1453.63,1456.36
+085742-s272,,How would you say?,How would you say?,en,1457.68,1458.37,asr,,1457.68,1458.37
+085742-s273,,I'm not sure.,I'm not sure.,en,1458.61,1459.36,asr,,1458.61,1459.36
+085742-s274,,It was built by my dad when he was young.,It was built by my dad when he was young.,en,1459.48,1461.46,asr,,1459.48,1461.46
+085742-s275,,cha nel mee shickyr,"Cha nel mee shickyr,",,1473.12,1474.80,asr,93,1473.12,1474.80
+085742-s276,,v'eh er ny hroggal liorish my yishag tra v'eh aeg,"V'eh er ny hroggal liorish my yishag tra v'eh aeg,",,1475.78,1480.04,asr,81,1475.78,1480.04
+085742-s277,,cha nel mee shickyr y hroggal liorish my yishag tra v'eh aeg,Cha nel mee shickyr y hroggal liorish my yishag tra v'eh aeg.,,1481.76,1485.09,asr,94,1481.76,1485.09
+085742-s278,,"How would you ask, is your dad younger?","How would you ask, is your dad younger?",en,1487.11,1489.72,asr,,1487.11,1489.72
+085742-s279,,vel yn jishag ayds ny seyr,Vel yn jishag ayds ny seyr?,,1496.76,1498.92,asr,89,1496.76,1498.92
+085742-s280,,vel yn jishag ayds ny seyr,Vel yn jishag ayds ny seyr?,,1499.78,1501.13,asr,69,1499.78,1501.13
+085742-s281,,How would you ask,How would you ask,en,1502.36,1503.26,asr,,1502.36,1503.26
+085742-s282,,Is your dad younger than my dad?,Is your dad younger than my dad?,en,1504.18,1506.37,asr,,1504.18,1506.37
+085742-s283,,vel yn jishag ayds,Vel yn jishag ayds?,,1517.80,1519.39,asr,77,1517.80,1519.39
+085742-s284,,yn jishig ayms,Yn jishig ayms?,,1520.32,1521.55,asr,68,1520.32,1521.55
+085742-s285,,vel yn jishig ayds ny sarey yn jishig ayms,Vel yn jishig ayds ny sarey yn jishig ayms?,,1522.34,1524.38,asr,84,1522.34,1524.38
+085742-s286,,"How would you answer, I think so?","How would you answer, I think so?",en,1525.87,1527.82,asr,,1525.87,1527.82
+085742-s287,,er lhiam dy vel erlhiam dy vel,"Er lhiam dy vel, Erlhiam dy vel.",,1534.68,1537.29,asr,84,1534.68,1537.29
+085742-s288,,"How would you say, come to my house?","How would you say, come to my house?",en,1539.39,1541.79,asr,,1539.39,1541.79
+085742-s289,,tar dys my hie tar dys my hie,"Tar dys my hie, Tar dys my hie.",,1549.16,1552.55,asr,94,1549.16,1552.55
+085742-s290,,"How would you say, come to my house and I'll shave your sheep?","How would you say, come to my house and I'll shave your sheep?",en,1555.18,1559.44,asr,,1555.18,1559.44
+085742-s291,,tar dys my hie as neeym baarey dy gheyrey,"Tar dys my hie, as neeym baarey dy gheyrey",,1570.96,1575.46,asr,93,1570.96,1575.46
+085742-s292,,dys my hie as neeym baarey dy gheyrey,"dys my hie, As neeym baarey dy gheyrey.",,1576.50,1578.27,asr,89,1576.50,1578.27
+085742-s293,,"How would you say, come to my house and I'll shave your sheep for you?","How would you say, come to my house and I'll shave your sheep for you?",en,1579.70,1582.82,asr,,1579.70,1582.82
+085742-s294,,tar dys my hie as neeym bare ad y gheyrey son ayd,"Tar dys my hie, as neeym bare ad y gheyrey son ayd.",,1596.11,1600.64,asr,86,1596.11,1600.64
+085742-s295,,tar dys my hie as neeym beaghey son ayd,Tar dys my hie as neeym beaghey son ayd.,,1601.39,1603.88,asr,84,1601.39,1603.88
+085742-s296,,How would you say?,How would you say?,en,1605.86,1606.85,asr,,1605.86,1606.85
+085742-s297,,It doesn't want to be shaven.,It doesn't want to be shaven.,en,1607.61,1609.98,asr,,1607.61,1609.98
+085742-s298,,hayrn ee laccal ve airney baarey,Hayrn ee laccal ve Airney baarey.,,1621.37,1624.97,asr,89,1621.37,1624.97
+085742-s299,,cha nel eh laccal v'eh ny baarey,"Cha nel eh laccal, v'eh ny baarey.",,1625.84,1627.61,asr,76,1625.84,1627.61
+085742-s300,,how would you say,how would you say,en,1629.59,1630.52,asr,,1629.59,1630.52
+085742-s301,,I don't think it wants to be shaven.,I don't think it wants to be shaven.,en,1631.22,1633.95,asr,,1631.22,1633.95
+085742-s302,,er lhiam nagh vel ee laccal,Er lhiam nagh vel ee laccal?,,1646.10,1648.53,asr,83,1646.10,1648.53
+085742-s303,,Airnabeyrey.,Airnabeyrey.,en,1649.07,1650.06,asr,11,1649.07,1650.06
+085742-s304,,ferlhee nagh vel eh laccal v'eh er ny baarey,"Ferlhee nagh vel eh laccal, v'eh er ny baarey",,1651.33,1653.37,asr,76,1651.33,1653.37
+085742-s305,,choud's eh,choud's eh.,,1655.22,1655.91,asr,42,1655.22,1655.91
+085742-s306,,"I don't think that it wants to be shaven, thanks.","I don't think that it wants to be shaven, thanks.",en,1656.63,1659.36,asr,,1656.63,1659.36
+085742-s307,,er lhiam nagh vel oo laccal ny baarey,"Er lhiam, Nagh vel oo laccal ny baarey?",,1671.11,1674.74,asr,94,1671.11,1674.74
+085742-s308,,gura mie ayd,Gura mie ayd.,,1675.31,1676.03,asr,97,1675.31,1676.03
+085742-s309,,ferlhien nagh vel eh laccal v'eh er ny baarey,"Ferlhien nagh vel eh laccal, v'eh er ny baarey.",,1676.99,1679.18,asr,84,1676.99,1679.18
+085742-s310,,gura mie ayd,Gura mie ayd.,,1679.18,1679.84,asr,97,1679.18,1679.84
+085742-s311,,How would you ask?,How would you ask?,en,1681.32,1682.40,asr,,1681.32,1682.40
+085742-s312,,What are those things?,What are those things?,en,1682.97,1684.38,asr,,1682.97,1684.38
+085742-s313,,cre ny reddyn shen,Cre ny reddyn shen?,,1691.04,1692.68,asr,88,1691.04,1692.68
+085742-s314,,cre ny reddyn shen,Cre ny reddyn shen?,,1693.49,1694.51,asr,95,1693.49,1694.51
+085742-s315,,How would you ask,How would you ask,en,1696.83,1697.91,asr,,1696.83,1697.91
+085742-s316,,What are those things up on top of the house?,What are those things up on top of the house?,en,1698.53,1701.41,asr,,1698.53,1701.41
+085742-s317,,ny reddyn shen heese er mullagh y thie,"Ny reddyn shen, heese er mullagh y thie.",,1713.36,1716.09,asr,93,1713.36,1716.09
+085742-s318,,ny reddyn shen heese er mullagh y thie,Ny reddyn shen heese er mullagh y thie.,,1717.37,1719.32,asr,87,1717.37,1719.32
+085742-s319,,"How would you answer, I don't know?","How would you answer, I don't know?",en,1720.29,1722.20,asr,,1720.29,1722.20
+085742-s320,,cha nel fys aym,"Cha nel fys aym,",,1727.24,1728.68,asr,97,1727.24,1728.68
+085742-s321,,cha s'aym,cha s'aym.,,1729.62,1730.13,asr,72,1729.62,1730.13
+085742-s322,,How would you say?,How would you say?,en,1731.09,1731.96,asr,,1731.09,1731.96
+085742-s323,,I don't know.,I don't know.,en,1732.41,1733.34,asr,,1732.41,1733.34
+085742-s324,,They were bought by my brother.,They were bought by my brother.,en,1734.07,1735.81,asr,,1734.07,1735.81
+085742-s325,,cha nel fys aym vad er nyn gionnagh liorish my vraar,"Cha nel fys aym, vad er nyn gionnagh liorish my vraar.",,1748.00,1753.52,asr,95,1748.00,1753.52
+085742-s326,,cha nel fys aym va er nyn gionnagh liorish my vraar,Cha nel fys aym va er nyn gionnagh liorish my vraar,,1754.51,1757.21,asr,81,1754.51,1757.21
+085742-s327,,choud's eh,choud's eh.,,1758.41,1759.10,asr,34,1758.41,1759.10
+085742-s328,,I don't know.,I don't know.,en,1759.91,1760.57,asr,,1759.91,1760.57
+085742-s329,,They were bought by my brother.,They were bought by my brother.,en,1760.84,1762.28,asr,,1760.84,1762.28
+085742-s330,,"They're beautiful, aren't they?","They're beautiful, aren't they?",en,1763.02,1764.13,asr,,1763.02,1764.13
+085742-s331,,cha nel fys aym va gonnagh liorish my vraar,"Cha nel fys aym, va gonnagh liorish my vraar.",,1778.43,1782.48,asr,92,1778.43,1782.48
+085742-s332,,t'ad aalin nagh vel,T'ad aalin nagh vel?,,1783.21,1784.54,asr,74,1783.21,1784.54
+085742-s333,,as v'ad er nyn gionnagh liorish my vraar,As v'ad er nyn gionnagh liorish my vraar.,,1786.24,1788.61,asr,91,1786.24,1788.61
+085742-s334,,t'ad aalin nagh vel,T'ad aalin nagh vel?,,1788.91,1789.96,asr,93,1788.91,1789.96
+085742-s335,,How would you answer no?,How would you answer no?,en,1791.23,1792.70,asr,,1791.23,1792.70
+085742-s336,,cha nel,"Cha nel,",,1795.54,1796.17,asr,97,1795.54,1796.17
+085742-s337,,cha nel,Cha nel.,,1797.14,1797.83,asr,91,1797.14,1797.83
+085742-s338,,How would you ask,How would you ask,en,1799.63,1800.32,asr,,1799.63,1800.32
+085742-s339,,Why is Dewan wet?,Why is Dewan wet?,en,1801.05,1802.24,asr,,1801.05,1802.24
+085742-s340,,cre'n oyr ta juan fliugh,Cre'n oyr ta Juan Fliugh?,,1810.86,1813.14,asr,96,1810.86,1813.14
+085742-s341,,cre'n oyr ta juan keeagh,Cre'n oyr ta Juan keeagh?,,1813.62,1814.91,asr,86,1813.62,1814.91
+085742-s342,,How would you ask?,How would you ask?,en,1816.31,1817.21,asr,,1816.31,1817.21
+085742-s343,,Why is Dewan so wet?,Why is Dewan so wet?,en,1817.82,1819.11,asr,,1817.82,1819.11
+085742-s344,,cre'n oyr ta juan cha fliugh,Cre'n oyr ta Juan cha fliugh?,,1828.12,1830.82,asr,82,1828.12,1830.82
+085742-s345,,cre'n oyr ta juan y fliugh,Cre'n oyr ta Juan y Fliugh?,,1831.67,1833.05,asr,77,1831.67,1833.05
+085742-s346,,"How would you answer, they threw him?","How would you answer, they threw him?",en,1835.02,1837.42,asr,,1835.02,1837.42
+085742-s347,,ren eh eh ren eh ceau eh,"Ren eh eh, Ren eh ceau eh.",,1842.83,1845.68,asr,64,1842.83,1845.68
+085742-s348,,"How would you say, they threw him in the river?","How would you say, they threw him in the river?",en,1846.76,1849.19,asr,,1846.76,1849.19
+085742-s349,,ren ad ceau eh syn awin,Ren ad ceau eh syn awin.,,1854.66,1857.63,asr,84,1854.66,1857.63
+085742-s350,,ren eh ceau ayns yn awin,Ren eh ceau ayns yn awin.,,1859.03,1860.23,asr,89,1859.03,1860.23
+085742-s351,,How would you say he was thrown?,How would you say he was thrown?,en,1862.80,1865.65,asr,,1862.80,1865.65
+085742-s352,,yn aer ny cheau,"Yn aer ny cheau,",,1871.28,1873.32,asr,44,1871.28,1873.32
+085742-s353,,t'eh er ny cheau,t'eh er ny cheau.,,1874.03,1875.02,asr,59,1874.03,1875.02
+085742-s354,,"How would you say, he was thrown in the river?","How would you say, he was thrown in the river?",en,1876.24,1878.34,asr,,1876.24,1878.34
+085742-s355,,v'eh er ny cheau ayns yn awin,V'eh er ny cheau ayns yn awin.,,1884.44,1887.02,asr,78,1884.44,1887.02
+085742-s356,,ny cheau ayns yn awin,Ny cheau ayns yn awin.,,1888.36,1889.35,asr,88,1888.36,1889.35
+085742-s357,,How would you say?,How would you say?,en,1890.59,1891.43,asr,,1890.59,1891.43
+085742-s358,,He was thrown in the river by Breeshey.,He was thrown in the river by Breeshey.,en,1891.88,1893.89,asr,93,1891.88,1893.89
+085742-s359,,ve er ny eu ayns syn awin liorish breeshey,"ve er ny eu ayns syn awin, Liorish Breeshey.",,1905.00,1908.78,asr,77,1905.00,1908.78
+085742-s360,,bleeaney ayns yn awin liorish breeshey,"Bleeaney ayns yn awin, liorish Breeshey.",,1909.50,1911.39,asr,86,1909.50,1911.39
+085742-s361,,How would you say?,How would you say?,en,1912.87,1913.62,asr,,1912.87,1913.62
+085742-s362,,He was thrown in the river by Brita and her friends.,He was thrown in the river by Brita and her friends.,en,1914.16,1916.84,asr,,1914.16,1916.84
+085742-s363,,ve er ny syn awin liorish breejey as ny caarjyn eck,Ve er ny syn awin liorish breejey as ny caarjyn eck.,,1927.78,1933.66,asr,85,1927.78,1933.66
+085742-s364,,v'eh er ny cheau as yn awin liorish bree as ny caarjyn eck,V'eh er ny cheau as yn awin liorish bree as ny caarjyn eck.,,1934.83,1937.77,asr,86,1934.83,1937.77
+085742-s365,,"How would you ask, do you think?","How would you ask, do you think?",en,1940.27,1942.55,asr,,1940.27,1942.55
+085742-s366,,vel oo smooinaght,Vel oo smooinaght?,,1948.52,1950.16,asr,50,1948.52,1950.16
+085742-s367,,vel oo smooinaght,Vel oo smooinaght?,,1951.12,1952.02,asr,90,1951.12,1952.02
+085742-s368,,How would you ask,How would you ask,en,1953.90,1954.83,asr,,1953.90,1954.83
+085742-s369,,Do you think that they are good?,Do you think that they are good?,en,1955.54,1957.48,asr,,1955.54,1957.48
+085742-s370,,vel oo smooinaght dy vel ad mie,Vel oo smooinaght dy vel ad mie?,,1967.45,1970.57,asr,95,1967.45,1970.57
+085742-s371,,vel oo smooinaght dy vel ad mie,Vel oo smooinaght dy vel ad mie?,,1971.62,1973.21,asr,93,1971.62,1973.21
+085742-s372,,How would you ask,How would you ask,en,1974.69,1975.56,asr,,1974.69,1975.56
+085742-s373,,Do you think these things are good?,Do you think these things are good?,en,1977.03,1978.89,asr,,1977.03,1978.89
+085742-s374,,vel oo smooinaght dy vel ny reddyn shoh mie,Vel oo smooinaght dy vel ny reddyn shoh mie?,,1989.20,1992.57,asr,96,1989.20,1992.57
+085742-s375,,vel oo smooinaght dy vel ny reddyn shoh mie,Vel oo smooinaght dy vel ny reddyn shoh mie?,,1993.37,1995.29,asr,92,1993.37,1995.29
+085742-s376,,How would you say they're very good?,How would you say they're very good?,en,1999.01,2001.29,asr,,1999.01,2001.29
+085742-s377,,t'ad feer vie feer vie,"T'ad feer vie, feer vie.",,2006.79,2009.31,asr,92,2006.79,2009.31
+085742-s378,,How would you say...,How would you say...,en,2011.35,2012.37,asr,,2011.35,2012.37
+085742-s379,,It is said that they are very good.,It is said that they are very good.,en,2013.13,2016.07,asr,,2013.13,2016.07
+085742-s380,,te er ny ghra dy vel ad feer vie,Te er ny ghra dy vel ad feer vie.,,2026.89,2030.58,asr,92,2026.89,2030.58
+085742-s381,,t'eh gra dy vel ad feer vie,T'eh gra dy vel ad feer vie.,,2031.98,2033.96,asr,86,2031.98,2033.96
+085742-s382,,"Just say,","Just say,",en,2035.71,2036.25,asr,34,2035.71,2036.25
+085742-s383,,It's said that they're very good indeed.,It's said that they're very good indeed.,en,2036.96,2038.82,asr,,2036.96,2038.82
+085742-s384,,t'eh er ghra dy vel ad feer vie,T'eh er ghra dy vel ad feer vie.,,2050.51,2053.87,asr,87,2050.51,2053.87
+085742-s385,,dy jarroo,Dy jarroo.,,2053.87,2054.47,asr,96,2053.87,2054.47
+085742-s386,,t'eh er ny ghra dy vel ad feer vie,T'eh er ny ghra dy vel ad feer vie.,,2055.50,2057.30,asr,93,2055.50,2057.30
+085742-s387,,dy jarroo,Dy jarroo.,,2057.30,2057.78,asr,98,2057.30,2057.78

@@ -1,21 +1,56 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-089163-001,,cur gaelg er ny raaghyn shoh,Cur Gaelg er ny raaghyn shoh.,1.36,3.16,asr,96,1.12,3.59
-089163-002,,nane da lurg yn ennym,Nane da lurg yn ennym,4.03,6.04,asr,60,3.82,6.23
-089163-003,,ta jeeaghyn er jees,ta jeeaghyn er jees.,9.79,12.25,asr,86,9.55,12.47
-089163-004,,vel enney ayd urree three,Vel enney ayd urree? Three,18.07,20.71,asr,88,17.86,20.90
-089163-005,,ren ee cur shilley orroo jemayrt,ren ee cur shilley orroo? Jemayrt.,28.18,30.25,asr,94,27.94,30.44
-089163-006,,row accyrys ort ta paays,Row accyrys ort? Ta paays,38.44,48.70,asr,67,38.44,48.89
-089163-007,,orrym nish she t'eh,"orrym nish. She, t'eh,",48.49,58.93,asr,87,48.49,59.12
-089163-008,,t'eh cur shilley er post mairagh,t'eh cur shilley er post mairagh.,58.72,61.72,asr,90,58.72,61.91
-089163-009,,mie shittal part my chaghey part,Mie shittal part my chaghey part,65.59,71.68,asr,72,65.35,71.90
-089163-010,,hoght bee dreeys erriu nuy,hoght. Bee dreeys erriu. Nuy,73.00,81.97,asr,78,72.76,82.19
-089163-011,,jeih illiam nagh vel eh jeeaghyn orrin,"jeih Illiam, nagh vel eh jeeaghyn orrin?",90.79,100.90,asr,91,90.58,101.12
-089163-012,,nane-jeig angry,Nane-jeig Angry.,102.67,105.19,asr,74,102.46,105.41
-089163-013,,va corree orroo daa-yeig,Va corree orroo. Daa-yeig.,108.52,111.52,asr,86,108.43,111.71
-089163-014,,mnr fillym orrin,Mnr Fillym orrin.,114.52,120.10,asr,59,114.31,120.29
-089163-015,,bwoaill reesht my chraagh earrooyn,Bwoaill reesht my chraagh. Earrooyn,120.46,122.74,asr,77,120.46,122.96
-089163-016,,tree-jeig ooilley boirey mee,tree-jeig Ooilley boirey mee,124.33,127.06,asr,81,124.09,127.25
-089163-017,,jannoo cur shilley orrym noght kiare-jeig,jannoo. Cur shilley orrym noght kiare-jeig.,131.86,136.18,asr,87,131.62,136.37
-089163-018,,hie hungry dy vel accyrys,Hie hungry dy vel accyrys,137.26,144.28,asr,78,137.02,144.44
-089163-019,,queig-jeig s'liklee dy vel dreeys urree,queig-jeig. S'liklee dy vel dreeys urree.,146.23,154.81,asr,95,145.99,155.03
-089163-020,,shey-jeig foddee dy jeanym cur shilley orroo jedoonee,Shey-jeig. Foddee dy jeanym cur shilley orroo Jedoonee,156.31,165.82,asr,96,156.10,166.04
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+089163-s001,,cur gaelg er ny raaghyn shoh,cur Gaelg er ny raaghyn shoh.,,1.35,3.15,asr,95,1.35,3.15
+089163-s002,,nane,Nane.,,4.05,4.47,asr,88,4.05,4.47
+089163-s003,,They're looking at him,They're looking at him,en,5.35,6.04,asr,,5.35,6.04
+089163-s004,,t'ou jeeaghyn er,T'ou jeeaghyn er,,9.79,10.72,asr,87,9.79,10.72
+089163-s005,,jees,jees.,,11.74,12.25,asr,88,11.74,12.25
+089163-s006,,Do you know her?,Do you know her?,en,13.36,13.87,asr,,13.36,13.87
+089163-s007,,vel enney ayd urree,Vel enney ayd urree?,,18.07,19.03,asr,95,18.07,19.03
+089163-s008,,tree,Tree?,,20.26,20.68,asr,90,20.26,20.68
+089163-s009,,She put a site on them on Tuesday.,She put a site on them on Tuesday.,en,21.63,23.46,asr,,21.63,23.46
+089163-s010,,ren ee cur shilley orroo,Ren ee cur shilley orroo.,,28.18,29.41,asr,96,28.18,29.41
+089163-s011,,jemayrt,Jemayrt.,,29.53,30.25,asr,90,29.53,30.25
+089163-s012,,kiare,Kiare.,,31.81,32.32,asr,67,31.81,32.32
+089163-s013,,Were you hungry?,Were you hungry?,en,33.70,34.36,asr,,33.70,34.36
+089163-s014,,row accyrys ort,Row accyrys ort?,,38.41,39.61,asr,50,38.41,39.61
+089163-s015,,queig,Queig?,,41.05,41.41,asr,89,41.05,41.41
+089163-s016,,"I'm thirsty now, gal.","I'm thirsty now, gal.",en,42.63,43.65,asr,,42.63,43.65
+089163-s017,,ta paays orrym nish eh,Ta paays orrym Nish eh,,48.26,49.46,asr,88,48.26,49.46
+089163-s018,,shey,shey.,,50.89,51.22,asr,56,50.89,51.22
+089163-s019,,We have to visit Postman Pat tomorrow.,We have to visit Postman Pat tomorrow.,en,52.58,54.55,asr,,52.58,54.55
+089163-s020,,t'eh orrin cur shilley er,T'eh orrin cur shilley er.,,58.74,60.15,asr,85,58.74,60.15
+089163-s021,,pater fer post mairagh,Pater fer post mairagh.,,60.15,61.74,asr,66,60.15,61.74
+089163-s022,,shiaght,Shiaght,,64.04,64.46,asr,29,64.04,64.46
+089163-s023,,mie shittal part,mie Shittal part,mixed,65.59,66.70,asr,56,65.59,66.70
+089163-s024,,my chaghey part,"my chaghey, part",mixed,70.58,71.69,asr,58,70.58,71.69
+089163-s025,,hoght,hoght.,,73.17,73.47,asr,55,73.17,73.47
+089163-s026,,You will be bored.,You will be bored.,en,74.65,75.58,asr,,74.65,75.58
+089163-s027,,bee dreeys erriu,"Bee dreeys erriu,",,79.35,80.31,asr,71,79.35,80.31
+089163-s028,,nuy,Nuy,,81.66,81.95,asr,73,81.66,81.95
+089163-s029,,Is she depressed?,Is she depressed?,en,82.93,83.77,asr,,82.93,83.77
+089163-s030,,urree,Urree?,,88.84,89.17,asr,61,88.84,89.17
+089163-s031,,jeih,Jeih.,,90.80,91.19,asr,88,90.80,91.19
+089163-s032,,I don't think he's looking at us.,I don't think he's looking at us.,en,93.48,94.89,asr,,93.48,94.89
+089163-s033,,illiam nagh vel ad jeeaghyn orrin,"Illiam, Nagh vel ad jeeaghyn orrin?",,99.31,100.90,asr,88,99.31,100.90
+089163-s034,,nane-jeig,Nane-jeig?,,102.66,103.26,asr,85,102.66,103.26
+089163-s035,,They were angry.,They were angry.,en,104.45,105.20,asr,,104.45,105.20
+089163-s036,,va corree orroo,Va corree orroo.,,108.50,109.25,asr,90,108.50,109.25
+089163-s037,,daa-yeig,Daa-yeig.,,111.00,111.54,asr,90,111.00,111.54
+089163-s038,,Do we have to eat eggs again?,Do we have to eat eggs again?,en,112.52,113.87,asr,,112.52,113.87
+089163-s039,,My shit on eggs.,My shit on eggs.,en,114.53,115.58,asr,,114.53,115.58
+089163-s040,,vel orrin gee oohyn reesht,Vel orrin gee oohyn reesht?,,119.59,121.15,asr,60,119.59,121.15
+089163-s041,,my chraagh,My chraagh?,,121.83,122.28,asr,67,121.83,122.28
+089163-s042,,earrooyn,Earrooyn,,122.28,122.73,asr,86,122.28,122.73
+089163-s043,,tree-jeig,tree-jeig.,,124.33,124.90,asr,92,124.33,124.90
+089163-s044,,Will you put a sight on me tonight?,Will you put a sight on me tonight?,en,126.15,127.53,asr,,126.15,127.53
+089163-s045,,jannoo cur shilley orrym noght,Jannoo cur shilley orrym noght?,,131.84,133.41,asr,86,131.84,133.41
+089163-s046,,kiare-jeig,Kiare-jeig.,,135.57,136.20,asr,86,135.57,136.20
+089163-s047,,I think that he's hungry.,I think that he's hungry.,en,137.28,138.47,asr,,137.28,138.47
+089163-s048,,er lhiam dy vel accyrys er,Er lhiam dy vel accyrys er,,142.98,144.63,asr,89,142.98,144.63
+089163-s049,,"Quick, Jake.","Quick, Jake.",en,146.22,146.79,asr,,146.22,146.79
+089163-s050,,It's likely that she's bored.,It's likely that she's bored.,en,147.75,149.40,asr,,147.75,149.40
+089163-s051,,s'liklee dy vel dreeys urree,S'liklee dy vel dreeys urree.,,153.39,154.80,asr,96,153.39,154.80
+089163-s052,,shey-jeig,Shey-jeig.,,156.33,156.96,asr,86,156.33,156.96
+089163-s053,,Maybe I'll put a site on them on Sunday.,Maybe I'll put a site on them on Sunday.,en,158.00,159.77,asr,,158.00,159.77
+089163-s054,,foddee dy jeanym cur shilley orroo,Foddee dy jeanym cur shilley orroo.,,163.71,165.29,asr,95,163.71,165.29
+089163-s055,,jedoonee,Jedoonee,,165.29,165.84,asr,94,165.29,165.84

@@ -1,14 +1,19 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-085483-001,,ghow mee toshiaght dy gynsaghey gaelg da sleih elley,ghow mee toshiaght dy gynsaghey Gaelg da sleih elley,0.85,4.45,asr,91,0.67,4.70
-085483-002,,sy vlein tra va'n unnid gaelgagh currit er bun va shen,"sy vlein Tra va'n Unnid Gaelgagh currit er bun, va shen",5.62,9.82,asr,93,5.26,10.04
-085483-003,,nuy cheead jeig daa yeig as kiare feed,"nuy cheead jeig daa yeig as kiare feed,",10.90,16.93,asr,83,10.69,17.12
-085483-004,,as ghow mee toshiaght gobbraghey ayns onid shen marish,as ghow mee toshiaght gobbraghey ayns onid shen marish,18.79,22.69,asr,93,18.58,22.85
-085483-005,,brian stowell as pie carswell va three jeh'n ayn ec y traa shen,"Brian Stowell as Pie Carswell. Va three jeh'n ayn ec y traa shen,",23.92,29.62,asr,95,23.71,29.81
-085483-006,,as yn vlein shen ghow shin toshiaght dy ynsaghey gaelg ayns ny scoillyn shen ny bunscoillyn as ny ardscoillyn,"as yn vlein shen ghow shin toshiaght dy ynsaghey Gaelg ayns ny scoillyn shen, ny bunscoillyn as ny ardscoillyn",30.91,38.14,asr,91,30.73,38.33
-085483-007,,as bunnys daa housane,as bunnys daa housane,38.83,43.69,asr,95,38.62,43.91
-085483-008,,dy studeyryn shirrey dy ynsaghey gaelg cha row shen jantagh er cor erbee,dy studeyryn shirrey dy ynsaghey Gaelg. Cha row shen jantagh er cor erbee.,45.07,49.87,asr,93,44.83,50.06
-085483-009,,agh tra ghow shin toshiaght foddee,"Agh tra ghow shin toshiaght, foddee",50.38,53.47,asr,95,50.17,53.72
-085483-010,,va beggan erskyn thousane daa cheead erskyn thousane yn chied vlein,va beggan erskyn thousane daa cheead erskyn thousane yn chied vlein.,54.76,59.05,asr,90,54.70,59.27
-085483-011,,as va mee gobbraghey ayns yn unnid shen rish,As va mee gobbraghey ayns yn unnid shen rish,60.79,63.94,asr,95,60.58,64.13
-085483-012,,kiare bleeaney elley as eisht,"kiare bleeaney elley, as eisht",66.10,70.21,asr,80,65.86,70.43
-085483-013,,haink brian dy ve ny hew as hooar mee yn obbyr echey yn oaseir gaelgagh,"haink Brian dy ve ny hew, as hooar mee yn obbyr echey yn Oaseir Gaelgagh",72.52,78.10,asr,89,72.28,78.11
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+085483-s001,,ghow mee toshiaght dy gynsaghey gaelg da'n sleih elley,ghow mee toshiaght dy gynsaghey Gaelg da'n sleih elley,,0.88,4.45,asr,88,0.88,4.45
+085483-s002,,ayns y vlein,ayns y vlein.,,5.47,6.49,asr,88,5.47,6.49
+085483-s003,,tra va'n unnid gaelgagh currit er bun va shen,"Tra va'n Unnid Gaelgagh currit er bun, va shen",,6.85,9.85,asr,95,6.85,9.85
+085483-s004,,nuy cheead jeig yn,nuy cheead jeig yn,,10.90,13.66,asr,90,10.90,13.66
+085483-s005,,daa-yeig as kiare feed er lhiam,"daa-yeig as kiare feed er lhiam,",,14.85,17.55,asr,88,14.85,17.55
+085483-s006,,as ghow mee toshiaght gobbraghey ayns yn unnid shen marish,as ghow mee toshiaght gobbraghey ayns yn unnid shen marish,,18.79,22.69,asr,93,18.79,22.69
+085483-s007,,brian stowell as pie carswell,Brian Stowell as Pie Carswell.,mixed,23.92,26.65,asr,94,23.92,26.65
+085483-s008,,va three jeh'n ayn ec y traa shen,"Va three jeh'n ayn ec y traa shen,",,27.07,29.62,asr,92,27.07,29.62
+085483-s009,,as yn vlein shen ghow shin toshiaght dy ynsaghey gaelg ayns ny scoillyn shen ny bunscoillyn as ny ardscoillyn as,"as yn vlein shen ghow shin toshiaght dy ynsaghey Gaelg ayns ny scoillyn, shen, ny bunscoillyn as ny ardscoillyn as",,30.93,39.42,asr,92,30.93,39.42
+085483-s010,,bunnys daa housane,bunnys daa housane,,42.09,43.68,asr,97,42.09,43.68
+085483-s011,,the studeyryn shirrey dy ynsaghey gaelg as cha row shen jantagh er cor erbee,"the studeyryn shirrey dy ynsaghey Gaelg, as cha row shen jantagh er cor erbee.",,45.05,49.88,asr,91,45.05,49.88
+085483-s012,,agh,Agh,,50.39,50.81,asr,83,50.39,50.81
+085483-s013,,tra ghow shin toshiaght foddee,"tra ghow shin toshiaght, foddee",,51.85,53.47,asr,95,51.85,53.47
+085483-s014,,va beggan erskyn thousane daa cheead erskyn thousane yn chied vlein,va beggan erskyn thousane daa cheead erskyn thousane yn chied vlein.,,54.75,59.04,asr,95,54.75,59.04
+085483-s015,,as va mee gobbraghey ayns yn unnid shen rish,As va mee gobbraghey ayns yn unnid shen rish,,60.80,63.92,asr,96,60.80,63.92
+085483-s016,,kiare bleeaney elley,"kiare bleeaney elley,",,66.09,67.83,asr,92,66.09,67.83
+085483-s017,,as eisht,as eisht,,69.10,70.21,asr,80,69.10,70.21
+085483-s018,,haink brian dy ve ny hew as hooar mee yn obbyr echey yn oaseir gaelgagh,haink Brian dy ve ny hew as hooar mee yn obbyr echey yn Oaseir Gaelgagh,,72.51,78.48,asr,90,72.51,78.48

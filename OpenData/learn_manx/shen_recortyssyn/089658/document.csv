@@ -1,25 +1,62 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-089658-001,,yn cheer country side,Yn cheer Country Side.,0.70,3.82,asr,93,0.49,4.04
-089658-002,,yn cheer cronk,Yn cheer. Cronk,4.81,6.31,asr,95,4.60,8.72
-089658-003,,hill cronk hill,Hill. Cronk Hill.,9.79,12.28,asr,85,9.55,12.50
-089658-004,,slieau mountain,Slieau Mountain.,14.47,16.81,asr,91,14.26,17.03
-089658-005,,slieau mountain rock,"Slieau, Mountain, Rock.",17.38,22.72,asr,82,17.20,22.73
-089658-006,,creg rock awin,Creg Rock. Awin,23.26,27.82,asr,71,23.05,27.98
-089658-007,,river awin river,"River, Awin River.",28.42,31.09,asr,86,28.21,31.31
-089658-008,,strooan stream strooan stream,Strooan stream. Strooan Stream.,33.01,37.36,asr,86,32.77,37.58
-089658-009,,curragh mysh curragh mysh,Curragh. Mysh Curragh. Mysh,39.28,43.42,asr,86,39.04,43.61
-089658-010,,logh lake logh lake,"Logh Lake. Logh Lake,",46.03,49.60,asr,94,45.76,49.79
-089658-011,,loghan pound loghan,Loghan. Pound Loghan.,51.37,54.31,asr,53,51.13,54.32
-089658-012,,pon cooyl,Pon cooyl.,54.85,61.39,asr,70,54.61,61.61
-089658-013,,magher field magher sheelt,Magher field. Magher sheelt.,67.03,71.23,asr,93,66.82,71.45
-089658-014,,balley town balley town,Balley Town. Balley Town.,72.67,76.36,asr,91,72.43,76.64
-089658-015,,balley beg cheerey villa,Balley beg cheerey. Villa.,79.15,82.75,asr,87,78.91,82.94
-089658-016,,balley beg cheerey,Balley beg cheerey.,83.53,84.82,asr,94,83.32,85.82
-089658-017,,balley-hallooin form balley-hallooin form,Balley-hallooin form. Balley-hallooin Form.,87.49,92.71,asr,54,87.28,92.96
-089658-018,,point point,Point point.,102.82,105.88,asr,58,102.61,106.07
-089658-019,,raaidey road,"Raaidey road,",107.53,109.60,asr,66,107.29,109.79
-089658-020,,raad road cleiyee,Raad Road. Cleiyee.,110.14,112.93,asr,76,109.93,113.30
-089658-021,,cleiyee hedge giat,Cleiyee hedge. Giat,114.88,117.76,asr,75,114.67,117.98
-089658-022,,gaait giat shibber,gaait. Giat. Shibber,118.87,122.50,asr,81,118.63,122.69
-089658-023,,chibbyr well farrane,"chibbyr. Well, Farrane",124.87,127.60,asr,63,124.66,127.73
-089658-024,,spring farrane spring,Spring. Farrane Spring.,128.41,131.20,asr,88,128.17,131.45
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+089658-s001,Speaker 1,yn cheer,Yn cheer,,0.72,1.74,asr,79,0.72,1.74
+089658-s002,Speaker 1,Country Side.,Country Side.,en,2.83,3.82,asr,90,2.83,3.82
+089658-s003,Speaker 2,yn cheer ny patricide,Yn cheer ny Patricide.,,4.81,6.79,asr,66,4.81,6.79
+089658-s004,Speaker 1,cronk,Cronk,,8.14,8.68,asr,57,8.14,8.68
+089658-s005,Speaker 1,hill,Hill.,,9.79,10.24,asr,28,9.79,10.24
+089658-s006,Speaker 2,cronk hill,Cronk Hill.,,10.75,12.22,asr,90,10.75,12.22
+089658-s007,Speaker 1,slieau,Slieau,,14.50,15.19,asr,67,14.50,15.19
+089658-s008,Speaker 1,Mountain.,Mountain.,en,16.24,16.81,asr,89,16.24,16.81
+089658-s009,Speaker 2,Slieau Mountain.,Slieau Mountain.,en,17.38,19.09,asr,81,17.38,19.09
+089658-s010,Speaker 1,creg rock,Creg Rock.,mixed,20.74,22.66,asr,62,20.74,22.66
+089658-s011,Speaker 2,creg,Creg.,,23.25,23.70,asr,88,23.25,23.70
+089658-s012,Speaker 1,awin,Awin.,,27.39,27.87,asr,49,27.39,27.87
+089658-s013,Speaker 1,River.,River.,en,28.41,28.98,asr,59,28.41,28.98
+089658-s014,Speaker 2,awin river,Awin River.,,29.43,31.08,asr,93,29.43,31.08
+089658-s015,Speaker 1,strooan stream,Strooan stream.,,33.01,35.20,asr,59,33.01,35.20
+089658-s016,Speaker 2,strooan stream,Strooan stream.,,35.74,37.36,asr,89,35.74,37.36
+089658-s017,Speaker 1,curragh,Curragh.,,39.28,39.80,asr,53,39.28,39.80
+089658-s018,Speaker 1,mysh,Mysh,,40.85,41.51,asr,74,40.85,41.51
+089658-s019,Speaker 2,curragh mysh,Curragh Mysh.,,41.82,43.44,asr,74,41.82,43.44
+089658-s020,Speaker 1,logh lake,Logh Lake.,,46.00,47.86,asr,61,46.00,47.86
+089658-s021,Speaker 2,logh lake,Logh Lake.,,48.24,49.59,asr,92,48.24,49.59
+089658-s022,Speaker 1,loghan,Loghan.,,51.37,51.94,asr,69,51.37,51.94
+089658-s023,Speaker 1,pound,Pound,,52.75,53.38,asr,75,52.75,53.38
+089658-s024,Speaker 2,loghan,Loghan.,,53.74,54.34,asr,61,53.74,54.34
+089658-s025,Speaker 2,pon,Pon,,54.85,55.33,asr,33,54.85,55.33
+089658-s026,Speaker 1,dubbey,Dubbey.,,57.64,58.12,asr,46,57.64,58.12
+089658-s027,Speaker 1,cooyl,Cooyl,,60.78,61.38,asr,24,60.78,61.38
+089658-s028,Speaker 2,dubbey,Dubbey.,,63.54,63.90,asr,64,63.54,63.90
+089658-s029,Speaker 2,pool,Pool.,,64.80,65.04,asr,48,64.80,65.04
+089658-s030,Speaker 1,magher field,Magher Field.,mixed,67.02,69.15,asr,78,67.02,69.15
+089658-s031,Speaker 2,Magherfield.,Magherfield.,en,69.64,70.24,asr,30,69.64,70.24
+089658-s032,Speaker 1,balley town,Balley town.,,72.65,74.51,asr,84,72.65,74.51
+089658-s033,Speaker 2,balley town,Balley town.,mixed,74.87,76.34,asr,90,74.87,76.34
+089658-s034,Speaker 1,balley beg cheerey,Balley beg Cheerey,,79.14,80.55,asr,88,79.14,80.55
+089658-s035,Speaker 1,Village.,Village.,en,82.38,83.16,asr,46,82.38,83.16
+089658-s036,Speaker 2,balley beg cheerey,Balley beg cheerey.,,83.54,84.83,asr,94,83.54,84.83
+089658-s037,Speaker 1,balley-hallooin,Balley-hallooin,,87.49,88.69,asr,32,87.49,88.69
+089658-s038,Speaker 1,fam,Fam.,,89.79,90.30,asr,12,89.79,90.30
+089658-s039,Speaker 2,balleyhallooinfarn,Balleyhallooinfarn,,90.83,91.76,asr,14,90.83,91.76
+089658-s040,Speaker 1,caddan,Caddan.,,95.06,95.63,asr,39,95.06,95.63
+089658-s041,Speaker 1,pass,Pass,,96.80,97.01,asr,47,96.80,97.01
+089658-s042,Speaker 2,cassyn,Cassyn,,97.43,98.03,asr,15,97.43,98.03
+089658-s043,Speaker 2,part,part,en,98.90,99.29,asr,27,98.90,99.29
+089658-s044,Speaker 1,bayr,Bayr,,100.58,101.21,asr,78,100.58,101.21
+089658-s045,Speaker 1,point,Point,,102.84,103.32,asr,74,102.84,103.32
+089658-s046,Speaker 2,bayr point,Bayr Point,mixed,104.28,105.90,asr,42,104.28,105.90
+089658-s047,Speaker 1,Raaidey Road.,Raaidey Road.,en,107.53,109.60,asr,90,107.53,109.60
+089658-s048,Speaker 2,raad,Raad,,110.14,110.68,asr,95,110.14,110.68
+089658-s049,Speaker 1,root cleigh,Root cleigh.,mixed,111.44,112.91,asr,41,111.44,112.91
+089658-s050,Speaker 1,hed,Hed,,113.97,114.39,asr,50,113.97,114.39
+089658-s051,Speaker 2,cleiyee,Cleiyee.,mixed,114.88,115.39,asr,44,114.88,115.39
+089658-s052,Speaker 2,Hedge.,Hedge.,en,115.99,116.53,asr,84,115.99,116.53
+089658-s053,Speaker 1,giat,Giat,,117.20,117.77,asr,84,117.20,117.77
+089658-s054,Speaker 1,gaait.,gaait.,en,118.87,119.32,asr,18,118.87,119.32
+089658-s055,Speaker 2,giat geiyrt,Giat geiyrt.,,119.57,121.16,asr,52,119.57,121.16
+089658-s056,Speaker 1,Well,Well,en,123.50,123.80,asr,94,123.50,123.80
+089658-s057,Speaker 2,chibbyr,Chibbyr.,,124.89,125.28,asr,56,124.89,125.28
+089658-s058,Speaker 2,well,Well.,,126.22,126.49,asr,59,126.22,126.49
+089658-s059,Speaker 1,farrane,Farrane,,126.86,127.64,asr,76,126.86,127.64
+089658-s060,Speaker 1,spring.,spring.,en,128.40,129.09,asr,76,128.40,129.09
+089658-s061,Speaker 2,farrane spring,Farrane Spring.,,129.41,131.21,asr,90,129.41,131.21

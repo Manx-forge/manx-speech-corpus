@@ -1,18 +1,25 @@
 Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-028897-001,,keayrt lhiat shoh sorch dy cabbil t'eh cheet,"keayrt lhiat shoh, Sorch dy cabbil t'eh cheet,",4.03,8.53,asr,83,3.76,8.69
-028897-002,,as ta ny skeealyn gollrish shen,as ta ny skeealyn gollrish shen.,11.65,14.02,asr,92,11.38,14.15
-028897-003,,ta dooinney ayns cloagey bane as,Ta dooinney ayns cloagey bane as,14.62,17.53,asr,94,14.35,17.69
-028897-004,,bollag cabbil cheet stiagh ayns thie-oast ayns kegeesh ommidjagh as t'ee jannoo drogh-ennym sleih ta,"bollag cabbil cheet stiagh ayns thie-oast ayns kegeesh ommidjagh, as t'ee jannoo drogh-ennym sleih ta",18.16,23.71,asr,85,17.89,23.84
-028897-005,,cloie agh cha nel fys ec peiagh erbee,cloie. Agh cha nel fys ec peiagh erbee,24.34,27.28,asr,87,24.10,27.41
-028897-006,,tra v'eh cheet as goll mygeayrt as,"tra v'eh cheet as goll mygeayrt, as",27.91,32.11,asr,96,27.64,32.24
-028897-007,,t'eh jannoo jannoo sleih ta mee beggan,t'eh jannoo jannoo sleih ta mee beggan,32.80,36.52,asr,73,32.53,36.65
-028897-008,,as t'ou cur ammys da'n thie-oast cha bee yn laa shen cheet,"as t'ou cur ammys da'n thie-oast, cha bee yn laa shen cheet.",41.62,44.59,asr,65,41.35,44.75
-028897-009,,agh my t'ou mygeayrt dys t'ou feer feer feiyral as jannoo obbyr,Agh my t'ou mygeayrt dys t'ou feer feer feiyral as jannoo obbyr,46.03,51.82,asr,94,45.79,51.95
-028897-010,,as aym ayns skeeal va three dooinney,as aym ayns skeeal. Va three dooinney,55.24,58.27,asr,74,55.24,58.40
-028897-011,,cheet harrish as v'ad goll dys thie,"cheet harrish as v'ad goll dys thie,",59.77,62.02,asr,95,59.47,62.15
-028897-012,,as cha row fys ayd as geill yn dorrys,"as cha row fys ayd as geill yn dorrys,",63.61,68.17,asr,75,63.34,68.18
-028897-013,,as va feer feiyral as cha row ad cur ammys da'n thie-oast as,"as va feer feiyral, as cha row ad cur ammys da'n thie-oast. As",68.98,73.30,asr,60,68.74,73.37
-028897-014,,v'eh cheet stiagh mooar er yn sleih vers nherin as va nane roie heose yn jimmyr as,"v'eh cheet stiagh mooar er yn sleih vers Nherin. As va nane roie heose yn Jimmyr, as",76.69,85.84,asr,66,76.42,85.97
-028897-015,,roie magh ass y magh ass y dorrys as va cho alice,"roie magh ass y magh ass y dorrys. As va cho Alice,",86.83,90.13,asr,67,86.83,90.29
-028897-016,,ta mee smooinaghtyn dy vel eh feer scanshoil dy freayll rick as freayll arrey ny tradishoonyn ain,Ta mee smooinaghtyn dy vel eh feer scanshoil dy freayll rick as freayll arrey ny tradishoonyn ain,93.13,98.80,asr,79,92.86,98.84
-028897-017,,yn red share sy theihll as ta mish smooinaghtyn spotch feer vie,yn red share sy theihll. As ta mish smooinaghtyn spotch feer vie.,100.06,103.99,asr,94,99.79,104.12
+028897-s001,,lhiat shoh,lhiat shoh.,4.26,4.86,asr,68,4.26,4.86
+028897-s002,,sorch dy cabbyl t'eh cheet voish red enmys mary,Sorch dy cabbyl t'eh cheet voish red enmys Mary.,6.81,9.84,asr,78,6.81,9.84
+028897-s003,,loayr dys chamoo bretin as ta ny skeealyn gollrish shen,"Loayr dys chamoo Bretin, as ta ny skeealyn gollrish shen.",9.87,13.95,asr,80,9.87,13.95
+028897-s004,,ta dooinney ayns cloagey bane as as,"Ta dooinney ayns cloagey bane, as as",14.58,17.91,asr,92,14.58,17.91
+028897-s005,,bollag cabbil cheet stiagh ayns thie-oast ayns kegeesh ommidjagh as t'ee jannoo drogh ennym yn sleih ta rio cloie,"bollag cabbil cheet stiagh ayns thie-oast ayns kegeesh ommidjagh, as t'ee jannoo drogh ennym yn sleih ta rio cloie.",18.12,24.66,asr,86,18.12,24.66
+028897-s006,,agh cha nel fys ec peiagh erbee cre'n traa v'eh cheet,Agh cha nel fys ec peiagh erbee cre'n traa v'eh cheet,25.38,28.56,asr,90,25.38,28.56
+028897-s007,,voish as t'eh goll mygeayrt as t'eh jannoo aggle er sleih ta,"voish, as t'eh goll mygeayrt, as t'eh jannoo aggle er sleih ta",30.42,35.40,asr,84,30.42,35.40
+028897-s008,,beggan ommidjagh ayns thie-oast myr t'ou soie-sheese as t'ou ve kiune as t'ou cur ammys da'n thie-oast,"beggan ommidjagh ayns thie-oast myr t'ou soie-sheese, as t'ou ve kiune, as t'ou cur ammys da'n thie-oast.",36.12,43.38,asr,76,36.12,43.38
+028897-s009,,cha bee yn laa cheet as drogh ort,Cha bee yn laa cheet as drogh ort.,43.44,45.84,asr,71,43.44,45.84
+028897-s010,,agh my t'ou mygeayrt thie-oast as t'ou feer feer feiyral as jannoo ommyd jeh hene bee yn laa cheet,"Agh my t'ou mygeayrt thie-oast, as t'ou feer feer feiyral, as jannoo ommyd jeh hene, bee yn laa cheet.",45.99,54.27,asr,75,45.99,54.27
+028897-s011,,ta as aym ayns skeeal,"Ta, As aym ayns skeeal.",54.51,57.24,asr,45,54.51,57.24
+028897-s012,,va three dooinney jeh aym nherin cheet harrish,Va three dooinney jeh aym Nherin cheet harrish.,57.39,60.36,asr,61,57.39,60.36
+028897-s013,,as v'ad,"As v'ad,",60.36,60.81,asr,94,60.36,60.81
+028897-s014,,v'ad goll dys thie-oast ayns kegeesh onidagh,v'ad goll dys thie-oast ayns kegeesh onidagh.,61.21,63.55,asr,69,61.21,63.55
+028897-s015,,as cha row fys ayd mychione yn laa va enn,"As cha row fys ayd mychione yn laa va enn,",63.55,66.13,asr,69,63.55,66.13
+028897-s016,,as va feer feiyral as cha row ad chammah's da'n thie-oast,"as va feer feiyral, as cha row ad chammah's da'n thie-oast.",68.92,72.52,asr,59,68.92,72.52
+028897-s017,,as va,As va,72.97,73.24,asr,48,72.97,73.24
+028897-s018,,mee cheet stiagh yn thie-oast as va mee jeeaghyn,"mee cheet stiagh yn thie-oast, as va mee jeeaghyn",76.66,78.43,asr,19,76.66,78.43
+028897-s019,,mooar er mee er nyn sleih voish nerin,mooar er mee er nyn sleih voish Nerin.,79.45,82.09,asr,15,79.45,82.09
+028897-s020,,as va nane roie howse yn chimlee as va nane roie magh ass yn,"As va nane roie howse yn chimlee, as va nane roie magh ass yn",82.09,87.43,asr,27,82.09,87.43
+028897-s021,,enmagh ass yn dorrys as va'n elley cha row ad abyl dy gheddyn red erbee magh,"enmagh ass yn dorrys, As va'n elley cha row ad abyl dy gheddyn red erbee magh.",88.00,92.23,asr,64,88.00,92.23
+028897-s022,,ta mee smooinaghtyn dy vel aym ta feer scanshoil dy freayll rick as freayll arrey er ny tradishoonyn ain,Ta mee smooinaghtyn dy vel aym ta feer scanshoil dy freayll rick as freayll arrey er ny tradishoonyn ain,93.07,98.71,asr,84,93.07,98.71
+028897-s023,,yn red share sy theihll,yn red share sy theihll.,100.03,101.02,asr,91,100.03,101.02
+028897-s024,,as ta mish smooinaghtyn ta spotch feer vie,As ta mish smooinaghtyn ta spotch feer vie.,101.08,103.93,asr,89,101.08,103.93

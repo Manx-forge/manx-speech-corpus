@@ -1,5 +1,22 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-089882-001,,ta mee maynrey ta mee maynrey,Ta mee maynrey. Ta mee maynrey.,0.34,5.71,asr,90,0.13,5.96
-089882-002,,mee trimshagh ta mee trimshagh,Mee trimshagh. Ta mee trimshagh.,20.86,26.62,asr,65,20.86,26.90
-089882-003,,by vie,By vie.,28.66,31.27,asr,36,28.66,31.55
-089882-004,,ta mee cummal ayns sostyn ta mee cummal ayns sostyn,Ta mee cummal ayns Sostyn. Ta mee cummal ayns Sostyn.,34.90,42.25,asr,97,34.69,42.47
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+089882-s001,,ta mee maynrey,Ta mee maynrey.,,0.33,1.44,asr,94,0.33,1.44
+089882-s002,,I'm happy.,I'm happy.,en,2.63,3.38,asr,,2.63,3.38
+089882-s003,,ta mee maynrey,Ta mee maynrey.,,4.60,5.71,asr,92,4.60,5.71
+089882-s004,,vel oo maynrey,Vel oo maynrey?,,7.79,8.78,asr,68,7.79,8.78
+089882-s005,,Are you happy?,Are you happy?,en,9.89,10.53,asr,,9.89,10.53
+089882-s006,,vel oo maynrey,Vel oo maynrey?,,11.92,12.73,asr,80,11.92,12.73
+089882-s007,,cha nel,Cha nel.,,14.36,15.17,asr,84,14.36,15.17
+089882-s008,,now,Now.,,16.31,16.82,asr,67,16.31,16.82
+089882-s009,,cha nel,Cha nel.,,17.84,18.50,asr,83,17.84,18.50
+089882-s010,,ta mee trimshagh,Ta mee trimshagh.,,20.65,22.12,asr,93,20.65,22.12
+089882-s011,,I'm sad.,I'm sad.,en,23.32,24.07,asr,,23.32,24.07
+089882-s012,,ta mee trimshagh,ta mee trimshagh.,,25.26,26.61,asr,84,25.26,26.61
+089882-s013,,cre'n fa,Cre'n fa?,,28.55,29.21,asr,70,28.55,29.21
+089882-s014,,Why?,Why?,en,30.76,31.27,asr,,30.76,31.27
+089882-s015,,cre'n fa,Cre'n fa?,,32.34,32.76,asr,60,32.34,32.76
+089882-s016,,ta mee cummal ayns sostyn,Ta mee cummal ayns Sostyn.,,34.89,36.69,asr,95,34.89,36.69
+089882-s017,,I live in England.,I live in England.,en,38.20,39.28,asr,,38.20,39.28
+089882-s018,,ta mee cummal ayns sostyn,Ta mee cummal ayns Sostyn.,,40.47,42.24,asr,95,40.47,42.24
+089882-s019,,Tammy Tegel.,Tammy Tegel.,en,44.11,45.01,asr,,44.11,45.01
+089882-s020,,I understand.,I understand.,en,46.21,47.26,asr,,46.21,47.26
+089882-s021,,Tammy Tegel.,Tammy Tegel.,en,48.28,49.12,asr,,48.28,49.12

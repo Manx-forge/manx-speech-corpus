@@ -1,13 +1,15 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-083471-001,,and now here as eunys,and now here as eunys,6.01,8.17,asr,78,5.80,8.39
-083471-002,,in the history of language the first ever broadcast,in the History of Language. The first ever broadcast,8.83,13.06,asr,72,8.62,13.25
-083471-003,,bulladyn yn gaelg sunday,bulladyn yn Gaelg Sunday,13.84,16.66,asr,82,13.69,16.88
-083471-004,,october jee from manx radio,"October, Jee from Manx Radio,",17.56,20.14,asr,72,17.35,20.33
-083471-005,,mysh geaishtagh rish radio manninagh voish doolish,mysh geaishtagh rish Radio Manninagh voish Doolish,20.95,31.15,asr,89,20.74,31.31
-083471-006,,ellan vannin jiu naight ny shiaghtin,Ellan Vannin jiu naight ny shiaghtin,31.18,35.29,asr,94,31.00,35.48
-083471-007,,er ny lhaih liorish doolish y karagher,"er ny lhaih liorish Doolish y Karagher,",35.95,38.08,asr,92,35.74,38.30
-083471-008,,the meoir-shee vannin shirrey oirr vaaish shenn ghooinney,The Meoir-shee Vannin. Shirrey oirr vaaish shenn ghooinney,40.27,44.11,asr,73,40.27,44.33
-083471-009,,ren tuittym ayns awin laksaa v'eh mainshter illiam red,ren tuittym ayns Awin Laksaa. V'eh Mainshter Illiam Red,44.68,48.76,asr,81,44.47,48.95
-083471-010,,voish agneash huitt eh,voish Agneash. Huitt eh,49.42,52.06,asr,64,49.18,52.07
-083471-011,,as eshyn gobbragh ayns magher faggys da,as eshyn gobbragh ayns magher faggys da.,52.54,55.06,asr,93,52.33,55.28
-083471-012,,bee feysht as baaish cummit ayns doolish jemayrt shoh cheet,Bee feysht as baaish cummit ayns Doolish. Jemayrt shoh cheet,56.17,60.04,asr,93,55.93,60.26
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+083471-s001,Speaker 1,"And now, here is a unique event in the history of our language.","And now, here is a unique event in the history of our language.",en,6.01,10.36,asr,,6.01,10.36
+083471-s002,Speaker 1,The first ever broadcast of a news bulletin in Gilg on Sunday the 11th of October 1970 from Manx Radio.,The first ever broadcast of a news bulletin in Gilg on Sunday the 11th of October 1970 from Manx Radio.,en,11.12,20.15,asr,,11.12,20.15
+083471-s003,Speaker 1,mish dy,Mish dy.,,20.95,21.32,asr,32,20.95,21.32
+083471-s004,Speaker 1,Douglas Farger is the reader.,Douglas Farger is the reader.,en,21.32,23.30,asr,,21.32,23.30
+083471-s005,Speaker 2,reesht,Reesht.,,27.46,27.64,asr,57,27.46,27.64
+083471-s006,Speaker 2,ta shiu geaishtagh rish radio manninagh voish doolish ellan vannin,Ta shiu geaishtagh rish Radio Manninagh voish Doolish Ellan Vannin.,,28.39,31.87,asr,93,28.39,31.87
+083471-s007,Speaker 2,shiu naight ny shiaghtin,Shiu naight ny shiaghtin,,33.19,35.29,asr,80,33.19,35.29
+083471-s008,Speaker 2,lhaih liorish doolish y karagher,lhaih liorish Doolish y Karagher.,,36.21,38.10,asr,96,36.21,38.10
+083471-s009,Speaker 2,the meoir-shee vannin shirrey oirr-vaaish shenn ghooinney,"The Meoir-shee Vannin, shirrey oirr-vaaish, shenn ghooinney",,40.36,44.11,asr,81,40.36,44.11
+083471-s010,Speaker 2,ren tuittym ayns awin laksaa,ren tuittym ayns awin Laksaa.,,44.68,46.30,asr,81,44.68,46.30
+083471-s011,Speaker 2,v'eh mainshter illiam red ve voish agneash,V'eh Mainshter Illiam red ve voish Agneash,,47.47,50.47,asr,72,47.47,50.47
+083471-s012,Speaker 2,yn awin as eshyn gobbragh ayns magher faggys da,"yn awin, as eshyn gobbragh ayns magher faggys da.",,52.00,55.09,asr,87,52.00,55.09
+083471-s013,Speaker 2,bee feysht as baaish cummit ayns doolish,Bee feysht as baaish cummit ayns Doolish.,,56.16,58.41,asr,93,56.16,58.41
+083471-s014,Speaker 2,jemayrt shoh cheet,Jemayrt shoh cheet,,58.65,60.06,asr,97,58.65,60.06

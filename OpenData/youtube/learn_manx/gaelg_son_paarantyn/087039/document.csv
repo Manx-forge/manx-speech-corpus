@@ -1,23 +1,58 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-087039-001,,vel oo aarloo time to go,Vel oo aarloo? Time to go?,13.09,18.85,asr,78,12.88,19.13
-087039-002,,traa dy gholl nish traa dy gholl nish,Traa dy gholl nish. Traa dy gholl nish.,20.32,24.76,asr,91,20.08,24.95
-087039-003,,jumper gansee,Jumper gansee.,39.43,46.06,asr,83,39.19,46.28
-087039-004,,braagyn breagyn,Braagyn Breagyn,51.88,55.90,asr,80,51.64,56.09
-087039-005,,hat ayd ayd,hat. Ayd ayd.,60.82,66.94,asr,36,60.58,67.13
-087039-006,,gloves laueanyn,Gloves laueanyn.,71.38,74.17,asr,90,71.14,74.36
-087039-007,,book bag pooar goll aye,Book bag pooar goll. Aye.,83.05,85.78,asr,68,82.81,86.00
-087039-008,,lhaih kishtey kirbyl,Lhaih. Kishtey kirbyl.,88.60,96.25,asr,83,88.48,96.44
-087039-009,,kishtey kirbyl cre mychione,Kishtey kirbyl. Cre mychione,98.50,107.20,asr,95,98.26,107.36
-087039-010,,cre mychione cre mychione dy,Cre mychione? Cre mychione dy?,109.81,118.72,asr,89,109.57,118.91
-087039-011,,cre mychione dy fansee hat,Cre mychione dy fansee? Hat?,120.55,126.31,asr,68,120.31,126.53
-087039-012,,cre mychione ayd cre mychione,Cre mychione ayd? Cre mychione?,127.33,131.95,asr,96,127.09,132.14
-087039-013,,cre mychione dty laueanyn cre mychione dty laueanyn,Cre mychione dty laueanyn? Cre mychione dty laueanyn?,138.79,142.93,asr,92,138.55,143.18
-087039-014,,back cre mychione,Back? Cre mychione,147.73,149.89,asr,90,147.49,150.11
-087039-015,,fockle aye cre mychione dy fockle lhaih,fockle? Aye. Cre mychione dy fockle? Lhaih?,150.85,154.72,asr,78,150.85,154.94
-087039-016,,cre mychione ny kishtey kirbyl cre mychione kishtey kirbyl,Cre mychione ny kishtey kirbyl? Cre mychione Kishtey kirbyl?,160.18,165.43,asr,93,159.94,165.62
-087039-017,,anmagh anmagh,Anmagh anmagh.,170.38,175.00,asr,78,170.17,175.22
-087039-018,,ta shin anmagh ta shin anmagh,Ta shin anmagh. Ta shin anmagh.,181.48,186.37,asr,79,181.24,186.62
-087039-019,,lhig dooin goll lhig dooin goll,"Lhig dooin goll, lhig dooin goll",191.92,196.39,asr,94,191.68,196.58
-087039-020,,lesh lhig dooin goll ta shin anmagh,"lesh, Lhig dooin goll. Ta shin anmagh",200.71,204.40,asr,93,200.50,204.59
-087039-021,,goll ta shin anmagh feer yerrey,goll. Ta shin anmagh. Feer yerrey.,206.74,213.70,asr,82,206.56,213.89
-087039-022,,fy yerrey,Fy yerrey.,217.00,217.57,asr,26,216.76,226.61
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+087039-s001,,Are you ready?,Are you ready?,en,7.57,8.29,asr,,7.57,8.29
+087039-s002,,vel oo aarloo,Vel oo aarloo?,,9.68,10.39,asr,94,9.68,10.39
+087039-s003,,vel oo aarloo,Vel oo aarloo?,,13.09,13.87,asr,86,13.09,13.87
+087039-s004,,Time to go now?,Time to go now?,en,18.23,19.43,asr,65,18.23,19.43
+087039-s005,,tra v'eh goll nish,Tra v'eh goll nish.,,20.30,21.59,asr,69,20.30,21.59
+087039-s006,,traa dy gholl nish,Traa dy gholl nish.,,23.40,24.72,asr,93,23.40,24.72
+087039-s007,,cuirt,Cuirt,,30.71,31.16,asr,14,30.71,31.16
+087039-s008,,cooat,cooat,,34.81,35.32,asr,88,34.81,35.32
+087039-s009,,jumper,Jumper.,,39.42,39.96,asr,54,39.42,39.96
+087039-s010,,gansee,Gansee,,42.67,43.36,asr,85,42.67,43.36
+087039-s011,,gansee,Gansee,,45.34,46.03,asr,89,45.34,46.03
+087039-s012,,Shoes.,Shoes.,en,50.28,50.97,asr,78,50.28,50.97
+087039-s013,,braagyn,Braagyn,,51.84,52.53,asr,44,51.84,52.53
+087039-s014,,braagyn,braagyn,,55.23,55.86,asr,81,55.23,55.86
+087039-s015,,hat ayd,hat ayd.,,60.81,62.16,asr,70,60.81,62.16
+087039-s016,,ed,Ed,,66.67,66.94,asr,18,66.67,66.94
+087039-s017,,gloves.,gloves.,en,71.34,71.91,asr,67,71.34,71.91
+087039-s018,,laueanyn,Laueanyn,,73.53,74.13,asr,89,73.53,74.13
+087039-s019,,laueanyn,laueanyn.,,77.55,78.12,asr,82,77.55,78.12
+087039-s020,,Big bang.,Big bang.,en,83.02,83.77,asr,30,83.02,83.77
+087039-s021,,goll,Goll.,,85.09,85.30,asr,68,85.09,85.30
+087039-s022,,Aye,Aye,en,85.30,85.78,asr,70,85.30,85.78
+087039-s023,,ny lhie,ny lhie.,,88.45,89.11,asr,50,88.45,89.11
+087039-s024,,Lunchbox.,Lunchbox.,en,93.33,93.87,asr,13,93.33,93.87
+087039-s025,,kishtey kirbyl,Kishtey Kirbyl.,,95.24,96.23,asr,94,95.24,96.23
+087039-s026,,kishtey kirbyl,Kishtey Kirbyl.,,98.50,99.52,asr,88,98.50,99.52
+087039-s027,,cre mychione the,Cre mychione the?,,106.32,107.31,asr,81,106.32,107.31
+087039-s028,,cre mychione da,Cre mychione da?,,109.82,110.87,asr,76,109.82,110.87
+087039-s029,,What about your jumper?,What about your jumper?,en,115.04,116.06,asr,,115.04,116.06
+087039-s030,,cre mychione dy ghansee,Cre mychione dy ghansee?,,117.51,119.31,asr,88,117.51,119.31
+087039-s031,,cre mychione dy phansee,Cre mychione dy phansee?,,120.53,122.22,asr,74,120.53,122.22
+087039-s032,,cre mychione dty ayd,Cre mychione dty ayd?,,127.34,128.45,asr,82,127.34,128.45
+087039-s033,,cre mychione ayd,Cre mychione ayd?,,131.30,132.38,asr,96,131.30,132.38
+087039-s034,,What about your gloves?,What about your gloves?,en,136.77,137.97,asr,,136.77,137.97
+087039-s035,,cre mychione dty laueanyn,Cre mychione dty laueanyn?,,138.76,140.11,asr,91,138.76,140.11
+087039-s036,,cre mychione dty laueanyn,Cre mychione dty laueanyn?,,141.62,142.91,asr,90,141.62,142.91
+087039-s037,,What about your boot back?,What about your boot back?,en,146.90,148.07,asr,,146.90,148.07
+087039-s038,,cre mychione,Cre mychione,,148.95,149.88,asr,96,148.95,149.88
+087039-s039,,dy fockle lhie,dy fockle lhie?,,150.58,151.51,asr,48,150.58,151.51
+087039-s040,,cre mychione dy fockle lhaih,Cre mychione dy fockle lhaih?,,152.66,154.70,asr,83,152.66,154.70
+087039-s041,,What about your lunchbox?,What about your lunchbox?,en,158.05,158.98,asr,,158.05,158.98
+087039-s042,,cre mychione ny chishtey kirbyl,Cre mychione ny chishtey kirbyl?,,160.17,161.91,asr,89,160.17,161.91
+087039-s043,,cre mychione ta kishtey kirbyl,Cre mychione ta kishtey kirbyl?,,163.59,165.39,asr,90,163.59,165.39
+087039-s044,,late anmagh,Late anmagh,mixed,169.16,171.03,asr,68,169.16,171.03
+087039-s045,,anmagh,anmagh.,,174.31,174.97,asr,94,174.31,174.97
+087039-s046,,We are light.,We are light.,en,179.86,180.82,asr,,179.86,180.82
+087039-s047,,ta shin anmagh,Ta shin anmagh.,,181.48,182.53,asr,93,181.48,182.53
+087039-s048,,ta shin anmagh,Ta shin anmagh,,185.16,186.36,asr,96,185.16,186.36
+087039-s049,,lesh,lesh.,,190.56,190.83,asr,62,190.56,190.83
+087039-s050,,lhig dooin goll,"Lhig dooin goll,",,191.91,192.75,asr,96,191.91,192.75
+087039-s051,,lhig dooin goll,lhig dooin goll.,,195.51,196.35,asr,95,195.51,196.35
+087039-s052,,"Let's go, we are late.","Let's go, we are late.",en,200.71,202.00,asr,,200.71,202.00
+087039-s053,,lhig dooin goll ta shin anmagh,"Lhig dooin goll, Ta shin anmagh",,202.83,204.39,asr,96,202.83,204.39
+087039-s054,,goll ta shin anmagh,goll ta shin anmagh.,,206.73,207.99,asr,96,206.73,207.99
+087039-s055,,Finally.,Finally.,en,211.72,212.47,asr,52,211.72,212.47
+087039-s056,,fy-yerrey,"Fy-yerrey,",,213.10,213.67,asr,83,213.10,213.67
+087039-s057,,fy-yerrey,"Fy-yerrey,",,216.99,217.56,asr,85,216.99,217.56

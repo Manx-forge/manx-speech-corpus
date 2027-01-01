@@ -1,15 +1,18 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-084769-001,,lessoon hoght-jeig lhaih queig,"lessoon hoght-jeig, lhaih queig",1.51,6.67,asr,94,1.30,6.92
-084769-002,,reading ren red ennagh agglagh taghyrt jesarn,"reading. Ren red ennagh agglagh taghyrt Jesarn,",7.63,13.54,asr,95,7.39,13.76
-084769-003,,ta ben enmyssit benainshter cubbon beaghey er y raad aym,"Ta ben enmyssit Benainshter Cubbon beaghey er y raad aym,",14.71,18.70,asr,94,14.50,18.89
-084769-004,,as ren yn thie eh goll er lhiam dy row ee gaarlaghey anjeeal tra ren yn carrey eck geamagh urree er y thalloo foin as,"as ren yn thie eh goll. Er lhiam dy row ee gaarlaghey anjeeal tra ren yn carrey eck geamagh urree er y thalloo foin. As,",19.21,29.44,asr,94,19.00,29.60
-084769-005,,as ren ee jarrood yn bee va mish cloie marish yn chuyr aym ayns y gharey ec y traa v'ayn,"as ren ee jarrood yn bee. Va mish cloie marish yn chuyr aym ayns y gharey ec y traa v'ayn,",29.20,36.13,asr,95,29.20,36.26
-084769-006,,as ren shin fakin jaagh ayns y thie,"as ren shin fakin jaagh ayns y thie,",36.61,39.13,asr,94,36.40,39.35
-084769-007,,ren yn chuyr aym geamagh as ren mish roie dys y thie,"ren yn chuyr aym geamagh, as ren mish roie dys y thie.",40.48,45.46,asr,94,40.24,45.68
-084769-008,,va benainshter cubbon mie dy liooar agh va'n kayt eck gys y chamyr-lhiabbagh as cha row ad abyl scapail,"Va Benainshter Cubbon mie dy liooar, agh va'n kayt eck gys y chamyr-lhiabbagh, as cha row ad abyl scapail.",46.57,54.04,asr,92,46.33,54.26
-084769-009,,myr shen ren mee drappal seose billey as ren mee fosley yn uinnag,"Myr shen ren mee drappal seose billey, as ren mee fosley yn uinnag.",54.97,59.83,asr,94,54.76,60.05
-084769-010,,ren yn kayt roie magh as scapail,Ren yn kayt roie magh as scapail.,60.82,63.04,asr,91,60.58,63.26
-084769-011,,t'eh licklee nagh row yn jishag as yn vummig feer vaynrey tra ren ad clashtyn cre ren mee agh va orrym jannoo red ennagh,T'eh licklee nagh row yn jishag as yn vummig feer vaynrey tra ren ad clashtyn cre ren mee agh va orrym jannoo red ennagh.,64.75,73.39,asr,94,64.54,73.58
-084769-012,,cha nel benainshter cubbon beaghey er y raad ain nish,Cha nel Benainshter Cubbon beaghey er y raad ain nish.,74.71,77.95,asr,93,74.47,78.17
-084769-013,,erlhiam dy ren yn mac ec cori ayns about wood ayns balley sallagh,Erlhiam dy ren yn mac ec cori ayns About Wood ayns Balley Sallagh.,78.67,83.20,asr,87,78.43,83.39
-084769-014,,ta mee red beg trimshagh agh shen yn eash,"Ta mee red beg trimshagh, agh shen yn eash",84.01,87.22,asr,94,83.80,87.41
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+084769-s001,,lessoon hoght-jeig,"lessoon hoght-jeig,",,1.51,2.92,asr,94,1.51,2.92
+084769-s002,,lesson eh hene,"lesson eh hene,",,3.60,4.56,asr,59,3.60,4.56
+084769-s003,,lhaih queig,lhaih queig,,5.46,6.66,asr,87,5.46,6.66
+084769-s004,,reading.,reading.,en,7.61,8.12,asr,83,7.61,8.12
+084769-s005,,ren red ennagh agglagh taghyrt jesarn,Ren red ennagh agglagh taghyrt Jesarn.,,10.43,13.55,asr,90,10.43,13.55
+084769-s006,,ta ben enmyssit benainshter cubbon beaghey er y raad aym as ren yn thie eck goll er-aile,"Ta ben enmyssit Benainshter Cubbon beaghey er y raad aym, as ren yn thie eck goll er-aile.",,14.71,21.37,asr,94,14.71,21.37
+084769-s007,,erlhiam dy row ee gaarlaghey anjeeal tra ren yn carrey eck geamagh urree er y thalloo foin as ren ee jarrood yn bee,"Erlhiam dy row ee gaarlaghey anjeeal tra ren yn carrey eck geamagh urree er y thalloo foin, as ren ee jarrood yn bee.",,22.52,30.93,asr,95,22.52,30.93
+084769-s008,,va mish cloie marish yn chuyr aym ayns y gharey ec y traa v'ayn as ren shin fakin jaagh ayns y thie,"Va mish cloie marish yn chuyr aym ayns y gharey ec y traa v'ayn, as ren shin fakin jaagh ayns y thie.",,32.43,39.12,asr,97,32.43,39.12
+084769-s009,,ren yn chuyr aym geamagh,"Ren yn chuyr aym geamagh,",,40.48,42.01,asr,97,40.48,42.01
+084769-s010,,as ren mish roie dys y thie,as ren mish roie dys y thie.,,43.45,45.46,asr,96,43.45,45.46
+084769-s011,,va benainshter cubbon mie dy liooar agh va'n kayt eck gys y chamyr-lhiabbagh as cha row ad abyl scapail,"Va Benainshter Cubbon mie dy liooar, agh va'n kayt eck gys y chamyr-lhiabbagh, as cha row ad abyl scapail.",,46.59,54.05,asr,93,46.59,54.05
+084769-s012,,myr shen ren mee drappal seose billey as ren mee fosley yn uinnag,"Myr shen ren mee drappal seose billey, as ren mee fosley yn uinnag.",,54.96,59.85,asr,96,54.96,59.85
+084769-s013,,ren yn kayt roie magh as scapail,Ren yn kayt roie magh as scapail.,,60.80,63.02,asr,91,60.80,63.02
+084769-s014,,t'eh licklee nagh row yn jishag dys yn vummig aym feer vaynrey tra ren ad clashtyn cre ren mee agh va orrym jannoo red ennagh,T'eh licklee nagh row yn jishag dys yn vummig aym feer vaynrey tra ren ad clashtyn cre ren mee agh va orrym jannoo red ennagh.,,64.76,73.37,asr,96,64.76,73.37
+084769-s015,,cha nel benainshter cubbon beaghey er y raad ain nish,Cha nel Benainshter Cubbon beaghey er y raad ain nish.,,74.71,77.95,asr,90,74.71,77.95
+084769-s016,,erlhiam dy ren yn mac ec cori ayns abbats wood ayns balley sallagh,Erlhiam dy ren yn mac ec cori ayns Abbats Wood ayns Balley Sallagh.,,78.65,83.21,asr,84,78.65,83.21
+084769-s017,,ta mee red beg trimshagh agh shen yn eash,"Ta mee red beg trimshagh, agh shen yn eash",,84.02,87.20,asr,94,84.02,87.20

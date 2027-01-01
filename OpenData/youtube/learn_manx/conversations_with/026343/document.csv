@@ -1,30 +1,36 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-026343-001,,nuy to speak as mayd one of the two,nuy to speak as mayd one of the two,13.63,16.27,asr,58,13.60,16.28
-026343-002,,yn giootyn,yn giootyn,17.62,22.87,asr,54,17.41,25.91
-026343-003,,ned maddrell dugal juan y kring john nane,"Ned Maddrell, Dugal, Juan y Kring, John Nane.",29.50,34.84,asr,87,29.32,35.06
-026343-004,,sorry nah the pay more extension to learn as that was actually set on learning manx actually toiggal interesting for us to say ny,"Sorry, nah the pay more extension to learn, as that was actually set on Learning Manx. Actually toiggal interesting for us to say ny",38.86,46.93,asr,50,37.48,47.06
-026343-005,,ned maddrell as shoh myr,"Ned Maddrell, as shoh myr",55.48,56.92,asr,71,52.51,57.53
-026343-006,,joan neen and they were completely dys yn karacteyr,"joan, Neen. And they were completely dys yn Karacteyr.",59.05,62.53,asr,54,58.84,62.66
-026343-007,,ned maddrell as moghrey the saintly karracteyr john neen was a great,"Ned Maddrell, as moghrey the Saintly Karracteyr. John Neen, was a great",63.73,68.59,asr,61,63.52,68.66
-026343-008,,carrey boayl,carrey boayl,69.55,74.71,asr,66,69.04,74.93
-026343-009,,mie but ned maddrell,"mie, but Ned Maddrell.",78.40,84.04,asr,90,78.16,84.23
-026343-010,,ned maddrell as cha nel much bigger well cabbilee,"Ned Maddrell, as cha nel much bigger well, cabbilee",96.70,100.66,asr,64,96.49,100.85
-026343-011,,with mysh with english with moir eddyr yn karacteyr,with mysh with English with moir eddyr yn Karacteyr.,108.07,112.12,asr,27,107.83,112.31
-026343-012,,gura mie mooar ayd mie dy liooar beggan mychione,"Gura mie mooar ayd, mie dy liooar, beggan mychione",115.06,122.38,asr,88,114.82,122.57
-026343-013,,ned maddrell as yn gaaue she aym,Ned Maddrell as yn Gaaue. She aym,123.37,126.76,asr,90,123.16,126.98
-026343-014,,ren goll mygeayrt marish breagagh as hug shin shilley er loayrt,"ren goll mygeayrt marish Breagagh, as hug shin shilley er loayrt,",127.96,132.16,asr,93,127.96,132.35
-026343-015,,as s'treih lhiam gra nagh nagh dug mee monney geill dou yn,as s'treih lhiam gra nagh nagh dug mee monney geill dou yn.,133.27,136.24,asr,86,133.15,136.37
-026343-016,,ren mee meeteil rish ned maddrell,Ren mee meeteil rish Ned Maddrell,138.61,141.52,asr,91,138.40,141.74
-026343-017,,keayrt ny ghaa dy jarroo as ren mee jannoo recortys jeh,"keayrt ny ghaa, dy jarroo, as ren mee jannoo recortys jeh,",143.59,146.68,asr,96,142.09,146.87
-026343-018,,as hug mee shilley er juan y kring,"as hug mee shilley er Juan y Kring,",147.34,149.98,asr,91,147.13,150.20
-026343-019,,agh cha row ad gollrish y cheilley agh,"agh cha row ad gollrish y cheilley, agh",151.60,156.88,asr,90,151.36,157.07
-026343-020,,va'n gaaue foddey ny shinney na v'eh doal tra hug mish,"va'n Gaaue foddey ny shinney na v'eh doal tra hug mish,",157.51,162.43,asr,89,157.30,162.62
-026343-021,,agh v'eh foast skibbyltey,"agh v'eh foast skibbyltey,",163.42,166.45,asr,83,163.18,166.64
-026343-022,,agh va ned feer feer chooyrtoil as,agh va Ned feer feer chooyrtoil as,167.47,171.28,asr,87,167.26,171.50
-026343-023,,t'eh laccal dy ve ny ghooinney mie dooinney mie v'ayn as sheeal as,"t'eh laccal dy ve ny ghooinney mie, Dooinney mie v'ayn as sheeal. As",171.94,175.90,asr,83,171.70,176.12
-026343-024,,va'n gaaue dy liooar agh v'eh,"va'n Gaaue dy liooar, agh v'eh",179.56,182.59,asr,94,178.63,182.84
-026343-025,,gra ta mish yn dooinney stroshey ayns mannin as dooinney skimmee ayns mannin as gra v'eh graihagh er gra reddyn scammyltagh t'ou toiggal,"gra, Ta mish yn dooinney stroshey ayns Mannin as dooinney skimmee ayns Mannin as gra, v'eh graihagh er gra reddyn scammyltagh t'ou toiggal.",184.51,194.56,asr,91,184.27,194.78
-026343-026,,as v'eh feer vie dy ve loayrt rishyn agh va gaelg eck er,As v'eh feer vie dy ve loayrt rishyn. Agh va Gaelg eck er,194.95,200.53,asr,94,194.77,200.75
-026343-027,,ned foddey ny share na'n gaelg ec y gaaue,Ned foddey ny share na'n Gaelg ec y Gaaue.,202.72,205.99,asr,90,202.48,206.18
-026343-028,,va'n baarle tushtagh dy mooar er y ghaelg as,Va'n Baarle tushtagh dy mooar er y Ghaelg as,207.07,210.07,asr,81,207.01,210.26
-026343-029,,va jees jeu deiney,va jees jeu deiney,211.27,213.28,asr,80,211.06,213.47
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+026343-s001,Speaker 1,"Brian, could you tell us a little bit about, say, the native speakers and maybe one or two of those that you met in, say, the 1950s?","Brian, could you tell us a little bit about, say, the native speakers and maybe one or two of those that you met in, say, the 1950s?",en,11.02,18.91,asr,,11.02,18.91
+026343-s002,Speaker 2,"Well, yes, I met a few of them, but I've got to say that at the time","Well, yes, I met a few of them, but I've got to say that at the time",en,19.99,25.72,asr,,19.99,25.72
+026343-s003,Speaker 2,I didn't meet anyone to a great extent except Ned Madrell and the gal.,I didn't meet anyone to a great extent except Ned Madrell and the gal.,en,26.95,31.27,asr,,26.95,31.27
+026343-s004,Speaker 2,juan y kring john nane,"Juan y Kring, John Nane.",,33.52,34.84,asr,85,33.52,34.84
+026343-s005,Speaker 2,"I'm sorry now I didn't pay more attention to a lot of this stuff because I was absolutely set on learning mags and I wasn't actually particularly interested, I'm forced to say, in the people.","I'm sorry now I didn't pay more attention to a lot of this stuff because I was absolutely set on learning mags and I wasn't actually particularly interested, I'm forced to say, in the people.",en,37.74,47.43,asr,,37.74,47.43
+026343-s006,Speaker 2,It may be amazing to say this now.,It may be amazing to say this now.,en,47.43,49.53,asr,,47.43,49.53
+026343-s007,Speaker 2,The two that I,The two that I,en,51.75,52.38,asr,,51.75,52.38
+026343-s008,Speaker 2,"knew to some extent, Ned Madrel, I saw much more often than John Neen, and they were completely different characters,","knew to some extent, Ned Madrel, I saw much more often than John Neen, and they were completely different characters,",en,53.88,62.70,asr,,53.88,62.70
+026343-s009,Speaker 2,"because Ned Madrel was more of a sort of saintly character, and John Neen was a great old character, you might say.","because Ned Madrel was more of a sort of saintly character, and John Neen was a great old character, you might say.",en,63.24,71.61,asr,,63.24,71.61
+026343-s010,Speaker 2,"Amazingly, I found out years after both were dead, he was actually good friends with an uncle of mine...","Amazingly, I found out years after both were dead, he was actually good friends with an uncle of mine...",en,71.61,78.69,asr,,71.61,78.69
+026343-s011,Speaker 1,All right.,All right.,en,78.54,79.08,asr,,78.54,79.08
+026343-s012,Speaker 2,biteil yn yn ny aanrys,"Biteil, yn, yn, ny aanrys.",,79.10,80.96,asr,37,79.10,80.96
+026343-s013,Speaker 2,"But Ned Madrel's Manx was better than John Neame's Manx, although both had their","But Ned Madrel's Manx was better than John Neame's Manx, although both had their",en,82.71,89.22,asr,,82.71,89.22
+026343-s014,Speaker 2,"supporters that were split the north and south, so it was quite neat that one was from the north, John Neame, one from the south.","supporters that were split the north and south, so it was quite neat that one was from the north, John Neame, one from the south.",en,90.57,96.09,asr,,90.57,96.09
+026343-s015,Speaker 2,Ned Madrel had a much bigger vocabulary and he had,Ned Madrel had a much bigger vocabulary and he had,en,97.53,101.85,asr,,97.53,101.85
+026343-s016,Speaker 2,"A structure in Manx that was nearer to the old language, whereas John Means Manx was much more influenced with English, but he was a more entertaining character.","A structure in Manx that was nearer to the old language, whereas John Means Manx was much more influenced with English, but he was a more entertaining character.",en,102.89,112.13,asr,,102.89,112.13
+026343-s017,Speaker 1,gura mie mooar ayd mie dy liooar,"Gura mie mooar ayd, mie dy liooar.",,115.07,116.36,asr,79,115.07,116.36
+026343-s018,Speaker 1,just insh dou beggan mychione ned maddrell as yn gaaue,Just insh dou beggan mychione Ned Maddrell as yn Gaaue.,,120.68,124.88,asr,96,120.68,124.88
+026343-s019,Speaker 2,she aym,She aym,,125.97,126.78,asr,50,125.97,126.78
+026343-s020,Speaker 2,ren goll mygeayrt marish breagagh as hug shin shilley er loayrtee dooghyssagh as streih lhiam gra nagh dug mee monney geill da'n chooid smoo,"ren goll mygeayrt marish Breagagh, as hug shin shilley er loayrtee dooghyssagh, as streih lhiam gra nagh dug mee monney geill da'n chooid smoo.",,127.98,137.37,asr,92,127.98,137.37
+026343-s021,Speaker 2,agh ren mee meeteil rish ned maddrell traan well keayrt ny ghaa dy jarroo as ren mee jannoo recortys jeh,"Agh ren mee meeteil rish Ned Maddrell traan well, keayrt ny ghaa, Dy jarroo, as ren mee jannoo recortys jeh,",,137.37,146.67,asr,92,137.37,146.67
+026343-s022,Speaker 2,as hug mee shilley er juan y kring keayrt ny ghaa neesht agh cha row ad gollrish y cheilley er cor erbee,"as hug mee shilley er Juan y Kring keayrt ny ghaa neesht, agh cha row ad gollrish y cheilley er cor erbee.",,147.31,154.40,asr,79,147.31,154.40
+026343-s023,Speaker 2,va,Va.,,155.06,155.15,asr,70,155.06,155.15
+026343-s024,Speaker 2,agh va'n gaaue foddey ny shinney na firrinagh as v'eh doal tra hug mish shilley er agh v'eh foast,"Agh va'n Gaaue foddey ny shinney na firrinagh as v'eh doal tra hug mish shilley er, agh v'eh foast",,156.62,164.51,asr,83,156.62,164.51
+026343-s025,Speaker 2,skibbylte dy liooar,skibbylte dy liooar.,,165.89,166.79,asr,67,165.89,166.79
+026343-s026,Speaker 2,va ned feer feer chooyrtoil as v'eh laccal dy ve ny ghooinney mie dooinney mie v'ayn as sheelt as sheelt as,"Va Ned feer feer chooyrtoil, as v'eh laccal dy ve ny ghooinney mie, dooinney mie v'ayn, as sheelt as sheelt, as",,168.65,176.99,asr,90,168.65,176.99
+026343-s027,Speaker 2,va'n gaaue dy liooar agh v'eh,"va'n Gaaue dy liooar, agh v'eh",,179.57,182.63,asr,97,179.57,182.63
+026343-s028,Speaker 2,gra ta mish yn dooinney stroshey ayns mannin as dooinney skimmee ayns mannin,"gra, Ta mish yn dooinney stroshey ayns Mannin as dooinney skimmee ayns Mannin",,184.51,190.39,asr,89,184.51,190.39
+026343-s029,Speaker 2,as gra v'eh graihagh er gra reddyn scammyltagh t'ou toiggal as,"as gra, v'eh graihagh, er gra reddyn scammyltagh t'ou toiggal, as",,190.75,195.28,asr,96,190.75,195.28
+026343-s030,Speaker 2,v'eh feer vie dy ve loayrt rishyn,v'eh feer vie dy ve loayrt rishyn.,,196.24,198.82,asr,97,196.24,198.82
+026343-s031,Speaker 2,agh va gaelg eck and,"Agh va Gaelg eck, and",,199.21,200.50,asr,94,199.21,200.50
+026343-s032,Speaker 2,ned foddey ny share na'n gaelg ec y gaaue as va'n baarle cur stiagh dy mooar er y gaelg ec y gaue agh va jees jeu,"Ned foddey ny share na'n Gaelg ec y Gaaue, As va'n Baarle cur stiagh dy mooar er y Gaelg ec y gaue, agh va jees jeu",,202.71,211.89,asr,86,202.71,211.89
+026343-s033,Speaker 2,deiney niartal son shickyrys,deiney niartal son shickyrys.,,212.94,214.41,asr,74,212.94,214.41
+026343-s034,Speaker 1,well gura mie mooar y greeishman,"Well, gura mie mooar y greeishman",,214.98,216.24,asr,62,214.98,216.24
+026343-s035,Speaker 2,dy ve,Dy ve,,216.54,216.87,asr,78,216.54,216.87

@@ -1,8 +1,16 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-085370-001,,vel oo goll dys rhumsaa ghooinney,Vel oo goll dys Rhumsaa? Ghooinney?,0.37,2.68,asr,96,0.13,2.90
-085370-002,,vel oo goll dys rhumsaa whooinney,Vel oo goll dys Rhumsaa? Whooinney?,6.82,9.16,asr,81,6.58,9.41
-085370-003,,ta mee goll dys doolish cha nel ta mee goll dys doolish,"Ta mee goll dys Doolish. Cha nel, Ta mee goll dys Doolish.",11.98,20.62,asr,92,11.77,20.81
-085370-004,,vel oo goll dys y traie ayns doolish,Vel oo goll dys y traie? Ayns Doolish.,21.58,24.34,asr,96,21.34,24.53
-085370-005,,goll into the beach in douglas goll dys y traie ayns doolish,Goll into the beach in Douglas. Goll dys y traie. Ayns Doolish.,25.45,30.94,asr,83,25.39,31.13
-085370-006,,ta mee goll dys y traie yes,Ta mee goll dys y traie. Yes.,33.43,36.67,asr,94,33.19,36.89
-085370-007,,going to the beach ta mee goll dys y traie,"Going to the Beach, ta mee goll dys y traie.",37.24,41.53,asr,78,37.18,41.75
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+085370-s001,,vel oo goll dys rhumsaa ghooinney,Vel oo goll dys Rhumsaa ghooinney?,,0.39,2.67,asr,96,0.39,2.67
+085370-s002,,Are you goll in the Ramsey Yesir?,Are you goll in the Ramsey Yesir?,en,3.60,5.61,asr,30,3.60,5.61
+085370-s003,,vel oo goll dys rhumsaa ghooinney,Vel oo goll dys Rhumsaa ghooinney?,,6.83,9.17,asr,78,6.83,9.17
+085370-s004,,cha nel,Cha nel.,,10.41,11.19,asr,70,10.41,11.19
+085370-s005,,ta mee goll dys doolish,Ta mee goll dys Doolish.,,11.98,13.78,asr,95,11.98,13.78
+085370-s006,,"No, I am going to Douglas.","No, I am going to Douglas.",en,14.71,17.56,asr,,14.71,17.56
+085370-s007,,and now ta mee goll dys doolish,"And now, ta mee goll dys Doolish.",mixed,18.25,20.62,asr,91,18.25,20.62
+085370-s008,,vel oo goll dys y traie,Vel oo goll dys y traie?,,21.58,23.14,asr,96,21.58,23.14
+085370-s009,,ayns doolish,Ayns Doolish.,,23.23,24.34,asr,96,23.23,24.34
+085370-s010,,Are you going to the beach in Douglas?,Are you going to the beach in Douglas?,en,25.16,27.44,asr,,25.16,27.44
+085370-s011,,vel oo goll dys y traie,Vel oo goll dys y traie?,,28.43,29.90,asr,90,28.43,29.90
+085370-s012,,ayns doolish,Ayns Doolish?,,29.96,30.95,asr,96,29.96,30.95
+085370-s013,,ta mee goll dys y traie,Ta mee goll dys y traie.,,33.43,34.99,asr,97,33.43,34.99
+085370-s014,,"Yes, I'm going to the beach.","Yes, I'm going to the beach.",en,36.24,37.98,asr,,36.24,37.98
+085370-s015,,ta ta mee goll dys y traie,"Ta, Ta mee goll dys y traie.",,39.16,41.53,asr,94,39.16,41.53

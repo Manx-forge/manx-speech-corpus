@@ -1,4 +1,5 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-sps-42317-000001,,va mee my charrey da dooinney,Va mee my charrey da dooinney,2.47,5.50,asr,94,2.26,5.78
-sps-42317-000002,,ardghooagh son v'eh er y chellveeish ayns ny bleeantyn,"ardghooagh, son v'eh er y chellveeish ayns ny bleeantyn",7.75,12.37,asr,89,7.54,12.59
-sps-42317-000003,,kiare feed as jeih agh hooar eh baase er y gherrid,"kiare feed as jeih, agh hooar eh baase er y gherrid.",13.18,17.98,asr,92,12.97,18.17
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+sps-42317-s001,,va mee my charrey da dooinney,Va mee my charrey da dooinney,,2.48,5.51,asr,96,2.48,5.51
+sps-42317-s002,,ardghooagh son v'eh er y chellveeish ayns ny bleeantyn,"ardghooagh, son v'eh er y chellveeish ayns ny bleeantyn",,7.75,12.37,asr,93,7.75,12.37
+sps-42317-s003,,care feed as jai,Care feed as Jai.,mixed,13.20,14.64,asr,,13.20,14.64
+sps-42317-s004,,agh hooar eh baase er y gherrid,Agh hooar eh baase er y gherrid.,,15.72,17.97,asr,94,15.72,17.97

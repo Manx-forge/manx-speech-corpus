@@ -1,25 +1,36 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-01096971-001,,ny hesheree yn tashtey,"ny Hesheree, Yn Tashtey,",0.22,2.74,asr,90,0.04,2.93
-01096971-002,,yn tashtey the department of community culture and leshey,"Yn Tashtey, The Department of Community Culture and Leshey,",3.79,8.41,asr,59,3.58,8.60
-01096971-003,,rheynn co-phobble cultoor as,Rheynn co-phobble cultoor as,8.95,11.20,asr,92,8.74,11.39
-01096971-004,,rheynn cho phobble cultoor as sock,rheynn cho phobble cultoor as sock,12.16,14.56,asr,77,11.92,14.60
-01096971-005,,vec yn ollick development rheynn lhiasaghey tarmaynagh,Vec yn Ollick Development. Rheynn Lhiasaghey Tarmaynagh,16.39,20.53,asr,73,16.12,20.72
-01096971-006,,thalmaynagh department of edshyn yn children,Thalmaynagh Department of Edshyn yn Children.,22.09,25.36,asr,50,21.85,25.58
-01096971-007,,rheynn ynsee as paitchyn rheynn ynsee as paitchyn,"Rheynn ynsee as Paitchyn, Rheynn ynsee as paitchyn",26.08,29.77,asr,94,25.87,29.99
-01096971-008,,cultoor ram chymmyltagh bee as eirinys,cultoor. Ram chymmyltagh bee as eirinys,32.59,36.07,asr,70,31.66,36.26
-01096971-009,,veih'n chymmyltagh bee as er y neesht,"veih'n chymmyltagh bee, as er y neesht.",36.58,38.86,asr,85,36.55,39.05
-01096971-010,,rheynn slaynt rheynn slaynt,"Rheynn slaynt, Rheynn slaynt",41.02,43.60,asr,95,39.70,43.79
-01096971-011,,as rheynn cooishyn sthie rheynn cooishyn sthie,"as Rheynn cooishyn sthie, Rheynn cooishyn sthie,",45.46,49.39,asr,88,45.25,49.61
-01096971-012,,pinterest rheynn buntroggalys rheynn buntroggalys,Pinterest. Rheynn Buntroggalys. Rheynn Buntroggalys.,50.89,55.48,asr,80,50.83,55.73
-01096971-013,,rheynn kiarail y theay rheynn kiarail y theay,"Rheynn kiarail y theay, Rheynn kiarail y theay.",58.60,61.84,asr,95,58.39,62.06
-01096971-014,,jees ec yn oik yn ard-scrudeyr oik yn ard-scrudeyr,Jees ec yn Oik yn Ard-scrudeyr Oik yn Ard-scrudeyr,62.56,67.39,asr,86,62.35,67.58
-01096971-015,,water's soorid authority lught-reill ushtey son aegys lught-reill ushtey son aegys,Water's soorid Authority. Lught-reill ushtey son aegys. Lught-reill Ushtey son aegys.,68.05,74.65,asr,81,67.84,74.90
-01096971-016,,shirveish pryssoon ellan vannin shirveish pryssoon ellan vannin,Shirveish pryssoon Ellan Vannin. Shirveish pryssoon Ellan Vannin.,78.01,82.00,asr,94,76.75,82.22
-01096971-017,,manx is shirveish mooghey as sauail ellan vannin shirveish mooghey as sauail ellan vannin of man probation service shirveish prowal,Manx is Shirveish mooghey as sauail Ellan Vannin. Shirveish mooghey as sauail Ellan Vannin of Man Probation Service. Shirveish Prowal,83.17,93.28,asr,86,82.96,93.47
-01096971-018,,prowal kyndee ellan vannin shirveish prowal kyndee ellan vannin,prowal kyndee Ellan Vannin. Shirveish prowal kyndee Ellan Vannin.,93.13,97.21,asr,90,93.13,97.46
-01096971-019,,the plannyn unnid plannal son gear cheimyn as coadey theayagh,The plannyn Unnid plannal son gear cheimyn as coadey theayagh.,98.35,103.63,asr,88,98.35,103.85
-01096971-020,,unnid plannal son gheay cheimyn as coadey theayagh,Unnid plannal son gheay cheimyn as coadey theayagh.,104.26,107.29,asr,91,104.02,107.51
-01096971-021,,keayrt ayns division fo rheynn eddyrinsh fo rheynn eddyrinsh,Keayrt ayns Division fo Rheynn Eddyrinsh fo Rheynn Eddyrinsh,108.61,112.84,asr,82,108.58,113.03
-01096971-022,,offis oik yn ard-sheckter oik yn ard-sheckter,"Offis. Oik yn Ard-sheckter, Oik yn Ard-sheckter",114.70,118.51,asr,91,114.46,118.70
-01096971-023,,meoiryn shee ellan vannin meoiryn shee ellan vannin,Meoiryn Shee Ellan Vannin. Meoiryn Shee Ellan Vannin.,120.79,123.88,asr,84,119.50,124.10
-01096971-024,,commission barrantys shirveish y reiltys barrantys shirveish y reiltys,Commission. Barrantys Shirveish y Reiltys. Barrantys Shirveish y Reiltys.,124.99,129.79,asr,92,124.78,129.98
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+01096971-s001,,The Treasury,The Treasury,en,0.24,0.96,asr,,0.24,0.96
+01096971-s002,,yn tashtey,"Yn Tashtey,",,2.00,2.75,asr,94,2.00,2.75
+01096971-s003,,yn tashtey,"Yn Tashtey,",,3.80,4.52,asr,92,3.80,4.52
+01096971-s004,,the department of community culture and leisure rheynn co-phobble cultoor as soccer co-phobble cultoor as soccer,"The Department of Community, Culture and Leisure Rheynn co-phobble cultoor as Soccer Co-phobble cultoor as Soccer",mixed,6.06,14.79,asr,92,6.06,14.79
+01096971-s005,,The Department of Economic Development,The Department of Economic Development,en,15.82,17.62,asr,,15.82,17.62
+01096971-s006,,rheynn lhiasaghey tarmaynagh rheynn lhiasaghey tarmaynagh,"Rheynn Lhiasaghey Tarmaynagh, Rheynn Lhiasaghey Tarmaynagh,",,18.56,22.85,asr,58,18.56,22.85
+01096971-s007,,The Department of Education and Children.,The Department of Education and Children.,en,23.52,25.32,asr,,23.52,25.32
+01096971-s008,,rheynn ynsee as paitchyn rheynn ynsee as paitchyn,"Rheynn ynsee as Paitchyn, Rheynn ynsee as paitchyn.",,26.09,29.77,asr,94,26.09,29.77
+01096971-s009,,the department of environment food and agriculture,the department of environment food and agriculture,en,30.43,33.05,asr,,30.43,33.05
+01096971-s010,,Bee as rein schumeltacht b azernius the department of health rein slent,Bee as rein schumeltacht b azernius the department of health rein slent,en,34.78,41.80,asr,95,34.78,41.80
+01096971-s011,,rein slent the department of home affairs rein cooishyn sthie stai,rein slent the department of home affairs rein cooishyn sthie stai,en,42.77,49.40,asr,94,42.77,49.40
+01096971-s012,,The Department of Infrastructure.,The Department of Infrastructure.,en,50.21,51.71,asr,,50.21,51.71
+01096971-s013,,Ryan Bunn-Troglis.,Ryan Bunn-Troglis.,en,52.19,53.54,asr,,52.19,53.54
+01096971-s014,,Ryan Bunn-Troglis.,Ryan Bunn-Troglis.,en,54.05,55.49,asr,,54.05,55.49
+01096971-s015,,The Department of Social Care,The Department of Social Care,en,56.45,58.01,asr,,56.45,58.01
+01096971-s016,,rheynn kiarail y theay rheynn kiarail y theay,"Rheynn kiarail y theay, Rheynn kiarail y Theay",,58.62,61.83,asr,95,58.62,61.83
+01096971-s017,,jees ec yn,Jees ec yn,,62.58,63.06,asr,75,62.58,63.06
+01096971-s018,,oik yn ard-scrudeyr oik yn ard-scrudeyr,"Oik yn Ard-scrudeyr, Oik yn Ard-scrudeyr,",,64.20,67.41,asr,94,64.20,67.41
+01096971-s019,,water's soorid authority lught-reill ushtey son aegys lught-reill ushtey son aegys,"Water's soorid Authority, Lught-reill Ushtey son Aegys, Lught-reill Ushtey son Aegys,",,68.05,74.65,asr,82,68.05,74.65
+01096971-s020,,Island Prison Service.,Island Prison Service.,en,76.03,77.23,asr,73,76.03,77.23
+01096971-s021,,shirveish pryssoon ellan vannin,Shirveish pryssoon Ellan Vannin.,,78.01,79.93,asr,96,78.01,79.93
+01096971-s022,,shirveish pryssoon ellan vannin,Shirveish pryssoon Ellan Vannin.,,80.17,82.00,asr,96,80.17,82.00
+01096971-s023,,Illiam and Probation Service.,Illiam and Probation Service.,en,82.98,84.63,asr,59,82.98,84.63
+01096971-s024,,shirveish mooghey as sauail ellan vannin,Shirveish mooghey as sauail Ellan Vannin.,,85.08,87.42,asr,96,85.08,87.42
+01096971-s025,,shirveish mooghey as sauail ellan vannin,Shirveish mooghey as sauail Ellan Vannin.,,87.78,90.12,asr,96,87.78,90.12
+01096971-s026,,Illiam and Probation Service.,Illiam and Probation Service.,en,90.63,92.10,asr,72,90.63,92.10
+01096971-s027,,shirveish prowal kyndee ellan vannin,Shirveish prowal kyndee Ellan Vannin.,,92.31,94.59,asr,96,92.31,94.59
+01096971-s028,,shirveish prowal kyndee ellan vannin,Shirveish prowal kyndee Ellan Vannin.,,95.01,97.20,asr,96,95.01,97.20
+01096971-s029,,emerency plannyn unnid plannal son ghaa cheimyn as coadey theayagh,Emerency Plannyn Unnid plannal son ghaa cheimyn as coadey theayagh.,,97.88,103.64,asr,89,97.88,103.64
+01096971-s030,,unnid plannal son ghaa cheimyn as coadey theayagh community division fo rheynn eddyrinsh fo rheynn eddyrinsh,"Unnid plannal son ghaa cheimyn as coadey theayagh Community Division Fo Rheynn Eddyrinsh, Fo Rheynn Eddyrinsh",,104.24,112.82,asr,65,104.24,112.82
+01096971-s031,,topics offis oik yn ard-sheckter oik yn ard-sheckter,"Topics Offis Oik yn Ard-sheckter, Oik yn Ard-sheckter",,113.64,118.53,asr,85,113.64,118.53
+01096971-s032,,obbyrlhie meoiryn-shee ellan vannin,Obbyrlhie Meoiryn-shee Ellan Vannin.,,119.98,122.20,asr,67,119.98,122.20
+01096971-s033,,meoiryn-shee ellan vannin service commission,Meoiryn-shee Ellan Vannin Service Commission.,,122.56,125.44,asr,88,122.56,125.44
+01096971-s034,,barrantys shirveish y reiltys,Barrantys Shirveish y Reiltys.,,125.68,127.51,asr,95,125.68,127.51
+01096971-s035,,barrantys shirveish y reiltys,Barrantys Shirveish y Reiltys,,127.93,129.79,asr,96,127.93,129.79

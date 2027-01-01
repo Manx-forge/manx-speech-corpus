@@ -1,4 +1,7 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-sps-42159-000001,,erlhiams nagh vel mee son ginsh da,Erlhiams nagh vel mee son ginsh da,1.66,4.27,asr,87,1.45,4.49
-sps-42159-000002,,corys coearrooder craad yinnin follaghey dy beagh irree-seose ny coearrooderyn ayn,corys coearrooder. Craad yinnin follaghey? Dy beagh irree-seose ny coearrooderyn ayn.,6.94,13.12,asr,83,6.73,13.31
-sps-42159-000003,,ta shen sheeanal gollrish eie atchimagh da'n,Ta shen sheeanal gollrish eie atchimagh da'n,13.69,17.02,asr,87,13.48,17.24
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+sps-42159-s001,,erlhiams nagh vel mee son ginsh da ny,Erlhiams nagh vel mee son ginsh da ny,,1.65,4.98,asr,80,1.65,4.98
+sps-42159-s002,,chorus co-editor,Chorus Co-editor.,mixed,6.97,8.11,asr,,6.97,8.11
+sps-42159-s003,,craad yinnin follaghey dy beagh irree seose ny coearrooderyn ayn,Craad yinnin follaghey dy beagh irree seose ny coearrooderyn ayn?,,9.18,13.11,asr,88,9.18,13.11
+sps-42159-s004,,ta shen sheeanal gollrish aye,Ta shen sheeanal gollrish Aye.,,13.71,15.24,asr,88,13.71,15.24
+sps-42159-s005,,atchimagh dy insh yn irriney,Atchimagh dy insh yn irriney.,,16.15,17.86,asr,54,16.15,17.86
+sps-42159-s006,,cha nel mee son ginsh da cuirreyder,Cha nel mee son ginsh da cuirreyder,,19.68,21.48,asr,87,19.68,21.48

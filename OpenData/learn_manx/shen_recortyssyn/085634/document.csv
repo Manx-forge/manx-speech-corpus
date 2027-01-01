@@ -1,21 +1,34 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-085634-001,,she pronnag vraew accryssagh veshyn,She pronnag vraew accryssagh veshyn,1.39,3.43,asr,84,1.18,3.65
-085634-002,,beg ny lhie er duillag ayns soilshey ny heayst,beg ny lhie er duillag ayns soilshey ny heayst.,5.50,8.05,asr,91,5.29,8.27
-085634-003,,dirree yn ghrian moghrey jedoonee dy row as polt,"Dirree yn ghrian, moghrey Jedoonee dy row as polt,",9.73,12.91,asr,78,9.46,13.13
-085634-004,,haink praddag feer veg as feer accryssagh my chassyn oo,Haink praddag feer veg as feer accryssagh my chassyn oo.,13.60,16.54,asr,91,13.36,16.55
-085634-005,,ghow eh toshiaght er jeeaghyn son bee trooid,"Ghow eh toshiaght er jeeaghyn son bee trooid,",18.10,21.91,asr,94,17.89,22.10
-085634-006,,agh va accrys fo jeeaghyn trooid daa feer,"Agh va accrys fo jeeaghyn trooid daa feer,",23.68,28.15,asr,76,23.50,28.25
-085634-007,,agh va accyrys foalseyder trooid tree bulladyn jecrean,"agh va accyrys foalseyder trooid tree bulladyn Jecrean,",29.38,34.51,asr,82,29.20,34.73
-085634-008,,agh va accrys fo jeeaghyn trooid kiare sooghyn-thallooin jardain,"agh va accrys fo jeeaghyn trooid kiare sooghyn-thallooin jardain,",35.26,40.78,asr,92,35.05,41.00
-085634-009,,agh va accrys fo jeeaghyn trooid queig orrin jeheiney,Agh va accrys fo jeeaghyn trooid queig orrin Jeheiney.,41.53,46.24,asr,91,41.32,46.46
-085634-010,,agh va accyrys fo un verreen shocklaid un focklyn key-riojey un veer dy chaashey elveeishagh un veer,Agh va accyrys fo un verreen Shocklaid un focklyn key-riojey. Un veer dy chaashey elveeishagh. Un veer,47.02,57.07,asr,94,46.81,57.29
-085634-011,,beaynrey cho armee un vaidjey millish un veer ta shillish un phronnag un fin as un veer dy vel yn ushtey jesarn va chingys ghailley er,"beaynrey cho armee, un vaidjey millish. Un veer ta shillish, un phronnag, un fin, as un veer dy vel yn ushtey Jesarn va chingys Ghailley. Er",56.89,67.18,asr,92,56.89,67.37
-085634-012,,yn oie shen she jedoonee va'n nah laa reesht,yn oie shen. She Jedoonee va'n nah laa reesht,67.21,71.26,asr,90,66.97,71.42
-085634-013,,jeeaghyn trooid un duillag glass as v'eh gennaghtyn ny share lurg shen,"jeeaghyn trooid un duillag glass, as v'eh gennaghtyn ny share lurg shen.",72.04,76.15,asr,87,71.83,76.37
-085634-014,,cha nee pronnag accryssagh veshyn ny yei shen,"Cha nee pronnag accryssagh, Veshyn, ny yei shen,",77.44,79.90,asr,88,77.23,80.12
-085634-015,,as cha nee pronnag veg veshyn ny yei shen,as cha nee pronnag veg. Veshyn ny yei shen.,80.68,83.02,asr,88,80.47,83.24
-085634-016,,she praddag feayr as rouyr veshyn,She praddag feayr as rouyr veshyn.,83.59,85.81,asr,77,83.38,86.03
-085634-017,,ren eh thie beg enmyssit cruin mygeayrt-y-mysh,Ren eh thie beg enmyssit cruin mygeayrt-y-mysh.,87.07,89.80,asr,86,86.83,89.99
-085634-018,,hannee eh sthie son ny smoo na daa shiaghtin,Hannee eh sthie son ny smoo na daa shiaghtin.,90.49,92.83,asr,88,90.28,93.05
-085634-019,,eisht ren eh shugyr towl ayns y choon glack eh magh,"Eisht ren eh shugyr towl ayns y choon glack eh magh,",93.82,97.18,asr,72,93.61,97.37
-085634-020,,as she feaillaghyn aalin veshyn,as she feaillaghyn aalin veshyn,97.66,99.85,asr,78,97.48,100.07
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+085634-s001,,she pronnag vraew accryssagh veshyn,She pronnag vraew accryssagh veshyn,mixed,1.40,3.41,asr,80,1.40,3.41
+085634-s002,,ny lhie er duillag ayns soilshey ny heayst,ny lhie er duillag ayns soilshey ny heayst.,,5.77,8.05,asr,96,5.77,8.05
+085634-s003,,kirree y ghrian,Kirree y ghrian.,,9.68,10.40,asr,67,9.68,10.40
+085634-s004,,moghrey jedoonee dy row as polt,"Moghrey Jedoonee dy row as polt,",,10.76,12.92,asr,96,10.76,12.92
+085634-s005,,haink praddag feer veg as feer accryssagh,haink praddag feer veg as feer accryssagh.,,13.60,15.82,asr,87,13.60,15.82
+085634-s006,,my chassyn oo,My chassyn oo,,15.82,16.57,asr,95,15.82,16.57
+085634-s007,,toshiaght er jeeaghyn son bee,toshiaght er jeeaghyn son bee,,18.42,19.95,asr,93,18.42,19.95
+085634-s008,,trooid un ooyl jelhein,trooid un ooyl Jelhein,,21.58,22.87,asr,59,21.58,22.87
+085634-s009,,boght,boght.,,23.71,23.92,asr,59,23.71,23.92
+085634-s010,,va accyrys foalseyryn,Va accyrys foalseyryn,,23.92,25.18,asr,62,23.92,25.18
+085634-s011,,trooid daa feer jemayrt,"trooid daa feer Jemayrt,",,27.12,28.71,asr,94,27.12,28.71
+085634-s012,,agh va accyrys foalseyryn,agh va accyrys foalseyryn,,29.38,31.09,asr,73,29.38,31.09
+085634-s013,,trooid tree bulladyn jecrean,trooid tree bulladyn Jecrean.,,32.84,34.52,asr,77,32.84,34.52
+085634-s014,,agh va accyrys foalseyder,"Agh va accyrys foalseyder,",,35.27,36.83,asr,63,35.27,36.83
+085634-s015,,jeeagh trooid kiare sooghyn thallooin jardain,"jeeagh trooid kiare sooghyn thallooin jardain,",,38.32,40.78,asr,82,38.32,40.78
+085634-s016,,agh va accyrys foalseyryn,Agh va accyrys foalseyryn,,41.51,42.98,asr,63,41.51,42.98
+085634-s017,,geay trooid queig orrinjyn jeheiney,geay trooid queig orrinjyn Jeheiney.,,44.44,46.24,asr,73,44.44,46.24
+085634-s018,,agh va accyrys foalseyder,Agh va accyrys foalseyder,,47.03,48.50,asr,66,47.03,48.50
+085634-s019,,un verreen shocklaid un focklyn key-riojey,"un verreen shocklaid, un focklyn key-riojey.",,50.37,54.00,asr,94,50.37,54.00
+085634-s020,,un veer dy chaashey elveeishagh un veer dy cho armee,"Un veer dy chaashey elveeishagh, Un veer dy cho armee.",,54.48,57.81,asr,96,54.48,57.81
+085634-s021,,un vaidjey millish un veer dy feie hillish,"Un vaidjey millish, Un veer dy feie hillish.",,58.20,61.17,asr,90,58.20,61.17
+085634-s022,,un phronnag un fin as un veer dy vel yn ushtey jesarn va chingys ghailley,"Un phronnag, Un fin, as un veer dy vel yn ushtey Jesarn va chingys Ghailley.",,61.50,66.96,asr,95,61.50,66.96
+085634-s023,,er yn oie shen,Er yn oie shen.,,66.96,67.83,asr,97,66.96,67.83
+085634-s024,,she jedoonee va'n nah laa reesht,She Jedoonee va'n nah laa reesht,,69.27,71.22,asr,88,69.27,71.22
+085634-s025,,jeeaghyn trooid un duillag glass as v'eh gennaghtyn ny share lurg shen,"jeeaghyn trooid un duillag glass, as v'eh gennaghtyn ny share lurg shen.",,72.05,76.13,asr,87,72.05,76.13
+085634-s026,,cha nee pronnag accryssagh,Cha nee pronnag accryssagh.,,77.44,78.94,asr,83,77.44,78.94
+085634-s027,,eshyn ny yei shen,"Eshyn ny yei shen,",,78.94,79.93,asr,81,78.94,79.93
+085634-s028,,as cha nee praddag veg veshyn ny yei shen,"as cha nee praddag veg veshyn, Ny yei shen,",,80.68,83.02,asr,91,80.68,83.02
+085634-s029,,she praddag feayr as rouyr veshyn,she praddag feayr as rouyr veshyn.,,83.59,85.81,asr,81,83.59,85.81
+085634-s030,,ren eh thie beg enmyssit cruin mygeayrt-y-mysh,"Ren eh thie beg enmyssit Cruin mygeayrt-y-mysh,",,87.06,89.78,asr,88,87.06,89.78
+085634-s031,,halleeyn sthie son ny smoo na daa shiaghtin,halleeyn sthie son ny smoo na daa shiaghtin.,,90.48,92.85,asr,85,90.48,92.85
+085634-s032,,eisht ren eh shugyr towl ayns y chooyn,Eisht ren eh shugyr towl ayns y chooyn,,93.82,95.74,asr,66,93.82,95.74
+085634-s033,,glackey magh as she feaillaghyn aalin veshyn,"glackey magh, as she feaillaghyn aalin veshyn",,96.40,99.85,asr,77,96.40,99.85

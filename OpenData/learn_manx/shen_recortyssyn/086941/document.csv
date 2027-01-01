@@ -1,17 +1,25 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-086941-000017,,kerroo lessoon jeig ta drogh earish ayn jiu nagh vel,"kerroo lessoon jeig. Ta drogh earish ayn jiu, nagh vel?",0.37,5.59,asr,91,0.16,5.81
-086941-000018,,dy jarroo fliugh as rastagh,"Dy jarroo, fliugh as rastagh.",6.49,9.25,asr,92,5.98,9.44
-086941-000019,,s'atchimagh va'n oie riyr,S'atchimagh va'n oie riyr,10.18,12.13,asr,82,9.97,12.44
-086941-000020,,neesht va sheidey creoi fudnyhoie,"neesht. Va sheidey creoi fudnyhoie,",12.76,16.69,asr,63,12.55,16.94
-086941-000021,,cha row monney cadley ayms va'n thie ain ooilley y craa,"cha row monney cadley ayms. Va'n thie ain ooilley y craa,",17.77,23.05,asr,91,17.56,23.33
-086941-000022,,as va ram fliaghey jeant neesht,as va ram fliaghey jeant neesht.,24.43,26.44,asr,95,24.22,26.66
-086941-000023,,va ceau trome feiy'n laa,Va ceau trome feiy'n laa.,27.55,29.65,asr,83,27.31,29.87
-086941-000024,,cha nel shin rey rish noadyr,Cha nel shin rey rish noadyr.,30.76,32.98,asr,87,30.55,33.17
-086941-000025,,ta'n gless tuittym foast as ta'n gheay girree reesht ta'n ayr baggyrt rish dorrin,"Ta'n gless tuittym foast, as ta'n gheay girree reesht. Ta'n Ayr baggyrt rish dorrin,",34.09,41.47,asr,90,33.88,41.69
-086941-000026,,as lurg shen tooilley fliaghey,as lurg shen tooilley fliaghey.,42.55,45.25,asr,94,42.34,45.47
-086941-000027,,jeeagh eh ny bodjallyn shid cho doo as dorraghey as yn oie hene,"Jeeagh eh ny bodjallyn shid cho doo as dorraghey, As yn oie hene.",46.18,51.28,asr,90,45.94,51.53
-086941-000028,,cuin adsmayd jerkal rish caghlaa,Cuin adsmayd jerkal rish caghlaa?,53.53,56.29,asr,75,53.29,56.51
-086941-000029,,cha bee caghlaa son shiaghtin elley,Cha bee caghlaa son shiaghtin elley.,57.31,60.22,asr,94,57.10,60.41
-086941-000030,,nee shiu y baatey cheet stiagh jiu honnagh as va turrys agglagh eck,Nee shiu y baatey cheet stiagh jiu honnagh? As va turrys agglagh eck.,62.23,67.75,asr,76,62.02,67.94
-086941-000031,,va'n chooid freaney as tonn moghrey cheet stiagh er y traie,Va'n chooid freaney as tonn moghrey cheet stiagh er y traie.,69.01,73.18,asr,84,68.74,73.40
-086941-000032,,s'mie lhiam dy vel y baatey er roshtyn ayns sauchys,S'mie lhiam dy vel y baatey er roshtyn ayns sauchys.,74.35,78.94,asr,95,74.14,79.22
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+086941-s001,,kerroo lessoon jeig,kerroo lessoon jeig.,,0.39,1.77,asr,87,0.39,1.77
+086941-s002,,ta drogh earish ayn jiu,Ta drogh earish ayn jiu?,,3.40,4.91,asr,93,3.40,4.91
+086941-s003,,nagh vel,Nagh vel?,,4.91,5.59,asr,96,4.91,5.59
+086941-s004,,ta dy jarroo,"Ta, dy jarroo,",,6.22,7.04,asr,87,6.22,7.04
+086941-s005,,fliugh as rastagh,fliugh as rastagh.,,7.80,9.24,asr,89,7.80,9.24
+086941-s006,,s atchimagh,S atchimagh.,,10.34,11.21,asr,56,10.34,11.21
+086941-s007,,va'n oie riyr neesht,"Va'n oie riyr neesht,",,11.21,13.25,asr,76,11.21,13.25
+086941-s008,,va sheidey creoi fudnyhoie,va sheidey creoi fudnyhoie.,,14.39,16.68,asr,65,14.39,16.68
+086941-s009,,cha row monney cadley ayms,Cha row monney cadley ayms.,,17.78,19.46,asr,88,17.78,19.46
+086941-s010,,va'n thie ain ooilley y craa,"Va'n thie ain ooilley y craa,",,20.97,23.07,asr,94,20.97,23.07
+086941-s011,,"As the ram fia jeant nis,","As the ram fia jeant nis,",en,24.43,26.41,asr,97,24.43,26.41
+086941-s012,,v'eh ceau trome feiy'n laa,V'eh ceau trome feiy'n laa.,,27.57,29.67,asr,88,27.57,29.67
+086941-s013,,cha nel shin rey rish noadyr,Cha nel shin rey rish noadyr.,,30.78,32.97,asr,90,30.78,32.97
+086941-s014,,ta'n gless tuittym foast,"Ta'n gless tuittym foast,",,34.10,35.93,asr,90,34.10,35.93
+086941-s015,,as ta'n gheay girree rish,as ta'n gheay girree rish.,,36.91,39.28,asr,91,36.91,39.28
+086941-s016,,ta'n ayr baggyrt rish dorrin,Ta'n Ayr baggyrt rish dorrin.,,39.55,41.47,asr,85,39.55,41.47
+086941-s017,,as lurg shen,As lurg shen,,42.52,43.45,asr,97,42.52,43.45
+086941-s018,,tooilley fliaghey,tooilley fliaghey.,,44.19,45.27,asr,94,44.19,45.27
+086941-s019,,jeeagh eh ny bodjallyn shid cho doo as darraghey as cha nee hene,"Jeeagh eh ny bodjallyn shid cho doo as darraghey, as cha nee hene",,46.18,51.28,asr,81,46.18,51.28
+086941-s020,,cuin adsyn jerkal rish caghlaa,Cuin adsyn jerkal rish caghlaa?,,53.53,56.29,asr,67,53.53,56.29
+086941-s021,,cha bee caghlaa son shiaghtin elley,Cha bee caghlaa son shiaghtin elley.,,57.31,60.22,asr,94,57.31,60.22
+086941-s022,,nyg shiu y baatey cheet stiagh jeu honnick as va turrys agglagh eck,"Nyg shiu y baatey cheet stiagh jeu honnick, as va turrys agglagh eck.",,62.23,67.75,asr,83,62.23,67.75
+086941-s023,,van chooid freaneyrys tonn moghrey cheet stiagh er y traie,Van chooid freaneyrys tonn moghrey cheet stiagh er y traie.,,69.03,73.17,asr,76,69.03,73.17
+086941-s024,,s'mie lhiam dy vel y baatey er roshtyn ayns sauchys,S'mie lhiam dy vel y baatey er roshtyn ayns sauchys.,,74.34,78.93,asr,96,74.34,78.93

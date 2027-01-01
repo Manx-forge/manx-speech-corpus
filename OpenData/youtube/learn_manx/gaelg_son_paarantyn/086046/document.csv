@@ -1,22 +1,55 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-086046-001,,vel oo skee nish skee nish,Vel oo skee nish? Skee nish,20.29,24.82,asr,96,20.08,25.01
-086046-002,,ain traa dy goll dy lhie nish,ain. Traa dy goll dy lhie nish.,29.53,33.40,asr,92,29.53,33.59
-086046-003,,tra ta goll dy lhie nish t'eh anmagh,"Tra ta goll dy lhie nish, t'eh anmagh.",34.90,42.04,asr,93,34.69,42.26
-086046-004,,now players kiune nish my sailt,Now players. Kiune nish. My sailt.,51.22,55.06,asr,83,51.01,55.25
-086046-005,,kiune nish my saillt brasnag,Kiune nish. My saillt. Brasnag.,56.47,61.78,asr,82,56.26,61.97
-086046-006,,tobbyr nish my sailt feeacklyn,Tobbyr nish. My sailt. Feeacklyn,63.61,73.96,asr,78,63.37,74.12
-086046-007,,len my saillt feeacklyn my saillt,Len my saillt. Feeacklyn. My saillt,73.75,78.52,asr,82,73.72,78.71
-086046-008,,bwee please moon,bwee. Please. Moon,82.57,84.85,asr,81,82.33,85.04
-086046-009,,moon my saillt laueyn my saillt,"Moon, my saillt. Laueyn my saillt.",87.67,96.73,asr,92,87.46,96.95
-086046-010,,yn my sailt stiagh,Yn my sailt. Stiagh,99.16,107.68,asr,78,99.13,107.84
-086046-011,,nish my saillt stiagh sy lhiabbee nish my saillt,nish. My saillt stiagh sy lhiabbee nish. My saillt,108.49,112.48,asr,91,108.25,112.67
-086046-012,,story skeeal,story. Skeeal,115.00,117.01,asr,86,114.76,117.20
-086046-013,,skeeal story by vie lhiat skeeal,Skeeal story. By vie lhiat skeeal?,119.95,128.47,asr,96,119.71,128.75
-086046-014,,by vie lhiat skeeal story,By vie lhiat Skeeal story.,131.05,137.56,asr,96,130.84,137.75
-086046-015,,traa son skeeal traa son skeeal,Traa son skeeal. Traa son skeeal,138.34,142.99,asr,94,138.10,143.18
-086046-016,,story cre mychione skeeal nish,story. Cre mychione skeeal nish?,147.52,150.58,asr,96,147.31,150.74
-086046-017,,cre mychione skeeal nish gyn,Cre mychione skeeal nish? Gyn,152.80,158.44,asr,90,152.59,158.66
-086046-018,,oie vie oie vie,oie vie. Oie vie.,159.28,163.69,asr,97,159.04,163.88
-086046-019,,hee'm oo sy voghrey sy voghrey,Hee'm oo sy voghrey sy voghrey,170.50,175.15,asr,92,170.29,175.37
-086046-020,,sliee well caddil dy mie,"sliee. Well, caddil dy mie,",179.47,182.14,asr,82,179.23,182.36
-086046-021,,bio dy mie yn,bio dy mie. Yn,185.59,190.81,asr,61,185.59,195.59
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+086046-s001,,Are you ready?,Are you ready?,en,8.13,8.91,asr,,8.13,8.91
+086046-s002,,vel oo aarloo,Vel oo aarloo?,,9.82,10.69,asr,94,9.82,10.69
+086046-s003,,vel oo aarloo,Vel oo aarloo?,,13.00,13.81,asr,87,13.00,13.81
+086046-s004,,Are you tired now?,Are you tired now?,en,18.34,19.39,asr,,18.34,19.39
+086046-s005,,vel oo skee nish,Vel oo skee nish.,,20.30,21.61,asr,96,20.30,21.61
+086046-s006,,vel oo skee nish,Vel oo skee nish?,,23.60,24.80,asr,96,23.60,24.80
+086046-s007,,Time to go to bed now.,Time to go to bed now.,en,29.36,31.01,asr,,29.36,31.01
+086046-s008,,tread the goll dy linish,Tread the goll dy linish.,mixed,31.49,33.38,asr,96,31.49,33.38
+086046-s009,,tra ta goll dy lhie nish,Tra ta goll dy lhie nish.,,34.89,36.63,asr,90,34.89,36.63
+086046-s010,,It's late.,It's late.,en,39.63,40.44,asr,,39.63,40.44
+086046-s011,,t'eh anmagh,t'eh anmagh.,,41.22,42.03,asr,94,41.22,42.03
+086046-s012,,Come now please.,Come now please.,en,51.03,52.35,asr,63,51.03,52.35
+086046-s013,,kiune nish my sailt,"Kiune nish, my sailt.",,53.01,55.05,asr,82,53.01,55.05
+086046-s014,,kiune nish,Kiune nish.,,56.46,57.57,asr,92,56.46,57.57
+086046-s015,,my saillt,My saillt,,57.75,58.41,asr,92,57.75,58.41
+086046-s016,,"Bath now, please.","Bath now, please.",en,61.25,62.45,asr,,61.25,62.45
+086046-s017,,tobbyr nish,Tobbyr nish.,,63.61,64.18,asr,92,63.61,64.18
+086046-s018,,my sailt,My sailt.,,64.18,64.87,asr,83,64.18,64.87
+086046-s019,,Teet blaze.,Teet blaze.,en,71.70,72.57,asr,46,71.70,72.57
+086046-s020,,feeacklyn my saillt,Feeacklyn my saillt.,,73.41,74.64,asr,94,73.41,74.64
+086046-s021,,feeacklyn my saillt,Feeacklyn my saillt,,77.39,78.50,asr,86,77.39,78.50
+086046-s022,,bwee,bwee.,mixed,82.55,82.97,asr,88,82.55,82.97
+086046-s023,,Please.,Please.,en,82.97,83.81,asr,72,82.97,83.81
+086046-s024,,moon my saillt,Moon my saillt.,mixed,84.50,85.58,asr,95,84.50,85.58
+086046-s025,,moon my saillt,"Moon, my saillt,",mixed,87.66,88.74,asr,85,87.66,88.74
+086046-s026,,henn as please,henn as please.,,93.42,94.68,asr,44,93.42,94.68
+086046-s027,,laueyn my saillt,Laueyn my saillt.,,95.58,96.72,asr,91,95.58,96.72
+086046-s028,,laueyn my saillt,Laueyn my saillt.,,98.86,99.91,asr,88,98.86,99.91
+086046-s029,,"Into bed now, please.","Into bed now, please.",en,104.32,106.12,asr,,104.32,106.12
+086046-s030,,stiagh sy lhiabbee nish,Stiagh sy lhiabbee nish.,,107.10,108.72,asr,77,107.10,108.72
+086046-s031,,my saillt,My saillt.,,108.72,109.41,asr,90,108.72,109.41
+086046-s032,,stiagh sy lhiabbee nish,Stiagh sy lhiabbee nish.,,110.16,111.75,asr,94,110.16,111.75
+086046-s033,,my saillt,My saillt,,111.75,112.47,asr,94,111.75,112.47
+086046-s034,,story,Story.,,115.00,115.75,asr,96,115.00,115.75
+086046-s035,,skeeal,Skeeal.,,116.47,116.98,asr,91,116.47,116.98
+086046-s036,,skeeal,Skeeal.,,119.96,120.47,asr,91,119.96,120.47
+086046-s037,,Would you like a story?,Would you like a story?,en,125.75,126.98,asr,,125.75,126.98
+086046-s038,,bye vie lhiat skeeal,Bye vie lhiat skeeal.,mixed,127.43,128.45,asr,95,127.43,128.45
+086046-s039,,by vie lhiat skeeal,By vie lhiat Skeeal.,,131.04,132.18,asr,94,131.04,132.18
+086046-s040,,Time for a story.,Time for a story.,en,136.50,137.55,asr,,136.50,137.55
+086046-s041,,Tress on scale.,Tress on scale.,en,138.33,139.50,asr,,138.33,139.50
+086046-s042,,traa son skeeal,Traa son skeeal.,,141.75,142.98,asr,94,141.75,142.98
+086046-s043,,What about a story now?,What about a story now?,en,147.10,148.30,asr,,147.10,148.30
+086046-s044,,cre mychione skeeal nish,Cre mychione skeeal nish?,,149.24,150.53,asr,94,149.24,150.53
+086046-s045,,cre mychione skeeal nish,Cre mychione skeeal nish?,,152.81,154.19,asr,93,152.81,154.19
+086046-s046,,Good night.,Good night.,en,158.30,158.87,asr,20,158.30,158.87
+086046-s047,,oie vie,Oie vie.,,159.26,159.89,asr,84,159.26,159.89
+086046-s048,,oie vie,Oie vie.,,162.90,163.65,asr,95,162.90,163.65
+086046-s049,,See you in the morning.,See you in the morning.,en,168.68,169.73,asr,,168.68,169.73
+086046-s050,,Emu Savora,Emu Savora,en,170.51,171.50,asr,,170.51,171.50
+086046-s051,,hee'm oo sy voghrey,Hee'm oo sy voghrey.,,174.06,175.14,asr,82,174.06,175.14
+086046-s052,,Sliee.,Sliee.,en,179.43,179.79,asr,51,179.43,179.79
+086046-s053,,cabbyl dy mie,Cabbyl dy mie.,,181.05,182.13,asr,78,181.05,182.13
+086046-s054,,caddil dy mie,Caddil dy mie.,,185.22,186.33,asr,79,185.22,186.33

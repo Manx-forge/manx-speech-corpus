@@ -1,25 +1,34 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-085276-001,,well ta shin er y twoaie jeh yn colloo reeshtagh as,"Well, ta shin er y twoaie jeh yn colloo reeshtagh as",6.94,10.15,asr,82,6.91,10.34
-085276-002,,yn dock ta three enmyn,yn Dock. Ta three enmyn,10.72,13.60,asr,81,10.45,13.76
-085276-003,,er yn ynnyd shoh yn dock kelly ny gra,"er yn ynnyd shoh, yn Dock, Kelly ny gra,",14.38,17.17,asr,87,14.14,17.33
-085276-004,,t'eh croghey er quoi t'ou taggloo rish agh she yn dock,"T'eh croghey er quoi t'ou taggloo rish? Agh she yn Dock,",17.71,20.80,asr,96,17.44,20.99
-085276-005,,shickyrys she'n dock as foddee dy row eh troggit ec cary va sorch dy,"shickyrys, she'n Dock. As foddee dy row eh troggit ec cary. Va sorch dy",21.61,26.56,asr,84,21.61,26.69
-085276-006,,v'eh jannoo t'eh noa emshiragh son y traa as myr t'ou fakin,v'eh jannoo. T'eh noa emshiragh son y traa. As myr t'ou fakin,26.86,32.89,asr,91,26.80,33.05
-085276-007,,daase jeant ass yiarn shen,daase jeant ass yiarn shen.,34.36,37.24,asr,80,34.09,37.37
-085276-008,,troggeyderyn troggeyderyn,"Troggeyderyn, troggeyderyn",37.93,39.85,asr,84,37.63,40.04
-085276-009,,jiass yn ellan son cur stoo er y vaatey ny mineyn vaatey,"jiass yn Ellan son cur stoo er y vaatey. Ny mineyn vaatey,",40.90,46.15,asr,93,40.69,46.31
-085276-010,,as ny neesht ooilley ny kirree sheese y raad shoh gys y dock as cur eh er y vaatey,"as ny neesht ooilley ny kirree sheese y raad shoh gys y Dock, as cur eh er y vaatey.",46.99,52.48,asr,96,46.75,52.61
-085276-011,,t'eh feer doillee geddyn stiagh oc shoh er y fa dy row eh feer,"T'eh feer doillee geddyn stiagh oc shoh, er y fa dy row eh feer,",54.13,59.17,asr,94,53.86,59.33
-085276-012,,feer feer thanney as ny neesht cha nod oo cheet stiagh ayns shoh ayns thie dy feer injil t'eh,"feer, feer thanney, as ny neesht. Cha nod oo cheet stiagh ayns shoh ayns thie dy feer injil. T'eh",60.22,66.28,asr,92,59.92,66.41
-085276-013,,syn vea feer vooar tidey feer vooar dy cheet stiagh sy phurt shoh,syn vea feer vooar. Tidey feer vooar dy cheet stiagh sy phurt shoh.,67.27,73.03,asr,87,67.27,73.19
-085276-014,,sleayst-oil ny t'ou fakin er dagh cheu,Sleayst-oil ny t'ou fakin er dagh cheu.,74.41,77.17,asr,86,74.14,77.33
-085276-015,,as tra ta'n tidey stiagh ayns shoh as yn baatey ayn,"As tra ta'n tidey stiagh ayns shoh as yn baatey ayn,",77.98,81.52,asr,93,77.74,81.68
-085276-016,,fod oo cur peesh dy fuygh sheese,fod oo cur peesh dy fuygh sheese,82.63,84.55,asr,92,82.33,84.77
-085276-017,,peeshyn dy fuygh as t'eh jannoo giat,peeshyn dy fuygh. As t'eh jannoo giat,85.18,87.46,asr,94,84.88,87.59
-085276-018,,phurt as t'eh freayll ooilley yn ushtey ayn,phurt. As t'eh freayll ooilley yn ushtey ayn.,90.07,92.86,asr,94,89.77,93.02
-085276-019,,ushtey ayn as freayll yn baatey,"Ushtey ayn, as freayll yn baatey",93.55,95.59,asr,93,93.28,95.72
-085276-020,,fo shiaulley foast loayrt theihll as jannoo red erbee t'ou geearree er y vaatey,"fo shiaulley foast loayrt theihll, as jannoo red erbee t'ou geearree er y vaatey.",97.06,103.36,asr,95,96.76,103.52
-085276-021,,foddee dy row eh troggit ec cary cha nel mee shickyr,Foddee dy row eh troggit ec cary. Cha nel mee shickyr,105.13,108.31,asr,93,104.86,108.44
-085276-022,,yn ennym kiart she'n dock ansherbee as ny keayrtyn t'ou geddyn roinyn,"yn ennym kiart. She'n Dock, ansherbee, as ny keayrtyn t'ou geddyn roinyn",111.49,116.14,asr,93,111.22,116.30
-085276-023,,jannoo ayns shoh fer beggey as ta t'eh feer vie ayns shoh feer feer,"jannoo ayns shoh fer beggey. As ta. T'eh feer vie ayns shoh, feer feer",116.89,123.70,asr,88,116.62,123.98
-085276-024,,gollrish goll erash ayns traa shen cha nel red erbee red erbee caghlaa er chor erbee,gollrish goll erash ayns traa shen. Cha nel red erbee red erbee caghlaa er chor erbee.,125.26,131.80,asr,91,124.99,131.96
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+085276-s001,,well ta shin er y twoaie jeh yn colloo reeshtagh as ta shin dock,"Well, ta shin er y twoaie jeh yn colloo reeshtagh as ta shin Dock.",,6.80,11.72,asr,89,6.80,11.72
+085276-s002,,ta three enmyn aalin er yn ynnyd shoh,Ta three enmyn aalin er yn ynnyd shoh.,,12.44,15.53,asr,80,12.44,15.53
+085276-s003,,yn dock cary the ground,"Yn Dock, cary the ground.",mixed,15.65,17.36,asr,45,15.65,17.36
+085276-s004,,t'eh croghey er quoi t'ou taggloo rish,T'eh croghey er quoi t'ou taggloo rish?,,17.66,19.58,asr,87,17.66,19.58
+085276-s005,,agh she yn dock shickyrys she'n dock,"Agh she yn Dock, shickyrys, she'n Dock.",,19.85,22.61,asr,74,19.85,22.61
+085276-s006,,as foddee dy row eh troggit ec cary sorch dy red v'eh jannoo,As foddee dy row eh troggit ec cary sorch dy red v'eh jannoo.,,23.24,27.41,asr,85,23.24,27.41
+085276-s007,,t'eh noa emshiragh son y traa,T'eh noa emshiragh son y traa.,,28.73,30.53,asr,93,28.73,30.53
+085276-s008,,as my t'ou fakin,"As my t'ou fakin,",,31.01,32.84,asr,93,31.01,32.84
+085276-s009,,ta daase jeant ass yiarn shen,ta daase jeant ass yiarn shen.,,33.55,37.18,asr,86,33.55,37.18
+085276-s010,,troggeyderyn,"Troggeyderyn,",,37.87,38.53,asr,94,37.87,38.53
+085276-s011,,troggeyderyn er yn aght t'eh er yn ellan,troggeyderyn er yn aght t'eh er yn Ellan.,,39.31,41.65,asr,88,39.31,41.65
+085276-s012,,as va shen son cur stoo er y vaatey ny veih'n vaatey as ny neesht ooilley ny kirree sheese y raad shoh gys y dock,"As va shen son cur stoo er y vaatey, ny veih'n vaatey, as ny neesht ooilley ny kirree sheese y raad shoh gys y Dock.",,42.01,50.71,asr,94,42.01,50.71
+085276-s013,,as cur eh er y vaatey,As cur eh er y vaatey,,50.98,52.42,asr,97,50.98,52.42
+085276-s014,,shoh er y fa dy row eh feer thanney,"shoh, er y fa dy row eh feer thanney,",,57.19,59.80,asr,95,57.19,59.80
+085276-s015,,feer feer thanney as ny neesht,"Feer feer thanney, as ny neesht.",,60.15,62.13,asr,97,60.15,62.13
+085276-s016,,cha nod oo cheet stiagh ayns shoh ayns tidey feer injil,Cha nod oo cheet stiagh ayns shoh ayns tidey feer injil.,,62.52,65.79,asr,94,62.52,65.79
+085276-s017,,ersyn ve feer vooar,Ersyn ve feer vooar.,,67.02,70.23,asr,90,67.02,70.23
+085276-s018,,tidey feer vooar ta cheet stiagh sy phurt shoh,Tidey feer vooar ta cheet stiagh sy phurt shoh.,,70.44,72.99,asr,95,70.44,72.99
+085276-s019,,agh ta slyst ayn ny t'ou fakin er dagh cheu,Agh ta slyst ayn ny t'ou fakin er dagh cheu.,,73.56,77.10,asr,92,73.56,77.10
+085276-s020,,as tra ta'n tidey stiagh ayns shoh as yn baatey ayn,"As tra ta'n tidey stiagh ayns shoh as yn baatey ayn,",,77.91,81.45,asr,96,77.91,81.45
+085276-s021,,fod oo cur peesh dy fuygh sheese peeshyn dy fuygh,fod oo cur peesh dy fuygh sheese peeshyn dy fuygh.,,82.56,85.92,asr,97,82.56,85.92
+085276-s022,,as t'eh jannoo giat,As t'eh jannoo giat.,,86.28,87.42,asr,97,86.28,87.42
+085276-s023,,gob gobbyn phurt,"Gob, gobbyn phurt.",mixed,88.56,90.48,asr,83,88.56,90.48
+085276-s024,,as ta freayll ooilley yn ushtey ayn,As ta freayll ooilley yn ushtey ayn.,,90.96,92.82,asr,87,90.96,92.82
+085276-s025,,freayll ushtey ayn as freayll yn baatey fo shiaulley,"Freayll ushtey ayn, as freayll yn baatey fo shiaulley",,93.12,97.74,asr,91,93.12,97.74
+085276-s026,,foast loayrt theihll as jannoo red erbee t'ou geearree er y vaatey,"foast loayrt theihll, as jannoo red erbee t'ou geearree er y vaatey.",,98.93,103.31,asr,96,98.93,103.31
+085276-s027,,as foddee dy row eh troggit ec cary,As foddee dy row eh troggit ec cary.,,104.09,106.94,asr,92,104.09,106.94
+085276-s028,,cha nel mee shickyr as ta ram arganey son reeshtagh yn ennym kiart,"Cha nel mee shickyr, as ta ram arganey son reeshtagh yn ennym kiart.",,107.51,112.19,asr,90,107.51,112.19
+085276-s029,,agh she yn dock ansherbee as ny keayrtyn t'ou geddyn raunyn ga jannoo popyn aynshoh fer beggey,"Agh she yn dock, ansherbee, as ny keayrtyn t'ou geddyn raunyn, ga jannoo popyn aynshoh fer beggey.",,112.19,119.78,asr,76,112.19,119.78
+085276-s030,,as ta,As ta.,,120.11,120.59,asr,79,120.11,120.59
+085276-s031,,t'eh feer vie ayns shoh feer,T'eh feer vie ayns shoh feer,,121.27,122.98,asr,94,121.27,122.98
+085276-s032,,gollrish goll erash ayns traa shen,gollrish goll erash ayns traa shen.,,125.23,128.32,asr,86,125.23,128.32
+085276-s033,,cha nel red erbee red erbee caghlaa erbee jus yn aght v'eh,Cha nel red erbee red erbee caghlaa erbee jus yn aght v'eh,,128.71,133.33,asr,95,128.71,133.33

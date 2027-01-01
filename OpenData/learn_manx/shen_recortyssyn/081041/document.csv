@@ -1,26 +1,52 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-081041-001,,this is mie howse this is mie howse shoh my hie shoh my hie,"This is mie. Howse. This is mie. Howse. Shoh my hie, Shoh my hie.",0.37,9.82,asr,89,0.13,10.04
-081041-002,,ta daa vaatey aym ta daa vaatey,"Ta daa vaatey aym, Ta daa vaatey.",20.95,23.47,asr,94,20.71,23.66
-081041-003,,this is my brother this is my,"This is my brother, This is my",24.58,29.95,asr,61,24.58,30.14
-081041-004,,shoh my vraar shoh my vraar,"shoh, my vraar. Shoh my vraar.",31.00,33.37,asr,94,30.79,33.56
-081041-005,,this is my friend this is my,This is my friend. This is my,34.75,39.82,asr,65,34.54,40.01
-081041-006,,shoh my charrey shoh my charrey,"shoh, my charrey. Shoh my charrey.",40.93,43.03,asr,93,40.72,43.25
-081041-007,,this is his dog this is his dog,"This is his dog, This is his dog",44.14,50.59,asr,59,43.90,50.78
-081041-008,,y voddey shoh this is dog,"y voddey shoh. This is dog,",51.88,55.78,asr,78,51.64,55.97
-081041-009,,this is her dog shoh er moddey,"This is her dog, Shoh er moddey.",59.77,62.20,asr,82,59.53,62.42
-081041-010,,er moddey there is a dog in my garden,Er moddey. There is a dog in my garden.,63.04,66.28,asr,69,63.04,66.50
-081041-011,,the dog is in my garden ta moddey ayns my gharey ta moddey ayns my gharey,The dog is in my garden. Ta moddey ayns my gharey. Ta moddey ayns my gharey.,70.48,75.88,asr,88,70.48,76.10
-081041-012,,house ta daa vuc ayns my hie ta daa vuc ayns my hie,House. Ta daa vuc ayns my hie. Ta daa vuc ayns my hie.,83.29,87.88,asr,91,83.08,88.10
-081041-013,,every as ta dy chooilley pheiagh maynrey,Every as ta dy chooilley pheiagh maynrey.,88.93,97.87,asr,95,88.72,98.09
-081041-014,,ta dy chooilley pheiagh maynrey oie as,Ta dy chooilley pheiagh maynrey. Oie as,98.44,101.50,asr,92,98.23,101.72
-081041-015,,hoie as too big t'eh ro vooar,"hoie, as too big, T'eh ro vooar,",106.03,108.85,asr,88,105.82,109.04
-081041-016,,t'eh ro vooar erlhiam,T'eh ro vooar. Erlhiam,109.54,120.91,asr,93,109.33,121.07
-081041-017,,dy vel eh ro ghoillee erlhiam dy vel eh ro ghoillee,dy vel eh ro ghoillee. Erlhiam dy vel eh ro ghoillee.,120.94,124.51,asr,93,120.67,124.73
-081041-018,,into douglas dy buy milk dy buy milk,Into Douglas Dy buy milk dy buy milk?,125.98,133.33,asr,80,125.98,133.52
-081041-019,,ta mee goll dys doolish dy chionnaghey arran,Ta mee goll dys Doolish dy chionnaghey arran.,133.96,136.33,asr,95,133.75,136.55
-081041-020,,ta mee goll dys doolish dy chionnaghey arran,Ta mee goll dys Doolish dy chionnaghey arran.,136.96,139.45,asr,92,136.75,139.67
-081041-021,,bee dty fillym augustus in the fillym ta mee goll dys doolish dy yeeaghyn er yn fillym ta mee goll,Bee dty fillym Augustus in the fillym. Ta mee goll dys Doolish dy yeeaghyn er yn fillym. Ta mee goll,141.19,151.54,asr,90,141.19,151.73
-081041-022,,goll dys doolish dy yeeaghyn er yn fillym,goll dys Doolish dy yeeaghyn er yn fillym.,151.36,153.61,asr,92,151.33,153.83
-081041-023,,with the next house with the next house,With the next house with the next house.,154.81,161.38,asr,54,154.57,161.60
-081041-024,,c'raad ta'n nah hie c'raad ta'n nah hie,C'raad ta'n nah hie? C'raad ta'n nah hie?,162.01,165.70,asr,96,161.80,165.95
-081041-025,,quoi ta cummal ayns y vaatey quoi ta cummal ayns y vaatey,Quoi ta cummal ayns y vaatey? Quoi ta cummal ayns y vaatey?,173.80,177.76,asr,90,173.56,177.95
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+081041-s001,,This is my house.,This is my house.,en,0.39,1.50,asr,,0.39,1.50
+081041-s002,,this is mie howse shoh my hie shoh my hie,"This is mie, Howse shoh my hie, Shoh my hie.",,5.96,9.83,asr,90,5.96,9.83
+081041-s003,,I have two boats.,I have two boats.,en,14.58,15.84,asr,,14.58,15.84
+081041-s004,,ta daa vaatey aym ta daa vaatey aym,"Ta daa vaatey aym, Ta daa vaatey aym.",,20.95,23.83,asr,94,20.95,23.83
+081041-s005,,"This is my brother,","This is my brother,",en,24.55,25.24,asr,74,24.55,25.24
+081041-s006,,This is my brother.,This is my brother.,en,29.52,30.33,asr,72,29.52,30.33
+081041-s007,,shoh my vraar,Shoh my vraar.,,31.02,32.01,asr,96,31.02,32.01
+081041-s008,,shoh my vraar,Shoh my vraar.,,32.40,33.36,asr,96,32.40,33.36
+081041-s009,,This is my friend.,This is my friend.,en,34.75,35.62,asr,,34.75,35.62
+081041-s010,,This is my friend.,This is my friend.,en,39.38,40.28,asr,,39.38,40.28
+081041-s011,,Shomachara.,Shomachara.,en,40.91,41.81,asr,,40.91,41.81
+081041-s012,,Shomachara.,Shomachara.,en,42.17,43.04,asr,,42.17,43.04
+081041-s013,,This is his dog,This is his dog,en,44.16,45.27,asr,,44.16,45.27
+081041-s014,,This is his dog.,This is his dog.,en,49.50,50.58,asr,81,49.50,50.58
+081041-s015,,shoh y voddey,Shoh y voddey.,,51.48,52.41,asr,82,51.48,52.41
+081041-s016,,shoh y voddey,Shoh y voddey.,,52.86,53.82,asr,94,52.86,53.82
+081041-s017,,This is her dog.,This is her dog.,en,54.88,55.75,asr,,54.88,55.75
+081041-s018,,This is her dog.,This is her dog.,en,59.78,60.68,asr,68,59.78,60.68
+081041-s019,,shoh er moddey,Shoh er moddey.,,61.07,62.21,asr,95,61.07,62.21
+081041-s020,,shoh er moddey,Shoh er moddey.,,62.54,63.71,asr,95,62.54,63.71
+081041-s021,,There is a dog in my garden.,There is a dog in my garden.,en,64.61,66.29,asr,81,64.61,66.29
+081041-s022,,There is a dog in my garden.,There is a dog in my garden.,en,70.29,72.00,asr,82,70.29,72.00
+081041-s023,,ta moddey ayns my gharey,Ta moddey ayns my gharey.,,72.51,74.01,asr,96,72.51,74.01
+081041-s024,,ta moddey ayns my gharey,Ta moddey ayns my gharey.,,74.43,75.87,asr,96,74.43,75.87
+081041-s025,,There are two pigs in my house.,There are two pigs in my house.,en,76.32,78.06,asr,79,76.32,78.06
+081041-s026,,There are two pigs in my house.,There are two pigs in my house.,en,81.84,83.76,asr,76,81.84,83.76
+081041-s027,,ta daa vuc ayns my hie,Ta daa vuc ayns my hie.,,84.24,85.80,asr,96,84.24,85.80
+081041-s028,,ta daa vuc ayns my hie,Ta daa vuc ayns my hie.,,86.31,87.87,asr,96,86.31,87.87
+081041-s029,,Everyone is happy.,Everyone is happy.,en,88.93,90.01,asr,,88.93,90.01
+081041-s030,,Every one is happy.,Every one is happy.,en,94.31,95.36,asr,78,94.31,95.36
+081041-s031,,ta dy chooilley pheiagh maynrey,Ta dy chooilley pheiagh maynrey.,,96.11,97.88,asr,95,96.11,97.88
+081041-s032,,ta dy chooilley pheiagh maynrey,Ta dy chooilley pheiagh maynrey.,,98.45,100.28,asr,95,98.45,100.28
+081041-s033,,"Here's two big,","Here's two big,",en,101.21,102.32,asr,53,101.21,102.32
+081041-s034,,He is too big.,He is too big.,en,106.02,107.28,asr,,106.02,107.28
+081041-s035,,te ro vooar,Te ro vooar.,mixed,107.97,108.84,asr,97,107.97,108.84
+081041-s036,,te ro vooar,Te ro vooar.,mixed,109.53,110.46,asr,97,109.53,110.46
+081041-s037,,I reckon that it's too difficult.,I reckon that it's too difficult.,en,112.09,113.65,asr,,112.09,113.65
+081041-s038,,I reckon that it's too difficult.,I reckon that it's too difficult.,en,118.07,119.69,asr,,118.07,119.69
+081041-s039,,I'm going to Douglas to buy milk.,I'm going to Douglas to buy milk.,en,125.57,127.43,asr,,125.57,127.43
+081041-s040,,I'm going to Douglas to buy milk.,I'm going to Douglas to buy milk.,en,131.52,133.32,asr,,131.52,133.32
+081041-s041,,ta mee goll dys doolish dy chionnaghey arran ta mee goll dys doolish dy chionnaghey,"Ta mee goll dys Doolish dy chionnaghey arran, Ta mee goll dys Doolish dy chionnaghey.",,133.95,139.05,asr,96,133.95,139.05
+081041-s042,,I'm going to Douglas to see the film.,I'm going to Douglas to see the film.,en,140.16,141.78,asr,,140.16,141.78
+081041-s043,,i am going to douglas to see the film ta mee goll dys doolish dy yeeaghyn er yn film ta mee goll dys doolish dy yeeaghyn er yn film,i am going to douglas to see the film Ta mee goll dys Doolish dy yeeaghyn er yn film Ta mee goll dys Doolish dy yeeaghyn er yn film,mixed,145.88,153.62,asr,96,145.88,153.62
+081041-s044,,where's the next house,where's the next house,en,154.79,156.20,asr,,154.79,156.20
+081041-s045,,Where is the next house?,Where is the next house?,en,159.92,161.39,asr,68,159.92,161.39
+081041-s046,,c'raad ta'n nah hie,C'raad ta'n nah hie?,,162.02,163.61,asr,96,162.02,163.61
+081041-s047,,c'raad ta'n nah hie,C'raad ta'n nah hie?,,164.09,165.71,asr,96,164.09,165.71
+081041-s048,,Who lives in your boat?,Who lives in your boat?,en,166.61,167.69,asr,,166.61,167.69
+081041-s049,,Hoo lives in your boat?,Hoo lives in your boat?,en,171.99,173.31,asr,31,171.99,173.31
+081041-s050,,quoi ta cummal ayns y vaatey,Quoi ta cummal ayns y vaatey?,,173.79,175.65,asr,92,173.79,175.65
+081041-s051,,quoi ta cummal ayns y vaatey,Quoi ta cummal ayns y vaatey?,,175.98,177.75,asr,90,175.98,177.75

@@ -1,17 +1,42 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-085546-001,,tree coloayrtys conversation,tree coloayrtys Conversation.,1.93,5.23,asr,81,1.69,5.42
-085546-002,,cre shen ta mee fakin ayns y gharey lah,Cre shen ta mee fakin ayns y gharey Lah?,7.63,10.33,asr,95,7.42,10.55
-085546-003,,craad cha nel mish fakin red erbee,Craad? Cha nel mish fakin red erbee,11.20,13.81,asr,84,10.99,14.03
-085546-004,,ayns shen faggys da'n sheer thunnag t'ayn nagh nee,ayns shen faggys da'n sheer thunnag t'ayn. Nagh nee,15.01,20.83,asr,92,14.80,21.05
-085546-005,,thunnag vooar as clooie ghoo urree,thunnag vooar as clooie ghoo urree?,21.43,23.47,asr,89,21.19,23.69
-085546-006,,t'eh ny smoo na thunnag foddey smoo,T'eh ny smoo na thunnag foddey smoo.,25.81,29.35,asr,88,25.81,29.57
-085546-007,,erlhiam dy ve fer beg fer beg,Erlhiam dy ve fer beg. Fer beg.,30.43,35.11,asr,90,30.22,35.33
-085546-008,,shee ferrish vel oo shickyr ghooinney,Shee ferrish. Vel oo shickyr ghooinney?,35.62,39.88,asr,86,35.62,40.07
-085546-009,,t'eh jeeaghyn magher ushag dooys as nagh vel ee gee ny rassyn ta shin cur magh son ny sparroo ta,"T'eh jeeaghyn magher ushag dooys, as nagh vel ee gee ny rassyn ta shin cur magh son ny sparroo. Ta.",41.02,47.74,asr,95,40.78,47.93
-085546-010,,s'laik lesh y vooinjer veggey rassyn,S'laik lesh y vooinjer veggey. Rassyn,48.34,50.62,asr,93,48.13,50.93
-085546-011,,t'ad ooilley ny raven as ny berrishyn feeyney aym ny cheayrtyn,T'ad ooilley ny raven as ny berrishyn feeyney aym ny cheayrtyn.,51.31,54.85,asr,90,51.10,55.10
-085546-012,,agh jean geaishtey chree crankal cha nel ad hene,Agh jean geaishtey chree crankal cha nel ad hene,56.59,61.06,asr,81,56.59,61.28
-085546-013,,anchal solley ta crankal dy mie,Anchal solley ta crankal dy mie.,63.31,66.52,asr,74,63.31,66.80
-085546-014,,shen yn aght t'ad loayrt rish y cheilley agh ta gob urree whooinney gob mooar bwee shh,"Shen yn aght t'ad loayrt rish y cheilley. Agh ta gob urree, Whooinney, gob mooar. Bwee Shh",67.24,74.29,asr,85,67.03,74.42
-085546-015,,mee er clashtyn oo as cur lesh oo ersooyl gys y theihll meainagh,mee er clashtyn oo. As cur lesh oo ersooyl gys y theihll meainagh.,76.12,79.54,asr,87,75.91,79.76
-085546-016,,well cha nod eh ve cha quaagh as y seihll ta mee beaghey ayn nish,"Well, cha nod eh ve cha quaagh as y seihll. Ta mee beaghey ayn nish.",80.47,84.52,asr,95,80.26,84.68
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+085546-s001,,keimtree coloayrtys nhee,keimtree coloayrtys nhee,,1.52,3.77,asr,59,1.52,3.77
+085546-s002,,conversation ain,conversation ain.,mixed,4.56,5.58,asr,36,4.56,5.58
+085546-s003,,cre shen ta mee fakin ayns y gharey,Cre shen ta mee fakin ayns y gharey?,,7.62,9.96,asr,95,7.62,9.96
+085546-s004,,lah,Lah.,,9.96,10.31,asr,72,9.96,10.31
+085546-s005,,c'raad,C'raad?,,11.21,11.60,asr,76,11.21,11.60
+085546-s006,,cha nel mish fakin red erbee,Cha nel mish fakin red erbee,,12.35,13.81,asr,95,12.35,13.81
+085546-s007,,ayns shen faggys da'n villey ooyl,ayns shen faggys da'n villey ooyl.,,15.00,17.31,asr,61,15.00,17.31
+085546-s008,,sheear thunnag t'ayn,Sheear thunnag t'ayn.,,18.86,20.18,asr,83,18.86,20.18
+085546-s009,,nagh nee,Nagh nee,,20.18,20.84,asr,97,20.18,20.84
+085546-s010,,thunnag vooar as clooie ghoo urree,thunnag vooar as clooie ghoo urree?,,21.41,23.48,asr,88,21.41,23.48
+085546-s011,,cha nee edyr,Cha nee edyr.,,24.27,25.17,asr,69,24.27,25.17
+085546-s012,,t'eh ny smoo na thunnag,T'eh ny smoo na thunnag,,25.85,27.32,asr,94,25.85,27.32
+085546-s013,,foddey smoo,foddey smoo.,,28.42,29.35,asr,85,28.42,29.35
+085546-s014,,erlhiam dy ve fer beg tayn,Erlhiam dy ve fer beg tayn.,,30.46,32.35,asr,84,30.46,32.35
+085546-s015,,cre fer beg,Cre fer beg?,,33.45,35.10,asr,94,33.45,35.10
+085546-s016,,shee ferrish,Shee ferrish.,,35.84,37.73,asr,53,35.84,37.73
+085546-s017,,vel oo shickyr ghooinney,Vel oo shickyr ghooinney?,,38.69,39.89,asr,97,38.69,39.89
+085546-s018,,t'eh jeeaghyn magher ushag dooys as nagh vel ee gee ny rassyn ta shin cur magh son ny sparroo,"T'eh jeeaghyn magher ushag dooys, as nagh vel ee gee Ny rassyn ta shin cur magh son ny sparroo?",,40.99,46.48,asr,94,40.99,46.48
+085546-s019,,ta,Ta.,,47.26,47.74,asr,97,47.26,47.74
+085546-s020,,s'laik lesh y vooinjer veggey,S'laik lesh y vooinjer veggey.,,48.33,50.04,asr,96,48.33,50.04
+085546-s021,,rassyn,Rassyn,,50.04,50.61,asr,84,50.04,50.61
+085546-s022,,t'ad ooilley ny raven as ny berrishyn feeyney aym,T'ad ooilley ny raven as ny berrishyn feeyney aym.,,51.31,54.28,asr,89,51.31,54.28
+085546-s023,,ny cheayrtyn,Ny cheayrtyn.,,54.28,54.85,asr,92,54.28,54.85
+085546-s024,,hmmm,Hmmm.,,56.41,56.53,asr,50,56.41,56.53
+085546-s025,,agh jean geaishtagh ree bwo,Agh jean geaishtagh ree bwo.,,56.53,58.12,asr,62,56.53,58.12
+085546-s026,,crankal,Crankal.,,59.27,59.84,asr,88,59.27,59.84
+085546-s027,,cha nel ad hene crankal,Cha nel ad hene crankal.,,60.28,61.66,asr,88,60.28,61.66
+085546-s028,,vel,Vel?,,61.66,61.99,asr,66,61.66,61.99
+085546-s029,,oh crankal solley,Oh Crankal solley.,mixed,62.56,64.19,asr,53,62.56,64.19
+085546-s030,,ta,Ta.,,64.19,64.64,asr,68,64.19,64.64
+085546-s031,,t'ad crankal dy mie,T'ad crankal dy mie.,,65.22,66.51,asr,80,65.22,66.51
+085546-s032,,shen yn aght t'ad loayrt rish y cheilley,Shen yn aght t'ad loayrt rish y cheilley.,,67.24,69.16,asr,94,67.24,69.16
+085546-s033,,bobbree,Bobbree.,,71.55,71.82,asr,22,71.55,71.82
+085546-s034,,whooinney,Whooinney.,,71.82,72.24,asr,36,71.82,72.24
+085546-s035,,gob mooar,Gob mooar.,,72.66,73.26,asr,92,72.66,73.26
+085546-s036,,bwee,Bwee.,,73.26,73.74,asr,90,73.26,73.74
+085546-s037,,shh nagh bee daaney,Shh nagh bee daaney.,,73.83,75.03,asr,67,73.83,75.03
+085546-s038,,bwa,Bwa.,,75.09,75.42,asr,67,75.09,75.42
+085546-s039,,nee eh clashtyn oo as cur lesh oo ersooyl gys y theihll meanagh,Nee eh clashtyn oo as cur lesh oo ersooyl gys y theihll meanagh?,,76.13,79.55,asr,87,76.13,79.55
+085546-s040,,well cha nod eh ve cho quaagh as y seihll ta mee beaghey ayn nish,"Well, cha nod eh ve cho quaagh as y seihll ta mee beaghey ayn nish.",,80.49,84.54,asr,94,80.49,84.54
+085546-s041,,laa,Laa,,84.54,84.81,asr,51,84.54,84.81

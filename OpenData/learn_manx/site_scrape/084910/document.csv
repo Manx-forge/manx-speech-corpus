@@ -1,8 +1,17 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-084910-001,,by vie lhiam braghtan bagoon my saillt,"By vie lhiam braghtan bagoon, my saillt.",0.55,3.94,asr,87,0.34,4.13
-084910-002,,by vie lhiam braghtan bagoon,By vie lhiam braghtan bagoon.,9.04,11.02,asr,88,8.80,11.21
-084910-003,,nane ny jees nane ny jees,Nane ny jees. Nane ny jees.,13.39,19.21,asr,94,13.21,19.40
-084910-004,,by vie lhiam jees my saillt,By vie lhiam jees my saillt.,21.10,23.47,asr,93,20.86,23.69
-084910-005,,ta mee accryssagh hungry,Ta mee accryssagh hungry.,24.43,29.98,asr,96,24.22,30.17
-084910-006,,by vie lhiam jees my saillt ta mee accryssagh,By vie lhiam jees my saillt. Ta mee accryssagh,31.18,34.72,asr,95,30.97,34.94
-084910-007,,hungry just cha nel oo accryssagh just jollyssagh,"hungry. Just, Cha nel oo accryssagh, just jollyssagh.",43.03,49.66,asr,86,42.79,49.91
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+084910-s001,,by vie lhiam braghtan bagoon my saillt,"By vie lhiam braghtan bagoon, my saillt.",,0.54,3.96,asr,94,0.54,3.96
+084910-s002,,I would like a bacon sandwich please.,I would like a bacon sandwich please.,en,5.06,7.85,asr,,5.06,7.85
+084910-s003,,by vie lhiam braghtan bagoon my saillt,"By vie lhiam braghtan bagoon, my saillt.",,9.03,11.76,asr,92,9.03,11.76
+084910-s004,,nane ny jees,"Nane ny jees,",,13.39,14.74,asr,87,13.39,14.74
+084910-s005,,One or two?,One or two?,en,16.00,16.99,asr,,16.00,16.99
+084910-s006,,nane ny jees,Nane ny jees.,,18.22,19.18,asr,86,18.22,19.18
+084910-s007,,by vie lhiam jees my saillt,"By vie lhiam jees, my saillt.",,21.09,23.49,asr,94,21.09,23.49
+084910-s008,,ta mee accryssagh,Ta mee accryssagh.,,24.45,25.86,asr,78,24.45,25.86
+084910-s009,,"I would like two, please.","I would like two, please.",en,27.20,28.70,asr,,27.20,28.70
+084910-s010,,I'm hungry.,I'm hungry.,en,29.24,29.96,asr,,29.24,29.96
+084910-s011,,by vie lhiam jees my saillt,"By vie lhiam jees, my saillt.",,31.16,32.99,asr,95,31.16,32.99
+084910-s012,,ta mee accryssagh,Ta mee accryssagh.,,33.48,34.73,asr,95,33.48,34.73
+084910-s013,,cha nel oo accryssagh just jollyssagh,"Cha nel oo accryssagh, just jollyssagh.",,36.59,40.73,asr,77,36.59,40.73
+084910-s014,,You're not hungry.,You're not hungry.,en,42.28,43.60,asr,,42.28,43.60
+084910-s015,,Justgreedy.,Justgreedy.,en,44.19,45.09,asr,7,44.19,45.09
+084910-s016,,cha nel oo accryssagh just jollyssagh,"Cha nel oo accryssagh, Just jollyssagh.",,46.46,49.67,asr,92,46.46,49.67

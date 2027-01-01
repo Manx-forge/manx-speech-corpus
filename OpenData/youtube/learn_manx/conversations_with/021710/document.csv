@@ -1,7 +1,9 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-021710-001,,hie mee gys scoill lhiannoo rosien ayns shoh as lurg shen va mee ec yn scoill ayns balley cashtal,"hie mee gys scoill lhiannoo rosien ayns shoh, as lurg shen va mee ec yn scoill ayns Balley Cashtal,",4.75,11.20,asr,94,4.51,11.42
-021710-002,,as va mee neesht sonsyn scoill ayns lerphoyll va shen jannoo my tiggad my t'ou laccal tra,as va mee neesht sonsyn scoill ayns Lerphoyll. Va shen jannoo my tiggad my t'ou laccal tra,11.98,18.13,asr,91,11.77,18.32
-021710-003,,foast my mee ec yn as t'eh jarroodit ennym yn ennym jeu,"foast my mee ec yn, as t'eh jarroodit ennym, yn ennym jeu.",18.85,23.11,asr,70,18.85,23.12
-021710-004,,goll nish sy boayl erbee ayns lerphoyll ansherbee,"Goll nish sy boayl erbee ayns Lerphoyll. Ansherbee,",23.32,28.90,asr,89,23.26,29.09
-021710-005,,shen ooilley va my laghyn ec y scoill v'ad,"shen ooilley, va my laghyn ec y scoill. V'ad,",29.77,32.02,asr,89,29.56,32.21
-021710-006,,v'ad jeant tra va mish shey-jeig,v'ad jeant tra va mish shey-jeig.,32.53,34.87,asr,76,32.32,35.06
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+021710-s001,,hie mee gys scoill lhianno rosien ayns shoh as lurg shen va mee ec yn scoill ayns balley cashtal,"hie mee gys scoill Lhianno Rosien ayns shoh, as lurg shen va mee ec yn scoill ayns Balley Cashtal,",,4.73,11.21,asr,92,4.73,11.21
+021710-s002,,as va mee neesht sonsyn scoill ayns lerphoyll,as va mee neesht sonsyn scoill ayns Lerphoyll.,,11.98,15.31,asr,94,11.98,15.31
+021710-s003,,va shen jannoo my tiggad my ta laccal tra v'eh er y voayl myr veagh yn,Va shen jannoo my tiggad my ta laccal tra v'eh er y voayl myr veagh yn,,15.46,19.81,asr,83,15.46,19.81
+021710-s004,,oddys reddyn ennym yn ennym jeh'n voayl nish,"oddys reddyn ennym, yn ennym jeh'n voayl nish,",,20.92,23.77,asr,84,20.92,23.77
+021710-s005,,dy boayl erbee ayns,dy boayl erbee ayns,,24.55,26.09,asr,77,24.55,26.09
+021710-s006,,lerphoyll,Lerphoyll.,,27.96,28.41,asr,95,27.96,28.41
+021710-s007,,ansherbee va shen ooilley va my laghyn ec y scoill v'ad jeant tra va mish shey-jeig,"Ansherbee, va shen ooilley va my laghyn ec y scoill v'ad jeant tra va mish shey-jeig.",,28.41,34.86,asr,92,28.41,34.86
+021710-s008,,"Yes, yes.","Yes, yes.",en,35.81,36.23,asr,,35.81,36.23

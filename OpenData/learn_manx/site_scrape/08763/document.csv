@@ -1,10 +1,18 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-08763-001,,c'red by vie lhiat tweet,C'red? By vie lhiat tweet?,1.33,6.19,asr,96,1.09,6.41
-08763-002,,by vie lhiat gee by vie lhiam,By vie lhiat gee? By vie lhiam,7.60,11.65,asr,93,7.03,11.90
-08763-003,,peetsey by vie lhiam peetsey,peetsey? By vie lhiam peetsey.,14.23,17.26,asr,91,13.99,17.48
-08763-004,,by vie lhiam lesh caashey as,"By vie lhiam lesh caashey, As",19.33,22.75,asr,94,19.12,22.91
-08763-005,,by vie lhiam peetsey lesh caashey as ram,by vie lhiam peetsey lesh caashey. As ram,30.94,33.88,asr,88,30.73,34.04
-08763-006,,jee bannee mee cha beeym,"Jee bannee mee, Cha beeym",36.61,39.04,asr,91,36.40,39.23
-08763-007,,mie goll bee kys lhieu,mie goll bee Kys lhieu?,41.98,45.34,asr,56,41.74,45.59
-08763-008,,jee bannee mee shen braew dooys,Jee bannee mee? Shen braew dooys.,47.38,54.85,asr,88,47.17,55.07
-08763-009,,ta mee braew dooys,Ta mee braew dooys.,56.62,59.74,asr,82,55.72,59.93
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+08763-s001,,c'red,c'red?,,1.33,1.84,asr,94,1.33,1.84
+08763-s002,,by vie lhiat gee,By vie lhiat gee.,,1.96,3.31,asr,94,1.96,3.31
+08763-s003,,What would you like to eat?,What would you like to eat?,en,4.62,6.18,asr,,4.62,6.18
+08763-s004,,by vie lhiat gee,By vie lhiat gee.,,7.60,8.74,asr,96,7.60,8.74
+08763-s005,,by vie lhiam peetsey,By vie lhiam peetsey.,,10.70,12.38,asr,76,10.70,12.38
+08763-s006,,I would like pizza.,I would like pizza.,en,13.60,14.68,asr,,13.60,14.68
+08763-s007,,by vie lhiam peetsey,By vie lhiam peetsey.,,15.93,17.25,asr,90,15.93,17.25
+08763-s008,,by vie lhiam pizza lesh caashey as ram garlaid,By vie lhiam pizza lesh caashey as ram garlaid.,,19.34,24.29,asr,81,19.34,24.29
+08763-s009,,I would like pizza with cheese and a lot of garlic.,I would like pizza with cheese and a lot of garlic.,en,25.78,29.35,asr,,25.78,29.35
+08763-s010,,by vie lhiam pizza lesh caashey as ram garlid,By vie lhiam pizza lesh caashey as ram garlid.,,30.93,34.47,asr,82,30.93,34.47
+08763-s011,,jee bannee mee cha bee'm paagey uss ny sanmee,"Jee bannee mee, Cha bee'm paagey uss ny sanmee",,36.62,40.81,asr,79,36.62,40.81
+08763-s012,,mie,Mie.,,41.97,42.38,asr,64,41.97,42.38
+08763-s013,,"God, I won't be kissing you later.","God, I won't be kissing you later.",en,42.96,45.96,asr,,42.96,45.96
+08763-s014,,jee bannee mee cha beeym paagey roish ny sanney,"Jee bannee mee, Cha beeym paagey roish ny sanney.",,47.38,51.52,asr,83,47.38,51.52
+08763-s015,,shen braew dooys,Shen braew dooys.,,53.12,54.86,asr,74,53.12,54.86
+08763-s016,,That's fine by me.,That's fine by me.,en,55.93,56.86,asr,,55.93,56.86
+08763-s017,,shen braew dooys,Shen braew dooys.,,58.18,59.74,asr,92,58.18,59.74

@@ -1,26 +1,64 @@
 Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-083379-001,,quoi yn dooinney smoo ayns mannin cha nel mee shickyr,Quoi yn dooinney smoo ayns Mannin? Cha nel mee shickyr,1.96,4.54,asr,94,1.72,4.76
-083379-002,,ny gys y laue yn dooinney smoo berchagh ayns mannin foddee,ny gys y laue yn dooinney smoo berchagh ayns Mannin. Foddee,5.08,8.53,asr,77,4.87,8.78
-083379-003,,nee uss yn dooinney sloo berchagh ayns mannin foddee she mish yn dooinney smoo tushtagh,nee uss yn dooinney sloo berchagh ayns Mannin. Foddee. She mish yn dooinney smoo tushtagh.,9.40,14.32,asr,93,9.16,14.54
-083379-004,,juan ny smoo na bob cha nel mee shickyr,Juan. Ny smoo na Bob. Cha nel mee shickyr,17.05,19.54,asr,95,16.87,19.79
-083379-005,,cre cho mooar as ta juan t'eh ny smoo na mish vel,Cre cho mooar as ta Juan. T'eh ny smoo na mish. Vel?,20.14,23.11,asr,93,19.93,23.33
-083379-006,,ta as ta ny smoo na uss bottom cho mooar as juan cha nel ny sloo,Ta. As ta ny smoo na uss Bottom cho mooar as Juan. Cha nel ny sloo,23.83,29.08,asr,94,23.59,29.33
-083379-007,,mie dy liooar vel jerrey ny share na,mie dy liooar. Vel jerrey ny share na?,29.68,32.44,asr,96,29.47,32.63
-083379-008,,cha nel ny share quoi yn cloieder share,Cha nel ny share. Quoi yn cloieder share?,33.16,36.76,asr,86,32.95,36.98
-083379-009,,nearroonee tarroonee ny share erlhiam,Nearroonee? Tarroonee ny share Erlhiam,37.45,39.82,asr,65,37.24,40.04
-083379-010,,ny share na mannin foddee nish,ny share na Mannin. Foddee nish.,41.05,43.51,asr,72,40.84,43.70
-083379-011,,cha nel shen kiart ta mee kiart cha nel main you cho mie as lerphoyll,Cha nel shen kiart. Ta mee kiart. Cha nel main you cho mie as Lerphoyll.,44.65,49.96,asr,96,44.44,50.18
-083379-012,,cre cho mooar as ta doolish mooar dy liooar,Cre cho mooar as ta Doolish mooar dy liooar?,52.93,55.75,asr,93,52.69,56.00
-083379-013,,vel eh cho mooar as divlyn cha nel divlyn ny smoo,Vel eh cho mooar as Divlyn? Cha nel Divlyn ny smoo.,56.86,60.16,asr,95,56.62,60.41
-083379-014,,vel doolish ny smoo aalin na divlyn gyn ourys,"Vel Doolish ny smoo aalin na Divlyn? Gyn ourys,",60.94,63.79,asr,88,60.91,64.04
-083379-015,,dublin ny smoo na beeal feirshtey t'eh ny smoo,Dublin ny smoo na Beeal Feirshtey. T'eh ny smoo.,64.81,67.51,asr,87,64.57,67.73
-083379-016,,vel colby cho mie as balley beg ny share lhiam cha nel shen kiart t'eh ny smessey boghtynid,Vel Colby cho mie as balley beg Ny share lhiam. Cha nel shen kiart. T'eh ny smessey boghtynid.,70.12,76.48,asr,91,70.06,76.67
-083379-017,,t'eh ny share na ronnag shen kiart as ta ronnag ny share na balley beg braew braew t'ou uss kiart,T'eh ny share na ronnag. Shen kiart. As ta Ronnag ny share na balley beg. Braew braew. T'ou uss kiart.,77.17,83.47,asr,95,76.96,83.66
-083379-018,,vel brian ny smoo aghtal na uss erlhiam nagh vel,Vel Brian ny smoo aghtal na uss? Erlhiam nagh vel,86.32,89.17,asr,91,86.26,89.45
-083379-019,,ny smoo aghtal y voghree er-lhiam nagh vel,"ny smoo aghtal y voghree, Er-lhiam nagh vel,",89.98,92.53,asr,92,89.77,92.78
-083379-020,,vel ny smoo aghtal uss smoo aghtal na mish atreih,Vel ny smoo aghtal uss smoo aghtal na mish? Atreih.,93.16,97.87,asr,96,92.92,98.15
-083379-021,,atreih dy jarroo quoi yn fer-ynsee,Atreih. Dy jarroo. Quoi yn fer-ynsee?,98.83,102.28,asr,89,98.62,102.47
-083379-022,,cha nel mee shickyr cre mychione mainshtyr jones cha nel eh cho mie as mainshtyr taggyrt shen kiart as ta'n mainshter smith ny share na adsyn t'ou uss kiart she,"Cha nel mee shickyr. Cre mychione Mainshtyr Jones? Cha nel eh cho mie as Mainshtyr taggyrt. Shen kiart. As ta'n Mainshter Smith ny share na adsyn t'ou uss kiart. She,",103.00,113.02,asr,95,102.79,113.21
-083379-023,,she minds smith yn fer-ynsee blass campari ny share na jean cha nel,"she minds Smith yn fer-ynsee. Blass Campari ny share na jean. Cha nel,",112.84,121.51,asr,87,112.81,121.76
-083379-024,,nagh mie lhiat campari campari yn jough s'messey sy theihll boghtynid,nagh mie lhiat. Campari. Campari yn jough s'messey sy theihll boghtynid.,122.08,127.21,asr,90,122.02,127.40
-083379-025,,campari yn jough share sy theihll cha nel eh cho mie as rhym t'eh ny share,Campari yn jough share sy theihll. Cha nel eh cho mie as rhym. T'eh ny share,127.75,132.31,asr,96,127.57,132.53
+083379-s001,,quoi yn dooinney smoo ayns mannin,Quoi yn dooinney smoo ayns Mannin?,1.95,3.48,asr,96,1.95,3.48
+083379-s002,,cha nel mee shickyr,Cha nel mee shickyr.,3.71,4.55,asr,97,3.71,4.55
+083379-s003,,nee fergus yn dooinney smoo berchagh ayns mannin,Nee Fergus yn dooinney smoo berchagh ayns Mannin?,5.09,7.92,asr,89,5.09,7.92
+083379-s004,,foddee,Foddee,8.06,8.54,asr,96,8.06,8.54
+083379-s005,,nee uss yn dooinney sloo berchagh ayns mannin,Nee uss yn dooinney sloo berchagh ayns Mannin.,9.38,11.27,asr,94,9.38,11.27
+083379-s006,,foddee,Foddee.,11.60,11.96,asr,77,11.60,11.96
+083379-s007,,she mish yn dooinney smoo tushtagh,She mish yn dooinney smoo tushtagh.,12.41,14.33,asr,96,12.41,14.33
+083379-s008,,vel juan ny smoo na bob,Vel Juan ny smoo na Bob?,16.88,18.20,asr,92,16.88,18.20
+083379-s009,,cha nel mee shickyr,Cha nel mee shickyr.,18.77,19.55,asr,96,18.77,19.55
+083379-s010,,cre cho mooar as ta juan,Cre cho mooar as ta Juan?,20.16,21.39,asr,96,20.16,21.39
+083379-s011,,t'eh ny smoo na mish,T'eh ny smoo na mish.,21.69,22.83,asr,94,21.69,22.83
+083379-s012,,vel,Vel?,22.83,23.10,asr,84,22.83,23.10
+083379-s013,,ta,Ta.,23.81,24.11,asr,93,23.81,24.11
+083379-s014,,as ta ny smoo na uss bottom cho mooar as juan,As ta ny smoo na uss Bottom cho mooar as Juan.,24.11,27.29,asr,93,24.11,27.29
+083379-s015,,cha nel t'eh ny sloo mie dy liooar,"Cha nel, T'eh ny sloo mie dy liooar.",27.77,30.32,asr,93,27.77,30.32
+083379-s016,,vel jerrey ort ny share na gaelg,Vel jerrey ort ny share na Gaelg?,31.35,32.82,asr,69,31.35,32.82
+083379-s017,,cha nel,Cha nel.,33.15,33.60,asr,92,33.15,33.60
+083379-s018,,ta ny share,Ta ny share.,33.78,34.74,asr,83,33.78,34.74
+083379-s019,,quoi yn cloieder share,Quoi yn cloieder share?,35.42,36.74,asr,96,35.42,36.74
+083379-s020,,tarroonee ny share erlhiam,Tarroonee ny share erlhiam.,38.30,39.84,asr,79,38.30,39.84
+083379-s021,,vel level ny share na mannin,Vel level ny share na Mannin?,40.40,41.90,asr,72,40.40,41.90
+083379-s022,,foddee ny share,Foddee ny share.,42.80,43.84,asr,79,42.80,43.84
+083379-s023,,cha nel shen kiart,Cha nel shen kiart.,44.66,45.74,asr,97,44.66,45.74
+083379-s024,,ta mee kiart,Ta mee kiart.,46.10,46.91,asr,97,46.10,46.91
+083379-s025,,cha nel main you cho mie as lerphoyll,Cha nel main you cho mie as Lerphoyll.,47.27,49.98,asr,93,47.27,49.98
+083379-s026,,cre cho mooar as ta doolish mooar dy liooar,Cre cho mooar as ta Doolish mooar dy liooar?,52.92,55.74,asr,94,52.92,55.74
+083379-s027,,vel eh cho mooar as divlyn,Vel eh cho mooar as Divlyn?,56.87,58.12,asr,95,56.87,58.12
+083379-s028,,cha nel divlyn ny smoo,Cha nel Divlyn ny smoo.,58.40,60.16,asr,96,58.40,60.16
+083379-s029,,vel doolish ny smoo aalin na divlyn,Vel Doolish ny smoo aalin na Divlyn?,60.91,62.80,asr,90,60.91,62.80
+083379-s030,,gyn ourys,"Gyn ourys,",63.08,63.80,asr,96,63.08,63.80
+083379-s031,,fod divlyn ny smoo na beeal feirshtey,fod Divlyn ny smoo na Beeal Feirshtey.,64.61,66.41,asr,84,64.61,66.41
+083379-s032,,t'eh ny smoo,T'eh ny smoo.,66.74,67.52,asr,95,66.74,67.52
+083379-s033,,vel colby cho mie as balley beg,Vel Colby cho mie as balley beg?,70.13,71.81,asr,87,70.13,71.81
+083379-s034,,ny share lhiam,Ny share lhiam.,72.17,73.07,asr,79,72.17,73.07
+083379-s035,,cha nel shen kiart,Cha nel shen kiart.,73.34,74.45,asr,96,73.34,74.45
+083379-s036,,t'eh ny smessey boghtynid,T'eh ny smessey boghtynid.,74.75,76.46,asr,94,74.75,76.46
+083379-s037,,t'eh ny share na ronnag shen kiart,T'eh ny share na ronnag shen kiart.,77.18,79.40,asr,95,77.18,79.40
+083379-s038,,as ta ronnag ny share na balley beg,As ta ronnag ny share na balley beg.,79.76,81.56,asr,91,79.76,81.56
+083379-s039,,braew braew,Braew braew.,81.83,82.58,asr,97,81.83,82.58
+083379-s040,,t'ou uss kiart,T'ou uss kiart.,82.67,83.48,asr,97,82.67,83.48
+083379-s041,,vel brian ny smoo aghtal uss,Vel Brian ny smoo aghtal uss?,86.28,88.05,asr,95,86.28,88.05
+083379-s042,,erlhiam dy vel vel eh ny smoo aghtal y voghree,"Erlhiam dy vel, Vel eh ny smoo aghtal y voghree?",88.35,91.20,asr,95,88.35,91.20
+083379-s043,,erlhiam nagh vel,"Erlhiam nagh vel,",91.50,92.52,asr,92,91.50,92.52
+083379-s044,,vel ny smoo aghtal uss,Vel ny smoo aghtal uss?,93.18,94.95,asr,94,93.18,94.95
+083379-s045,,t'ee ny smoo aghtal na mish,T'ee ny smoo aghtal na mish.,95.37,97.08,asr,74,95.37,97.08
+083379-s046,,atreih,Atreih.,97.20,97.89,asr,96,97.20,97.89
+083379-s047,,atreih,Atreih.,98.82,99.42,asr,87,98.82,99.42
+083379-s048,,dy jarroo,Dy jarroo.,99.42,99.99,asr,80,99.42,99.99
+083379-s049,,quoi yn ferynsee share,Quoi yn ferynsee share?,101.44,102.76,asr,78,101.44,102.76
+083379-s050,,cha nel mee shickyr,Cha nel mee shickyr.,103.00,103.87,asr,96,103.00,103.87
+083379-s051,,cre mychione mainshtyr jones,Cre mychione Mainshtyr Jones?,104.51,105.92,asr,96,104.51,105.92
+083379-s052,,cha nel eh cho mie as mainshtyr taggyrt,Cha nel eh cho mie as mainshtyr taggyrt.,106.16,107.96,asr,93,106.16,107.96
+083379-s053,,shen kiart,Shen kiart.,107.96,108.65,asr,97,107.96,108.65
+083379-s054,,as ta mainshter smith ny share na adsyn t'ou uss kiart,As ta Mainshter Smith ny share na adsyn t'ou uss kiart.,108.95,112.49,asr,96,108.95,112.49
+083379-s055,,she mainshter smith yn fer-ynsee share,She Mainshter Smith yn fer-ynsee share.,112.79,115.16,asr,84,112.79,115.16
+083379-s056,,vel blass campari ny share na blast,Vel blass Campari ny share na blast?,118.19,120.23,asr,90,118.19,120.23
+083379-s057,,jean,Jean?,120.29,120.59,asr,63,120.29,120.59
+083379-s058,,cha nel nagh mie lhiat,"Cha nel, nagh mie lhiat.",121.10,122.57,asr,89,121.10,122.57
+083379-s059,,campari,Campari.,122.60,123.26,asr,96,122.60,123.26
+083379-s060,,she campari yn jough s'messey sy theihll boghtynid,She Campari yn jough s'messey sy theihll boghtynid.,123.71,127.19,asr,92,123.71,127.19
+083379-s061,,she campari yn jough share sy theihll,She Campari yn jough share sy theihll.,127.58,129.77,asr,96,127.58,129.77
+083379-s062,,cha nel eh cho mie as rhym,Cha nel eh cho mie as rhym.,129.95,131.39,asr,97,129.95,131.39
+083379-s063,,t'eh ny share,T'eh ny share,131.60,132.32,asr,93,131.60,132.32

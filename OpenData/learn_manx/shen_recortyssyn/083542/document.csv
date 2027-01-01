@@ -1,29 +1,64 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-083542-001,,life milk life milk s'mie lhiam bainney,"Life Milk, Life Milk. S'mie lhiam bainney.",5.47,15.43,asr,90,4.99,15.65
-083542-002,,s'mie lhiam bainney she dys yn lhaih ram zee,S'mie lhiam bainney. She dys yn lhaih ram Zee,15.67,19.39,asr,89,15.46,19.61
-083542-003,,dys yn ramsey cha mie lhee rhumsaa cha mie lhee rhumsaa,dys yn Ramsey. Cha mie lhee Rhumsaa. Cha mie lhee Rhumsaa.,23.35,28.54,asr,95,23.14,28.73
-083542-004,,mie lhee feeyn mie lhee feeyn,Mie lhee feeyn. Mie lhee feeyn,36.19,39.28,asr,94,35.98,39.50
-083542-005,,dys yn driving driving,dys yn driving Driving.,41.77,47.74,asr,78,41.53,47.93
-083542-006,,nagh mie lesh gimman nagh mie lesh gimman,Nagh mie lesh gimman? Nagh mie lesh gimman?,49.00,51.97,asr,95,48.79,52.19
-083542-007,,don't like football football,"Don't like Football, Football?",53.83,58.90,asr,51,53.77,59.12
-083542-008,,cha mie lhiam bluckan coshey cha mie lhiam bluckan coshey,Cha mie lhiam bluckan coshey. Cha mie lhiam bluckan coshey.,59.59,64.12,asr,88,59.59,64.34
-083542-009,,cha like bread but prefer wine like,"Cha like bread, but prefer wine like.",65.05,72.13,asr,59,64.84,72.32
-083542-010,,s'mie lhiam arran agh share lhiam feeyn,"S'mie lhiam arran, agh share lhiam feeyn.",74.20,76.96,asr,93,73.99,77.15
-083542-011,,s'mie lhiam arran agh share lhiam feeyn,"S'mie lhiam arran, agh share lhiam feeyn.",77.47,80.14,asr,94,77.26,80.36
-083542-012,,golf golf,Golf Golf.,81.82,87.94,asr,68,81.67,88.25
-083542-013,,nagh nhare lhiat golf nagh nhare lhiat golf,Nagh nhare lhiat golf? Nagh nhare lhiat golf?,88.69,92.26,asr,93,88.48,92.66
-083542-014,,juan prefers whisky juan prefers whisky share lesh juan ushtey vea share lesh juan,Juan prefers Whisky. Juan prefers Whisky. Share lesh Juan Ushtey vea. Share lesh Juan,96.97,107.38,asr,93,96.76,107.60
-083542-015,,ushtey vea dy dob dys yn life milk,Ushtey vea. Dy dob dys yn Life Milk,107.59,110.77,asr,82,107.35,110.99
-083542-016,,hug dys yn life milk cha mie lesh yn moddey bainney cha mie lesh yn moddey bainney,hug dys yn Life Milk. Cha mie lesh yn moddey bainney. Cha mie lesh yn moddey bainney.,113.65,119.50,asr,95,113.62,119.72
-083542-017,,voirrey like boght but she prefers wine voirrey,"Voirrey like boght, But she prefers Wine. Voirrey?",121.21,127.72,asr,65,120.97,127.88
-083542-018,,s'mie lesh boirey bodgey agh,"S'mie lesh boirey bodgey, agh",130.09,132.13,asr,80,129.88,132.35
-083542-019,,s'mie lesh voirrey vodka agh share lhee feeyn,"s'mie lesh voirrey, Vodka? Agh share lhee feeyn.",134.32,137.50,asr,81,134.11,137.72
-083542-020,,douglas douglas,Douglas. Douglas.,139.18,145.18,asr,48,139.12,145.37
-083542-021,,nhare lhieu doolish nhare lhieu doolish,Nhare lhieu? Doolish. Nhare lhieu? Doolish.,145.81,149.98,asr,89,145.63,150.17
-083542-022,,like like,Like. Like.,151.99,157.45,asr,63,151.78,157.52
-083542-023,,cre s'mie lhiat cre s'mie lhiat,Cre s'mie lhiat? Cre s'mie lhiat?,157.96,160.51,asr,95,157.75,160.70
-083542-024,,cre share lhiat cre share lhiat,Cre share lhiat? Cre share lhiat?,167.77,170.41,asr,92,167.53,170.63
-083542-025,,what is mary prefer what is mary,What is Mary prefer? What is Mary?,171.28,176.65,asr,68,171.22,176.84
-083542-026,,cre share lesh mary cre share lesh mary,Cre share lesh Mary? Cre share lesh Mary?,177.85,182.59,asr,95,177.61,182.81
-083542-027,,what is the cat prefer what is the,What is the Cat prefer? What is the?,184.60,188.53,asr,54,184.54,188.75
-083542-028,,cre share lesh yn kayt cre share lesh yn kayt,Cre share lesh yn kayt? Cre share lesh yn kayt?,190.45,194.14,asr,93,190.24,194.36
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+083542-s001,,I like milk.,I like milk.,en,5.21,6.32,asr,,5.21,6.32
+083542-s002,,"Aye, life milk.","Aye, life milk.",en,12.57,13.77,asr,73,12.57,13.77
+083542-s003,,s'mie lhiam bainney,S'mie lhiam bainney.,,14.01,15.45,asr,97,14.01,15.45
+083542-s004,,s'mie lhiam bainney,S'mie lhiam bainney.,,15.66,17.19,asr,97,15.66,17.19
+083542-s005,,She doesn't like Ramsay.,She doesn't like Ramsay.,en,17.97,19.38,asr,,17.97,19.38
+083542-s006,,She doesn't like Ramsay.,She doesn't like Ramsay.,en,23.10,24.63,asr,,23.10,24.63
+083542-s007,,cha mie,Cha mie.,,25.14,25.62,asr,97,25.14,25.62
+083542-s008,,lhee rooms air,Lhee rooms air.,mixed,25.62,26.70,asr,97,25.62,26.70
+083542-s009,,cha mie,Cha mie.,,26.88,27.48,asr,97,26.88,27.48
+083542-s010,,lhee rooms air,Lhee rooms air.,mixed,27.48,28.53,asr,97,27.48,28.53
+083542-s011,,Does she like wine?,Does she like wine?,en,29.68,30.70,asr,,29.68,30.70
+083542-s012,,Does she like wine?,Does she like wine?,en,34.47,35.61,asr,,34.47,35.61
+083542-s013,,mie lhee feeyn,Mie lhee feeyn.,,36.18,37.47,asr,96,36.18,37.47
+083542-s014,,mie lhee feeyn,Mie lhee feeyn.,,37.89,39.30,asr,94,37.89,39.30
+083542-s015,,Doesn't he like driving?,Doesn't he like driving?,en,41.78,43.13,asr,,41.78,43.13
+083542-s016,,Doesn't he like driving?,Doesn't he like driving?,en,46.27,47.71,asr,,46.27,47.71
+083542-s017,,nagh mie lesh gimman,"Nagh mie lesh gimman,",,49.02,50.16,asr,96,49.02,50.16
+083542-s018,,nagh mie lesh gimman,Nagh mie lesh gimman?,,50.77,51.97,asr,96,50.77,51.97
+083542-s019,,We don't like football.,We don't like football.,en,53.51,54.95,asr,,53.51,54.95
+083542-s020,,We don't like football.,We don't like football.,en,57.47,58.88,asr,,57.47,58.88
+083542-s021,,cha mie lhiam bluckan coshey,Cha mie lhiam bluckan coshey.,,59.79,61.80,asr,92,59.79,61.80
+083542-s022,,cha mie lhien bluckan coshey,Cha mie lhien bluckan coshey.,,62.07,64.11,asr,91,62.07,64.11
+083542-s023,,I like bread but I prefer wine.,I like bread but I prefer wine.,en,65.13,67.20,asr,,65.13,67.20
+083542-s024,,"Like bread, but we prefer wine?","Like bread, but we prefer wine?",en,71.80,73.90,asr,77,71.80,73.90
+083542-s025,,s'mie lhiam arran agh share lhiam feeyn,"S'mie lhiam arran, agh share lhiam feeyn.",,74.20,76.93,asr,96,74.20,76.93
+083542-s026,,s'mie lhiam arran agh share lhiam feeyn,"S'mie lhiam arran, agh share lhiam feeyn.",,77.47,80.14,asr,96,77.47,80.14
+083542-s027,,Don't you prefer golf?,Don't you prefer golf?,en,81.16,82.18,asr,,81.16,82.18
+083542-s028,,Don't you prefer golf?,Don't you prefer golf?,en,86.78,87.92,asr,27,86.78,87.92
+083542-s029,,nagh nhare lhiat golf,Nagh nhare lhiat golf?,,88.67,90.08,asr,94,88.67,90.08
+083542-s030,,nagh nhare lhiat golf,Nagh nhare lhiat golf?,,90.72,92.28,asr,90,90.72,92.28
+083542-s031,,Juan prefers whisky?,Juan prefers whisky?,en,96.98,98.42,asr,94,96.98,98.42
+083542-s032,,Juan prefers Whisky.,Juan prefers Whisky.,en,101.86,103.45,asr,93,101.86,103.45
+083542-s033,,share lesh juan ushtey vea,Share lesh Juan Ushtey vea.,,103.87,105.85,asr,96,103.87,105.85
+083542-s034,,share lesh juan ushtey vea,Share lesh Juan Ushtey vea.,,106.27,108.37,asr,96,106.27,108.37
+083542-s035,,The dog doesn't like milk.,The dog doesn't like milk.,en,109.17,110.79,asr,,109.17,110.79
+083542-s036,,the dog dys yn life,The dog dys yn life.,mixed,113.38,114.37,asr,86,113.38,114.37
+083542-s037,,milk cha mie lesh yn moddey bainney,Milk cha mie lesh yn moddey bainney.,,114.43,117.16,asr,97,114.43,117.16
+083542-s038,,cha mie lesh yn moddey bainney,Cha mie lesh yn moddey bainney.,,117.52,119.50,asr,97,117.52,119.50
+083542-s039,,"Vahri likes vodka, but she prefers wine.","Vahri likes vodka, but she prefers wine.",en,121.19,123.65,asr,,121.19,123.65
+083542-s040,,"Forry likes vodka, but she prefers wine.","Forry likes vodka, but she prefers wine.",en,127.39,129.91,asr,,127.39,129.91
+083542-s041,,s'mie lesh voirrey vodka agh share,"S'mie lesh Voirrey, Vodka, agh share.",,130.09,132.55,asr,87,130.09,132.55
+083542-s042,,fien.,fien.,en,132.82,133.42,asr,,132.82,133.42
+083542-s043,,s'mie lesh voirrey vodka agh share lhee feeyn,"S'mie lesh Voirrey, Vodka, agh share lhee feeyn.",,134.31,137.49,asr,86,134.31,137.49
+083542-s044,,Do they prefer Douglas?,Do they prefer Douglas?,en,138.47,139.70,asr,,138.47,139.70
+083542-s045,,Do they prefer Douglas?,Do they prefer Douglas?,en,143.74,145.15,asr,,143.74,145.15
+083542-s046,,lhieu,lhieu?,,146.32,146.71,asr,69,146.32,146.71
+083542-s047,,doolish,Doolish.,,146.80,147.49,asr,94,146.80,147.49
+083542-s048,,nial yow doolish,"Nial, yow, Doolish.",mixed,148.38,150.00,asr,96,148.38,150.00
+083542-s049,,What do you like?,What do you like?,en,151.63,152.50,asr,,151.63,152.50
+083542-s050,,What do you like?,What do you like?,en,156.50,157.46,asr,,156.50,157.46
+083542-s051,,cre s'mie lhiat,Cre s'mie lhiat?,,157.98,158.97,asr,96,157.98,158.97
+083542-s052,,cre s'mie lhiat,Cre s'mie lhiat?,,159.45,160.50,asr,95,159.45,160.50
+083542-s053,,What do you prefer?,What do you prefer?,en,161.32,162.22,asr,,161.32,162.22
+083542-s054,,cre share lhiat,Cre share lhiat?,,167.77,168.88,asr,93,167.77,168.88
+083542-s055,,cre share lhiat,Cre share lhiat?,,169.33,170.41,asr,93,169.33,170.41
+083542-s056,,What does Mary prefer?,What does Mary prefer?,en,171.29,172.53,asr,,171.29,172.53
+083542-s057,,What does Mary prefer?,What does Mary prefer?,en,175.87,177.19,asr,,175.87,177.19
+083542-s058,,cre share lesh mary,Cre share lesh Mary?,,177.85,179.62,asr,95,177.85,179.62
+083542-s059,,cre share lesh mary,Cre share lesh Mary?,,180.79,182.59,asr,94,180.79,182.59
+083542-s060,,What does the cat prefer?,What does the cat prefer?,en,184.61,185.87,asr,,184.61,185.87
+083542-s061,,What does the cat prefer?,What does the cat prefer?,en,188.12,189.53,asr,,188.12,189.53
+083542-s062,,cre share lesh yn kayt,Cre share lesh yn kayt?,,190.47,192.06,asr,95,190.47,192.06
+083542-s063,,cre share lesh yn kayt,Cre share lesh yn kayt?,,192.56,194.16,asr,95,192.56,194.16

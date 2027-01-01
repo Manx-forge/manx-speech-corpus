@@ -1,248 +1,383 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-081884-001,,kys t'ou vision seshoon va keim kiare lessoon nane-jeig,Kys t'ou vision seshoon? Va keim kiare lessoon nane-jeig,0.76,6.22,asr,91,0.55,6.41
-081884-002,,choud's eh ta mee my,"choud's eh. Ta mee my,",7.99,16.12,asr,77,7.75,16.34
-081884-003,,ta mee my hoie chouds,"ta mee my hoie, chouds",17.23,19.87,asr,81,16.99,19.88
-081884-004,,ta mee my hoie ayns my gharey,ta mee my hoie ayns my gharey.,29.86,32.56,asr,94,29.62,32.75
-081884-005,,ta mee my hoie ayns my gharey t'ou,Ta mee my hoie ayns my gharey t'ou,33.31,43.99,asr,94,33.10,44.21
-081884-006,,jannoo c'red t'ou jannoo ta,"jannoo. C'red t'ou jannoo? Ta,",44.11,49.15,asr,91,43.90,56.84
-081884-007,,ta mee my hoie ayns my gharey,Ta mee my hoie ayns my gharey.,56.44,58.93,asr,92,56.44,59.15
-081884-008,,ta mee my hoie ayns my gharey garden,Ta mee my hoie ayns my gharey. Garden.,59.80,65.02,asr,94,59.56,65.21
-081884-009,,beelzebub very sunny ta mee,Beelzebub. Very Sunny. Ta mee,65.65,75.97,asr,52,65.65,76.16
-081884-010,,bee my hoie ayns my gharey,"bee my hoie ayns my gharey,",75.76,77.95,asr,78,75.76,78.17
-081884-011,,son te feer ghrianagh,son te feer ghrianagh.,78.49,80.56,asr,88,78.28,80.78
-081884-012,,ta mee my hoie ayns my gharey son t'eh feer ghrianagh,"Ta mee my hoie ayns my gharey, son t'eh feer ghrianagh.",81.73,84.52,asr,95,81.49,84.74
-081884-013,,ow just say garden bee as it's very sunny in ramsey today,"Ow just say garden bee, as it's very Sunny in Ramsey today.",86.29,91.06,asr,81,86.29,91.31
-081884-014,,ta mee my hoie ayns my gharey,"Ta mee my hoie ayns my gharey,",101.56,103.93,asr,94,101.35,104.15
-081884-015,,son te feer ghrianagh ayns rhumsaa jiu,son te feer ghrianagh ayns Rhumsaa Jiu.,104.53,107.95,asr,92,104.29,108.20
-081884-016,,ta mee my hoie ayns my gharey son t'eh grianagh ayns rhumsaa jiu,"Ta mee my hoie ayns my gharey, son t'eh grianagh ayns Rhumsaa Jiu.",108.79,112.24,asr,90,108.58,112.46
-081884-017,,tou uss jannoo,"Tou uss jannoo,",123.04,124.15,asr,75,113.50,124.34
-081884-018,,cre t'ou jannoo understanding,cre t'ou jannoo understanding?,125.17,129.58,asr,74,124.93,129.80
-081884-019,,ta mish my hassoo ta mish my hassoo,"Ta mish my hassoo, ta mish my hassoo",137.80,141.34,asr,88,137.59,141.59
-081884-020,,standing in my house ta,"standing in my house. Ta,",143.95,154.33,asr,65,143.77,154.61
-081884-021,,ta mish my hassoo ayns my hie,Ta mish my hassoo ayns my hie.,154.21,156.97,asr,91,154.21,157.19
-081884-022,,ta mish hassoo ayns my hie house,Ta mish hassoo ayns my hie House,157.93,163.72,asr,87,157.69,163.94
-081884-023,,beelzebub,Beelzebub.,164.32,164.74,asr,30,164.11,177.68
-081884-024,,yn mish my hassoo ayns my hie,"Yn mish my hassoo ayns my hie,",177.49,180.31,asr,90,177.43,180.53
-081884-025,,son cha nel dy der mish my hassoo ayns my hie son cha nel dy vannin,"son cha nel dy der mish my hassoo ayns my hie, son cha nel dy Vannin",181.00,187.18,asr,89,180.79,187.40
-081884-026,,v'eh,v'eh.,191.62,191.74,asr,18,191.44,204.62
-081884-027,,ta mish my hassoo ayns my hie,"Ta mish my hassoo ayns my hie,",204.22,207.16,asr,88,204.22,207.38
-081884-028,,son cha nel da vannin nish,son cha nel da Vannin nish.,207.91,210.22,asr,85,207.70,210.41
-081884-029,,ta mish my hassoo ayns my hie son yn oyr dy vannin nish,Ta mish my hassoo ayns my hie son yn oyr dy Vannin nish.,211.60,214.36,asr,86,211.36,214.58
-081884-030,,da,Da.,224.56,224.77,asr,35,217.54,224.99
-081884-031,,vel oo dty hoie cha nel,"Vel oo dty hoie? Cha nel,",225.85,232.36,asr,91,225.58,232.61
-081884-032,,cha nel eh,Cha nel eh,233.14,235.81,asr,92,232.93,236.00
-081884-033,,standing cha nel,"standing. Cha nel,",236.53,243.52,asr,73,236.32,243.74
-081884-034,,ta mee my hassoo cha nel ta mee my hassoo,"ta mee my hassoo. Cha nel, ta mee my hassoo",244.27,247.42,asr,92,244.03,247.67
-081884-035,,hayrn,hayrn.,262.21,262.63,asr,14,250.33,262.73
-081884-036,,cha nel mee my hassoo,Cha nel mee my hassoo.,262.33,265.24,asr,88,262.33,265.49
-081884-037,,cre'n oyr cha nel ta mee my hassoo cre'n oyr,"Cre'n oyr? Cha nel, Ta mee my hassoo. Cre'n oyr",265.96,269.74,asr,92,265.72,269.96
-081884-038,,dou jeeaghyn soie sheese,dou? Jeeaghyn soie sheese.,272.98,279.91,asr,76,272.74,280.10
-081884-039,,jean soie sheese down ain go in the,Jean soie sheese. Down ain go in the,280.45,286.48,asr,74,280.24,286.61
-081884-040,,jin soie sheese ta mee goll dy ghra red ennagh agglagh,jin. Soie sheese. Ta mee goll dy ghra red ennagh agglagh,297.64,303.91,asr,90,297.43,304.10
-081884-041,,jeh'n soie sheese ta mee goll dy ghra red ennagh agglagh,jeh'n. Soie sheese. Ta mee goll dy ghra red ennagh agglagh.,304.93,307.57,asr,88,304.72,307.82
-081884-042,,foddey eh down son,Foddey eh. Down son,309.01,312.07,asr,62,308.98,312.23
-081884-043,,ned,Ned.,312.91,313.00,asr,10,312.43,326.15
-081884-044,,gyn soie sheese ta mee goll dy ghra red ennagh agglagh rhyt,Gyn soie sheese. Ta mee goll dy ghra red ennagh agglagh rhyt,325.81,331.39,asr,93,325.75,331.61
-081884-045,,jeh'n soie sheese ta mee goll dy ghra red ennagh agglagh rhyt,jeh'n soie sheese. Ta mee goll dy ghra red ennagh agglagh rhyt.,332.05,334.84,asr,90,331.81,335.06
-081884-046,,standing dy,Standing dy,339.58,347.32,asr,58,339.37,347.57
-081884-047,,vel us dy hassoo sy yiass,vel us dy hassoo sy Yiass.,349.39,352.75,asr,57,349.15,352.97
-081884-048,,ta ta,"Ta, Ta",355.75,358.30,asr,94,355.54,358.52
-081884-049,,howl just say yiass was sitting this,howl Just say Yiass was sitting this.,359.62,362.47,asr,63,359.38,362.63
-081884-050,,ta mee my hoie moghrey jiu,"Ta mee my hoie, Moghrey jiu.",370.99,374.44,asr,96,370.78,374.72
-081884-051,,ta mee my hoie moghrey jiu yiass,"Ta mee my hoie, Moghrey jiu. Yiass",375.25,379.69,asr,96,375.01,379.88
-081884-052,,hie with sitting this morning but symodee trooid y vann,"hie with sitting this morning, but symodee trooid y vann.",380.17,384.70,asr,66,380.14,384.92
-081884-053,,ta mee my hoie moghrey jiu,"Ta mee my hoie, moghrey jiu,",396.88,400.21,asr,96,396.64,400.43
-081884-054,,agh ren peiagh ennagh goaill yindys va'n aym,agh ren peiagh ennagh goaill yindys va'n aym.,400.75,403.99,asr,92,400.54,404.18
-081884-055,,ta mee my hoie moghrey jiu agh ren peiagh ennagh guillyn dy vannin,"Ta mee my hoie, Moghrey jiu, agh ren peiagh ennagh guillyn dy Vannin",405.19,408.82,asr,93,404.98,409.04
-081884-056,,choud's where as breeshey,Choud's where as Breeshey.,410.59,412.66,asr,72,410.38,412.88
-081884-057,,craad ta breeshey c'raad ta breeshey,Craad ta Breeshey? C'raad ta Breeshey,417.67,420.88,asr,90,417.43,421.07
-081884-058,,as breeshey judea breeshey,as Breeshey Judea? Breeshey,423.70,434.17,asr,52,423.70,434.36
-081884-059,,jeu c'raad ta breeshey jiu,jeu. C'raad ta Breeshey Jiu?,434.14,436.45,asr,88,433.96,436.70
-081884-060,,ta'n thie ayns y gharey,Ta'n thie ayns y gharey.,438.76,447.10,asr,75,438.76,447.29
-081884-061,,quoi ayns y gharey she's down in the garden,Quoi ayns y gharey? She's down in the garden.,447.82,452.14,asr,67,447.79,452.36
-081884-062,,thie sy gharey,Thie sy gharey.,458.95,461.05,asr,87,458.74,461.24
-081884-063,,t'eh heese ayns y gharey sataneyder,T'eh heese ayns y gharey. Sataneyder.,462.10,468.43,asr,74,461.89,468.44
-081884-064,,thie sheese sy gharey,Thie sheese sy gharey.,479.62,481.75,asr,73,479.38,481.97
-081884-065,,ny soie er y divan piece ayns y gharey ny soie er y dy,Ny soie er y divan. Piece ayns y gharey. Ny soie er y dy,482.32,487.06,asr,84,482.14,487.07
-081884-066,,jamys,Jamys.,490.57,491.17,asr,90,488.65,491.39
-081884-067,,craad jamys c'raad ta jamys,Craad Jamys? C'raad ta Jamys?,499.45,502.57,asr,94,499.24,502.82
-081884-068,,chouds woish jamys y,"Chouds woish Jamys. Y,",503.86,506.80,asr,49,503.65,507.02
-081884-069,,craad ta jamys ec y traa t'ayn c'raad ta jamys ec y traa t'ayn,Craad ta Jamys ec y traa t'ayn? C'raad ta Jamys ec y traa t'ayn?,514.36,519.19,asr,93,514.15,519.41
-081884-070,,te,Te,530.80,531.16,asr,39,520.57,531.35
-081884-071,,airh as skyn view,airh as skyn. View,531.28,537.73,asr,50,531.07,537.98
-081884-072,,erskyn t'eh heese er dty skyn,Erskyn t'eh heese er dty skyn.,547.36,549.79,asr,85,547.36,550.01
-081884-073,,he's up the view on the top of the house,He's up the view on the top of the house.,552.64,555.91,asr,55,552.40,556.13
-081884-074,,te he said erskyn er mullagh y thie,Te he said. Erskyn er mullagh y thie.,567.70,570.73,asr,91,567.49,570.95
-081884-075,,howl just say he's up about you,"Howl just say, he's up about you.",572.59,575.26,asr,44,572.38,575.51
-081884-076,,standing on the top of the house t'eh,Standing on the top of the house. T'eh,576.01,587.77,asr,55,575.80,588.02
-081884-077,,erskyn ny hassoo er mullagh y thie,erskyn ny hassoo er mullagh y thie.,588.55,592.36,asr,96,587.62,592.58
-081884-078,,te he said erskyn ny hassoo er mullagh y thie,"Te, he said. Erskyn ny hassoo er mullagh y thie.",593.38,596.59,asr,81,593.14,596.81
-081884-079,,choud's eh go down,Choud's eh Go down.,598.54,600.61,asr,81,598.30,600.80
-081884-080,,gow sheese gow sheese,"Gow sheese, gow sheese",605.95,608.53,asr,87,605.71,608.78
-081884-081,,sea go down to the bottom of,sea. Go down to the bottom of.,610.39,613.30,asr,80,610.39,613.46
-081884-082,,gow sheese dys bun y gharey,Gow sheese dys bun y gharey.,621.43,624.37,asr,92,621.19,624.56
-081884-083,,gow sheese dys bun y gharey mie,Gow sheese dys bun y gharey Mie.,625.45,630.40,asr,96,625.21,630.62
-081884-084,,cre'n oyr gow-jee say,Cre'n oyr? Gow-jee say.,635.05,637.84,asr,60,634.84,638.06
-081884-085,,juan dou juan heese ayns shen,"Juan dou, Juan heese ayns shen.",638.38,647.11,asr,86,638.17,647.33
-081884-086,,ta juan heese ayns shen gow-jee sea,Ta Juan heese ayns shen. Gow-jee sea.,648.07,651.22,asr,89,647.83,651.44
-081884-087,,juan dou ny sitting onid y vann,Juan dou ny sitting onid y vann.,651.76,655.36,asr,79,651.55,655.55
-081884-088,,ta juan ny heese ayns shen,"Ta Juan ny heese ayns shen,",664.06,666.10,asr,87,663.82,666.32
-081884-089,,ny hoie er e vayrn ta juan,ny hoie er e vayrn. Ta Juan,666.88,670.24,asr,90,666.67,670.43
-081884-090,,er dty vain how just say,er dty vain. How just say?,671.20,674.29,asr,76,671.20,674.51
-081884-091,,juan dou ny er sitting on a bleeantyn dy tayrn,Juan dou ny er. Sitting on a bleeantyn dy tayrn.,675.16,679.12,asr,72,674.95,679.31
-081884-092,,ta juan y heese ayns shen,"Ta Juan y heese ayns shen,",690.97,692.92,asr,95,690.73,693.14
-081884-093,,ny hoie er dty vainney aalin,ny hoie er dty vainney aalin.,693.67,695.74,asr,57,693.46,695.96
-081884-094,,ta juan heese ayns shen dy va'n aalin,Ta Juan heese ayns shen dy va'n aalin,696.76,699.16,asr,91,696.52,699.38
-081884-095,,chouds eh juan dou ny er,chouds eh. Juan dou ny er,701.50,703.90,asr,71,701.29,704.12
-081884-096,,possan ta,possan. Ta.,705.88,722.29,asr,46,704.74,722.45
-081884-097,,ta juan y cheer son shen ny hoie er dty vainney aalin,"Ta Juan y cheer son shen, ny hoie er dty vainney aalin.",722.05,727.06,asr,91,722.05,727.31
-081884-098,,cur ny praaseyn shoh da,Cur ny praaseyn shoh da.,728.05,730.27,asr,82,727.81,730.46
-081884-099,,ta juan ayns shen dy va'n aalin,Ta Juan ayns shen dy va'n aalin.,731.71,734.11,asr,90,731.47,734.33
-081884-100,,cur ny reddyn shoh da juan dou ny er,Cur ny reddyn shoh da. Juan dou ny er.,734.86,741.46,asr,86,734.62,741.68
-081884-101,,t'eh,T'eh.,742.33,742.45,asr,18,742.24,758.51
-081884-102,,ta juan y heese ayns shen ny hoie er dty vainney aalin,"Ta Juan y heese ayns shen, ny hoie er dty vainney aalin.",758.11,762.70,asr,93,758.11,762.92
-081884-103,,cur ny praaseyn shoh da my saillt,Cur ny praaseyn shoh da my saillt.,763.45,765.97,asr,91,763.21,766.16
-081884-104,,shen ny hoie er dty vainney aalin cur ny reddyn shoh da my sailt,Shen ny hoie er dty vainney aalin. Cur ny reddyn shoh da my sailt.,767.71,771.52,asr,82,767.71,771.71
-081884-105,,gow if you speak to gow-jee,"Gow if you speak to. Gow-jee,",774.07,780.64,asr,59,773.86,780.86
-081884-106,,gow-jee gow-jee,"gow-jee, gow-jee",781.24,783.34,asr,69,781.00,783.98
-081884-107,,ta breeshey as howse gowjee dys thie vreeshey,"ta, Breeshey as Howse. Gowjee dys thie vreeshey,",784.60,794.86,asr,86,784.60,795.08
-081884-108,,gowjee dys thie vreeshey as,gowjee dys thie vreeshey. As,795.52,800.41,asr,83,795.28,800.60
-081884-109,,cre nee mayd fakin neemayd fakin,cre nee mayd fakin? Neemayd fakin?,807.70,811.36,asr,90,807.49,811.58
-081884-110,,but as neemayd fakin ayns,But as neemayd fakin ayns,813.28,823.63,asr,81,813.28,823.82
-081884-111,,ayns shen neemayd fakin,ayns shen. Neemayd fakin,823.42,826.09,asr,78,823.42,826.28
-081884-112,,how to ansey neesht breejey,how to ansey neesht. Breejey,828.04,831.16,asr,60,827.83,831.35
-081884-113,,nee shiu fakin breeshey,nee shiu fakin Breeshey?,838.09,840.43,asr,90,837.70,840.62
-081884-114,,bee shiu fakin breeshey choud's eh,Bee shiu fakin Breeshey choud's eh,841.03,844.51,asr,92,840.79,844.73
-081884-115,,brishey sheese standing committee house,brishey. Sheese standing committee house.,845.38,849.01,asr,73,845.17,849.23
-081884-116,,nee shiu fakin breeshey,Nee shiu fakin Breeshey,861.22,863.56,asr,92,860.83,863.78
-081884-117,,thie nish shassoo er mullagh y thie,thie nish shassoo er mullagh y thie?,864.67,868.00,asr,92,864.46,868.22
-081884-118,,nee shiu fakin breeshey hie ny shassoo er mullagh y thie,Nee shiu fakin Breeshey? Hie ny shassoo er mullagh y thie.,869.50,872.89,asr,95,869.29,873.11
-081884-119,,the breeshey sheese standing up on the house,"The Breeshey, sheese standing up on the house.",877.03,880.42,asr,74,876.58,880.61
-081884-120,,nee shiu fakin breeshey,Nee shiu fakin Breeshey,892.21,894.49,asr,94,892.00,894.68
-081884-121,,thie nish shassoo er mullagh y thie,thie nish shassoo er mullagh y thie?,895.48,899.20,asr,95,895.24,899.42
-081884-122,,nee shiu fakin breeshey ny shassoo er mullagh y thie,Nee shiu fakin Breeshey ny shassoo er mullagh y thie,900.19,903.70,asr,96,899.98,903.92
-081884-123,,choud's eh breeshey,choud's eh? Breeshey.,905.26,907.42,asr,87,905.05,907.64
-081884-124,,she standing ayns y tobbyr dy howse,She standing ayns y tobbyr dy howse.,908.02,910.27,asr,70,907.78,910.49
-081884-125,,nee shiu fakin breeshey,Nee shiu fakin Breeshey,923.62,925.78,asr,92,923.41,925.97
-081884-126,,thie nish shassoo er mullagh y thie eck,thie nish shassoo er mullagh y thie eck.,926.80,930.58,asr,93,926.56,930.80
-081884-127,,nee shiu fakin breeshey ny shassoo er mullagh y thie eck,Nee shiu fakin Breeshey ny shassoo er mullagh y thie eck,931.45,935.53,asr,96,931.24,935.75
-081884-128,,choud as giu,choud as giu.,937.06,939.28,asr,52,936.82,939.47
-081884-129,,jinnagh oo goll seose jinnagh oo goll seose,"Jinnagh oo goll seose, jinnagh oo goll seose",948.73,952.48,asr,94,948.52,952.70
-081884-130,,biu go up the see jonee,biu? Go up the see Jonee.,955.87,958.30,asr,48,955.69,958.52
-081884-131,,jinnagh oo goll seose dy akin jonee,Jinnagh oo goll seose dy akin Jonee?,971.32,974.59,asr,95,971.08,974.81
-081884-132,,jinnagh oo goll seose dy akin jonee dys ee jonee,Jinnagh oo goll seose dy akin Jonee dys ee Jonee.,975.52,982.63,asr,96,975.31,982.85
-081884-133,,jinnagh oo goll seose dy akin jonee dy beagh daa freayll ayd,"Jinnagh oo goll seose dy akin Jonee. Dy beagh daa freayll ayd,",995.41,1000.84,asr,94,995.17,1001.03
-081884-134,,yinnagh oo goll seose dy akin jonee dy beagh da reill ayd,yinnagh oo goll seose dy akin Jonee. Dy beagh da reill ayd,1002.13,1005.19,asr,90,1001.89,1005.38
-081884-135,,choud's cha jinnagh cha jinnagh,"choud's cha jinnagh, Cha jinnagh.",1006.72,1013.20,asr,84,1006.51,1013.42
-081884-136,,the coffee,"The Coffee,",1017.04,1017.58,asr,65,1014.88,1017.77
-081884-137,,cha jinnagh son cha laik lhiam yn copy,"Cha jinnagh, son cha laik lhiam yn copy.",1024.12,1027.48,asr,94,1023.91,1027.73
-081884-138,,cha jinnagh son cha laik lhiam copy of,"Cha jinnagh, son cha laik lhiam copy of.",1028.29,1035.01,asr,86,1028.08,1035.23
-081884-139,,cha jinnagh son cha laik lhiam yn copy heese ayns shen,"Cha jinnagh, son cha laik lhiam yn copy heese ayns shen.",1044.19,1049.23,asr,93,1043.98,1049.42
-081884-140,,cha jinnagh son cha laik lhiam yn pobble,"Cha jinnagh, son cha laik lhiam yn pobble",1050.22,1052.38,asr,94,1050.01,1052.54
-081884-141,,bulby cos eh like the copy of da,bulby cos eh like the copy of da.,1055.74,1057.93,asr,63,1055.74,1058.15
-081884-142,,too hot cha,"Too hot, Cha",1058.41,1070.20,asr,52,1058.41,1070.39
-081884-143,,cha jinnagh son cha laik lhiam yn copy heese ayns shen,"cha jinnagh, son cha laik lhiam yn copy heese ayns shen.",1070.05,1075.00,asr,89,1070.05,1075.19
-081884-144,,cha jinnagh son cha laik lhiam yn ayns shen t'eh ro,"Cha jinnagh, son cha laik lhiam yn ayns shen. T'eh ro,",1077.94,1081.06,asr,95,1077.73,1081.19
-081884-145,,he was come tar,"He was. Come. Tar,",1082.95,1088.23,asr,56,1082.74,1088.42
-081884-146,,tar tar,"tar, tar,",1089.04,1100.26,asr,94,1088.83,1100.48
-081884-147,,yes tayrn,"yes, Tayrn",1100.56,1102.36,asr,48,1100.08,1102.49
-081884-148,,choud's eh cummal tar,choud's eh cummal. Tar,1104.40,1113.61,asr,88,1104.19,1113.83
-081884-149,,snish tar neese nish choud's eh,snish. Tar neese nish choud's eh.,1114.00,1118.08,asr,74,1114.00,1118.30
-081884-150,,come up now shen bee dou er,"Come up now, shen, bee dou er.",1118.86,1122.13,asr,76,1118.86,1122.35
-081884-151,,tar neese nish cha lhisagh,Tar neese nish. Cha lhisagh,1131.97,1135.48,asr,96,1131.73,1135.64
-081884-152,,heese ayns shen nish cha lhisagh oo ve heese ayns shen,heese ayns shen nish. Cha lhisagh oo ve heese ayns shen,1136.32,1141.24,asr,95,1136.11,1141.46
-081884-153,,choud's eh cummal now,choud's eh Cummal Now.,1142.47,1144.45,asr,72,1142.26,1144.70
-081884-154,,keeshyn bee dou ny tayrn,Keeshyn bee dou ny tayrn,1144.99,1160.20,asr,62,1144.93,1160.33
-081884-155,,snish cha lhisagh oo ve heese ayns shen,snish. Cha lhisagh oo ve heese ayns shen.,1160.50,1164.70,asr,91,1160.50,1164.92
-081884-156,,t'ou ro shen nish cha lhisagh oo ve heese ayns shen shen,T'ou ro shen nish. Cha lhisagh oo ve heese ayns shen. Shen.,1165.45,1171.84,asr,91,1165.21,1172.03
-081884-157,,come when speeikeen ta,"Come when speeikeen. Ta,",1175.23,1177.27,asr,60,1175.02,1177.46
-081884-158,,tar jee tar jee,"Tar jee, Tar jee.",1182.04,1184.38,asr,46,1181.80,1184.60
-081884-159,,just say cum dowin tar-jee neose,"Just say. Cum dowin. Tar-jee neose,",1185.73,1195.18,asr,86,1185.55,1195.34
-081884-160,,tar-jee news fow-jee,"tar-jee news, Fow-jee",1195.72,1198.24,asr,64,1195.51,1198.43
-081884-161,,dowin tar-jee neose nish tar-jee neose nish,"dowin. Tar-jee neose nish, Tar-jee neose nish",1199.32,1208.92,asr,84,1199.08,1209.11
-081884-162,,choud's eh cum dowin now lhieu shen bee working,choud's eh. Cum dowin. Now lhieu shen bee working.,1210.18,1215.16,asr,87,1209.97,1215.35
-081884-163,,tar-jee neose nish,Tar-jee neose nish.,1224.58,1226.77,asr,79,1224.34,1226.78
-081884-164,,cha lhisagh shiu gobbragh,Cha lhisagh shiu gobbragh.,1227.13,1229.98,asr,86,1227.13,1230.20
-081884-165,,tar-jee nish cha lhisagh shiu ve gobbragh,"Tar-jee nish, Cha lhisagh shiu ve gobbragh",1231.15,1234.03,asr,95,1230.91,1234.25
-081884-166,,choud's eh cum dou now,choud's eh. Cum dou. Now,1235.14,1237.48,asr,79,1234.93,1237.73
-081884-167,,you shen bee working tar-jee,you shen bee working. Tar-jee,1237.99,1251.76,asr,50,1237.90,1251.95
-081884-168,,nish cha lhisagh shiu ve gobbragh son shen,nish. Cha lhisagh shiu ve gobbragh son shen.,1252.33,1257.49,asr,95,1251.55,1257.71
-081884-169,,tar-jee nish cha lhisagh shiu ve gobbraghey ayns shen,"Tar-jee nish, Cha lhisagh shiu ve gobbraghey ayns shen",1258.60,1262.17,asr,95,1258.36,1262.42
-081884-170,,choud's eh cum dowin now,choud's eh. Cum dowin. Now,1263.76,1266.49,asr,77,1263.55,1266.71
-081884-171,,day tar-jee,day. Tar-jee,1268.89,1280.77,asr,51,1268.62,1280.99
-081884-172,,nish cha lhisagh shiu ve gobbragh heose aynshen jiu,"nish, Cha lhisagh shiu ve gobbragh heose aynshen jiu.",1281.34,1286.23,asr,93,1281.13,1286.45
-081884-173,,tar-jee nish cha lhisagh shiu ve gobbraghey jiu,"Tar-jee nish, Cha lhisagh shiu ve gobbraghey jiu.",1287.34,1290.94,asr,95,1287.10,1291.19
-081884-174,,how just say colby,How just say Colby?,1293.19,1295.83,asr,72,1292.98,1296.05
-081884-175,,hie mee dys colby hie mee dys colby,Hie mee dys Colby. Hie mee dys Colby.,1301.83,1305.25,asr,97,1301.59,1305.47
-081884-176,,hie colby ta juan,"Hie Colby, ta Juan.",1307.92,1310.74,asr,92,1307.68,1310.99
-081884-177,,hie mee dys colby dy loayrt rish juan,Hie mee dys Colby dy loayrt rish Juan.,1316.71,1320.34,asr,95,1316.44,1320.56
-081884-178,,hie mee dys colby dy loayrt rish juan choud's,Hie mee dys Colby dy loayrt rish Juan choud's,1321.12,1324.81,asr,91,1320.88,1324.82
-081884-179,,went colby juan about the chicken's,went Colby. Juan about the Chicken's.,1325.59,1328.44,asr,85,1325.56,1328.66
-081884-180,,hie mee dys colby dy loayrt rish juan mysh ny jeairkyn,Hie mee dys Colby dy loayrt rish Juan mysh ny jeairkyn.,1337.83,1342.87,asr,92,1337.59,1343.09
-081884-181,,hie mee dys colby dy loayrt rish juan mysh ny kiarkyn,Hie mee dys Colby dy loayrt rish Juan mysh ny kiarkyn,1343.62,1346.20,asr,94,1343.38,1346.42
-081884-182,,choud's eh dooin,choud's eh dooin,1347.61,1349.83,asr,82,1347.40,1350.05
-081884-183,,bee jannoo c'red v'eh jannoo ny,Bee jannoo c'red v'eh jannoo ny,1354.36,1364.74,asr,74,1354.36,1364.93
-081884-184,,ny hoie v'eh ny hoie house,ny hoie? V'eh ny hoie. House.,1364.56,1370.41,asr,82,1364.53,1370.60
-081884-185,,v'eh ny hoie er mullagh y thie,V'eh ny hoie er mullagh y thie.,1377.37,1380.01,asr,91,1377.10,1380.26
-081884-186,,t'eh ny hoie er mullagh y thie ta,T'eh ny hoie er mullagh y thie. Ta,1380.82,1387.09,asr,92,1380.58,1387.28
-081884-187,,bee jannoo heose ayns shen c'red v'eh jannoo heose aynshen,bee jannoo heose ayns shen. C'red v'eh jannoo heose aynshen?,1394.56,1398.43,asr,80,1394.56,1398.68
-081884-188,,he was reading y book lhaih lioar,"He was reading y book. Lhaih lioar,",1401.19,1409.20,asr,76,1400.95,1409.39
-081884-189,,v'eh lhaih lioar choud's eh,v'eh lhaih lioar choud's eh.,1409.68,1412.98,asr,71,1409.62,1413.20
-081884-190,,he was reading y book about shee lhaih lioar,He was reading y book about shee. Lhaih lioar,1413.52,1424.29,asr,75,1413.46,1424.48
-081884-191,,mysh kirree lhaih lioar mysh kirree,mysh Kirree. Lhaih lioar mysh Kirree.,1424.35,1427.41,asr,90,1424.14,1427.63
-081884-192,,choud's sea heese as stroin,Choud's sea. Heese as stroin.,1428.55,1431.31,asr,48,1428.31,1431.38
-081884-193,,shey dooinney quaagh eh,Shey dooinney quaagh eh.,1436.89,1439.14,asr,89,1436.68,1439.33
-081884-194,,she dooinney quaagh eh he's a strange mann as ynsee,She dooinney quaagh eh. He's a strange mann as ynsee.,1439.83,1445.74,asr,82,1439.62,1445.93
-081884-195,,shey dooinney quaagh nagh nee,Shey dooinney quaagh. Nagh nee?,1453.30,1456.12,asr,90,1453.09,1456.34
-081884-196,,she dooinney quaagh eh nagh nee,She dooinney quaagh eh. Nagh nee?,1457.05,1458.85,asr,93,1456.81,1460.27
-081884-197,,yes she,"Yes, She,",1460.74,1465.36,asr,52,1460.53,1465.55
-081884-198,,shey yes,"shey, yes,",1466.35,1468.42,asr,54,1466.14,1470.05
-081884-199,,but he's not as strange as he's,but he's not as strange as he's,1470.46,1473.34,asr,65,1470.46,1473.56
-081884-200,,shey agh cha nel eh cho quaagh as yn ven echey,shey. Agh cha nel eh cho quaagh as yn ven echey,1483.09,1489.00,asr,92,1482.85,1489.22
-081884-201,,shey agh cha nel eh quaagh as yn ven echey,"shey, agh cha nel eh quaagh as yn ven echey",1489.96,1492.57,asr,93,1489.75,1492.79
-081884-202,,chouds eh yes but not as strange as as,"chouds eh. Yes, but not as strange, as, as",1494.10,1497.55,asr,86,1493.89,1497.74
-081884-203,,shee was standing at the bottom of the garden shee,"shee was standing at the bottom of the garden. Shee,",1498.87,1513.96,asr,62,1498.66,1514.18
-081884-204,,agh cha nel eh cho quaagh as yn ven echey,agh cha nel eh cho quaagh as yn ven echey,1514.59,1518.01,asr,94,1514.38,1518.20
-081884-205,,veih ish ny shassoo ec bun y gharey,veih ish ny shassoo ec bun y gharey.,1519.09,1522.39,asr,91,1518.85,1522.58
-081884-206,,she cha nel y quirk as yn ven echey,"She, cha nel, y Quirk as yn ven echey",1523.47,1526.44,asr,86,1523.26,1526.63
-081884-207,,veih ish ny shassoo ec bun y gharey choud's eh,veih ish ny shassoo ec bun y gharey choud's eh,1527.01,1532.14,asr,92,1526.77,1532.36
-081884-208,,baase but he's not as strange as he was standing down,baase. But he's not as strange as he was standing down,1532.68,1537.48,asr,77,1532.68,1537.70
-081884-209,,the garden agh,"the garden, agh",1538.11,1553.47,asr,28,1537.90,1553.48
-081884-210,,boght cha nel eh cho quaagh as yn ven echey,"boght, cha nel eh cho quaagh as yn ven echey",1553.08,1556.20,asr,90,1553.08,1556.39
-081884-211,,veih ish ny shassoo sheese ec bun y gharey,veih ish ny shassoo sheese ec bun y gharey.,1557.16,1560.40,asr,90,1556.89,1560.62
-081884-212,,she quaagh as yn ven echey va ish ny shassoo ec bun y gheyrey,She quaagh as yn ven echey va ish ny shassoo ec bun y Gheyrey,1561.33,1566.52,asr,94,1561.12,1566.71
-081884-213,,yiass studies strangers as,"Yiass Studies Strangers, as",1569.13,1571.41,asr,60,1568.89,1571.63
-081884-214,,he was standing down at the bottom of the garden hrog,he was standing down at the bottom of the garden. Hrog?,1572.64,1575.79,asr,84,1572.22,1575.98
-081884-215,,she agh cha nel eh cho quaagh as yn ven echey,She. Agh cha nel eh cho quaagh as yn ven echey,1592.02,1596.55,asr,96,1591.81,1596.77
-081884-216,,veih ish ny shassoo sheese ec bun y gharey gee froggyn,veih ish ny shassoo sheese ec bun y gharey gee froggyn?,1597.36,1601.47,asr,91,1597.12,1601.69
-081884-217,,she agh cha nel eh quaagh as yn ven echey veih ish ny shassoo heese ec bun y gharey gee froggyn,She. Agh cha nel eh quaagh as yn ven echey veih ish ny shassoo heese ec bun y gharey gee froggyn.,1602.10,1608.19,asr,93,1601.89,1608.41
-081884-218,,un dowin jinnagh,Un dowin. Jinnagh,1612.33,1622.56,asr,48,1612.33,1622.90
-081884-219,,choo cheet neose jinnagh oo cheet neose,"choo cheet neose, jinnagh oo cheet neose",1622.50,1626.28,asr,91,1622.50,1626.53
-081884-220,,dowin jinnagh,dowin? Jinnagh,1630.24,1644.55,asr,72,1630.00,1644.74
-081884-221,,oo cheet neose dy jannoo cur pronnag dhyt,oo cheet neose dy jannoo cur pronnag dhyt?,1644.34,1648.99,asr,86,1644.34,1649.21
-081884-222,,dy jinnagh oo cheet neose dy jeanym cur pronnag dhyt,Dy jinnagh oo cheet neose dy jeanym cur pronnag dhyt.,1649.83,1652.41,asr,90,1649.77,1652.63
-081884-223,,if you give you,If you give you,1657.39,1658.17,asr,52,1657.18,1659.68
-081884-224,,jinnagh oo cheet neesht dy jannoo coar tree pronnagyn jeig dys daeed dhyt,jinnagh oo cheet neesht Dy jannoo coar tree pronnagyn jeig dys daeed dhyt.,1674.55,1681.39,asr,88,1674.34,1681.61
-081884-225,,jinnagh oo cheet neose dy jeanym cur three pronnagyn jeig as daeed,Jinnagh oo cheet neose dy jeanym cur three pronnagyn jeig as daeed,1682.71,1685.89,asr,93,1682.50,1685.99
-081884-226,,sy yiass yinnagh,sy yiass. Yinnagh,1688.32,1692.52,asr,72,1688.32,1692.71
-081884-227,,yinnagh yes indeed,"yinnagh. Yes, indeed,",1693.69,1699.21,asr,66,1693.51,1699.37
-081884-228,,yinnagh agh cha jean oo gee ad,"yinnagh agh cha jean oo gee ad,",1707.91,1711.15,asr,79,1707.73,1711.34
-081884-229,,yinnagh agh cha jeanym gee ad yes,"yinnagh, agh cha jeanym gee ad. Yes.",1711.87,1715.29,asr,91,1711.66,1716.92
-081884-230,,t'ee dou ny yinnagh,T'ee dou ny yinnagh,1717.60,1729.96,asr,30,1717.27,1730.18
-081884-231,,boght cha jeanym gee ad sheese ayns shen,"boght, Cha jeanym gee ad sheese ayns shen.",1730.50,1733.35,asr,78,1730.50,1733.60
-081884-232,,vac oo,"Vac oo,",1740.52,1741.06,asr,50,1736.23,1741.28
-081884-233,,as juan vaik oo juan,as Juan. Vaik oo Juan.,1743.85,1749.79,asr,71,1743.64,1749.98
-081884-234,,juan howjey ayns y yiass,Juan. Howjey ayns y Yiass.,1750.39,1753.72,asr,67,1750.18,1753.94
-081884-235,,honnick honnick choud's eh,"Honnick, Honnick choud's eh.",1756.87,1760.32,asr,84,1756.66,1760.54
-081884-236,,yes he was standing near to river,"Yes, He was standing near to river.",1760.86,1765.03,asr,88,1760.65,1765.22
-081884-237,,honnick nish,"Honnick. Nish,",1772.95,1774.99,asr,94,1772.71,1775.15
-081884-238,,faggys da'n awin honnick v'eh ny hassoo faggys da'n awin,"faggys da'n awin. Honnick, v'eh ny hassoo faggys da'n awin.",1775.86,1779.61,asr,94,1775.53,1779.83
-081884-239,,what was he doing da,What was he doing da?,1782.82,1785.31,asr,39,1782.55,1785.71
-081884-240,,cre ve jannoo heese ayns shen,Cre ve jannoo heese ayns shen?,1793.53,1796.47,asr,85,1793.32,1796.69
-081884-241,,t'ee v'eh jannoo heese ayns shen and,T'ee? V'eh jannoo heese ayns shen. And,1797.25,1800.49,asr,78,1797.25,1800.68
-081884-242,,he was looking jeeaghyn seose,he was looking jeeaghyn seose.,1801.33,1811.86,asr,77,1801.09,1812.05
-081884-243,,v'eh jeeaghyn seose he was looking up the clouds,V'eh jeeaghyn seose. He was looking up the clouds.,1812.37,1817.95,asr,87,1812.13,1818.17
-081884-244,,v'eh jeeaghyn seose seyr ny bodjallyn,V'eh jeeaghyn seose seyr ny bodjallyn.,1828.48,1831.15,asr,92,1828.21,1831.37
-081884-245,,v'eh jeeaghyn seose er ny bodjallyn he was looking up the clouds but,V'eh jeeaghyn seose er ny bodjallyn. He was looking up the clouds. But,1831.99,1838.80,asr,87,1831.93,1839.02
-081884-246,,v'eh jeeaghyn seose seyr ny bodjallyn,v'eh jeeaghyn seose seyr ny bodjallyn,1850.95,1853.32,asr,77,1850.95,1853.54
-081884-247,,gee praaseyn v'eh jeeaghyn seose er ny bodjallyn gee praaseyn,gee praaseyn. V'eh jeeaghyn seose er ny bodjallyn gee praaseyn.,1853.86,1858.48,asr,94,1853.65,1858.70
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+081884-s001,,kys t'ou,Kys t'ou?,,0.78,1.47,asr,97,0.78,1.47
+081884-s002,,version seshoon,Version seshoon?,,2.61,3.30,asr,54,2.61,3.30
+081884-s003,,va keim kiare lessoon nane-jeig,Va keim kiare lessoon nane-jeig.,,3.54,6.24,asr,96,3.54,6.24
+081884-s004,,How would you say?,How would you say?,en,8.00,8.80,asr,,8.00,8.80
+081884-s005,,I'm sitting.,I'm sitting.,en,9.44,10.46,asr,,9.44,10.46
+081884-s006,,ta mee my hoie,"Ta mee my hoie,",,15.21,16.62,asr,92,15.21,16.62
+081884-s007,,ta mee my hoie,Ta mee my hoie.,,17.22,18.00,asr,94,17.22,18.00
+081884-s008,,"How would you say, ""I'm sitting in my garden""?","How would you say, ""I'm sitting in my garden""?",en,19.30,22.33,asr,,19.30,22.33
+081884-s009,,ta mee my hoie ayns my gharey,Ta mee my hoie ayns my gharey.,,29.87,32.54,asr,95,29.87,32.54
+081884-s010,,ta mee my hoie ayns my gharey,Ta mee my hoie ayns my gharey.,,33.32,34.70,asr,95,33.32,34.70
+081884-s011,,"How would you ask, what are you doing?","How would you ask, what are you doing?",en,36.43,38.62,asr,,36.43,38.62
+081884-s012,,cre t'ou jannoo,Cre t'ou jannoo?,,42.97,44.53,asr,88,42.97,44.53
+081884-s013,,c'red t'ou jannoo,C'red t'ou jannoo?,,45.04,45.67,asr,93,45.04,45.67
+081884-s014,,"How would you say, I'm sitting in my garden?","How would you say, I'm sitting in my garden?",en,46.94,49.61,asr,,46.94,49.61
+081884-s015,,ta mee my hoie ayns my gharey,Ta mee my hoie ayns my gharey.,,56.45,58.94,asr,93,56.45,58.94
+081884-s016,,ta mee my hoie ayns my gharey,Ta mee my hoie ayns my gharey.,,59.81,61.10,asr,94,59.81,61.10
+081884-s017,,"How would you say, I'm sitting in my garden.","How would you say, I'm sitting in my garden.",en,62.50,65.02,asr,,62.50,65.02
+081884-s018,,Because it's very sunny.,Because it's very sunny.,en,65.74,66.94,asr,,65.74,66.94
+081884-s019,,ta mee my hoie ayns my gharey son te feer ghrianagh,"Ta mee my hoie ayns my gharey, son te feer ghrianagh.",,75.48,80.55,asr,96,75.48,80.55
+081884-s020,,ta mee my hoie ayns my gharey son t'eh feer ghrianagh,"Ta mee my hoie ayns my gharey, son t'eh feer ghrianagh.",,81.73,84.53,asr,96,81.73,84.53
+081884-s021,,"How would you say, I'm sitting in my garden because it's very sunny in Ramsey today.","How would you say, I'm sitting in my garden because it's very sunny in Ramsey today.",en,86.22,91.08,asr,,86.22,91.08
+081884-s022,,ta mee my hoie ayns my gharey son te feer ghrianagh ayns rhumsaa jiu,"Ta mee my hoie ayns my gharey, son te feer ghrianagh ayns Rhumsaa Jiu.",,101.58,107.97,asr,95,101.58,107.97
+081884-s023,,ta mee my hoie ayns my gharey son t'eh grianagh ayns rhumsaa jiu,"Ta mee my hoie ayns my gharey, son t'eh grianagh ayns Rhumsaa Jiu.",,108.79,112.24,asr,91,108.79,112.24
+081884-s024,,"How would you ask, what are you doing?","How would you ask, what are you doing?",en,113.72,115.76,asr,,113.72,115.76
+081884-s025,,cre t'ou uss jannoo,Cre t'ou uss jannoo?,,122.35,124.12,asr,84,122.35,124.12
+081884-s026,,kys t'ou uss jannoo,Kys t'ou uss jannoo?,,125.16,125.97,asr,72,125.16,125.97
+081884-s027,,"How would you answer, I'm standing?","How would you answer, I'm standing?",en,127.37,129.59,asr,,127.37,129.59
+081884-s028,,ta mish my hassoo,"Ta mish my hassoo,",,137.82,139.62,asr,86,137.82,139.62
+081884-s029,,ta mish my hassoo,ta mish my hassoo.,,140.51,141.35,asr,80,140.51,141.35
+081884-s030,,"How would you say, I'm standing in my house?","How would you say, I'm standing in my house?",en,142.41,145.28,asr,,142.41,145.28
+081884-s031,,ta mish my hassoo ayns my hie,Ta mish my hassoo ayns my hie.,,154.20,156.99,asr,94,154.20,156.99
+081884-s032,,ta mish my hassoo ayns my hie,Ta mish my hassoo ayns my hie.,,157.94,159.32,asr,88,157.94,159.32
+081884-s033,,"How would you say, I'm standing in my house because I don't have a divan.","How would you say, I'm standing in my house because I don't have a divan.",en,160.74,165.72,asr,,160.74,165.72
+081884-s034,,ta mish my hassoo ayns my hie,"Ta mish my hassoo ayns my hie,",,177.31,180.31,asr,94,177.31,180.31
+081884-s035,,son cha nel da vannin,son cha nel da Vannin.,,181.00,182.89,asr,79,181.00,182.89
+081884-s036,,ta mish my hassoo ayns my hie son cha nel dy vannin,"Ta mish my hassoo ayns my hie, son cha nel dy Vannin.",,184.56,187.17,asr,90,184.56,187.17
+081884-s037,,"I would just say, I'm standing in my house because I don't have a divan now.","I would just say, I'm standing in my house because I don't have a divan now.",en,188.77,193.15,asr,,188.77,193.15
+081884-s038,,ta mish my hiarn as oo son,"Ta mish my hiarn as oo, son",,204.22,207.13,asr,92,204.22,207.13
+081884-s039,,cha nel da vannin nish,cha nel da Vannin Nish.,,208.30,210.22,asr,82,208.30,210.22
+081884-s040,,ta mish my hassoo ayns my hie son yn oyr dy vannin nish,"Ta mish my hassoo ayns my hie, son yn oyr dy Vannin nish.",,211.59,214.38,asr,87,211.59,214.38
+081884-s041,,"How would you ask, are you sitting?","How would you ask, are you sitting?",en,216.53,218.42,asr,,216.53,218.42
+081884-s042,,vel oo dty hoie,Vel oo dty hoie?,,223.86,225.30,asr,76,223.86,225.30
+081884-s043,,vel oo dty hoie,Vel oo dty hoie?,,225.84,226.53,asr,95,225.84,226.53
+081884-s044,,How would you answer no?,How would you answer no?,en,227.50,228.65,asr,,227.50,228.65
+081884-s045,,cha nel,"Cha nel,",,231.39,232.35,asr,92,231.39,232.35
+081884-s046,,cha nel,Cha nel.,,233.14,234.04,asr,96,233.14,234.04
+081884-s047,,"How would you say No, I'm standing""?","How would you say No, I'm standing""?",en,234.97,237.13,asr,,234.97,237.13
+081884-s048,,cha nel,"Cha nel,",,242.66,243.50,asr,75,242.66,243.50
+081884-s049,,ta mee my hassoo,ta mee my hassoo.,,244.28,245.56,asr,96,244.28,245.56
+081884-s050,,cha nel ta mee my hassoo,"Cha nel, ta mee my hassoo.",,246.28,247.42,asr,86,246.28,247.42
+081884-s051,,"How would you say, no, I'm standing, why?","How would you say, no, I'm standing, why?",en,248.92,251.89,asr,,248.92,251.89
+081884-s052,,cha nel,"Cha nel,",,262.23,263.10,asr,67,262.23,263.10
+081884-s053,,ta mee my hassoo,ta mee my hassoo.,,263.89,265.24,asr,94,263.89,265.24
+081884-s054,,cre'n oyr,Cre'n oyr?,,265.96,266.74,asr,96,265.96,266.74
+081884-s055,,cha nel mee my hassoo,Cha nel mee my hassoo.,,267.87,269.19,asr,94,267.87,269.19
+081884-s056,,cre'n oyr,Cre'n oyr.,,269.19,269.73,asr,90,269.19,269.73
+081884-s057,,"How would you say, sit down?","How would you say, sit down?",en,271.51,273.44,asr,,271.51,273.44
+081884-s058,,jean soie sheese,Jean soie sheese.,,278.50,279.88,asr,54,278.50,279.88
+081884-s059,,jean soie sheese,Jean soie sheese.,,280.49,281.50,asr,81,280.49,281.50
+081884-s060,,"How would you say, sit down, I'm going to say something awful.","How would you say, sit down, I'm going to say something awful.",en,282.86,287.95,asr,,282.86,287.95
+081884-s061,,jean soie sheese,Jean soie sheese.,,297.66,299.40,asr,90,297.66,299.40
+081884-s062,,ta mee goll dy ghra red ennagh agglagh,"Ta mee goll dy ghra, red ennagh agglagh.",,300.18,303.90,asr,95,300.18,303.90
+081884-s063,,sheese ta mee goll dy hraa red ennagh agglagh,"Sheese ta mee goll dy hraa, red ennagh agglagh.",,305.10,307.58,asr,95,305.10,307.58
+081884-s064,,"How would you say, sit down, I'm going to say something awful to you.","How would you say, sit down, I'm going to say something awful to you.",en,308.85,312.99,asr,,308.85,312.99
+081884-s065,,jean soie sheese ta mee goll dy ghra red ennagh agglagh rhyt,"Jean soie sheese, Ta mee goll dy ghra, red ennagh agglagh rhyt.",,325.68,331.41,asr,96,325.68,331.41
+081884-s066,,jean soie sheese ta mee goll dy ghra red ennagh agglagh rhyt,"Jean soie sheese, Ta mee goll dy ghra red ennagh agglagh rhyt.",,332.04,334.86,asr,95,332.04,334.86
+081884-s067,,"How would you ask, are you standing?","How would you ask, are you standing?",en,337.80,340.23,asr,,337.80,340.23
+081884-s068,,vel uss dy hassoo,Vel uss dy hassoo?,,346.55,348.05,asr,62,346.55,348.05
+081884-s069,,vel us dy hassoo,Vel us dy hassoo?,,349.39,350.20,asr,53,349.39,350.20
+081884-s070,,How would you answer yes?,How would you answer yes?,en,351.45,352.71,asr,,351.45,352.71
+081884-s071,,ta,Ta.,,357.68,358.31,asr,94,357.68,358.31
+081884-s072,,"How would you say, yes, I was sitting this morning and","How would you say, yes, I was sitting this morning and",en,359.60,362.93,asr,,359.60,362.93
+081884-s073,,ta mee my hoie moghrey jiu,"ta mee my hoie, Moghrey jiu.",,371.00,374.45,asr,96,371.00,374.45
+081884-s074,,ta mee my hoie moghrey jiu,"Ta mee my hoie, moghrey jiu.",,375.25,376.93,asr,95,375.25,376.93
+081884-s075,,"How would you say, yes, I was sitting this morning, but somebody took my divan.","How would you say, yes, I was sitting this morning, but somebody took my divan.",en,378.01,384.70,asr,,378.01,384.70
+081884-s076,,ta mee my hoie moghrey jiu agh ren peiagh ennagh goaill yindys vannin,"Ta mee my hoie, moghrey jiu, Agh ren peiagh ennagh goaill yindys Vannin.",,396.85,403.96,asr,94,396.85,403.96
+081884-s077,,ta mee my hoie moghrey jiu agh ren peiagh ennagh goaill dy vannin,"Ta mee my hoie, moghrey jiu, agh ren peiagh ennagh goaill dy Vannin.",,405.19,408.82,asr,91,405.19,408.82
+081884-s078,,how would you ask where as breeshey,"How would you ask, where as Breeshey?",mixed,410.59,412.66,asr,93,410.59,412.66
+081884-s079,,craad ta breeshey,Craad ta Breeshey?,,417.47,419.24,asr,74,417.47,419.24
+081884-s080,,c'raad ta breeshey,C'raad ta Breeshey?,,420.03,420.87,asr,80,420.03,420.87
+081884-s081,,How would you ask?,How would you ask?,en,421.90,422.71,asr,,421.90,422.71
+081884-s082,,where's breeshey today,Where's Breeshey today?,mixed,423.51,424.80,asr,94,423.51,424.80
+081884-s083,,c'raad ta breeshey jiu,C'raad ta Breeshey jiu?,,432.73,434.71,asr,76,432.73,434.71
+081884-s084,,c'raad ta breeshey jiu,C'raad ta Breeshey jiu?,,435.32,436.46,asr,91,435.32,436.46
+081884-s085,,How would you say she's in the garden?,How would you say she's in the garden?,en,437.64,439.56,asr,,437.64,439.56
+081884-s086,,thie ayns y gharey ayns y gharey,"Thie ayns y gharey, Ayns y gharey.",,445.55,448.61,asr,93,445.55,448.61
+081884-s087,,How would you say?,How would you say?,en,449.90,450.69,asr,,449.90,450.69
+081884-s088,,She's down in the garden.,She's down in the garden.,en,450.95,452.12,asr,,450.95,452.12
+081884-s089,,thie heese ayns y gharey,Thie heese ayns y gharey.,,458.95,461.05,asr,79,458.95,461.05
+081884-s090,,t'eh heese ayns y gharey,T'eh heese ayns y gharey.,,462.13,463.15,asr,85,462.13,463.15
+081884-s091,,"How would you say, she's down in the garden, sat on the divan.","How would you say, she's down in the garden, sat on the divan.",en,464.75,468.60,asr,,464.75,468.60
+081884-s092,,thie sheese sy gharey,Thie sheese sy gharey.,,479.62,481.75,asr,74,479.62,481.75
+081884-s093,,ny soie er y divan,Ny soie er y divan.,,482.32,484.00,asr,83,482.32,484.00
+081884-s094,,heese ayns y gharey ny soie er y dy vann,"Heese ayns y gharey, ny soie er y dy vann.",,485.05,487.27,asr,83,485.05,487.27
+081884-s095,,"How would you ask, where's Jameis?","How would you ask, where's Jameis?",en,488.90,491.15,asr,,488.90,491.15
+081884-s096,,craad jamys,Craad Jamys?,,499.47,501.21,asr,78,499.47,501.21
+081884-s097,,c'raad ta jamys,C'raad ta Jamys?,,501.57,502.59,asr,96,501.57,502.59
+081884-s098,,How would you ask,How would you ask,en,503.87,504.71,asr,,503.87,504.71
+081884-s099,,Where's Jameis at the moment?,Where's Jameis at the moment?,en,505.91,507.50,asr,,505.91,507.50
+081884-s100,,c'raad ta jamys ec y traa t'ayn,C'raad ta Jamys ec y traa t'ayn?,,514.36,517.03,asr,86,514.36,517.03
+081884-s101,,c'raad ta jamys ec y traa t'ayn,C'raad ta Jamys ec y traa t'ayn?,,517.51,519.19,asr,96,517.51,519.19
+081884-s102,,How would you say he's above you?,How would you say he's above you?,en,520.44,522.51,asr,,520.44,522.51
+081884-s103,,te airh erskyn,Te airh erskyn,,530.79,532.65,asr,40,530.79,532.65
+081884-s104,,erskyn,erskyn.,,533.59,534.16,asr,43,533.59,534.16
+081884-s105,,How would you say?,How would you say?,en,535.54,536.24,asr,,535.54,536.24
+081884-s106,,He's up above you.,He's up above you.,en,536.84,537.74,asr,,536.84,537.74
+081884-s107,,t'eh erskyn t'eh er dty skyn,"T'eh erskyn, t'eh er dty skyn",,546.33,549.78,asr,80,546.33,549.78
+081884-s108,,choud's eh,choud's eh.,,551.15,551.97,asr,36,551.15,551.97
+081884-s109,,He's up above you.,He's up above you.,en,552.65,553.64,asr,,552.65,553.64
+081884-s110,,On the top of the house,On the top of the house,en,554.74,555.91,asr,,554.74,555.91
+081884-s111,,te he said erskyn er mullagh y thie,"Te, he said, Erskyn er mullagh y thie.",,567.71,570.74,asr,91,567.71,570.74
+081884-s112,,"How would you say,","How would you say,",en,572.59,573.37,asr,,572.59,573.37
+081884-s113,,He's up above you.,He's up above you.,en,574.29,575.28,asr,,574.29,575.28
+081884-s114,,Standing on the top of the house.,Standing on the top of the house.,en,576.02,577.88,asr,,576.02,577.88
+081884-s115,,te he said erskyn,"Te, he said, Erskyn",mixed,587.59,589.15,asr,64,587.59,589.15
+081884-s116,,ny hassoo er mullagh y thie,ny hassoo er mullagh y thie.,,589.93,592.36,asr,96,589.93,592.36
+081884-s117,,heose er dty skyn ny hassoo er mullagh y thie,"Heose er dty skyn, Ny hassoo er mullagh y thie.",,593.51,596.60,asr,70,593.51,596.60
+081884-s118,,"How would you say, go down?","How would you say, go down?",en,598.54,600.61,asr,,598.54,600.61
+081884-s119,,gow sheese gow sheese,"Gow sheese, Gow sheese.",,605.95,608.53,asr,88,605.95,608.53
+081884-s120,,"How would you say, go down to the bottom of the garden?","How would you say, go down to the bottom of the garden?",en,609.95,613.91,asr,,609.95,613.91
+081884-s121,,gow sheese dys bun y gharey,Gow sheese dys bun y gharey.,,621.45,624.36,asr,94,621.45,624.36
+081884-s122,,gow sheese dys bun y gharey,Gow sheese dys bun y gharey.,,625.43,626.85,asr,94,625.43,626.85
+081884-s123,,How would you ask why?,How would you ask why?,en,628.64,630.38,asr,,628.64,630.38
+081884-s124,,cre'n oyr ta'n oyr,"Cre'n oyr, ta'n oyr?",,633.61,635.62,asr,85,633.61,635.62
+081884-s125,,How would you say?,How would you say?,en,636.95,637.82,asr,,636.95,637.82
+081884-s126,,June's down there.,June's down there.,en,638.39,639.32,asr,,638.39,639.32
+081884-s127,,ta juan heese ayns shen,Ta Juan heese ayns shen.,,644.93,647.09,asr,92,644.93,647.09
+081884-s128,,ta juan heese ayns shen,Ta Juan heese ayns shen.,,648.08,649.10,asr,80,648.08,649.10
+081884-s129,,just say juan dou ny,Just say Juan dou ny,,650.64,652.98,asr,87,650.64,652.98
+081884-s130,,Sitting on a Divan,Sitting on a Divan,en,653.76,655.35,asr,,653.76,655.35
+081884-s131,,ta juan ny heese ayns shen,Ta Juan ny heese ayns shen,,664.05,666.09,asr,83,664.05,666.09
+081884-s132,,ny hoie er e vayrn,ny hoie er e vayrn.,,666.88,668.47,asr,91,666.88,668.47
+081884-s133,,ta juan heese ayns shen dy vel,Ta Juan heese ayns shen dy vel,,669.85,671.83,asr,80,669.85,671.83
+081884-s134,,choud's eh,choud's eh.,,673.30,674.29,asr,56,673.30,674.29
+081884-s135,,juan s'dowin na,Juan s'dowin na,,675.16,676.51,asr,49,675.16,676.51
+081884-s136,,Sitting on a beautiful divan.,Sitting on a beautiful divan.,en,677.25,679.11,asr,,677.25,679.11
+081884-s137,,ta juan y heese ayns shen,"Ta Juan y heese ayns shen,",,690.96,692.94,asr,91,690.96,692.94
+081884-s138,,ny hoie er dty vainney aalin,ny hoie er dty vainney aalin.,,693.67,695.74,asr,51,693.67,695.74
+081884-s139,,ta juan heese ayns shen dy va'n aalin,Ta Juan heese ayns shen dy va'n aalin,,696.75,699.18,asr,88,696.75,699.18
+081884-s140,,choud's eh,choud's eh.,,701.49,702.24,asr,74,701.49,702.24
+081884-s141,,juan dou ny,Juan dou ny,,702.75,703.89,asr,82,702.75,703.89
+081884-s142,,Sitting on a beautiful divan.,Sitting on a beautiful divan.,en,704.51,706.22,asr,,704.51,706.22
+081884-s143,,Give him these potatoes.,Give him these potatoes.,en,707.07,708.42,asr,,707.07,708.42
+081884-s144,,ta juan y heese ayns shen,"Ta Juan y heese ayns shen,",,722.03,724.16,asr,92,722.03,724.16
+081884-s145,,ny hoie er dty vainney aalin,ny hoie er dty vainney aalin.,,724.96,727.06,asr,78,724.96,727.06
+081884-s146,,corner praaseyn shoh da,Corner praaseyn shoh da.,,728.06,730.25,asr,89,728.06,730.25
+081884-s147,,ta juan ayns shen dy va'n aalin,Ta Juan ayns shen dy va'n aalin.,,731.71,734.11,asr,85,731.71,734.11
+081884-s148,,cur ny reddyn shoh da,Cur ny reddyn shoh da.,,734.85,736.32,asr,94,734.85,736.32
+081884-s149,,"How would you say, Dewan's down there, sitting on a beautiful divan.","How would you say, Dewan's down there, sitting on a beautiful divan.",en,739.11,743.73,asr,,739.11,743.73
+081884-s150,,"Give him these potatoes, please.","Give him these potatoes, please.",en,744.33,745.86,asr,,744.33,745.86
+081884-s151,,ta juan y heese ayns shen,"Ta Juan y heese ayns shen,",,758.13,760.08,asr,91,758.13,760.08
+081884-s152,,ny hoie er dty vainney aalin,ny hoie er dty vainney aalin.,,760.71,762.72,asr,81,760.71,762.72
+081884-s153,,cur ny praaseyn shoh da,Cur ny praaseyn shoh da.,,763.43,765.32,asr,89,763.43,765.32
+081884-s154,,my saillt,My saillt.,,765.32,765.98,asr,93,765.32,765.98
+081884-s155,,ta juan ayns shen ny hoie aalin,Ta Juan ayns shen ny hoie aalin.,,767.07,769.41,asr,95,767.07,769.41
+081884-s156,,cur ny reddyn shoh da my saillt,"Cur ny reddyn shoh da, my saillt.",,769.83,771.54,asr,96,769.83,771.54
+081884-s157,,gow,Gow,,774.07,774.46,asr,47,774.07,774.46
+081884-s158,,if you were speaking to multiple people.,if you were speaking to multiple people.,en,775.17,776.91,asr,,775.17,776.91
+081884-s159,,Gauji.,Gauji.,en,779.81,780.38,asr,,779.81,780.38
+081884-s160,,Gauji.,Gauji.,en,781.25,781.58,asr,,781.25,781.58
+081884-s161,,How would you say...,How would you say...,en,782.93,783.74,asr,,782.93,783.74
+081884-s162,,Go to Parisha's house.,Go to Parisha's house.,en,784.33,785.80,asr,,784.33,785.80
+081884-s163,,gowjee dys thie vreeshey,"Gowjee dys thie Vreeshey,",,792.50,794.87,asr,86,792.50,794.87
+081884-s164,,gowjee dys thie vreeshey,gowjee dys thie vreeshey.,,795.50,796.79,asr,86,795.50,796.79
+081884-s165,,"How would you ask, what will we see?","How would you ask, what will we see?",en,799.47,801.96,asr,,799.47,801.96
+081884-s166,,cre nee mayd fakin,Cre nee mayd fakin?,,807.71,809.48,asr,51,807.71,809.48
+081884-s167,,neemayd fakin,Neemayd fakin?,,810.55,811.36,asr,88,810.55,811.36
+081884-s168,,"How would you ask, what will we see there?","How would you ask, what will we see there?",en,813.05,815.30,asr,,813.05,815.30
+081884-s169,,cre nee mayd fakin ayns shen,Cre nee mayd fakin ayns shen?,,821.28,824.07,asr,70,821.28,824.07
+081884-s170,,neemayd fakin as shen,Neemayd fakin as shen.,,825.37,826.48,asr,70,825.37,826.48
+081884-s171,,How would you answer?,How would you answer?,en,828.04,828.97,asr,,828.04,828.97
+081884-s172,,Useful to appreciate.,Useful to appreciate.,en,830.18,831.12,asr,,830.18,831.12
+081884-s173,,nee shiu fakin breeshey,Nee shiu fakin Breeshey?,,838.07,840.44,asr,93,838.07,840.44
+081884-s174,,bee shiu fakin breeshey,Bee shiu fakin Breeshey,,841.01,842.15,asr,86,841.01,842.15
+081884-s175,,choud's eh,choud's eh.,,843.85,844.51,asr,54,843.85,844.51
+081884-s176,,breeshey,Breeshey?,,845.38,845.89,asr,68,845.38,845.89
+081884-s177,,She's standing on the top of the house.,She's standing on the top of the house.,en,846.75,849.00,asr,,846.75,849.00
+081884-s178,,nee shiu fakin breeshey,Nee shiu fakin Breeshey,,861.22,863.56,asr,94,861.22,863.56
+081884-s179,,thie nish shassoo er mullagh y thie,thie nish shassoo er mullagh y thie.,,864.69,867.99,asr,93,864.69,867.99
+081884-s180,,nee shiu fakin breeshey hie ny shassoo er mullagh y thie,Nee shiu fakin Breeshey hie ny shassoo er mullagh y thie.,,869.49,872.90,asr,96,869.49,872.90
+081884-s181,,How would you say?,How would you say?,en,875.76,876.60,asr,,875.76,876.60
+081884-s182,,You'll see Brisha.,You'll see Brisha.,en,876.78,877.77,asr,,876.78,877.77
+081884-s183,,She's standing up on top of the house.,She's standing up on top of the house.,en,878.31,880.41,asr,,878.31,880.41
+081884-s184,,nee shiu fakin breeshey,Nee shiu fakin Breeshey,,892.21,894.49,asr,94,892.21,894.49
+081884-s185,,thie nish shassoo er mullagh y thie,"thie nish, shassoo er mullagh y thie.",,895.47,899.19,asr,95,895.47,899.19
+081884-s186,,nee shiu fakin breeshey ny shassoo er mullagh y thie,Nee shiu fakin Breeshey ny shassoo er mullagh y thie.,,900.21,903.69,asr,96,900.21,903.69
+081884-s187,,"How would you say, you'll see Breeshey?","How would you say, you'll see Breeshey?",en,905.28,907.44,asr,95,905.28,907.44
+081884-s188,,She's standing up on the top of her house.,She's standing up on the top of her house.,en,908.01,910.29,asr,,908.01,910.29
+081884-s189,,nee shiu fakin breeshey,Nee shiu fakin Breeshey,,923.62,925.78,asr,94,923.62,925.78
+081884-s190,,thie nish shassoo er mullagh y thie eck,thie nish shassoo er mullagh y thie eck.,,926.79,930.57,asr,90,926.79,930.57
+081884-s191,,nee shiu fakin breeshey,Nee shiu fakin Breeshey,,931.45,932.65,asr,92,931.45,932.65
+081884-s192,,ny shassoo er mullagh y thie eck,ny shassoo er mullagh y thie eck.,,933.54,935.52,asr,94,933.54,935.52
+081884-s193,,How would you ask?,How would you ask?,en,937.07,937.97,asr,,937.07,937.97
+081884-s194,,Would you go up?,Would you go up?,en,938.64,939.99,asr,,938.64,939.99
+081884-s195,,jinnagh oo goll seose,"Jinnagh oo goll seose,",,948.73,950.65,asr,85,948.73,950.65
+081884-s196,,jinnagh oo goll seose,jinnagh oo goll seose?,,951.36,952.47,asr,93,951.36,952.47
+081884-s197,,How would you ask?,How would you ask?,en,954.06,955.05,asr,,954.06,955.05
+081884-s198,,Would you go up to see Johnny?,Would you go up to see Johnny?,en,955.56,958.29,asr,,955.56,958.29
+081884-s199,,jinnagh oo goll seose dy akin jonee,Jinnagh oo goll seose dy akin Jonee.,,971.31,974.58,asr,95,971.31,974.58
+081884-s200,,jinnagh oo goll seose dy akin jonee,Jinnagh oo goll seose dy akin Jonee.,,975.54,977.40,asr,95,975.54,977.40
+081884-s201,,"How would you ask, would you go up to see Joanie if you had a bike?","How would you ask, would you go up to see Joanie if you had a bike?",en,979.63,983.86,asr,,979.63,983.86
+081884-s202,,jinnagh oo goll seose dy akin jonee,Jinnagh oo goll seose dy akin Jonee.,,995.39,998.81,asr,94,995.39,998.81
+081884-s203,,dy beagh daa freayll ayd,"Dy beagh daa freayll ayd,",,999.23,1000.85,asr,89,999.23,1000.85
+081884-s204,,jinnagh oo goll seose dy akin jonee,Jinnagh oo goll seose dy akin Jonee.,,1002.09,1003.95,asr,93,1002.09,1003.95
+081884-s205,,dy beagh da reill ayd,Dy beagh da reill ayd.,,1003.95,1005.17,asr,91,1003.95,1005.17
+081884-s206,,How would you answer no?,How would you answer no?,en,1006.73,1007.81,asr,,1006.73,1007.81
+081884-s207,,cha jinnagh cha jinnagh,"Cha jinnagh, cha jinnagh.",,1010.89,1013.20,asr,90,1010.89,1013.20
+081884-s208,,"How would you say, no, because I don't like the coffee?","How would you say, no, because I don't like the coffee?",en,1014.56,1017.59,asr,,1014.56,1017.59
+081884-s209,,cha jinnagh son cha laik lhiam yn copy,"Cha jinnagh, son cha laik lhiam yn copy.",,1024.14,1027.47,asr,96,1024.14,1027.47
+081884-s210,,cha jinnagh son cha laik lhiam copy,"Cha jinnagh, son cha laik lhiam copy.",,1028.28,1030.32,asr,91,1028.28,1030.32
+081884-s211,,"How would you say, no, because I don't like the coffee up there.","How would you say, no, because I don't like the coffee up there.",en,1031.86,1035.55,asr,,1031.86,1035.55
+081884-s212,,cha jinnagh,"Cha jinnagh,",,1043.97,1045.23,asr,96,1043.97,1045.23
+081884-s213,,son cha laik lhiam yn copy heese ayns shen,son cha laik lhiam yn copy heese ayns shen.,,1045.90,1049.20,asr,94,1045.90,1049.20
+081884-s214,,cha jinnagh son cha laik lhiam yn pobble heese ayns shen,"Cha jinnagh, son cha laik lhiam yn pobble heese ayns shen.",,1050.25,1053.04,asr,83,1050.25,1053.04
+081884-s215,,"How would you say, no, because I don't like the coffee up there.","How would you say, no, because I don't like the coffee up there.",en,1054.43,1057.94,asr,,1054.43,1057.94
+081884-s216,,It's too hot.,It's too hot.,en,1058.21,1059.03,asr,,1058.21,1059.03
+081884-s217,,cha jinnagh,"Cha jinnagh,",,1069.86,1070.91,asr,93,1069.86,1070.91
+081884-s218,,son cha laik lhiam yn copy son shen,son cha laik lhiam yn copy son shen.,,1071.53,1075.01,asr,94,1071.53,1075.01
+081884-s219,,t'eh ro heh,T'eh ro heh.,,1075.56,1076.82,asr,73,1075.56,1076.82
+081884-s220,,cha jinnagh son cha laik lhiam yn ayns shen,"Cha jinnagh, son cha laik lhiam yn ayns shen.",,1077.94,1080.58,asr,92,1077.94,1080.58
+081884-s221,,t'eh ro heh,T'eh ro heh.,,1080.58,1081.51,asr,93,1080.58,1081.51
+081884-s222,,How would you say come?,How would you say come?,en,1082.98,1084.30,asr,,1082.98,1084.30
+081884-s223,,tar tar,"Tar, tar,",,1087.56,1089.69,asr,92,1087.56,1089.69
+081884-s224,,"How would you say, come up?","How would you say, come up?",en,1090.66,1092.34,asr,,1090.66,1092.34
+081884-s225,,tar neese tar neese,"Tar neese, Tar neese.",,1099.78,1102.90,asr,88,1099.78,1102.90
+081884-s226,,"How would you say, come up now?","How would you say, come up now?",en,1104.41,1106.12,asr,,1104.41,1106.12
+081884-s227,,tar neese nish,Tar neese nish.,,1113.21,1114.68,asr,94,1113.21,1114.68
+081884-s228,,tar neese nish,Tar neese nish,,1115.10,1116.39,asr,81,1115.10,1116.39
+081884-s229,,choud's eh,choud's eh.,,1117.38,1118.07,asr,82,1117.38,1118.07
+081884-s230,,Come up now.,Come up now.,en,1118.82,1119.81,asr,,1118.82,1119.81
+081884-s231,,You shouldn't be down there.,You shouldn't be down there.,en,1120.38,1122.15,asr,,1120.38,1122.15
+081884-s232,,tar neese nish,Tar neese nish.,,1131.95,1133.69,asr,78,1131.95,1133.69
+081884-s233,,cha lhisagh oo ve heese ayns shen,Cha lhisagh oo ve heese ayns shen.,,1134.32,1137.38,asr,92,1134.32,1137.38
+081884-s234,,tar neese nish,Tar neese nish.,,1138.45,1139.44,asr,75,1138.45,1139.44
+081884-s235,,cha lhisagh oo ve ayns shen,Cha lhisagh oo ve ayns shen.,,1139.84,1141.24,asr,96,1139.84,1141.24
+081884-s236,,"How would you say, come up now.","How would you say, come up now.",en,1142.49,1144.47,asr,,1142.49,1144.47
+081884-s237,,You shouldn't be down there.,You shouldn't be down there.,en,1145.06,1146.20,asr,,1145.06,1146.20
+081884-s238,,You're too old.,You're too old.,en,1146.20,1147.58,asr,,1146.20,1147.58
+081884-s239,,tar neese nish,Tar neese nish.,,1159.50,1161.21,asr,53,1159.50,1161.21
+081884-s240,,cha lhisagh oo ve heese ayns shen,Cha lhisagh oo ve heese ayns shen.,,1161.94,1164.67,asr,94,1161.94,1164.67
+081884-s241,,t'ou ro henn,T'ou ro henn,,1165.45,1166.74,asr,48,1165.45,1166.74
+081884-s242,,turneyr nish,turneyr nish.,,1168.29,1169.19,asr,67,1168.29,1169.19
+081884-s243,,cha lhisagh oo ve heese ayns shen,Cha lhisagh oo ve heese ayns shen.,,1169.55,1170.96,asr,95,1169.55,1170.96
+081884-s244,,shen,Shen.,,1171.17,1171.83,asr,96,1171.17,1171.83
+081884-s245,,How would you say?,How would you say?,en,1173.57,1174.62,asr,,1173.57,1174.62
+081884-s246,,Come,Come,en,1175.24,1175.63,asr,41,1175.24,1175.63
+081884-s247,,when speaking to multiple people.,when speaking to multiple people.,en,1176.59,1178.09,asr,,1176.59,1178.09
+081884-s248,,tar-jee tar-jee,"Tar-jee, tar-jee,",,1182.03,1184.37,asr,71,1182.03,1184.37
+081884-s249,,"How would you say, come down?","How would you say, come down?",en,1185.46,1187.68,asr,,1185.46,1187.68
+081884-s250,,tar-jee neose tar-jee neose,"Tar-jee neose, Tar-jee neose.",,1193.69,1196.72,asr,67,1193.69,1196.72
+081884-s251,,"How would you say, come down now?","How would you say, come down now?",en,1197.87,1200.06,asr,,1197.87,1200.06
+081884-s252,,tar-jee neose nish tar-jee neose nish,"Tar-jee neose nish, Tar-jee neose nish.",,1205.65,1208.89,asr,82,1205.65,1208.89
+081884-s253,,"How would you say, come down now, you shouldn't be working.","How would you say, come down now, you shouldn't be working.",en,1210.19,1215.14,asr,,1210.19,1215.14
+081884-s254,,tar-jee neose nish,Tar-jee neose nish.,,1224.59,1226.54,asr,66,1224.59,1226.54
+081884-s255,,cha lhisagh shiu gobbragh,"Cha lhisagh shiu gobbragh,",,1227.32,1229.99,asr,81,1227.32,1229.99
+081884-s256,,tar-jee nish cha lhisagh shiu ve gobbragh,"Tar-jee nish, Cha lhisagh shiu ve gobbragh.",,1231.16,1234.04,asr,94,1231.16,1234.04
+081884-s257,,"How would you say, come down now, you shouldn't be working up there.","How would you say, come down now, you shouldn't be working up there.",en,1235.17,1239.82,asr,,1235.17,1239.82
+081884-s258,,tar-jee neose nish,Tar-jee neose nish.,,1251.02,1252.82,asr,51,1251.02,1252.82
+081884-s259,,cha lhisagh shiu gobbragh heose son shen,Cha lhisagh shiu gobbragh heose son shen.,,1253.80,1257.49,asr,83,1253.80,1257.49
+081884-s260,,tar-jee neose nish,"Tar-jee neose nish,",,1258.60,1259.68,asr,81,1258.60,1259.68
+081884-s261,,cha lhisagh shiu ve gobbragh ayns shen,Cha lhisagh shiu ve gobbragh ayns shen.,,1260.16,1262.17,asr,89,1260.16,1262.17
+081884-s262,,"How would you say,","How would you say,",en,1263.77,1264.58,asr,,1263.77,1264.58
+081884-s263,,Come down now.,Come down now.,en,1265.40,1266.51,asr,,1265.40,1266.51
+081884-s264,,"""'You shouldn't be working up there today.'","""'You shouldn't be working up there today.'",en,1267.07,1269.20,asr,,1267.07,1269.20
+081884-s265,,tar-jee neose nish,"Tar-jee neose nish,",,1280.14,1282.00,asr,52,1280.14,1282.00
+081884-s266,,cha lhisagh shiu ve gobbragh heose,Cha lhisagh shiu ve gobbragh heose.,,1282.63,1285.31,asr,92,1282.63,1285.31
+081884-s267,,aynshen jiu,Aynshen jiu.,,1285.31,1286.23,asr,95,1285.31,1286.23
+081884-s268,,tar-jee neose nish cha lhisagh shiu ve gobbraghey,"Tar-jee neose nish, Cha lhisagh shiu ve gobbraghey.",,1287.34,1290.16,asr,87,1287.34,1290.16
+081884-s269,,susan jiu,Susan jiu.,,1290.16,1290.94,asr,60,1290.16,1290.94
+081884-s270,,"How would you say, I went to Colby?","How would you say, I went to Colby?",en,1293.18,1295.85,asr,,1293.18,1295.85
+081884-s271,,hie mee dys colby,Hie mee dys Colby.,,1301.86,1303.54,asr,97,1301.86,1303.54
+081884-s272,,hie mee dys colby,Hie mee dys Colby.,,1304.25,1305.27,asr,97,1304.25,1305.27
+081884-s273,,"How would you say, I went to Colby to talk to Dewan?","How would you say, I went to Colby to talk to Dewan?",en,1306.63,1310.74,asr,,1306.63,1310.74
+081884-s274,,hie mee dys colby dy loayrt rish juan,Hie mee dys Colby dy loayrt rish Juan.,,1316.69,1320.32,asr,95,1316.69,1320.32
+081884-s275,,hie mee dys colby dy loayrt rish juan,Hie mee dys Colby dy loayrt rish Juan.,,1321.12,1322.95,asr,94,1321.12,1322.95
+081884-s276,,"How would you say, I went to Colby to talk to Dewan about the chickens?","How would you say, I went to Colby to talk to Dewan about the chickens?",en,1324.27,1328.44,asr,,1324.27,1328.44
+081884-s277,,hie mee dys colby dy loayrt rish juan mysh ny jeairkyn,Hie mee dys Colby dy loayrt rish Juan mysh ny jeairkyn.,,1337.82,1342.89,asr,92,1337.82,1342.89
+081884-s278,,hie mee dys colby dy loayrt rish juan mysh ny kiarkyn,Hie mee dys Colby dy loayrt rish Juan mysh ny kiarkyn.,,1343.60,1346.21,asr,92,1343.60,1346.21
+081884-s279,,"How would you say, what was he doing?","How would you say, what was he doing?",en,1347.63,1349.82,asr,,1347.63,1349.82
+081884-s280,,cre v'ee jannoo,Cre v'ee jannoo?,,1353.55,1354.99,asr,67,1353.55,1354.99
+081884-s281,,c'red v'eh jannoo,C'red v'eh jannoo?,,1355.29,1355.92,asr,77,1355.29,1355.92
+081884-s282,,How would you say he was sitting?,How would you say he was sitting?,en,1357.49,1359.23,asr,,1357.49,1359.23
+081884-s283,,ve ny hoie,Ve ny hoie.,,1364.14,1365.19,asr,85,1364.14,1365.19
+081884-s284,,v'eh ny hoie,V'eh ny hoie,,1365.67,1366.33,asr,96,1365.67,1366.33
+081884-s285,,choud's eh,choud's eh.,,1367.33,1368.02,asr,39,1367.33,1368.02
+081884-s286,,He was sitting on top of the house.,He was sitting on top of the house.,en,1368.76,1370.41,asr,,1368.76,1370.41
+081884-s287,,ve ny hoie er mullagh y thie,Ve ny hoie er mullagh y thie.,,1377.35,1380.02,asr,90,1377.35,1380.02
+081884-s288,,t'eh ny hoie er mullagh y thie,T'eh ny hoie er mullagh y thie.,,1380.82,1382.44,asr,93,1380.82,1382.44
+081884-s289,,How would you ask?,How would you ask?,en,1384.00,1384.84,asr,,1384.00,1384.84
+081884-s290,,What was he doing up there?,What was he doing up there?,en,1385.94,1387.08,asr,,1385.94,1387.08
+081884-s291,,cre v'ee jannoo heose ayns shen,Cre v'ee jannoo heose ayns shen?,,1393.66,1396.66,asr,66,1393.66,1396.66
+081884-s292,,v'eh jannoo heose aynshen,V'eh jannoo heose aynshen.,,1397.43,1398.45,asr,78,1397.43,1398.45
+081884-s293,,"How would you answer, he was reading a book?","How would you answer, he was reading a book?",en,1399.76,1402.46,asr,,1399.76,1402.46
+081884-s294,,ve lhaih lioar va lhaih lioar,"Ve lhaih lioar, Va lhaih lioar.",,1407.73,1410.67,asr,74,1407.73,1410.67
+081884-s295,,"How would you say, he was reading a book about sheep?","How would you say, he was reading a book about sheep?",en,1412.15,1415.18,asr,,1412.15,1415.18
+081884-s296,,v'eh lhaih lioar mysh kirree,"V'eh lhaih, lioar mysh Kirree.",,1422.78,1425.15,asr,69,1422.78,1425.15
+081884-s297,,v'eh lhaih lioar mysh kirree,V'eh lhaih lioar mysh Kirree.,,1425.85,1427.41,asr,84,1425.85,1427.41
+081884-s298,,How would you say?,How would you say?,en,1428.55,1429.42,asr,,1428.55,1429.42
+081884-s299,,He's a strange man.,He's a strange man.,en,1430.12,1431.83,asr,,1430.12,1431.83
+081884-s300,,shey dooinney quaagh eh,Shey dooinney quaagh eh?,,1436.74,1439.14,asr,88,1436.74,1439.14
+081884-s301,,she dooinney quaagh eh,She dooinney quaagh eh.,,1439.82,1441.26,asr,94,1439.82,1441.26
+081884-s302,,"How would you say, he's a strange man, isn't he?","How would you say, he's a strange man, isn't he?",en,1442.38,1445.71,asr,,1442.38,1445.71
+081884-s303,,shey dooinney quaagh,Shey dooinney quaagh.,,1453.11,1454.97,asr,87,1453.11,1454.97
+081884-s304,,nagh nee,Nagh nee?,,1455.30,1456.11,asr,94,1455.30,1456.11
+081884-s305,,she dooinney quaagh eh,She dooinney quaagh eh.,,1457.05,1458.19,asr,94,1457.05,1458.19
+081884-s306,,nagh nee,Nagh nee?,,1458.19,1458.85,asr,94,1458.19,1458.85
+081884-s307,,How would you answer yes?,How would you answer yes?,en,1459.60,1461.28,asr,,1459.60,1461.28
+081884-s308,,shey,"Shey,",,1464.26,1465.34,asr,48,1464.26,1465.34
+081884-s309,,She.,She.,en,1466.37,1467.15,asr,,1466.37,1467.15
+081884-s310,,How would you say?,How would you say?,en,1467.81,1468.74,asr,,1467.81,1468.74
+081884-s311,,"Yes, but he's not as strange as his wife.","Yes, but he's not as strange as his wife.",en,1469.25,1473.75,asr,,1469.25,1473.75
+081884-s312,,shey agh cha nel eh cho quaagh as yn ven echey,"Shey, agh cha nel eh cho quaagh as yn ven echey",,1483.10,1489.01,asr,92,1483.10,1489.01
+081884-s313,,shey agh cha nel eh quaagh as yn ven echey,"shey, agh cha nel eh quaagh as yn ven echey.",,1489.96,1492.57,asr,92,1489.96,1492.57
+081884-s314,,"How would you say, yes, but he's not as strange as his wife?","How would you say, yes, but he's not as strange as his wife?",en,1494.12,1497.90,asr,,1494.12,1497.90
+081884-s315,,She was standing at the bottom of the garden.,She was standing at the bottom of the garden.,en,1498.88,1501.31,asr,,1498.88,1501.31
+081884-s316,,shee agh cha nel eh cho quaagh as yn ven echey,"Shee, agh cha nel eh cho quaagh as yn ven echey",,1513.23,1518.00,asr,92,1513.23,1518.00
+081884-s317,,veih ish ny shassoo ec bun y gharey,veih ish ny shassoo ec bun y gharey.,,1519.10,1522.37,asr,92,1519.10,1522.37
+081884-s318,,agh cha nel cho quaagh as yn ven echey,Agh cha nel cho quaagh as yn ven echey,,1524.27,1526.43,asr,86,1524.27,1526.43
+081884-s319,,veih ish ny shassoo ec bun y gharey,veih ish ny shassoo ec bun y gharey.,,1527.02,1528.90,asr,92,1527.02,1528.90
+081884-s320,,"How would you say, yes, but he's not as strange as his wife?","How would you say, yes, but he's not as strange as his wife?",en,1531.29,1535.25,asr,,1531.29,1535.25
+081884-s321,,She was standing down at the bottom of the garden.,She was standing down at the bottom of the garden.,en,1535.99,1538.75,asr,,1535.99,1538.75
+081884-s322,,she,She.,,1551.52,1552.54,asr,80,1551.52,1552.54
+081884-s323,,agh cha nel eh cho quaagh as yn ven echey,Agh cha nel eh cho quaagh as yn ven echey,,1553.05,1556.20,asr,95,1553.05,1556.20
+081884-s324,,veih ish ny shassoo sheese ec bun y gharey,veih ish ny shassoo sheese ec bun y gharey.,,1557.15,1560.39,asr,90,1557.15,1560.39
+081884-s325,,cha nel y quaagh as yn ven echey veih ish ny shassoo heese ec bun y gharey,Cha nel y quaagh as yn ven echey veih ish ny shassoo heese ec bun y gharey.,,1561.97,1566.50,asr,77,1561.97,1566.50
+081884-s326,,"How would you say, yes, but he's not as strange as his wife.","How would you say, yes, but he's not as strange as his wife.",en,1568.01,1571.76,asr,,1568.01,1571.76
+081884-s327,,"She was standing down at the bottom of the garden, eating frogs.","She was standing down at the bottom of the garden, eating frogs.",en,1572.44,1575.98,asr,,1572.44,1575.98
+081884-s328,,she agh cha nel eh cho quaagh as yn ven echey,"She, agh cha nel eh cho quaagh as yn ven echey",,1592.04,1596.57,asr,96,1592.04,1596.57
+081884-s329,,veih ish ny shassoo sheese ec bun y gharey gee,veih ish ny shassoo sheese ec bun y gharey gee.,,1597.35,1600.89,asr,91,1597.35,1600.89
+081884-s330,,froggyn,Froggyn?,,1600.89,1601.46,asr,95,1600.89,1601.46
+081884-s331,,she agh cha nel ad quaagh as yn ven echey veih ish ny shassoo heese ec bun y gharey gee,"She, Agh cha nel ad quaagh as yn ven echey veih ish ny shassoo heese ec bun y gharey gee.",,1602.10,1607.71,asr,90,1602.10,1607.71
+081884-s332,,froggyn,Froggyn.,,1607.71,1608.19,asr,94,1607.71,1608.19
+081884-s333,,How would you ask?,How would you ask?,en,1609.93,1610.95,asr,,1609.93,1610.95
+081884-s334,,Would you come down?,Would you come down?,en,1611.60,1613.16,asr,,1611.60,1613.16
+081884-s335,,jinnagh oo cheet neose,"Jinnagh oo cheet neose,",,1622.21,1624.22,asr,86,1622.21,1624.22
+081884-s336,,jinnagh oo cheet neose,jinnagh oo cheet neose?,,1625.04,1626.27,asr,93,1625.04,1626.27
+081884-s337,,"How would you ask, would you come down?","How would you ask, would you come down?",en,1627.96,1630.82,asr,,1627.96,1630.82
+081884-s338,,If I gave you a sausage.,If I gave you a sausage.,en,1631.48,1632.81,asr,,1631.48,1632.81
+081884-s339,,jinnagh oo cheet neesht,Jinnagh oo cheet neesht,,1644.09,1645.94,asr,85,1644.09,1645.94
+081884-s340,,dy jinnin cur pronnag dhyt,"dy jinnin, Cur pronnag dhyt,",,1646.68,1649.02,asr,80,1646.68,1649.02
+081884-s341,,jinnagh oo cheet neose dy jeanym,Jinnagh oo cheet neose dy jeanym.,,1650.00,1651.32,asr,93,1650.00,1651.32
+081884-s342,,cur pronnag dhyt,Cur pronnag dhyt.,,1651.32,1652.43,asr,93,1651.32,1652.43
+081884-s343,,How would you ask,How would you ask,en,1654.05,1655.16,asr,,1654.05,1655.16
+081884-s344,,Would you come down if I gave you 53 sausages?,Would you come down if I gave you 53 sausages?,en,1656.11,1659.47,asr,,1656.11,1659.47
+081884-s345,,jinnagh oo cheet neesht,Jinnagh oo cheet neesht,,1674.53,1676.33,asr,84,1674.53,1676.33
+081884-s346,,dy jinnin cur tree pronnagyn jeig dys daeed dhyt,"dy jinnin, Cur tree pronnagyn jeig dys daeed dhyt?",,1677.05,1681.40,asr,84,1677.05,1681.40
+081884-s347,,jinnagh oo cheet neose dy jeanym,Jinnagh oo cheet neose dy jeanym?,,1682.72,1683.98,asr,95,1682.72,1683.98
+081884-s348,,cur three pronnagyn jeig as daeed dhyt,Cur three pronnagyn jeig as daeed dhyt.,,1683.98,1686.23,asr,96,1683.98,1686.23
+081884-s349,,How would you answer yes?,How would you answer yes?,en,1687.63,1689.08,asr,,1687.63,1689.08
+081884-s350,,yinnagh,"Yinnagh,",,1691.96,1692.50,asr,94,1691.96,1692.50
+081884-s351,,yinnagh,"yinnagh,",,1693.69,1694.32,asr,90,1693.69,1694.32
+081884-s352,,"How would you say, yes, but I wouldn't eat them?","How would you say, yes, but I wouldn't eat them?",en,1696.51,1699.48,asr,,1696.51,1699.48
+081884-s353,,yinnagh agh cha jinnin gee ad,"Yinnagh, agh cha jinnin gee ad,",,1707.92,1711.13,asr,81,1707.92,1711.13
+081884-s354,,yinnagh agh cha jeanym gee ad,Yinnagh agh cha jeanym gee ad.,,1711.88,1713.68,asr,93,1711.88,1713.68
+081884-s355,,"How would you say, yes, but I wouldn't eat them down there?","How would you say, yes, but I wouldn't eat them down there?",en,1714.75,1718.71,asr,,1714.75,1718.71
+081884-s356,,yinnagh agh cha jeanym gee ad sheese son shen,"Yinnagh, agh cha jeanym gee ad sheese son shen.",,1729.30,1733.38,asr,86,1729.30,1733.38
+081884-s357,,"How would you ask, did you see?","How would you ask, did you see?",en,1735.15,1737.25,asr,,1735.15,1737.25
+081884-s358,,vaik oo,"Vaik oo,",,1740.57,1741.05,asr,48,1740.57,1741.05
+081884-s359,,vaik oo,Vaik oo.,,1741.95,1742.49,asr,32,1741.95,1742.49
+081884-s360,,"How would you ask, did you see Dewan?","How would you ask, did you see Dewan?",en,1743.44,1745.24,asr,,1743.44,1745.24
+081884-s361,,vac oo juan,"Vac oo, Juan.",,1748.84,1749.77,asr,84,1748.84,1749.77
+081884-s362,,juan,Juan.,,1750.31,1750.79,asr,96,1750.31,1750.79
+081884-s363,,How would you answer yes?,How would you answer yes?,en,1752.27,1753.65,asr,,1752.27,1753.65
+081884-s364,,honnick,"Honnick,",,1756.89,1757.40,asr,94,1756.89,1757.40
+081884-s365,,honnick,Honnick.,,1758.36,1758.84,asr,95,1758.36,1758.84
+081884-s366,,How would you say yes?,How would you say yes?,en,1759.54,1761.49,asr,,1759.54,1761.49
+081884-s367,,He was standing near to the river.,He was standing near to the river.,en,1762.13,1765.05,asr,,1762.13,1765.05
+081884-s368,,honnick,Honnick.,,1772.96,1773.62,asr,70,1772.96,1773.62
+081884-s369,,v'eh ny hassoo faggys da'n awin,V'eh ny hassoo faggys da'n awin.,,1774.46,1776.98,asr,85,1774.46,1776.98
+081884-s370,,honnick,Honnick.,,1777.43,1777.76,asr,96,1777.43,1777.76
+081884-s371,,v'eh ny hassoo faggys da'n awin,V'eh ny hassoo faggys da'n awin.,,1778.03,1779.62,asr,94,1778.03,1779.62
+081884-s372,,"How would you ask, what was he doing down there?","How would you ask, what was he doing down there?",en,1781.43,1785.51,asr,,1781.43,1785.51
+081884-s373,,cre ve jannoo heese ayns shen,Cre ve jannoo heese ayns shen?,,1793.34,1796.49,asr,82,1793.34,1796.49
+081884-s374,,ver jannoo heese ayns shen,Ver jannoo heese ayns shen?,,1797.32,1798.37,asr,75,1797.32,1798.37
+081884-s375,,"How would you answer, he was looking up?","How would you answer, he was looking up?",en,1799.85,1802.91,asr,,1799.85,1802.91
+081884-s376,,v'eh jeeaghyn seose v'eh jeeaghyn seose,"V'eh jeeaghyn seose, v'eh jeeaghyn seose.",,1810.01,1813.64,asr,92,1810.01,1813.64
+081884-s377,,"How would you say, he was looking up at the clouds?","How would you say, he was looking up at the clouds?",en,1814.66,1817.96,asr,,1814.66,1817.96
+081884-s378,,v'eh jeeaghyn seose seyr ny bodjallyn,V'eh jeeaghyn seose seyr ny bodjallyn.,,1828.49,1831.16,asr,92,1828.49,1831.16
+081884-s379,,v'eh jeeaghyn seose er ny bodjallyn,V'eh jeeaghyn seose er ny bodjallyn.,,1831.98,1833.93,asr,90,1831.98,1833.93
+081884-s380,,"How would you say, he was looking up at the clouds, eating potatoes.","How would you say, he was looking up at the clouds, eating potatoes.",en,1835.05,1839.43,asr,,1835.05,1839.43
+081884-s381,,v'eh jeeaghyn seose er ny bodjallyn gee praaseyn,V'eh jeeaghyn seose er ny bodjallyn gee praaseyn.,,1850.84,1854.89,asr,93,1850.84,1854.89
+081884-s382,,v'eh jeeaghyn er ny bodjallyn gee praaseyn,V'eh jeeaghyn er ny bodjallyn gee praaseyn.,,1855.80,1858.47,asr,94,1855.80,1858.47

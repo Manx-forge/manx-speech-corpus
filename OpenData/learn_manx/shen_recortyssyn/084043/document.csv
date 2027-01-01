@@ -1,22 +1,62 @@
 Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-084043-001,,cuin vees oo ayns doolish mysh jees,Cuin vees oo ayns Doolish Mysh jees?,0.58,2.59,asr,93,0.34,2.81
-084043-002,,cuin vees oo erash ayns colby mysh queig,"Cuin vees oo erash ayns Colby, Mysh queig?",3.25,5.59,asr,96,3.04,5.78
-084043-003,,cuin v'ou ayns doolish jea ayns doolish ec tree braew va mee,Cuin v'ou ayns Doolish Jea? Ayns Doolish. Ec tree braew va mee.,6.52,10.78,asr,92,6.28,11.00
-084043-004,,hee'm oo ayns doolish c'raad t'ou goll ta mee goll dys doolish c'raad ta jamys goll cha nel mee shickyr,Hee'm oo ayns Doolish. C'raad t'ou goll? Ta mee goll dys Doolish. C'raad ta Jamys goll? Cha nel mee shickyr.,11.41,18.76,asr,96,11.17,19.04
-084043-005,,c'raad v'eh jea v'eh ayns doolish c'raad nee oo goll mairagh neeym goll dys balley beg cha jeanym goll dys balley beg,C'raad v'eh jea? V'eh ayns Doolish. C'raad nee oo goll mairagh? Neeym goll dys Balley beg? Cha jeanym goll dys Balley beg.,19.45,26.65,asr,93,19.21,26.87
-084043-006,,c'red t'ou jannoo c'red v'ou jannoo jea,C'red t'ou jannoo? C'red v'ou jannoo jea?,28.99,31.75,asr,95,28.75,32.00
-084043-007,,c'red vees oo jannoo mairagh veg litcheragh dagh laa,C'red vees oo jannoo mairagh? Veg Litcheragh dagh laa.,33.10,36.85,asr,95,32.86,37.04
-084043-008,,c'red t'ou jannoo veg cre'n traa t'eh nish kerroo dys jees,C'red t'ou jannoo veg? Cre'n traa t'eh nish? Kerroo dys jees.,37.93,44.68,asr,95,37.72,44.87
-084043-009,,cre'n traa vees oo ayns doolish mairagh er y kiare as queig,"Cre'n traa vees oo? Ayns Doolish Mairagh? Er y kiare as queig,",45.43,48.58,asr,94,45.22,48.77
-084043-010,,v'ou ayns doolish jea cha row mee ayns doolish nagh row bee'm ayns doolish mairagh s'mie shen,V'ou ayns Doolish jea. Cha row mee ayns Doolish Nagh row? Bee'm ayns Doolish Mairagh. S'mie shen.,49.78,55.69,asr,93,49.72,55.91
-084043-011,,quoi ta cheet cha s'ayms quoi v'eh cheet nagh vel juan cheet cha nel eh cur yn cheet jea ren bob cheet,Quoi ta cheet? Cha s'ayms quoi v'eh cheet. Nagh vel Juan cheet? Cha nel eh cur yn cheet jea. Ren Bob cheet.,58.30,65.53,asr,93,58.06,65.75
-084043-012,,quoi vees cheet mairagh cha nel mee shickyr quoi vees ayns shoh mairagh,Quoi vees cheet mairagh? Cha nel mee shickyr Quoi vees ayns shoh mairagh?,66.10,69.97,asr,94,65.86,70.16
-084043-013,,cre nee oo mairagh neeym goll dys rhumsaa,Cre nee oo mairagh? Neeym goll dys Rhumsaa?,71.32,73.78,asr,93,71.08,73.97
-084043-014,,cre'n traa nee oo goll nee'm goll mysh tree,Cre'n traa nee oo goll? Nee'm goll mysh tree?,74.47,76.99,asr,93,74.23,77.21
-084043-015,,hie mee goll mayrt thom c'raad nee oo goll jesarn neeym goll dys colby cre'n fa,Hie mee goll mayrt Thom. C'raad nee oo goll Jesarn? Neeym goll dys Colby. Cre'n fa?,77.86,84.01,asr,92,77.83,84.20
-084043-016,,kys t'ou mie dy liooar as uss hene braew braew kys ta juan,Kys t'ou mie dy liooar? As uss hene braew braew. Kys ta Juan?,86.89,91.15,asr,96,86.65,91.43
-084043-017,,t'eh beggan skee kys ta voghree t'ee feer vie,T'eh beggan skee. Kys ta voghree? T'ee feer vie.,91.81,95.35,asr,94,91.57,95.54
-084043-018,,kys vees oo mairagh beeym tarroogh c'raad vees oo noght ayns doolish,Kys vees oo mairagh? Beeym tarroogh. C'raad vees oo noght ayns Doolish?,95.98,102.28,asr,94,95.77,102.47
-084043-019,,cre'n traa vees oo ayns doolish nuy,Cre'n traa vees oo ayns Doolish nuy?,103.48,105.64,asr,93,103.24,105.89
-084043-020,,cre nee oo ayns doolish neeym loayrt gaelg,Cre nee oo? Ayns Doolish? Neeym loayrt Gaelg?,106.60,108.94,asr,93,106.36,109.16
-084043-021,,quoi vees ayns doolish mayrt cha nel mee shickyr,Quoi vees ayns Doolish mayrt? Cha nel mee shickyr,109.81,112.21,asr,93,109.57,112.43
+084043-s001,,cuin vees oo ayns doolish,Cuin vees oo ayns Doolish?,0.56,1.73,asr,88,0.56,1.73
+084043-s002,,mysh jees,Mysh jees.,1.91,2.60,asr,97,1.91,2.60
+084043-s003,,cuin vees oo erash ayns colby mysh queig,"Cuin vees oo erash ayns Colby, Mysh queig?",3.24,5.58,asr,96,3.24,5.58
+084043-s004,,cuin v'ou ayns doolish jea,Cuin v'ou ayns Doolish Jea?,6.53,7.82,asr,91,6.53,7.82
+084043-s005,,va mee ayns doolish ec tree row va mee,Va mee ayns Doolish ec tree row va mee.,8.18,10.79,asr,89,8.18,10.79
+084043-s006,,hee'm oo ayns doolish,Hee'm oo ayns Doolish.,11.42,12.35,asr,90,11.42,12.35
+084043-s007,,c'raad t'ou goll,C'raad t'ou goll?,14.31,15.03,asr,95,14.31,15.03
+084043-s008,,ta mee goll dys doolish,Ta mee goll dys Doolish.,15.24,16.35,asr,97,15.24,16.35
+084043-s009,,c'raad ta jamys goll,C'raad ta Jamys goll?,16.77,17.76,asr,94,16.77,17.76
+084043-s010,,cha nel mee shickyr,Cha nel mee shickyr.,17.97,18.75,asr,97,17.97,18.75
+084043-s011,,c'raad v'eh jea,C'raad v'eh jea?,19.45,20.29,asr,89,19.45,20.29
+084043-s012,,v'eh ayns doolish,V'eh ayns Doolish.,20.53,21.46,asr,95,20.53,21.46
+084043-s013,,c'raad nee oo goll mairagh,C'raad nee oo goll mairagh?,21.94,23.23,asr,97,21.94,23.23
+084043-s014,,neeym goll dys balley beg,Neeym goll dys Balley beg?,23.59,24.91,asr,93,23.59,24.91
+084043-s015,,cha jeanym goll dys balley beg,Cha jeanym goll dys Balley beg.,25.30,26.65,asr,96,25.30,26.65
+084043-s016,,c'red t'ou jannoo,C'red t'ou jannoo?,28.99,29.65,asr,96,28.99,29.65
+084043-s017,,c'red t'ou jannoo,C'red t'ou jannoo?,30.79,31.33,asr,80,30.79,31.33
+084043-s018,,jea beg,Jea beg?,31.33,32.44,asr,86,31.33,32.44
+084043-s019,,c'red vees oo jannoo mairagh,C'red vees oo jannoo mairagh?,33.10,34.30,asr,96,33.10,34.30
+084043-s020,,veg litcheragh dagh laa,Veg Litcheragh dagh laa.,34.57,36.85,asr,96,34.57,36.85
+084043-s021,,well c'red t'ou jannoo veg,"Well, c'red t'ou jannoo veg?",37.27,39.37,asr,96,37.27,39.37
+084043-s022,,cre'n traa t'eh nish,Cre'n traa t'eh nish?,42.52,43.55,asr,95,42.52,43.55
+084043-s023,,kerroo dys jees,Kerroo dys jees.,43.78,44.66,asr,93,43.78,44.66
+084043-s024,,cre'n traa vees oo ayns doolish mairagh,Cre'n traa vees oo ayns Doolish Mairagh?,45.44,47.06,asr,91,45.44,47.06
+084043-s025,,er y kiare as queig,Er y kiare as queig.,47.51,48.59,asr,94,47.51,48.59
+084043-s026,,cre'n traa v'ou ayns doolish jea,Cre'n traa v'ou ayns Doolish jea?,49.39,50.83,asr,89,49.39,50.83
+084043-s027,,cha row mee ayns doolish nagh row,Cha row mee ayns Doolish Nagh row?,51.19,52.93,asr,97,51.19,52.93
+084043-s028,,bee'm ayns doolish mairagh,Bee'm ayns Doolish Mairagh.,53.41,54.64,asr,96,53.41,54.64
+084043-s029,,s'mie shen,S'mie shen.,54.91,55.63,asr,97,54.91,55.63
+084043-s030,,quoi ta cheet,Quoi ta cheet?,58.32,58.98,asr,97,58.32,58.98
+084043-s031,,cha s'ayms quoi ta cheet,Cha s'ayms quoi ta cheet?,59.49,60.54,asr,89,59.49,60.54
+084043-s032,,nagh vel juan cheet,Nagh vel Juan cheet?,60.99,62.01,asr,96,60.99,62.01
+084043-s033,,cha nel eh,Cha nel eh.,62.25,62.76,asr,97,62.25,62.76
+084043-s034,,quoi ren cheet jea,Quoi ren cheet jea?,63.30,64.32,asr,79,63.30,64.32
+084043-s035,,ren bob cheet,Ren Bob cheet.,64.80,65.55,asr,97,64.80,65.55
+084043-s036,,quoi vees cheet mairagh,Quoi vees cheet mairagh?,66.09,67.17,asr,88,66.09,67.17
+084043-s037,,cha nel mee shickyr quoi vees ayns shoh mairagh,Cha nel mee shickyr Quoi vees ayns shoh mairagh?,67.56,69.96,asr,95,67.56,69.96
+084043-s038,,cre nee oo mairagh,Cre nee oo mairagh?,71.31,72.27,asr,97,71.31,72.27
+084043-s039,,neeym goll dys rhumsaa,Neeym goll dys Rhumsaa?,72.63,73.77,asr,94,72.63,73.77
+084043-s040,,cre'n traa nee oo goll,Cre'n traa nee oo goll?,74.47,75.47,asr,94,74.47,75.47
+084043-s041,,neeym goll mysh tree,Neeym goll mysh tree?,75.80,77.00,asr,93,75.80,77.00
+084043-s042,,quoi nee goll mayrt,Quoi nee goll mayrt?,77.70,78.75,asr,93,77.70,78.75
+084043-s043,,thom,Thom?,79.02,79.35,asr,63,79.02,79.35
+084043-s044,,c'raad nee oo goll jesarn,C'raad nee oo goll Jesarn?,80.39,81.68,asr,96,80.39,81.68
+084043-s045,,neeym goll dys colby,Neeym goll dys Colby.,81.89,83.09,asr,96,81.89,83.09
+084043-s046,,c'ren fa,C'ren fa?,83.42,83.99,asr,86,83.42,83.99
+084043-s047,,kys t'ou mie dy liooar,Kys t'ou mie dy liooar?,86.90,88.37,asr,93,86.90,88.37
+084043-s048,,as uss hene braew braew,As uss hene braew braew.,88.52,90.08,asr,96,88.52,90.08
+084043-s049,,kys ta juan,Kys ta Juan?,90.50,91.13,asr,96,90.50,91.13
+084043-s050,,t'eh beggan skee,T'eh beggan skee.,91.81,92.80,asr,97,91.81,92.80
+084043-s051,,kys ta voghree,Kys ta voghree?,93.25,93.91,asr,91,93.25,93.91
+084043-s052,,t'ee feer vie,T'ee feer vie.,94.27,95.35,asr,96,94.27,95.35
+084043-s053,,kys vees oo mairagh,Kys vees oo mairagh?,95.98,96.94,asr,96,95.98,96.94
+084043-s054,,beeym tarroo,Beeym tarroo.,97.24,97.90,asr,60,97.24,97.90
+084043-s055,,c'raad vees oo noght ayns doolish,C'raad vees oo noght ayns Doolish?,100.12,102.28,asr,96,100.12,102.28
+084043-s056,,cre'n traa vees oo ayns doolish nuy,Cre'n traa vees oo ayns Doolish nuy?,103.48,105.67,asr,88,103.48,105.67
+084043-s057,,cre nee oo ayns doolish,Cre nee oo ayns Doolish?,106.58,107.72,asr,95,106.58,107.72
+084043-s058,,neeym loayrt gaelg,Neeym loayrt Gaelg?,107.90,108.92,asr,94,107.90,108.92
+084043-s059,,quoi vees ayns doolish mayrt,Quoi vees ayns Doolish mayrt?,109.80,111.15,asr,95,109.80,111.15
+084043-s060,,cha nel mee shickyr,Cha nel mee shickyr.,111.45,112.20,asr,97,111.45,112.20
+084043-s061,,ansherbee hee'm oo,"Ansherbee, hee'm oo",112.83,113.76,asr,91,112.83,113.76

@@ -1,6 +1,7 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-08512-001,,hooar yn lughtthie hooar yn lughtthie hooar yn lughtthie hooar yn,"Hooar yn lughtthie, Hooar yn lughtthie hooar yn lughtthie hooar yn",0.88,3.40,asr,51,0.52,3.56
-08512-002,,ayns balley chashtal er y shiaghtin ren ad soie ayns,ayns Balley Chashtal. Er y shiaghtin ren ad soie ayns,3.94,7.90,asr,82,3.73,8.09
-08512-003,,y valley balley chashtal gra nagh jinnagh ad scughey,y valley. Balley Chashtal gra nagh jinnagh ad scughey,8.44,12.40,asr,80,8.23,12.59
-08512-004,,feagh thie ennagh v'ad goit stiagh liorish benainster,feagh thie ennagh. V'ad goit stiagh liorish Benainster,13.48,18.31,asr,82,13.24,18.47
-08512-005,,the quaiyl as ren ish thie ayns bethlehem lught-thie fy-yerrey ayns,"The Quaiyl as ren ish thie ayns Bethlehem lught-thie. Fy-yerrey, ayns",18.67,24.19,asr,74,18.67,24.35
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+08512-s001,,hooar yn lughtthie lewis,Hooar yn lughtthie Lewis.,mixed,0.89,2.30,asr,79,0.89,2.30
+08512-s002,,I'm from Yarra.,I'm from Yarra.,en,2.48,3.26,asr,,2.48,3.26
+08512-s003,,"I live in Spillacashlet, Shacton.","I live in Spillacashlet, Shacton.",en,3.77,5.87,asr,,3.77,5.87
+08512-s004,,ren ad soie ayns halley y valley balley chashtal gra nagh jinnagh ad scughey derrey veagh thie ennagh currit da,"Ren ad soie ayns halley y valley, Balley Chashtal gra nagh jinnagh ad scughey derrey veagh thie ennagh currit da.",,6.75,15.09,asr,71,6.75,15.09
+08512-s005,,v'ad goit stiagh liorish benainstyr aspyr ta quaiyl as ren ish,V'ad goit stiagh liorish Benainstyr Aspyr ta quaiyl as ren ish,,16.12,20.71,asr,85,16.12,20.71
+08512-s006,,thie eh feddyn da'n lught-thie fy-yerrey ayns thie y maayl sy valley chashtal,thie eh feddyn da'n lught-thie fy-yerrey ayns thie y maayl sy Valley Chashtal.,,21.02,26.39,asr,75,21.02,26.39

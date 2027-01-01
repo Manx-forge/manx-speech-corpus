@@ -7,7 +7,7 @@ timestamp where the searched phrase is spoken. This is the speech counterpart to
 No audio is hosted here. The repository holds transcripts, word-level timings, metadata and links.
 
 - Transcripts are either **human** (professional or community) or **AI-generated** (a fine-tuned Whisper model,
-  force-aligned). Every line says which, and every AI word carries a confidence:
+  force-aligned). Every line says which, and every AI word of Manx carries a confidence:
   the probability that it is right. A line's confidence is the mean of its words'. See [reports/confidence.md](reports/confidence.md).
 - Links are checked automatically. Broken or missing links are tracked in `registers/link_register.tsv`.
 - Missing a recording? Check whether we have it, timestamp it with the [Manx timestamper](https://gaelgai.im/#timestamp),
@@ -25,6 +25,10 @@ python scripts/corrections.py apply corrected/
 
 AI transcripts, and human ones that came without punctuation, have a `Punctuated` column in `document.csv`: the same words as
 `Manx`, with punctuation and capitals added by a machine. The corrected copy shows that text as `Manx`.
+
+AI transcripts are cut into lines of one speaker, and number the speakers within a recording. Spoken English is kept, in the same column as the
+Manx. `ManxColumnLanguage` is `en` for a line in English and `mixed` for one in both languages, and empty for Manx: skip those to have Manx only.
+English words have no confidence.
 
 In a corrected recording, `document.csv` has a `Status` column: `checked` means a person compared the line with its audio.
 The format of a correction file is at the top of `scripts/corrections.py`.

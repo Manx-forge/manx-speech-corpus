@@ -1,25 +1,47 @@
 Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-084432-001,,unnid nuy cre'n traa ta,"unnid nuy. Cre'n traa? Ta,",0.37,3.07,asr,93,0.16,3.29
-084432-002,,t'eh nane er y chlag t'eh jees er y chlag,T'eh nane er y chlag. T'eh jees er y chlag.,4.48,7.69,asr,95,4.27,7.88
-084432-003,,t'eh tree er y chlag t'eh nanejeig er y chlag,T'eh tree er y chlag. T'eh nanejeig er y chlag.,8.47,11.86,asr,94,8.23,12.05
-084432-004,,t'eh munlaa t'eh t'eh kerroo lurg queig,"T'eh munlaa. T'eh, t'eh kerroo, lurg queig.",12.55,17.59,asr,93,12.34,17.84
-084432-005,,t'eh lieh lurg queig t'eh kerroo dys shiaght,"T'eh lieh lurg queig, T'eh kerroo dys shiaght.",18.58,22.09,asr,95,18.37,22.31
-084432-006,,t'eh traa dy irree seose t'eh traa dy gholl dy lhie,T'eh traa dy irree seose. T'eh traa dy gholl dy lhie.,23.44,27.58,asr,94,23.23,27.83
-084432-007,,tra ta traa dy gholl dy valley,Tra ta traa dy gholl dy valley.,28.72,31.90,asr,89,28.51,32.12
-084432-008,,cre'n traa t'ou girree seose ec shey er y chlag,Cre'n traa t'ou girree seose? Ec shey er y chlag?,33.43,37.09,asr,95,33.19,37.31
-084432-009,,ec lieh lurg shiaght cre'n traa t'ou goll dy valley,Ec lieh lurg shiaght. Cre'n traa t'ou goll dy valley?,37.93,42.52,asr,94,37.72,42.74
-084432-010,,ec kiare er y chlag ec lieh lurg queig,"Ec kiare er y chlag? Ec lieh lurg queig,",43.42,46.39,asr,96,43.21,46.61
-084432-011,,ec jeih minnid dys shey cre'n traa t'ou goll dy lhie,ec jeih minnid dys shey. Cre'n traa t'ou goll dy lhie?,47.23,52.75,asr,94,47.02,52.97
-084432-012,,ec daa yeig er y chlag ec queig minnid as feed lurg nuy,"Ec daa yeig er y chlag? Ec queig minnid as feed, lurg nuy,",53.77,58.12,asr,93,53.56,58.34
-084432-013,,ec kerroo dys shey er y chlag,ec kerroo dys shey er y chlag.,59.32,63.85,asr,95,59.11,64.10
-084432-014,,queig minnid lurg shey jeih minnid lurg shey,"Queig minnid, lurg shey. Jeih minnid, lurg shey.",64.90,68.17,asr,94,64.66,68.39
-084432-015,,kerroo lurg shey feed minnid lurg shey,"Kerroo lurg shey. Feed minnid, lurg shey.",69.28,72.19,asr,92,69.04,72.47
-084432-016,,queig minnid as feed lurg shey lieh lurg shey,"Queig minnid as feed, lurg shey. Lieh lurg shey.",73.27,76.96,asr,95,73.03,77.24
-084432-017,,queig minnid as feed dys shiaght kerroo dys shiaght,Queig minnid as feed dys shiaght. Kerroo dys shiaght.,78.10,81.73,asr,92,77.86,82.10
-084432-018,,jeih minnid dys shiaght queig minnid dys shiaght,Jeih minnid dys shiaght. Queig minnid dys shiaght.,82.75,86.05,asr,90,82.54,86.36
-084432-019,,shiaght er y chlag ta mee cliaghtey girree ec kerroo dys hoght,Shiaght er y chlag. Ta mee cliaghtey girree ec kerroo dys hoght.,86.86,91.66,asr,96,86.65,91.88
-084432-020,,ta mee goaill anjeeal mysh lieh-oor lurg hoght,Ta mee goaill anjeeal mysh lieh-oor lurg hoght.,92.77,95.41,asr,95,92.56,95.60
-084432-021,,ta mee goll dys obbyr ec lieh-oor lurg nuy,Ta mee goll dys obbyr ec lieh-oor lurg nuy.,96.19,98.35,asr,92,95.95,98.60
-084432-022,,ta mee cliaghtey giu caffee ec mysh nanejeig er y chlag as ta mee goaill kirbyl eddyr nane as jees,"Ta mee cliaghtey giu caffee ec mysh nanejeig er y chlag, as ta mee goaill kirbyl eddyr nane as jees.",99.13,105.19,asr,96,98.89,105.38
-084432-023,,ta mee goll dy valley ec kerroo dys shey as ta mee goaill jinnair mysh lieh-oor lurg shey,"Ta mee goll dy valley ec kerroo dys shey, as ta mee goaill jinnair mysh lieh-oor lurg shey.",106.03,111.04,asr,95,105.79,111.32
-084432-024,,ta mee cliaghtey goll dy lhie eddyr lieh-oor lurg daa-yeig as nane,"Ta mee cliaghtey goll dy lhie eddyr lieh-oor lurg daa-yeig, as nane",112.48,116.44,asr,94,112.24,116.69
+084432-s001,,unnid nuy,unnid nuy.,0.37,1.06,asr,90,0.37,1.06
+084432-s002,,cre'n traa,Cre'n traa?,2.25,2.69,asr,61,2.25,2.69
+084432-s003,,ta,Ta.,2.69,3.06,asr,70,2.69,3.06
+084432-s004,,t'eh nane er y chlag,T'eh nane er y chlag.,4.51,5.59,asr,93,4.51,5.59
+084432-s005,,t'eh jees er y chlag,T'eh jees er y chlag.,6.60,7.68,asr,92,6.60,7.68
+084432-s006,,t'eh tree er y chlag,T'eh tree er y chlag.,8.46,9.65,asr,93,8.46,9.65
+084432-s007,,t'eh nanejeig er y chlag,T'eh nanejeig er y chlag.,10.50,11.85,asr,91,10.50,11.85
+084432-s008,,t'eh munlaa,T'eh munlaa.,12.55,13.46,asr,76,12.55,13.46
+084432-s009,,t'eh mean oie,T'eh mean oie.,14.07,14.94,asr,48,14.07,14.94
+084432-s010,,t'eh kerroo lurg queig,"T'eh kerroo, lurg queig.",16.34,17.59,asr,92,16.34,17.59
+084432-s011,,t'eh lieh lurg queig,T'eh lieh lurg queig.,18.58,19.84,asr,82,18.58,19.84
+084432-s012,,t'eh kerroo dys shiaght,T'eh kerroo dys shiaght.,20.87,22.07,asr,92,20.87,22.07
+084432-s013,,t'eh traa dy irree seose,T'eh traa dy irree seose.,23.42,24.92,asr,91,23.42,24.92
+084432-s014,,t'eh traa dy gholl dy lhie,T'eh traa dy gholl dy lhie.,26.14,27.58,asr,93,26.14,27.58
+084432-s015,,t'eh traa tey,T'eh traa tey.,28.53,29.55,asr,53,28.53,29.55
+084432-s016,,t'eh traa dy gholl dy valley,T'eh traa dy gholl dy valley.,30.49,31.87,asr,92,30.49,31.87
+084432-s017,,cre'n traa t'ou girree seose,Cre'n traa t'ou girree seose?,33.41,35.00,asr,87,33.41,35.00
+084432-s018,,ec shey er y chlag,Ec shey er y chlag?,36.02,37.08,asr,95,36.02,37.08
+084432-s019,,ec lieh lurg shiaght,Ec lieh lurg shiaght.,37.93,39.13,asr,92,37.93,39.13
+084432-s020,,cre'n traa t'ou goll dy valley,Cre'n traa t'ou goll dy valley?,41.12,42.53,asr,96,41.12,42.53
+084432-s021,,ec kiare er y chlag,Ec kiare er y chlag?,43.43,44.54,asr,94,43.43,44.54
+084432-s022,,ec lieh lurg queig,"Ec lieh lurg queig,",45.27,46.38,asr,85,45.27,46.38
+084432-s023,,ec jeih minnid dys shey,Ec jeih minnid dys shey.,47.25,48.63,asr,94,47.25,48.63
+084432-s024,,cre'n traa t'ad goll dy lhie,Cre'n traa t'ad goll dy lhie?,51.25,52.75,asr,89,51.25,52.75
+084432-s025,,ec daa yeig er y chlag,Ec daa yeig er y chlag?,53.78,55.07,asr,84,53.78,55.07
+084432-s026,,ec queig minnid as feed lurg nuy,"Ec queig minnid as feed, lurg nuy",56.30,58.10,asr,95,56.30,58.10
+084432-s027,,ec kerroo dys mean oie,ec kerroo dys mean oie.,59.33,60.65,asr,91,59.33,60.65
+084432-s028,,shey er y chlag,Shey er y chlag.,62.89,63.85,asr,94,62.89,63.85
+084432-s029,,queig minnid lurg shey,"Queig minnid, lurg shey.",64.92,66.15,asr,94,64.92,66.15
+084432-s030,,jeih minnid lurg shey,"Jeih minnid, lurg shey.",67.04,68.15,asr,94,67.04,68.15
+084432-s031,,kerroo lurg shey,Kerroo lurg shey.,69.28,70.19,asr,94,69.28,70.19
+084432-s032,,feed minnid lurg shey,"Feed minnid, lurg shey.",70.97,72.14,asr,93,70.97,72.14
+084432-s033,,queig minnid as feed,Queig minnid as feed.,73.25,74.22,asr,92,73.25,74.22
+084432-s034,,lurg shey,Lurg shey.,74.22,74.88,asr,97,74.22,74.88
+084432-s035,,lieh lurg shey,Lieh lurg shey.,75.95,76.97,asr,93,75.95,76.97
+084432-s036,,queig minnid as feed dys shiaght,Queig minnid as feed dys shiaght.,78.09,79.65,asr,94,78.09,79.65
+084432-s037,,kerroo dys shiaght,Kerroo dys shiaght.,80.93,81.74,asr,87,80.93,81.74
+084432-s038,,jeih minnid dys shiaght,Jeih minnid dys shiaght.,82.77,83.91,asr,93,82.77,83.91
+084432-s039,,queig minnid dys shiaght,Queig minnid dys shiaght.,84.93,86.04,asr,94,84.93,86.04
+084432-s040,,shiaght er y chlag,Shiaght er y chlag.,86.86,87.82,asr,96,86.86,87.82
+084432-s041,,ta mee cliaghtey girree ec kerroo dys hoght,Ta mee cliaghtey girree ec kerroo dys hoght.,89.32,91.66,asr,96,89.32,91.66
+084432-s042,,ta mee goaill anjeeal mysh lieh-oor lurg hoght,Ta mee goaill anjeeal mysh lieh-oor lurg hoght.,92.79,95.40,asr,94,92.79,95.40
+084432-s043,,ta mee goll dys obbyr ec lieh oor lurg nuy,"Ta mee goll dys obbyr ec lieh oor, lurg nuy.",96.20,98.36,asr,90,96.20,98.36
+084432-s044,,ta mee cliaghtey giu caffee ec mysh nanejeig er y chlag as ta mee goaill kirbyl eddyr nane as jees,"Ta mee cliaghtey giu caffee ec mysh nanejeig er y chlag, as ta mee goaill kirbyl eddyr nane as jees.",99.14,105.17,asr,97,99.14,105.17
+084432-s045,,ta mee goll dy valley ec kerroo dys shey as ta mee goaill jinnair mysh lieh-oor lurg shey,"Ta mee goll dy valley ec kerroo dys shey, as ta mee goaill jinnair mysh lieh-oor lurg shey.",106.01,111.05,asr,96,106.01,111.05
+084432-s046,,ta mee cliaghtey goll dy lhie eddyr lieh-oor lurg daa-yeig as nane,"Ta mee cliaghtey goll dy lhie eddyr lieh-oor lurg daa-yeig, as nane",112.47,116.46,asr,95,112.47,116.46

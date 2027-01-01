@@ -1,24 +1,46 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-082875-001,,lessoon shey-jeig as daeed ta,lessoon shey-jeig as daeed. Ta.,1.00,7.48,asr,91,0.76,7.70
-082875-002,,cha nel eh dy vel eh,Cha nel eh dy vel eh,8.47,11.71,asr,96,8.26,11.93
-082875-003,,nagh vel eh v'eh,nagh vel eh v'eh.,12.49,14.80,asr,86,12.28,14.99
-082875-004,,cha row eh dy row eh,Cha row eh dy row eh,15.73,18.82,asr,94,15.52,19.04
-082875-005,,nagh row eh jiu,nagh row eh jiu,19.78,23.02,asr,94,19.57,23.21
-082875-006,,jea foast reesht,jea foast reesht.,24.10,27.52,asr,72,23.89,27.74
-082875-007,,nish rieau hannah,"Nish, Rieau hannah",28.57,31.54,asr,87,28.33,31.73
-082875-008,,foddey er dy henney nagh vel eh ayns shoh jiu,foddey er dy henney. Nagh vel eh ayns shoh jiu?,32.38,37.48,asr,96,32.17,37.70
-082875-009,,nagh row eh ayns shoh jea nagh row eh rieau ayns shoh,Nagh row eh ayns shoh jea? Nagh row eh rieau ayns shoh?,38.80,42.64,asr,95,38.59,42.86
-082875-010,,nagh vel eh ayns shoh nish nagh vel eh ayns shoh foast,Nagh vel eh ayns shoh nish? Nagh vel eh ayns shoh foast.,43.90,47.74,asr,96,43.69,47.96
-082875-011,,nagh vel eh ayns shoh hannah ta'n moddey shen ayns shoh reesht,Nagh vel eh ayns shoh hannah? Ta'n moddey shen ayns shoh reesht.,48.64,54.13,asr,90,48.43,54.32
-082875-012,,nagh row yn fer post ayns shen ta mee smooinaghtyn dy vel juan ayns shen jiu,Nagh row yn fer post ayns shen? Ta mee smooinaghtyn dy vel Juan ayns shen jiu.,56.14,61.48,asr,94,55.93,61.73
-082875-013,,cha nel mee smooinaghtyn dy row peiagh erbee ayns shen,Cha nel mee smooinaghtyn dy row peiagh erbee ayns shen,62.80,65.44,asr,95,62.80,65.66
-082875-014,,nagh row ish ayns shen marish e mummig cren aght,nagh row ish ayns shen marish e mummig. Cren aght,67.69,72.55,asr,90,67.48,72.77
-082875-015,,cre'n aght t'ee moghrey jiu,cre'n aght t'ee? Moghrey jiu?,73.63,76.12,asr,81,73.42,76.34
-082875-016,,s'mie lhiam yn fer-lhee,S'mie lhiam yn fer-lhee.,76.99,79.54,asr,90,76.78,79.76
-082875-017,,daink yn fer-lhee haink,Daink yn fer-lhee haink.,80.53,83.20,asr,87,80.32,83.39
-082875-018,,smooinee eh dy gerrid,Smooinee eh dy gerrid.,84.61,87.07,asr,92,84.40,87.29
-082875-019,,laa mie shee cre'n aght ta dty vummig jiu,"Laa mie, shee. Cre'n aght ta dty vummig? Jiu?",92.14,94.87,asr,88,91.93,95.09
-082875-020,,t'eh mie dy liooar moghrey jiu agh cha row eh ro vie jea,"T'eh mie dy liooar, moghrey jiu, agh cha row eh ro vie jea.",96.10,99.37,asr,95,95.86,99.59
-082875-021,,cha mie lhiam dy vel eh dy daink yn fer-lhee jea,Cha mie lhiam dy vel eh dy daink yn fer-lhee jea,100.63,104.17,asr,88,100.63,104.39
-082875-022,,haink as c'red smooinee eh,haink. As c'red? Smooinee eh,104.83,106.84,asr,89,104.59,107.06
-082875-023,,nagh row ish ro olk bee ish cheet magh reesht dy gerrid,nagh row ish ro olk. Bee ish cheet magh reesht dy gerrid.,108.34,111.67,asr,92,108.13,111.86
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+082875-s001,,lessoon shey-jeig as daeed,lessoon shey-jeig as daeed.,,1.01,2.51,asr,89,1.01,2.51
+082875-s002,,Lesson fifty sets.,Lesson fifty sets.,en,4.25,5.47,asr,49,4.25,5.47
+082875-s003,,t'eh,"T'eh,",,7.05,7.47,asr,62,7.05,7.47
+082875-s004,,cha nel eh,cha nel eh.,,8.47,9.04,asr,93,8.47,9.04
+082875-s005,,vel eh dy vel eh nagh vel eh,Vel eh dy vel eh nagh vel eh,,9.97,13.03,asr,94,9.97,13.03
+082875-s006,,v'eh,"v'eh,",,14.37,14.79,asr,77,14.37,14.79
+082875-s007,,cha row eh,Cha row eh.,,15.73,16.27,asr,83,15.73,16.27
+082875-s008,,row eh dy row eh,Row eh dy row eh,,17.11,18.82,asr,91,17.11,18.82
+082875-s009,,nagh row eh,nagh row eh,,19.77,20.43,asr,92,19.77,20.43
+082875-s010,,jiu,jiu,,22.58,23.00,asr,93,22.58,23.00
+082875-s011,,jea foast reesht,jea foast reesht.,,24.10,27.52,asr,67,24.10,27.52
+082875-s012,,nish rieau,"Nish, Rieau",,28.56,30.33,asr,97,28.56,30.33
+082875-s013,,hannah foddey er dy henney,hannah foddey er dy henney.,,31.22,33.26,asr,94,31.22,33.26
+082875-s014,,nagh vel eh ayns shoh jiu,Nagh vel eh ayns shoh jiu?,,36.13,37.48,asr,94,36.13,37.48
+082875-s015,,nagh row eh ayns shoh jea,Nagh row eh ayns shoh jea?,,38.81,40.22,asr,93,38.81,40.22
+082875-s016,,nagh row mee rieau ayns shoh,Nagh row mee rieau ayns shoh?,,41.36,42.65,asr,93,41.36,42.65
+082875-s017,,nagh vel eh ayns shoh nish,"Nagh vel eh ayns shoh nish,",,43.89,45.27,asr,96,43.89,45.27
+082875-s018,,nagh vel eh ayns shoh foast,Nagh vel eh ayns shoh foast.,,46.30,47.72,asr,85,46.30,47.72
+082875-s019,,nagh vel eh ayns shoh hannah,Nagh vel eh ayns shoh hannah?,,48.63,49.80,asr,88,48.63,49.80
+082875-s020,,ta'n moddey shen ayns shoh reesht,Ta'n moddey shen ayns shoh reesht.,,52.26,54.09,asr,88,52.26,54.09
+082875-s021,,nagh row yn fer post ayns shen,Nagh row yn fer post ayns shen?,,56.14,57.70,asr,90,56.14,57.70
+082875-s022,,ta mee smooinaghtyn dy vel juan ayns shen jiu,Ta mee smooinaghtyn dy vel Juan ayns shen jiu.,,59.22,61.47,asr,95,59.22,61.47
+082875-s023,,cha nel mee smooinaghtyn dy row peiagh erbee ayns shen,Cha nel mee smooinaghtyn dy row peiagh erbee ayns shen,,62.99,65.45,asr,96,62.99,65.45
+082875-s024,,nagh row ish ayns shen marish e mummig,nagh row ish ayns shen marish e mummig.,,67.67,69.56,asr,96,67.67,69.56
+082875-s025,,crenaght,Crenaght.,,71.87,72.53,asr,19,71.87,72.53
+082875-s026,,crenaghtt,Crenaghtt.,,73.63,74.20,asr,22,73.63,74.20
+082875-s027,,moghrey jiu,Moghrey jiu.,,75.36,76.11,asr,95,75.36,76.11
+082875-s028,,s'mie lhiam,S'mie lhiam,,77.00,77.81,asr,94,77.00,77.81
+082875-s029,,yn ferlhee,yn ferlhee.,,78.72,79.56,asr,88,78.72,79.56
+082875-s030,,daink yn ferlhee,Daink yn ferlhee,,80.52,81.48,asr,79,80.52,81.48
+082875-s031,,haink,haink.,,82.82,83.21,asr,57,82.82,83.21
+082875-s032,,smooinee eh,Smooinee eh,,84.62,85.31,asr,93,84.62,85.31
+082875-s033,,dy gerrid,dy gerrid,,86.61,87.09,asr,90,86.61,87.09
+082875-s034,,the patient.,the patient.,en,88.62,89.28,asr,66,88.62,89.28
+082875-s035,,laa mie chirree,Laa mie chirree.,,92.13,93.06,asr,84,92.13,93.06
+082875-s036,,cre'n aght ta dty vummig,Cre'n aght ta dty vummig?,,93.54,94.50,asr,92,93.54,94.50
+082875-s037,,jiu,Jiu?,,94.50,94.86,asr,97,94.50,94.86
+082875-s038,,t'ee mie dy liooar moghrey jiu,"T'ee mie dy liooar, moghrey jiu.",,96.09,97.62,asr,92,96.09,97.62
+082875-s039,,agh cha row eh ro vie jea,Agh cha row eh ro vie jea.,,97.89,99.36,asr,95,97.89,99.36
+082875-s040,,s'mie lhiam dy vel eh dy daink yn ferlhee jea,S'mie lhiam dy vel eh dy daink yn ferlhee jea,,100.47,104.19,asr,89,100.47,104.19
+082875-s041,,haink,haink.,,104.83,105.16,asr,83,104.83,105.16
+082875-s042,,as c'red,As c'red?,,105.76,106.21,asr,88,105.76,106.21
+082875-s043,,smooinee eh,"Smooinee eh,",,106.21,106.87,asr,92,106.21,106.87
+082875-s044,,smooinee eh ny fraueish roarl,Smooinee eh ny fraueish roarl.,,107.81,109.31,asr,70,107.81,109.31
+082875-s045,,bee ish cheet magh reesht dy gerrid,Bee ish cheet magh reesht dy gerrid,,110.10,111.66,asr,94,110.10,111.66

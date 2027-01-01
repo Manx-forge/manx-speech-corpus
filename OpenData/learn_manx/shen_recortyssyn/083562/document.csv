@@ -1,29 +1,58 @@
 Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-083562-001,,unnid hoght hie mee dys doolish riyr,unnid hoght. Hie mee dys Doolish riyr.,1.03,4.84,asr,96,0.79,5.03
-083562-002,,hie oo dys purt chiarn hie eh dy valley,Hie oo dys Purt Chiarn. Hie eh dy valley.,6.37,9.64,asr,96,6.16,9.86
-083562-003,,hie ee dys sostyn hie shin dys yn thie-lhionney,Hie ee dys Sostyn. Hie shin dys yn thie-lhionney.,11.02,14.95,asr,93,10.81,15.17
-083562-004,,hie shiu dys shoprite hie ad dys y cholloo,Hie shiu dys Shoprite. Hie ad dys y Cholloo.,16.09,19.75,asr,95,15.85,20.00
-083562-005,,cha jagh mee dys doolish riyr cha jagh oo dys purt chiarn,Cha jagh mee dys Doolish riyr. Cha jagh oo dys Purt Chiarn.,21.10,24.88,asr,95,20.86,25.16
-083562-006,,cha jagh eh dy valley cha jagh oo dys sostyn,Cha jagh eh dy valley. Cha jagh oo dys Sostyn.,25.90,29.23,asr,95,25.69,29.45
-083562-007,,cha jagh shin dys yn thie-lhionney cha jagh shiu dys shoprite,Cha jagh shin dys yn thie-lhionney. Cha jagh shiu dys Shoprite.,30.19,33.76,asr,95,29.98,33.98
-083562-008,,cha jagh ad dys y cholloo jagh mee dys doolish riyr,Cha jagh ad dys y Cholloo. Jagh mee dys Doolish riyr.,34.51,38.92,asr,95,34.30,39.14
-083562-009,,jagh oo dys purt chiarn jagh eh dy valley,Jagh oo dys Purt Chiarn. Jagh eh dy valley,40.18,43.51,asr,91,39.97,43.73
-083562-010,,dys sostyn shiaghtin dys yn thie-lhionney,dys Sostyn. Shiaghtin dys yn Thie-lhionney.,45.37,48.73,asr,81,45.10,48.98
-083562-011,,jagh shiu dys shoprite jagh ad dys y cholloo,Jagh shiu dys Shoprite. Jagh ad dys y Cholloo.,49.69,53.08,asr,88,49.48,53.33
-083562-012,,nagh jagh mee dys doolish riyr nagh jagh oo dys purt chiarn,"Nagh jagh mee dys Doolish riyr, Nagh jagh oo dys Purt Chiarn?",55.39,59.59,asr,95,55.15,59.78
-083562-013,,nagh jagh eh dy valley nagh jagh oo dys sostyn,"Nagh jagh eh dy valley, Nagh jagh oo dys Sostyn.",60.58,63.97,asr,94,60.37,64.19
-083562-014,,nagh jagh shin dys yn thie-lhionney nagh jagh shiu dys shoprite,"Nagh jagh shin dys yn Thie-lhionney? Nagh jagh shiu dys Shoprite,",64.78,68.53,asr,93,64.54,68.75
-083562-015,,nagh jagh ad dys y cholloo honnick mee yn fillym riyr,nagh jagh ad dys y Cholloo? Honnick mee yn fillym riyr.,69.40,72.82,asr,95,69.16,73.04
-083562-016,,honnick oo yn gamman honnick eh ushag sy gharey,"Honnick oo yn gamman, honnick eh ushag sy gharey.",74.20,77.89,asr,95,73.96,78.11
-083562-017,,honnick ee yn honnick shin juan ayns doolish,"Honnick ee yn, honnick shin Juan ayns Doolish.",79.12,83.32,asr,96,78.88,83.51
-083562-018,,honnick shiu ad ayns shoprite honnick ad ny paitchyn cloie,Honnick shiu ad ayns Shoprite. Honnick ad ny paitchyn cloie.,84.79,89.11,asr,94,84.55,89.30
-083562-019,,cha vaik mee yn fillym riyr cha vaik oo yn gamman,"Cha vaik mee yn fillym riyr. Cha vaik oo yn gamman,",89.62,93.34,asr,96,89.41,93.59
-083562-020,,cha vaik eh ushag sy gharey cha va,cha vaik eh ushag sy gharey. Cha va.,94.99,98.02,asr,77,94.78,98.12
-083562-021,,cha vaik shin juan ayns doolish cha vaik shiu ad ayns shoprite,Cha vaik shin Juan ayns Doolish. Cha vaik shiu ad ayns Shoprite.,99.94,103.87,asr,94,99.73,104.09
-083562-022,,cha vaik ad ny paitchyn cloie vaik mee yn fillym riyr,"Cha vaik ad ny paitchyn cloie. Vaik mee yn fillym riyr,",104.92,109.30,asr,95,104.71,109.52
-083562-023,,yn gamman ushag sy gharey,"yn gamman, ushag sy gharey.",110.53,112.99,asr,93,110.32,113.21
-083562-024,,veagh shin juan ayns doolish ayns shoprite,"Veagh shin Juan ayns Doolish ayns Shoprite,",116.59,120.61,asr,93,116.35,120.86
-083562-025,,ny paitchyn cloie nagh vaik mee yn fillym riyr,ny paitchyn cloie. Nagh vaik mee yn fillym riyr?,122.08,126.19,asr,96,121.87,126.41
-083562-026,,nagh vaik oo yn gamman nagh vaik eh ushag sy gharey,Nagh vaik oo yn gamman? Nagh vaik eh ushag sy gharey?,127.66,131.68,asr,91,127.45,131.93
-083562-027,,nagh vaik eh nagh vaik shin juan ayns doolish,Nagh vaik eh? Nagh vaik shin Juan ayns Doolish.,133.15,137.74,asr,93,132.91,137.93
-083562-028,,nagh vaik shiu ad ayns shoprite nagh vaik ad ny paitchyn cloie,Nagh vaik shiu ad ayns Shoprite? Nagh vaik ad ny paitchyn cloie?,138.79,143.08,asr,95,138.58,143.30
+083562-s001,,unnid hoght,unnid hoght.,1.01,1.73,asr,74,1.01,1.73
+083562-s002,,hie mee dys doolish riyr,Hie mee dys Doolish riyr.,3.50,4.85,asr,97,3.50,4.85
+083562-s003,,hie oo dys purt chiarn,Hie oo dys Purt Chiarn.,6.40,7.60,asr,95,6.40,7.60
+083562-s004,,hie eh dy valley,Hie eh dy valley.,8.72,9.65,asr,95,8.72,9.65
+083562-s005,,hie ee dys sostyn,Hie ee dys Sostyn.,11.02,12.19,asr,90,11.02,12.19
+083562-s006,,hie shin dys yn thie-lhionney,Hie shin dys yn Thie-lhionney.,13.59,14.96,asr,90,13.59,14.96
+083562-s007,,hie shiu dys shoprite,Hie shiu dys Shoprite.,16.08,17.25,asr,96,16.08,17.25
+083562-s008,,hie ad dys y cholloo,Hie ad dys y Cholloo.,18.75,19.74,asr,95,18.75,19.74
+083562-s009,,cha jagh mee dys doolish riyr,"Cha jagh mee dys Doolish riyr,",21.09,22.62,asr,96,21.09,22.62
+083562-s010,,cha jagh oo dys purt chiarn,Cha jagh oo dys Purt Chiarn.,23.59,24.85,asr,96,23.59,24.85
+083562-s011,,cha jagh eh dy valley,Cha jagh eh dy valley.,25.90,26.98,asr,94,25.90,26.98
+083562-s012,,cha jagh ee dys sostyn,Cha jagh ee dys Sostyn.,28.00,29.20,asr,90,28.00,29.20
+083562-s013,,cha jagh shin dys yn thie-lhionney,Cha jagh shin dys yn thie-lhionney.,30.17,31.67,asr,93,30.17,31.67
+083562-s014,,cha jagh shiu dys shoprite,Cha jagh shiu dys Shoprite.,32.43,33.75,asr,94,32.43,33.75
+083562-s015,,cha jagh ad dys yn cholloo,Cha jagh ad dys yn Cholloo.,34.53,35.67,asr,88,34.53,35.67
+083562-s016,,jagh mee dys doolish riyr,Jagh mee dys Doolish riyr.,37.56,38.91,asr,92,37.56,38.91
+083562-s017,,jagh oo dys purt chiarn,Jagh oo dys Purt Chiarn.,40.19,41.30,asr,94,40.19,41.30
+083562-s018,,jagh eh dy valley,"Jagh eh dy valley,",42.59,43.49,asr,79,42.59,43.49
+083562-s019,,bee dys sostyn,bee dys Sostyn.,45.23,46.04,asr,70,45.23,46.04
+083562-s020,,jagh shin dys yn thie-lhionney,Jagh shin dys yn thie-lhionney.,47.45,48.71,asr,82,47.45,48.71
+083562-s021,,jagh shiu dys shoprite,Jagh shiu dys Shoprite.,49.69,50.80,asr,84,49.69,50.80
+083562-s022,,jagh eh dys y cholloo,Jagh eh dys y Cholloo.,52.07,53.06,asr,88,52.07,53.06
+083562-s023,,nagh jagh mee dys doolish riyr,"Nagh jagh mee dys Doolish riyr,",55.40,56.93,asr,95,55.40,56.93
+083562-s024,,nagh jagh oo dys purt chiarn,Nagh jagh oo dys Purt Chiarn.,58.25,59.57,asr,96,58.25,59.57
+083562-s025,,nagh jagh eh dy valley,"Nagh jagh eh dy valley,",60.58,61.72,asr,93,60.58,61.72
+083562-s026,,nagh jagh ee dys sostyn,"Nagh jagh ee dys Sostyn,",62.69,63.98,asr,89,62.69,63.98
+083562-s027,,nagh jagh shin dys yn thie-lhionney,Nagh jagh shin dys yn Thie-lhionney.,64.77,66.30,asr,95,64.77,66.30
+083562-s028,,nagh jagh shiu dys shoprite,"Nagh jagh shiu dys Shoprite,",67.18,68.53,asr,91,67.18,68.53
+083562-s029,,nagh jagh ad dys yn cholloo,nagh jagh ad dys yn Cholloo.,69.39,70.62,asr,93,69.39,70.62
+083562-s030,,honnick mee yn fillym riyr,Honnick mee yn fillym riyr.,71.51,72.83,asr,96,71.51,72.83
+083562-s031,,honnick oo yn gamman,Honnick oo yn gamman.,74.18,75.14,asr,95,74.18,75.14
+083562-s032,,honnick eh ushag sy gharey,Honnick eh ushag sy gharey.,76.44,77.88,asr,93,76.44,77.88
+083562-s033,,honnick ee yn dvd,Honnick ee yn dvd.,79.11,79.86,asr,73,79.11,79.86
+083562-s034,,honnick shin juan ayns doolish,Honnick shin Juan ayns Doolish.,81.59,83.30,asr,95,81.59,83.30
+083562-s035,,honnick shiu ad ayns shoprite,Honnick shiu ad ayns Shoprite.,84.80,86.21,asr,95,84.80,86.21
+083562-s036,,honnick ad ny paitchyn cloie,Honnick ad ny paitchyn cloie.,87.45,89.10,asr,96,87.45,89.10
+083562-s037,,cha vaik mee yn fillym riyr,Cha vaik mee yn fillym riyr.,89.62,91.00,asr,96,89.62,91.00
+083562-s038,,cha vaik oo yn gamman,"Cha vaik oo yn gamman,",92.37,93.33,asr,93,92.37,93.33
+083562-s039,,cha vaik eh ushag sy gharey,cha vaik eh ushag sy gharey.,95.01,96.42,asr,80,95.01,96.42
+083562-s040,,cha vaik ee yn dvd,Cha vaik ee yn dvd.,97.79,98.45,asr,66,97.79,98.45
+083562-s041,,cha vaik shin juan ayns doolish,Cha vaik shin Juan ayns Doolish.,99.93,101.52,asr,91,99.93,101.52
+083562-s042,,cha vaik shiu ad ayns shoprite,Cha vaik shiu ad ayns Shoprite.,102.45,103.86,asr,93,102.45,103.86
+083562-s043,,cha vaik ad ny paitchyn cloie,Cha vaik ad ny paitchyn cloie.,104.93,106.46,asr,89,104.93,106.46
+083562-s044,,vaik mee yn fillym riyr,Vaik mee yn fillym riyr.,108.10,109.27,asr,89,108.10,109.27
+083562-s045,,vaik oo yn gamman,Vaik oo yn gamman?,110.22,111.03,asr,66,110.22,111.03
+083562-s046,,vaik eh ushag sy gharey,Vaik eh ushag sy gharey?,111.71,113.00,asr,75,111.71,113.00
+083562-s047,,fakin dvd,Fakin Dvd.,114.33,114.89,asr,39,114.33,114.89
+083562-s048,,veagh shin juan ayns doolish,Veagh shin Juan ayns Doolish.,116.59,118.03,asr,90,116.59,118.03
+083562-s049,,veagh shiu ad ayns shoprite,Veagh shiu ad ayns Shoprite.,119.42,120.59,asr,85,119.42,120.59
+083562-s050,,veagh ad ny paitchyn cloie,Veagh ad ny paitchyn cloie.,121.70,123.14,asr,81,121.70,123.14
+083562-s051,,nagh vaik mee yn fillym riyr,Nagh vaik mee yn fillym riyr?,124.72,126.19,asr,95,124.72,126.19
+083562-s052,,nagh vaik oo yn gamman,Nagh vaik oo yn gamman?,127.67,128.81,asr,96,127.67,128.81
+083562-s053,,nagh vaik eh ushag sy gharey,Nagh vaik eh ushag sy gharey?,130.22,131.69,asr,86,130.22,131.69
+083562-s054,,nagh vaik eh yn dvd,Nagh vaik eh yn dvd?,133.14,133.98,asr,88,133.14,133.98
+083562-s055,,nagh vaik shin juan ayns doolish,Nagh vaik shin Juan ayns Doolish.,136.04,137.72,asr,96,136.04,137.72
+083562-s056,,nagh vaik shiu ad ayns shoprite,Nagh vaik shiu ad ayns Shoprite?,138.78,140.31,asr,94,138.78,140.31
+083562-s057,,nagh vaik ad ny paitchyn cloie,Nagh vaik ad ny paitchyn cloie?,141.51,143.07,asr,95,141.51,143.07

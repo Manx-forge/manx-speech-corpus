@@ -1,4 +1,6 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-sps-42324-000001,,s'liklee dy vel ny laghyn t'ayn jiu,S'liklee dy vel ny laghyn t'ayn jiu.,1.45,4.75,asr,93,1.45,4.97
-sps-42324-000002,,ta'n chooid smoo dy chaarjyn tennis,Ta'n chooid smoo dy chaarjyn tennis,6.22,10.57,asr,88,6.01,10.79
-sps-42324-000003,,gyiaulleyderyn as erlhiams nagh row shen,gyiaulleyderyn As erlhiams nagh row shen.,11.74,14.17,asr,80,11.53,14.39
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+sps-42324-s001,,s'liklee dy vel ny laghyn t'ayn jiu,S'liklee dy vel ny laghyn t'ayn jiu.,,1.65,4.74,asr,93,1.65,4.74
+sps-42324-s002,,ta'n chooid smoo dy chaarjyn,Ta'n chooid smoo dy chaarjyn,,6.23,7.82,asr,94,6.23,7.82
+sps-42324-s003,,tamas nyn gioalneyderyn,Tamas nyn gioalneyderyn.,mixed,9.82,12.49,asr,45,9.82,12.49
+sps-42324-s004,,as erlhiams nagh row shen,As erlhiams nagh row shen,,12.64,14.17,asr,94,12.64,14.17
+sps-42324-s005,,dy kinjagh feer,dy kinjagh feer.,,15.33,16.32,asr,90,15.33,16.32

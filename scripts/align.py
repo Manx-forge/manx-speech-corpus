@@ -3,7 +3,7 @@
   human [P] [limit]  human transcripts (D21). Recordings of 30 s or more go through timestamp.sh (biased-LM
                      segmentation, forced alignment, gap fill), P at a time; shorter clips are force-aligned whole, all in
                      one Kaldi run. Resumes: a recording with outputs is not redone.
-  asr [limit]        ASR text (asr/asr_segments.tsv), force-aligned per segment inside its own span (D19)
+  asr [limit]        the ASR text before Step 4 (asr/asr_segments.tsv; now turns.py align), force-aligned per segment inside its own span (D19)
                      (in align/asr_again for the recordings of registers/wrong_audio.tsv, whose first ones are wrong)
   qc                 aligned / unaligned word and aligned / interpolated phrase rates per source
 Outputs: align/{human,asr}/<id>/<id>_{words,phrases}.csv in timestamper's format (index, start_sec, end_sec, text, status),

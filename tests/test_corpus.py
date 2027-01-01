@@ -275,11 +275,62 @@ class Corrections(CorrectionCase):
         self.assertRefused(self.run_script("corrections", "check"), "0001.tsv")
 
 
-class Punctuation(CorrectionCase):
-    """punctuate.py with a stand-in model: a capital on every segment and a full stop after it, unless it is checked"""
+class SpokenEnglish(CorrectionCase):
+    """Step 4's AI recordings: speakers, lines in English or both languages (D134, D136, D149), cut once more"""
+
+    DOC = ("Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd\n"
+           "0001-s001,Speaker 1,moghrey mie,Moghrey mie.,,1.00,1.90,asr,80,1.00,1.90\n"
+           "0001-s002,Speaker 2,Good morning!,Good morning!,en,2.00,2.90,asr,,2.00,2.90\n"
+           "0001-s003,Speaker 1,ta shen nice,Ta shen nice.,mixed,3.00,4.40,asr,85,3.00,4.40\n")
+    WORDS = ("line,idx,word,start,end,status,confidence\n0,0,moghrey,1.00,1.40,aligned,70\n0,1,mie,1.50,1.90,aligned,90\n"
+             "1,0,Good,2.00,2.40,aligned,\n1,1,morning!,2.50,2.90,aligned,\n"
+             "2,0,ta,3.00,3.40,aligned,90\n2,1,shen,3.50,3.90,aligned,80\n2,2,nice,,,unaligned,\n")
 
     def setUp(self):
         super().setUp()
+        self.publish(self.DOC, self.WORDS)
+
+    def publish(self, doc, words):
+        (self.asr / "document.csv").write_text(doc, encoding="utf-8")
+        (self.asr / "words.csv").write_text(words, encoding="utf-8")
+        m = json.loads((self.asr / "manifest.json.txt").read_text(encoding="utf-8"))
+        (self.asr / "manifest.json.txt").write_text(json.dumps({**m, "punctuation_model": "test"}), encoding="utf-8")
+
+    def check(self):
+        return self.run_script("export", "check")
+
+    def test_ai_text_may_be_cut_anew_once_and_is_then_frozen(self):
+        code, out = self.check()
+        self.assertEqual(code, 0, out)
+        commit(self.root)
+        self.publish(self.DOC.replace("2.00,2.90\n", "2.00,2.95\n"), self.WORDS)
+        self.assertRefused(self.check(), "0001-s002")
+
+    def test_a_new_cut_that_keeps_an_old_segment_fails(self):
+        self.publish(self.DOC.replace("0001-s001", "0001-001"), self.WORDS)
+        self.assertRefused(self.check(), "0001-002", "lost or recut")
+
+    def test_bad_languages_and_confidences_fail(self):
+        for name, doc, words, message in (
+                ("an unknown language", self.DOC.replace(",en,", ",fr,"), self.WORDS, "line 1"),
+                ("the mean counts the words without one", self.DOC.replace("asr,85", "asr,57"), self.WORDS, "0001-s003"),
+                ("English with a confidence", self.DOC.replace("2.90,asr,,", "2.90,asr,50,"), self.WORDS, "0001-s002")):
+            with self.subTest(name):
+                self.publish(doc, words)
+                self.assertRefused(self.check(), message)
+
+
+class Punctuation(CorrectionCase):
+    """punctuate.py with a stand-in model: a capital on every segment and a full stop after it, unless it is checked.
+    0001 is a human transcript that was normalised: AI text has its punctuation from turns.py"""
+
+    def setUp(self):
+        super().setUp()
+        rewrite(self.asr / "document.csv", lambda rows: [r.update(Origin="human", Confidence="") for r in rows])
+        rewrite(self.asr / "words.csv", lambda rows: [r.update(confidence="") for r in rows])
+        m = json.loads((self.asr / "manifest.json.txt").read_text(encoding="utf-8"))
+        del m["confidence_model"]
+        (self.asr / "manifest.json.txt").write_text(json.dumps({**m, "origin": "human", "transcript_form": "normalised"}), encoding="utf-8")
         self.model = self.root / "model"
         (self.model / "manx_punctuation").mkdir(parents=True)
         (self.model / "punctuator.json").write_text('{"version": "test"}', encoding="utf-8")
@@ -333,7 +384,7 @@ class Punctuation(CorrectionCase):
 
     def test_changed_words_or_a_recording_left_out_fail_the_check(self):
         self.punctuate()
-        write_work(self.root, "youtube/demo/0003", "asr", [("moghrey mie", [1.0, 1.5], 90)])
+        write_work(self.root, "youtube/demo/0003", "human", [("moghrey mie", [1.0, 1.5], "")], transcript_form="normalised")
         self.assertRefused(self.run_script("export", "check"), "0003", "punctuate.py")
         self.punctuate()
         rewrite(self.asr / "document.csv", lambda rows: rows[0].update(Punctuated="Ta mee ayns doolish."))
@@ -422,6 +473,17 @@ class StaticSite(CorrectionCase):
         self.assertEqual(self.idents(floor), ["speech-0001"])
         self.assertEqual(self.idents(ai), ["speech-0001", "speech-0005"])
         self.assertEqual(self.idents(human), [])
+
+    def test_spoken_english_is_found_in_english_and_ranks_last(self):
+        SpokenEnglish.publish(self, SpokenEnglish.DOC, SpokenEnglish.WORDS)
+        write_work(self.root, "youtube/demo/0006", "asr", [("morning", [1.0], 10)])
+        manx, english, floor, work = self.ask("Search/morning", "Search/good%20morning?english=true", "Search/morning?minConfidence=1", "Work/speech-0001")
+        self.assertEqual(self.idents(manx), ["speech-0006", "speech-0001"])
+        hit = english["recordings"][0]["hits"][0]
+        self.assertEqual((hit["manx"], hit["language"], hit["manxHighlights"]), ("Good morning!", "en", [{"start": 0, "end": 13}]))
+        self.assertEqual(self.idents(floor), ["speech-0006"])
+        self.assertEqual([(x.get("language"), x.get("confidence"), x.get("status"), x.get("wordConfidences")) for x in work["lines"]],
+                         [(None, 80, None, [70, 90]), ("en", None, None, None), ("mixed", 85, None, [90, 80, -1])])
 
     def test_a_hidden_segment_is_gone(self):
         self.correct(self.row(segment="0001-003", text="", seen="kiaull kiaull"))

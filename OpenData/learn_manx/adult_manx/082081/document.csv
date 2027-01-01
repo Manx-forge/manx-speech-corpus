@@ -1,21 +1,48 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-082081-001,,jees coloayrtys shiaght,jees. Coloayrtys Shiaght,1.21,3.88,asr,85,1.09,4.07
-082081-002,,commeeys eashyn seven moghrey mie vainshter kys t'ou jiu,"commeeys Eashyn seven. Moghrey mie, Vainshter. Kys t'ou jiu?",4.72,10.78,asr,83,4.51,11.00
-082081-003,,ta mee accryssagh agglagh ta mee er ve fieau ayns shoh son bunnys kerroo oor,Ta mee accryssagh agglagh. Ta mee er ve fieau ayns shoh son bunnys kerroo oor.,11.71,16.45,asr,95,11.47,16.67
-082081-004,,gow-jee my leshtal vainshter ta'n thie-bee feer trome moghrey jiu,"Gow-jee my leshtal, Vainshter. Ta'n thie-bee feer trome, moghrey jiu.",17.53,21.67,asr,93,17.29,21.89
-082081-005,,vel shiu laccal jeeaghyn er y daa aym er y,"Vel shiu laccal jeeaghyn er y daa aym Er y,",22.30,25.18,asr,93,22.06,25.31
-082081-006,,ta mee laccal gee nish s'mie shen vainshter,"Ta mee laccal gee nish. S'mie shen, Vainshter.",26.14,29.29,asr,93,25.90,29.51
-082081-007,,cre ta shiu laccal ren mee fakin dooinney gee,Cre ta shiu laccal? Ren mee fakin dooinney gee?,29.86,33.79,asr,96,29.62,33.98
-082081-008,,ta mish laccal pye neesht lesh spollagyn as shalmaneyn,Ta mish laccal pye neesht lesh spollagyn as shalmaneyn.,34.57,38.02,asr,95,34.33,38.21
-082081-009,,vel shiu jannoo pie son aym son shickyrys vainshter,"Vel shiu jannoo pie son aym? Son shickyrys, Vainshter.",38.77,41.98,asr,93,38.56,42.17
-082081-010,,cre ta shiu laccal giu cappan dy hey my saillt,Cre ta shiu laccal giu? Cappan dy hey my saillt.,42.76,46.24,asr,92,42.52,46.43
-082081-011,,vel shiu laccal tey glass doo ny matcha vainshter,Vel shiu laccal Tey Glass doo ny matcha? Vainshter.,47.59,51.52,asr,96,47.35,51.71
-082081-012,,cadjin my sailliu lesh shugyr as bainney,"Cadjin my sailliu, lesh shugyr as bainney.",52.57,55.30,asr,95,52.33,55.49
-082081-013,,s'mie shen vainshter vel shiu laccal red erbee elley cha nel,"S'mie shen, Vainshter. Vel shiu laccal red erbee elley? Cha nel.",56.11,60.40,asr,96,55.87,60.62
-082081-014,,kys ta'n feailley vainshter thie feer vlasstal dy jarroo gura mie eu ta neil shoh yindyssagh,Kys ta'n feailley? Vainshter. Thie feer vlasstal. Dy jarroo. Gura mie eu. Ta Neil shoh yindyssagh.,63.58,70.99,asr,91,63.34,71.21
-082081-015,,s'mie shen agh cha nel fer erbee as yn oie shen vainshter hie ee,"S'mie shen, agh cha nel fer erbee as yn oie shen. Vainshter. Hie ee,",72.07,77.65,asr,90,71.86,77.87
-082081-016,,agh cha nee cha laik lhiam bee veeghyn,"agh cha nee, Cha laik lhiam bee veeghyn.",78.85,81.79,asr,92,78.67,81.98
-082081-017,,as cre shoh ta mee er ve giu tey lesh bainney corkey vainshter,As cre shoh ta mee er ve giu? Tey lesh bainney corkey? Vainshter.,82.39,87.43,asr,94,82.18,87.65
-082081-018,,vel shiu laccal marroo mee goll dys shoprite dy chionnagh pye chiart,Vel shiu laccal marroo mee goll dys Shoprite dy chionnagh pye chiart?,89.41,94.18,asr,96,89.14,94.40
-082081-019,,feer vie vainshter hee'm shiu,"Feer vie. Vainshter. Hee'm shiu,",95.05,97.24,asr,91,94.78,97.46
-082081-020,,cha jean shiu fakin mish dy bragh arragh,cha jean shiu fakin mish dy bragh arragh.,98.59,100.75,asr,95,98.35,100.94
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+082081-s001,,keim jees,"keim jees,",,0.83,1.85,asr,58,0.83,1.85
+082081-s002,,coloayrtys shiaght,Coloayrtys shiaght,,2.43,3.87,asr,90,2.43,3.87
+082081-s003,,conversation Satan.,conversation Satan.,en,4.70,5.87,asr,31,4.70,5.87
+082081-s004,,moghrey mie vainshter,"Moghrey mie, Vainshter.",,8.64,9.63,asr,92,8.64,9.63
+082081-s005,,kys t'ou jiu,Kys t'ou jiu?,,9.93,10.77,asr,96,9.93,10.77
+082081-s006,,ta mee accryssagh agglagh,Ta mee accryssagh agglagh.,,11.68,13.15,asr,92,11.68,13.15
+082081-s007,,ta mee er ve fieau ayns shoh son bunnys kerroo oor,Ta mee er ve fieau ayns shoh son bunnys kerroo oor.,,13.54,16.45,asr,94,13.54,16.45
+082081-s008,,gowjee my leshtal vainshter,"Gowjee my leshtal, Vainshter.",,17.52,19.08,asr,83,17.52,19.08
+082081-s009,,ta'n thie-bee feer trome,Ta'n thie-bee feer trome.,,19.59,21.09,asr,85,19.59,21.09
+082081-s010,,moghrey jiu,Moghrey jiu.,,21.09,21.66,asr,96,21.09,21.66
+082081-s011,,vel shiu laccal jeeaghyn er y ven eu,Vel shiu laccal jeeaghyn er y ven eu?,,22.29,23.85,asr,89,22.29,23.85
+082081-s012,,daa aym er y ven,Daa aym er y ven,,24.55,25.24,asr,82,24.55,25.24
+082081-s013,,ta mee laccal gee nish,Ta mee laccal gee nish.,,26.12,27.38,asr,93,26.12,27.38
+082081-s014,,s'mie shen vainshter,"S'mie shen, Vainshter.",,28.04,29.30,asr,96,28.04,29.30
+082081-s015,,cre ta shiu laccal,Cre ta shiu laccal?,,29.85,30.90,asr,94,29.85,30.90
+082081-s016,,ren mee fakin dooinney gee pie,Ren mee fakin dooinney gee pie.,,32.31,34.35,asr,93,32.31,34.35
+082081-s017,,ta mish laccal pie neesht lesh spollagyn as shalmaneyn,Ta mish laccal pie neesht lesh spollagyn as shalmaneyn.,,34.56,38.01,asr,90,34.56,38.01
+082081-s018,,vel shiu jannoo pie son aym,Vel shiu jannoo pie son aym?,,38.77,40.09,asr,91,38.77,40.09
+082081-s019,,son shickyrys vainshter,"Son shickyrys, Vainshter.",,40.73,41.99,asr,95,40.73,41.99
+082081-s020,,cre ta shiu laccal giu,Cre ta shiu laccal giu?,,42.72,44.01,asr,95,42.72,44.01
+082081-s021,,cappan dy hey my sailt,Cappan dy hey my sailt.,,45.02,46.22,asr,89,45.02,46.22
+082081-s022,,vel shiu laccal tey glass doo ny matcha,Vel shiu laccal Tey glass doo ny matcha?,,47.60,51.02,asr,95,47.60,51.02
+082081-s023,,vainshter,Vainshter?,,51.02,51.50,asr,95,51.02,51.50
+082081-s024,,te cadjin my sailliu lesh shugyr as bainney,"Te cadjin my sailliu, lesh shugyr as bainney.",,52.22,55.28,asr,93,52.22,55.28
+082081-s025,,s'mie shen vainshter,"S'mie shen, Vainshter.",,56.11,57.31,asr,93,56.11,57.31
+082081-s026,,vel shiu laccal red erbee elley,Vel shiu laccal red erbee elley?,,58.03,59.50,asr,95,58.03,59.50
+082081-s027,,cha nel,Cha nel.,,59.98,60.40,asr,97,59.98,60.40
+082081-s028,,kys ta'n feie,Kys ta'n feie?,,63.57,64.41,asr,78,63.57,64.41
+082081-s029,,vainshter,Vainshter.,,64.41,64.95,asr,93,64.41,64.95
+082081-s030,,thie feer vlasstal,Thie feer vlasstal.,,65.91,67.32,asr,95,65.91,67.32
+082081-s031,,dy jarroo,Dy jarroo.,,67.32,68.01,asr,96,67.32,68.01
+082081-s032,,gura mie eu,Gura mie eu.,,68.04,68.73,asr,97,68.04,68.73
+082081-s033,,ta neil shoh yindyssagh,Ta Neil shoh yindyssagh.,,69.24,71.01,asr,95,69.24,71.01
+082081-s034,,s'mie shen agh cha nel fer erbee as yn oie shen,"S'mie shen, agh cha nel fer erbee as yn oie shen.",,72.09,75.78,asr,96,72.09,75.78
+082081-s035,,vainshter,Vainshter.,,75.78,76.23,asr,95,75.78,76.23
+082081-s036,,hie ee,"Hie ee,",,76.77,77.67,asr,76,76.77,77.67
+082081-s037,,agh cha nee cha laik lhiam bee veeghyn,"agh cha nee, Cha laik lhiam bee veeghyn.",,78.86,81.77,asr,93,78.86,81.77
+082081-s038,,as cre shoh ta mee er ve giu,As cre shoh ta mee er ve giu?,,82.40,84.26,asr,91,82.40,84.26
+082081-s039,,te lesh bainney corkey,Te lesh bainney corkey.,,85.14,86.91,asr,90,85.14,86.91
+082081-s040,,vainshter,Vainshter.,,86.91,87.45,asr,95,86.91,87.45
+082081-s041,,boght,Boght.,,88.27,88.75,asr,38,88.27,88.75
+082081-s042,,vel shiu laccal marroo mee,Vel shiu laccal marroo mee?,,89.41,90.67,asr,96,89.41,90.67
+082081-s043,,neeym goll dys shoprite dy chionnagh pye chiart,Neeym goll dys Shoprite dy chionnagh pye chiart.,,91.36,94.18,asr,93,91.36,94.18
+082081-s044,,feer vie,Feer vie.,,95.04,95.52,asr,92,95.04,95.52
+082081-s045,,vainshter,Vainshter.,,95.52,96.03,asr,90,95.52,96.03
+082081-s046,,hee'm shiu cha jean shiu fakin mish dy bragh arragh,"Hee'm shiu, cha jean shiu fakin mish dy bragh arragh.",,96.71,100.76,asr,96,96.71,100.76
+082081-s047,,bwa,Bwa.,,100.76,101.06,asr,76,100.76,101.06

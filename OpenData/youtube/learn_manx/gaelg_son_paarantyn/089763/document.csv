@@ -1,26 +1,66 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-089763-001,,by vie lhiat by vie lhiat,By vie lhiat? By vie lhiat.,20.74,25.12,asr,97,20.53,25.31
-089763-002,,by vie lhiat jannoo cre by vie lhiat jannoo,By vie lhiat jannoo? Cre by vie lhiat? Jannoo,42.55,46.87,asr,94,42.34,47.06
-089763-003,,ec y jerrey shiaghtin ec y jerrey shiaghtin,ec y jerrey shiaghtin? Ec y jerrey shiaghtin?,52.51,57.40,asr,94,52.27,57.59
-089763-004,,cre by vie lhiat jannoo ec y jerrey shiaghtin,Cre by vie lhiat? Jannoo ec y jerrey shiaghtin?,63.55,66.19,asr,95,63.31,66.38
-089763-005,,cre by vie lhiat jannoo ec y jerrey shiaghtin,Cre by vie lhiat? Jannoo ec y jerrey shiaghtin?,66.91,69.52,asr,95,66.67,69.74
-089763-006,,swimming goll snaue,Swimming? Goll snaue?,72.07,74.20,asr,95,71.83,74.42
-089763-007,,goll snaue swimming,Goll snaue. Swimming.,76.99,84.58,asr,95,76.72,84.77
-089763-008,,by vie lhiat goll snaue by vie lhiat goll snaue,By vie lhiat? Goll snaue? By vie lhiat? Goll snaue?,85.27,89.77,asr,95,85.06,89.99
-089763-009,,walking goll shooyl,Walking? Goll shooyl.,93.88,95.83,asr,75,93.64,96.05
-089763-010,,goll shooyl working,Goll shooyl. Working?,99.34,105.97,asr,81,99.13,106.13
-089763-011,,by vie lhiat goll shooyl by vie lhiat goll shooyl,By vie lhiat? Goll shooyl? By vie lhiat? Goll shooyl?,106.60,111.28,asr,95,106.39,111.47
-089763-012,,goll magh cloie,Goll magh cloie.,117.10,118.27,asr,96,115.24,118.46
-089763-013,,cloie play by vie lhiat goll magh cloie,Cloie. Play. By vie lhiat? Goll magh cloie?,121.48,129.70,asr,96,121.24,129.89
-089763-014,,by vie lhiat goll magh cloie stay,By vie lhiat? Goll magh cloie? Stay.,131.14,136.96,asr,91,130.93,137.18
-089763-015,,tannaghtyn sthie tannaghtyn sthie,Tannaghtyn sthie. Tannaghtyn sthie.,138.37,142.99,asr,89,138.13,143.15
-089763-016,,by vie lhiat tannaghtyn sthie by vie lhiat tannaghtyn sthie,By vie lhiat tannaghtyn sthie? By vie lhiat tannaghtyn sthie.,149.92,154.51,asr,94,149.68,154.70
-089763-017,,tomorrow mairagh,Tomorrow. Mairagh.,158.08,161.59,asr,75,157.84,161.81
-089763-018,,mairagh cre by vie lhiat jannoo mairagh,Mairagh. Cre by vie lhiat Jannoo mairagh?,163.45,173.08,asr,95,163.24,173.27
-089763-019,,cre by vie lhiat jannoo mairagh saturday,Cre by vie lhiat Jannoo mairagh? Saturday?,174.04,180.16,asr,93,173.83,180.35
-089763-020,,jesarn jesarn,Jesarn. Jesarn,181.24,185.41,asr,86,181.00,185.69
-089763-021,,doo ayns cre by vie lhiat jannoo jesarn,doo. Ayns cre by vie lhiat jannoo Jesarn?,191.08,194.32,asr,93,191.02,194.57
-089763-022,,cre by vie lhiat jannoo jesarn sunday,Cre by vie lhiat jannoo Jesarn? Sunday?,195.64,201.43,asr,93,195.40,201.62
-089763-023,,jedoonee jedoonee,Jedoonee Jedoonee.,202.27,206.92,asr,76,202.06,207.08
-089763-024,,sunday cre by vie lhiat jannoo jedoonee,Sunday. Cre by vie lhiat jannoo Jedoonee?,212.74,216.04,asr,93,212.59,216.26
-089763-025,,cre by vie lhiat jannoo jedoonee y,Cre by vie lhiat Jannoo Jedoonee? Y,217.90,226.78,asr,92,217.66,227.99
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+089763-s001,,What crea,What crea,en,7.60,9.61,asr,74,7.60,9.61
+089763-s002,,crea,crea,,12.65,13.13,asr,20,12.65,13.13
+089763-s003,,Would you like?,Would you like?,en,18.93,19.56,asr,,18.93,19.56
+089763-s004,,by vie lhiat,By vie lhiat.,,20.71,21.61,asr,97,20.71,21.61
+089763-s005,,by vie lhiat,By vie lhiat,,24.16,25.12,asr,97,24.16,25.12
+089763-s006,,Dooingo making.,Dooingo making.,en,29.07,30.51,asr,50,29.07,30.51
+089763-s007,,jannoo,Jannoo.,,31.17,31.68,asr,84,31.17,31.68
+089763-s008,,jannoo,Jannoo.,,34.60,35.08,asr,78,34.60,35.08
+089763-s009,,What would you like to do?,What would you like to do?,en,39.78,40.83,asr,,39.78,40.83
+089763-s010,,cre by vie lhiat jannoo,Cre by vie lhiat jannoo?,,41.92,43.45,asr,94,41.92,43.45
+089763-s011,,cre by vie lhiat,Cre by vie lhiat?,,45.59,46.49,asr,94,45.59,46.49
+089763-s012,,jannoo,Jannoo,,46.49,46.85,asr,95,46.49,46.85
+089763-s013,,at the weeknd,at the weeknd,en,50.50,51.07,asr,60,50.50,51.07
+089763-s014,,ec y jerrey shiaghtin,ec y jerrey shiaghtin.,,52.48,53.65,asr,96,52.48,53.65
+089763-s015,,ec y jerrey shiaghtin,Ec y jerrey shiaghtin.,,56.22,57.39,asr,95,56.22,57.39
+089763-s016,,The weeknd.,The weeknd.,en,62.28,62.67,asr,70,62.28,62.67
+089763-s017,,cre by vie lhiat,Cre by vie lhiat?,,63.54,64.53,asr,96,63.54,64.53
+089763-s018,,jannoo ec y jerrey shiaghtin,Jannoo ec y jerrey shiaghtin?,,64.53,66.15,asr,96,64.53,66.15
+089763-s019,,cre by vie lhiat,Cre by vie lhiat?,,66.90,67.89,asr,96,66.90,67.89
+089763-s020,,jannoo ec y jerrey shiaghtin,Jannoo ec y jerrey shiaghtin?,,67.89,69.51,asr,95,67.89,69.51
+089763-s021,,Go swimming.,Go swimming.,en,71.85,72.60,asr,,71.85,72.60
+089763-s022,,Goals now.,Goals now.,en,73.32,74.16,asr,,73.32,74.16
+089763-s023,,goll snaue,Goll snaue.,,76.98,77.88,asr,95,76.98,77.88
+089763-s024,,foddee oo go swimming,Foddee oo go swimming?,mixed,83.34,84.57,asr,43,83.34,84.57
+089763-s025,,by vie lhiat,By vie lhiat.,,85.26,85.68,asr,97,85.26,85.68
+089763-s026,,goll snaue,Goll snaue.,,85.68,86.40,asr,96,85.68,86.40
+089763-s027,,by vie lhiat,By vie lhiat.,,88.49,89.00,asr,96,88.49,89.00
+089763-s028,,goll snaue,Goll snaue.,,89.00,89.75,asr,96,89.00,89.75
+089763-s029,,ga working,Ga working.,mixed,93.67,94.51,asr,63,93.67,94.51
+089763-s030,,goll shooyl,Goll shooyl.,,95.12,95.81,asr,94,95.12,95.81
+089763-s031,,goll shooyl,Goll shooyl.,,99.34,100.12,asr,96,99.34,100.12
+089763-s032,,Would you like to go walking?,Would you like to go walking?,en,104.56,105.94,asr,,104.56,105.94
+089763-s033,,by vie lhiat goll shooyl,By vie lhiat goll shooyl.,,106.59,107.76,asr,96,106.59,107.76
+089763-s034,,by vie lhiat goll shooyl,"By vie lhiat, goll shooyl.",,110.00,111.23,asr,96,110.00,111.23
+089763-s035,,Go out playing.,Go out playing.,en,115.22,116.27,asr,,115.22,116.27
+089763-s036,,goll magh cloie,Goll magh cloie.,,117.11,118.25,asr,96,117.11,118.25
+089763-s037,,goll magh cloie,Goll magh cloie.,,120.97,121.96,asr,92,120.97,121.96
+089763-s038,,foddee oo goll er y play,Foddee oo goll er y play?,,125.68,127.36,asr,36,125.68,127.36
+089763-s039,,by vie lhiat goll magh cloie,"By vie lhiat, Goll magh cloie?",,127.45,129.70,asr,97,127.45,129.70
+089763-s040,,by vie lhiat goll magh cloie,"By vie lhiat, goll magh cloie.",,131.15,132.79,asr,96,131.15,132.79
+089763-s041,,Stay at home.,Stay at home.,en,136.58,137.48,asr,,136.58,137.48
+089763-s042,,tannaghtyn stye,Tannaghtyn Stye.,mixed,138.35,139.52,asr,93,138.35,139.52
+089763-s043,,tannaghtyn sthie,Tannaghtyn sthie.,,141.71,142.97,asr,96,141.71,142.97
+089763-s044,,Would you like to stay at home?,Would you like to stay at home?,en,147.47,148.85,asr,,147.47,148.85
+089763-s045,,by vie lhiat tannaghtyn sthie,"By vie lhiat, Tannaghtyn sthie.",,149.93,151.46,asr,95,149.93,151.46
+089763-s046,,by vie lhiat,By vie lhiat.,,152.88,153.39,asr,96,152.88,153.39
+089763-s047,,tannaghtyn sthie,Tannaghtyn sthie.,,153.39,154.50,asr,96,153.39,154.50
+089763-s048,,tomorrow,Tomorrow.,,158.06,158.57,asr,49,158.06,158.57
+089763-s049,,mairagh,Mairagh.,,160.95,161.58,asr,95,160.95,161.58
+089763-s050,,mairagh,Mairagh.,,163.44,164.22,asr,95,163.44,164.22
+089763-s051,,What would you like to do tomorrow?,What would you like to do tomorrow?,en,169.14,170.61,asr,,169.14,170.61
+089763-s052,,cre by vie lhiat jannoo mairagh,Cre by vie lhiat jannoo mairagh?,,171.12,173.04,asr,96,171.12,173.04
+089763-s053,,cre by vie lhiat jannoo mairagh,Cre by vie lhiat jannoo mairagh?,,174.04,175.99,asr,95,174.04,175.99
+089763-s054,,Saturday?,Saturday?,en,179.43,180.15,asr,90,179.43,180.15
+089763-s055,,jesarn,Jesarn.,,181.23,181.86,asr,94,181.23,181.86
+089763-s056,,jesarn,Jesarn.,,184.76,185.45,asr,90,184.76,185.45
+089763-s057,,What would you like to do on Saturday?,What would you like to do on Saturday?,en,190.39,191.92,asr,,190.39,191.92
+089763-s058,,cre by vie lhiat jannoo jesarn,Cre by vie lhiat jannoo Jesarn?,,192.43,194.29,asr,94,192.43,194.29
+089763-s059,,cre by vie lhiat jannoo jesarn,Cre by vie lhiat jannoo Jesarn?,,195.63,197.49,asr,96,195.63,197.49
+089763-s060,,sunday,Sunday?,,200.96,201.41,asr,84,200.96,201.41
+089763-s061,,jedoonee,Jedoonee.,,202.28,202.79,asr,95,202.28,202.79
+089763-s062,,jedoonee,Jedoonee.,,206.33,206.87,asr,93,206.33,206.87
+089763-s063,,What would you like to do on Sunday?,What would you like to do on Sunday?,en,211.90,213.31,asr,,211.90,213.31
+089763-s064,,cre by vie lhiat jannoo jedoonee,Cre by vie lhiat jannoo Jedoonee?,,213.89,216.05,asr,96,213.89,216.05
+089763-s065,,cre by vie lhiat jannoo jedoonee,Cre by vie lhiat jannoo Jedoonee?,,217.89,219.54,asr,96,217.89,219.54

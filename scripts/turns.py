@@ -9,7 +9,7 @@
   turns.py text ID...            rescoring, language, noise -> text/<id>.jsonl
   turns.py align NAME ID...      word times (align.py) -> words/<id>/
   turns.py cut ID...             punctuation, then segments -> segments/<id>.jsonl
-ID may be @file, a list of them (first column, header "id"). Each stage skips the recordings it has done; delete a file to redo it.
+ID may be @file, a list of them (first column, header "id"), or `new`: every recording that has no transcript and no segments yet. Each stage skips the recordings it has done; delete a file to redo it.
 Everything is under WORK. `segment` needs the whisperx env, the others speechbrain's. The method, the rescoring weights and the
 thresholds are those of the Triskelion transcripts; nothing of that job's audio or text is used (D39).
 """
@@ -193,6 +193,10 @@ def tdnn(name, ids):
     data.mkdir(parents=True, exist_ok=True)
     turns = {r: [t for t in rows(WORK / "turns" / f"{r}.jsonl") if t["kind"] == "turn"] for r in left}
     every = sorted((t for ts in turns.values() for t in ts), key=lambda t: t["id"])
+    if not every:  # nobody speaks
+        for r in left:
+            save(WORK / "tdnn" / f"{r}.jsonl", [])
+        return
     wavs = {w: f"w{i:06d}" for i, w in enumerate(sorted({t["wav"] for t in every}))}
     (data / "wav.scp").write_text("".join(f"{n} {w}\n" for w, n in wavs.items()))
     (data / "segments").write_text("".join(f"{t['id']} {wavs[t['wav']]} {t['start']:.3f} {t['end']:.3f}\n" for t in every))
@@ -776,8 +780,9 @@ def timed(toks, start, end):
         j = i
         while j < len(out) and out[j][1] is None:
             j += 1
-        a = out[i - 1][2] if i else start
-        b = max(a, out[j][1] if j < len(out) else end)
+        b = out[j][1] if j < len(out) else end
+        a = out[i - 1][2] if i else min(start, b)  # the words may begin just before their turn
+        b = max(a, b)
         for k in range(i, j):
             out[k][1:] = a + (k - i) * (b - a) / (j - i), a + (k - i + 1) * (b - a) / (j - i)
         i = j
@@ -820,14 +825,22 @@ def cut(ids):
             tw = timed([(w, *(x or (None, None))) for w, x in zip(p.split(), t["times"])], t["start"], t["end"])
             i = 0
             for l in cut_words(tw):
-                own, i = (t.get("is_manx") or [])[i:i + len(l)], i + len(l)
-                out.append({"turn": t["id"], "speaker": t["speaker"], "lang": line_lang(" ".join(w for w, *_ in l), t["lang"], lean, own), "start": round(l[0][1], 2), "end": round(l[-1][2], 2),
-                            "text": " ".join(w for w, *_ in l), "words": [[w, round(a, 2), round(b, 2)] for w, a, b in l]})
+                own, real, i = (t.get("is_manx") or [])[i:i + len(l)], t["times"][i:i + len(l)], i + len(l)
+                said = " ".join(w for w, *_ in l)
+                out.append({"turn": t["id"], "speaker": t["speaker"], "lang": line_lang(said, t["lang"], lean, own), "start": round(l[0][1], 2),
+                            "end": round(l[-1][2], 2), "text": said,  # a word that could not be aligned has no time
+                            "words": [[w, round(a, 2), round(b, 2)] if r else [w, None, None] for (w, a, b), r in zip(l, real)]})
         save(WORK / "segments" / f"{rid}.jsonl", out)
         print(f"  {rid}: {len(out)} segments from {len(turns)} turns", flush=True)
 
 
+def new():
+    return sorted(r["id"] for r in register().values() if r["audio"] and not r["transcript"] and not (WORK / "segments" / f"{r['id']}.jsonl").exists())
+
+
 def listed(args):
+    if args == ["new"]:
+        return new()
     return [i for a in args for i in ([l.split("\t")[0].strip() for l in open(a[1:])][1:] if a.startswith("@") else [a])]
 
 

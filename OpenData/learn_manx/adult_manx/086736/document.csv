@@ -1,15 +1,30 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-086736-001,,keim nane coloayrtys ghaa-yeig,"keim nane, coloayrtys ghaa-yeig",1.09,3.22,asr,89,0.85,3.44
-086736-002,,conversation kys t'ou moghrey jiu,conversation. Kys t'ou moghrey jiu?,3.85,8.83,asr,88,3.64,9.05
-086736-003,,cha nel mee feer vie lah s'treih shen,"Cha nel mee feer vie. Lah. S'treih shen,",10.21,12.91,asr,94,10.00,13.16
-086736-004,,vel oo jiu cha nel mee ching edyr ghooinney agh va orrym goll dys doolish jeh shee bannee mee cha nel shen feer vie,"Vel oo jiu? Cha nel mee ching edyr ghooinney, agh va orrym goll dys Doolish jeh. Shee bannee mee. Cha nel shen feer vie.",14.92,23.53,asr,95,14.71,23.75
-086736-005,,cre'n oyr v'ad goll dys shen,Cre'n oyr v'ad goll dys shen?,24.37,26.59,asr,66,24.37,26.81
-086736-006,,ren mee goll dys y villa marish ny paitchyn aym v'ad laccal jeeaghyn er one dimension,Ren mee goll dys y villa marish ny paitchyn aym. V'ad laccal jeeaghyn er one dimension.,28.00,33.22,asr,90,27.76,33.44
-086736-007,,quoi one dimension boy band as,Quoi one dimension? Boy Band As,33.94,37.06,asr,55,33.70,37.07
-086736-008,,t'ad agglagh ta mee toiggal,t'ad agglagh. Ta mee toiggal.,37.99,40.09,asr,91,37.75,40.31
-086736-009,,erlhiam dy ren eh jeeaghyn orroosyn fastyr jeheiney,Erlhiam dy ren eh jeeaghyn orroosyn Fastyr Jeheiney.,41.35,45.16,asr,86,41.14,45.32
-086736-010,,dooyrt ee dy row ad feer vie nagh vel yn warree ayd bouyr,Dooyrt ee dy row ad feer vie nagh vel yn warree ayd bouyr?,46.30,50.17,asr,89,46.06,50.39
-086736-011,,oh ta t'ee well t'ou foast bio,"Oh ta, t'ee. Well t'ou foast bio.",50.98,56.71,asr,79,50.98,56.90
-086736-012,,ta agh va orrym cur pop-corn ayns ny cleayshyn aym as t'ad gonnagh nish,Ta. Agh va orrym cur pop-corn ayns ny cleayshyn aym as t'ad gonnagh nish.,58.30,63.19,asr,93,57.73,63.35
-086736-013,,vel oo laccal goaill cappan dy hey,Vel oo laccal goaill cappan dy hey?,64.48,66.46,asr,86,64.21,66.68
-086736-014,,bare lhiam y sprettal ta orrym goll dys doolish reesht ayns minnid ny jees dy yeeaghyn er syn dy vel eh ec y thie-fillym,Bare lhiam y sprettal. Ta orrym goll dys Doolish reesht ayns minnid ny jees dy yeeaghyn er syn dy vel eh ec y thie-fillym.,67.45,74.53,asr,95,67.21,74.72
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+086736-s001,Speaker 1,keim nane coloayrtys ghaa-yeig,"keim nane, coloayrtys ghaa-yeig",,1.10,3.23,asr,86,1.10,3.23
+086736-s002,Speaker 1,conversation.,conversation.,en,3.87,4.46,asr,23,3.87,4.46
+086736-s003,Speaker 1,kys t'ou moghrey jiu,Kys t'ou moghrey jiu?,,7.66,8.83,asr,93,7.66,8.83
+086736-s004,Speaker 1,bwa,Bwa?,,8.83,9.22,asr,41,8.83,9.22
+086736-s005,Speaker 1,cha nel mee feer vie,Cha nel mee feer vie.,,10.22,11.15,asr,97,10.22,11.15
+086736-s006,Speaker 1,lah,Lah.,,11.15,11.39,asr,94,11.15,11.39
+086736-s007,Speaker 1,s'treih shen,S'treih shen.,,12.02,12.91,asr,89,12.02,12.91
+086736-s008,Speaker 1,cre'n oyr vel oo ching,Cre'n oyr vel oo ching?,,13.60,15.64,asr,91,13.60,15.64
+086736-s009,Speaker 1,cha nel mee ching edyr ghooinney agh va orrym goll dys doolish jeh,"Cha nel mee ching edyr ghooinney, agh va orrym goll dys Doolish jeh.",,16.30,20.08,asr,93,16.30,20.08
+086736-s010,Speaker 1,shee bannee mee,Shee bannee mee.,,20.62,21.67,asr,97,20.62,21.67
+086736-s011,Speaker 1,cha nel shen feer vie,Cha nel shen feer vie.,,22.18,23.50,asr,97,22.18,23.50
+086736-s012,Speaker 1,cre'n oyr v'ad goll dys shen,Cre'n oyr v'ad goll dys shen?,,24.60,26.58,asr,60,24.60,26.58
+086736-s013,Speaker 1,ren mee goll dys y villa marish ny paitchyn aym v'ad laccal jeeaghyn er one dimension,"Ren mee goll dys y villa marish ny paitchyn aym, v'ad laccal jeeaghyn er One dimension.",,27.98,33.20,asr,93,27.98,33.20
+086736-s014,Speaker 1,quoi yn ching va,Quoi yn ching va,,33.94,35.65,asr,53,33.94,35.65
+086736-s015,Speaker 1,boy band ass sostyn,Boy band ass Sostyn?,,36.24,37.56,asr,75,36.24,37.56
+086736-s016,Speaker 1,t'ad agglagh,T'ad agglagh.,,37.98,38.79,asr,77,37.98,38.79
+086736-s017,Speaker 1,ta mee toiggal,Ta mee toiggal.,,39.39,40.11,asr,93,39.39,40.11
+086736-s018,Speaker 1,erlhiam dy ren eh jeeaghyn orroosyn fastyr jeheiney,Erlhiam dy ren eh jeeaghyn orroosyn Fastyr Jeheiney.,,41.35,45.13,asr,84,41.35,45.13
+086736-s019,Speaker 1,dooyrt ee dy row ad feer vie,Dooyrt ee dy row ad feer vie,,46.28,47.66,asr,96,46.28,47.66
+086736-s020,Speaker 1,nagh vel yn warree ayd,Nagh vel yn warree ayd?,,48.41,49.62,asr,84,48.41,49.62
+086736-s021,Speaker 2,bouyr,Bouyr?,,49.73,50.18,asr,79,49.73,50.18
+086736-s022,Speaker 2,oh ta t'ee bouyr giat dy liooar,"Oh ta, t'ee bouyr giat dy liooar.",,50.99,53.42,asr,76,50.99,53.42
+086736-s023,Speaker 2,well t'ou foast bio,Well t'ou foast bio.,,54.85,56.68,asr,97,54.85,56.68
+086736-s024,Speaker 2,va,Va.,,56.68,57.04,asr,48,56.68,57.04
+086736-s025,Speaker 1,ta,Ta.,,57.95,58.28,asr,84,57.95,58.28
+086736-s026,Speaker 1,agh va orrym cur pop-corn ayns ny cleayshyn aym as t'ad gonnagh nish,Agh va orrym cur pop-corn ayns ny cleayshyn aym as t'ad gonnagh nish.,,58.97,63.17,asr,93,58.97,63.17
+086736-s027,Speaker 2,vel oo laccal goaill cappan dy hey,Vel oo laccal goaill cappan dy hey?,,64.47,66.30,asr,81,64.47,66.30
+086736-s028,Speaker 1,bare lhiam y sprettal,Bare lhiam y sprettal.,,67.43,68.69,asr,84,67.43,68.69
+086736-s029,Speaker 1,ta orrym goll dys doolish reesht ayns minnid ny jees dy yeeaghyn er syn dy vel eh ec y thie-fillym,Ta orrym goll dys Doolish reesht ayns minnid ny jees dy yeeaghyn er syn dy vel eh ec y thie-fillym.,,69.44,74.54,asr,95,69.44,74.54

@@ -1,12 +1,17 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-086718-001,,dunveryssyn yn tooder folley nuy,Dunveryssyn yn tooder folley nuy.,0.18,3.51,asr,89,0.00,3.74
-086718-002,,s'treih lhiam mary dooyrt eh agh shegin dhyt cheet marym dys y stashoon,"S'treih lhiam Mary, dooyrt eh, agh shegin dhyt cheet marym dys y stashoon.",5.14,9.31,asr,93,4.93,9.50
-086718-003,,she fenella yn ennym orrym dooyrt ee cre'n fa shegin dou jannoo shen,"She Fenella yn ennym orrym, dooyrt ee. Cre'n fa? Shegin dou jannoo shen?",10.75,15.19,asr,95,10.54,15.44
-086718-004,,shegin dou jeeaghyn mysh ny goaldee bee adsyn mie dy liooar dooyrt sidebotham,"Shegin dou jeeaghyn mysh ny Goaldee. Bee adsyn mie dy liooar, dooyrt Sidebotham.",15.97,21.52,asr,91,15.76,21.53
-086718-005,,bee ny guillyn ain feyshtey ad agh cha nel fys erbee oc er ny reddyn quaagh ren taghyrt,"Bee ny guillyn ain feyshtey ad, agh cha nel fys erbee oc er ny reddyn quaagh ren taghyrt.",22.57,28.45,asr,95,22.36,28.64
-086718-006,,benainshtyr cullee smooinaghtyn er y drogh-ghoo harragh er y thie-goaldee eck,"Benainshtyr, cullee smooinaghtyn er y drogh-ghoo harragh er y thie-goaldee eck.",30.01,34.45,asr,92,29.80,34.67
-086718-007,,cha hig ee ec y traa shen dy beagh ny taghyrtyn shoh jannoo foays mooar da'n dellal eck,Cha hig ee ec y traa shen. Dy beagh ny taghyrtyn shoh jannoo foays mooar da'n dellal eck.,35.62,40.96,asr,93,35.62,41.18
-086718-008,,ansherbee hug ee cooat mooie,"Ansherbee, hug ee cooat mooie,",42.37,44.47,asr,84,42.16,44.69
-086718-009,,ren ee greimmey poagey laue as magh lhee marish y scruteyr dys gleashtan meoir-shee,ren ee greimmey poagey laue as magh lhee marish y Scruteyr dys gleashtan meoir-shee.,45.07,49.99,asr,94,44.83,50.21
-086718-010,,gyn failleil va peiagh ennagh shooyl shaghey va enney eck urree,Gyn failleil va peiagh ennagh shooyl shaghey va enney eck urree.,51.31,55.27,asr,88,51.07,55.46
-086718-011,,ansherbee v'eh gobbraghey ayns bank,"Ansherbee, v'eh gobbraghey ayns bank",56.35,59.95,asr,68,56.14,60.14
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+086718-s001,,dunveryssyn yn tooder-folley,dunveryssyn yn tooder-folley.,,0.18,1.83,asr,79,0.18,1.83
+086718-s002,,ayrn nuy,Ayrn nuy.,,2.75,3.53,asr,44,2.75,3.53
+086718-s003,,s'treih lhiam mary dooyrt eh agh shegin dhyt cheet marym dys y stashoon,"S'treih lhiam Mary, dooyrt eh, agh shegin dhyt cheet marym dys y stashoon.",,5.13,9.33,asr,95,5.13,9.33
+086718-s004,,she fenella yn ennym orrym dooyrt ee,"She Fenella yn ennym orrym, dooyrt ee.",,10.76,12.50,asr,93,10.76,12.50
+086718-s005,,cre'n fa shegin dou jannoo shen,Cre'n fa shegin dou jannoo shen?,,13.62,15.21,asr,95,13.62,15.21
+086718-s006,,shegin dou jeeaghyn mysh ny goaldee,Shegin dou jeeaghyn mysh ny Goaldee.,,15.96,17.85,asr,96,15.96,17.85
+086718-s007,,bee adsyn mie dy liooar dooyrt sidebotham,"Bee adsyn mie dy liooar, dooyrt Sidebotham.",,19.39,21.70,asr,93,19.39,21.70
+086718-s008,,bee ny guillyn ain feyshtey ad,"Bee ny guillyn ain feyshtey ad,",,22.56,24.12,asr,79,22.56,24.12
+086718-s009,,agh cha nel fys erbee oc er ny reddyn quaagh ren taghyrt,agh cha nel fys erbee oc er ny reddyn quaagh ren taghyrt.,,25.38,28.47,asr,95,25.38,28.47
+086718-s010,,benainshtyr cullee smooinaghtyn er y drogh-ghoo harragh er y thie-goaldee eck,"Benainshtyr, Cullee smooinaghtyn er y drogh-ghoo harragh er y thie-goaldee eck.",,30.01,34.45,asr,93,30.01,34.45
+086718-s011,,cha hoig ee ec y traa shen dy beagh ny taghyrtyn shoh jannoo foays mooar da'n dellal eck,Cha hoig ee ec y traa shen dy beagh ny taghyrtyn shoh jannoo foays mooar da'n dellal eck.,,35.65,40.96,asr,93,35.65,40.96
+086718-s012,,ansherbee hug ee cooid mooie ren ee greimmey poagey laue as magh lhee marish y scruteyr dys gleashtan meoir-shee,"Ansherbee, hug ee cooid mooie, Ren ee greimmey poagey laue as magh lhee marish y Scruteyr dys gleashtan meoir-shee",,42.37,49.99,asr,92,42.37,49.99
+086718-s013,,gentreil,Gentreil.,,51.31,52.09,asr,60,51.31,52.09
+086718-s014,,va peiagh ennagh shooyl shaghey va enney eck urree,Va peiagh ennagh shooyl shaghey va enney eck urree.,,52.15,55.27,asr,96,52.15,55.27
+086718-s015,,she benainshtyr biadjiu v'ayn,She Benainshtyr biadjiu v'ayn.,mixed,56.07,57.84,asr,60,56.07,57.84
+086718-s016,,v'ee gobbraghey ayns bank,V'ee gobbraghey ayns bank,,58.65,59.94,asr,91,58.65,59.94

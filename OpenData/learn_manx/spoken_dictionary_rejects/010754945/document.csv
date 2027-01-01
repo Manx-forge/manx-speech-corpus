@@ -1,27 +1,59 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-010754945-001,,hospitality by vie lhiat,Hospitality. By vie lhiat.,1.57,5.53,asr,95,0.76,5.72
-010754945-002,,by vie lhiat caffee,By vie lhiat. Caffee?,6.61,18.79,asr,88,6.40,18.98
-010754945-003,,caffee coffee,"Caffee, Coffee,",19.81,22.00,asr,92,19.60,22.19
-010754945-004,,coffee bainney,"coffee, bainney,",25.54,30.22,asr,80,25.30,30.44
-010754945-005,,bainney milk shugyr,bainney milk. Shugyr.,31.42,35.47,asr,92,31.18,35.69
-010754945-006,,sugar shugyr,Sugar. Shugyr.,36.73,38.89,asr,70,36.52,39.17
-010754945-007,,ushtey water,Ushtey. Water.,43.63,45.70,asr,64,43.39,45.95
-010754945-008,,berreen berreen,Berreen. Berreen.,47.59,50.17,asr,82,47.38,50.39
-010754945-009,,cake brisht,Cake. Brisht.,51.04,53.86,asr,78,50.80,54.05
-010754945-010,,brishtag biscuit,Brishtag Biscuit.,55.00,57.43,asr,66,54.76,57.65
-010754945-011,,if you want to offers ny,If you want to offers ny,59.83,66.19,asr,64,59.59,66.41
-010754945-012,,meaning by vie lhiat brishtag ny berreen,meaning? By vie lhiat. Brishtag ny Berreen.,67.03,72.34,asr,87,66.79,72.56
-010754945-013,,like a biscuit or cake i would like,Like a biscuit or cake. I would like,73.78,80.68,asr,68,73.69,80.90
-010754945-014,,yeeaghyn sea by vie lhiam,"Yeeaghyn sea. By vie lhiam,",82.09,84.16,asr,87,81.88,84.38
-010754945-015,,and water v'eh choosyn eight,and water. V'eh choosyn eight.,85.45,88.54,asr,67,85.24,88.70
-010754945-016,,by vie lhiam berreen cake,By vie lhiam. Berreen. Cake,89.50,93.16,asr,95,89.26,93.38
-010754945-017,,and say not like you can say,"and say, Not like you can say.",96.43,99.85,asr,74,96.43,100.07
-010754945-018,,cha by vie for simple not like being offered,"Cha by vie for simple, not like being offered.",100.78,104.14,asr,71,100.54,104.33
-010754945-019,,habbyr vie abbyr vie oik y,"Habbyr vie, Abbyr vie. Oik y.",105.01,108.37,asr,78,104.77,108.59
-010754945-020,,cha by vie lhiam tessanagh hie ta'n as cha by vie lhiam,"Cha by vie lhiam Tessanagh Hie, ta'n, as cha by vie lhiam.",109.27,113.71,asr,92,109.06,113.93
-010754945-021,,is not like t'eh cha by vie lhiam berreen,Is not like t'eh. Cha by vie lhiam. Berreen.,115.33,119.50,asr,89,115.12,119.72
-010754945-022,,not like cake gura mie ayd,"Not like cake. Gura mie ayd,",120.22,124.48,asr,87,120.19,124.67
-010754945-023,,gura mie ayd she dty vea,Gura mie ayd. She dty vea,125.50,130.27,asr,96,125.26,130.52
-010754945-024,,shen dy ve you're welcome,shen dy ve. You're welcome.,131.11,133.72,asr,41,130.93,133.94
-010754945-025,,my sailt my sailt,My sailt. My sailt.,135.40,137.74,asr,84,135.19,137.96
-010754945-026,,the gura mie ayd as also singil at the wind,The gura mie ayd. As also singil at the wind.,143.26,146.23,asr,88,143.26,146.45
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+010754945-s001,,Manx for Hospitality,Manx for Hospitality,en,0.96,2.52,asr,,0.96,2.52
+010754945-s002,,by vie lhiat,By vie lhiat.,,4.62,5.52,asr,84,4.62,5.52
+010754945-s003,,by vie lhiat,By vie lhiat.,,6.61,7.39,asr,84,6.61,7.39
+010754945-s004,,Would you like...,Would you like...,en,8.70,9.51,asr,,8.70,9.51
+010754945-s005,,tey,Tey,,11.91,12.42,asr,29,11.91,12.42
+010754945-s006,,t'ee,t'ee?,,13.55,13.88,asr,43,13.55,13.88
+010754945-s007,,ta,Ta.,,15.24,15.36,asr,27,15.24,15.36
+010754945-s008,,caffee,Caffee.,,18.11,18.77,asr,85,18.11,18.77
+010754945-s009,,caffee,Caffee,,19.81,20.47,asr,89,19.81,20.47
+010754945-s010,,Coffee.,Coffee.,en,21.41,22.01,asr,80,21.41,22.01
+010754945-s011,,You will also hear people just say coffee.,You will also hear people just say coffee.,en,23.52,26.01,asr,,23.52,26.01
+010754945-s012,,And that's fine too.,And that's fine too.,en,26.61,27.51,asr,,26.61,27.51
+010754945-s013,,bainney,"Bainney,",,29.58,30.21,asr,86,29.58,30.21
+010754945-s014,,bainney milk,"Bainney milk,",,31.42,33.13,asr,96,31.42,33.13
+010754945-s015,,shugyr,"Shugyr,",,34.81,35.44,asr,82,34.81,35.44
+010754945-s016,,shugyr,shugyr.,,36.73,37.36,asr,41,36.73,37.36
+010754945-s017,,Sugar.,Sugar.,en,38.44,38.98,asr,,38.44,38.98
+010754945-s018,,ushtey,Ushtey.,,41.36,42.17,asr,53,41.36,42.17
+010754945-s019,,ushtey,Ushtey.,,43.63,44.33,asr,82,43.63,44.33
+010754945-s020,,water,Water.,,45.05,45.70,asr,83,45.05,45.70
+010754945-s021,,berreen,Berreen.,,47.61,48.33,asr,88,47.61,48.33
+010754945-s022,,berreen,Berreen.,,49.46,50.18,asr,86,49.46,50.18
+010754945-s023,,brishtag,Brishtag.,,53.44,54.31,asr,79,53.44,54.31
+010754945-s024,,brishtag,"Brishtag,",,55.00,55.69,asr,89,55.00,55.69
+010754945-s025,,Biscuit.,Biscuit.,en,56.73,57.45,asr,,56.73,57.45
+010754945-s026,,"If you wanted to offer someone something or something else, you can use the word 'nuh'.","If you wanted to offer someone something or something else, you can use the word 'nuh'.",en,59.82,65.97,asr,,59.82,65.97
+010754945-s027,,meaning 'or',meaning 'or',en,67.02,67.86,asr,,67.02,67.86
+010754945-s028,,by vie lhiat,by vie lhiat.,,69.50,70.34,asr,96,69.50,70.34
+010754945-s029,,brishtag ny berreen,Brishtag ny Berreen.,,70.47,72.36,asr,91,70.47,72.36
+010754945-s030,,Would you like a biscuit or cake?,Would you like a biscuit or cake?,en,73.54,75.82,asr,,73.54,75.82
+010754945-s031,,"If you wanted to say, I would like...","If you wanted to say, I would like...",en,78.85,80.68,asr,,78.85,80.68
+010754945-s032,,Nieeaghyn sea.,Nieeaghyn sea.,en,82.06,82.84,asr,59,82.06,82.84
+010754945-s033,,by vie lhiam,By vie lhiam,,83.26,84.16,asr,97,83.26,84.16
+010754945-s034,,"and water, lioar","and water, lioar",en,85.44,86.34,asr,47,85.44,86.34
+010754945-s035,,chosney as by vie lhiam,"chosney, as by vie lhiam.",,87.82,90.37,asr,78,87.82,90.37
+010754945-s036,,berreen,Berreen.,,90.64,91.21,asr,93,90.64,91.21
+010754945-s037,,I would like cake.,I would like cake.,en,92.11,93.16,asr,,92.11,93.16
+010754945-s038,,"If you wanted to say I would not like, you can say","If you wanted to say I would not like, you can say",en,96.12,99.87,asr,,96.12,99.87
+010754945-s039,,Hab-a-vi for simply would not like if you're being offered one thing.,Hab-a-vi for simply would not like if you're being offered one thing.,en,100.78,104.83,asr,,100.78,104.83
+010754945-s040,,"Hab-a-vi, hab-a-vi.","Hab-a-vi, hab-a-vi.",en,105.01,106.75,asr,,105.01,106.75
+010754945-s041,,Or you can make a full sentence.,Or you can make a full sentence.,en,107.83,109.12,asr,,107.83,109.12
+010754945-s042,,cha by vie lhiam,Cha by vie lhiam.,,109.27,110.53,asr,95,109.27,110.53
+010754945-s043,,whatever that item is cha by vie lhiam,"Whatever that item is, Cha by vie lhiam.",mixed,111.56,113.72,asr,96,111.56,113.72
+010754945-s044,,ta,Ta.,,113.90,113.99,asr,73,113.90,113.99
+010754945-s045,,I would not like tea.,I would not like tea.,en,115.34,116.60,asr,,115.34,116.60
+010754945-s046,,cha by vie lhiam,Cha by vie lhiam.,,117.53,118.58,asr,97,117.53,118.58
+010754945-s047,,berreen,Berreen.,,118.88,119.51,asr,95,118.88,119.51
+010754945-s048,,I would not like cake.,I would not like cake.,en,119.87,121.13,asr,51,119.87,121.13
+010754945-s049,,gura mie ayd,Gura mie ayd.,,123.79,124.48,asr,96,123.79,124.48
+010754945-s050,,gura mie ayd,Gura mie ayd.,,125.50,126.25,asr,97,125.50,126.25
+010754945-s051,,Thank you.,Thank you.,en,126.92,127.49,asr,,126.92,127.49
+010754945-s052,,she dty vea,She dty vea.,,129.47,130.28,asr,79,129.47,130.28
+010754945-s053,,she dty vea,She dty vea.,,131.12,131.87,asr,80,131.12,131.87
+010754945-s054,,You're welcome.,You're welcome.,en,132.88,133.72,asr,,132.88,133.72
+010754945-s055,,my sailt,My sailt.,,135.40,136.06,asr,86,135.40,136.06
+010754945-s056,,my sailt,My sailt.,,137.07,137.76,asr,94,137.07,137.76
+010754945-s057,,"Please, to one person.","Please, to one person.",en,138.79,140.77,asr,,138.79,140.77
+010754945-s058,,It should be noted here that gura mie is also singular to one person.,It should be noted here that gura mie is also singular to one person.,en,142.48,146.71,asr,88,142.48,146.71

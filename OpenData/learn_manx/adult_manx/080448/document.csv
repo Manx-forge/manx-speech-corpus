@@ -1,19 +1,44 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-080448-001,,tree coloayrtys jeh conversation,tree coloayrtys jeh conversation.,1.72,4.33,asr,88,1.51,4.52
-080448-002,,moghrey mie vainshter chubbon moghrey mie erriuish vainshter,"Moghrey mie, Vainshter, Chubbon. Moghrey mie erriuish. Vainshter.",6.76,11.02,asr,91,6.52,11.24
-080448-003,,gow-jee my leshtal agh quoi shiuish,"Gow-jee my leshtal, Agh quoi shiuish?",11.89,14.44,asr,92,11.65,14.66
-080448-004,,mish gandol gandol as cooie eshyn,"Mish Gandol, Gandol as cooie. Eshyn.",15.13,20.68,asr,64,14.92,20.90
-080448-005,,she fer obbee eh nee dy jarroo as cre t'eh jannoo ayns balley beg,"She fer obbee eh. Nee, dy jarroo. As cre t'eh jannoo ayns balley beg?",21.85,27.25,asr,91,21.61,27.47
-080448-006,,teh jeeaghyn son peiagh ennagh dy gholl er turrys marish,Teh jeeaghyn son peiagh ennagh dy gholl er turrys marish.,28.15,31.72,asr,88,27.91,31.91
-080448-007,,well t'eh licklee nagh jean eh feddyn peiagh erbee ayns shoh ta laccal jannoo shen,"Well, t'eh licklee nagh jean eh feddyn peiagh erbee ayns shoh ta laccal jannoo shen,",32.44,37.06,asr,88,32.20,37.31
-080448-008,,ta shin ooilley nyn diu dy jarroo,ta shin ooilley nyn diu. Dy jarroo.,37.90,41.05,asr,90,37.69,41.42
-080448-009,,she hobbit ta mee shirrey ayns firrinys,She hobbit. Ta mee shirrey ayns firrinys.,42.46,45.13,asr,88,42.22,45.35
-080448-010,,cha jean shiu feddyn h-obbraidyn erbee mygeayrt ayns shoh ghooinney bee earroo goll dys forsdal erlhiam dy vel ram jeu beaghey ayns shen,Cha jean shiu feddyn h-obbraidyn erbee mygeayrt ayns shoh. Ghooinney. Bee earroo goll dys Forsdal. Erlhiam dy vel ram jeu beaghey ayns shen.,46.42,54.10,asr,93,46.42,54.29
-080448-011,,mie dy liooar slane lhiu nagh vel shiu laccal cheet stiagh son cappan dy hey as biskee vainshter,"Mie dy liooar, Slane lhiu. Nagh vel shiu laccal cheet stiagh son cappan dy hey as biskee. Vainshter.",55.66,61.90,asr,96,55.45,62.12
-080448-012,,ta digestive shocklaid aym ayns y chubbyrt,Ta digestive shocklaid aym ayns y chubbyrt.,62.50,64.84,asr,76,62.29,65.03
-080448-013,,gura mie eu agh ta orrym goll roym nish,"Gura mie eu, agh ta orrym goll roym nish.",66.01,69.13,asr,93,65.77,69.32
-080448-014,,ta pooaryn dorraghey gaase ayns y shiar,Ta pooaryn dorraghey gaase ayns y shiar.,69.76,72.67,asr,95,69.55,72.92
-080448-015,,oh ta she boayl agglagh doolish dyn dooyt,Oh ta. She. Boayl agglagh Doolish. Dyn dooyt.,73.69,76.87,asr,91,73.69,77.06
-080448-016,,vel shiu shickyr nagh jean shiu goaill aash ayns shoh son tammylt,Vel shiu shickyr nagh jean shiu goaill aash ayns shoh son tammylt?,77.71,80.62,asr,94,77.47,80.84
-080448-017,,gura mie eu t'eh gaase anmagh,"Gura mie eu, t'eh gaase anmagh.",82.33,84.85,asr,95,82.09,85.07
-080448-018,,well mie dy liooar ghooinney agh cha bee shiu feddyn digestive chiughit erbee ayns fostal ta mee shickyr jeh shen,"Well, mie dy liooar, ghooinney. Agh cha bee shiu feddyn digestive chiughit erbee ayns fostal. Ta mee shickyr jeh shen.",85.60,92.50,asr,93,85.36,92.72
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+080448-s001,,keim,keim.,,1.37,1.70,asr,53,1.37,1.70
+080448-s002,,three coloayrtys jeh conversation ten,Three coloayrtys jeh conversation Ten.,mixed,1.70,4.73,asr,84,1.70,4.73
+080448-s003,,moghrey mie vainshter,"Moghrey mie, Vainshter.",,6.76,7.99,asr,95,6.76,7.99
+080448-s004,,chubbon,Chubbon.,,7.99,8.38,asr,63,7.99,8.38
+080448-s005,,moghrey mie erriuish,Moghrey mie erriuish.,,9.45,10.50,asr,94,9.45,10.50
+080448-s006,,vainshter,Vainshter.,,10.50,11.04,asr,94,10.50,11.04
+080448-s007,,gowjee my leshtal,Gowjee my leshtal.,,11.91,12.87,asr,94,11.91,12.87
+080448-s008,,agh quoi shiuish,Agh quoi shiuish?,,13.49,14.45,asr,93,13.49,14.45
+080448-s009,,Miss Gandalf.,Miss Gandalf.,en,15.15,16.02,asr,,15.15,16.02
+080448-s010,,gandal,Gandal?,,16.94,17.39,asr,17,16.94,17.39
+080448-s011,,fynlheeah,Fynlheeah?,,17.39,18.23,asr,9,17.39,18.23
+080448-s012,,nuy as quoi eshyn,"Nuy, As quoi eshyn?",,19.18,20.68,asr,78,19.18,20.68
+080448-s013,,she fer obbee eh,She fer obbee eh.,,21.84,23.16,asr,92,21.84,23.16
+080448-s014,,nee,Nee?,,23.91,24.33,asr,94,23.91,24.33
+080448-s015,,dy jarroo,Dy jarroo.,,24.33,24.84,asr,98,24.33,24.84
+080448-s016,,as cre t'eh jannoo ayns balley beg,As cre t'eh jannoo ayns balley beg?,,25.23,27.24,asr,95,25.23,27.24
+080448-s017,,t'eh jeeaghyn son peiagh ennagh dy gholl er turrys marish,T'eh jeeaghyn son peiagh ennagh dy gholl er turrys marish.,,28.13,31.73,asr,96,28.13,31.73
+080448-s018,,well t'eh licklee nagh jinnagh feddyn peiagh erbee ayns shoh ta laccal jannoo shen,"Well, t'eh licklee nagh jinnagh feddyn peiagh erbee ayns shoh ta laccal jannoo shen.",,32.45,37.07,asr,96,32.45,37.07
+080448-s019,,ta shin ooilley nyn diu,Ta shin ooilley nyn diu.,,37.91,39.05,asr,88,37.91,39.05
+080448-s020,,dy jarroo,Dy jarroo.,,40.58,41.09,asr,70,40.58,41.09
+080448-s021,,she hobbit,She hobbit.,,42.46,43.24,asr,92,42.46,43.24
+080448-s022,,ta mee shirrey ayns firrinys,Ta mee shirrey ayns firrinys.,,43.45,45.13,asr,86,43.45,45.13
+080448-s023,,oh cha jean shiu feddyn hobbityn erbee mygeayrt ayns shoh ghooinney,"Oh, cha jean shiu feddyn hobbityn erbee mygeayrt ayns shoh ghooinney.",,46.06,49.90,asr,93,46.06,49.90
+080448-s024,,bee earroo goll dys forsdal,Bee earroo goll dys Forsdal.,,50.35,51.70,asr,95,50.35,51.70
+080448-s025,,erlhiam dy vel ram jeu beaghey ayns shen,Erlhiam dy vel ram jeu beaghey ayns shen.,,52.09,54.10,asr,93,52.09,54.10
+080448-s026,,hmm,Hmm.,,54.58,54.67,asr,85,54.58,54.67
+080448-s027,,mie dy liooar,"Mie dy liooar,",,55.67,56.42,asr,92,55.67,56.42
+080448-s028,,slane lhiu,Slane lhiu.,,57.06,57.93,asr,90,57.06,57.93
+080448-s029,,nagh vel shiu laccal cheet stiagh son cappan dy hey as biskee,Nagh vel shiu laccal cheet stiagh son cappan dy hey as biskee.,,58.50,61.38,asr,96,58.50,61.38
+080448-s030,,vainshter,Vainshter.,,61.38,61.89,asr,96,61.38,61.89
+080448-s031,,ta digestive shocklaid aym ayns y chubbyrt,Ta digestive shocklaid aym ayns y chubbyrt.,,62.52,64.86,asr,75,62.52,64.86
+080448-s032,,gura mie eu agh ta orrym goll roym nish,"Gura mie eu, agh ta orrym goll roym nish.",,66.00,69.14,asr,95,66.00,69.14
+080448-s033,,ta pooaryn dorraghey gaase ayns y shiar,Ta pooaryn dorraghey gaase ayns y shiar.,,69.78,72.69,asr,96,69.78,72.69
+080448-s034,,o,O.,,72.98,73.86,asr,51,72.98,73.86
+080448-s035,,ta,Ta.,,73.86,74.33,asr,98,73.86,74.33
+080448-s036,,she boayl agglagh doolish,She boayl agglagh Doolish.,,74.61,76.19,asr,96,74.61,76.19
+080448-s037,,dyn dooyt,Dyn dooyt.,,76.19,76.86,asr,96,76.19,76.86
+080448-s038,,vel shiu shickyr nagh jean shiu goaill aash ayns shoh son tammylt,Vel shiu shickyr nagh jean shiu goaill aash ayns shoh son tammylt?,,77.72,80.63,asr,90,77.72,80.63
+080448-s039,,cha jean,Cha jean.,,81.41,82.12,asr,75,81.41,82.12
+080448-s040,,gura mie eu,"Gura mie eu,",,82.31,83.06,asr,93,82.31,83.06
+080448-s041,,t'eh gaase anmagh,T'eh gaase anmagh.,,83.65,84.85,asr,80,83.65,84.85
+080448-s042,,well mie dy liooar whooinney agh cha bee shiu feddyn digestive chiughit erbee ayns fostal,"Well mie dy liooar, whooinney, agh cha bee shiu feddyn digestive chiughit erbee ayns fostal.",,85.60,91.09,asr,89,85.60,91.09
+080448-s043,,ta mee shickyr jeh shen,Ta mee shickyr jeh shen.,,91.30,92.50,asr,97,91.30,92.50

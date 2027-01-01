@@ -1,16 +1,30 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-081275-001,,yn shiaghtoo lessoon lesson satan,Yn shiaghtoo lessoon lesson Satan.,0.21,3.03,asr,83,0.00,3.23
-081275-002,,cre'n oor t'eh ro cre'n traa,Cre'n oor t'eh ro? Cre'n traa?,4.72,6.97,asr,90,4.51,7.16
-081275-003,,t'eh bunnys hoght er y chlag nagh vel juan dooys foast cha nel,"T'eh bunnys hoght er y chlag? Nagh vel Juan dooys foast? Cha nel,",8.23,13.57,asr,94,7.99,13.79
-081275-004,,t'eh cadley trome t'eh lane traie v'eh er chosh,"T'eh cadley trome, T'eh lane traie, v'eh er chosh.",15.13,18.70,asr,85,14.29,18.92
-081275-005,,v'eh ro anmagh goll dy lhie immee as insh da,"V'eh ro anmagh, goll dy lhie. Immee as insh da.",19.69,23.83,asr,95,19.48,24.05
-081275-006,,t'eh gaase anmagh,T'eh gaase anmagh,25.45,26.68,asr,94,24.28,26.78
-081275-007,,jeh'n siyr yuan goll dys y vargey jiu dy jarroo ta jannoo,"jeh'n siyr Yuan goll dys y vargey jiu. Dy jarroo, Ta jannoo",27.55,33.22,asr,92,27.34,33.41
-081275-008,,mie dy liooar agh lurg foddey,"mie dy liooar, Agh lurg foddey,",34.72,36.94,asr,88,34.48,37.13
-081275-009,,hee'm oo er y droghad rish yn awin lurg nuy er y chlag,hee'm oo er y droghad rish yn awin. Lurg nuy er y chlag.,38.98,44.50,asr,95,38.74,44.69
-081275-010,,juan y droghad ta uss litcheragh agglagh yuan bhoy,Juan y droghad. Ta uss litcheragh agglagh Yuan bhoy.,45.91,51.07,asr,91,45.70,51.29
-081275-011,,cur shen va my warree cliaghtey gra,"Cur shen va my warree cliaghtey gra,",53.05,57.28,asr,86,52.84,57.50
-081275-012,,litcheragh goll dy lhie litcheragh girree seose as litcheragh goll dys y cheeill jedoonee,"Litcheragh goll dy lhie, litcheragh girree seose, as litcheragh goll dys y cheeill Jedoonee.",58.27,65.20,asr,95,58.03,65.42
-081275-013,,jannoo froaish ram cha row uss ro ghastey jea,"Jannoo froaish ram. Cha row uss ro ghastey jea,",66.88,71.14,asr,94,66.67,71.36
-081275-014,,as cha row uss er chosh roish jeih er y chlag arroo-y-jea,as cha row uss er chosh roish jeih er y chlag arroo-y-jea.,71.92,75.28,asr,89,71.74,75.47
-081275-015,,ny lhig dooin tuittym-magh kyndagh rish,Ny lhig dooin tuittym-magh kyndagh rish,76.60,79.24,asr,91,76.39,79.43
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+081275-s001,,ayns shiaghtoo lessoon,"ayns shiaghtoo lessoon,",,0.15,1.32,asr,88,0.15,1.32
+081275-s002,,Lesson Satan.,Lesson Satan.,en,2.29,3.04,asr,78,2.29,3.04
+081275-s003,,cre'n oor t'eh ro,Cre'n oor t'eh ro?,,4.71,5.79,asr,93,4.71,5.79
+081275-s004,,cre'n traa t'eh,Cre'n traa t'eh?,,6.39,7.26,asr,78,6.39,7.26
+081275-s005,,t'eh bunnys hoght er y chlag,T'eh bunnys hoght er y chlag.,,8.23,9.91,asr,94,8.23,9.91
+081275-s006,,nagh vel juan dooys foast,Nagh vel Juan dooys foast?,,10.80,12.54,asr,93,10.80,12.54
+081275-s007,,cha nel,"Cha nel,",,13.02,13.59,asr,96,13.02,13.59
+081275-s008,,t'eh cadley trome,t'eh cadley trome.,,15.13,16.25,asr,94,15.13,16.25
+081275-s009,,t'eh lane tra v'eh er chosh,T'eh lane tra v'eh er chosh.,,16.97,18.71,asr,75,16.97,18.71
+081275-s010,,v'eh ro anmagh,V'eh ro anmagh.,,19.69,20.68,asr,90,19.69,20.68
+081275-s011,,goll dy lhie,Goll dy lhie.,,20.68,21.58,asr,94,20.68,21.58
+081275-s012,,immee as insh da,Immee as insh da.,,22.54,23.83,asr,94,22.54,23.83
+081275-s013,,t'eh gaase anmagh,T'eh gaase anmagh.,,25.46,26.60,asr,95,25.46,26.60
+081275-s014,,jean siyr yuan,Jean siyr Yuan.,,27.55,28.54,asr,81,27.55,28.54
+081275-s015,,nagh vel oo goll dys y vargey jiu,Nagh vel oo goll dys y vargey jiu?,,29.19,31.14,asr,92,29.19,31.14
+081275-s016,,dy jarroo ta jannoo fuirraght rhym,"Dy jarroo, Ta jannoo fuirraght rhym,",,31.50,33.99,asr,79,31.50,33.99
+081275-s017,,mie dy liooar agh lurg foddey,"Mie dy liooar, Agh lurg foddey,",,34.72,36.94,asr,86,34.72,36.94
+081275-s018,,hee'm oo er y droghad rish yn awin,hee'm oo er y droghad rish yn awin.,,38.98,40.90,asr,93,38.98,40.90
+081275-s019,,lurg nuy er y chlag tra raink juan y droghad,"Lurg nuy er y chlag, Tra raink Juan y droghad,",,43.03,47.11,asr,95,43.03,47.11
+081275-s020,,t'ou uss,T'ou uss.,,48.36,48.87,asr,82,48.36,48.87
+081275-s021,,litcheragh agglagh yuan bhoy,Litcheragh agglagh Yuan bhoy.,,48.87,51.06,asr,94,48.87,51.06
+081275-s022,,cur shen va my warree,"Cur shen, va my warree",,53.04,54.66,asr,83,53.04,54.66
+081275-s023,,cliaghtey gra,"cliaghtey gra,",,55.92,57.30,asr,74,55.92,57.30
+081275-s024,,litcheragh goll dy lhie litcheragh girree seose as litcheragh goll dys y cheeill jedoonee,"Litcheragh goll dy lhie, Litcheragh girree seose, as litcheragh goll dys y cheeill Jedoonee.",,58.27,65.20,asr,96,58.27,65.20
+081275-s025,,cha lhiass dhyt jannoo froaish rob,Cha lhiass dhyt jannoo froaish Rob.,,65.93,68.18,asr,88,65.93,68.18
+081275-s026,,cha row uss ro ghastey jea,"Cha row uss ro ghastey jea,",,69.10,71.14,asr,91,69.10,71.14
+081275-s027,,as cha row uss er chosh roish jeih er y chlag arroo-y-jea,as cha row uss er chosh roish jeih er y chlag arroo-y-jea.,,71.94,75.23,asr,89,71.94,75.23
+081275-s028,,ny lhig dooin tuittym-magh kyndagh rish abbyr-oil,Ny lhig dooin tuittym-magh kyndagh rish abbyr-oil.,,76.59,80.40,asr,83,76.59,80.40
+081275-s029,,ta shin rey rish,Ta shin rey rish,,81.12,82.14,asr,75,81.12,82.14

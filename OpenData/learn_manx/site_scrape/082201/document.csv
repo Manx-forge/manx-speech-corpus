@@ -1,22 +1,46 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-082201-001,,lessoon hoght as daeed as ayns shamyr,"lessoon, hoght as daeed, As ayns shamyr,",0.79,8.38,asr,89,0.55,8.57
-082201-002,,as yn thie as yn gharey,"as yn thie, as yn gharey,",9.43,11.89,asr,92,9.25,12.11
-082201-003,,ass yn thie-lhieys as yn phairk,"ass yn thie-lhieys, as yn phairk,",12.97,15.67,asr,78,12.76,15.89
-082201-004,,as yn ard-valley goll,as yn ard-valley goll,16.45,19.21,asr,90,16.24,19.40
-082201-005,,t'eh goll hie eh,t'eh goll. Hie eh,20.56,22.90,asr,94,20.35,23.12
-082201-006,,jagh eh my jagh eh,"jagh eh, my jagh eh,",24.16,26.20,asr,92,23.92,26.42
-082201-007,,cha jagh eh hie magh ass yn chamyr,"cha jagh eh. Hie magh ass yn chamyr,",27.40,31.81,asr,96,27.19,32.00
-082201-008,,hie magh ass yn thie hie magh ass yn gharey,"hie magh ass yn thie, Hie magh ass yn gharey,",33.49,37.21,asr,96,33.28,37.40
-082201-009,,hie magh ass yn thie-lheihys hie magh ass yn phairk,"Hie magh ass yn thie-lheihys, Hie magh ass yn phairk,",38.23,42.31,asr,94,38.02,42.53
-082201-010,,hie magh ass yn ard-valley jagh eh dy-valley veih'n,Hie magh ass yn ard-valley. Jagh eh dy-valley veih'n,43.21,48.52,asr,94,42.97,48.71
-082201-011,,cha jagh peiagh erbee magh ass yn chamyr shoh,cha jagh peiagh erbee magh ass yn chamyr shoh.,50.74,53.20,asr,95,50.50,53.42
-082201-012,,t'eh goll magh ass yn voayl shoh jagh peiagh erbee stiagh sy traen,T'eh goll magh ass yn voayl shoh jagh peiagh erbee stiagh sy traen.,55.03,59.80,asr,96,54.82,60.02
-082201-013,,roie yn cabbyl magh ass yn phairk minnid ny ghaa er dy henney,Roie yn cabbyl magh ass yn phairk minnid ny ghaa er dy henney.,62.35,65.23,asr,94,62.08,65.45
-082201-014,,c'red immee,C'red? Immee,67.66,70.18,asr,84,67.45,70.37
-082201-015,,yn uinnag cre'n obbyr,yn uinnag. Cre'n obbyr?,71.35,73.75,asr,89,71.14,73.97
-082201-016,,ass my raad c'red t'ou jannoo,Ass my raad? C'red t'ou jannoo?,74.95,77.86,asr,92,74.74,78.08
-082201-017,,glenney glenney vrisht,Glenney? Glenney vrisht.,79.09,81.34,asr,91,78.85,81.53
-082201-018,,cur ersooyl immee ass my raad ta mee gobbraghey,Cur ersooyl. Immee ass my raad ta mee gobbraghey.,82.48,91.00,asr,94,82.27,91.22
-082201-019,,cre t'ou jannoo ta'n uinnag shoh brisht shegin dou glenney noa aynjee,Cre t'ou jannoo? Ta'n uinnag shoh brisht. Shegin dou glenney noa aynjee.,91.87,97.39,asr,90,91.63,97.61
-082201-020,,noddym tannaghtyn ayns shoh mie dy liooar agh shegin dooyrt obbraghey,"Noddym tannaghtyn ayns shoh mie dy liooar, agh shegin dooyrt obbraghey.",98.62,103.96,asr,90,98.41,104.15
-082201-021,,by vie lhiam shen cur ersooyl ooilley yn glenney vrisht,By vie lhiam shen. Cur ersooyl ooilley yn glenney. Vrisht.,104.89,109.75,asr,94,104.68,109.97
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+082201-s001,,lessoon hoght as daeed,lessoon hoght as daeed.,,0.77,2.33,asr,87,0.77,2.33
+082201-s002,,Lesson for,Lesson for,en,3.27,3.81,asr,62,3.27,3.81
+082201-s003,,ass,"ass,",,5.79,6.29,asr,59,5.79,6.29
+082201-s004,,as yn chamyr,"as yn chamyr,",,7.56,8.37,asr,88,7.56,8.37
+082201-s005,,as yn thie,"as yn thie,",,9.45,10.29,asr,95,9.45,10.29
+082201-s006,,as yn gharey,"as yn gharey,",,11.15,11.90,asr,93,11.15,11.90
+082201-s007,,ass yn thie-lhieys as yn fa,"ass yn thie-lhieys, as yn fa",,12.96,15.48,asr,79,12.96,15.48
+082201-s008,,as yn ard-valley,as yn ard-valley,,16.43,17.36,asr,89,16.43,17.36
+082201-s009,,goll,goll,,18.90,19.20,asr,64,18.90,19.20
+082201-s010,,t'eh goll,t'eh goll.,,20.57,21.14,asr,94,20.57,21.14
+082201-s011,,hie eh,Hie eh,,22.52,22.89,asr,94,22.52,22.89
+082201-s012,,jagh eh,"jagh eh,",,24.14,24.59,asr,56,24.14,24.59
+082201-s013,,nagh jagh eh,nagh jagh eh.,,25.55,26.20,asr,90,25.55,26.20
+082201-s014,,cha jagh eh,Cha jagh eh.,,27.41,28.00,asr,95,27.41,28.00
+082201-s015,,hie magh ass yn chamyr,"Hie magh ass yn chamyr,",,30.46,31.81,asr,95,30.46,31.81
+082201-s016,,hie magh ass yn thie,"Hie magh ass yn thie,",,33.50,34.82,asr,96,33.50,34.82
+082201-s017,,hie magh ass yn gharey,"Hie magh ass yn gharey,",,35.93,37.19,asr,95,35.93,37.19
+082201-s018,,hie magh ass yn thie-lheihys,"Hie magh ass yn thie-lheihys,",,38.26,39.82,asr,91,38.26,39.82
+082201-s019,,hie magh ass yn phairk,"Hie magh ass yn phairk,",,40.96,42.31,asr,94,40.96,42.31
+082201-s020,,hie magh ass yn ardvalley,Hie magh ass yn ardvalley.,,43.20,44.61,asr,84,43.20,44.61
+082201-s021,,jagh eh dy valley veih'n thie-lheihys,Jagh eh dy valley veih'n thie-lheihys.,,47.38,49.24,asr,91,47.38,49.24
+082201-s022,,cha jagh peiagh erbee magh ass yn chamyr shoh,Cha jagh peiagh erbee magh ass yn chamyr shoh.,,50.73,53.22,asr,95,50.73,53.22
+082201-s023,,t'eh goll magh ass yn voayl shoh,T'eh goll magh ass yn voayl shoh,,55.04,56.69,asr,95,55.04,56.69
+082201-s024,,jagh peiagh erbee stiagh sy traen,jagh peiagh erbee stiagh sy traen.,,57.94,59.80,asr,94,57.94,59.80
+082201-s025,,roie yn cabbyl magh ass yn phairk minnid ny ghaa er dy henney,Roie yn cabbyl magh ass yn phairk minnid ny ghaa er dy henney.,,62.33,65.21,asr,94,62.33,65.21
+082201-s026,,c'red,C'red?,,67.68,68.04,asr,87,67.68,68.04
+082201-s027,,immee,Immee,,69.83,70.16,asr,88,69.83,70.16
+082201-s028,,yn uinnag,yn uinnag.,,71.36,71.96,asr,94,71.36,71.96
+082201-s029,,cre'n obbyr,Cre'n obbyr?,,73.19,73.76,asr,92,73.19,73.76
+082201-s030,,ass my raad,Ass my raad?,,74.95,75.73,asr,92,74.95,75.73
+082201-s031,,c'red t'ou jannoo,C'red t'ou jannoo,,77.05,77.86,asr,93,77.05,77.86
+082201-s032,,glenney,glenney?,,79.06,79.42,asr,84,79.06,79.42
+082201-s033,,glenneyvrisht glenneyvrisht,Glenneyvrisht Glenneyvrisht,,80.58,81.56,asr,20,80.58,81.56
+082201-s034,,cur ersooyl,Cur ersooyl,,82.47,83.25,asr,94,82.47,83.25
+082201-s035,,od jobs?,od jobs?,en,86.56,87.31,asr,16,86.56,87.31
+082201-s036,,immee ass my raad ta mee gobbraghey,Immee ass my raad ta mee gobbraghey.,,89.20,91.00,asr,93,89.20,91.00
+082201-s037,,c'red t'ou jannoo,C'red t'ou jannoo?,,91.85,92.66,asr,94,91.85,92.66
+082201-s038,,ta'n uinnag shoh brisht,Ta'n uinnag shoh brisht.,,93.49,94.84,asr,91,93.49,94.84
+082201-s039,,shegin dou cur glenney noa aynjee,Shegin dou cur glenney noa aynjee.,,95.32,97.39,asr,88,95.32,97.39
+082201-s040,,noddym tannaghtyn ayns shoh my saillt,Noddym tannaghtyn ayns shoh my saillt.,,98.63,100.70,asr,95,98.63,100.70
+082201-s041,,mie dy liooar agh shegin dooyrt obbraghey,"Mie dy liooar, agh shegin dooyrt obbraghey.",,101.70,103.95,asr,91,101.70,103.95
+082201-s042,,by vie lhiam shen,By vie lhiam shen.,,104.89,105.82,asr,95,104.89,105.82
+082201-s043,,cre'n obbyr,Cre'n obbyr,,106.18,106.69,asr,92,106.18,106.69
+082201-s044,,cur ersooyl ooilley yn glenney,cur ersooyl ooilley yn glenney?,,107.88,109.29,asr,69,107.88,109.29
+082201-s045,,vrisht,Vrisht?,,109.29,109.74,asr,71,109.29,109.74

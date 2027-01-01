@@ -1,9 +1,17 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-086740-001,,ta sooillyn gorrym echey he has blue ain,ta sooillyn gorrym echey. He has blue ain,2.05,6.10,asr,84,1.81,6.32
-086740-002,,ta sooillyn gorrym echey cha nel folt doo echey,ta sooillyn gorrym echey. Cha nel folt doo echey.,7.09,12.73,asr,95,6.85,12.98
-086740-003,,ta folt fynn echey ta,Ta folt fynn echey. Ta.,13.66,17.23,asr,76,13.45,17.42
-086740-004,,as cha nel folt doo echey,As cha nel folt doo echey.,18.79,23.29,asr,89,18.79,23.51
-086740-005,,ta folt fynn echey ta stroin,Ta folt fynn echey. Ta stroin,23.86,29.35,asr,75,23.65,29.54
-086740-006,,echey as cleayshyn liauyrey,echey as cleayshyn liauyrey.,29.65,32.26,asr,88,29.65,32.48
-086740-007,,ta stroin vooar echey,Ta stroin vooar echey.,37.78,39.61,asr,94,34.93,39.80
-086740-008,,shen quaagh,Shen quaagh.,43.48,44.68,asr,93,40.93,44.93
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+086740-s001,,ta sooillyn gorrym echey,ta sooillyn gorrym echey.,,2.04,3.90,asr,71,2.04,3.90
+086740-s002,,He has blue eyes.,He has blue eyes.,en,4.93,5.86,asr,,4.93,5.86
+086740-s003,,ta sooillyn gorrym echey,Ta sooillyn gorrym echey.,,7.08,8.52,asr,93,7.08,8.52
+086740-s004,,cha nel folt doo echey,Cha nel folt doo echey.,,11.02,12.73,asr,94,11.02,12.73
+086740-s005,,ta folt fynn echey,Ta folt fynn echey.,,13.66,15.40,asr,84,13.66,15.40
+086740-s006,,He doesn't have black hair.,He doesn't have black hair.,en,16.65,18.06,asr,,16.65,18.06
+086740-s007,,He has blond.,He has blond.,en,18.63,19.47,asr,53,18.63,19.47
+086740-s008,,ta,Ta.,,19.47,19.77,asr,37,19.47,19.77
+086740-s009,,cha nel folt doo echey,Cha nel folt doo echey.,,21.16,23.29,asr,97,21.16,23.29
+086740-s010,,ta folt fynn echey,Ta folt fynn echey.,,23.86,25.48,asr,89,23.86,25.48
+086740-s011,,ta stroin vooar echey as cleayshyn liauyrey,Ta stroin vooar echey as cleayshyn liauyrey.,,28.45,32.26,asr,90,28.45,32.26
+086740-s012,,He has a big nose and long ears.,He has a big nose and long ears.,en,33.56,36.17,asr,,33.56,36.17
+086740-s013,,ta stroin vooar echey as cleayshyn liauyrey,Ta stroin vooar echey as cleayshyn liauyrey.,,37.78,41.80,asr,79,37.78,41.80
+086740-s014,,shen quaagh,Shen quaagh.,,43.50,44.70,asr,96,43.50,44.70
+086740-s015,,That's strange.,That's strange.,en,45.77,46.73,asr,,45.77,46.73
+086740-s016,,shen quaagh,Shen quaagh.,,47.85,48.63,asr,90,47.85,48.63

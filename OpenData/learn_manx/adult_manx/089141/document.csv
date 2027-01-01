@@ -1,11 +1,27 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-089141-001,,coloayrtys hoght conversation eh,Coloayrtys hoght conversation. Eh.,2.11,5.11,asr,80,2.11,5.30
-089141-002,,quoi uss mish jamys quoi uss,Quoi uss? Mish Jamys. Quoi uss?,7.87,10.60,asr,89,7.84,10.82
-089141-003,,mish brian kys t'ou yamys ta mee goll as gaccan brian kys t'ou hene,Mish? Brian. Kys t'ou? Yamys? Ta mee goll as gaccan. Brian. Kys t'ou hene?,11.23,16.51,asr,91,11.02,16.73
-089141-004,,ta mee red beg ching ren mee gee rouyr jeh,"Ta mee red beg ching, ren mee gee rouyr jeh.",17.32,21.10,asr,96,17.08,21.29
-089141-005,,ah ta mee toiggal t'ou toiggal,"Ah, ta mee toiggal, T'ou toiggal.",21.64,23.98,asr,89,21.64,24.17
-089141-006,,ta ta mish gee rouyr dagh laa,Ta. Ta mish gee rouyr dagh laa,24.91,27.07,asr,88,24.67,27.26
-089141-007,,shen aash ayns doolish aye s'laik lhiam gee son ta mee maynrey tra ta mee gee,"shen aash ayns Doolish. Aye, s'laik lhiam gee, son ta mee maynrey tra ta mee gee.",28.63,34.21,asr,94,28.42,34.46
-089141-008,,vel fys ayd c'raad ta hollandyn barret ta mee red beg,Vel fys ayd C'raad ta Hollandyn? Barret? Ta mee red beg,36.58,40.42,asr,86,36.34,40.43
-089141-009,,diu gow my leshtal cha nel,"diu. Gow my leshtal, Cha nel",41.08,43.81,asr,87,40.84,44.03
-089141-010,,mie dy liooar slane hee'm oo,mie dy liooar slane. Hee'm oo,44.98,47.95,asr,94,44.77,48.20
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+089141-s001,,coloayrtys hoght,Coloayrtys hoght,,2.09,3.50,asr,70,2.09,3.50
+089141-s002,,Conversation eight.,Conversation eight.,en,4.27,5.29,asr,33,4.27,5.29
+089141-s003,,Quoi us?,Quoi us?,en,7.76,8.42,asr,,7.76,8.42
+089141-s004,,"Mish James, quoi us?","Mish James, quoi us?",en,9.29,10.61,asr,,9.29,10.61
+089141-s005,,Mish Brian?,Mish Brian?,en,11.21,11.90,asr,,11.21,11.90
+089141-s006,,kys t'ou,Kys t'ou?,,12.79,13.24,asr,97,12.79,13.24
+089141-s007,,yamys,Yamys?,,13.24,13.78,asr,86,13.24,13.78
+089141-s008,,ta mee goll as gaccan,Ta mee goll as gaccan.,,14.23,15.31,asr,97,14.23,15.31
+089141-s009,,vrie'n kys t'ou hene,Vrie'n Kys t'ou hene?,,15.31,16.51,asr,80,15.31,16.51
+089141-s010,,ta mee red beg ching,"Ta mee red beg ching,",,17.30,18.71,asr,93,17.30,18.71
+089141-s011,,ren mee gee rouyr jeh,ren mee gee rouyr jeh.,,19.49,21.11,asr,96,19.49,21.11
+089141-s012,,ta mee toiggal,"Ta mee toiggal,",,21.86,22.46,asr,97,21.86,22.46
+089141-s013,,t'ou toiggal,T'ou toiggal.,,23.42,23.96,asr,94,23.42,23.96
+089141-s014,,vel,Vel?,,23.96,24.29,asr,86,23.96,24.29
+089141-s015,,ta,Ta.,,24.93,25.34,asr,94,24.93,25.34
+089141-s016,,ta mish gee rour dagh laa,Ta mish gee rour dagh laa.,,25.52,27.05,asr,91,25.52,27.05
+089141-s017,,ah well shen ass ayns doolish,"Ah well, shen ass ayns Doolish.",,27.71,30.14,asr,81,27.71,30.14
+089141-s018,,aye s'laik lhiam gee son ta mee maynrey tra ta mee gee,"Aye, S'laik lhiam gee, son ta mee maynrey tra ta mee gee.",,30.59,34.22,asr,97,30.59,34.22
+089141-s019,,amen,Amen.,,34.67,35.39,asr,84,34.67,35.39
+089141-s020,,vel fys ayd c'raad ta hollandon,Vel fys ayd c'raad ta Hollandon?,,36.58,38.23,asr,83,36.58,38.23
+089141-s021,,barret,Barret?,,38.23,38.80,asr,51,38.23,38.80
+089141-s022,,ta mee red beg buinnagh diu,Ta mee red beg buinnagh diu.,,39.42,41.46,asr,86,39.42,41.46
+089141-s023,,gow my leshtal cha nel fys aym,"Gow my leshtal, Cha nel fys aym",,42.27,44.19,asr,87,42.27,44.19
+089141-s024,,mie dy liooar,mie dy liooar.,,44.97,45.63,asr,97,44.97,45.63
+089141-s025,,slane,Slane.,,46.38,46.65,asr,95,46.38,46.65
+089141-s026,,hee'm oo,Hee'm oo,,47.58,47.97,asr,96,47.58,47.97

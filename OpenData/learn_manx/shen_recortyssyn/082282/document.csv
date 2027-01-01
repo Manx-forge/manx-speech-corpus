@@ -1,18 +1,76 @@
 Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-082282-001,,moghrey mie kys t'ou ta mee braew as uss hene cha nel mee gaccan c'raad t'ou cummal ta mee cummal ayns,Moghrey mie. Kys t'ou? Ta mee braew as uss hene. Cha nel mee gaccan. C'raad t'ou cummal? Ta mee cummal ayns,1.33,7.15,asr,96,1.09,7.34
-082282-002,,shen vel oo gobbragh ayns doolish ta,shen. Vel oo gobbragh ayns Doolish? Ta,8.11,10.66,asr,87,7.90,10.85
-082282-003,,slane lhiat as hee'm oo fastyr mie kys t'ou braew braew gura mie c'raad t'ou cummal nish,slane lhiat. As hee'm oo. Fastyr mie. Kys t'ou braew braew? Gura mie. C'raad t'ou cummal nish?,11.26,17.86,asr,96,11.05,18.05
-082282-004,,voish purt ny hinshey vel oo gobbragh ayns laksaa cha nel ayns doolish yindyssagh nagh vel oo cummal ayns laksaa cha nel ta mee cummal ayns kiondroghad,"Voish Purt ny Hinshey? Vel oo gobbragh ayns Laksaa? Cha nel, ayns Doolish yindyssagh. Nagh vel oo cummal ayns Laksaa? Cha nel, Ta mee cummal ayns Kiondroghad.",18.46,27.16,asr,93,18.25,27.35
-082282-005,,kys t'ou mie dy liooar cummal ayns colby cha nel eh t'eh cummal ayns purt le moirrey,Kys t'ou mie dy liooar cummal ayns Colby? Cha nel eh. T'eh cummal ayns Purt le Moirrey.,29.41,35.11,asr,96,29.17,35.36
-082282-006,,vel eh gobbragh ayns doolish t'eh gobbragh ayns doolish,Vel eh gobbragh ayns Doolish? T'eh gobbragh ayns Doolish.,35.71,38.83,asr,94,35.47,39.02
-082282-007,,c'raad ta voirrey cummal cha nel mee shickyr mish noadyr,C'raad ta Voirrey cummal? Cha nel mee shickyr mish noadyr.,39.61,42.73,asr,94,39.40,42.95
-082282-008,,fastyr mie fastyr mie vel oo gobbragh jiu ta ta mee gobbragh jiu c'raad t'ou gobbragh ta mee gobbragh ayns doolish nagh vel oo gobbragh ayns rhumsaa cha nel ayns doolish,"Fastyr mie, Fastyr mie. Vel oo gobbragh jiu? Ta, Ta mee gobbragh jiu. C'raad t'ou gobbragh? Ta mee gobbragh ayns Doolish. Nagh vel oo gobbragh ayns Rhumsaa? Cha nel, ayns Doolish.",44.17,54.40,asr,95,43.93,54.62
-082282-009,,ta mee gobbraghey ayns rhumsaa jiu vel oo cummal ayns doolish,Ta mee gobbraghey ayns Rhumsaa jiu. Vel oo cummal ayns Doolish?,54.64,61.21,asr,94,54.40,61.40
-082282-010,,as uss hene cha nel mee c'raad t'ou cummal nish ta mee cummal ayns balley chashtal vel ta s'mie shen ghooinney,As uss hene? Cha nel mee. C'raad t'ou cummal? Nish? Ta mee cummal ayns Balley Chashtal. Vel? Ta. S'mie shen ghooinney.,62.05,70.21,asr,96,61.84,70.43
-082282-011,,c'raad ta voirrey cummal t'ee cummal ayns colby nagh vel eh cummal ayns balley beg cha nel eh,C'raad ta Voirrey cummal? T'ee cummal ayns Colby. Nagh vel eh cummal ayns Balley beg? Cha nel eh.,72.97,78.07,asr,95,72.73,78.29
-082282-012,,vel eh gobbragh ayns doolish t'ee gobbragh ayns doolish nagh vel eh gobbragh ayns purt ny hinshey,Vel eh gobbragh ayns Doolish? T'ee gobbragh ayns Doolish. Nagh vel eh gobbragh ayns Purt ny Hinshey?,79.00,84.13,asr,92,78.94,84.32
-082282-013,,vel eh nish oie vie fastyr mie kys t'ou mie dy liooar amazing ta mee braew,Vel eh nish? Oie vie. Fastyr mie. Kys t'ou mie dy liooar? Amazing? Ta mee braew.,84.64,92.89,asr,91,84.61,93.11
-082282-014,,ta mee cummal ayns purt le moirrey,"Ta mee cummal ayns Purt le Moirrey,",93.40,95.71,asr,96,93.40,95.90
-082282-015,,purt le moirrey cha nel mee ta mee ayns sostyn,"Purt le Moirrey. Cha nel mee, Ta mee ayns Sostyn.",96.61,99.40,asr,92,96.40,99.59
-082282-016,,ta mee cummal ayns purt le moirrey agh ta mee ass nalbin,Ta mee cummal ayns Purt le Moirrey. Agh ta mee ass Nalbin.,100.93,103.93,asr,96,100.69,104.18
-082282-017,,moghrey mie nagh vel oo gobbragh jiu cha nel mee gobbragh jiu vel jamys gobbragh jiu cha nel eh nagh vel eh cha nel t'eh litcheragh,"Moghrey mie. Nagh vel oo gobbragh jiu? Cha nel mee gobbragh jiu. Vel Jamys gobbragh jiu? Cha nel eh, Nagh vel eh? Cha nel, t'eh litcheragh.",106.03,115.69,asr,97,105.82,115.91
+082282-s001,,moghrey mie,Moghrey mie.,1.32,1.89,asr,96,1.32,1.89
+082282-s002,,kys t'ou,Kys t'ou?,1.89,2.49,asr,96,1.89,2.49
+082282-s003,,ta mee braew as uss hene,Ta mee braew as uss hene.,2.64,3.99,asr,97,2.64,3.99
+082282-s004,,cha nel mee gaccan,Cha nel mee gaccan.,4.17,5.01,asr,97,4.17,5.01
+082282-s005,,c'raad t'ou cummal,C'raad t'ou cummal?,5.43,6.15,asr,97,5.43,6.15
+082282-s006,,ta mee cummal ayns maayl,Ta mee cummal ayns maayl.,6.51,7.59,asr,96,6.51,7.59
+082282-s007,,s'mie shen,S'mie shen.,7.77,8.46,asr,96,7.77,8.46
+082282-s008,,vel oo gobbragh ayns doolish,Vel oo gobbragh ayns Doolish?,8.94,10.17,asr,96,8.94,10.17
+082282-s009,,ta,Ta,10.26,10.65,asr,96,10.26,10.65
+082282-s010,,slane lhiat,slane lhiat.,11.27,11.90,asr,92,11.27,11.90
+082282-s011,,as hee'm oo,As hee'm oo.,11.90,12.41,asr,95,11.90,12.41
+082282-s012,,fastyr mie,Fastyr mie.,13.75,14.38,asr,96,13.75,14.38
+082282-s013,,kys t'ou braew braew,Kys t'ou braew braew?,14.38,15.79,asr,94,14.38,15.79
+082282-s014,,gura mie ayd,Gura mie ayd.,15.79,16.30,asr,87,15.79,16.30
+082282-s015,,c'raad t'ou cummal nish,C'raad t'ou cummal nish?,16.78,17.86,asr,96,16.78,17.86
+082282-s016,,ayns purt ny hinshey,Ayns Purt ny Hinshey?,18.48,19.34,asr,92,18.48,19.34
+082282-s017,,vel oo gobbragh ayns laksaa,Vel oo gobbragh ayns Laksaa?,19.61,20.75,asr,91,19.61,20.75
+082282-s018,,cha nel ayns doolish yindyssagh,"Cha nel, ayns Doolish yindyssagh.",21.05,23.25,asr,96,21.05,23.25
+082282-s019,,nagh vel oo cummal ayns laksaa,Nagh vel oo cummal ayns Laksaa?,23.45,24.86,asr,95,23.45,24.86
+082282-s020,,cha nel,Cha nel.,25.11,25.61,asr,97,25.11,25.61
+082282-s021,,ta mee cummal ayns kiondroghad,Ta mee cummal ayns Kiondroghad.,25.89,27.14,asr,96,25.89,27.14
+082282-s022,,kys t'ou mie dy liooar,Kys t'ou mie dy liooar?,29.43,30.84,asr,97,29.43,30.84
+082282-s023,,vel juan cummal ayns colby,Vel Juan cummal ayns Colby?,31.42,32.65,asr,88,31.42,32.65
+082282-s024,,cha nel eh,Cha nel eh.,33.13,33.64,asr,97,33.13,33.64
+082282-s025,,t'eh cummal ayns purt le moirrey,T'eh cummal ayns Purt le Moirrey.,33.88,35.14,asr,96,33.88,35.14
+082282-s026,,vel eh gobbragh ayns doolish,Vel eh gobbragh ayns Doolish?,35.72,36.95,asr,93,35.72,36.95
+082282-s027,,t'eh gobbragh ayns doolish,T'eh gobbragh ayns Doolish.,37.55,38.81,asr,92,37.55,38.81
+082282-s028,,c'raad ta voirrey cummal,C'raad ta Voirrey cummal?,39.61,40.57,asr,92,39.61,40.57
+082282-s029,,cha nel mee shickyr mish noadyr,Cha nel mee shickyr mish noadyr.,40.99,42.73,asr,96,40.99,42.73
+082282-s030,,fastyr mie fastyr mie,"Fastyr mie, Fastyr mie.",44.17,45.67,asr,96,44.17,45.67
+082282-s031,,vel oo gobbragh jiu,Vel oo gobbragh jiu?,45.77,46.66,asr,95,45.77,46.66
+082282-s032,,ta ta mee gobbragh jiu,"Ta, Ta mee gobbragh jiu.",46.88,48.44,asr,94,46.88,48.44
+082282-s033,,c'raad t'ou gobbragh,C'raad t'ou gobbragh?,48.67,49.55,asr,96,48.67,49.55
+082282-s034,,ta mee gobbragh ayns doolish,Ta mee gobbragh ayns Doolish.,49.91,51.16,asr,96,49.91,51.16
+082282-s035,,nagh vel oo gobbragh ayns rhumsaa,Nagh vel oo gobbragh ayns Rhumsaa?,51.38,52.88,asr,96,51.38,52.88
+082282-s036,,cha nel,Cha nel.,53.12,53.59,asr,97,53.12,53.59
+082282-s037,,ayns doolish,Ayns Doolish.,53.69,54.41,asr,96,53.69,54.41
+082282-s038,,ta mee gobbragh ayns rhumsaa jiu,Ta mee gobbragh ayns Rhumsaa jiu.,54.65,56.30,asr,92,54.65,56.30
+082282-s039,,s'mie shen,S'mie shen.,56.45,57.10,asr,79,56.45,57.10
+082282-s040,,vel oo cummal ayns doolish,Vel oo cummal ayns Doolish?,60.04,61.21,asr,97,60.04,61.21
+082282-s041,,ta,Ta.,61.57,61.96,asr,96,61.57,61.96
+082282-s042,,as uss hene,As uss hene.,62.05,62.71,asr,88,62.05,62.71
+082282-s043,,cha nel mee,Cha nel mee.,63.23,63.83,asr,97,63.23,63.83
+082282-s044,,c'raad t'ou cummal,C'raad t'ou cummal?,64.19,64.82,asr,97,64.19,64.82
+082282-s045,,nish,Nish?,64.82,65.21,asr,97,64.82,65.21
+082282-s046,,ta mee cummal ayns balley chashtal,Ta mee cummal ayns Balley Chashtal.,65.66,67.07,asr,96,65.66,67.07
+082282-s047,,vel,Vel?,67.31,67.67,asr,91,67.31,67.67
+082282-s048,,ta,Ta.,67.88,68.24,asr,97,67.88,68.24
+082282-s049,,s'mie shen,S'mie shen.,68.66,69.41,asr,97,68.66,69.41
+082282-s050,,hee'm oo ghooinney,Hee'm oo ghooinney.,69.59,70.19,asr,94,69.59,70.19
+082282-s051,,c'raad ta voirrey cummal,C'raad ta Voirrey cummal?,72.95,73.97,asr,96,72.95,73.97
+082282-s052,,t'ee cummal ayns colby,T'ee cummal ayns Colby.,74.39,75.53,asr,97,74.39,75.53
+082282-s053,,nagh vel eh cummal ayns balley beg,Nagh vel eh cummal ayns Balley Beg?,75.92,77.31,asr,96,75.92,77.31
+082282-s054,,cha nel eh,Cha nel eh.,77.48,78.06,asr,96,77.48,78.06
+082282-s055,,vel eh gobbragh ayns doolish,Vel eh gobbragh ayns Doolish.,78.97,80.11,asr,92,78.97,80.11
+082282-s056,,t'ee gobbragh ayns doolish,T'ee gobbragh ayns Doolish.,80.92,82.18,asr,95,80.92,82.18
+082282-s057,,nagh vel eh gobbragh ayns purt ny hinshey,Nagh vel eh gobbragh ayns Purt ny Hinshey?,82.51,84.13,asr,96,82.51,84.13
+082282-s058,,cha nel eh nish,Cha nel eh nish.,84.37,85.27,asr,93,84.37,85.27
+082282-s059,,oie vie,Oie vie.,85.69,86.20,asr,97,85.69,86.20
+082282-s060,,fastyr mie,Fastyr mie.,89.15,89.81,asr,96,89.15,89.81
+082282-s061,,kys t'ou mie dy liooar,Kys t'ou mie dy liooar?,89.81,91.34,asr,97,89.81,91.34
+082282-s062,,as uss hene,As uss hene?,91.46,92.06,asr,81,91.46,92.06
+082282-s063,,ta mee braew,Ta mee braew.,92.24,92.90,asr,97,92.24,92.90
+082282-s064,,c'raad t'ou cummal,C'raad t'ou cummal?,93.14,93.98,asr,94,93.14,93.98
+082282-s065,,ta mee cummal ayns purt le moirrey,Ta mee cummal ayns Purt le Moirrey.,94.46,95.69,asr,97,94.46,95.69
+082282-s066,,vel oo ass purt le moirrey,Vel oo ass Purt le Moirrey?,96.08,97.16,asr,89,96.08,97.16
+082282-s067,,cha nel mee ta mee ayns sostyn,"Cha nel mee, Ta mee ayns Sostyn.",97.67,99.32,asr,95,97.67,99.32
+082282-s068,,s'mie shen ta mee cummal ayns purt le moirrey,"S'mie shen, Ta mee cummal ayns Purt le Moirrey.",99.71,102.20,asr,96,99.71,102.20
+082282-s069,,agh ta mee ass nalbin,Agh ta mee ass Nalbin.,102.41,103.91,asr,96,102.41,103.91
+082282-s070,,moghrey mie moghrey mie,"Moghrey mie, moghrey mie.",106.05,107.52,asr,74,106.05,107.52
+082282-s071,,nagh vel oo gobbragh jiu,Nagh vel oo gobbragh jiu?,108.18,109.29,asr,94,108.18,109.29
+082282-s072,,cha nel mee gobbragh jiu,Cha nel mee gobbragh jiu.,109.41,110.58,asr,97,109.41,110.58
+082282-s073,,vel jamys gobbragh jiu,Vel Jamys gobbragh jiu?,110.85,112.08,asr,96,110.85,112.08
+082282-s074,,cha nel eh nagh vel eh,"Cha nel eh, Nagh vel eh?",112.20,113.52,asr,96,112.20,113.52
+082282-s075,,cha nel t'eh litcheragh,"Cha nel, t'eh litcheragh.",113.88,115.71,asr,96,113.88,115.71

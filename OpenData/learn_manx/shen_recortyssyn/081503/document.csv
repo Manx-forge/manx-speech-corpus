@@ -1,12 +1,24 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-081503-001,,nane as feed myr te feayr,"nane as feed myr te feayr,",1.18,5.29,asr,94,1.09,5.51
-081503-002,,myr v'eh fliugh my vees eh geayagh,"myr v'eh fliugh, my vees eh geayagh",6.22,9.28,asr,85,6.01,9.50
-081503-003,,myr t'ou myr ren oo goll magh,"myr t'ou, myr ren oo goll magh.",10.30,13.36,asr,76,10.09,13.58
-081503-004,,mannin fakin eh mannagh vel eh grianagh,Mannin fakin eh mannagh vel eh grianagh.,14.29,17.83,asr,84,14.05,18.02
-081503-005,,moghrey hroa dorrinagh mannagh bee eh kiune,"Moghrey hroa dorrinagh mannagh bee eh kiune,",18.70,22.06,asr,91,18.49,22.28
-081503-006,,mannagh vel oo giu mannagh ren eh,mannagh vel oo giu mannagh ren eh,23.05,26.17,asr,83,22.81,26.39
-081503-007,,mannagh jean ee gimman my she manninagh eshyn,mannagh jean ee gimman. My she Manninagh eshyn,28.06,32.32,asr,94,27.82,32.57
-081503-008,,mannagh nee nish my oddys ad gimman,"mannagh nee nish, my oddys ad gimman",33.85,37.78,asr,96,33.64,37.97
-081503-009,,monnagh nod ee shooyl my s'mie lhee caashey,monnagh nod ee shooyl. My s'mie lhee caashey,39.25,43.30,asr,83,39.04,43.52
-081503-010,,monnaght yes bee eh feayr,"monnaght. Yes, bee eh feayr.",45.04,50.86,asr,82,44.80,51.05
-081503-011,,cuin vees eh feayr my vees eh feayr,"Cuin vees eh feayr, My vees eh feayr.",52.69,55.84,asr,94,52.48,56.06
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+081503-s001,,lessoon nane as feed,lessoon nane as feed,,0.84,2.19,asr,82,0.84,2.19
+081503-s002,,myr te feayr,"myr te feayr,",,4.42,5.32,asr,72,4.42,5.32
+081503-s003,,myr v'eh fliugh,"myr v'eh fliugh,",,6.24,7.26,asr,92,6.24,7.26
+081503-s004,,my vees eh geayagh,"my vees eh geayagh,",,8.23,9.28,asr,89,8.23,9.28
+081503-s005,,my t'ou roie,"my t'ou roie,",,10.29,11.16,asr,65,10.29,11.16
+081503-s006,,myr ren eh goll magh,myr ren eh goll magh,,12.13,13.39,asr,85,12.13,13.39
+081503-s007,,mannin fakin eh,Mannin fakin eh,,14.28,15.27,asr,83,14.28,15.27
+081503-s008,,mannagh vel eh grianagh,"mannagh vel eh grianagh,",,16.48,17.83,asr,93,16.48,17.83
+081503-s009,,monnagh row eh dorrinagh,monnagh row eh dorrinagh,,18.71,20.09,asr,50,18.71,20.09
+081503-s010,,mannagh bee eh kiune,"mannagh bee eh kiune,",,20.89,22.06,asr,94,20.89,22.06
+081503-s011,,mannagh vel oo giu,mannagh vel oo giu,,23.03,24.17,asr,96,23.03,24.17
+081503-s012,,mannagh ren eh gee eh,mannagh ren eh gee eh,,25.56,26.61,asr,67,25.56,26.61
+081503-s013,,mannagh jean ee gimman,mannagh jean ee gimman.,,28.06,29.17,asr,94,28.06,29.17
+081503-s014,,my she manninagh eshyn,My she Manninagh eshyn,,31.01,32.33,asr,92,31.01,32.33
+081503-s015,,mannagh nee nish,"mannagh nee nish,",,33.85,35.23,asr,92,33.85,35.23
+081503-s016,,my oddys ad gimman,"my oddys ad gimman,",,36.75,37.77,asr,95,36.75,37.77
+081503-s017,,mannagh nod ee shooyl,mannagh nod ee shooyl.,,39.27,40.38,asr,84,39.27,40.38
+081503-s018,,my s'mie lhee caashey,My s'mie lhee caashey,,41.97,43.28,asr,84,41.97,43.28
+081503-s019,,monnaght.,monnaght.,en,45.04,45.34,asr,26,45.04,45.34
+081503-s020,,Yes,Yes,en,46.03,46.66,asr,23,46.03,46.66
+081503-s021,,feayr,feayr.,,50.32,50.86,asr,94,50.32,50.86
+081503-s022,,cuin vees eh feayr,Cuin vees eh feayr?,,52.70,53.78,asr,92,52.70,53.78
+081503-s023,,my vees eh feayr,My vees eh feayr?,,54.89,55.85,asr,95,54.89,55.85

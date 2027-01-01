@@ -1,18 +1,35 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-087621-001,,lessoon tree lessoon tree,"Lessoon tree, Lessoon tree.",0.73,3.43,asr,74,0.52,3.71
-087621-002,,cha nel eh mooar,Cha nel eh mooar,6.88,10.15,asr,90,6.67,10.34
-087621-003,,aeg beg,aeg beg,11.86,14.77,asr,84,11.68,14.96
-087621-004,,dy mie shenn,dy mie. Shenn,16.42,19.30,asr,76,16.21,19.58
-087621-005,,ching t'eh mooar,"ching. T'eh mooar,",20.68,24.52,asr,68,20.47,24.71
-087621-006,,cha nel eh beg beg,Cha nel eh beg beg.,25.12,28.57,asr,94,24.91,28.79
-087621-007,,cha nel eh mooar te shenn,"Cha nel eh mooar, Te shenn.",29.20,32.65,asr,91,28.99,32.87
-087621-008,,cha nel eh aeg aeg,"Cha nel eh aeg aeg,",33.25,36.34,asr,92,33.04,36.62
-087621-009,,cha nel eh shenn te dy mie,"Cha nel eh shenn, te dy mie.",37.06,40.54,asr,92,36.85,40.76
-087621-010,,cha nel eh ching t'eh ching,Cha nel eh ching. T'eh ching.,41.50,44.77,asr,81,41.29,44.99
-087621-011,,cha nel eh dy mie t'eh feer vooar,"Cha nel eh dy mie. T'eh feer vooar,",45.73,50.17,asr,91,45.52,50.39
-087621-012,,t'eh feer veg t'eh feer shenn,"t'eh feer veg. T'eh feer shenn,",51.85,55.57,asr,92,51.64,55.79
-087621-013,,t'eh feer aeg t'eh feer vie,"T'eh feer aeg, T'eh feer vie.",57.04,60.34,asr,91,56.83,60.59
-087621-014,,t'eh feer ching shen,T'eh feer ching. Shen.,61.69,65.59,asr,92,61.45,65.78
-087621-015,,s'mie shen cha nel,"S'mie shen. Cha nel,",72.25,76.66,asr,95,72.04,76.85
-087621-016,,cha nel t'eh ching cha nel eh feer ching,"Cha nel, t'eh ching. Cha nel eh feer ching.",79.36,83.41,asr,96,79.15,83.60
-087621-017,,cha nel eh olk nish edyr s'mie shen,Cha nel eh olk nish edyr. S'mie shen.,84.64,88.15,asr,87,84.43,88.34
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+087621-s001,Speaker 1,lessoon tree,Lessoon Tree.,,0.72,1.77,asr,94,0.72,1.77
+087621-s002,Speaker 1,lesson tree,Lesson Tree.,mixed,2.62,3.44,asr,91,2.62,3.44
+087621-s003,Speaker 1,ta,Ta.,,4.63,4.96,asr,50,4.63,4.96
+087621-s004,Speaker 1,cha nel eh,Cha nel eh,,6.88,7.58,asr,68,6.88,7.58
+087621-s005,Speaker 1,mooar,mooar,,9.48,10.08,asr,91,9.48,10.08
+087621-s006,Speaker 1,aeg,aeg,,11.87,12.29,asr,93,11.87,12.29
+087621-s007,Speaker 1,beg,beg,,14.29,14.77,asr,61,14.29,14.77
+087621-s008,Speaker 1,dy mie,dy mie.,,16.45,17.14,asr,37,16.45,17.14
+087621-s009,Speaker 1,shenn,Shenn,,18.66,19.08,asr,55,18.66,19.08
+087621-s010,Speaker 1,ching,ching.,,20.68,21.13,asr,96,20.68,21.13
+087621-s011,Speaker 1,t'eh mooar cha nel eh beg,"T'eh mooar, Cha nel eh beg,",,23.82,26.04,asr,90,23.82,26.04
+087621-s012,Speaker 1,t'eh beg,t'eh beg.,,27.89,28.59,asr,86,27.89,28.59
+087621-s013,Speaker 1,cha nel eh mooar,Cha nel eh mooar.,,29.18,30.14,asr,96,29.18,30.14
+087621-s014,Speaker 1,te shenn,Te shenn.,,31.81,32.65,asr,48,31.81,32.65
+087621-s015,Speaker 1,cha nel eh aeg,"Cha nel eh aeg,",,33.24,34.20,asr,93,33.24,34.20
+087621-s016,Speaker 1,t'eh aeg cha nel eh shenn,"t'eh aeg, Cha nel eh shenn,",,35.66,38.09,asr,93,35.66,38.09
+087621-s017,Speaker 1,t'eh dy mie,T'eh dy mie.,,39.67,40.51,asr,81,39.67,40.51
+087621-s018,Speaker 1,cha nel eh ching,Cha nel eh ching.,,41.53,42.46,asr,90,41.53,42.46
+087621-s019,Speaker 1,t'eh ching,T'eh ching.,,43.99,44.74,asr,78,43.99,44.74
+087621-s020,Speaker 1,cha nel eh dy mie,Cha nel eh dy mie.,,45.76,46.75,asr,95,45.76,46.75
+087621-s021,Speaker 1,t'eh feer vooar,"T'eh feer vooar,",,49.17,50.19,asr,84,49.17,50.19
+087621-s022,Speaker 1,t'eh feer veg,t'eh feer veg.,,51.87,52.77,asr,94,51.87,52.77
+087621-s023,Speaker 1,t'eh feer shenn,"T'eh feer shenn,",,54.52,55.57,asr,94,54.52,55.57
+087621-s024,Speaker 1,t'eh feer aeg,"T'eh feer aeg,",,57.05,57.89,asr,85,57.05,57.89
+087621-s025,Speaker 1,t'eh feer vie,"T'eh feer vie,",,59.41,60.37,asr,96,59.41,60.37
+087621-s026,Speaker 1,t'eh feer ching,T'eh feer ching.,,61.66,62.56,asr,94,61.66,62.56
+087621-s027,Speaker 2,shen,Shen,,64.95,65.58,asr,96,64.95,65.58
+087621-s028,Speaker 2,maart edyr,maart edyr.,,66.88,68.92,asr,46,66.88,68.92
+087621-s029,Speaker 2,s'mie shen,S'mie shen.,,72.23,73.25,asr,97,72.23,73.25
+087621-s030,Speaker 2,cha nel juan jiu,Cha nel Juan jiu.,,76.36,77.98,asr,69,76.36,77.98
+087621-s031,Speaker 2,cha nel t'eh ching,"Cha nel, t'eh ching.",,79.36,80.80,asr,94,79.36,80.80
+087621-s032,Speaker 2,cha nel eh feer ching,Cha nel eh feer ching.,,82.00,83.41,asr,93,82.00,83.41
+087621-s033,Speaker 2,cha nel eh olk nish edyr,Cha nel eh olk nish edyr.,,84.63,86.49,asr,85,84.63,86.49
+087621-s034,Speaker 2,s'mie shen,S'mie shen.,,87.15,88.14,asr,96,87.15,88.14

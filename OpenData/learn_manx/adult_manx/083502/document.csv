@@ -1,20 +1,45 @@
 Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-083502-001,,yn kiare coloayrtys jees,yn kiare Coloayrtys jees,0.85,3.58,asr,77,0.82,3.86
-083502-002,,myr t'ou jeeaghyn my agglagh mishoon fuill er y chione ayd t'ad er jeet whooinney honnick mee ad,myr t'ou jeeaghyn my agglagh. Mishoon fuill er y chione ayd. T'ad er jeet whooinney honnick mee ad.,5.83,13.42,asr,89,5.83,13.61
-083502-003,,cre honnick oo son mean,Cre honnick oo son mean?,16.06,17.98,asr,85,14.44,18.17
-083502-004,,ta doolish lane jeu t'ad roie mygeayrt ayns ny straidyn caggey as greimmey y cheilley ta orrin jamys sheean bee kiune ghooinney,"Ta Doolish lane jeu. T'ad roie mygeayrt ayns ny straidyn caggey as greimmey y cheilley ta orrin Jamys sheean. Bee kiune ghooinney,",18.61,27.37,asr,91,18.37,27.56
-083502-005,,cha vaik oo son bee yn eddyr ta doolish myr shen dagh jerrey shiaghtin,cha vaik oo son bee yn eddyr. Ta Doolish myr shen dagh jerrey shiaghtin.,27.88,32.41,asr,93,27.67,32.63
-083502-006,,vel oo shickyr ghooinney v'ad ooilley jeeaghyn lheeah as marroo slane shickyr,Vel oo shickyr ghooinney? V'ad ooilley jeeaghyn lheeah as marroo. Slane shickyr.,33.01,38.14,asr,95,32.77,38.36
-083502-007,,cha nee son bee yn honnick oo agh butty yn scooyrit,"Cha nee, son bee yn honnick oo agh butty yn scooyrit.",38.74,41.92,asr,88,38.53,42.11
-083502-008,,agh va soar quaagh jeu magher bea laue,Agh va soar quaagh jeu magher. Bea laue,43.24,46.93,asr,89,43.00,47.15
-083502-009,,shen my kibbin t'ou gee ooilley ta dy kinjagh soaral myr shen ec traa shoh nee,shen my kibbin. T'ou gee ooilley. Ta dy kinjagh soaral myr shen. Ec traa shoh nee,47.50,52.93,asr,90,47.26,53.15
-083502-010,,feeu va mee smooinaghtyn dy row yn pobble,feeu. Va mee smooinaghtyn dy row yn pobble,53.86,56.83,asr,93,53.65,57.02
-083502-011,,ta ny cheet dagh oie jesarn er straidyn ghoolish,ta ny cheet dagh oie Jesarn er straidyn Ghoolish,58.45,61.72,asr,95,58.24,61.94
-083502-012,,veih shen ansherbee hie mish as breeshey dys yn thie-fillym dy yeeaghyn er yn illym noa shen as matt damon ayn v'eh feer vie between magh,"veih shen. Ansherbee, hie mish as Breeshey dys yn thie-fillym dy yeeaghyn er yn illym noa shen. As Matt Damon ayn. V'eh feer vie between magh.",63.43,72.40,asr,94,63.43,72.62
-083502-013,,hie hug mee shilley er juan ayns delby,"Hie, hug mee shilley er Juan ayns Delby.",72.97,75.97,asr,95,72.76,76.16
-083502-014,,s'mie shen,S'mie shen.,79.18,79.84,asr,90,77.11,80.09
-083502-015,,cre shen vel oo clashtyn red erbee ayns y gharey,Cre shen? Vel oo clashtyn red erbee ayns y gharey?,80.50,83.95,asr,96,80.26,84.17
-083502-016,,ta she sheean quaagh t'ayn dyn dooyt,Ta. She sheean quaagh t'ayn. Dyn dooyt,85.48,89.38,asr,88,85.24,89.57
-083502-017,,nee'm jeeaghyn agh cha nee,"nee'm jeeaghyn, agh cha nee",90.25,93.43,asr,85,90.01,93.59
-083502-018,,v'ou kiart ghooinney she son beeym tayn,"v'ou kiart ghooinney. She, son beeym tayn,",93.97,96.64,asr,85,93.73,96.86
-083502-019,,cha nee bwilleen scoorit edyr jean chea ghooinney,Cha nee Bwilleen scoorit edyr. Jean chea ghooinney.,97.24,100.48,asr,86,97.03,100.70
+083502-s001,,keim kiare,"keim kiare,",0.62,1.55,asr,72,0.62,1.55
+083502-s002,,coloayrtys jees,Coloayrtys jees.,2.26,3.58,asr,80,2.26,3.58
+083502-s003,,cre'n oyr t'ou jeeaghyn my agglagh,Cre'n oyr t'ou jeeaghyn my agglagh?,5.55,7.59,asr,79,5.55,7.59
+083502-s004,,va,Va.,7.59,7.80,asr,53,7.59,7.80
+083502-s005,,nee shin fuill er y chione ayd,Nee shin fuill er y chione ayd.,8.84,10.96,asr,80,8.84,10.96
+083502-s006,,t'ad er jeet whooinney honnick mee ad,T'ad er jeet whooinney honnick mee ad.,11.45,13.43,asr,89,11.45,13.43
+083502-s007,,quoi t'er jeet,Quoi t'er jeet?,14.34,15.24,asr,69,14.34,15.24
+083502-s008,,va,Va.,15.24,15.57,asr,35,15.24,15.57
+083502-s009,,cre honnick oo son mean,Cre honnick oo son mean?,16.08,17.97,asr,91,16.08,17.97
+083502-s010,,ta doolish lane jeu,Ta Doolish lane jeu.,18.61,19.87,asr,94,18.61,19.87
+083502-s011,,t'ad roie mygeayrt ayns ny straidyn caggey as greimmey y cheilley ta orrin jamys sheean,T'ad roie mygeayrt ayns ny straidyn caggey as greimmey y cheilley ta orrin Jamys Sheean.,20.29,25.78,asr,88,20.29,25.78
+083502-s012,,bee kiune ghooinney,"Bee kiune ghooinney,",26.29,27.37,asr,94,26.29,27.37
+083502-s013,,cha vaik oo son bee yn eddyr,"cha vaik oo, son bee yn eddyr.",27.89,29.45,asr,72,27.89,29.45
+083502-s014,,ta doolish myr shen dagh jerrey shiaghtin,"Ta Doolish myr shen, dagh jerrey shiaghtin.",30.29,32.42,asr,92,30.29,32.42
+083502-s015,,vel oo shickyr ghooinney,Vel oo shickyr ghooinney?,33.00,33.96,asr,95,33.00,33.96
+083502-s016,,v'ad ooilley jeeaghyn lheeah as marroo,V'ad ooilley jeeaghyn lheeah as marroo.,34.54,36.58,asr,95,34.54,36.58
+083502-s017,,slane shickyr,Slane shickyr.,37.33,38.14,asr,96,37.33,38.14
+083502-s018,,cha nee son bee yn honnick oo agh bee yn scooyrit,"Cha nee, son bee yn honnick oo, agh bee yn scooyrit.",38.74,41.89,asr,87,38.74,41.89
+083502-s019,,hmm,Hmm.,42.73,42.82,asr,77,42.73,42.82
+083502-s020,,agh va soar quaagh jeu bwa,"Agh va soar quaagh jeu, Bwa.",43.21,45.19,asr,86,43.21,45.19
+083502-s021,,myr feaill laue,"Myr feaill laue,",45.58,46.93,asr,63,45.58,46.93
+083502-s022,,shen my cappan t'ad gee ooilley,"Shen my cappan, t'ad gee ooilley.",47.49,49.38,asr,64,47.49,49.38
+083502-s023,,t'ad dy kinjagh soaral myr shen,T'ad dy kinjagh soaral myr shen.,50.06,51.80,asr,92,50.06,51.80
+083502-s024,,ec traa shoh nee,Ec traa shoh nee,51.80,52.95,asr,92,51.80,52.95
+083502-s025,,shiu,shiu.,53.85,54.27,asr,31,53.85,54.27
+083502-s026,,va mee smooinaghtyn dy row eh ny pobble er jeet laa,Va mee smooinaghtyn dy row eh ny pobble er jeet laa.,54.84,57.78,asr,93,54.84,57.78
+083502-s027,,ta ny pocklyn cheet dagh oie jesarn er straidyn,Ta ny pocklyn cheet dagh oie Jesarn er straidyn.,58.47,61.29,asr,85,58.47,61.29
+083502-s028,,ghoolish bwo,Ghoolish Bwo.,61.29,62.01,asr,70,61.29,62.01
+083502-s029,,cre'n oyr hie oo dys shen,Cre'n oyr hie oo dys shen?,62.97,64.08,asr,72,62.97,64.08
+083502-s030,,ansherbee,"Ansherbee,",64.08,64.71,asr,89,64.08,64.71
+083502-s031,,hie mish as breeshey dys yn thie-fillym dy yeeaghyn er yn ennym noa,hie mish as Breeshey dys yn thie-fillym dy yeeaghyn er yn ennym noa.,65.39,68.57,asr,96,65.39,68.57
+083502-s032,,shen as matt damon ayn,Shen as Matt Damon ayn.,68.57,70.07,asr,96,68.57,70.07
+083502-s033,,v'eh feer vie between magh,V'eh feer vie between magh.,70.34,72.41,asr,92,70.34,72.41
+083502-s034,,hie hug mee shilley er juan ayns delby,"Hie, hug mee shilley er Juan ayns Delby.",72.98,75.95,asr,94,72.98,75.95
+083502-s035,,t'eh er chionnagh thie noa ayns shen,T'eh er chionnagh thie noa ayns shen.,76.68,78.36,asr,86,76.68,78.36
+083502-s036,,s'mie shen cree shen va,"S'mie shen, Cree shen, Va.",79.16,81.44,asr,84,79.16,81.44
+083502-s037,,vel oo clashtyn red erbee ayns y gharey,Vel oo clashtyn red erbee ayns y gharey?,82.13,83.96,asr,96,82.13,83.96
+083502-s038,,ta,Ta.,85.47,85.95,asr,74,85.47,85.95
+083502-s039,,she sheean quaagh tayn dyn dooyt,She sheean quaagh tayn dyn dooyt,87.33,89.37,asr,87,87.33,89.37
+083502-s040,,nee'm jeeaghyn,"nee'm jeeaghyn,",90.23,90.86,asr,92,90.23,90.86
+083502-s041,,agh cha nee row kiart ghooinney,agh cha nee row kiart ghooinney.,92.54,94.85,asr,82,92.54,94.85
+083502-s042,,she son bee'n tayn,"She, son bee'n tayn,",95.44,96.64,asr,83,95.44,96.64
+083502-s043,,cha nee bwilleen scoorit eddyr,cha nee Bwilleen scoorit eddyr.,97.25,98.84,asr,61,97.25,98.84
+083502-s044,,jean chea ghooinney t'ad cheet,"Jean chea ghooinney, t'ad cheet.",99.51,101.40,asr,72,99.51,101.40

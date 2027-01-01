@@ -1,147 +1,468 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-086906-001,,ny manninee ta cummal ayns y challin stree,ny Manninee ta cummal ayns y challin stree.,3.67,12.04,asr,75,3.46,12.26
-086906-002,,annie trooid y tide trooid,"Annie trooid y tide, trooid",14.08,18.13,asr,61,13.84,18.29
-086906-003,,bannaghtyn y villey juan nuy ayns purt ny ennlish ec simon lhee,"bannaghtyn y villey. Juan nuy ayns Purt ny Ennlish ec Simon Lhee,",20.20,23.89,asr,44,20.20,24.14
-086906-004,,but of the way you go in the sea of can remember is foddym cooinaghtyn,but of the way you go in the sea of can remember is Foddym cooinaghtyn.,24.52,34.93,asr,69,24.52,35.21
-086906-005,,cooinaghtyn remember,Cooinaghtyn remember.,36.40,39.52,asr,76,36.40,39.71
-086906-006,,foddym cooinaghtyn foddym,Foddym cooinaghtyn. Foddym,43.75,54.67,asr,82,43.54,54.86
-086906-007,,foddym cooinaghtyn foddym,foddym cooinaghtyn. Foddym,54.46,57.49,asr,78,54.46,57.65
-086906-008,,foddym cooinaghtyn dy foddym cooinaghtyn ny,Foddym cooinaghtyn dy foddym cooinaghtyn ny,66.13,70.24,asr,92,65.92,70.40
-086906-009,,was not foddym cooinaghtyn,was not. Foddym cooinaghtyn.,73.24,80.44,asr,50,73.24,80.66
-086906-010,,foddym cooinaghtyn loayrt riyr foddym,Foddym cooinaghtyn loayrt riyr. Foddym,82.60,93.19,asr,83,82.36,93.41
-086906-011,,foddym cooinaghtyn yn lioar shen foddym cooinaghtyn yn lioar shen,Foddym cooinaghtyn yn lioar shen. Foddym cooinaghtyn yn lioar shen.,93.04,98.11,asr,91,93.01,98.33
-086906-012,,foddym cooinaghtyn nane jeu foddym cooinaghtyn nane jeu,Foddym cooinaghtyn nane jeu. Foddym cooinaghtyn nane jeu.,106.09,111.07,asr,90,105.88,111.29
-086906-013,,foddym cooinaghtyn nane jeu thie-lhionney,Foddym cooinaghtyn nane jeu thie-lhionney.,121.33,124.21,asr,92,121.12,124.34
-086906-014,,foddym cooinaghtyn nane jeu ec yn thie-lhionney,Foddym cooinaghtyn nane jeu ec yn thie-lhionney.,125.62,128.08,asr,90,125.41,128.30
-086906-015,,nane jeu nane jeu,"Nane jeu, nane jeu.",133.90,136.84,asr,96,133.69,137.06
-086906-016,,cha noddym geddyn red ennagh dy iu mie lhiat,Cha noddym geddyn red ennagh dy iu mie lhiat.,150.34,159.94,asr,90,150.19,160.04
-086906-017,,mie lhiat ushtey nish v'eh braew,Mie lhiat ushtey. Nish v'eh braew.,162.25,171.07,asr,84,162.04,171.26
-086906-018,,v'eh braew riyr ta mee,V'eh braew riyr. Ta mee,173.08,176.50,asr,76,173.08,184.82
-086906-019,,vannee mie dy liooar ta mee mie dy liooar agh ta mee beggan skee,"vannee mie dy liooar. Ta mee mie dy liooar, agh ta mee beggan skee.",184.42,190.60,asr,93,184.42,190.82
-086906-020,,cha nel mee shickyr my,Cha nel mee shickyr my,202.48,203.41,asr,95,193.06,203.60
-086906-021,,by my oddym cooney lhiat kuse,by my oddym cooney lhiat Kuse.,203.20,208.93,asr,77,203.20,223.46
-086906-022,,bwooise da ocklyn ayns gaelg,Bwooise da ocklyn ayns Gaelg.,223.06,233.71,asr,73,223.06,233.93
-086906-023,,kuse dy ockleyn ayns gaelg dooyrt,Kuse dy ockleyn ayns Gaelg. Dooyrt,235.09,248.83,asr,96,234.88,249.02
-086906-024,,cooinee kuse dy ockleyn rhym ta mee geearree,cooinee kuse dy ockleyn rhym. Ta mee geearree.,248.62,258.49,asr,89,248.62,258.71
-086906-025,,ta mee geearree kuse dy ockleyn vel,Ta mee geearree kuse dy ockleyn. Vel,261.01,273.79,asr,95,260.80,273.98
-086906-026,,vel oo geearree kuse dy ockleyn foddym,vel oo geearree kuse dy ockleyn? Foddym,273.64,284.71,asr,91,273.58,284.90
-086906-027,,foddym cooinaghtyn foddym cooinaghtyn kuse dy ocklyn,foddym cooinaghtyn. Foddym cooinaghtyn kuse dy ocklyn.,284.50,289.81,asr,84,284.50,290.15
-086906-028,,foddym cooinaghtyn ayns gaelg,Foddym cooinaghtyn ayns Gaelg.,300.28,303.31,asr,90,300.07,303.50
-086906-029,,ta'n kuse dy ockleyn ayns gaelg foddym cooinaghtyn,Ta'n kuse dy ockleyn ayns Gaelg. Foddym cooinaghtyn.,305.32,314.92,asr,87,305.32,315.14
-086906-030,,s'mie lhiam gless mooar ta ushtey,S'mie lhiam gless mooar ta ushtey.,325.93,328.24,asr,85,325.93,328.52
-086906-031,,s'mie lhiam glare smoo dy ushtey shugyr,S'mie lhiam glare smoo dy ushtey. Shugyr.,329.59,334.42,asr,96,329.38,334.64
-086906-032,,kayt nane jeu gyn shugyr cha nel eh braew,"Kayt, nane jeu gyn shugyr. Cha nel eh braew.",343.99,352.60,asr,92,343.93,352.85
-086906-033,,cha nel eh braew ta,Cha nel eh braew. Ta.,354.01,356.56,asr,89,353.80,366.02
-086906-034,,ta mee prowal dy ynsagh dy loayrt gaelg,Ta mee prowal dy ynsagh dy loayrt Gaelg.,365.62,368.77,asr,94,365.62,368.96
-086906-035,,ta mee prowal dy ynsagh kys dy loayrt gaelg,Ta mee prowal dy ynsagh kys dy loayrt Gaelg.,370.15,372.73,asr,93,369.94,372.92
-086906-036,,ta'n fillym on the television ayns shen er y chellveeish,Ta'n fillym on the television ayns shen er y chellveeish.,374.47,386.86,asr,69,374.47,387.05
-086906-037,,wheesh jesarn jeeaghyn er yn fillym shen er y chellveeish jesarn,Wheesh Jesarn jeeaghyn er yn fillym shen er y chellveeish Jesarn,386.65,391.66,asr,93,386.65,391.85
-086906-038,,dy liooar dy liooar,dy liooar. Dy liooar.,396.88,399.43,asr,95,396.64,399.50
-086906-039,,dy liooar dy liooar,Dy liooar. Dy liooar.,405.88,415.78,asr,93,405.64,415.85
-086906-040,,ushtey ushtey dy liooar,Ushtey. Ushtey dy liooar.,422.26,425.65,asr,95,422.02,425.84
-086906-041,,bainney bainney dy liooar,Bainney. Bainney dy liooar.,431.35,434.86,asr,86,431.11,435.08
-086906-042,,ta shen dy liooar scanshoil dy liooar,Ta shen dy liooar. Scanshoil dy liooar.,442.96,451.90,asr,90,442.72,452.12
-086906-043,,scanshoil dy liooar shen dy liooar,Scanshoil dy liooar. Shen dy liooar.,453.31,463.09,asr,94,453.10,463.31
-086906-044,,veagh shen dy liooar ayns,Veagh shen dy liooar ayns,464.56,484.69,asr,88,464.32,484.91
-086906-045,,ayns gaelg kuse dy ockleyn ayns gaelg,ayns Gaelg. Kuse dy ockleyn ayns Gaelg,484.51,487.96,asr,91,484.51,488.15
-086906-046,,feer symoil kuse dy ockleyn feer symoil,feer symoil. Kuse dy ockleyn feer symoil.,497.53,501.52,asr,95,497.29,501.74
-086906-047,,gless dy ushtey cha nel,"Gless dy ushtey. Cha nel,",510.70,519.67,asr,73,510.52,519.86
-086906-048,,cha nel paays orrym jiu foddym cooinaghtyn,cha nel Paays orrym jiu. Foddym cooinaghtyn.,522.37,531.88,asr,93,522.16,532.01
-086906-049,,foddym cooinaghtyn eh v'eh braew,Foddym cooinaghtyn eh. V'eh braew.,533.59,542.50,asr,81,533.38,542.69
-086906-050,,v'eh braew riyr neesht ain very,V'eh braew riyr neesht ain. Very,544.51,548.26,asr,80,544.51,548.42
-086906-051,,interesting ren mee goaill soylley mooar ren mee goll,interesting. Ren mee goaill soylley mooar. Ren mee goll,549.76,566.35,asr,79,549.52,566.54
-086906-052,,goaill soylley mooar jeh gura mie ayd v'eh feer,goaill soylley mooar jeh. Gura mie ayd. V'eh feer.,566.17,569.08,asr,84,566.14,569.24
-086906-053,,right the way is focklyn,Right the way is focklyn,570.94,575.71,asr,68,570.70,577.94
-086906-054,,focklyn s'mie,Focklyn. S'mie,582.76,592.99,asr,79,582.55,593.21
-086906-055,,mie lhiam focklyn elley s'mie lhiam focklyn elley,mie lhiam focklyn elley. S'mie lhiam focklyn elley.,592.81,597.07,asr,91,592.81,597.29
-086906-056,,focklyn dy liooar fockleyn dy liooar,Focklyn dy liooar. Fockleyn dy liooar.,603.22,606.73,asr,88,603.01,607.04
-086906-057,,focklyn dy liooar ayns gaelg focklyn dy liooar ayns gaelg,Focklyn dy liooar ayns Gaelg. Focklyn dy liooar ayns Gaelg.,614.44,619.27,asr,90,614.23,619.55
-086906-058,,foddym cooinaghtyn foddym,Foddym cooinaghtyn. Foddym,628.09,629.74,asr,80,628.00,632.27
-086906-059,,gyn fockleyn dy liooar ta,gyn fockleyn dy liooar. Ta.,632.50,643.00,asr,81,632.47,643.22
-086906-060,,ta mee loayrt focklyn ta mee,Ta mee loayrt. Focklyn ta mee,642.82,646.57,asr,89,642.82,646.76
-086906-061,,dy liooar foddym,dy liooar. Foddym,647.80,659.50,asr,89,647.62,659.72
-086906-062,,foddym cooinaghtyn dy liooar nish as reesht,foddym cooinaghtyn dy liooar nish as reesht.,659.32,662.53,asr,85,659.32,662.69
-086906-063,,ta'n fockleyn dy liooar nish as reesht shugyr,Ta'n fockleyn dy liooar nish as reesht shugyr.,664.60,669.34,asr,85,664.60,669.56
-086906-064,,as ta nane jeu braew,As ta nane jeu braew,681.25,688.06,asr,94,680.92,688.25
-086906-065,,braew ayns gaelg,braew ayns Gaelg.,690.19,700.45,asr,87,689.98,700.67
-086906-066,,kuse dy ockleyn ayns gaelg gless,Kuse dy ockleyn ayns Gaelg gless.,701.83,705.04,asr,94,701.62,713.15
-086906-067,,as ta ushtey anchasley,As ta ushtey. Anchasley.,712.75,720.28,asr,70,712.75,720.41
-086906-068,,anchasley anchasley,Anchasley. Anchasley.,721.54,728.62,asr,62,721.33,728.69
-086906-069,,anchasley anchasley,Anchasley. Anchasley.,730.00,739.42,asr,92,729.79,739.43
-086906-070,,ve beggan anchasley anchasley,Ve beggan Anchasley. Anchasley.,740.86,752.14,asr,85,740.62,752.21
-086906-071,,anchasley anchasley,Anchasley. Anchasley.,754.57,765.58,asr,93,754.36,765.65
-086906-072,,anchasley anchasley,Anchasley. Anchasley.,768.16,779.23,asr,88,767.95,779.30
-086906-073,,noddym geddyn focklyn anchasley vel,Noddym geddyn focklyn. Anchasley. Vel?,780.64,790.78,asr,89,780.46,790.94
-086906-074,,vel oo geearree fockle vel oo geearree focklyn anchasley,Vel oo geearree fockle? Vel oo geearree focklyn? Anchasley?,790.60,795.91,asr,89,790.54,796.10
-086906-075,,words ta mee foast feme,Words. Ta mee foast feme.,798.31,806.56,asr,59,798.10,806.75
-086906-076,,focklyn anchasley foddym,Focklyn Anchasley. Foddym,810.37,821.92,asr,93,810.16,822.11
-086906-077,,bun cooinaghtyn dy liooar ushtey,bun cooinaghtyn dy liooar. Ushtey.,821.71,831.49,asr,88,821.71,831.65
-086906-078,,ushtey t'ou,"Ushtey. T'ou,",833.53,839.83,asr,72,833.32,840.02
-086906-079,,t'ou aarloo geearree,t'ou aarloo. Geearree,841.78,852.70,asr,84,841.54,852.89
-086906-080,,cappan dy chaffee ny vel oo geearree cappan dy chaffee ny tey,cappan dy chaffee? Ny vel oo geearree cappan dy chaffee ny tey?,852.79,857.77,asr,93,852.58,858.11
-086906-081,,ayns y thie-lhionney ram doo dy vel oo geearree gynsagh gaelg,Ayns y thie-lhionney ram doo dy vel oo geearree gynsagh Gaelg.,880.33,884.26,asr,87,880.12,884.42
-086906-082,,myr shen va mee loayrt rish ayns y thie-lhionney riyr dooyrt dy vel ee geearree gynsaghey gaelg neesht,Myr shen va mee loayrt rish ayns y thie-lhionney riyr. Dooyrt dy vel ee geearree gynsaghey Gaelg neesht,886.18,892.66,asr,94,885.97,892.85
-086906-083,,ayns gaelg nish neeym briaght jeed,ayns Gaelg nish. Neeym briaght jeed,904.33,907.69,asr,85,904.12,907.85
-086906-084,,bac ayns gaelg nish now,bac ayns Gaelg nish? Now.,908.20,911.71,asr,89,908.20,911.84
-086906-085,,cha nel,"Cha nel,",912.37,914.11,asr,55,912.19,919.85
-086906-086,,cha nel mee,"Cha nel mee,",931.87,932.44,asr,84,927.10,932.63
-086906-087,,cha nel oo boirit foast cha nel mee shickyr,Cha nel oo boirit foast. Cha nel mee shickyr.,934.81,943.48,asr,87,934.60,943.64
-086906-088,,cha nel mee shickyr ta mee prowal,"Cha nel mee shickyr. Ta mee prowal,",945.52,954.10,asr,84,945.28,954.29
-086906-089,,ta mee braew ta mee,"Ta mee braew. Ta mee,",956.05,964.48,asr,72,955.84,964.70
-086906-090,,ta mee foast gynsagh cha,ta mee foast gynsagh. Cha,967.09,969.79,asr,88,966.88,978.11
-086906-091,,cha nel mee geearree fockle cha nel mee geearree focklyn anchasley foast,cha nel mee geearree fockle. Cha nel mee geearree focklyn. Anchasley foast.,977.71,984.22,asr,93,977.71,984.38
-086906-092,,bancasley dy liooar as,"Bancasley dy liooar, as",1000.12,1003.51,asr,84,1000.12,1003.73
-086906-093,,yn casley dy liooar foast anchasley,yn casley dy liooar foast. Anchasley.,1005.70,1013.53,asr,77,1005.64,1013.57
-086906-094,,anchasley v'eh,"Anchasley V'eh,",1014.88,1017.52,asr,73,1014.70,1033.46
-086906-095,,v'eh braew riyr v'eh braew riyr,v'eh braew riyr. V'eh braew riyr.,1033.12,1036.90,asr,85,1033.06,1037.09
-086906-096,,words in manx ayns gaelg,Words in Manx ayns Gaelg.,1038.49,1046.65,asr,84,1038.25,1046.87
-086906-097,,kuse dy ockleyn ayns gaelg cre by vie lhiat,Kuse dy ockleyn ayns Gaelg. Cre by vie lhiat?,1048.03,1057.27,asr,94,1047.82,1057.46
-086906-098,,cre by vie lhiat tayrn,Cre by vie lhiat? Tayrn,1058.65,1069.90,asr,91,1058.44,1070.09
-086906-099,,yn yindyssagh veagh shen yindyssagh,yn yindyssagh. Veagh shen yindyssagh.,1071.19,1076.11,asr,87,1071.10,1076.30
-086906-100,,agh cha lhiass dou boirey mychione jannoo marranyn agh cha lhiass dou boirey mychione jannoo marranyn,"Agh cha lhiass dou boirey mychione jannoo marranyn, Agh cha lhiass dou boirey mychione jannoo marranyn",1086.76,1093.66,asr,93,1086.55,1093.88
-086906-101,,television cha ren mee jeeaghyn er agh ren mee jeeaghyn er yn chellveeish,"Television. Cha ren mee jeeaghyn er, agh ren mee jeeaghyn er yn chellveeish.",1097.02,1112.38,asr,59,1096.81,1112.60
-086906-102,,cha ren mee jeeaghyn er agh jeeaghyn er yn chellveeish,"Cha ren mee jeeaghyn er, agh jeeaghyn er yn chellveeish.",1114.57,1118.17,asr,93,1114.36,1118.33
-086906-103,,but easy aashagh,But easy. Aashagh,1121.02,1124.92,asr,74,1121.02,1125.11
-086906-104,,dy liooar t'eh aashagh dy liooar,dy liooar. T'eh aashagh dy liooar.,1142.77,1145.77,asr,88,1142.56,1146.08
-086906-105,,v'eh aashagh dy liooar v'eh aashagh rish,V'eh aashagh dy liooar. V'eh aashagh rish,1155.64,1178.38,asr,82,1155.64,1178.57
-086906-106,,nish tammylt v'eh aashagh rish tammylt,nish Tammylt. V'eh aashagh rish tammylt.,1178.20,1181.77,asr,89,1178.17,1182.02
-086906-107,,erlhiam dy row eh erlhiam nagh row eh aashagh,Erlhiam dy row eh. Erlhiam nagh row eh aashagh,1190.17,1194.91,asr,90,1189.96,1195.10
-086906-108,,dy liooar t'eh foast aashagh dy liooar,dy liooar. T'eh foast. Aashagh dy liooar.,1203.49,1207.03,asr,85,1203.31,1207.25
-086906-109,,foast ta mee prowal,Foast. Ta mee prowal.,1213.87,1221.79,asr,58,1213.63,1221.98
-086906-110,,ta mee braew v'eh beggan anchasley,Ta mee braew. V'eh beggan anchasley.,1223.74,1233.40,asr,78,1223.53,1233.44
-086906-111,,v'eh beggan anchasley gless,V'eh beggan anchasley. Gless,1234.81,1237.99,asr,86,1234.63,1246.10
-086906-112,,dy ushtey as,dy ushtey. As,1245.94,1248.67,asr,64,1245.70,1248.83
-086906-113,,ta nane jeu braew ta nane jeu braew,"ta nane jeu braew, ta nane jeu braew.",1253.83,1257.97,asr,92,1253.62,1258.19
-086906-114,,s'mie lhiam red shoh,"S'mie lhiam. Red shoh,",1264.66,1290.10,asr,85,1264.48,1290.32
-086906-115,,shenn dooinney ta geearree lhaih yn lioar shen neesht,shenn dooinney ta geearree lhaih yn lioar shen neesht,1295.14,1298.86,asr,95,1295.14,1299.05
-086906-116,,as shee as foddee eh,"as shee. As foddee eh,",1303.63,1318.69,asr,44,1303.42,1324.43
-086906-117,,bare lhiam erlhiam,Bare lhiam. Erlhiam,1324.03,1326.97,asr,72,1324.03,1327.28
-086906-118,,nagh vel ad,nagh vel ad,1337.05,1345.54,asr,84,1336.84,1345.79
-086906-119,,ec y traa t'ayn,ec y traa t'ayn.,1348.75,1349.71,asr,92,1346.26,1349.87
-086906-120,,nish dy liooar nagh vel y thie-lhionney,Nish dy liooar. Nagh vel y thie-lhionney?,1361.17,1374.07,asr,85,1361.14,1374.17
-086906-121,,vel gynsagh gaelg cha nel gynsagh gaelg,Vel gynsagh Gaelg? Cha nel gynsagh Gaelg?,1385.26,1390.57,asr,90,1385.26,1390.76
-086906-122,,t'eh aashagh dy liooar gee,T'eh aashagh dy liooar gee,1409.71,1412.47,asr,91,1409.50,1412.69
-086906-123,,tooilley bainney foast vel oo,tooilley bainney foast. Vel oo?,1420.24,1423.45,asr,93,1420.03,1423.67
-086906-124,,ta'n cooinaghtyn foddym,Ta'n cooinaghtyn foddym,1434.01,1435.24,asr,75,1434.01,1437.98
-086906-125,,gyn fockleyn dy liooar gless,gyn fockleyn dy liooar gless,1438.21,1441.18,asr,80,1438.18,1449.32
-086906-126,,as dy ushtey interesting,as dy ushtey. Interesting,1448.92,1451.98,asr,80,1448.92,1452.17
-086906-127,,y chliaghtey loayrt gaelg ta shen symoil ta carrey aym goll dy,y chliaghtey loayrt Gaelg. Ta shen symoil. Ta carrey aym goll dy,1467.22,1472.95,asr,88,1467.13,1473.11
-086906-128,,dy loayrt gaelg dooin very well,"dy loayrt Gaelg dooin. Very well,",1473.37,1477.45,asr,90,1473.22,1477.76
-086906-129,,er lhiam dy vel oo jannoo feer vie,er lhiam dy vel oo jannoo feer vie.,1483.21,1485.31,asr,93,1483.03,1485.53
-086906-130,,erlhiam dy vel oo jannoo feer vie,Erlhiam dy vel oo jannoo feer vie,1486.75,1488.97,asr,91,1486.54,1489.19
-086906-131,,dy loayrt rish dy loayrt rish,dy loayrt rish. Dy loayrt rish.,1496.83,1499.86,asr,84,1496.59,1500.05
-086906-132,,dy loayrt rish dy loayrt rish,Dy loayrt rish. Dy loayrt rish.,1505.80,1509.04,asr,72,1505.56,1509.26
-086906-133,,ta mee goll dy loayrt rish ta mee goll dy loayrt rish,Ta mee goll dy loayrt rish. Ta mee goll dy loayrt rish.,1516.15,1520.71,asr,94,1516.15,1520.87
-086906-134,,va mee goll dy loayrt rish va mee goll dy loayrt rish,Va mee goll dy loayrt rish. Va mee goll dy loayrt rish.,1527.82,1532.11,asr,92,1527.58,1532.30
-086906-135,,dy loayrt rish,Dy loayrt rish.,1543.27,1544.02,asr,82,1540.60,1544.21
-086906-136,,vannee prowal dy loayr mish ta mee prowal dy loayrt rish,Vannee. Prowal dy loayr mish? Ta mee prowal dy loayrt rish.,1552.12,1556.92,asr,84,1551.91,1557.08
-086906-137,,goll dy loayrt rish cuin t'ou goll dy loayrt rish,Goll dy loayrt rish. Cuin t'ou goll dy loayrt rish?,1565.53,1569.76,asr,88,1565.38,1569.89
-086906-138,,ta mee goll dy loayrt rish jiu ta mee goll dy loayrt rish jiu,Ta mee goll dy loayrt rish jiu. Ta mee goll dy loayrt rish jiu.,1577.89,1582.78,asr,96,1577.68,1583.00
-086906-139,,share lhiam erlhiam,Share lhiam. Erlhiam.,1598.38,1601.44,asr,82,1598.17,1601.75
-086906-140,,as nagh vel nagh,As nagh vel nagh,1608.76,1611.64,asr,77,1608.76,1611.86
-086906-141,,blaa smoo dy ushtey gyn shugyr beggan anchasley,blaa smoo dy ushtey gyn shugyr? Beggan anchasley.,1624.42,1634.86,asr,82,1624.42,1634.93
-086906-142,,ve beggan anchasley ayns,Ve beggan anchasley ayns,1636.33,1639.78,asr,88,1636.12,1647.26
-086906-143,,ayns gaelg kuse dy ockleyn ayns gaelg,ayns Gaelg. Kuse dy ockleyn ayns Gaelg?,1646.86,1650.34,asr,92,1646.86,1650.53
-086906-144,,cha nel cha nel gura mie ayd cha nel paays orrym,"Cha nel, Cha nel, Gura mie ayd. Cha nel paays orrym",1660.09,1666.15,asr,95,1659.88,1666.49
-086906-145,,dy chooilley pheiagh t'ou loayrt feer,dy chooilley pheiagh. T'ou loayrt feer,1674.91,1687.51,asr,73,1674.67,1687.73
-086906-146,,vie as,vie. As,1687.51,1696.06,asr,92,1687.33,1696.70
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+086906-s001,Speaker 1,ta cummal ayns yn jeh shoh marish roosyn lhaih cummal ayns ain ny manninee ta cummal ayns yn jeh shoh marish roosyn lhaih cummal ayns ain ny manninee,"ta cummal ayns yn jeh shoh marish roosyn lhaih cummal ayns ain ny Manninee, Ta cummal ayns yn jeh shoh marish roosyn lhaih cummal ayns ain ny Manninee.",,0.21,8.97,asr,57,0.21,8.97
+086906-s002,Speaker 2,"And a warm welcome to challenge three of level three, all the threes.","And a warm welcome to challenge three of level three, all the threes.",en,10.19,13.72,asr,,10.19,13.72
+086906-s003,Speaker 2,"And the truth is that if you really needed to, you'd be able to survive entirely through the medium of Manx.","And the truth is that if you really needed to, you'd be able to survive entirely through the medium of Manx.",en,14.09,18.86,asr,,14.09,18.86
+086906-s004,Speaker 2,"If you got dropped in a village where no one spoke any English, you'd cope excellently.","If you got dropped in a village where no one spoke any English, you'd cope excellently.",en,19.55,23.89,asr,,19.55,23.89
+086906-s005,Speaker 2,"But of course, there's plenty more to learn.","But of course, there's plenty more to learn.",en,24.41,26.80,asr,,24.41,26.80
+086906-s006,Speaker 2,So let's keep moving.,So let's keep moving.,en,27.02,28.18,asr,,27.02,28.18
+086906-s007,Speaker 2,"OK, the way you're going to say 'I can remember' is...","OK, the way you're going to say 'I can remember' is...",en,29.32,32.62,asr,,29.32,32.62
+086906-s008,Speaker 2,foddym cooinaghtyn,Foddym cooinaghtyn.,,34.00,34.93,asr,64,34.00,34.93
+086906-s009,Speaker 3,foddym cooinaghtyn,Foddym cooinaghtyn.,,36.26,37.19,asr,65,36.26,37.19
+086906-s010,Speaker 3,I can remember.,I can remember.,en,38.56,39.52,asr,,38.56,39.52
+086906-s011,Speaker 4,foddym cooinaghtyn,Foddym cooinaghtyn.,,43.76,45.02,asr,88,43.76,45.02
+086906-s012,Speaker 3,foddym cooinaghtyn,Foddym cooinaghtyn.,,46.42,47.32,asr,86,46.42,47.32
+086906-s013,Speaker 3,I can remember him.,I can remember him.,en,48.67,49.72,asr,,48.67,49.72
+086906-s014,Speaker 4,foddym cooinaghtyn eh,Foddym cooinaghtyn eh.,,54.24,55.74,asr,93,54.24,55.74
+086906-s015,Speaker 3,foddym cooinaghtyn eh,Foddym cooinaghtyn eh.,,57.13,58.22,asr,93,57.13,58.22
+086906-s016,Speaker 3,I can remember your sister.,I can remember your sister.,en,59.60,60.89,asr,,59.60,60.89
+086906-s017,Speaker 4,foddym cooinaghtyn dy huyr,Foddym cooinaghtyn dy huyr.,,66.13,67.84,asr,92,66.13,67.84
+086906-s018,Speaker 3,foddym cooinaghtyn ny huyr,Foddym cooinaghtyn ny huyr.,,69.22,70.57,asr,91,69.22,70.57
+086906-s019,Speaker 3,I can remember speaking last night.,I can remember speaking last night.,en,71.94,73.77,asr,,71.94,73.77
+086906-s020,Speaker 4,foddym cooinaghtyn loayrt riyr,Foddym cooinaghtyn loayrt riyr.,,79.34,81.23,asr,86,79.34,81.23
+086906-s021,Speaker 3,foddym cooinaghtyn loayrt riyr,Foddym cooinaghtyn loayrt riyr.,,82.57,84.22,asr,94,82.57,84.22
+086906-s022,Speaker 3,I can remember that book.,I can remember that book.,en,85.60,86.92,asr,,85.60,86.92
+086906-s023,Speaker 4,foddym cooinaghtyn yn lioar shen,Foddym cooinaghtyn yn lioar shen.,,92.80,94.99,asr,93,92.80,94.99
+086906-s024,Speaker 3,foddym cooinaghtyn yn lioar shen,Foddym cooinaghtyn yn lioar shen.,,96.37,98.11,asr,93,96.37,98.11
+086906-s025,Speaker 3,I can remember one of them.,I can remember one of them.,en,99.26,100.55,asr,,99.26,100.55
+086906-s026,Speaker 4,foddym cooinaghtyn nane jeu,Foddym cooinaghtyn nane jeu.,,106.08,107.97,asr,86,106.08,107.97
+086906-s027,Speaker 5,foddym cooinaghtyn nane jeu,Foddym cooinaghtyn nane jeu.,,109.37,111.08,asr,84,109.37,111.08
+086906-s028,Speaker 5,hie remember,Hie remember.,mixed,112.30,113.05,asr,59,112.30,113.05
+086906-s029,Speaker 3,I remember one of them at the pub.,I remember one of them at the pub.,en,112.75,114.11,asr,,112.75,114.11
+086906-s030,Speaker 4,foddym cooinaghtyn nane jeu,Foddym cooinaghtyn nane jeu,,121.33,123.13,asr,88,121.33,123.13
+086906-s031,Speaker 6,ec y thie-lhionney,Ec y thie-lhionney.,,123.19,124.22,asr,93,123.19,124.22
+086906-s032,Speaker 3,foddym cooinaghtyn nane,Foddym cooinaghtyn nane,,125.63,127.10,asr,91,125.63,127.10
+086906-s033,Speaker 3,jeu ec yn thie-lhionney,jeu ec yn thie-lhionney.,,126.96,128.07,asr,84,126.96,128.07
+086906-s034,Speaker 3,One of those.,One of those.,en,129.49,130.36,asr,,129.49,130.36
+086906-s035,Speaker 4,nane jeu,Nane jeu.,,133.88,134.66,asr,85,133.88,134.66
+086906-s036,Speaker 3,nane jeu,Nane jeu.,,136.06,136.84,asr,97,136.06,136.84
+086906-s037,Speaker 3,"Can I have something to drink, please?","Can I have something to drink, please?",en,138.12,139.68,asr,,138.12,139.68
+086906-s038,Speaker 4,cha noddym geddyn ennagh dy,Cha noddym geddyn ennagh dy,,145.92,147.90,asr,83,145.92,147.90
+086906-s039,Speaker 4,bee my saillt,bee my saillt.,,147.78,149.00,asr,61,147.78,149.00
+086906-s040,Speaker 5,noddym geddyn red ennagh dy iu my sailt,Noddym geddyn red ennagh dy iu my sailt.,,150.40,152.41,asr,92,150.40,152.41
+086906-s041,Speaker 5,giu,Giu.,,153.67,153.88,asr,25,153.67,153.88
+086906-s042,Speaker 3,It's like water now.,It's like water now.,en,153.72,154.68,asr,,153.72,154.68
+086906-s043,Speaker 4,mie lhiat ushtey nish,Mie lhiat ushtey nish.,,159.33,160.86,asr,74,159.33,160.86
+086906-s044,Speaker 3,mie lhiat ushtey nish,Mie lhiat ushtey nish.,,162.25,163.33,asr,94,162.25,163.33
+086906-s045,Speaker 3,It was fine last night.,It was fine last night.,en,164.61,166.05,asr,,164.61,166.05
+086906-s046,Speaker 4,v'eh braew riyr,V'eh braew riyr.,,170.38,171.52,asr,93,170.38,171.52
+086906-s047,Speaker 3,v'eh braew riyr,V'eh braew riyr.,,172.95,174.18,asr,93,172.95,174.18
+086906-s048,Speaker 3,"I'm okay, but I'm a little tired.","I'm okay, but I'm a little tired.",en,175.54,177.28,asr,,175.54,177.28
+086906-s049,Speaker 4,ta mee mie dy liooar agh ta mee beggan skee,"Ta mee mie dy liooar, agh ta mee beggan skee.",,184.26,187.05,asr,95,184.26,187.05
+086906-s050,Speaker 5,ta mee mie dy liooar agh ta mee beggan,"Ta mee mie dy liooar, agh ta mee beggan.",,188.47,190.15,asr,96,188.47,190.15
+086906-s051,Speaker 3,beeym skee,Beeym skee.,,189.78,190.59,asr,50,189.78,190.59
+086906-s052,Speaker 3,I'm not sure if I can help you.,I'm not sure if I can help you.,en,191.97,193.47,asr,,191.97,193.47
+086906-s053,Speaker 4,cha nel mee shickyr my oddym cooney lhiat,"Cha nel mee shickyr, my oddym cooney lhiat.",,198.93,201.30,asr,94,198.93,201.30
+086906-s054,Speaker 2,cha nel mee shickyr my oddym cooney lhiat,"Cha nel mee shickyr, my oddym cooney lhiat.",,202.47,204.48,asr,94,202.47,204.48
+086906-s055,Speaker 2,"Okay, now moving on, the way I want you to say a few words is,","Okay, now moving on, the way I want you to say a few words is,",en,205.73,210.08,asr,,205.73,210.08
+086906-s056,Speaker 2,kuse dy ockleyn,kuse dy ockleyn.,,211.40,212.33,asr,76,211.40,212.33
+086906-s057,Speaker 3,kuse dy ockleyn,Kuse dy ockleyn.,,213.63,214.56,asr,80,213.63,214.56
+086906-s058,Speaker 3,A few words.,A few words.,en,215.86,216.97,asr,,215.86,216.97
+086906-s059,Speaker 4,kuse dy ockleyn,Kuse dy ockleyn.,,220.52,221.63,asr,71,220.52,221.63
+086906-s060,Speaker 3,kuse dy ockleyn,Kuse dy ockleyn.,,222.99,223.92,asr,79,222.99,223.92
+086906-s061,Speaker 3,A few words in Manx.,A few words in Manx.,en,225.23,226.37,asr,,225.23,226.37
+086906-s062,Speaker 4,kuse dy ockleyn ayns gaelg,Kuse dy ockleyn ayns Gaelg.,,231.90,233.73,asr,79,231.90,233.73
+086906-s063,Speaker 3,kuse dy ockleyn ayns gaelg,Kuse dy ockleyn ayns Gaelg.,,235.12,236.53,asr,93,235.12,236.53
+086906-s064,Speaker 3,She said a few words to me.,She said a few words to me.,en,237.88,239.26,asr,,237.88,239.26
+086906-s065,Speaker 4,geearree kuse dy ockleyn rhym,Geearree kuse dy ockleyn rhym.,,245.12,247.10,asr,66,245.12,247.10
+086906-s066,Speaker 3,dooyrt ee kuse dy ockleyn rhym,"Dooyrt ee, Kuse dy ockleyn rhym.",,248.50,250.24,asr,90,248.50,250.24
+086906-s067,Speaker 3,I want a few words.,I want a few words.,en,251.60,252.98,asr,,251.60,252.98
+086906-s068,Speaker 4,ta mee geearree ocklyn,Ta mee geearree ocklyn.,,257.78,259.64,asr,87,257.78,259.64
+086906-s069,Speaker 3,ta mee geearree kuse dy ockleyn,Ta mee geearree kuse dy ockleyn.,,261.02,262.46,asr,93,261.02,262.46
+086906-s070,Speaker 3,Do you want a few words?,Do you want a few words?,en,263.77,265.18,asr,,263.77,265.18
+086906-s071,Speaker 4,vel oo geearree kuse dy ockleyn,Vel oo geearree kuse dy ockleyn?,,270.55,272.23,asr,76,270.55,272.23
+086906-s072,Speaker 3,vel oo geearree kuse dy ockleyn,Vel oo geearree kuse dy ockleyn?,,273.61,275.17,asr,92,273.61,275.17
+086906-s073,Speaker 5,I can remember,I can remember,en,276.53,277.22,asr,,276.53,277.22
+086906-s074,Speaker 3,Remember a few words.,Remember a few words.,en,276.84,278.22,asr,,276.84,278.22
+086906-s075,Speaker 4,foddym cooinaghtyn kuse dy ocklyn,Foddym cooinaghtyn kuse dy ocklyn.,,284.32,286.60,asr,74,284.32,286.60
+086906-s076,Speaker 3,foddym cooinaghtyn kuse dy ockleyn,Foddym cooinaghtyn kuse dy ockleyn.,,287.99,289.81,asr,86,287.99,289.81
+086906-s077,Speaker 3,I can remember a few words in Manx.,I can remember a few words in Manx.,en,291.24,293.01,asr,,291.24,293.01
+086906-s078,Speaker 4,foddym cooinaghtyn kuse dy,Foddym cooinaghtyn kuse dy,,300.26,301.97,asr,93,300.26,301.97
+086906-s079,Speaker 4,ny ocklyn ayns gaelg,ny ocklyn ayns Gaelg,,301.90,303.22,asr,41,301.90,303.22
+086906-s080,Speaker 6,gaelg,Gaelg.,,302.81,303.29,asr,53,302.81,303.29
+086906-s081,Speaker 5,foddym cooinaghtyn,Foddym cooinaghtyn,,304.63,305.26,asr,40,304.63,305.26
+086906-s082,Speaker 3,cooinaghtyn kuse dy,Cooinaghtyn kuse dy,,304.96,305.92,asr,73,304.96,305.92
+086906-s083,Speaker 3,ocklyn ayns gaelg,ocklyn ayns Gaelg.,,305.99,307.04,asr,79,305.99,307.04
+086906-s084,Speaker 3,I can remember.,I can remember.,en,308.44,309.40,asr,,308.44,309.40
+086906-s085,Speaker 4,foddym cooinaghtyn,Foddym cooinaghtyn.,,313.66,314.89,asr,90,313.66,314.89
+086906-s086,Speaker 3,foddym cooinaghtyn,Foddym cooinaghtyn.,,316.30,317.20,asr,84,316.30,317.20
+086906-s087,Speaker 3,I like a large glass of water.,I like a large glass of water.,en,318.59,320.42,asr,,318.59,320.42
+086906-s088,Speaker 4,s'mie lhiam gless mooar ta ushtey,S'mie lhiam gless mooar ta ushtey.,,326.14,328.24,asr,80,326.14,328.24
+086906-s089,Speaker 3,s'mie lhiam glare smoo dy ushtey,S'mie lhiam glare smoo dy ushtey.,,329.57,331.43,asr,95,329.57,331.43
+086906-s090,Speaker 5,Would you like one?,Would you like one?,en,332.73,333.42,asr,,332.73,333.42
+086906-s091,Speaker 2,hie monney dy,Hie monney dy,,332.97,333.84,asr,27,332.97,333.84
+086906-s092,Speaker 5,Without sugar?,Without sugar?,en,333.63,334.44,asr,34,333.63,334.44
+086906-s093,Speaker 4,by vie lhiat nane jeu gyn shugyr,By vie lhiat nane jeu gyn shugyr?,,340.06,342.19,asr,92,340.06,342.19
+086906-s094,Speaker 5,by vie lhiat nane jeu gyn shugyr,By vie lhiat nane jeu gyn shugyr?,,343.57,345.67,asr,94,343.57,345.67
+086906-s095,Speaker 5,It isn't fine.,It isn't fine.,en,347.00,348.08,asr,,347.00,348.08
+086906-s096,Speaker 4,cha nel eh braew,Cha nel eh braew.,,351.55,352.60,asr,95,351.55,352.60
+086906-s097,Speaker 3,cha nel eh braew,Cha nel eh braew.,,354.02,354.89,asr,95,354.02,354.89
+086906-s098,Speaker 3,I'm trying to learn how to speak Manx.,I'm trying to learn how to speak Manx.,en,356.33,358.19,asr,,356.33,358.19
+086906-s099,Speaker 4,ta mee prowal dy ynsagh kys dy,Ta mee prowal dy ynsagh kys dy,,365.67,367.98,asr,89,365.67,367.98
+086906-s100,Speaker 6,dy loayrt gaelg,Dy loayrt Gaelg.,,367.90,368.80,asr,88,367.90,368.80
+086906-s101,Speaker 5,ta mee prowal dy ynsagh kys dy loayrt,Ta mee prowal dy ynsagh kys dy loayrt,,370.15,372.16,asr,89,370.15,372.16
+086906-s102,Speaker 2,loayrt gaelg,Loayrt Gaelg?,,371.87,372.71,asr,66,371.87,372.71
+086906-s103,Speaker 2,Did you watch that film,Did you watch that film,en,374.04,375.18,asr,,374.04,375.18
+086906-s104,Speaker 3,On the television on Saturday.,On the television on Saturday.,en,374.91,376.50,asr,,374.91,376.50
+086906-s105,Speaker 4,ren oo jeeaghyn er yn fillym shen,Ren oo jeeaghyn er yn fillym shen,,384.00,386.07,asr,91,384.00,386.07
+086906-s106,Speaker 6,y chellveeish jesarn,Y chellveeish Jesarn?,,386.19,387.48,asr,87,386.19,387.48
+086906-s107,Speaker 2,ren ee jeeaghyn er yn fillym shen er y chellveeish jesarn,Ren ee jeeaghyn er yn fillym shen er y chellveeish Jesarn.,,388.86,391.65,asr,95,388.86,391.65
+086906-s108,Speaker 2,"Now, the way I want you to say enough","Now, the way I want you to say enough",en,393.03,394.95,asr,,393.03,394.95
+086906-s109,Speaker 3,is,Is,,395.13,395.46,asr,60,395.13,395.46
+086906-s110,Speaker 3,dy liooar,dy liooar,,396.88,397.51,asr,92,396.88,397.51
+086906-s111,Speaker 3,dy liooar,dy liooar.,,398.80,399.37,asr,92,398.80,399.37
+086906-s112,Speaker 3,Enough.,Enough.,en,400.71,401.16,asr,,400.71,401.16
+086906-s113,Speaker 4,dy liooar,Dy liooar,,403.90,404.44,asr,69,403.90,404.44
+086906-s114,Speaker 3,dy liooar,Dy liooar.,,405.87,406.44,asr,92,405.87,406.44
+086906-s115,Speaker 3,Enough tea!,Enough tea!,en,407.79,408.78,asr,,407.79,408.78
+086906-s116,Speaker 4,ta dy liooar,Ta dy liooar.,,412.47,413.40,asr,78,412.47,413.40
+086906-s117,Speaker 3,tee dy liooar,"Tee dy liooar,",,414.81,415.77,asr,72,414.81,415.77
+086906-s118,Speaker 3,Enough water.,Enough water.,en,417.05,418.06,asr,,417.05,418.06
+086906-s119,Speaker 4,ushtey dy liooar,Ushtey dy liooar.,,422.24,423.26,asr,92,422.24,423.26
+086906-s120,Speaker 3,ushtey dy liooar,Ushtey dy liooar.,,424.66,425.65,asr,94,424.66,425.65
+086906-s121,Speaker 3,Enough milk.,Enough milk.,en,426.93,427.83,asr,,426.93,427.83
+086906-s122,Speaker 4,bainney dy liooar,Bainney dy liooar.,,431.34,432.30,asr,90,431.34,432.30
+086906-s123,Speaker 3,bainney dy liooar,Bainney dy liooar.,,433.72,434.74,asr,93,433.72,434.74
+086906-s124,Speaker 3,That is enough.,That is enough.,en,436.19,437.00,asr,,436.19,437.00
+086906-s125,Speaker 4,ta shen dy liooar,Ta shen dy liooar.,,440.45,441.54,asr,93,440.45,441.54
+086906-s126,Speaker 3,ta shen dy liooar,Ta shen dy liooar.,,442.95,443.82,asr,96,442.95,443.82
+086906-s127,Speaker 3,Important enough.,Important enough.,en,445.14,446.37,asr,,445.14,446.37
+086906-s128,Speaker 4,scanshoil dy liooar,Scanshoil dy liooar.,,450.51,451.92,asr,91,450.51,451.92
+086906-s129,Speaker 3,scanshoil dy liooar,Scanshoil dy liooar.,,453.30,454.56,asr,93,453.30,454.56
+086906-s130,Speaker 3,That would be enough.,That would be enough.,en,456.05,456.98,asr,,456.05,456.98
+086906-s131,Speaker 4,veagh shen dy liooar,Veagh shen dy liooar.,,461.77,463.12,asr,89,461.77,463.12
+086906-s132,Speaker 3,veagh shen dy liooar,Veagh shen dy liooar.,,464.53,466.03,asr,95,464.53,466.03
+086906-s133,Speaker 3,A few words.,A few words.,en,467.29,468.43,asr,,467.29,468.43
+086906-s134,Speaker 4,kuse dy ockleyn,Kuse dy ockleyn.,,471.99,473.07,asr,71,471.99,473.07
+086906-s135,Speaker 3,kuse dy ockleyn,Kuse dy ockleyn.,,474.44,475.37,asr,77,474.44,475.37
+086906-s136,Speaker 3,A few words in Manx.,A few words in Manx.,en,476.68,477.82,asr,80,476.68,477.82
+086906-s137,Speaker 4,kuse dy ockleyn ayns gaelg,Kuse dy ockleyn ayns Gaelg.,,483.33,485.16,asr,81,483.33,485.16
+086906-s138,Speaker 3,kuse dy ockleyn ayns gaelg,Kuse dy ockleyn ayns Gaelg.,,486.54,487.98,asr,89,486.54,487.98
+086906-s139,Speaker 3,A few really interesting words.,A few really interesting words.,en,489.29,491.27,asr,,489.29,491.27
+086906-s140,Speaker 4,kuse dy ockleyn feer symoil,Kuse dy ockleyn feer symoil.,,496.45,498.37,asr,63,496.45,498.37
+086906-s141,Speaker 3,kuse dy ockleyn feer symoil,Kuse dy ockleyn feer symoil.,,499.78,501.52,asr,93,499.78,501.52
+086906-s142,Speaker 3,A glass of water.,A glass of water.,en,502.75,503.83,asr,,502.75,503.83
+086906-s143,Speaker 4,ushtey,Ushtey.,,508.74,509.31,asr,97,508.74,509.31
+086906-s144,Speaker 3,gless dy ushtey,Gless dy ushtey.,,510.70,511.81,asr,91,510.70,511.81
+086906-s145,Speaker 3,I'm not thirsty today.,I'm not thirsty today.,en,513.11,514.37,asr,,513.11,514.37
+086906-s146,Speaker 4,cha nel paays orrym jiu,Cha nel paays orrym jiu.,,519.25,520.96,asr,94,519.25,520.96
+086906-s147,Speaker 3,cha nel paays orrym jiu,Cha nel paays orrym jiu.,,522.35,523.76,asr,95,522.35,523.76
+086906-s148,Speaker 3,I can remember him.,I can remember him.,en,525.13,526.18,asr,,525.13,526.18
+086906-s149,Speaker 4,foddym cooinaghtyn eh,Foddym cooinaghtyn eh.,,530.72,532.22,asr,92,530.72,532.22
+086906-s150,Speaker 3,foddym cooinaghtyn eh,Foddym cooinaghtyn eh.,,533.57,534.68,asr,93,533.57,534.68
+086906-s151,Speaker 3,It was fine last night.,It was fine last night.,en,536.06,537.50,asr,,536.06,537.50
+086906-s152,Speaker 4,v'eh braew riyr,V'eh braew riyr.,,541.80,542.97,asr,91,541.80,542.97
+086906-s153,Speaker 5,v'eh braew riyr,V'eh braew riyr.,,544.38,545.58,asr,94,544.38,545.58
+086906-s154,Speaker 5,"Yes, I enjoyed it very much, thank you.","Yes, I enjoyed it very much, thank you.",en,546.95,549.08,asr,,546.95,549.08
+086906-s155,Speaker 3,It was really interesting.,It was really interesting.,en,548.80,550.42,asr,,548.80,550.42
+086906-s156,Speaker 4,ren mee goaill soylley mooar jeh,Ren mee goaill soylley mooar jeh?,,559.83,561.99,asr,94,559.83,561.99
+086906-s157,Speaker 6,gura mie ayd,Gura mie ayd?,,561.90,562.62,asr,90,561.90,562.62
+086906-s158,Speaker 6,v'eh feer symoil,V'eh feer symoil.,,562.74,563.73,asr,87,562.74,563.73
+086906-s159,Speaker 2,ren mee goaill soylley mooar jeh,Ren mee goaill soylley mooar jeh.,,565.17,567.57,asr,94,565.17,567.57
+086906-s160,Speaker 2,gura mie ayd,Gura mie ayd.,,567.75,568.32,asr,97,567.75,568.32
+086906-s161,Speaker 2,v'eh feer symoil,V'eh feer symoil.,,568.65,569.55,asr,96,568.65,569.55
+086906-s162,Speaker 2,"Right, the way I want you to say words","Right, the way I want you to say words",en,570.94,573.04,asr,,570.94,573.04
+086906-s163,Speaker 5,as,As,,573.20,573.59,asr,37,573.20,573.59
+086906-s164,Speaker 3,focklyn,Focklyn.,,575.05,575.71,asr,88,575.05,575.71
+086906-s165,Speaker 3,focklyn,Focklyn,,577.08,577.74,asr,90,577.08,577.74
+086906-s166,Speaker 3,words.,words.,en,579.14,579.74,asr,68,579.14,579.74
+086906-s167,Speaker 4,focklyn,Focklyn,,582.75,583.47,asr,66,582.75,583.47
+086906-s168,Speaker 3,focklyn,Focklyn,,584.87,585.53,asr,89,584.87,585.53
+086906-s169,Speaker 3,I like other words.,I like other words.,en,586.91,588.08,asr,,586.91,588.08
+086906-s170,Speaker 4,s'mie lhiam focklyn elley,"S'mie lhiam, focklyn elley.",,592.58,594.35,asr,93,592.58,594.35
+086906-s171,Speaker 3,s'mie lhiam focklyn elley,S'mie lhiam focklyn elley.,,595.72,597.07,asr,94,595.72,597.07
+086906-s172,Speaker 3,Enough words.,Enough words.,en,598.38,599.49,asr,,598.38,599.49
+086906-s173,Speaker 4,focklyn dy liooar,Focklyn dy liooar.,,603.23,604.31,asr,84,603.23,604.31
+086906-s174,Speaker 3,focklyn dy liooar,Focklyn dy liooar.,,605.68,606.85,asr,91,605.68,606.85
+086906-s175,Speaker 3,Enough words in Manx.,Enough words in Manx.,en,608.12,609.29,asr,,608.12,609.29
+086906-s176,Speaker 4,focklyn dy liooar ayns gaelg,Focklyn dy liooar ayns Gaelg.,,614.45,616.40,asr,92,614.45,616.40
+086906-s177,Speaker 3,focklyn dy liooar ayns gaelg,Focklyn dy liooar ayns Gaelg.,,617.73,619.26,asr,95,617.73,619.26
+086906-s178,Speaker 3,I can remember enough words.,I can remember enough words.,en,620.64,622.56,asr,,620.64,622.56
+086906-s179,Speaker 4,foddym cooinaghtyn dy liooar,Foddym cooinaghtyn dy liooar.,,628.12,630.28,asr,92,628.12,630.28
+086906-s180,Speaker 3,foddym cooinaghtyn fockleyn dy liooar,Foddym cooinaghtyn fockleyn dy liooar.,,631.65,633.72,asr,87,631.65,633.72
+086906-s181,Speaker 3,I need to speak enough words.,I need to speak enough words.,en,635.07,636.72,asr,,635.07,636.72
+086906-s182,Speaker 4,ta mee feme loayrt,Ta mee feme loayrt.,,642.84,643.86,asr,92,642.84,643.86
+086906-s183,Speaker 4,focklyn dy liooar,Focklyn dy liooar.,,643.86,645.03,asr,77,643.86,645.03
+086906-s184,Speaker 3,ta mee feme loayrt,Ta mee feme loayrt.,,646.31,647.33,asr,81,646.31,647.33
+086906-s185,Speaker 3,focklyn dy liooar,Focklyn dy liooar.,,647.33,648.32,asr,94,647.33,648.32
+086906-s186,Speaker 3,I can remember enough words now and again.,I can remember enough words now and again.,en,649.56,651.57,asr,,649.56,651.57
+086906-s187,Speaker 4,foddym cooinaghtyn fockle,Foddym cooinaghtyn fockle,,659.17,660.97,asr,70,659.17,660.97
+086906-s188,Speaker 6,blein dy liooar nish as reesht,Blein dy liooar nish as reesht.,,660.78,662.52,asr,79,660.78,662.52
+086906-s189,Speaker 2,foddym cooinaghtyn focklyn dy liooar nish as reesht,Foddym cooinaghtyn focklyn dy liooar nish as reesht.,,663.91,666.43,asr,91,663.91,666.43
+086906-s190,Speaker 3,Your coffee is without sugar.,Your coffee is without sugar.,en,667.79,669.32,asr,,667.79,669.32
+086906-s191,Speaker 4,ta'n caffee ad gyn shugyr,Ta'n caffee ad gyn shugyr.,,674.43,676.38,asr,89,674.43,676.38
+086906-s192,Speaker 3,ta'n gyn shugyr,Ta'n gyn shugyr.,,677.84,679.34,asr,90,677.84,679.34
+086906-s193,Speaker 3,One of them is fine.,One of them is fine.,en,680.62,681.88,asr,,680.62,681.88
+086906-s194,Speaker 4,ta nane jeu braew,Ta nane jeu braew.,,686.54,688.04,asr,95,686.54,688.04
+086906-s195,Speaker 3,ta nane jeu braew,Ta nane jeu braew.,,689.51,690.71,asr,92,689.51,690.71
+086906-s196,Speaker 3,A few words in Manx.,A few words in Manx.,en,691.97,693.11,asr,,691.97,693.11
+086906-s197,Speaker 4,ayns gaelg,Ayns Gaelg.,,699.76,700.46,asr,97,699.76,700.46
+086906-s198,Speaker 3,kuse dy ockleyn ayns gaelg,Kuse dy ockleyn ayns Gaelg.,,701.83,703.27,asr,92,701.83,703.27
+086906-s199,Speaker 3,A glass of water.,A glass of water.,en,704.60,705.71,asr,,704.60,705.71
+086906-s200,Speaker 4,gless dy ushtey,Gless dy ushtey.,,710.00,711.17,asr,71,710.00,711.17
+086906-s201,Speaker 3,gless,Gless,,712.53,712.92,asr,34,712.53,712.92
+086906-s202,Speaker 5,ushtey,Ushtey.,,713.08,713.65,asr,93,713.08,713.65
+086906-s203,Speaker 5,"Right then, moving on.","Right then, moving on.",en,714.92,715.88,asr,,714.92,715.88
+086906-s204,Speaker 5,"For different, I want you to say,","For different, I want you to say,",en,716.12,717.92,asr,,716.12,717.92
+086906-s205,Speaker 5,anchasley,Anchasley.,,719.31,720.21,asr,93,719.31,720.21
+086906-s206,Speaker 3,anchasley,Anchasley.,,721.56,722.52,asr,90,721.56,722.52
+086906-s207,Speaker 3,Difference.,Difference.,en,723.79,724.27,asr,45,723.79,724.27
+086906-s208,Speaker 4,anchasley,Anchasley.,,727.70,728.60,asr,60,727.70,728.60
+086906-s209,Speaker 3,anchasley,Anchasley.,,730.01,730.91,asr,91,730.01,730.91
+086906-s210,Speaker 3,It was a little different.,It was a little different.,en,732.28,733.51,asr,,732.28,733.51
+086906-s211,Speaker 4,v'eh beggan anchasley,V'eh beggan anchasley.,,737.91,739.38,asr,94,737.91,739.38
+086906-s212,Speaker 3,v'eh beggan anchasley,V'eh beggan anchasley.,,740.82,742.32,asr,93,740.82,742.32
+086906-s213,Speaker 3,You need different words.,You need different words.,en,743.59,744.82,asr,,743.59,744.82
+086906-s214,Speaker 4,ta'n focklyn anchasley,Ta'n focklyn anchasley.,,750.06,752.13,asr,74,750.06,752.13
+086906-s215,Speaker 3,t'ou v'eh focklyn anchasley,"T'ou, v'eh focklyn anchasley.",,753.53,755.24,asr,76,753.53,755.24
+086906-s216,Speaker 3,I need different words.,I need different words.,en,756.49,757.96,asr,,756.49,757.96
+086906-s217,Speaker 4,ta mee feme focklyn anchasley,Ta mee feme focklyn anchasley.,,763.46,765.55,asr,85,763.46,765.55
+086906-s218,Speaker 3,ta mee feme focklyn anchasley,Ta mee feme focklyn anchasley.,,766.93,768.88,asr,91,766.93,768.88
+086906-s219,Speaker 3,Can I get different words?,Can I get different words?,en,770.10,771.63,asr,,770.10,771.63
+086906-s220,Speaker 4,noddym geddyn focklyn anchasley,Noddym geddyn focklyn anchasley.,,777.11,779.27,asr,78,777.11,779.27
+086906-s221,Speaker 3,noddym geddyn focklyn anchasley,Noddym geddyn focklyn anchasley.,,780.67,782.47,asr,89,780.67,782.47
+086906-s222,Speaker 3,Do you want different words?,Do you want different words?,en,783.80,785.18,asr,,783.80,785.18
+086906-s223,Speaker 4,vel oo geearree focklyn anchasley,Vel oo geearree focklyn anchasley?,,790.57,792.70,asr,88,790.57,792.70
+086906-s224,Speaker 3,vel oo geearree focklyn anchasley,Vel oo geearree focklyn anchasley?,,794.02,795.91,asr,91,794.02,795.91
+086906-s225,Speaker 3,I still need different words.,I still need different words.,en,797.21,798.95,asr,,797.21,798.95
+086906-s226,Speaker 4,ta mee foast focklyn anchasley,Ta mee foast focklyn anchasley.,,805.41,807.93,asr,85,805.41,807.93
+086906-s227,Speaker 3,ta mee foast focklyn anchasley,Ta mee foast focklyn anchasley.,,809.29,811.48,asr,95,809.29,811.48
+086906-s228,Speaker 3,I can remember enough.,I can remember enough.,en,812.63,813.86,asr,,812.63,813.86
+086906-s229,Speaker 4,foddym cooinaghtyn dy liooar,Foddym cooinaghtyn dy liooar.,,818.47,820.36,asr,87,818.47,820.36
+086906-s230,Speaker 3,foddym cooinaghtyn dy liooar,Foddym cooinaghtyn dy liooar.,,821.62,823.06,asr,92,821.62,823.06
+086906-s231,Speaker 3,A large glass of water.,A large glass of water.,en,824.41,825.79,asr,,824.41,825.79
+086906-s232,Speaker 4,glass mooar dy ushtey,Glass mooar dy ushtey.,,829.90,831.46,asr,80,829.90,831.46
+086906-s233,Speaker 3,glare smoo dy ushtey,Glare smoo dy ushtey.,,832.85,834.08,asr,88,832.85,834.08
+086906-s234,Speaker 3,You are ready.,You are ready.,en,835.34,836.15,asr,,835.34,836.15
+086906-s235,Speaker 4,t'ou aarloo,T'ou aarloo.,,839.51,840.36,asr,50,839.51,840.36
+086906-s236,Speaker 3,t'ou aarloo,T'ou aarloo.,,841.78,842.62,asr,84,841.78,842.62
+086906-s237,Speaker 3,Do you want a cup of coffee or tea?,Do you want a cup of coffee or tea?,en,843.95,845.57,asr,,843.95,845.57
+086906-s238,Speaker 4,vel oo geearree cappan dy chaffee ny teh,Vel oo geearree cappan dy chaffee ny teh?,,851.93,854.48,asr,85,851.93,854.48
+086906-s239,Speaker 5,vel oo geearree cappan dy chaffee ny tey,Vel oo geearree cappan dy chaffee ny tey?,,855.90,857.76,asr,92,855.90,857.76
+086906-s240,Speaker 5,So I was speaking with someone in the pub last night,So I was speaking with someone in the pub last night,en,859.17,861.21,asr,,859.17,861.21
+086906-s241,Speaker 3,Who said that she wanted to learn Manx too.,Who said that she wanted to learn Manx too.,en,860.81,863.45,asr,,860.81,863.45
+086906-s242,Speaker 4,myr shen va mee loayrt,Myr shen va mee loayrt,,877.85,879.20,asr,85,877.85,879.20
+086906-s243,Speaker 6,loayrt rish ayns y thie-lhionney ram dooys dy vel oo geearree gynsagh gaelg neesht,"Loayrt rish ayns y thie-lhionney ram, dooys dy vel oo geearree gynsagh Gaelg neesht.",,878.80,884.80,asr,87,878.80,884.80
+086906-s244,Speaker 2,myr shen va mee loayrt rish ayns y thie-lhionney riyr dooyrt eh geearree gynsaghey gaelg neesht,"Myr shen va mee loayrt rish ayns y thie-lhionney riyr, dooyrt eh, geearree gynsaghey Gaelg neesht.",,886.16,892.67,asr,92,886.16,892.67
+086906-s245,Speaker 3,I'll ask you something in Manx now.,I'll ask you something in Manx now.,en,894.05,895.67,asr,,894.05,895.67
+086906-s246,Speaker 4,neeym briaght jeed ayns gaelg nish,Neeym briaght jeed ayns Gaelg nish.,,902.52,905.34,asr,95,902.52,905.34
+086906-s247,Speaker 2,neeym briaght jeed red ennagh ayns gaelg nish,Neeym briaght jeed red ennagh ayns Gaelg nish.,,906.58,909.25,asr,92,906.58,909.25
+086906-s248,Speaker 2,"OK, now moving on, I'd like you to say 'yet' like this:","OK, now moving on, I'd like you to say 'yet' like this:",en,910.61,914.33,asr,,910.61,914.33
+086906-s249,Speaker 3,foast foast,"Foast, foast",,915.68,917.93,asr,69,915.68,917.93
+086906-s250,Speaker 3,yet.,yet.,en,919.29,919.65,asr,76,919.29,919.65
+086906-s251,Speaker 4,foast,Foast.,,922.86,923.46,asr,65,922.86,923.46
+086906-s252,Speaker 3,foast,Foast.,,924.86,925.28,asr,61,924.86,925.28
+086906-s253,Speaker 3,I'm not bothered yet.,I'm not bothered yet.,en,926.67,927.66,asr,,926.67,927.66
+086906-s254,Speaker 4,cha nel mee boirit foast,Cha nel mee boirit foast.,,931.89,933.42,asr,92,931.89,933.42
+086906-s255,Speaker 3,cha nel oo boirit foast,Cha nel oo boirit foast.,,934.81,936.10,asr,84,934.81,936.10
+086906-s256,Speaker 3,I'm not sure yet.,I'm not sure yet.,en,937.45,938.41,asr,,937.45,938.41
+086906-s257,Speaker 4,cha nel mee shickyr foast,Cha nel mee shickyr foast.,,942.67,944.08,asr,95,942.67,944.08
+086906-s258,Speaker 3,cha nel mee shickyr foast,Cha nel mee shickyr foast.,,945.50,946.55,asr,96,945.50,946.55
+086906-s259,Speaker 3,I'm trying still.,I'm trying still.,en,948.05,949.16,asr,,948.05,949.16
+086906-s260,Speaker 4,ta mee prowal first,Ta mee prowal first.,mixed,953.23,954.64,asr,91,953.23,954.64
+086906-s261,Speaker 3,ta mee braew foast,Ta mee braew foast.,,956.04,957.18,asr,86,956.04,957.18
+086906-s262,Speaker 3,I'm still learning.,I'm still learning.,en,958.64,959.72,asr,,958.64,959.72
+086906-s263,Speaker 4,ta mee gynsagh,Ta mee gynsagh.,,964.10,965.60,asr,96,964.10,965.60
+086906-s264,Speaker 3,ta mee foast gynsagh,Ta mee foast gynsagh.,,967.10,968.42,asr,92,967.10,968.42
+086906-s265,Speaker 3,I don't want different words yet.,I don't want different words yet.,en,969.75,971.43,asr,,969.75,971.43
+086906-s266,Speaker 4,cha nel mee geearree fo,Cha nel mee geearree fo.,,977.57,979.07,asr,89,977.57,979.07
+086906-s267,Speaker 6,boggyl anchasley foast,Boggyl Anchasley foast.,,978.72,980.46,asr,68,978.72,980.46
+086906-s268,Speaker 5,cha nel mee geearree focklyn anchasley fo,Cha nel mee geearree focklyn Anchasley fo.,,981.79,984.01,asr,77,981.79,984.01
+086906-s269,Speaker 2,I don't know how to say,I don't know how to say,en,985.63,987.19,asr,,985.63,987.19
+086906-s270,Speaker 3,Say enough different words yet.,Say enough different words yet.,en,986.72,988.70,asr,,986.72,988.70
+086906-s271,Speaker 4,cha kys dy hraa fockle,Cha kys dy hraa fockle,,997.98,1000.02,asr,75,997.98,1000.02
+086906-s272,Speaker 6,anchasley dy liooar foast,Anchasley dy liooar foast.,,999.73,1001.89,asr,84,999.73,1001.89
+086906-s273,Speaker 2,cha kys dy ghra focklyn cadley dy liooar,Cha kys dy ghra focklyn cadley dy liooar,,1003.29,1006.92,asr,91,1003.29,1006.92
+086906-s274,Speaker 3,Difference.,Difference.,en,1008.68,1009.16,asr,49,1008.68,1009.16
+086906-s275,Speaker 4,anchasley,Anchasley.,,1012.60,1013.53,asr,63,1012.60,1013.53
+086906-s276,Speaker 3,anchasley,Anchasley.,,1014.93,1015.89,asr,93,1014.93,1015.89
+086906-s277,Speaker 3,Do you like tea?,Do you like tea?,en,1017.25,1018.37,asr,,1017.25,1018.37
+086906-s278,Speaker 4,mie lhiat,Mie lhiat?,,1022.59,1023.22,asr,96,1022.59,1023.22
+086906-s279,Speaker 4,ta,Ta,,1023.22,1023.43,asr,42,1023.22,1023.43
+086906-s280,Speaker 3,mie lhiat,Mie lhiat.,,1025.12,1025.51,asr,97,1025.12,1025.51
+086906-s281,Speaker 3,tey,Tey.,,1025.51,1025.93,asr,75,1025.51,1025.93
+086906-s282,Speaker 3,It was fine last night.,It was fine last night.,en,1027.29,1028.73,asr,,1027.29,1028.73
+086906-s283,Speaker 4,v'eh braew riyr,V'eh braew riyr.,,1033.08,1034.19,asr,93,1033.08,1034.19
+086906-s284,Speaker 3,v'eh braew riyr,V'eh braew riyr.,,1035.63,1036.89,asr,94,1035.63,1036.89
+086906-s285,Speaker 3,A few words in Manx.,A few words in Manx.,en,1038.18,1039.32,asr,,1038.18,1039.32
+086906-s286,Speaker 4,kuse dy ockleyn ayns gaelg,Kuse dy ockleyn ayns Gaelg.,,1044.85,1046.65,asr,78,1044.85,1046.65
+086906-s287,Speaker 3,kuse dy ockleyn ayns gaelg,Kuse dy ockleyn ayns Gaelg.,,1048.05,1049.46,asr,93,1048.05,1049.46
+086906-s288,Speaker 3,What would you like?,What would you like?,en,1050.80,1051.79,asr,,1050.80,1051.79
+086906-s289,Speaker 4,cre by vie lhiat,Cre by vie lhiat?,,1056.02,1057.25,asr,94,1056.02,1057.25
+086906-s290,Speaker 3,cre by vie lhiat,Cre by vie lhiat?,,1058.65,1059.64,asr,96,1058.65,1059.64
+086906-s291,Speaker 3,Yes please.,Yes please.,en,1061.01,1061.70,asr,66,1061.01,1061.70
+086906-s292,Speaker 3,That will be great.,That will be great.,en,1061.94,1062.78,asr,60,1061.94,1062.78
+086906-s293,Speaker 4,ta my saillt feer,Ta my saillt feer,,1069.49,1070.87,asr,79,1069.49,1070.87
+086906-s294,Speaker 6,shen yindyssagh,Shen yindyssagh.,,1070.90,1072.25,asr,56,1070.90,1072.25
+086906-s295,Speaker 5,ta my saillt veagh shen yindyssagh,Ta my saillt veagh shen yindyssagh.,,1073.64,1076.10,asr,91,1073.64,1076.10
+086906-s296,Speaker 3,But I don't need to worry about making mistakes.,But I don't need to worry about making mistakes.,en,1077.26,1079.48,asr,,1077.26,1079.48
+086906-s297,Speaker 4,agh cha lhiass da ny,Agh cha lhiass da ny,,1086.76,1087.99,asr,68,1086.76,1087.99
+086906-s298,Speaker 6,mychione jannoo marranyn,Mychione jannoo marranyn.,,1087.89,1089.33,asr,91,1087.89,1089.33
+086906-s299,Speaker 2,agh cha lhiass dou burroo mychione jannoo marranyn,Agh cha lhiass dou burroo mychione jannoo marranyn.,,1090.72,1093.69,asr,89,1090.72,1093.69
+086906-s300,Speaker 2,"No, I didn't watch","No, I didn't watch",en,1095.00,1096.23,asr,,1095.00,1096.23
+086906-s301,Speaker 3,"Watch it, but I watched a bit of television.","Watch it, but I watched a bit of television.",en,1095.85,1097.62,asr,,1095.85,1097.62
+086906-s302,Speaker 4,cha ren cha ren mee jeeaghyn er,"Cha ren, cha ren mee jeeaghyn er.",,1107.47,1110.14,asr,77,1107.47,1110.14
+086906-s303,Speaker 6,agh ren mee jeeaghyn er yn chellveeish,Agh ren mee jeeaghyn er yn chellveeish.,,1109.72,1112.39,asr,94,1109.72,1112.39
+086906-s304,Speaker 2,cha ren cha ren mee jeeaghyn er agh jeeaghyn er yn chellveeish,"Cha ren, cha ren mee jeeaghyn er, agh jeeaghyn er yn chellveeish.",,1113.73,1118.17,asr,83,1113.73,1118.17
+086906-s305,Speaker 2,"Right then, moving on, for easy, I want you to say...","Right then, moving on, for easy, I want you to say...",en,1119.55,1122.88,asr,,1119.55,1122.88
+086906-s306,Speaker 5,aashagh,Aashagh.,,1124.28,1124.94,asr,92,1124.28,1124.94
+086906-s307,Speaker 3,aashagh,"Aashagh,",,1126.23,1126.86,asr,86,1126.23,1126.86
+086906-s308,Speaker 3,eeasee,eeasee.,mixed,1128.17,1128.84,asr,45,1128.17,1128.84
+086906-s309,Speaker 4,aashagh,Aashagh.,,1132.28,1133.06,asr,22,1132.28,1133.06
+086906-s310,Speaker 3,aashagh,Aashagh.,,1134.43,1135.10,asr,81,1134.43,1135.10
+086906-s311,Speaker 3,It is easy enough.,It is easy enough.,en,1136.38,1137.40,asr,,1136.38,1137.40
+086906-s312,Speaker 4,t'eh aashagh dy liooar,T'eh aashagh dy liooar.,,1141.83,1143.24,asr,95,1141.83,1143.24
+086906-s313,Speaker 3,t'eh aashagh dy liooar,T'eh aashagh dy liooar.,,1144.65,1145.88,asr,94,1144.65,1145.88
+086906-s314,Speaker 3,It was easy enough.,It was easy enough.,en,1147.16,1148.27,asr,,1147.16,1148.27
+086906-s315,Speaker 4,v'eh aashagh dy liooar,V'eh aashagh dy liooar.,,1152.71,1154.06,asr,94,1152.71,1154.06
+086906-s316,Speaker 3,ve aashagh dy liooar,Ve Aashagh dy liooar.,,1155.46,1156.90,asr,85,1155.46,1156.90
+086906-s317,Speaker 3,It is easy to tell you.,It is easy to tell you.,en,1158.16,1159.45,asr,,1158.16,1159.45
+086906-s318,Speaker 4,t'eh aashagh dy insh dhyt,T'eh aashagh dy insh dhyt.,,1164.51,1166.31,asr,93,1164.51,1166.31
+086906-s319,Speaker 3,t'eh aashagh dy insh dhyt,T'eh aashagh dy insh dhyt.,,1167.70,1169.17,asr,95,1167.70,1169.17
+086906-s320,Speaker 3,It was easy for a while.,It was easy for a while.,en,1170.58,1171.93,asr,,1170.58,1171.93
+086906-s321,Speaker 4,v'eh aashagh rish tammylt,V'eh aashagh rish tammylt.,,1177.20,1178.94,asr,92,1177.20,1178.94
+086906-s322,Speaker 3,v'eh aashagh rish tammylt,V'eh aashagh rish tammylt.,,1180.34,1181.78,asr,94,1180.34,1181.78
+086906-s323,Speaker 3,I think that he was easy.,I think that he was easy.,en,1183.19,1184.87,asr,,1183.19,1184.87
+086906-s324,Speaker 4,er lhiam dy row eh aashagh,Er lhiam dy row eh aashagh.,,1190.16,1192.14,asr,88,1190.16,1192.14
+086906-s325,Speaker 3,erlhiam nagh row eh aashagh,Erlhiam nagh row eh aashagh.,,1193.50,1194.91,asr,83,1193.50,1194.91
+086906-s326,Speaker 3,It is still easy enough.,It is still easy enough.,en,1196.28,1197.45,asr,,1196.28,1197.45
+086906-s327,Speaker 4,t'eh foast,T'eh foast.,,1202.20,1202.81,asr,90,1202.20,1202.81
+086906-s328,Speaker 4,aashagh dy liooar,Aashagh dy liooar.,,1202.89,1204.07,asr,97,1202.89,1204.07
+086906-s329,Speaker 3,t'eh foast,T'eh foast.,,1205.35,1205.95,asr,92,1205.35,1205.95
+086906-s330,Speaker 3,aashagh dy liooar,Aashagh dy liooar.,,1206.01,1207.03,asr,97,1206.01,1207.03
+086906-s331,Speaker 3,Yet,Yet,en,1208.31,1208.67,asr,76,1208.31,1208.67
+086906-s332,Speaker 4,foast,Foast,,1211.88,1212.48,asr,55,1211.88,1212.48
+086906-s333,Speaker 3,foast,Foast.,,1213.85,1214.30,asr,57,1213.85,1214.30
+086906-s334,Speaker 3,I'm trying still.,I'm trying still.,en,1215.76,1216.84,asr,,1215.76,1216.84
+086906-s335,Speaker 4,ta mee prowal foast,Ta mee prowal foast.,,1220.91,1222.35,asr,93,1220.91,1222.35
+086906-s336,Speaker 3,ta mee prowal foast,Ta mee prowal foast.,,1223.76,1224.87,asr,84,1223.76,1224.87
+086906-s337,Speaker 3,It was a little different.,It was a little different.,en,1226.27,1227.53,asr,,1226.27,1227.53
+086906-s338,Speaker 4,v'eh beggan anchasley,V'eh beggan anchasley.,,1231.89,1233.39,asr,94,1231.89,1233.39
+086906-s339,Speaker 3,v'eh beggan anchasley,V'eh beggan anchasley.,,1234.81,1236.34,asr,89,1234.81,1236.34
+086906-s340,Speaker 3,A glass of water.,A glass of water.,en,1237.55,1238.65,asr,,1237.55,1238.65
+086906-s341,Speaker 4,gless dy ushtey,Gless dy ushtey.,,1242.99,1244.13,asr,74,1242.99,1244.13
+086906-s342,Speaker 3,gless dy ushtey,Gless dy ushtey.,,1245.49,1246.60,asr,91,1245.49,1246.60
+086906-s343,Speaker 3,One of them is fine.,One of them is fine.,en,1247.92,1249.15,asr,,1247.92,1249.15
+086906-s344,Speaker 4,ta nane jeu braew,Ta nane jeu braew.,,1253.81,1255.31,asr,96,1253.81,1255.31
+086906-s345,Speaker 3,ta nane jeu braew,Ta nane jeu braew.,,1256.76,1257.96,asr,92,1256.76,1257.96
+086906-s346,Speaker 3,I like tea.,I like tea.,en,1259.26,1260.16,asr,,1259.26,1260.16
+086906-s347,Speaker 4,s'mie lhiam tey,"S'mie lhiam, tey.",,1264.68,1266.00,asr,84,1264.68,1266.00
+086906-s348,Speaker 3,s'mie lhiam tey,"S'mie lhiam, tey.",,1267.40,1268.39,asr,94,1267.40,1268.39
+086906-s349,Speaker 3,a thing,a thing,en,1269.64,1270.42,asr,,1269.64,1270.42
+086906-s350,Speaker 4,red,Red,,1273.73,1274.10,asr,61,1273.73,1274.10
+086906-s351,Speaker 3,red,Red.,,1275.66,1276.08,asr,76,1275.66,1276.08
+086906-s352,Speaker 3,I know an old man who wants to read that book too.,I know an old man who wants to read that book too.,en,1277.56,1280.77,asr,,1277.56,1280.77
+086906-s353,Speaker 4,shione dou shenn dooinney ta geearree,"Shione dou, Shenn dooinney ta geearree",,1289.69,1292.21,asr,85,1289.69,1292.21
+086906-s354,Speaker 6,yn lioar shen neesht,Yn lioar shen neesht.,,1291.71,1293.87,asr,93,1291.71,1293.87
+086906-s355,Speaker 2,shenn dooinney ta geearree lhaih yn lioar shen neesht,Shenn dooinney ta geearree lhaih yn lioar shen neesht.,,1295.34,1298.85,asr,96,1295.34,1298.85
+086906-s356,Speaker 2,"Okay, the way I want you to say it is fun is...","Okay, the way I want you to say it is fun is...",en,1300.25,1304.06,asr,,1300.25,1304.06
+086906-s357,Speaker 2,t'ee at,T'ee at.,mixed,1305.43,1306.06,asr,76,1305.43,1306.06
+086906-s358,Speaker 3,t'ee aitt,T'ee aitt.,,1307.52,1308.21,asr,56,1307.52,1308.21
+086906-s359,Speaker 3,It is fun.,It is fun.,en,1309.60,1310.35,asr,,1309.60,1310.35
+086906-s360,Speaker 4,t'ee atch,"T'ee, atch.",,1313.48,1314.35,asr,36,1313.48,1314.35
+086906-s361,Speaker 3,t'ee aitt,T'ee aitt.,,1315.74,1316.40,asr,64,1315.74,1316.40
+086906-s362,Speaker 3,"She is funny, I think.","She is funny, I think.",en,1317.79,1319.14,asr,,1317.79,1319.14
+086906-s363,Speaker 4,t'ee erlhiam,"T'ee, Erlhiam.",,1323.40,1324.66,asr,50,1323.40,1324.66
+086906-s364,Speaker 3,t'ee atchim lhiam,"T'ee atchim, lhiam.",,1326.05,1326.98,asr,68,1326.05,1326.98
+086906-s365,Speaker 3,"She is funny, isn't she?","She is funny, isn't she?",en,1328.33,1329.71,asr,,1328.33,1329.71
+086906-s366,Speaker 4,t'ee nagh vel,"T'ee, nagh vel.",,1333.93,1335.19,asr,91,1333.93,1335.19
+086906-s367,Speaker 3,t'ee adsyn nagh vel,"T'ee adsyn, nagh vel?",,1336.63,1337.65,asr,67,1336.63,1337.65
+086906-s368,Speaker 3,She's funny at the moment.,She's funny at the moment.,en,1338.91,1340.26,asr,,1338.91,1340.26
+086906-s369,Speaker 4,t'ee ec y traa t'ayn,T'ee ec y traa t'ayn.,,1345.04,1346.81,asr,89,1345.04,1346.81
+086906-s370,Speaker 3,ec y traa t'ayn,Ec y traa t'ayn.,,1348.74,1349.70,asr,96,1348.74,1349.70
+086906-s371,Speaker 3,"She is funny enough, isn't she?","She is funny enough, isn't she?",en,1351.30,1352.80,asr,,1351.30,1352.80
+086906-s372,Speaker 4,t'ee dy liooar nagh vel,"T'ee, dy liooar, nagh vel?",,1357.76,1359.50,asr,91,1357.76,1359.50
+086906-s373,Speaker 3,t'ee as dy liooar nagh vel,"T'ee, as dy liooar, nagh vel?",,1360.93,1362.31,asr,81,1360.93,1362.31
+086906-s374,Speaker 3,She is funny at the pub.,She is funny at the pub.,en,1363.65,1364.85,asr,,1363.65,1364.85
+086906-s375,Speaker 4,t'ee thie-lhionney,"T'ee, thie-lhionney.",,1369.51,1371.16,asr,75,1369.51,1371.16
+086906-s376,Speaker 3,t'ee aitt ec y thie-lhionney,T'ee aitt ec y thie-lhionney.,,1372.58,1373.95,asr,87,1372.58,1373.95
+086906-s377,Speaker 3,"Learning Manx isn't easy, but it is fun.","Learning Manx isn't easy, but it is fun.",en,1375.34,1377.92,asr,,1375.34,1377.92
+086906-s378,Speaker 4,cha nel gynsagh gaelg aashagh,Cha nel gynsagh Gaelg Aashagh.,,1384.75,1387.03,asr,92,1384.75,1387.03
+086906-s379,Speaker 4,cannastee ad,Cannastee ad.,,1387.09,1387.81,asr,21,1387.09,1387.81
+086906-s380,Speaker 5,cha nel gynsagh gaelgaashagh as,Cha nel gynsagh Gaelgaashagh as.,,1389.61,1391.50,asr,75,1389.61,1391.50
+086906-s381,Speaker 3,agh t'ee at,Agh t'ee at,,1391.34,1392.09,asr,58,1391.34,1392.09
+086906-s382,Speaker 3,Easy.,Easy.,en,1393.26,1393.77,asr,,1393.26,1393.77
+086906-s383,Speaker 4,aashagh,Aashagh.,,1397.38,1398.13,asr,15,1397.38,1398.13
+086906-s384,Speaker 3,aashagh,Aashagh.,,1399.54,1400.17,asr,82,1399.54,1400.17
+086906-s385,Speaker 3,It is easy enough.,It is easy enough.,en,1401.48,1402.47,asr,,1401.48,1402.47
+086906-s386,Speaker 4,t'eh aashagh dy liooar,T'eh aashagh dy liooar.,,1406.92,1408.33,asr,95,1406.92,1408.33
+086906-s387,Speaker 3,t'eh aashagh dy liooar,T'eh aashagh dy liooar.,,1409.70,1410.93,asr,96,1409.70,1410.93
+086906-s388,Speaker 3,Do you need more milk still?,Do you need more milk still?,en,1412.21,1413.68,asr,,1412.21,1413.68
+086906-s389,Speaker 4,vel oo ooilley bainney foast,Vel oo ooilley bainney foast?,,1419.52,1421.65,asr,85,1419.52,1421.65
+086906-s390,Speaker 3,vel oo tooilley bainney foast,Vel oo tooilley bainney foast?,,1423.10,1424.95,asr,91,1423.10,1424.95
+086906-s391,Speaker 3,I can remember enough words.,I can remember enough words.,en,1426.34,1428.29,asr,,1426.34,1428.29
+086906-s392,Speaker 4,foddym cooinaghtyn focklyn dy liooar,Foddym cooinaghtyn focklyn dy liooar.,,1433.85,1436.07,asr,88,1433.85,1436.07
+086906-s393,Speaker 3,foddym cooinaghtyn fockleyn dy liooar,Foddym cooinaghtyn fockleyn dy liooar.,,1437.36,1439.40,asr,87,1437.36,1439.40
+086906-s394,Speaker 3,A glass of water.,A glass of water.,en,1440.75,1441.83,asr,,1440.75,1441.83
+086906-s395,Speaker 4,gless dy ushtey,Gless dy ushtey.,,1446.18,1447.32,asr,71,1446.18,1447.32
+086906-s396,Speaker 3,gless dy ushtey,Gless dy ushtey.,,1448.72,1449.80,asr,88,1448.72,1449.80
+086906-s397,Speaker 3,That's interesting.,That's interesting.,en,1451.12,1451.96,asr,,1451.12,1451.96
+086906-s398,Speaker 3,I've got a friend who's going to practice speaking Manx.,I've got a friend who's going to practice speaking Manx.,en,1452.09,1454.42,asr,,1452.09,1454.42
+086906-s399,Speaker 4,ta shen symoil,Ta shen symoil.,,1464.40,1465.54,asr,94,1464.40,1465.54
+086906-s400,Speaker 4,ta,Ta.,,1465.69,1466.23,asr,80,1465.69,1466.23
+086906-s401,Speaker 6,ta goll dy chliaghtey loayrt gaelg,Ta Goll dy chliaghtey loayrt Gaelg.,,1465.78,1468.78,asr,91,1465.78,1468.78
+086906-s402,Speaker 2,ta shen symoil ta,Ta shen symoil ta.,,1470.18,1472.01,asr,95,1470.18,1472.01
+086906-s403,Speaker 2,goll dy cliaghtey loayrt gaelg,Goll dy cliaghtey loayrt Gaelg.,,1472.58,1474.32,asr,95,1472.58,1474.32
+086906-s404,Speaker 3,I think that you're doing very well.,I think that you're doing very well.,en,1475.66,1477.43,asr,,1475.66,1477.43
+086906-s405,Speaker 4,er lhiam dy vel eh jannoo feer vie,Er lhiam dy vel eh jannoo feer vie.,,1483.22,1485.33,asr,91,1483.22,1485.33
+086906-s406,Speaker 2,erlhiam dy vel oo jannoo feer vie,Erlhiam dy vel oo jannoo feer vie.,,1486.74,1488.99,asr,92,1486.74,1488.99
+086906-s407,Speaker 2,"OK, now moving on, let's get you using to talk to, which is...","OK, now moving on, let's get you using to talk to, which is...",en,1490.75,1495.43,asr,,1490.75,1495.43
+086906-s408,Speaker 3,loayrt rish,Loayrt rish.,,1496.84,1497.65,asr,64,1496.84,1497.65
+086906-s409,Speaker 3,dy loayrt rish,Dy loayrt rish.,,1499.02,1499.86,asr,92,1499.02,1499.86
+086906-s410,Speaker 3,to talk to.,to talk to.,en,1501.21,1501.81,asr,,1501.21,1501.81
+086906-s411,Speaker 4,dy loayrt rish,Dy loayrt rish.,,1505.79,1506.84,asr,90,1505.79,1506.84
+086906-s412,Speaker 3,dy loayrt rish,Dy loayrt rish.,,1508.22,1509.06,asr,89,1508.22,1509.06
+086906-s413,Speaker 3,I'm going to talk to him.,I'm going to talk to him.,en,1510.44,1511.52,asr,,1510.44,1511.52
+086906-s414,Speaker 4,ta mee goll dy loayrt rish,Ta mee goll dy loayrt rish.,,1516.35,1518.03,asr,94,1516.35,1518.03
+086906-s415,Speaker 3,ta mee goll dy loayrt rish,Ta mee goll dy loayrt rish.,,1519.39,1520.71,asr,96,1519.39,1520.71
+086906-s416,Speaker 3,I was going to talk to him.,I was going to talk to him.,en,1522.01,1523.48,asr,,1522.01,1523.48
+086906-s417,Speaker 4,vannee goll dy loayrt rish,Vannee goll dy loayrt rish.,,1527.81,1529.40,asr,90,1527.81,1529.40
+086906-s418,Speaker 3,va mee goll dy loayrt rish,Va mee goll dy loayrt rish.,,1530.78,1532.10,asr,95,1530.78,1532.10
+086906-s419,Speaker 3,It is easy to talk to him.,It is easy to talk to him.,en,1533.38,1534.73,asr,,1533.38,1534.73
+086906-s420,Speaker 4,t'eh aashagh dy loayr rish,T'eh aashagh dy loayr rish.,,1539.40,1541.33,asr,86,1539.40,1541.33
+086906-s421,Speaker 3,t'eh aashagh dy loayrt rish,T'eh aashagh dy loayrt rish.,,1542.63,1544.01,asr,82,1542.63,1544.01
+086906-s422,Speaker 3,I was trying to talk to him.,I was trying to talk to him.,en,1545.38,1546.85,asr,,1545.38,1546.85
+086906-s423,Speaker 4,va mee prowal dy loayr rish,Va mee prowal dy loayr rish.,,1552.11,1554.03,asr,81,1552.11,1554.03
+086906-s424,Speaker 3,ta mee prowal dy loayrt rish,Ta mee prowal dy loayrt rish.,,1555.40,1556.90,asr,94,1555.40,1556.90
+086906-s425,Speaker 3,When are you going to talk to him?,When are you going to talk to him?,en,1558.30,1559.95,asr,,1558.30,1559.95
+086906-s426,Speaker 4,cuin t'ou goll dy loayrt rish,Cuin t'ou goll dy loayrt rish?,,1564.94,1566.86,asr,90,1564.94,1566.86
+086906-s427,Speaker 3,cuin t'ou goll dy loayrt rish,Cuin t'ou goll dy loayrt rish?,,1568.18,1569.71,asr,94,1568.18,1569.71
+086906-s428,Speaker 3,I'm going to talk to him today.,I'm going to talk to him today.,en,1571.06,1572.50,asr,,1571.06,1572.50
+086906-s429,Speaker 4,ta mee goll dy loayrt rish jiu,Ta mee goll dy loayrt rish jiu.,,1577.90,1579.76,asr,95,1577.90,1579.76
+086906-s430,Speaker 3,ta mee goll dy loayrt rish jiu,Ta mee goll dy loayrt rish jiu.,,1581.15,1582.74,asr,95,1581.15,1582.74
+086906-s431,Speaker 3,It is fun.,It is fun.,en,1584.05,1584.77,asr,,1584.05,1584.77
+086906-s432,Speaker 3,t'ee,"T'ee,",,1587.91,1588.15,asr,59,1587.91,1588.15
+086906-s433,Speaker 3,t'ee aitt,t'ee aitt.,,1590.19,1590.86,asr,56,1590.19,1590.86
+086906-s434,Speaker 3,"She is funny, I think.","She is funny, I think.",en,1592.26,1593.58,asr,,1592.26,1593.58
+086906-s435,Speaker 4,t'ee erlhiam,"T'ee, Erlhiam.",,1597.86,1599.12,asr,56,1597.86,1599.12
+086906-s436,Speaker 3,t'ee atchim lhiam,"T'ee, atchim lhiam.",,1600.49,1601.42,asr,62,1600.49,1601.42
+086906-s437,Speaker 3,"She is funny, isn't she?","She is funny, isn't she?",en,1602.82,1604.20,asr,,1602.82,1604.20
+086906-s438,Speaker 4,t'ee nagh vel,"T'ee, Nagh vel.",,1608.42,1609.68,asr,92,1608.42,1609.68
+086906-s439,Speaker 3,t'ee adsyn nagh vel,T'ee adsyn nagh vel?,,1611.10,1612.06,asr,70,1611.10,1612.06
+086906-s440,Speaker 3,A large glass of water without sugar.,A large glass of water without sugar.,en,1613.38,1615.31,asr,,1613.38,1615.31
+086906-s441,Speaker 4,gless mooar dy ushtey gyn shugyr,Gless mooar dy ushtey gyn shugyr.,,1620.79,1623.01,asr,76,1620.79,1623.01
+086906-s442,Speaker 3,blaa smoo dy ushtey gyn shugyr,Blaa smoo dy ushtey gyn shugyr.,,1624.39,1626.43,asr,81,1624.39,1626.43
+086906-s443,Speaker 3,It was a little different.,It was a little different.,en,1627.76,1628.99,asr,,1627.76,1628.99
+086906-s444,Speaker 4,v'eh beggan anchasley,V'eh beggan anchasley.,,1633.38,1634.88,asr,93,1633.38,1634.88
+086906-s445,Speaker 3,v'eh beggan anchasley,V'eh beggan anchasley.,,1636.30,1637.83,asr,91,1636.30,1637.83
+086906-s446,Speaker 3,A few words in Manx.,A few words in Manx.,en,1639.05,1640.19,asr,,1639.05,1640.19
+086906-s447,Speaker 4,kuse dy ockleyn ayns gaelg,Kuse dy ockleyn ayns Gaelg?,,1645.73,1647.53,asr,77,1645.73,1647.53
+086906-s448,Speaker 3,kuse dy ockleyn ayns gaelg,Kuse dy ockleyn ayns Gaelg.,,1648.92,1650.33,asr,93,1648.92,1650.33
+086906-s449,Speaker 3,"No, thank you.","No, thank you.",en,1651.70,1652.48,asr,,1651.70,1652.48
+086906-s450,Speaker 3,I'm not thirsty.,I'm not thirsty.,en,1652.48,1653.53,asr,,1652.48,1653.53
+086906-s451,Speaker 4,cha nel gura mie ayd cha nel orrym,"Cha nel, gura mie ayd, Cha nel orrym.",,1660.07,1662.64,asr,96,1660.07,1662.64
+086906-s452,Speaker 5,cha nel gura mie ayd,"Cha nel, gura mie ayd.",,1663.71,1664.91,asr,97,1663.71,1664.91
+086906-s453,Speaker 5,cha nel paays orrym,Cha nel paays orrym.,,1665.15,1666.14,asr,90,1665.15,1666.14
+086906-s454,Speaker 3,Everyone.,Everyone.,en,1667.53,1668.10,asr,,1667.53,1668.10
+086906-s455,Speaker 4,dagh ooilley pheiagh,Dagh ooilley pheiagh.,,1672.17,1673.49,asr,95,1672.17,1673.49
+086906-s456,Speaker 3,dy chooilley pheiagh,Dy chooilley pheiagh.,,1674.89,1675.91,asr,95,1674.89,1675.91
+086906-s457,Speaker 3,You speak it very well.,You speak it very well.,en,1677.32,1678.61,asr,,1677.32,1678.61
+086906-s458,Speaker 4,t'ou feer vie,T'ou feer vie.,,1683.31,1685.08,asr,87,1683.31,1685.08
+086906-s459,Speaker 2,t'ou loayrtee feer vie,T'ou loayrtee feer vie.,,1686.49,1687.96,asr,88,1686.49,1687.96
+086906-s460,Speaker 2,"At the risk of sounding like a broken record, if you haven't already taken the plunge to use your Manx in the wild,","At the risk of sounding like a broken record, if you haven't already taken the plunge to use your Manx in the wild,",en,1689.27,1694.61,asr,,1689.27,1694.61
+086906-s461,Speaker 2,you'll reap huge benefits if you set yourself the challenge of speaking Manx to someone for the first time tomorrow.,you'll reap huge benefits if you set yourself the challenge of speaking Manx to someone for the first time tomorrow.,en,1694.97,1700.61,asr,,1694.97,1700.61
+086906-s462,Speaker 2,"If you're already having fun with it, do come and let us know in the forum.","If you're already having fun with it, do come and let us know in the forum.",en,1701.49,1704.31,asr,,1701.49,1704.31
+086906-s463,Speaker 2,"And when you're ready, I'll see you in challenge four.","And when you're ready, I'll see you in challenge four.",en,1704.31,1706.95,asr,,1704.31,1706.95
+086906-s464,Speaker 2,fo reesht!,fo reesht!,,1706.95,1708.24,asr,88,1706.95,1708.24
+086906-s465,Speaker 1,she manninagh dooie eshyn as yn lhiat veggit ayns thieyn nagh,"She Manninagh dooie, eshyn as yn lhiat veggit ayns thieyn nagh",,1709.48,1712.39,asr,56,1709.48,1712.39
+086906-s466,Speaker 1,nee veg,nee veg.,,1713.44,1713.62,asr,48,1713.44,1713.62
+086906-s467,Speaker 1,she manninagh dooie eshyn as yn lhiat veggit ayns thieyn nagh nee veg,"She Manninagh dooie, eshyn as yn lhiat veggit ayns thieyn nagh nee veg.",,1714.13,1718.45,asr,55,1714.13,1718.45

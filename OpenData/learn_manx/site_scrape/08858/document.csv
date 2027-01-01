@@ -1,7 +1,16 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-08858-001,,vel oo gynsaghey gaelg vel oo gynsaghey gaelg,Vel oo gynsaghey Gaelg? Vel oo gynsaghey Gaelg?,0.88,6.76,asr,92,0.67,6.95
-08858-002,,cha nel mee gynsaghey gaelg not,Cha nel mee gynsaghey Gaelg? Not.,8.14,12.31,asr,88,7.90,12.56
-08858-003,,cha nel mee gynsaghey shen scammyltagh whooinney,"Cha nel mee gynsaghey. Shen scammyltagh whooinney,",14.38,19.12,asr,90,14.17,19.37
-08858-004,,shen scammyltagh whooinney,Shen scammyltagh whooinney.,22.93,24.88,asr,65,20.23,25.10
-08858-005,,t'ou kiart ghooinney t'ou kiart ghooinney,T'ou kiart ghooinney. T'ou kiart ghooinney.,26.14,32.41,asr,89,25.93,32.69
-08858-006,,gaelgaboo gaelgaboo,Gaelgaboo. Gaelgaboo,33.85,38.77,asr,38,33.61,39.05
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+08858-s001,,vel oo gynsaghey gaelg,Vel oo gynsaghey Gaelg?,,0.89,2.30,asr,95,0.89,2.30
+08858-s002,,Are you learning Manx?,Are you learning Manx?,en,3.39,4.65,asr,17,3.39,4.65
+08858-s003,,vel oo gynsaghey gaelg,Vel oo gynsaghey Gaelg?,,5.34,6.75,asr,79,5.34,6.75
+08858-s004,,cha nel mee gynsaghey gaelg,Cha nel mee gynsaghey Gaelg.,,8.13,10.47,asr,94,8.13,10.47
+08858-s005,,I am not learning Manx.,I am not learning Manx.,en,11.77,13.18,asr,,11.77,13.18
+08858-s006,,cha nel mee gynsaghey gaelg,Cha nel mee gynsaghey Gaelg.,,14.40,16.20,asr,96,14.40,16.20
+08858-s007,,shen scammyltagh whooinney,Shen scammyltagh Whooinney.,,17.19,19.11,asr,84,17.19,19.11
+08858-s008,,"That's a scandal, yes sir.","That's a scandal, yes sir.",en,20.26,21.97,asr,,20.26,21.97
+08858-s009,,shen scammyltagh whooinney,Shen scammyltagh Whooinney.,,22.91,24.89,asr,41,22.91,24.89
+08858-s010,,t'ou kiart whooinney,"T'ou kiart, Whooinney?",,26.14,27.67,asr,86,26.14,27.67
+08858-s011,,row,Row?,,29.32,29.56,asr,57,29.32,29.56
+08858-s012,,t'ou kiart ghooinney,T'ou kiart ghooinney?,,30.96,32.40,asr,91,30.96,32.40
+08858-s013,,Gaelgaboo?,Gaelgaboo?,en,33.86,34.73,asr,35,33.86,34.73
+08858-s014,,Hooray for Manx!,Hooray for Manx!,en,35.99,36.92,asr,,35.99,36.92
+08858-s015,,Gilgaboo!,Gilgaboo!,en,38.27,38.66,asr,,38.27,38.66

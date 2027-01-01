@@ -1,22 +1,57 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-083723-001,,by vie lhiat by vie lhiat,By vie lhiat? By vie lhiat,9.67,13.63,asr,94,9.43,13.82
-083723-002,,giu like this by vie lhiat shoh,giu? Like this. By vie lhiat shoh?,18.76,21.82,asr,86,18.73,22.04
-083723-003,,by vie lhiat shoh as shoh,"By vie lhiat shoh? As shoh,",24.01,31.69,asr,90,23.77,31.91
-083723-004,,y fer shoh y fer shen,"y fer shoh. Y fer shen,",35.02,42.22,asr,77,34.78,42.47
-083723-005,,y fer shen by vie lhiat y fer shoh,Y fer shen. By vie lhiat y fer shoh?,45.07,54.49,asr,94,44.80,54.71
-083723-006,,by vie lhiat y fer shoh by vie lhiat y fer shen,By vie lhiat y fer shoh? By vie lhiat y fer shen.,56.47,64.39,asr,92,56.20,64.58
-083723-007,,by vie lhiat y fer shen yn oyr dy,By vie lhiat y fer shen. Yn oyr dy,67.09,72.88,asr,74,66.85,73.04
-083723-008,,by vie lhiat by vie lhiat,by vie lhiat. By vie lhiat,85.00,89.35,asr,97,84.79,89.54
-083723-009,,tooilley tooilley,Tooilley? Tooilley,95.38,99.52,asr,80,95.14,99.71
-083723-010,,veih moal by vie lhiat tooilley,veih moal? By vie lhiat tooilley?,105.01,107.56,asr,83,104.98,107.78
-083723-011,,by vie lhiat tooilley what,By vie lhiat tooilley? What,110.08,116.26,asr,88,109.84,116.45
-083723-012,,cray crea,cray? Crea,117.43,121.15,asr,75,117.19,121.34
-083723-013,,foddee like cre by vie lhiat,foddee like. Cre by vie lhiat?,127.06,129.46,asr,86,127.06,129.65
-083723-014,,cre by vie lhiat jannoo,Cre by vie lhiat? Jannoo?,131.59,138.58,asr,93,131.35,138.83
-083723-015,,jannoo crea by vie lhiat jannoo,Jannoo Crea. By vie lhiat Jannoo.,141.97,152.11,asr,95,141.76,152.33
-083723-016,,by vie lhiat jannoo dou cre by vie lhiat jannoo nish,By vie lhiat jannoo dou? Cre by vie lhiat jannoo nish?,154.12,162.88,asr,93,153.91,163.07
-083723-017,,cre by vie lhiat jannoo nish noght,Cre by vie lhiat jannoo nish? Noght,163.96,171.16,asr,97,163.72,171.32
-083723-018,,noght cre by vie lhiat jannoo noght,Noght. Cre by vie lhiat Jannoo noght?,174.22,183.67,asr,96,173.98,183.86
-083723-019,,cre by vie lhiat jannoo noght mairagh,Cre by vie lhiat Jannoo noght? Mairagh,185.20,192.58,asr,95,184.96,192.77
-083723-020,,mairagh cre by vie lhiat jannoo mairagh,Mairagh. Cre by vie lhiat Jannoo mairagh?,195.94,205.03,asr,96,195.73,205.22
-083723-021,,cre by vie lhiat jannoo mairagh,Cre by vie lhiat Jannoo mairagh?,206.77,208.45,asr,91,206.56,215.81
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+083723-s001,,Would you like?,Would you like?,en,7.84,8.53,asr,,7.84,8.53
+083723-s002,,by vie lhiat,By vie lhiat.,,9.66,10.35,asr,97,9.66,10.35
+083723-s003,,by vie lhiat,By vie lhiat.,,12.88,13.61,asr,97,12.88,13.61
+083723-s004,,"""Would you like this?""","""Would you like this?""",en,18.55,19.79,asr,,18.55,19.79
+083723-s005,,"""Violet, sure.""","""Violet, sure.""",en,20.75,21.82,asr,,20.75,21.82
+083723-s006,,by vie lhiat shoh,By vie lhiat shoh.,,23.98,25.06,asr,91,23.98,25.06
+083723-s007,,this one y fer shoh,"This one, Y fer shoh,",,29.09,31.66,asr,66,29.09,31.66
+083723-s008,,y fer shoh,Y fer shoh.,,34.99,35.92,asr,75,34.99,35.92
+083723-s009,,That one.,That one.,en,40.01,40.61,asr,,40.01,40.61
+083723-s010,,y fer shen,"Y fer shen,",,41.38,42.22,asr,90,41.38,42.22
+083723-s011,,y fer shen,Y fer shen.,,45.05,45.95,asr,95,45.05,45.95
+083723-s012,,Would you like this one?,Would you like this one?,en,50.95,51.94,asr,,50.95,51.94
+083723-s013,,by vie lhiat y fer shoh,By vie lhiat y fer shoh.,,52.95,54.48,asr,95,52.95,54.48
+083723-s014,,by vie lhiat y fer shoh,By vie lhiat y fer shoh.,,56.44,57.91,asr,94,56.44,57.91
+083723-s015,,Would you like that one?,Would you like that one?,en,61.20,62.10,asr,,61.20,62.10
+083723-s016,,by vie lhiat y fer shen,By vie lhiat y fer shen.,,62.99,64.37,asr,85,62.99,64.37
+083723-s017,,by vie lhiat yn fer shen,By vie lhiat yn fer shen.,,67.08,68.33,asr,88,67.08,68.33
+083723-s018,,another one: fer elley,another one: Fer elley.,mixed,72.53,74.50,asr,74,72.53,74.50
+083723-s019,,fer elley,Fer elley.,,77.94,78.48,asr,80,77.94,78.48
+083723-s020,,Would you like another one?,Would you like another one?,en,83.07,84.18,asr,,83.07,84.18
+083723-s021,,by vie lhiat fer elley,"By vie lhiat, fer elley.",,85.01,86.12,asr,72,85.01,86.12
+083723-s022,,by vie lhiat fer elley,"By vie lhiat, Fer elley.",,88.77,89.85,asr,69,88.77,89.85
+083723-s023,,mooar,Mooar.,,93.58,94.15,asr,35,93.58,94.15
+083723-s024,,tooilley,Tooilley.,,95.38,95.89,asr,92,95.38,95.89
+083723-s025,,tooilley,Tooilley.,,99.00,99.51,asr,88,99.00,99.51
+083723-s026,,Would you like more?,Would you like more?,en,104.70,105.72,asr,,104.70,105.72
+083723-s027,,by vie lhiat tooilley,By vie lhiat tooilley?,,106.52,107.57,asr,96,106.52,107.57
+083723-s028,,by vie lhiat tooilley,By vie lhiat tooilley?,,110.08,111.17,asr,95,110.08,111.17
+083723-s029,,What?,What?,en,115.89,116.25,asr,,115.89,116.25
+083723-s030,,Cray.,Cray.,en,117.42,117.84,asr,,117.42,117.84
+083723-s031,,Cray.,Cray.,en,120.67,121.12,asr,,120.67,121.12
+083723-s032,,What would you like?,What would you like?,en,126.78,127.74,asr,,126.78,127.74
+083723-s033,,Craig Bavaliat,Craig Bavaliat,en,128.28,129.45,asr,,128.28,129.45
+083723-s034,,cre by vie lhiat,Cre by vie lhiat,,131.56,132.76,asr,96,131.56,132.76
+083723-s035,,doing,doing?,,136.70,137.30,asr,52,136.70,137.30
+083723-s036,,jannoo,Jannoo?,,138.02,138.56,asr,71,138.02,138.56
+083723-s037,,jannoo,Jannoo?,,141.94,142.46,asr,87,141.94,142.46
+083723-s038,,What would you like to do?,What would you like to do?,en,148.12,149.15,asr,,148.12,149.15
+083723-s039,,cre by vie lhiat jannoo,Cre by vie lhiat jannoo?,,150.33,152.07,asr,96,150.33,152.07
+083723-s040,,cre by vie lhiat jannoo,Cre by vie lhiat jannoo?,,153.53,155.29,asr,95,153.53,155.29
+083723-s041,,What would you like to do now?,What would you like to do now?,en,159.19,160.57,asr,,159.19,160.57
+083723-s042,,cre by vie lhiat new niche,Cre by vie lhiat new niche?,mixed,160.93,162.85,asr,96,160.93,162.85
+083723-s043,,cre by vie lhiat jannoo nish,Cre by vie lhiat jannoo nish?,,163.95,165.84,asr,96,163.95,165.84
+083723-s044,,Tonight.,Tonight.,en,169.13,169.64,asr,,169.13,169.64
+083723-s045,,noght,"Noght,",,170.58,171.15,asr,97,170.58,171.15
+083723-s046,,noght,Noght.,,174.18,174.87,asr,97,174.18,174.87
+083723-s047,,What would you like to do tonight?,What would you like to do tonight?,en,180.10,181.54,asr,,180.10,181.54
+083723-s048,,cre by vie lhiat jannoo,Cre by vie lhiat jannoo?,,181.96,183.04,asr,95,181.96,183.04
+083723-s049,,noght,Noght?,,183.04,183.64,asr,95,183.04,183.64
+083723-s050,,cre by vie lhiat jannoo noght,Cre by vie lhiat jannoo noght?,,185.18,186.83,asr,96,185.18,186.83
+083723-s051,,Tomorrow?,Tomorrow?,en,190.66,191.14,asr,74,190.66,191.14
+083723-s052,,mairagh,Mairagh.,,191.83,192.52,asr,92,191.83,192.52
+083723-s053,,mairagh,Mairagh.,,195.94,196.66,asr,95,195.94,196.66
+083723-s054,,What would you like to do tomorrow?,What would you like to do tomorrow?,en,201.42,202.86,asr,,201.42,202.86
+083723-s055,,cre by vie lhiat jannoo mairagh,Cre by vie lhiat jannoo mairagh?,,203.25,205.02,asr,96,203.25,205.02
+083723-s056,,cre by vie lhiat jannoo mairagh,Cre by vie lhiat jannoo mairagh?,,206.77,208.45,asr,95,206.77,208.45

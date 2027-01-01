@@ -1,408 +1,553 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-09128-001,,radio podcast power baie shoh,Radio Podcast Power Baie shoh,0.55,3.25,asr,87,0.34,3.56
-09128-002,,shoh abbyr shen reesht cheayrt shoh,"shoh, abbyr shen reesht. Cheayrt shoh,",14.71,16.93,asr,93,14.53,17.12
-09128-003,,foddey daink shin gys jerrey'n recortys jeant ec juan y geill va shin geaishtagh rish ayns traa dy liooar,foddey daink shin gys jerrey'n recortys jeant ec Juan y Geill. Va shin geaishtagh rish ayns traa dy liooar,17.71,23.44,asr,93,17.59,23.63
-09128-004,,as haink jerrey straih shoh jeh shiaght laa neesht,as haink jerrey straih shoh jeh shiaght laa neesht.,24.04,27.49,asr,93,23.83,27.68
-09128-005,,myr shoh neemayd goaill toshiaght fastyr jeheiney er radio vannin am threejeig sheyadhoght lesh jamys jeheiney as ta jamys kinry cur nuy questionyn orrin,"Myr shoh neemayd goaill toshiaght fastyr Jeheiney er Radio Vannin. Am threejeig sheyadhoght lesh Jamys Jeheiney, as ta Jamys Kinry cur nuy questionyn orrin",28.06,38.29,asr,95,27.85,38.48
-09128-006,,ayns three boutyn oh,"ayns three boutyn. Oh,",38.44,45.61,asr,56,38.23,45.83
-09128-007,,she yn wheiggoo laa jeh mee houney tayrn,"she, yn wheiggoo laa jeh Mee Houney Tayrn",46.96,52.15,asr,93,46.96,52.34
-09128-008,,as jeheiney son shickyrys,as Jeheiney. Son shickyrys.,52.96,55.24,asr,89,52.72,55.40
-09128-009,,sy vlein daa housane as nane as feed,Sy vlein daa housane as nane as feed.,55.75,59.26,asr,96,55.54,59.45
-09128-010,,shey ee,Shey ee.,60.58,63.58,asr,62,60.58,63.77
-09128-011,,c'red t'ad gra rish oie champagyn,C'red t'ad gra rish? Oie Champagyn,64.27,66.52,asr,77,64.27,66.74
-09128-012,,tayrn as yn chiaghtin shoh chaie,"Tayrn? As yn chiaghtin shoh chaie,",67.36,70.15,asr,92,67.15,70.37
-09128-013,,ghow mee orrym ta paart dy whestionyn,ghow mee orrym. Ta paart dy whestionyn,70.87,77.35,asr,90,70.66,77.54
-09128-014,,bentyn da oie houney,bentyn da. Oie Houney,78.19,80.71,asr,95,77.98,80.90
-09128-015,,ayns y wooiys son shey well v'eh faggys da,"ayns y wooiys son shey. Well v'eh faggys da,",82.06,85.96,asr,91,81.85,86.15
-09128-016,,ve er gerrey da agh ayns firrinys yn chiaghtin shoh yarrood mee cre'n laa,ve er gerrey da. Agh ayns firrinys yn chiaghtin shoh yarrood mee cre'n laa,86.56,92.35,asr,91,86.35,92.54
-09128-017,,tayrn so annym mee er nyannoo red erbee myr shen ayns e who is yn chiaghtin shoh,tayrn. So annym mee er nyannoo red erbee myr shen. Ayns e who is yn chiaghtin shoh?,93.19,97.84,asr,94,92.95,98.06
-09128-018,,cre tayn chengey chelvane,Cre tayn chengey chelvane,99.79,102.28,asr,64,99.58,102.47
-09128-019,,shen aashagh dy liooar nee shiu clashtyn,"shen Aashagh dy liooar, nee shiu clashtyn",103.33,106.42,asr,96,103.03,106.61
-09128-020,,tree focklyn as son dagh fockle,tree focklyn as son dagh fockle,107.29,112.06,asr,92,107.05,112.28
-09128-021,,meanal naboon oddagh ve,meanal naboon. Oddagh ve,113.35,117.13,asr,82,113.14,117.32
-09128-022,,aaron nobbal shen my ta shiu toiggal,Aaron Nobbal shen. My ta shiu toiggal,117.85,122.50,asr,93,117.64,122.69
-09128-023,,mee ooilliu bee ooilliu baghtal doo ta mee treishteil traa lhie-yms magh ny queshtionyn,"mee ooilliu, bee ooilliu baghtal doo. Ta mee treishteil traa lhie-yms magh ny queshtionyn",123.85,129.97,asr,90,123.67,130.16
-09128-024,,ayns tammylt lurg shen,ayns tammylt lurg shen.,130.57,133.66,asr,95,130.36,133.85
-09128-025,,curreeyn ny curraghan erlhiam dy vel yn daa vraar kiart dy liooar son,Curreeyn ny Curraghan. Erlhiam dy vel yn daa vraar kiart dy liooar son,134.53,139.42,asr,94,134.29,139.64
-09128-026,,curragh buill vog,Curragh buill Vog.,140.02,143.74,asr,81,139.81,143.93
-09128-027,,oddagh oo gra t'ou ta focklyn elley ayn neesht,"Oddagh oo gra t'ou, ta focklyn elley ayn neesht.",144.97,147.67,asr,88,144.79,147.86
-09128-028,,as foddee dy lormad mychione oc shen neesht,As foddee dy lormad mychione oc shen neesht.,148.93,153.07,asr,90,148.72,153.29
-09128-029,,ass yn treeoo ayrn,Ass yn treeoo ayrn,153.94,156.22,asr,81,153.73,156.41
-09128-030,,yn fillym ny ta shin er hoie shoh roie my t'ou,yn fillym ny ta shin er hoie shoh roie. My t'ou,156.91,159.76,asr,93,156.88,159.98
-09128-031,,er neaishtagh rish y chlaare shoh sy traa ter ngholl shaghey foddee dy vel oo er chloie shin m'eddin,"er neaishtagh rish y chlaare shoh sy traa ter ngholl shaghey, foddee dy vel oo er chloie shin m'eddin.",160.66,166.45,asr,93,160.45,166.67
-09128-032,,hannah ta mee er chur gaelg,"Hannah, Ta mee er chur Gaelg",167.02,169.00,asr,93,166.78,169.22
-09128-033,,er focklyn raaghyn,er focklyn raaghyn,170.41,173.35,asr,84,170.20,173.54
-09128-034,,tayns fillymyn ardghooagh,"tayns fillymyn ardghooagh,",174.52,177.43,asr,74,174.34,177.65
-09128-035,,as shegin dooys gra cre'n fillym tayrn,as shegin dooys gra cre'n fillym tayrn,178.33,181.75,asr,80,178.12,181.97
-09128-036,,t'eh feer aashagh dys y wooiys so cre tayrn yn chied,T'eh feer aashagh dys y wooiys. So cre tayrn yn chied?,182.32,186.85,asr,90,182.08,186.98
-09128-037,,cha nel shin er chloie shoh,"Cha nel shin er chloie shoh,",187.87,190.00,asr,91,187.21,190.19
-09128-038,,chouds ta mee cooinaghtyn agh te aym t'eh baghtal dy liooar,"Chouds ta mee cooinaghtyn, agh te aym, T'eh baghtal dy liooar,",191.29,196.36,asr,94,191.08,196.55
-09128-039,,so nee shiu clashtyn phobble,so nee shiu clashtyn phobble.,197.41,200.77,asr,92,197.20,200.96
-09128-040,,as lurg shen verrym doo tree mean ollan oddagh ve,As lurg shen verrym doo tree mean ollan oddagh ve,203.17,209.02,asr,93,202.96,209.21
-09128-041,,ec gyn goll shen as shegin doolish gra cre'n meanal,ec gyn goll shen. As shegin Doolish gra cre'n meanal?,209.59,216.01,asr,93,209.38,216.20
-09128-042,,cre ta meanal kiart nane jees ny tree,Cre ta meanal kiart? Nane jees ny tree,216.88,221.65,asr,91,216.64,221.87
-09128-043,,shen ooilliu shoh yn chied y obbal,shen ooilliu. Shoh yn chied y obbal.,222.19,226.45,asr,92,221.98,226.67
-09128-044,,never table cha nel mee,Never table. Cha nel mee,227.98,231.58,asr,94,227.77,231.74
-09128-045,,braew shickyr vel mee fockley magh dy kiart,braew shickyr. Vel mee fockley magh dy kiart?,233.32,235.66,asr,89,233.08,235.85
-09128-046,,never table tree tayrn,Never table Tree tayrn?,236.56,241.09,asr,91,236.35,241.31
-09128-047,,nee nane,Nee? Nane,241.87,244.09,asr,92,241.66,244.28
-09128-048,,gamman va cloiet liorish ny shenn loghlinee tayrn,gamman va cloiet liorish ny shenn Loghlinee tayrn?,244.63,249.37,asr,92,244.42,249.56
-09128-049,,nee sorch dy hashtag ta jeant ec feailley caisht ny hewnyn,Nee? Sorch dy hashtag ta jeant ec Feailley Caisht ny Hewnyn.,251.26,257.98,asr,91,251.05,258.17
-09128-050,,teaystag ta shen dy ghra,"Teaystag ta shen dy ghra,",258.88,261.01,asr,91,258.67,261.20
-09128-051,,bluckan dy eayst tar,Bluckan dy eayst. Tar,262.24,265.00,asr,84,262.06,265.19
-09128-052,,coagyrit as oddys oo gee,coagyrit as oddys oo gee.,265.90,269.50,asr,92,265.69,269.66
-09128-053,,dublin ny tree,Dublin ny tree,270.13,273.52,asr,87,269.89,273.71
-09128-054,,saase cour coontey,saase cour coontey,274.09,276.43,asr,69,273.88,276.62
-09128-055,,the mayd vayr ny iuasal ayns syria keayrt dy row,the mayd Vayr ny Iuasal ayns Syria keayrt dy row.,277.36,282.73,asr,78,277.36,283.01
-09128-056,,so quoi jeh ny reddyn shen,So quoi jeh ny reddyn shen?,285.97,290.56,asr,96,285.76,290.75
-09128-057,,tar never table gamman va cloiet liorish ny shenn loghlinee,Tar never table? Gamman va cloiet liorish ny shenn Loghlinee?,291.10,298.69,asr,95,290.86,298.88
-09128-058,,sorch dy hashtag ta jeant ec feailley cheisht ny hewnyn,Sorch dy hashtag ta jeant ec Feailley Cheisht ny Hewnyn.,299.62,304.60,asr,94,299.41,304.82
-09128-059,,shen dy ghra pass over ny tree saase cour cuin va enn aym er,"Shen dy ghra, Pass over ny tree saase cour cuin va enn aym er?",305.29,313.15,asr,94,305.29,313.37
-09128-060,,ver ny choorsal keayrt dy row ayns syria nane jees ny three,"Ver ny choorsal keayrt dy row, Ayns Syria. Nane jees, ny three",314.29,319.00,asr,88,314.05,319.22
-09128-061,,never table cha row shen agh yn chied,never table. Cha row shen agh yn chied,320.26,327.10,asr,88,320.05,327.29
-09128-062,,queshtan so we,queshtan. So we,328.18,332.08,asr,63,327.94,332.30
-09128-063,,bayr doo scrieu sheese my ta shiu laccal clea,"bayr doo scrieu sheese. My ta shiu laccal clea,",333.49,338.02,asr,88,333.22,338.24
-09128-064,,chiark queshtan jees gamman,chiark queshtan jees gamman.,339.13,341.26,asr,74,338.92,341.48
-09128-065,,cre tayrn sorch dy feer vie,Cre tayrn sorch dy feer vie,342.52,345.04,asr,89,342.31,345.23
-09128-066,,ta baghey ayns thie land ass camp,ta baghey ayns thie land ass Camp?,345.61,348.82,asr,91,345.40,348.92
-09128-067,,greie kiaullee y chlea ayns yn dooinney,Greie kiaullee y chlea ayns yn dooinney?,351.10,354.70,asr,80,350.89,354.74
-09128-068,,ny sorch dy hie dooar ayns shen loghlin,Ny sorch dy hie dooar ayns shen Loghlin.,356.14,359.89,asr,88,355.93,360.08
-09128-069,,cre ta gamman nish sorch dy feer,Cre ta gamman nish? Sorch dy feer,363.04,365.95,asr,95,362.80,366.08
-09128-070,,ta beaghey ayns thie aalin as camp,"ta beaghey ayns thie aalin as camp,",366.76,369.28,asr,84,366.55,369.29
-09128-071,,ny greie kiaullee voish yn dooinney,"ny greie kiaullee voish yn dooinney,",370.75,374.08,asr,90,370.54,374.12
-09128-072,,ny sorch dy hie voish loghlyn,Ny sorch dy hie voish Loghlyn.,375.16,378.79,asr,94,374.95,378.98
-09128-073,,as three has lot,As three has lot.,383.08,386.47,asr,82,382.87,386.66
-09128-074,,hass yn fockle agh,Hass yn fockle agh,388.30,391.69,asr,86,388.06,391.91
-09128-075,,yn tayrn sorch dy willeen foalley,yn tayrn. Sorch dy willeen foalley,392.86,396.55,asr,84,392.83,396.77
-09128-076,,ta jeant jeh feill vuc,"ta jeant jeh feill vuc,",397.90,400.06,asr,84,397.69,400.40
-09128-077,,ta shiu er chlashtyn yn phobble bwilleen roie ta mee sheein,ta shiu er chlashtyn yn phobble Bwilleen roie ta mee sheein.,402.82,406.75,asr,94,402.61,406.97
-09128-078,,nar nee sorch dy oarn,Nar nee sorch dy oarn,411.16,414.10,asr,82,410.95,414.14
-09128-079,,va ceaut ayns lhing elizabeth yn kied,va ceaut ayns lhing Elizabeth yn kied,414.85,418.27,asr,90,414.64,418.58
-09128-080,,myr sorch dy ard beg t'ou poosit ayns jannoo jesheenyn,"myr sorch dy ard beg, t'ou poosit ayns jannoo jesheenyn.",421.03,427.27,asr,90,420.82,427.49
-09128-081,,yn tar hasselt sorch dy willeen folley ta jeant jeh feill vuc,"Yn Tar, Hasselt. Sorch dy willeen folley ta jeant jeh feill vuc.",430.42,435.67,asr,92,430.39,435.83
-09128-082,,sorch dy aynsey ta shen dy ghra,"Sorch dy aynsey ta shen dy ghra,",436.33,439.12,asr,90,436.33,439.31
-09128-083,,petty va ceaut ayns lhing elizabeth yn chied ealisaid,"Petty va ceaut ayns lhing Elizabeth yn chied Ealisaid,",439.81,445.12,asr,93,439.60,445.31
-09128-084,,myr sorch dy ard beg tar yoseph liorish sleih ta jannoo,"myr sorch dy ard beg, Tar Yoseph, liorish sleih ta jannoo",446.23,452.08,asr,95,446.02,452.30
-09128-085,,jesheenyn jeh airh as argid as y lheid,jesheenyn jeh airh as argid as y lheid.,452.86,457.24,asr,93,452.68,457.43
-09128-086,,kiart dy liooar ta mee treishteil dy row,"Kiart dy liooar, ta mee treishteil dy row",460.30,463.51,asr,95,460.06,463.70
-09128-087,,ny laue nyn laue,ny laue nyn laue,466.36,468.55,asr,91,466.15,468.77
-09128-088,,dy screeu ny ansooryn shen sheese,dy screeu ny ansooryn shen sheese.,470.59,473.38,asr,79,470.38,473.57
-09128-089,,cre tayrn shen nagh vel shin jannoo,Cre tayrn shen nagh vel shin jannoo?,476.59,479.71,asr,93,476.41,479.93
-09128-090,,hug mee doo tree focklyn as son dagh fockle,Hug mee doo tree focklyn as son dagh fockle,482.41,487.18,asr,94,482.17,487.37
-09128-091,,meanal oddagh ve er ny focklyn,meanal oddagh ve er ny focklyn,488.71,492.10,asr,92,488.47,492.32
-09128-092,,as hirr mee eh roo,as hirr mee eh roo,493.51,496.21,asr,82,493.30,496.43
-09128-093,,dy ghra quoi,"dy ghra, Quoi",497.11,499.12,asr,87,496.87,499.31
-09128-094,,e meanal ayns shen ta kiart sauin,"e meanal ayns shen ta kiart? Sauin,",499.48,503.65,asr,82,499.48,503.87
-09128-095,,never table nee gamman,Never table. Nee gamman,504.61,507.07,asr,92,504.40,507.29
-09128-096,,va cloiet liorish ny shenn loghlinee,va cloiet liorish ny shenn Loghlinee.,507.64,509.89,asr,91,507.55,510.08
-09128-097,,sorch dy hashtag ta jeant ec feailley caisht ny hewnyn,"Sorch dy hashtag ta jeant ec Feailley Caisht ny Hewnyn,",510.70,514.60,asr,91,510.49,514.79
-09128-098,,ny saase cour cuin va er nyn mea as,Ny saase cour cuin va er nyn mea as,515.38,518.59,asr,88,515.17,518.78
-09128-099,,the ayns shen she gamman tayrn gollrish feill,"the. Ayns shen, she gamman tayrn gollrish feill.",518.92,525.85,asr,88,518.92,526.04
-09128-100,,va mee lhaih mychione echey fastyr jea,"Va mee lhaih mychione echey. Fastyr jea,",526.36,529.81,asr,95,526.15,530.03
-09128-101,,v'eh er ny cleighyn er boayrd va,v'eh er ny cleighyn er boayrd va,531.55,534.04,asr,80,531.34,534.32
-09128-102,,ayns kerrinyn gollrish chesh gollrish feill,"ayns kerrinyn gollrish chesh gollrish feill,",535.36,538.24,asr,83,535.15,538.46
-09128-103,,as v'eh er ny chleiy ayns ny heashyn meanagh,as v'eh er ny chleiy ayns ny heashyn meanagh,540.70,544.93,asr,92,540.49,545.12
-09128-104,,ayns ny cheeraghyn loghlinagh as ny hellanyn british neesht,ayns ny cheeraghyn Loghlinagh as ny hellanyn British neesht.,545.50,549.19,asr,93,545.29,549.41
-09128-105,,as foddee dy beagh eh,As foddee dy beagh eh,551.20,553.75,asr,90,550.99,553.94
-09128-106,,ny share da gra dy nee yn loght dy ghammanyn tayrn lesh caghlaa,"ny share da gra dy nee yn loght dy ghammanyn tayrn lesh caghlaa,",554.32,560.05,asr,83,554.11,560.24
-09128-107,,son v'eh cloiet arrish,son v'eh cloiet arrish,563.41,566.65,asr,86,563.17,566.84
-09128-108,,tammylt liauyr dy hraa ayns caghlaaghyn boayl,tammylt liauyr dy hraa ayns caghlaaghyn boayl.,567.25,571.24,asr,95,567.01,571.46
-09128-109,,t'eh gra dy lhiegg ee dy vel eh,T'eh gra dy lhiegg ee dy vel eh,573.82,576.46,asr,88,573.61,576.65
-09128-110,,meanal boayrd ayns ny glaraghyn loghlynagh as,meanal boayrd ayns ny Glaraghyn Loghlynagh as,577.45,582.07,asr,90,577.24,582.26
-09128-111,,germanagh agh nagh vel eh braew shickyr never meanal never table,"Germanagh. Agh nagh vel eh braew shickyr, Never meanal, never table.",582.97,589.39,asr,94,582.70,589.61
-09128-112,,she va'n nah goll hug mee doo,"She, Va'n nah goll, hug mee doo",591.79,595.21,asr,90,591.58,595.43
-09128-113,,ass vrie mee,"ass, vrie mee",596.50,599.44,asr,86,596.29,599.69
-09128-114,,jiu nee sorch dy feer tayrn ta beaghey ayns thie enmys,jiu. Nee sorch dy feer tayrn ta beaghey ayns thie enmys,600.22,605.50,asr,91,600.01,605.72
-09128-115,,ny greie kiaullee v'eh,ny greie kiaullee? V'eh,607.09,609.31,asr,80,606.88,609.50
-09128-116,,yn dooinney yeesey ny sorch dy hie jurnah,"yn dooinney Yeesey, ny sorch dy hie jurnah",610.03,613.51,asr,85,609.82,613.70
-09128-117,,va keayrt dy row ayns shen loghlin,va keayrt dy row ayns shen Loghlin.,614.41,616.99,asr,89,614.17,617.21
-09128-118,,well she greie kiaullee yn gamman,"Well, she greie kiaullee yn gamman.",619.18,622.84,asr,90,618.97,623.00
-09128-119,,as va mee kiarail dy chur lhiam,As va mee kiarail dy chur lhiam,624.58,626.95,asr,95,624.37,627.17
-09128-120,,dy chiaull son e agh,"dy chiaull son e, agh",627.61,632.02,asr,91,627.40,632.24
-09128-121,,yarrood mee dy yannoo shen so cha jean shiu clashtyn y,"yarrood mee dy yannoo shen, so cha jean shiu clashtyn y.",632.71,637.45,asr,94,632.50,637.58
-09128-122,,er y laa shoh jiu foddee shiu goll eh eer my ta,"Er y laa shoh jiu, foddee shiu goll eh. Eer my ta",638.95,643.51,asr,88,638.77,643.70
-09128-123,,cliaghtey ve cloie my ta ayns sheshaghtyn,"cliaghtey ve cloie, my ta ayns sheshaghtyn",646.24,650.68,asr,89,646.03,650.93
-09128-124,,kiaullee as cha nee ny lomarcan ta shen,"kiaullee, as cha nee ny lomarcan ta shen.",651.31,653.92,asr,91,651.10,654.23
-09128-125,,ta shin quaagh,Ta shin quaagh,655.93,658.21,asr,92,655.72,658.22
-09128-126,,feer symoil oc ansherbee ec ny gammanyn olkys dys shoh,"feer symoil oc. Ansherbee, ec ny gammanyn olkys dys shoh,",658.90,662.29,asr,87,658.66,662.48
-09128-127,,ta mee cooinaghtyn er fakin documentary liorish atchim keayrt dy row va enmyssit,ta mee cooinaghtyn er fakin documentary liorish Atchim keayrt dy row va enmyssit,665.05,670.81,asr,95,664.84,671.00
-09128-128,,the miracle of barley as va fer jinnair persoonyn mychione ny,The Miracle of Barley as va fer jinnair persoonyn mychione ny,671.68,677.26,asr,83,671.68,677.39
-09128-129,,shey hasselt yn trass fockle,shey Hasselt Yn trass fockle,681.10,684.79,asr,79,680.89,685.01
-09128-130,,dimraa mee as ad shoh ny,"dimraa mee, as ad shoh ny",685.78,689.02,asr,92,685.54,689.15
-09128-131,,dooyrt mee sorch dy willeen folley ta jeant jeh feill vuc,"dooyrt mee, Sorch dy willeen folley ta jeant jeh feill vuc.",691.24,695.86,asr,93,691.00,696.14
-09128-132,,sorch dy ayn va ceaut ayns lhing elisabeth yn chied,Sorch dy ayn va ceaut ayns lhing Elisabeth yn chied,696.91,702.13,asr,94,696.70,702.29
-09128-133,,myr sorch dy ard beg t'ou poosit ayns jannoo jesheenyn,myr sorch dy ard beg t'ou poosit ayns jannoo jesheenyn.,703.09,707.53,asr,94,702.88,707.75
-09128-134,,shey bwilleen foalley,Shey Bwilleen Foalley,710.41,713.38,asr,89,710.17,713.57
-09128-135,,hass lot voish sostyn,hass lot voish Sostyn.,717.01,719.71,asr,72,716.56,719.87
-09128-136,,now denee eh keayrt dy row son,"Now, denee eh keayrt dy row son",721.72,724.66,asr,90,721.51,724.88
-09128-137,,van buitchoor straid vaal ayns purt ny hinshey creckee,van buitchoor Straid Vaal ayns Purt ny Hinshey Creckee,725.65,731.50,asr,91,725.41,731.69
-09128-138,,as v'eh mie erskyn towse erlhiam dy vel eh jeant lesh,as v'eh mie erskyn towse. Erlhiam dy vel eh jeant lesh,732.76,736.03,asr,91,732.55,736.22
-09128-139,,cliaghtey dy ve jeant lesh,cliaghtey dy ve jeant lesh,736.84,739.48,asr,93,736.63,739.67
-09128-140,,aym shin y phobble son,"aym shin y phobble, son",741.46,744.25,asr,79,741.25,744.35
-09128-141,,er ta mee aym,"er ta mee aym,",745.78,747.25,asr,80,744.91,747.47
-09128-142,,ta mee mess t'ad feer vie,ta mee mess. T'ad feer vie,748.60,751.96,asr,83,748.39,752.15
-09128-143,,curreeyn na ayns mannin,curreeyn na ayns Mannin.,752.53,754.90,asr,88,752.32,755.12
-09128-144,,she red erlheh yn curragh,She red erlheh yn Curragh,755.59,758.71,asr,88,755.59,758.90
-09128-145,,boayl erlheh erlhiam nagh,boayl erlheh. Erlhiam nagh,759.40,762.04,asr,80,759.13,762.23
-09128-146,,lhisagh shin ayns firrinys,lhisagh shin ayns firrinys,763.06,766.30,asr,95,762.85,766.49
-09128-147,,gra curragh rish reddyn nagh vel,gra Curragh rish reddyn nagh vel,770.08,773.65,asr,94,769.90,773.87
-09128-148,,curragh nyannoo boayl bob lesh biljyn shellagh ayn,Curragh nyannoo. Boayl Bob lesh biljyn shellagh ayn.,776.14,783.28,asr,95,775.93,783.47
-09128-149,,my dagh myr shen ta fockle elley ayn bob boglagh son boayl erbee bog chouds ta mee,"My dagh myr shen ta fockle elley ayn. Bob, Boglagh son boayl erbee bog chouds ta mee.",785.23,791.44,asr,92,784.96,791.69
-09128-150,,choud's ta fys aym veagh shen,"Choud's ta fys aym, veagh shen,",791.92,794.35,asr,96,791.92,794.54
-09128-151,,veagh shen fockle mie son,veagh shen fockle mie son,794.92,796.99,asr,89,794.71,797.21
-09128-152,,foddee agh ayns yiarragh,foddee. Agh ayns. Yiarragh,800.11,804.16,asr,96,799.90,804.38
-09128-153,,paart dy leih dy vel caghlaa,paart dy leih dy vel caghlaa,805.78,808.03,asr,91,805.54,808.22
-09128-154,,ayn eddyr as marish as bog as troggalyn elley neesht,ayn eddyr as marish as bog as troggalyn elley neesht.,809.23,814.63,asr,94,809.02,814.82
-09128-155,,yiarragh paart dy lhisagh biljyn ve ayns,Yiarragh paart dy lhisagh biljyn ve ayns,815.92,818.83,asr,95,815.71,818.99
-09128-156,,as daa marish v'eh fliughit,as daa marish. V'eh fliughit,820.96,824.89,asr,91,820.75,825.08
-09128-157,,lesh yn awin ny yn keayn,"lesh yn awin, ny yn keayn,",825.64,828.67,asr,91,825.43,828.89
-09128-158,,as dy vel boggey boayl tar,as dy vel boggey boayl tar,830.47,834.40,asr,91,830.26,834.59
-09128-159,,ny ayn cha nel mee,ny ayn. Cha nel mee,837.22,839.59,asr,71,837.19,839.75
-09128-160,,reddyn myr shen agh ta ny tree queshtionyn shoh mychione,"reddyn myr shen, agh ta ny tree queshtionyn shoh mychione",840.34,847.39,asr,91,840.34,847.58
-09128-161,,buill myr shen buill fluigh lhig dooin gra,"buill, myr shen, buill fluigh. Lhig dooin gra",848.44,851.65,asr,92,848.20,851.84
-09128-162,,ta focklyn elley ain sy ghaelg neesht as cha nel eh,Ta focklyn elley ain sy Ghaelg neesht. As cha nel eh,852.28,856.72,asr,95,852.04,856.91
-09128-163,,baillym traa ennagh geddyn magh vel,baillym traa ennagh geddyn magh. Vel?,857.95,860.38,asr,91,857.74,860.60
-09128-164,,cre t'ad ooilley meanal ooilley ny focklyn shoh,Cre t'ad ooilley meanal? Ooilley ny focklyn shoh,861.16,864.04,asr,82,860.95,864.23
-09128-165,,son tar foddee vees as giaree ve currit er buill myr shen neesht,son tar? Foddee vees as giaree ve currit er buill myr shen neesht.,866.14,874.00,asr,96,865.93,874.19
-09128-166,,cha nel mee toiggal eh dy mie yn laa shoh queshtion kiare,Cha nel mee toiggal eh dy mie. Yn laa shoh queshtion kiare,875.83,881.62,asr,93,875.83,881.81
-09128-167,,cre'n cummaltagh anna jeh boglagh,Cre'n cummaltagh Anna jeh boglagh?,882.79,887.35,asr,88,882.79,887.36
-09128-168,,hie eh chyrrys dy chosney reesht,Hie eh chyrrys dy chosney reesht,888.13,891.37,asr,91,887.89,891.56
-09128-169,,yn boglagh echey,yn boglagh echey.,892.30,894.37,asr,95,892.06,894.56
-09128-170,,cre'n cummaltagh anna method jiu boglagh hie eh chyrrys,Cre'n cummaltagh Anna Method jiu boglagh. Hie eh chyrrys,896.80,901.36,asr,89,896.56,901.58
-09128-171,,dy chosney reesht y boglagh echey,dy chosney reesht y boglagh echey,903.91,906.97,asr,94,903.70,907.16
-09128-172,,ayns daa housane as nane haink yn red shoh magh,ayns daa housane as nane haink yn red shoh magh,908.38,911.77,asr,92,908.17,911.96
-09128-173,,quoi t'eh queig,Quoi t'eh queig?,913.72,916.15,asr,75,913.48,916.34
-09128-174,,tar far ennym yn activity,"Tar, Far ennym yn activity,",917.86,921.04,asr,83,917.65,921.26
-09128-175,,chymmyltaghtoil daniels mark hooper,"Chymmyltaghtoil, Daniels Mark Hooper,",921.97,926.47,asr,75,921.73,926.66
-09128-176,,va ruggit ayns nuy cheead jeig tree feed as tree-jeig,"va ruggit ayns nuy cheead jeig, tree feed as tree-jeig",927.70,931.87,asr,91,927.46,932.06
-09128-177,,activity chymmyltaghtoil,"activity, Chymmyltaghtoil",934.24,936.85,asr,85,934.03,937.07
-09128-178,,yn mental aghteyrys,yn mental aghteyrys.,938.17,940.30,asr,80,937.96,940.49
-09128-179,,yn dooinney v'eh ruggit ayns three feed as tree-jeig,"Yn dooinney v'eh ruggit ayns three feed as tree-jeig,",940.96,945.34,asr,87,940.96,945.53
-09128-180,,agh ta far ennym er,agh ta far ennym er.,946.00,948.61,asr,90,945.79,948.80
-09128-181,,as foddee nagh vel shiu er chlashtyn yn ennym,As foddee nagh vel shiu er chlashtyn yn ennym,952.12,957.58,asr,95,951.91,957.80
-09128-182,,creestee echey agh foddee dy vel shiu er chlashtyn,"Creestee echey, agh foddee dy vel shiu er chlashtyn",958.27,961.54,asr,92,958.06,961.73
-09128-183,,y far ennym as shee,"y far, ennym as shee.",962.11,966.37,asr,84,961.87,966.59
-09128-184,,cre'n bee millish ta enmyssit er losht,Cre'n bee millish ta enmyssit er losht,967.48,972.04,asr,88,967.27,972.23
-09128-185,,ta gaase ayns buill vog,ta gaase ayns buill vog?,972.79,974.74,asr,94,972.55,974.96
-09128-186,,bee millish ta enmyssit er losht ta gaase ayns buill vog ennym,Bee millish ta enmyssit er losht ta gaase ayns buill vog? Ennym,977.17,985.84,asr,95,976.48,986.06
-09128-187,,y vee yiow shiu pint son,y vee. Yiow shiu pint son,986.38,991.93,asr,88,986.17,992.15
-09128-188,,feer vie bogleeyn,"feer vie, bogleeyn",993.64,995.74,asr,85,993.43,995.93
-09128-189,,minnid jeh boglagh as foddee dy row boglagh yn ayrn neesht,minnid jeh boglagh. As foddee dy row boglagh yn ayrn neesht.,998.77,1004.71,asr,89,998.77,1004.90
-09128-190,,erlhiam dy vod oo gra curreeyn,Erlhiam dy vod oo gra Curreeyn,1005.28,1007.35,asr,91,1005.07,1007.57
-09128-191,,as curraghan va'n gaaue ny cheayrtyn gra coraaghyn,as Curraghan. Va'n Gaaue ny cheayrtyn gra coraaghyn,1008.34,1013.11,asr,92,1008.13,1013.33
-09128-192,,as quaagh agh v'eshyn beaghey er gerrey bane churragh,"as quaagh, agh v'eshyn beaghey er gerrey bane churragh",1015.03,1021.03,asr,89,1014.82,1021.22
-09128-193,,ayns balley lah foddee dy nee shen ny va sleih gra ec y traa shen er y twoaie,ayns Balley Lah. Foddee dy nee shen ny va sleih gra ec y traa shen er y twoaie.,1021.90,1027.24,asr,96,1021.69,1027.43
-09128-194,,queshtan kiare cren cummaltagh annym,Queshtan kiare Cren cummaltagh annym,1030.84,1034.20,asr,90,1030.60,1034.39
-09128-195,,jeh boglagh hie eh chyrrys dy chosney reesht y voglagh echey,jeh boglagh. Hie eh chyrrys dy chosney reesht y voglagh echey,1034.74,1040.20,asr,94,1034.53,1040.39
-09128-196,,ayns daa housane as nane cha nhyrrys dou,ayns daa housane as nane. Cha nhyrrys dou,1040.74,1044.73,asr,91,1040.53,1045.10
-09128-197,,nagh dooar monney sleih shoh,"nagh dooar monney sleih shoh,",1045.39,1048.39,asr,91,1045.21,1048.58
-09128-198,,agh she shrek tayrn,agh she shrek tayrn,1049.62,1052.77,asr,72,1049.38,1052.96
-09128-199,,yn kerraghey jeant liorish mike as,yn kerraghey jeant liorish Mike as,1054.60,1057.90,asr,86,1054.39,1058.12
-09128-200,,yn fillym haink magh daa housane as nane queig c'red ta far ennym aym agh ta fys chymmyltaghtoil,yn fillym haink magh daa housane as nane queig C'red ta far ennym aym? Agh ta fys chymmyltaghtoil,1059.49,1066.60,asr,92,1059.25,1066.88
-09128-201,,danyal mac cooper va ruggit,Danyal Mac Cooper va ruggit,1067.35,1069.54,asr,78,1067.14,1069.70
-09128-202,,tree feed as tree-jeig,tree feed as tree-jeig.,1071.10,1073.02,asr,80,1070.05,1073.24
-09128-203,,va fys eu er shoh my ta s,Va fys eu er shoh my ta. S.,1075.00,1077.19,asr,95,1074.76,1077.38
-09128-204,,van far ennym echey ayns kiare feed as shey-jeig,Van far ennym echey ayns kiare feed as shey-jeig,1079.32,1085.89,asr,91,1079.08,1086.08
-09128-205,,shiaghtin ayns thollane ayns cummal,"shiaghtin ayns thollane, ayns cummal",1088.23,1090.90,asr,91,1088.02,1091.12
-09128-206,,kiarail dy lhiettal yn troggal jean ee phartee ayns fa mile ayns divlyn,kiarail dy lhiettal. Yn troggal. Jean ee phartee ayns fa mile ayns Divlyn?,1091.56,1098.58,asr,94,1091.35,1098.80
-09128-207,,er lhiam nagh row eh speeideilagh agh va ny,Er lhiam nagh row eh speeideilagh agh va ny,1100.71,1103.32,asr,79,1100.50,1103.48
-09128-208,,ve imraait ayns ny pabyryn ec yn traa shen,ve imraait ayns ny pabyryn ec yn traa shen.,1104.76,1107.58,asr,92,1104.55,1107.80
-09128-209,,as t'eh foast mygeayrt t'eh foast goll jannoo boirey jeen,"As t'eh foast mygeayrt, t'eh foast goll. Jannoo boirey jeen.",1108.96,1113.52,asr,94,1108.75,1113.71
-09128-210,,dooinney mie ayns nurree daa housane as feed v'eh goit liorish ny meoiryn shee son goaill ayns laue dy vel,"Dooinney mie ayns nurree, daa housane as feed. V'eh goit liorish ny meoiryn shee, son goaill ayns laue dy vel.",1115.20,1125.37,asr,95,1114.96,1125.59
-09128-211,,yn gow jeh va dy ve lhieggit,Yn gow jeh va dy ve lhieggit,1127.50,1131.82,asr,89,1127.29,1132.01
-09128-212,,ry-hoi jannoo e hene jesht too,ry-hoi jannoo e hene jesht. Too,1132.39,1134.61,asr,69,1132.15,1134.83
-09128-213,,ayns sostyn cha nel mee braew shickyr eddrymey jannoo foddee dy,ayns Sostyn. Cha nel mee braew shickyr eddrymey jannoo. Foddee dy,1135.51,1140.82,asr,93,1135.27,1140.98
-09128-214,,cha beaghey ayns ayns billey nalbin,"cha beaghey ayns, ayns Billey Nalbin.",1141.09,1144.06,asr,84,1141.09,1144.28
-09128-215,,quoi va'n dooinney ayns mannin v'ad jannoo reddyn,Quoi va'n dooinney ayns Mannin v'ad jannoo reddyn,1144.87,1148.17,asr,95,1144.63,1148.36
-09128-216,,myr shen neeym,myr shen? Neeym.,1148.71,1152.34,asr,80,1148.47,1152.53
-09128-217,,ta mee braew shickyr quoi v'eh dooinney baghey ayns billey son tammylt,Ta mee braew shickyr quoi v'eh dooinney baghey ayns Billey son tammylt.,1155.40,1159.84,asr,85,1155.40,1160.03
-09128-218,,kiarail dy lhiettal,Kiarail dy lhiettal,1161.13,1163.83,asr,78,1160.89,1164.02
-09128-219,,eh veih v'eh lhieggit,eh veih v'eh lhieggit.,1164.46,1167.34,asr,91,1164.25,1167.50
-09128-220,,cha nel mee cooinaghtyn as cren bee millish ta enmyssit er losht t'ou gaase ayns buill vog yn mish malo,"Cha nel mee cooinaghtyn as cren bee millish ta enmyssit Er losht t'ou gaase ayns buill vog. Yn mish Malo,",1168.78,1176.04,asr,92,1168.54,1176.26
-09128-221,,lus ny moal moirrey te enmyssit ayns gaelg cha nel mee shickyr,Lus ny moal Moirrey te enmyssit ayns Gaelg. Cha nel mee shickyr,1176.94,1181.86,asr,86,1176.73,1182.05
-09128-222,,yn cre hooar shinyn yn ennym shen vel eh soit er,yn cre hooar shinyn yn ennym shen? Vel eh soit er,1182.52,1186.96,asr,92,1182.49,1187.18
-09128-223,,mysh malo ayns baarle sorch,mysh Malo ayns Baarle? Sorch,1187.74,1190.65,asr,94,1187.53,1190.84
-09128-224,,nagh jean ny red ennagh myr shen t'ad gra,nagh jean ny red ennagh myr shen t'ad gra.,1192.42,1194.40,asr,85,1192.03,1194.62
-09128-225,,cha nel eh braew shickyr agh aym cha nel,Cha nel eh braew shickyr agh aym. Cha nel,1196.02,1198.39,asr,93,1195.81,1198.61
-09128-226,,veg jeeaghyn hene ayns,veg jeeaghyn hene ayns,1199.20,1201.39,asr,82,1198.96,1201.70
-09128-227,,ny sweetly as my ta yn laa t'ayn jiu agh keayrt dy row va fraue us yoseph,"ny Sweetly, As my ta yn laa t'ayn jiu. Agh keayrt dy row va fraue us Yoseph",1202.32,1208.62,asr,92,1202.11,1208.96
-09128-228,,eh ayns v'ee v'ee smooinit dy row,eh ayns v'ee. V'ee smooinit dy row,1210.18,1213.78,asr,82,1210.18,1213.97
-09128-229,,dy row eh mie son y claynt feer vie,dy row eh mie son y claynt. Feer vie.,1216.72,1221.31,asr,86,1216.60,1221.53
-09128-230,,cre'n fillym three imraaghyn cooatyn,Cre'n fillym? Three imraaghyn cooatyn,1224.61,1228.75,asr,93,1224.61,1228.94
-09128-231,,voish fillymyn ardghooagh dy liooar shegin dou gra cre'n fillym tayrn,voish fillymyn ardghooagh dy liooar. Shegin dou gra cre'n fillym tayrn,1230.67,1234.81,asr,93,1230.46,1235.00
-09128-232,,shiaght lhig da dty laueyn niartal tilgey magh ass dty harvaant,shiaght. Lhig da dty laueyn niartal tilgey magh ass dty harvaant,1235.95,1244.26,asr,95,1235.95,1244.45
-09128-233,,ve gyn nagh vod eh veg sodjey cummal ee ayns cappeeys,ve gyn nagh vod eh veg sodjey cummal ee ayns cappeeys.,1245.10,1253.53,asr,96,1244.89,1253.72
-09128-234,,ny cre'n fillym tan polt shen ve,Ny cre'n fillym? Tan polt shen ve,1254.94,1259.50,asr,89,1254.88,1259.69
-09128-235,,lig da dty laueyn niartal tilgey magh ass dty harvaant ve gyn tra vees my kneale,lig da dty laueyn niartal tilgey magh ass dty harvaant ve gyn tra vees my kneale.,1260.79,1267.78,asr,93,1260.58,1268.06
-09128-236,,nagh vod eh veg sodjey sodjey cummal ee ayns cappeeys,Nagh vod eh veg sodjey sodjey cummal ee ayns cappeeys?,1268.56,1273.45,asr,96,1268.35,1273.64
-09128-237,,cha nee agh ennym my fillym shegin diu cur dou,Cha nee agh ennym my fillym. Shegin diu cur dou,1275.04,1278.85,asr,94,1275.04,1279.07
-09128-238,,was ou skee,was ou skee.,1283.26,1284.28,asr,75,1281.04,1284.50
-09128-239,,cha ren oo cur stiagh yn obbyr phabyr ayd riyr,Cha ren oo cur stiagh yn obbyr phabyr ayd riyr.,1285.33,1289.50,asr,95,1285.12,1289.72
-09128-240,,was ou skee cha ren oo cur stiagh yn obbyr phabyr ayd riyr,Was ou skee. Cha ren oo cur stiagh yn obbyr phabyr ayd riyr.,1291.03,1297.99,asr,94,1290.82,1298.24
-09128-241,,cre'n fillym as nee,Cre'n fillym? As nee?,1299.13,1301.71,asr,90,1298.89,1301.93
-09128-242,,hooar shin fys jeh fer jeh ny lhongyn fo varrey ain jeh'n sorch altar,Hooar shin fys jeh fer jeh ny lhongyn fo varrey ain jeh'n sorch Altar,1303.27,1310.17,asr,93,1303.03,1310.36
-09128-243,,son y cheayrt sjerree mygeayrt ny brooinyn,son y cheayrt sjerree mygeayrt ny brooinyn,1311.07,1314.76,asr,93,1310.86,1314.95
-09128-244,,mooarey hooar shin fys jeh,mooarey. Hooar shin fys jeh,1315.27,1321.12,asr,90,1315.06,1321.31
-09128-245,,fer jeh ny lhongyn fo varrey ain,fer jeh ny lhongyn fo varrey ain,1321.66,1325.56,asr,97,1321.45,1325.78
-09128-246,,jehn sorch son y cheayrt sjerree,jehn sorch son y cheayrt sjerree,1326.94,1330.21,asr,86,1326.70,1330.40
-09128-247,,mygeayrt ny brooinyn mooarey,mygeayrt ny brooinyn mooarey.,1330.75,1333.27,asr,91,1330.54,1333.46
-09128-248,,erlhiam dy vel shin er yn elley jeh broo,Erlhiam dy vel shin er yn elley jeh broo,1334.77,1337.35,asr,66,1334.77,1337.57
-09128-249,,banks y gra banks erlhiam dy vel eh gra ayns baarle,"Banks, y gra Banks, Erlhiam dy vel eh gra ayns Baarle.",1339.54,1343.02,asr,92,1339.30,1343.21
-09128-250,,ta ny three fillymyn shen,Ta ny three fillymyn shen.,1345.33,1348.21,asr,90,1345.12,1348.43
-09128-251,,aye cre'n fillym lhig da dty laueyn niartal,"Aye, cre'n fillym? Lhig da dty laueyn niartal",1349.83,1354.45,asr,88,1349.56,1354.67
-09128-252,,tilgey magh ass dty harvaant ve gyn turree as mac neale,tilgey magh ass dty harvaant ve gyn turree as mac Neale.,1355.14,1360.87,asr,85,1354.93,1361.09
-09128-253,,nagh vod eh veg sodjey cummal ee ayns cappeeys,Nagh vod eh veg sodjey cummal ee ayns cappeeys.,1361.83,1365.82,asr,97,1361.62,1366.01
-09128-254,,cre'n fillym va shen nish ny recortyssyn aym,Cre'n fillym va shen nish? Ny recortyssyn aym?,1366.39,1369.09,asr,95,1366.18,1369.31
-09128-255,,foddee dy vel fys eu nish my ta,Foddee dy vel fys eu nish my ta,1380.79,1382.35,asr,94,1379.68,1382.54
-09128-256,,tree feed as tree-jeig,tree feed as tree-jeig,1384.66,1386.07,asr,86,1382.68,1386.23
-09128-257,,mac va'n sy dou va'n shenn saggyrt,"mac, va'n sy dou va'n shenn saggyrt.",1387.42,1390.93,asr,85,1387.21,1391.15
-09128-258,,vad feme shen saggyrt as saggyrt aeg,"Vad feme shen saggyrt as saggyrt aeg,",1391.83,1395.49,asr,90,1391.59,1395.65
-09128-259,,dy yannoo yn eck sy sym vel fockle ayns gaelg ain son shen foddee tilgey magh,dy yannoo yn eck sy sym. Vel fockle ayns Gaelg ain? Son shen? Foddee tilgey magh,1396.30,1400.56,asr,95,1396.09,1400.75
-09128-260,,spyrrydyn ny red ennagh myr shen t'eh gra ayns ny fockleyryn,spyrrydyn ny red ennagh myr shen t'eh gra Ayns ny fockleyryn,1401.61,1404.34,asr,88,1401.40,1404.53
-09128-261,,was ou skee cha ren oo cur stiagh yn obbyr phabyr ayd riyr,was ou skee. Cha ren oo cur stiagh yn obbyr phabyr ayd riyr.,1406.26,1411.66,asr,95,1406.05,1411.88
-09128-262,,cre'n fillym va shen mie sack,Cre'n fillym va shen? Mie sack,1412.98,1416.82,asr,89,1412.77,1417.01
-09128-263,,with the,with the,1418.65,1419.40,asr,54,1418.59,1421.84
-09128-264,,ver glare as nuy monsters haink daa housane as nane foddee dy row enn eu eairk kerraghey villy chrystal,ver glare as nuy monsters. Haink daa housane as nane. Foddee dy row enn eu eairk kerraghey Villy Chrystal.,1423.27,1431.73,asr,90,1423.21,1431.95
-09128-265,,cloie mike was ou skee syn un shen,Cloie Mike was ou skee syn un shen,1432.78,1434.94,asr,72,1432.57,1435.16
-09128-266,,mychione bugganeyn,mychione bugganeyn,1435.51,1438.42,asr,90,1435.33,1438.64
-09128-267,,goll stiagh sy lhing hene ec yn oie,goll stiagh sy lhing hene ec yn oie,1439.29,1442.38,asr,95,1439.05,1442.60
-09128-268,,as gagglagh paitchyn dy ghoaill pooar,as gagglagh paitchyn dy ghoaill pooar,1443.07,1446.07,asr,94,1442.86,1446.29
-09128-269,,jeeaghyn er veih'n screeaghey oc as t'eh sheeanal gollrish fillym,"jeeaghyn er veih'n screeaghey oc, as t'eh sheeanal gollrish fillym",1447.45,1451.89,asr,88,1447.27,1452.05
-09128-270,,atchimagh agh t'eh kiarit son paitchyn,"atchimagh, agh t'eh kiarit son paitchyn,",1453.63,1457.23,asr,94,1453.42,1457.45
-09128-271,,as nuy hooar shin fys jeh fer jeh ny lhongyn fo varrey ain,as nuy hooar shin fys jeh fer jeh ny lhongyn fo varrey ain,1458.67,1465.21,asr,95,1458.46,1465.43
-09128-272,,jeh'n sorch son y cheayrt sjerree mygeayrt ny brooinyn mooarey,"jeh'n sorch son y cheayrt sjerree mygeayrt ny brooinyn mooarey,",1466.71,1472.38,asr,95,1466.53,1472.57
-09128-273,,as t'eh gra neesht cha nel shin er chlashtyn voish son tammylt,"as t'eh gra neesht, cha nel shin er chlashtyn voish son tammylt",1474.96,1478.23,asr,95,1474.78,1478.42
-09128-274,,fillym mychione long fo varrey,fillym mychione Long fo varrey.,1479.49,1482.64,asr,95,1479.25,1482.83
-09128-275,,cha nel myr ta paart jeu ayn nagh vel,"Cha nel, myr ta, paart jeu ayn nagh vel",1483.96,1486.15,asr,93,1483.75,1486.34
-09128-276,,ass y urree ayns yn as last recorded,"ass y urree ayns yn, as last recorded",1487.47,1490.23,asr,63,1487.23,1490.42
-09128-277,,persooyl phossan yn shelgey,persooyl phossan yn shelgey,1494.76,1500.25,asr,56,1494.67,1500.44
-09128-278,,son mee eeast,son mee eeast.,1501.27,1504.84,asr,65,1501.06,1505.03
-09128-279,,mee sjerree yn ouyr,Mee sjerree yn Ouyr,1505.62,1508.02,asr,87,1505.38,1508.24
-09128-280,,jiarg red october,"Jiarg, Red October",1508.95,1511.53,asr,79,1508.74,1511.72
-09128-281,,mychione long fo varrey soviet,mychione Long fo varrey soviet,1512.49,1516.12,asr,90,1512.28,1516.31
-09128-282,,hie er shaghryn cha vel fys aym cuin,hie er shaghryn. Cha vel fys aym cuin,1519.27,1523.14,asr,83,1518.94,1523.36
-09128-283,,agh haink yn fillym magh kiare feed as jeh,agh haink yn fillym magh kiare feed as jeh,1523.80,1526.08,asr,90,1523.56,1526.33
-09128-284,,woieaghyn ta shin er chur shaghey yn traa dy braew,woieaghyn ta shin er chur shaghey yn traa dy braew.,1530.46,1535.50,asr,94,1530.25,1535.72
-09128-285,,ta mish smooinaghtyn as foddee,Ta mish smooinaghtyn as foddee.,1536.88,1540.60,asr,87,1536.67,1540.82
-09128-286,,foddee dy jean shiu ceau yn traa marym reesht yn chiaghtin shoh cheet lesh,Foddee dy jean shiu ceau yn traa marym reesht. Yn chiaghtin shoh cheet lesh,1542.85,1548.82,asr,94,1542.61,1549.01
-09128-287,,pat dy wheshtion elley oie vie as slane lhiu,Pat dy wheshtion elley. Oie vie as slane lhiu,1549.84,1552.78,asr,88,1549.63,1553.12
-09128-288,,jamys jeheiney er radio vannin am threejeig sheyadhoght fastyr jeheiney,"Jamys Jeheiney er Radio Vannin. Am threejeig sheyadhoght fastyr Jeheiney,",1559.29,1564.42,asr,96,1555.63,1564.61
-09128-289,,as myr va mee gra rish jamys kinry tra haink mee ny whaiyl ec y chooish,"as myr va mee gra rish Jamys Kinry tra haink mee ny whaiyl ec y chooish,",1565.35,1569.46,asr,95,1565.14,1569.59
-09128-290,,quoi shoh cur caa yindyssagh dy heet er cooishyn jeh dy chooilley horch as dy loayrt mynyngione sy ghaelg,quoi shoh cur caa yindyssagh dy heet er cooishyn jeh dy chooilley horch as dy loayrt mynyngione sy Ghaelg?,1570.21,1576.42,asr,94,1570.06,1576.61
-09128-291,,fadane ny arrane beg reesht ayns goll as gaccan fastyr jedoonee dy hoilshaghey magh y fo neeym,"Fadane ny arrane beg reesht ayns goll as gaccan, Fastyr Jedoonee dy hoilshaghey magh y fo neeym,",1578.16,1584.43,asr,93,1577.89,1584.65
-09128-292,,as dy aalin clague goaill arrane mychione hoghtey voish roish my vees phil gawne goll trooid ny fockleyn ernynson as eisht ta shin clashtyn arrane reesht,"as dy aalin Clague goaill arrane mychione hoghtey voish roish my vees Phil Gawne goll trooid ny fockleyn Ernynson, as eisht ta shin clashtyn arrane reesht.",1585.51,1595.38,asr,93,1585.30,1595.54
-09128-293,,goll as gaccan shoh,Goll as Gaccan. Shoh,1596.01,1622.83,asr,80,1595.77,1623.11
-09128-294,,yn oghtapus agh agh oghtapus,"yn Oghtapus, Agh agh Oghtapus,",1623.01,1625.92,asr,87,1622.80,1626.08
-09128-295,,cha nel eh cha nel eh shiaghtey post shoh yn,"cha nel eh, Cha nel eh shiaghtey post. Shoh yn",1626.58,1631.59,asr,92,1626.37,1631.81
-09128-296,,aght oghtapus goll,"aght Oghtapus, goll,",1632.55,1668.58,asr,71,1632.34,1668.77
-09128-297,,goll as gaccan queig as phil gawne va ry chlashtyn ayns goll as gaccan fastyr jedoonee,"goll as Gaccan. Queig as Phil Gawne va ry chlashtyn ayns goll as Gaccan. Fastyr Jedoonee,",1668.43,1674.94,asr,89,1668.37,1675.13
-09128-298,,fastyr beg yn doonee va skeayleyery ain as teh jeeaghyn dy row eh scruit ec dooinney she'n vaarle ta'n chied chlaare echey agh baarle yn injey,"fastyr beg yn Doonee va skeayleyery ain, as teh jeeaghyn dy row eh scruit ec dooinney. She'n Vaarle ta'n chied chlaare echey agh Baarle yn Injey.",1676.35,1685.56,asr,93,1676.11,1685.75
-09128-299,,agh t'eh jeeaghyn neesht dy vel ny dy row yl-ronney beaghey ayns steatyn unnaneysit america,Agh t'eh jeeaghyn neesht dy vel ny dy row yl-ronney beaghey ayns Steatyn Unnaneysit America.,1686.22,1692.28,asr,94,1686.01,1692.47
-09128-300,,as shoh yn skeerey echey ayns cummey shenn farskeeal ny with agh scruit son shen as ooilley yn ree neuvainshtyragh,"As shoh yn skeerey echey ayns cummey shenn farskeeal ny With, agh scruit son shen as ooilley yn Ree Neuvainshtyragh.",1693.09,1701.76,asr,93,1692.88,1701.95
-09128-301,,keayrt dy row va shorus ny ree neuvyghinagh harrish impiraght vooar,"Keayrt dy row, va Shorus ny Ree neuvyghinagh harrish impiraght vooar.",1709.05,1714.06,asr,94,1708.81,1714.25
-09128-302,,ren yn cheshaght chaggee oor varbaragh echey cooney lesh dy ghoaill ymmodee cheeraghyn elley,Ren yn Cheshaght Chaggee oor varbaragh echey cooney lesh dy ghoaill ymmodee cheeraghyn elley.,1715.38,1720.93,asr,94,1715.14,1721.15
-09128-303,,v'eh cur yn ree niau mainshtyraght ersyn hene er-yn-oyr nagh ren peiagh erbee rieau cur fo hurd eh,"V'eh cur yn Ree Niau mainshtyraght ersyn hene, er-yn-oyr nagh ren peiagh erbee rieau cur fo hurd eh.",1722.13,1730.05,asr,92,1721.89,1730.24
-09128-304,,boayl erbee hie yn cheshaght chaggee feer vooar echey,Boayl erbee hie yn Cheshaght Chaggee feer vooar echey.,1731.19,1734.19,asr,94,1730.92,1734.38
-09128-305,,yinnagh ny reeaghyn ayns shen roie er-chea dy hauail y ve oc hene,"Yinnagh ny reeaghyn ayns shen roie er-chea dy hauail y ve oc hene,",1734.79,1739.68,asr,96,1734.55,1739.90
-09128-306,,ny yinnagh ad cur seose dy hauail ny cummaltee oc veih shorus neuvyghinagh,ny yinnagh ad cur seose dy hauail ny cummaltee oc veih Shorus neuvyghinagh.,1740.49,1745.14,asr,92,1740.28,1745.33
-09128-307,,hoght laa dy row haghyr red ennagh hug er yn impir neuvainshtyragh ve faase,"Hoght laa dy row, haghyr red ennagh hug er yn impir neuvainshtyragh ve faase.",1746.16,1753.33,asr,94,1745.95,1753.52
-09128-308,,haink e vac ennoil illiam dy ve feer ching,Haink e vac ennoil Illiam dy ve feer ching.,1754.47,1758.37,asr,96,1754.26,1758.56
-09128-309,,cha row ee fosley ny sooillyn echey as v'eh strepey dty hiarn ennal,Cha row ee fosley ny sooillyn echey as v'eh strepey dty hiarn ennal.,1759.48,1764.55,asr,92,1759.48,1764.74
-09128-310,,cha row eh lurg shorus er peiagh erbee,Cha row eh lurg Shorus er peiagh erbee,1766.11,1768.84,asr,89,1765.87,1769.03
-09128-311,,er lhimmey jeh er un vac echey,"er lhimmey jeh er un vac echey,",1769.50,1772.17,asr,93,1769.26,1772.36
-09128-312,,agh nish va'n un pheiagh as va graih echey er ayns raad y vaaish roish ny sooillyn echey,agh nish va'n un pheiagh as va graih echey er ayns raad y vaaish roish ny sooillyn echey.,1773.37,1779.04,asr,95,1773.16,1779.23
-09128-313,,va'n mac ynrican echey illiam surranse liorish chingys va jeeaghyn dy ve gyn cour,"Va'n mac ynrican echey, Illiam surranse liorish chingys va jeeaghyn dy ve gyn cour.",1780.36,1786.66,asr,95,1780.12,1786.88
-09128-314,,cha noddagh shorus jeeaghyn er e vac strepey dty hiarn dagh ennal,"Cha noddagh Shorus jeeaghyn er e vac, strepey dty Hiarn dagh ennal.",1788.31,1792.27,asr,94,1788.10,1792.46
-09128-315,,ren ben hooar rish y venrein as,Ren ben hooar rish y Venrein as,1793.77,1796.11,asr,83,1793.56,1796.33
-09128-316,,cur y foill er shorus as dooyrt ee dy row shoh yn eiyrtys jeh ooilley ny loghtyn echey va tayrn mollaght er e vac,"cur y foill er Shorus, as dooyrt ee dy row shoh yn eiyrtys jeh ooilley ny loghtyn echey va tayrn mollaght er e vac,",1797.10,1805.23,asr,94,1796.86,1805.42
-09128-317,,as roie credjal dy row yn jee dy cherraghey son ooilley yn drogh jannoo echey feie ny laghyn echey,as roie credjal dy row yn Jee dy cherraghey son ooilley yn drogh jannoo echey feie ny laghyn echey.,1805.92,1811.89,asr,93,1805.71,1812.08
-09128-318,,lurg da fakin angaish y phaitchey haink shorus dy ve ass e cheeayl as smoo barbaragh,"Lurg da fakin angaish y phaitchey, haink Shorus dy ve ass e cheeayl as smoo barbaragh,",1813.78,1820.32,asr,95,1813.54,1820.54
-09128-319,,varroo eh dy chooilley fer lhee sy reeriaght echey er-yn-oyr dy ren ad failleil dy chur couyr da'n vac echey ayns raad y vaaish,"varroo eh dy chooilley fer lhee sy reeriaght echey, er-yn-oyr dy ren ad failleil dy chur couyr da'n vac echey ayns raad y vaaish.",1821.13,1829.14,asr,94,1820.77,1829.30
-09128-320,,dy leah hug eh sarey da ny sidooryn echey dy ghoaill ooilley ny fir lhee share ayns reeriaghtyn elley as dy chur lesh ad roish,"Dy leah hug eh sarey da ny sidooryn echey dy ghoaill ooilley ny fir lhee share ayns reeriaghtyn elley, as dy chur lesh ad roish",1830.61,1838.65,asr,95,1830.37,1838.84
-09128-321,,ny sanmee lurg kiare laghyn ren ny sidooryn roshtyn yn daa fer-lhee share jeig,"ny sanmee. Lurg kiare laghyn, ren ny sidooryn roshtyn yn daa fer-lhee share jeig.",1840.12,1846.69,asr,90,1839.91,1846.88
-09128-322,,v'ad ny fir lhee jeh'n ghoo syrjey ass reeriaghtyn elley as v'ad mie er enn son sauail e bioys jeh ymmodee sleih ayns cragh,"V'ad ny fir lhee jeh'n ghoo syrjey ass reeriaghtyn elley, as v'ad mie er enn son sauail e bioys jeh ymmodee sleih ayns cragh.",1847.62,1855.99,asr,94,1847.38,1856.18
-09128-323,,dyn shorus dou dy beagh e vac geddyn baase,"Dyn Shorus dou. Dy beagh e vac geddyn baase,",1857.25,1861.09,asr,90,1857.01,1861.25
-09128-324,,dy jinnagh eh marroo dy chooilley fer lhee,"dy jinnagh eh marroo dy chooilley fer lhee,",1861.72,1864.39,asr,95,1861.51,1864.58
-09128-325,,dy beagh ad geearree tannaghtyn bio as faagail y boayl shen veagh eh orroo sauail bea y vac,"dy beagh ad geearree tannaghtyn bio, as faagail y boayl shen, veagh eh orroo sauail. Bea y vac,",1865.80,1873.09,asr,94,1865.56,1873.25
-09128-326,,va poagey currit da dagh fer lhee as aynsyn va dy chooilley horch dy losht dy aarlaghey medesyn erbee,"va poagey currit da dagh fer lhee, as aynsyn va dy chooilley horch dy losht dy aarlaghey medesyn erbee.",1875.13,1882.81,asr,92,1874.89,1882.97
-09128-327,,dy leah ren ny fir obbee shoh creoi as agglit ass,"Dy leah ren ny fir obbee shoh creoi as agglit ass,",1884.16,1888.36,asr,93,1883.95,1888.55
-09128-328,,goaill toshiaght er aarlaghey red ennagh dy hauail bioys mac liorish chammah's y vioys echey hene,goaill toshiaght er aarlaghey red ennagh dy hauail bioys mac liorish chammah's y vioys echey hene.,1889.20,1895.35,asr,95,1888.96,1895.54
-09128-329,,yn oie shen ren ad ooilley soilshaghey magh da kuse dy vedshinyn erlhimmey jeh un fer-lhee va enmyssit colby,Yn oie shen ren ad ooilley soilshaghey magh da kuse dy vedshinyn erlhimmey jeh un fer-lhee va enmyssit Colby.,1897.15,1906.09,asr,92,1896.91,1906.28
-09128-330,,cha daink colby as m'edjin ennagh echey er chor erbee,Cha daink Colby as m'edjin ennagh echey er chor erbee.,1907.41,1910.59,asr,90,1907.20,1910.81
-09128-331,,va'n ree shorus feer chorree fakin dy row laueyn colby follym as dooyrt eh,"Va'n Ree Shorus feer chorree fakin dy row laueyn Colby follym, as dooyrt eh,",1912.03,1916.44,asr,87,1911.79,1916.66
-09128-332,,myr shoh cha nel oo son sauail dty vioys hene agh ny jean smooinaghtyn dy jeanym reaghey baase aashagh er-my-hon,"Myr shoh, cha nel oo son sauail dty vioys hene, Agh ny jean smooinaghtyn dy jeanym reaghey baase aashagh er-my-hon.",1916.98,1924.84,asr,94,1916.77,1925.03
-09128-333,,ree rish ta mee er nakin y chingys shoh roish nish dreggyr colby,"Ree rish. Ta mee er nakin y chingys shoh roish nish, dreggyr Colby,",1926.52,1930.96,asr,95,1926.28,1931.18
-09128-334,,by vie lhiam insh diu y firrinys garroo,By vie lhiam Insh diu y firrinys garroo.,1931.83,1933.87,asr,84,1931.62,1934.09
-09128-335,,cha nel medshin erbee jeant ec my chumraagyn ny fir lhee shoh nee peiagh erbee elley mie dy liooar dy hauail bioys nyn mac,"Cha nel medshin erbee jeant ec my chumraagyn ny fir lhee shoh, nee peiagh erbee elley mie dy liooar dy hauail bioys nyn mac.",1934.20,1943.32,asr,95,1934.20,1943.51
-09128-336,,myr shoh va mee gennaghtyn nagh new va gaarlaghey red ennagh,Myr shoh va mee gennaghtyn nagh new va gaarlaghey red ennagh.,1943.95,1948.24,asr,95,1943.71,1948.43
-09128-337,,myr shoh ta fys ayd er chingys my phaitchey,Myr shoh ta fys ayd er chingys my phaitchey.,1950.16,1952.68,asr,95,1949.95,1952.87
-09128-338,,insh dou cre honnick oo eh as cre haink er yn hurransagh,"Insh dou cre honnick oo eh, as cre haink er yn hurransagh?",1953.43,1956.52,asr,93,1953.22,1956.74
-09128-339,,ghow eh baaish naght cheddin as dy my vac kiart nish,"Ghow eh baaish naght cheddin as dy my vac kiart nish,",1957.48,1960.21,asr,92,1957.24,1960.40
-09128-340,,ren shorus briaght ayns coraa chorree,ren Shorus briaght ayns coraa chorree.,1961.05,1963.21,asr,89,1960.84,1963.43
-09128-341,,cha ren eh tannaghtyn bio,"Cha ren eh tannaghtyn bio,",1964.59,1966.84,asr,96,1964.59,1967.06
-09128-342,,as ta'n surransagh shen ny hassoo rieau kiart nish dreggyr colby,"as ta'n surransagh shen ny hassoo rieau kiart nish, dreggyr Colby.",1967.53,1972.75,asr,93,1967.35,1972.94
-09128-343,,c'red t'ou dy rea vrie shorus,C'red t'ou dy rea? Vrie Shorus.,1974.04,1976.14,asr,85,1973.83,1976.33
-09128-344,,she mish va'n surransagh shen as yn doghan shen jannoo orrym tra va mee my ghuilley aeg,"She mish va'n surransagh shen, as yn doghan shen jannoo orrym tra va mee my ghuilley aeg,",1977.28,1982.44,asr,96,1977.04,1982.57
-09128-345,,as ren my ayr my vioys y hauail dreggyr colby,"as ren my ayr my vioys y hauail, dreggyr Colby.",1982.92,1986.34,asr,93,1982.71,1986.53
-09128-346,,vel fys ayd er y chowrey as t'ou ginsh dou agh nish,"Vel fys ayd er y chowrey? As t'ou ginsh dou, Agh nish",1988.02,1991.92,asr,93,1987.78,1992.11
-09128-347,,haink shorus dy ve corree agglagh,haink Shorus dy ve corree agglagh.,1992.61,1994.86,asr,90,1992.40,1995.08
-09128-348,,lheim uss y varroo gart nish son yn ymmyrkey bolvaneagh ayd,Lheim uss y varroo gart nish son yn ymmyrkey bolvaneagh ayd.,1995.49,1999.57,asr,85,1995.25,1999.76
-09128-349,,insh dou cre'n aght render sauail dty vioys,"Insh dou cre'n aght render sauail dty vioys,",2000.20,2003.38,asr,96,1999.99,2003.60
-09128-350,,as c'raad t'eh nish dreggyr colby,As c'raad t'eh nish? Dreggyr Colby,2004.04,2007.19,asr,90,2003.83,2007.41
-09128-351,,ree shoh rish thommey er marroo,"Ree shoh rish Thommey er marroo,",2008.36,2011.33,asr,74,2008.15,2011.61
-09128-352,,agh ny va jeant echey dy hauail mee erlhiam nagh jinnagh shiuish y lheid,"agh ny va jeant echey dy hauail mee. Erlhiam nagh jinnagh shiuish y lheid,",2012.86,2017.33,asr,95,2012.65,2017.55
-09128-353,,as shen yn oyr dy row mee smooinaghtyn nagh beagh eh insh diu,"as shen yn oyr dy row mee smooinaghtyn nagh beagh eh insh diu,",2018.05,2022.19,asr,95,2017.84,2022.38
-09128-354,,as va mee soiaghey jeh'n vaase ta my chronney,As va mee soiaghey jeh'n vaase ta my chronney.,2022.88,2025.85,asr,95,2022.67,2026.07
-09128-355,,dyllee shorus ayns coraa ghroym ny jean cur eab er cur mee fud-y-cheilley insh dou dy cleeir yn aght render sauail er-nonney nee'm uss y varroo chelleeragh,"Dyllee Shorus ayns coraa ghroym. Ny jean cur eab er, cur mee fud-y-cheilley. Insh dou dy cleeir yn aght render sauail. Er-nonney nee'm uss y varroo chelleeragh.",2027.26,2037.82,asr,95,2027.02,2038.04
-09128-356,,dreggyr colby ree rish ta fys aym ny jean shiu my varroo derrey vees nyn mac ersooyl,"Dreggyr Colby ree rish, Ta fys aym ny jean shiu my varroo derrey vees nyn mac ersooyl.",2039.68,2045.80,asr,95,2039.47,2045.99
-09128-357,,ta mee toiggal dy vel y vioys aym as kiart nish smoo leaghar agh nane lurg bioys nyn mac,"Ta mee toiggal dy vel y vioys aym as kiart nish smoo leaghar, agh nane lurg bioys nyn mac.",2046.46,2052.31,asr,95,2046.22,2052.50
-09128-358,,she my shorus t'ou kiart,"She, my Shorus t'ou kiart.",2053.84,2056.18,asr,84,2053.60,2056.37
-09128-359,,shen yn oyr t'ou foast bio as loayrt rhym,Shen yn oyr t'ou foast bio as loayrt rhym.,2056.48,2059.21,asr,96,2056.48,2059.43
-09128-360,,agh my vees oo cur eab erbee elley cur y cheilley mee nee'm uss y varroo chelleeragh,"Agh my vees oo cur eab erbee elley cur y cheilley mee, nee'm uss y varroo chelleeragh.",2060.05,2065.72,asr,94,2059.84,2065.94
-09128-361,,cha nel mee ayns shoh dy chur fud-y-cheilley shiu as bee,Cha nel mee ayns shoh dy chur fud-y-cheilley shiu as bee.,2067.43,2070.82,asr,94,2067.43,2071.04
-09128-362,,my vees shiu geearree toiggal yn aght ren m'ayr sauail my vioys va,My vees shiu geearree toiggal yn aght ren m'ayr sauail my vioys. Va,2071.90,2075.47,asr,93,2071.66,2075.69
-09128-363,,erlheh er ny hebbal echey dy hauail mee,erlheh er ny hebbal echey dy hauail mee.,2076.31,2078.53,asr,93,2076.07,2078.72
-09128-364,,cre va'n oural vrie shorus,Cre va'n oural? Vrie Shorus.,2080.03,2082.22,asr,90,2079.82,2082.41
-09128-365,,agh y cheayrt shoh ayns coraa voandagh,"Agh y cheayrt shoh ayns coraa voandagh,",2082.70,2085.04,asr,93,2082.52,2085.23
-09128-366,,cre t'ou cheet er insh dou dy baghtal,Cre t'ou cheet er? Insh dou dy baghtal,2086.24,2089.24,asr,96,2086.00,2089.43
-09128-367,,cheumooie jeh'n reeriaght shoh bee ayns ny,cheumooie jeh'n reeriaght shoh. Bee ayns ny,2091.43,2094.25,asr,89,2091.22,2094.44
-09128-368,,yn un myr ta gaase shalmaneyn doo feer neuchadjin,yn un myr ta gaase shalmaneyn doo feer neuchadjin,2094.67,2099.38,asr,90,2094.61,2099.60
-09128-369,,oddys sauail bioys nyn baitchey veih'n chingys shoh ta jeeaghyn dy ve gyn cour,oddys sauail bioys nyn baitchey veih'n chingys shoh ta jeeaghyn dy ve gyn cour.,2099.95,2105.29,asr,95,2099.71,2105.48
-09128-370,,tra cheayll eh shoh hug y ree sarey da ny sidooryn echey dy chur lesh back dagh shalmane sy jungyl va jeeaghyn dy ve doo,"Tra cheayll eh shoh, hug y Ree sarey da ny sidooryn echey dy chur lesh back dagh shalmane sy jungyl va jeeaghyn dy ve doo,",2106.82,2115.64,asr,96,2106.58,2115.86
-09128-371,,agh dooyrt y ree,"Agh dooyrt y Ree,",2116.96,2118.97,asr,88,2116.75,2119.16
-09128-372,,fuirreejee shegin dou ginsh diu red ennagh elley,"Fuirreejee, Shegin dou ginsh diu red ennagh elley.",2119.78,2123.11,asr,89,2119.54,2123.30
-09128-373,,ta mee geaishtagh rhyt dreggyr shorus,"Ta mee geaishtagh rhyt, dreggyr Shorus.",2124.73,2127.46,asr,95,2124.49,2127.65
-09128-374,,cre elley t'ou dy geearree cha nee yn shalmane neuchadjin ynrican vees femoil dy hauail nyn mec,"Cre elley t'ou dy geearree? Cha nee yn shalmane neuchadjin ynrican vees femoil dy hauail nyn mec,",2128.09,2136.28,asr,90,2127.85,2136.47
-09128-375,,agh ta feme erriu hene ny er yn ven-rein,"Agh ta feme erriu hene, ny er yn ven-rein.",2137.18,2140.51,asr,92,2136.97,2140.70
-09128-376,,shegin da peiagh erbee ta mooinjer follid ayns surransagh oie as shalmane neuchadjin shen as eisht teh er y pheiagh shen,Shegin da peiagh erbee ta mooinjer follid ayns surransagh. Oie as shalmane neuchadjin shen. As eisht teh er y pheiagh shen.,2142.10,2150.89,asr,89,2141.89,2151.08
-09128-377,,cur kuse dy vie ny foalley stiagh ayns biallys surransagh rish queig laghyn,Cur kuse dy vie ny foalley stiagh ayns biallys surransagh rish queig laghyn.,2151.58,2156.80,asr,94,2151.34,2157.02
-09128-378,,agh yn sheyoo laa ta'n peiagh er nee yn shalmane,Agh yn sheyoo laa ta'n peiagh er. Nee yn shalmane,2157.79,2161.75,asr,94,2157.58,2161.94
-09128-379,,geddyn baase er coontey agh ta'n surransagh cowrit dy slane,"geddyn baase er coontey, agh ta'n surransagh cowrit dy slane.",2162.68,2168.53,asr,95,2162.44,2168.75
-09128-380,,myr shoh shoh yn arroo t'ou cheet earishyn ree,Myr shoh shoh yn arroo t'ou cheet earishyn ree.,2170.54,2174.05,asr,91,2170.33,2174.24
-09128-381,,hug eh sarey da ny sidooryn dy hymney y ven-rein,Hug eh sarey da ny sidooryn dy hymney y Ven-rein.,2175.46,2179.18,asr,92,2175.25,2179.43
-09128-382,,ren tommy soilshaghey magh jee yn chooish neesht,Ren Tommy soilshaghey magh Jee yn chooish neesht.,2180.59,2183.35,asr,85,2180.35,2183.51
-09128-383,,agh dooyrt yn ven-rein myr ree shoh rish blein vel eh jarroodit ayd,"Agh dooyrt yn Ven-rein, myr ree, shoh rish blein. Vel eh jarroodit ayd?",2183.95,2190.04,asr,92,2183.74,2190.20
-09128-384,,cha nee mish ta moir e vac ren oo ish y varroo ymmodee bleeantyn er dy henney tra v'ou ayns drogh-eean,"Cha nee mish ta moir e vac, Ren oo ish y varroo ymmodee bleeantyn er dy henney. Tra v'ou ayns drogh-eean",2190.58,2197.42,asr,93,2190.37,2197.64
-09128-385,,son yn chied cheayrt hig yn ree nagh row eh neuvainshtyragh,"Son yn chied cheayrt, hig yn Ree nagh row eh neuvainshtyragh.",2199.37,2205.40,asr,91,2199.16,2205.59
-09128-386,,as denee dy row yn jee dy feer kerraghey son my loghtyn echey,As denee dy row yn Jee dy feer kerraghey son my loghtyn echey.,2206.15,2210.86,asr,92,2205.94,2211.05
-09128-387,,dy leah hug eh sarey da ny sidooryn echey,Dy leah hug eh sarey da ny sidooryn echey,2212.72,2215.66,asr,95,2212.48,2215.88
-09128-388,,dy lhiggey yn raad da ny fir lhee,"dy lhiggey yn raad da ny fir lhee,",2216.32,2218.33,asr,96,2216.08,2218.52
-09128-389,,as ren adsyn siyraghey magh ass y phlaase er lhimmey jeh,"as ren adsyn siyraghey magh ass y phlaase. Er lhimmey jeh,",2219.41,2223.55,asr,93,2219.17,2223.74
-09128-390,,hie yn ree gys shamyr illiam as gort ersyn,"hie yn Ree gys shamyr Illiam, as gort ersyn.",2225.65,2229.37,asr,88,2225.44,2229.62
-09128-391,,honnick ee yn ree shorus,Honnick ee yn Ree Shorus,2230.75,2233.75,asr,87,2230.51,2233.94
-09128-392,,cho goaill arrys goaill rish ooilley ny peccaghyn echey as cur y foill ersyn hene son surranse sy phaitchey,"cho goaill arrys, goaill rish ooilley ny peccaghyn echey, as cur y foill ersyn hene son surranse sy phaitchey.",2234.35,2242.93,asr,93,2234.11,2243.12
-09128-393,,yn oie shen ec ny sidooryn lesh ny shalmaneyn dooar neuchadjin shen,Yn oie shen ec ny sidooryn lesh ny shalmaneyn dooar neuchadjin shen,2244.34,2248.87,asr,93,2244.10,2249.06
-09128-394,,jee shoh rish ny shalmaneyn shen,Jee shoh rish ny shalmaneyn shen.,2250.01,2252.32,asr,76,2249.80,2252.54
-09128-395,,as ren eh lhiggey tuittym paart jeh'n fuill echey stiagh ayns beeal e vac liorish giarrey y laue,As ren eh lhiggey tuittym paart jeh'n fuill echey stiagh ayns beeal e vac liorish giarrey y laue.,2253.01,2259.28,asr,94,2252.80,2259.47
-09128-396,,dy leah ghow william toshiaght er sharaghey dagh laa,"Dy leah, ghow William toshiaght er sharaghey dagh laa",2260.66,2265.37,asr,94,2260.42,2265.56
-09128-397,,as doshil eh e hooillyn yn wheiggoo laa,as doshil eh e hooillyn yn wheiggoo laa.,2266.21,2269.21,asr,93,2266.00,2269.40
-09128-398,,agh yn sheyoo laa hooar shorus baase,Agh yn sheyoo laa hooar Shorus baase,2270.74,2274.61,asr,92,2270.53,2274.80
-09128-399,,as daag eh yn impiraght vooar echey son y nah ree,as daag eh yn impiraght vooar echey son y nah ree.,2275.54,2279.05,asr,95,2275.33,2279.27
-09128-400,,fy yerrey va ree barbagh currit fo haart liorish y chronney hene,"Fy yerrey, va Ree Barbagh currit fo haart liorish y chronney hene,",2280.67,2286.28,asr,94,2280.43,2286.47
-09128-401,,agh hooar er ghraihagh y varriaght,agh hooar er ghraihagh y varriaght,2287.54,2290.87,asr,86,2287.30,2291.09
-09128-402,,y ree neuvainshtyragh va ennym y skeeal shen scruit hoshiaght sy vaarle ec neil rolley as chyndaait sy ghaelg ayns claare ny gael,"y Ree Neuvainshtyragh. Va ennym y skeeal shen scruit hoshiaght sy Vaarle ec Neil Rolley as chyndaait sy Ghaelg ayns Claare ny Gael,",2298.22,2307.43,asr,95,2297.98,2307.65
-09128-403,,as shen eh cheayrt shoh voish y fockleyder abbyr shen reesht,"as shen eh cheayrt shoh voish y fockleyder. Abbyr shen reesht,",2308.51,2312.02,asr,81,2308.30,2312.21
-09128-404,,as lane rheynn shoh,as lane rheynn shoh.,2319.31,2321.26,asr,56,2319.31,2327.51
-09128-405,,cha nod oo goll,Cha nod oo goll,2328.88,2333.08,asr,51,2328.88,2333.60
-09128-406,,yn shoh vees it in douglas ramsey yn port erin,yn shoh vees it in Douglas Ramsey yn Port Erin.,2336.05,2340.70,asr,71,2335.99,2340.92
-09128-407,,shoh t'ayn,Shoh t'ayn.,2341.51,2342.62,asr,54,2341.30,2346.83
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+09128-s001,Speaker 1,Manx Radio Podcasts.,Manx Radio Podcasts.,en,0.12,1.86,asr,,0.12,1.86
+09128-s002,Speaker 1,powered by shure,Powered by Shure.,mixed,2.07,3.03,asr,,2.07,3.03
+09128-s003,Speaker 2,seshoon yn nah,Seshoon yn nah,,7.38,7.74,asr,83,7.38,7.74
+09128-s004,Speaker 2,ersooyl yn radio fa,ersooyl yn Radio fa,,8.79,9.87,asr,57,8.79,9.87
+09128-s005,Speaker 1,ta beggan ny sloo ain sy phodcast shoh,Ta beggan ny sloo ain sy phodcast shoh.,,12.80,15.14,asr,90,12.80,15.14
+09128-s006,Speaker 1,abbyr shen reesht cheayrt shoh er-yn-oyr dy daink shin gys jerrey yn recortys jeant ec juan y geill,"Abbyr shen reesht cheayrt shoh, er-yn-oyr dy daink shin gys jerrey yn recortys jeant ec Juan y Geill.",,15.23,21.11,asr,91,15.23,21.11
+09128-s007,Speaker 1,va shin geaishtagh rish ayns traa dy liooar as haink jerrey er y straih shoh jeh shiaght laa neesht,Va shin geaishtagh rish ayns traa dy liooar as haink jerrey er y straih shoh jeh shiaght laa neesht.,,21.20,27.50,asr,61,21.20,27.50
+09128-s008,Speaker 1,myr shoh neemayd goaill toshiaght fastyr jeheiney er radio vannin,Myr shoh neemayd goaill toshiaght fastyr Jeheiney er Radio Vannin.,,28.07,31.73,asr,35,28.07,31.73
+09128-s009,Speaker 1,am threejeig sheyadhoght lesh jamys jeheiney as ta jamys kinry cur nuy questionyn orrin ayns three boutyn,"Am threejeig sheyadhoght lesh Jamys Jeheiney, as ta Jamys Kinry cur nuy questionyn orrin ayns three boutyn",,31.82,39.44,asr,72,31.82,39.44
+09128-s010,Speaker 3,fastyr,Fastyr.,,45.69,46.17,asr,92,45.69,46.17
+09128-s011,Speaker 3,she yn wheiggoo laa jeh mee houney tayrn,She yn wheiggoo laa jeh Mee Houney Tayrn,,47.19,52.14,asr,95,47.19,52.14
+09128-s012,Speaker 3,as jeheiney,as Jeheiney.,,52.97,53.81,asr,89,52.97,53.81
+09128-s013,Speaker 3,son shickyrys sy vlein,"Son shickyrys, sy vlein",,54.44,56.42,asr,95,54.44,56.42
+09128-s014,Speaker 3,daa housane as nane as feed,daa housane as nane as feed,,57.55,59.26,asr,96,57.55,59.26
+09128-s015,Speaker 3,shey,shey.,,60.79,61.18,asr,78,60.79,61.18
+09128-s016,Speaker 3,oie,Oie,,62.92,63.55,asr,57,62.92,63.55
+09128-s017,Speaker 3,c'red t'ad gra rish,c'red t'ad gra rish?,,64.31,65.42,asr,84,64.31,65.42
+09128-s018,Speaker 3,oie champagyn,Oie Champagyn,,65.51,66.53,asr,55,65.51,66.53
+09128-s019,Speaker 3,tayrn as yn chiaghtin shoh chaie ghow mee orrym dy chur,"Tayrn as yn chiaghtin shoh chaie, ghow mee orrym dy chur,",,67.38,73.53,asr,96,67.38,73.53
+09128-s020,Speaker 3,ta paart dy whestionyn bentyn da oie houney,Ta paart dy whestionyn bentyn da Oie Houney,,74.59,80.71,asr,91,74.59,80.71
+09128-s021,Speaker 3,ayns y wooiys son shey,ayns y wooiys son shey.,,82.06,84.25,asr,92,82.06,84.25
+09128-s022,Speaker 3,well v'eh faggys da oie houney v'eh ergerrey da,"Well, v'eh faggys da, Oie Houney, v'eh ergerrey da.",,84.70,87.58,asr,81,84.70,87.58
+09128-s023,Speaker 3,agh ayns firrinys yn chiaghtin shoh yarrood mee cre'n laa,Agh ayns firrinys yn chiaghtin shoh yarrood mee cre'n laa,,88.49,92.36,asr,97,88.49,92.36
+09128-s024,Speaker 3,tayrn so annym mee er nyannoo red erbee myr shen,tayrn so annym mee er nyannoo red erbee myr shen.,,93.19,95.83,asr,94,93.19,95.83
+09128-s025,Speaker 3,ayns e who is yn chiaghtin shoh,Ayns e who is yn chiaghtin shoh?,,96.04,97.87,asr,93,96.04,97.87
+09128-s026,Speaker 3,cre tayn chengey cheddin,Cre tayn chengey cheddin?,,99.80,102.28,asr,78,99.80,102.28
+09128-s027,Speaker 3,as ta shen aashagh dy liooar,As ta shen aashagh dy liooar.,,102.89,104.62,asr,84,102.89,104.62
+09128-s028,Speaker 3,nee shiu clashtyn,Nee shiu clashtyn,,105.44,106.42,asr,96,105.44,106.42
+09128-s029,Speaker 3,three focklyn,three focklyn,,107.27,108.20,asr,70,107.27,108.20
+09128-s030,Speaker 3,as son dagh fockle,as son dagh fockle,,110.00,112.08,asr,92,110.00,112.08
+09128-s031,Speaker 3,meanal naboon,meanal naboon.,,113.36,115.25,asr,65,113.36,115.25
+09128-s032,Speaker 3,oddagh ve,Oddagh ve,,115.94,117.14,asr,95,115.94,117.14
+09128-s033,Speaker 3,aaron nobbal shen,Aaron Nobbal shen.,,117.86,119.51,asr,90,117.86,119.51
+09128-s034,Speaker 3,my ta shiu toiggal,"My ta shiu toiggal,",,121.56,122.49,asr,96,121.56,122.49
+09128-s035,Speaker 3,nee eh ooilley bee ooilley baghtal doo,nee eh ooilley bee ooilley baghtal doo.,,123.86,126.56,asr,83,123.86,126.56
+09128-s036,Speaker 3,ta mee treishteil traa lhie-yms magh ny queshtionyn ayns tammylt,Ta mee treishteil traa lhie-yms magh ny queshtionyn ayns tammylt,,126.56,131.27,asr,95,126.56,131.27
+09128-s037,Speaker 3,lurg shen,lurg shen.,,132.78,133.65,asr,97,132.78,133.65
+09128-s038,Speaker 3,curreeyn ny curraghan erlhiam dy vel yn daa vraar kiart dy liooar son curragh buill,"Curreeyn ny Curraghan, erlhiam dy vel yn daa vraar kiart dy liooar son Curragh buill",,134.51,141.68,asr,94,134.51,141.68
+09128-s039,Speaker 3,vog,vog.,,143.33,143.72,asr,70,143.33,143.72
+09128-s040,Speaker 3,oddagh oo gra t'ou ta focklyn elley ayn neesht,"Oddagh oo gra t'ou, ta focklyn elley ayn neesht.",,144.98,147.65,asr,89,144.98,147.65
+09128-s041,Speaker 3,as foddee dy lormad mychione oc shen neesht,As foddee dy lormad mychione oc shen neesht.,,148.95,153.09,asr,90,148.95,153.09
+09128-s042,Speaker 3,as yn treeoo ayrn cre'n fillym ny ta shin er hoie shoh roie,As yn treeoo ayrn cre'n fillym ny ta shin er hoie shoh roie.,,153.93,159.21,asr,97,153.93,159.21
+09128-s043,Speaker 3,my t'ou,My t'ou,,159.21,159.78,asr,90,159.21,159.78
+09128-s044,Speaker 3,er neaishtagh rish y chlaare shoh sy traa ter ngholl shaghey foddee dy vel oo er chloie shin m'eddin,"er neaishtagh rish y chlaare shoh sy traa ter ngholl shaghey, foddee dy vel oo er chloie shin m'eddin.",,160.66,166.45,asr,96,160.66,166.45
+09128-s045,Speaker 3,hannah,Hannah.,,166.99,167.35,asr,97,166.99,167.35
+09128-s046,Speaker 3,ta mee er chur gaelg,Ta mee er chur Gaelg,,167.80,169.03,asr,97,167.80,169.03
+09128-s047,Speaker 3,er focklyn raaghyn,er focklyn raaghyn,,170.41,173.32,asr,87,170.41,173.32
+09128-s048,Speaker 3,tayns filmyn ardghooagh,"tayns filmyn ardghooagh,",,174.50,177.41,asr,64,174.50,177.41
+09128-s049,Speaker 3,as shegin dooys gra cre'n fillym tonn t'eh feer aashagh,"as shegin dooys gra cre'n fillym tonn, T'eh feer aashagh",,178.34,183.26,asr,90,178.34,183.26
+09128-s050,Speaker 3,dys y wheeyl,dys y wheeyl.,,184.13,184.67,asr,76,184.13,184.67
+09128-s051,Speaker 3,so cre tayrn yn chied ayrn laa,So cre tayrn yn chied ayrn laa.,,184.67,187.85,asr,86,184.67,187.85
+09128-s052,Speaker 3,cha nel shin er chloie shoh,Cha nel shin er chloie shoh,,187.88,190.01,asr,96,187.88,190.01
+09128-s053,Speaker 3,chouds ta mee cooinaghtyn agh te aym t'eh baghtal dy liooar,"chouds ta mee cooinaghtyn, agh te aym, T'eh baghtal dy liooar,",,191.31,196.35,asr,95,191.31,196.35
+09128-s054,Speaker 3,so,so,en,197.43,197.73,asr,97,197.43,197.73
+09128-s055,Speaker 3,nee shiu clashtyn phobble,nee shiu clashtyn phobble.,,199.44,200.76,asr,90,199.44,200.76
+09128-s056,Speaker 3,as lurg shen,As lurg shen,,203.18,204.04,asr,97,203.18,204.04
+09128-s057,Speaker 3,verrym doo tree mean ollan oddagh ve ec gien noa goll shen,verrym doo tree mean ollan oddagh ve ec gien noa goll shen.,,204.99,211.05,asr,88,204.99,211.05
+09128-s058,Speaker 3,as shegin doolish gra cre'n meanal,"As shegin Doolish gra, Cre'n meanal?",,213.36,216.00,asr,93,213.36,216.00
+09128-s059,Speaker 3,cre ta meanal kiart,Cre ta meanal kiart?,,216.88,218.41,asr,93,216.88,218.41
+09128-s060,Speaker 3,nane jees ny tree shen ooilliu,Nane jees ny tree shen ooilliu?,,220.23,222.90,asr,90,220.23,222.90
+09128-s061,Speaker 3,ok,Ok.,,223.50,223.62,asr,33,223.50,223.62
+09128-s062,Speaker 3,shoh yn chied y obbal,Shoh yn chied y obbal.,,224.61,226.44,asr,79,224.61,226.44
+09128-s063,Speaker 3,Never tavel.,Never tavel.,en,227.99,228.98,asr,,227.99,228.98
+09128-s064,Speaker 3,now cha nel mee,"Now, Cha nel mee.",mixed,230.81,231.56,asr,95,230.81,231.56
+09128-s065,Speaker 3,braew shickyr,braew shickyr.,,233.32,233.89,asr,92,233.32,233.89
+09128-s066,Speaker 3,vel mee fockley magh dy kiart,Vel mee fockley magh dy kiart?,,233.89,235.66,asr,92,233.89,235.66
+09128-s067,Speaker 3,Never tavel.,Never tavel.,en,236.55,237.48,asr,,236.55,237.48
+09128-s068,Speaker 3,cre tayn nee,Cre tayn nee,,240.18,242.40,asr,83,240.18,242.40
+09128-s069,Speaker 3,nane gamman va cloiet liorish ny shenn loghlinee tayrn,nane gamman va cloiet liorish ny shenn Loghlinee Tayrn.,,243.62,249.38,asr,96,243.62,249.38
+09128-s070,Speaker 3,nee sorch dy hashtag ta jeant ec feailley caisht ny hewnyn,Nee sorch dy hashtag ta jeant ec Feailley Caisht ny Hewnyn.,,251.26,257.99,asr,96,251.26,257.99
+09128-s071,Speaker 3,teaystag ta shen dy ghra,"Teaystag ta shen dy ghra,",,258.88,261.01,asr,96,258.88,261.01
+09128-s072,Speaker 3,bluckan dy eayst,Bluckan dy eayst.,,262.25,263.62,asr,94,262.25,263.62
+09128-s073,Speaker 3,tar coagyrit as oddys oo gee ny dunveryn,Tar coagyrit as oddys oo gee ny dunveryn.,,264.50,270.68,asr,89,264.50,270.68
+09128-s074,Speaker 3,ny three saase cour cuin va enn aym er,Ny three saase cour cuin va enn aym er,,272.85,278.19,asr,74,272.85,278.19
+09128-s075,Speaker 3,v'er ny iuasal ayns syria keayrt dy row,"v'er ny iuasal ayns Syria keayrt dy row,",,279.18,282.71,asr,86,279.18,282.71
+09128-s076,Speaker 3,sy,Sy,,285.99,286.23,asr,71,285.99,286.23
+09128-s077,Speaker 3,cre,cre,,287.29,287.59,asr,42,287.29,287.59
+09128-s078,Speaker 3,quoi jeh ny reddyn shen,quoi jeh ny reddyn shen?,,288.96,290.55,asr,97,288.96,290.55
+09128-s079,Speaker 3,tar never table,"Tar, never table?",mixed,291.09,292.86,asr,91,291.09,292.86
+09128-s080,Speaker 3,gamman,Gamman?,,295.38,295.95,asr,96,295.38,295.95
+09128-s081,Speaker 3,va cloiet liorish ny shenn loghlinee,Va cloiet liorish ny shenn Loghlinee.,,296.10,298.71,asr,96,296.10,298.71
+09128-s082,Speaker 3,sorch dy hashtag ta jeant ec feailley cheisht ny hewnyn,Sorch dy hashtag ta jeant ec Feailley Cheisht ny Hewnyn.,,299.61,304.62,asr,94,299.61,304.62
+09128-s083,Speaker 3,shen dy ghra pass over,"Shen dy ghra, Pass over",,305.49,306.81,asr,97,305.49,306.81
+09128-s084,Speaker 3,ny three saase cour cuin va er ny meir,ny three saase cour cuin va er ny meir,,308.04,313.17,asr,88,308.04,313.17
+09128-s085,Speaker 3,v'er ny choorsal keayrt dy row ayns syria,"v'er ny choorsal Keayrt dy row, Ayns Syria.",,314.31,317.46,asr,88,314.31,317.46
+09128-s086,Speaker 3,nane jees ny tree,Nane jees ny tree,,317.76,319.02,asr,89,317.76,319.02
+09128-s087,Speaker 3,never table,never table,en,320.23,321.10,asr,90,320.23,321.10
+09128-s088,Speaker 3,"Now,","Now,",en,322.84,323.11,asr,,322.84,323.11
+09128-s089,Speaker 3,cha row shen agh yn chied,Cha row shen agh yn chied,,325.21,327.07,asr,87,325.21,327.07
+09128-s090,Speaker 3,Question.,Question.,en,328.18,328.69,asr,,328.18,328.69
+09128-s091,Speaker 3,So we,So we,en,331.66,332.05,asr,70,331.66,332.05
+09128-s092,Speaker 3,bayr doo scrieu sheese my ta shiu laccal clea,bayr doo scrieu sheese my ta shiu laccal clea.,,333.48,338.04,asr,88,333.48,338.04
+09128-s093,Speaker 3,"Sure question, Jeece.","Sure question, Jeece.",en,339.15,340.41,asr,,339.15,340.41
+09128-s094,Speaker 3,Gamelan.,Gamelan.,en,340.80,341.67,asr,,340.80,341.67
+09128-s095,Speaker 3,cre tayrn sorch dy feer,Cre tayrn sorch dy feer?,,342.52,344.54,asr,96,342.52,344.54
+09128-s096,Speaker 3,yeih ta baghey ayns thailand as camp audio,Yeih ta baghey ayns Thailand as camp audio,,344.54,349.15,asr,75,344.54,349.15
+09128-s097,Speaker 3,greie kiaullee y chlea ayns yn dooinney yeesey,greie kiaullee y chlea ayns yn dooinney Yeesey.,,351.11,354.98,asr,83,351.11,354.98
+09128-s098,Speaker 3,ny sorch dy hie door ayns shen loghlin,Ny sorch dy hie door ayns shen Loghlin.,,356.14,359.89,asr,88,356.14,359.89
+09128-s099,Speaker 3,cre ta gamman nish,Cre ta gamman nish?,,363.05,364.88,asr,93,363.05,364.88
+09128-s100,Speaker 3,sorch dy feie ta beaghey ayns thie aalin as campariah,Sorch dy feie ta beaghey ayns thie aalin as campariah.,,364.88,369.46,asr,84,364.88,369.46
+09128-s101,Speaker 3,tayrn,Tayrn,,369.46,369.88,asr,93,369.46,369.88
+09128-s102,Speaker 3,ny greie kiaullee,ny greie kiaullee,,370.74,372.12,asr,85,370.74,372.12
+09128-s103,Speaker 3,woish yn dooinney yeesey,woish yn dooinney Yeesey.,,372.92,374.30,asr,46,372.92,374.30
+09128-s104,Speaker 3,ny sorch dy hie door,Ny sorch dy hie Door,,375.19,376.96,asr,83,375.19,376.96
+09128-s105,Speaker 3,voish loghlyn,voish Loghlyn.,,377.98,378.79,asr,94,377.98,378.79
+09128-s106,Speaker 3,gamman,Gamman?,,381.13,381.70,asr,23,381.13,381.70
+09128-s107,Speaker 3,as three,As three.,,383.08,384.28,asr,89,383.08,384.28
+09128-s108,Speaker 3,Hass lot.,Hass lot.,en,385.81,386.44,asr,59,385.81,386.44
+09128-s109,Speaker 3,hass yn phobble eu,Hass yn phobble eu.,,388.32,389.97,asr,68,388.32,389.97
+09128-s110,Speaker 3,agh c'red tayrn sorch dy willeen foalley,Agh c'red tayrn sorch dy willeen foalley?,,391.31,396.56,asr,93,391.31,396.56
+09128-s111,Speaker 3,ta jeant jeh feill vuc,Ta jeant jeh feill vuc?,,397.91,400.07,asr,89,397.91,400.07
+09128-s112,Speaker 3,ta shiu er chlashtyn yn phobble,Ta shiu er chlashtyn yn phobble.,,402.84,404.37,asr,97,402.84,404.37
+09128-s113,Speaker 3,bwilleen roie,Bwilleen roie.,,404.79,405.96,asr,96,404.79,405.96
+09128-s114,Speaker 3,ta mee sheein loo,Ta mee sheein loo.,,405.96,407.49,asr,84,405.96,407.49
+09128-s115,Speaker 3,nah nee sorch dy aynsey va ceaut ayns lhing elizabeth yn kied,"Nah, nee sorch dy aynsey va ceaut ayns lhing Elizabeth yn kied",,411.14,418.28,asr,85,411.14,418.28
+09128-s116,Speaker 3,myr sorch dy ard beg t'ou poosit ayns jannoo jesheenyn,"myr sorch dy ard beg, t'ou poosit ayns jannoo jesheenyn.",,421.04,427.28,asr,84,421.04,427.28
+09128-s117,Speaker 3,c'red ta hasselt,C'red ta hasselt?,,430.21,432.13,asr,86,430.21,432.13
+09128-s118,Speaker 3,sorch dy willeen folley t'ad jeant jeh feill vuc,Sorch dy willeen folley t'ad jeant jeh feill vuc.,,432.52,435.85,asr,96,432.52,435.85
+09128-s119,Speaker 3,sorch dy aynsey ta shen dy ghra,"Sorch dy aynsey, ta shen dy ghra.",,436.54,439.15,asr,94,436.54,439.15
+09128-s120,Speaker 3,petty cooat va ceaut ayns lhing elisabeth yn chied ealisaid,"Petty Cooat va ceaut ayns lhing Elisabeth yn chied Ealisaid,",,439.81,445.12,asr,81,439.81,445.12
+09128-s121,Speaker 3,myr sorch dy ard beg,myr sorch dy ard beg.,,446.20,447.94,asr,47,446.20,447.94
+09128-s122,Speaker 3,tar yoseph liorish sleih ta jannoo jesheenyn jeh airh as argid as y lheid,"Tar Yoseph, liorish sleih ta jannoo jesheenyn jeh airh as argid, as y lheid",,448.69,457.24,asr,81,448.69,457.24
+09128-s123,Speaker 3,veih kiart dy liooar,veih Kiart dy liooar.,,459.25,461.06,asr,88,459.25,461.06
+09128-s124,Speaker 3,ta mee teishteil,Ta mee teishteil,,461.06,462.11,asr,80,461.06,462.11
+09128-s125,Speaker 3,dy row penn,dy row penn,,463.02,465.12,asr,73,463.02,465.12
+09128-s126,Speaker 3,ny laue nyn laue,ny laue nyn laue,,466.35,468.54,asr,94,466.35,468.54
+09128-s127,Speaker 3,dy screeu ny ansooryn shen sheese,dy screeu ny ansooryn shen sheese.,,470.59,473.38,asr,76,470.59,473.38
+09128-s128,Speaker 3,Right.,Right.,en,474.78,475.08,asr,,474.78,475.08
+09128-s129,Speaker 3,cre tayrn shen nagh vel shin jannoo,Cre tayrn shen nagh vel shin jannoo?,,476.58,479.70,asr,93,476.58,479.70
+09128-s130,Speaker 3,hug mee doo tree focklyn,Hug mee doo tree focklyn,,482.40,484.35,asr,91,482.40,484.35
+09128-s131,Speaker 3,as son dagh fockle tree meanallyn oddagh ve er ny focklyn,as son dagh fockle tree meanallyn oddagh ve er ny focklyn,,485.44,492.13,asr,88,485.44,492.13
+09128-s132,Speaker 3,as hir mee eh roo dy ghra,"as hir mee eh roo dy ghra,",,493.51,497.87,asr,90,493.51,497.87
+09128-s133,Speaker 3,quoi jeh ny meanal yn shen kiart,Quoi jeh ny meanal yn shen kiart?,,498.70,501.67,asr,92,498.70,501.67
+09128-s134,Speaker 3,so,So,,503.12,503.39,asr,92,503.12,503.39
+09128-s135,Speaker 3,never table,never table?,,504.61,505.39,asr,90,504.61,505.39
+09128-s136,Speaker 3,nee gamman tayrn va cloiet liorish ny shenn loghlinee,Nee gamman tayrn va cloiet liorish ny shenn Loghlinee.,,506.14,509.89,asr,95,506.14,509.89
+09128-s137,Speaker 3,sorch dy hashtag ta jeant ec feailley caisht ny hewnyn,Sorch dy hashtag ta jeant ec Feailley Caisht ny Hewnyn.,,510.70,514.60,asr,94,510.70,514.60
+09128-s138,Speaker 3,ny saase cour cuin va er ny meir as ver ny usal ayns shen syria,Ny saase cour cuin va er ny meir as ver ny usal ayns shen Syria.,,515.38,520.69,asr,89,515.38,520.69
+09128-s139,Speaker 3,well,"Well,",,520.99,521.29,asr,81,520.99,521.29
+09128-s140,Speaker 3,she gamman tayrn gollrish feeal,she gamman tayrn gollrish feeal.,,522.84,525.84,asr,96,522.84,525.84
+09128-s141,Speaker 3,va mee lhaih mychione echey erbee fastyr jea,Va mee lhaih mychione echey erbee fastyr jea,,526.35,529.83,asr,96,526.35,529.83
+09128-s142,Speaker 3,ve er ny chleighyn er boayrd va veint ayns kerrinyn gollrish chesh gollrish feill,"ve er ny chleighyn er boayrd va veint ayns kerrinyn gollrish chesh, gollrish feill.",,531.55,538.25,asr,87,531.55,538.25
+09128-s143,Speaker 3,as v'eh er ny chleiy ayns ny heashyn meanagh ayns ny cheeraghyn loghlinagh as ny hellanyn british neesht,As v'eh er ny chleiy ayns ny heashyn meanagh ayns ny cheeraghyn Loghlinagh as ny hellanyn British neesht.,,540.71,549.20,asr,95,540.71,549.20
+09128-s144,Speaker 3,as foddee dy beagh eh ny share da gra dy nee aym loght dy ghammanyn tayrn lesh caghlaader ruleyn,As foddee dy beagh eh ny share da gra dy nee aym loght dy ghammanyn tayrn lesh caghlaader ruleyn,,551.19,560.70,asr,87,551.19,560.70
+09128-s145,Speaker 3,son v'eh cloiet,son v'eh cloiet,,563.41,564.91,asr,89,563.41,564.91
+09128-s146,Speaker 3,arrish tammylt liauyr dy hraa ayns caghlaaghyn boayl,arrish tammylt liauyr dy hraa ayns caghlaaghyn boayl,,565.97,571.25,asr,94,565.97,571.25
+09128-s147,Speaker 3,t'eh gra dy lhiegg with ee dy vel enney pabbyl meanal board ayns ny glaraghyn loghlynagh as germanagh,t'eh gra dy lhiegg with ee dy vel enney pabbyl meanal board ayns ny Glaraghyn Loghlynagh as Germanagh.,,573.81,583.53,asr,88,573.81,583.53
+09128-s148,Speaker 3,agh nagh vel ad braew shickyr never meanal never table,"Agh nagh vel ad braew shickyr, Never meanal, never table.",,584.52,589.38,asr,92,584.52,589.38
+09128-s149,Speaker 3,she va'n nah goll hug mee doo,"She, Va'n nah goll hug mee doo,",,591.79,595.21,asr,93,591.79,595.21
+09128-s150,Speaker 3,as vrie mee,as vrie mee,,596.49,599.46,asr,96,596.49,599.46
+09128-s151,Speaker 3,jiu nee sorch dy feer tayrn ta beaghey ayns thie enmys campariah ny greie kiaullee,"jiu, Nee sorch dy feer tayrn ta beaghey ayns thie enmys Campariah, ny greie kiaullee?",,600.20,608.41,asr,93,600.20,608.41
+09128-s152,Speaker 3,v'eh,V'eh,,608.87,609.32,asr,97,608.87,609.32
+09128-s153,Speaker 3,yndin yeesey ny sorch dy hie jurnah,"yndin Yeesey, ny sorch dy hie jurnah.",,610.05,613.50,asr,88,610.05,613.50
+09128-s154,Speaker 3,va keayrt dy row ayns shen loghlin,"Va keayrt dy row ayns shen Loghlin,",,614.39,617.00,asr,91,614.39,617.00
+09128-s155,Speaker 3,the greie kiaullee,the greie Kiaullee,mixed,619.26,621.54,asr,63,619.26,621.54
+09128-s156,Speaker 3,And Gamelan?,And Gamelan?,en,622.24,623.14,asr,,622.24,623.14
+09128-s157,Speaker 3,as va mee kiarail dy chur lhiam paart dy hiaull,As va mee kiarail dy chur lhiam paart dy hiaull,,624.57,628.17,asr,89,624.57,628.17
+09128-s158,Speaker 3,son y ghamman,"son y ghamman,",,628.82,629.48,asr,81,628.82,629.48
+09128-s159,Speaker 3,agh yarrood mee dy yannoo shen,agh yarrood mee dy yannoo shen.,,631.63,634.63,asr,97,631.63,634.63
+09128-s160,Speaker 3,so cha jean shiu clashtyn y gamman lane,So cha jean shiu clashtyn y gamman lane.,,635.26,638.17,asr,84,635.26,638.17
+09128-s161,Speaker 3,er y laa shoh jiu,"Er y laa shoh jiu,",,638.96,640.25,asr,93,638.96,640.25
+09128-s162,Speaker 3,foddee shiu goll er eer jiu my ta,"foddee shiu goll er eer jiu, my ta.",,641.58,643.50,asr,82,641.58,643.50
+09128-s163,Speaker 3,ta'n cliaghtey ve cloie my ta,Ta'n cliaghtey ve cloie my ta,,645.97,648.10,asr,91,645.97,648.10
+09128-s164,Speaker 3,ayns sheshaghyn kiaullee as cha nee my lomarcan ta shen,"ayns sheshaghyn kiaullee, as cha nee my lomarcan ta shen",,648.99,654.03,asr,85,648.99,654.03
+09128-s165,Speaker 3,ta shin quaagh as feer symoil oc,ta shin quaagh as feer symoil oc.,,655.95,660.00,asr,88,655.95,660.00
+09128-s166,Speaker 3,ansherbee ec my gamman olkys dys shoh,"Ansherbee, ec my gamman olkys dys shoh.",,660.00,662.28,asr,83,660.00,662.28
+09128-s167,Speaker 3,ta mee cooinaghtyn er fakin documentary liorish atchim keayrt dy row va enmyssit,Ta mee cooinaghtyn er fakin documentary liorish Atchim keayrt dy row va enmyssit,,665.07,670.80,asr,94,665.07,670.80
+09128-s168,Speaker 3,The miracle of barley for thee.,The miracle of barley for thee.,en,671.89,673.84,asr,,671.89,673.84
+09128-s169,Speaker 3,as va fer jeh ny episodeyn mychione ny gamman orchestra,As va fer jeh ny episodeyn mychione ny gamman Orchestra.,,674.95,678.16,asr,68,674.95,678.16
+09128-s170,Speaker 3,shey hasselt yn trass fockle,Shey Hasselt yn trass fockle,,681.11,684.79,asr,77,681.11,684.79
+09128-s171,Speaker 3,dimraa mee,"dimraa mee,",,685.78,686.47,asr,93,685.78,686.47
+09128-s172,Speaker 3,as ad shoh ny meanallyn,as ad shoh ny meanallyn.,,688.14,689.70,asr,90,688.14,689.70
+09128-s173,Speaker 3,dooyrt mee sorch dy willeen folley t'ad jeant jeh feill vuc,"Dooyrt mee, Sorch dy willeen folley, t'ad jeant jeh feill vuc.",,691.24,695.86,asr,94,691.24,695.86
+09128-s174,Speaker 3,sorch dy ayn va ceaut ayns lhing elisabeth yn chied,Sorch dy ayn va ceaut ayns lhing Elisabeth Yn chied,,696.91,702.13,asr,95,696.91,702.13
+09128-s175,Speaker 3,t'ou poosit ayns jannoo jesheenyn,t'ou poosit ayns jannoo jesheenyn.,,703.12,707.53,asr,89,703.12,707.53
+09128-s176,Speaker 3,the wheeleen foalley meets losht,The Wheeleen Foalley meets Losht,mixed,710.62,714.88,asr,57,710.62,714.88
+09128-s177,Speaker 3,y hasselt,y Hasselt,,716.77,717.55,asr,46,716.77,717.55
+09128-s178,Speaker 3,voish sostyn,voish Sostyn.,,718.92,719.73,asr,84,718.92,719.73
+09128-s179,Speaker 3,now denee eh keayrt dy row son,"Now, denee eh keayrt dy row son",,721.74,724.68,asr,93,721.74,724.68
+09128-s180,Speaker 3,va'n buitchoor straid vaal ayns purt ny hinshey creckee,va'n buitchoor Straid Vaal ayns Purt ny Hinshey Creckee,,725.66,731.51,asr,95,725.66,731.51
+09128-s181,Speaker 3,as v'eh mie erskyn towse ennym dy vel eh jeant lesh cliaghtey dy ve jeant lesh,as v'eh mie erskyn towse ennym dy vel eh jeant lesh cliaghtey dy ve jeant lesh,,732.77,739.49,asr,93,732.77,739.49
+09128-s182,Speaker 3,aym,aym.,,741.44,742.10,asr,97,741.44,742.10
+09128-s183,Speaker 3,eshyn y phobble son liver aym ny ayr er,Eshyn y phobble son Liver aym ny Ayr er.,,743.03,746.27,asr,91,743.03,746.27
+09128-s184,Speaker 3,ta mee aym jarrood ad,"Ta mee aym, jarrood ad.",,746.27,748.52,asr,91,746.27,748.52
+09128-s185,Speaker 3,ta mee mestad,Ta mee mestad,,748.58,749.60,asr,86,748.58,749.60
+09128-s186,Speaker 3,feer vie curreeyn,feer vie curreeyn,,751.45,753.28,asr,86,751.45,753.28
+09128-s187,Speaker 3,na ayns mannin,na ayns Mannin.,,753.97,754.90,asr,78,753.97,754.90
+09128-s188,Speaker 3,she red erlheh yn curragh boayl erlheh elley magh,She red erlheh yn curragh boayl erlheh elley magh.,,755.80,762.04,asr,74,755.80,762.04
+09128-s189,Speaker 3,lhisagh shin,Lhisagh shin,,763.06,764.23,asr,92,763.06,764.23
+09128-s190,Speaker 3,ayns firrinys,ayns firrinys,,765.40,766.30,asr,94,765.40,766.30
+09128-s191,Speaker 3,gra curragh rish reddyn nagh vel,gra curragh rish reddyn nagh vel,,770.08,773.65,asr,96,770.08,773.65
+09128-s192,Speaker 3,curragh boayl bob lesh biljyn shellagh ayn,Curragh boayl bob lesh biljyn shellagh ayn.,,776.16,783.30,asr,95,776.16,783.30
+09128-s193,Speaker 3,"A taff, ma shen taffogl eilion, bog, bog lach, son bol erbee.","A taff, ma shen taffogl eilion, bog, bog lach, son bol erbee.",en,785.19,789.99,asr,97,785.19,789.99
+09128-s194,Speaker 3,bog chouds ta mee,Bog chouds ta mee.,,790.02,791.46,asr,97,790.02,791.46
+09128-s195,Speaker 3,chouds ta fys aym,Chouds ta fys aym.,,792.09,792.99,asr,88,792.09,792.99
+09128-s196,Speaker 3,fích shen bol veagh shen fogl mai son,"Fích shen bol, veagh shen fogl mai, son...",mixed,793.80,797.01,asr,97,793.80,797.01
+09128-s197,Speaker 3,swamp,swamp.,,799.37,799.94,asr,66,799.37,799.94
+09128-s198,Speaker 3,foddee,Foddee.,,800.15,800.66,asr,93,800.15,800.66
+09128-s199,Speaker 3,agh ayns yiarragh,Agh ayns yiarragh,,801.14,804.17,asr,94,801.14,804.17
+09128-s200,Speaker 3,paart dy leih dy vel caghlaa,paart dy leih dy vel caghlaa,,805.78,808.03,asr,86,805.78,808.03
+09128-s201,Speaker 3,ayn eddyr as marish as bog as troggalyn elley neesht,ayn eddyr as marish as bog as troggalyn elley neesht.,,809.25,814.62,asr,95,809.25,814.62
+09128-s202,Speaker 3,yiarragh paart dy lhisagh biljyn ve ayns slaynt,Yiarragh paart dy lhisagh biljyn ve ayns slaynt,,815.93,819.26,asr,89,815.93,819.26
+09128-s203,Speaker 3,as noin da myr ve fliughit lesh yn awin ny yn keayn,"as noin da myr ve fliughit lesh yn awin, ny yn keayn,",,820.97,828.67,asr,87,820.97,828.67
+09128-s204,Speaker 3,as dy vel bog boayl tar moain,as dy vel bog boayl tar moain,,830.46,836.04,asr,82,830.46,836.04
+09128-s205,Speaker 3,y ayn,y ayn.,,837.26,837.80,asr,48,837.26,837.80
+09128-s206,Speaker 3,cha nel fys aym er reddyn myr shen,"Cha nel fys aym er reddyn myr shen,",,839.06,841.13,asr,89,839.06,841.13
+09128-s207,Speaker 3,agh ta ny tree queshtionyn shoh mychione,agh ta ny tree queshtionyn shoh mychione,,843.74,847.37,asr,91,843.74,847.37
+09128-s208,Speaker 3,buill myr shen buill fluigh,"buill, myr shen, buill fluigh.",,848.41,850.60,asr,95,848.41,850.60
+09128-s209,Speaker 3,lhig dooin gra ta focklyn elley ain sy ghaelg neesht,Lhig dooin gra Ta focklyn elley ain sy Ghaelg neesht.,,850.72,854.17,asr,96,850.72,854.17
+09128-s210,Speaker 3,as cha nel eh,As cha nel eh,,856.07,856.73,asr,92,856.07,856.73
+09128-s211,Speaker 3,baillym traa ennagh geddyn magh,baillym traa ennagh geddyn magh.,,857.93,860.00,asr,93,857.93,860.00
+09128-s212,Speaker 3,vel,Vel?,,860.12,860.39,asr,97,860.12,860.39
+09128-s213,Speaker 3,cre t'ad ooilley meanal ooilley ny focklyn shoh ain,"Cre t'ad ooilley meanal, ooilley ny focklyn shoh ain",,861.14,864.41,asr,87,861.14,864.41
+09128-s214,Speaker 3,son tar,son tar?,,866.15,866.99,asr,97,866.15,866.99
+09128-s215,Speaker 3,foddee vees as giaree ve currit er buill myr shen neesht,Foddee vees as giaree ve currit er buill myr shen neesht.,,867.77,874.01,asr,96,867.77,874.01
+09128-s216,Speaker 3,cha nel mee toiggal eh dy mie,Cha nel mee toiggal eh dy mie.,,876.04,877.90,asr,96,876.04,877.90
+09128-s217,Speaker 3,anyway short question kiare,"Anyway, short question, kiare.",mixed,879.69,881.61,asr,97,879.69,881.61
+09128-s218,Speaker 3,cre'n cummaltagh anna meeteil,Cre'n cummaltagh Anna meeteil,,883.01,885.24,asr,74,883.01,885.24
+09128-s219,Speaker 3,jeh boglagh,jeh boglagh?,,885.99,887.28,asr,95,885.99,887.28
+09128-s220,Speaker 3,hie eh chyrrys,Hie eh chyrrys,,888.12,889.40,asr,65,888.12,889.40
+09128-s221,Speaker 3,dy chosney reesht,dy chosney reesht,,890.03,891.36,asr,85,890.03,891.36
+09128-s222,Speaker 3,yn boglagh echey,yn boglagh echey.,,892.30,894.37,asr,96,892.30,894.37
+09128-s223,Speaker 3,cre'n cummaltagh anna method jiu boglagh,Cre'n cummaltagh Anna Method jiu boglagh?,mixed,896.79,900.09,asr,92,896.79,900.09
+09128-s224,Speaker 3,hie eh chyrrys,Hie eh chyrrys,,900.36,901.38,asr,96,900.36,901.38
+09128-s225,Speaker 3,dy chosney reesht y boglagh echey,dy chosney reesht y boglagh echey,,903.91,906.97,asr,95,903.91,906.97
+09128-s226,Speaker 3,ayns daa housane as nane haink yn red shoh magh,ayns daa housane as nane haink yn red shoh magh.,,908.39,911.78,asr,95,908.39,911.78
+09128-s227,Speaker 3,quoi te,Quoi te,,913.70,914.24,asr,74,913.70,914.24
+09128-s228,Speaker 3,queig,queig,,915.77,916.16,asr,96,915.77,916.16
+09128-s229,Speaker 3,ceau tar far ennym,"Ceau Tar, Far ennym",,917.54,919.40,asr,83,917.54,919.40
+09128-s230,Speaker 3,yn activity chymmyltaghtoil,yn activity Chymmyltaghtoil,mixed,920.31,923.40,asr,87,920.31,923.40
+09128-s231,Speaker 3,Daniel Mark Hooper,Daniel Mark Hooper,en,924.40,926.48,asr,,924.40,926.48
+09128-s232,Speaker 3,va ruggit ayns nuy cheead jeig tree feed as tree-jeig,"va ruggit ayns nuy cheead jeig, tree feed as tree-jeig",,927.70,931.87,asr,92,927.70,931.87
+09128-s233,Speaker 3,activity chymmyltagh dooin,"activity, chymmyltagh dooin",mixed,934.26,936.84,asr,43,934.26,936.84
+09128-s234,Speaker 3,yn mental activity,yn Mental Activity,mixed,938.16,939.96,asr,72,938.16,939.96
+09128-s235,Speaker 3,dunnal myr cooper,Dunnal myr Cooper.,,941.16,942.27,asr,61,941.16,942.27
+09128-s236,Speaker 3,v'eh ruggit ayns three feed as tree-jeig agh,"V'eh ruggit ayns three feed as tree-jeig, agh",,942.81,946.29,asr,90,942.81,946.29
+09128-s237,Speaker 3,ta far ennym er,ta far ennym er.,,947.42,948.59,asr,94,947.42,948.59
+09128-s238,Speaker 3,as,As,,952.12,952.42,asr,72,952.12,952.42
+09128-s239,Speaker 3,foddee nagh vel shiu er chlashtyn yn ennym creestee echey agh foddee dy vel shiu er chlashtyn y far ennym,"foddee nagh vel shiu er chlashtyn yn ennym Creestee echey, Agh foddee dy vel shiu er chlashtyn y far ennym",,955.21,962.95,asr,96,955.21,962.95
+09128-s240,Speaker 3,as shee,as shee.,,965.65,966.37,asr,74,965.65,966.37
+09128-s241,Speaker 3,cren bee millish ta enmyssit er losht ta gaase ayns buill vog,Cren bee millish ta enmyssit er losht ta gaase ayns buill vog.,,967.49,974.75,asr,92,967.49,974.75
+09128-s242,Speaker 3,cren bee millish,Cren bee millish,,976.69,978.31,asr,93,976.69,978.31
+09128-s243,Speaker 3,ta enmyssit er losht ta gaase ayns buill vog,ta enmyssit er losht ta gaase ayns buill vog?,,981.86,985.15,asr,91,981.86,985.15
+09128-s244,Speaker 3,ennym y vee,Ennym y vee.,,985.34,987.11,asr,96,985.34,987.11
+09128-s245,Speaker 3,yiow shiu pint son,Yiow shiu pint son,,990.61,991.93,asr,91,990.61,991.93
+09128-s246,Speaker 3,feer vie,feer vie.,,993.62,994.19,asr,94,993.62,994.19
+09128-s247,Speaker 3,bogleeyn,Bogleeyn.,,994.91,995.75,asr,83,994.91,995.75
+09128-s248,Speaker 3,shen yn ylrey jeh boglagh,Shen yn ylrey jeh boglagh.,,998.58,1000.47,asr,82,998.58,1000.47
+09128-s249,Speaker 3,as foddee dy row boglagh yn ayrn neesht,As foddee dy row boglagh yn ayrn neesht.,,1002.32,1004.72,asr,92,1002.32,1004.72
+09128-s250,Speaker 3,erlhiam dy vod oo gra curreeyn,Erlhiam dy vod oo gra Curreeyn,,1005.26,1007.39,asr,95,1005.26,1007.39
+09128-s251,Speaker 3,as curraghan,as Curraghan.,,1008.36,1009.08,asr,90,1008.36,1009.08
+09128-s252,Speaker 3,va'n gaaue ny cheayrtyn gra coraaghyn,Va'n Gaaue ny cheayrtyn gra coraaghyn,,1010.28,1013.10,asr,89,1010.28,1013.10
+09128-s253,Speaker 3,as quaagh agh,"as quaagh, agh",,1015.01,1016.54,asr,89,1015.01,1016.54
+09128-s254,Speaker 3,v'eshyn beaghey er gerrey bane churragh ayns balley laa,v'eshyn beaghey er gerrey bane churragh ayns balley laa.,,1018.52,1022.85,asr,93,1018.52,1022.85
+09128-s255,Speaker 3,foddee dy nee shen ny va sleih gra ec yn traa shen er y twoaie,Foddee dy nee shen ny va sleih gra ec yn traa shen er y twoaie.,,1023.85,1027.24,asr,95,1023.85,1027.24
+09128-s256,Speaker 3,queshtan kiare cren cummaltagh anna meet jeh boglagh,Queshtan kiare Cren cummaltagh Anna Meet jeh boglagh.,,1030.84,1035.79,asr,88,1030.84,1035.79
+09128-s257,Speaker 3,hie eh chyrrys dy chosney reesht y voglagh echey ayns daa housane as nane,Hie eh chyrrys dy chosney reesht y voglagh echey ayns daa housane as nane,,1036.06,1042.21,asr,96,1036.06,1042.21
+09128-s258,Speaker 3,nagh dooar monney sleih shoh,nagh dooar monney sleih shoh?,,1043.65,1048.39,asr,97,1043.65,1048.39
+09128-s259,Speaker 3,ta,Ta.,,1048.75,1049.26,asr,82,1048.75,1049.26
+09128-s260,Speaker 3,she shrek tayrn,She shrek tayrn,,1050.99,1052.76,asr,75,1050.99,1052.76
+09128-s261,Speaker 3,"""'And Craig, a gentlerish Mike Myers?'","""'And Craig, a gentlerish Mike Myers?'",en,1054.61,1057.88,asr,,1054.61,1057.88
+09128-s262,Speaker 3,ta'n fillym haink magh da as nane queig c'raad ta far ennym aym,Ta'n fillym haink magh da as nane queig C'raad ta far ennym aym?,,1059.48,1064.55,asr,89,1059.48,1064.55
+09128-s263,Speaker 3,agh ta fys chymmyltaghtoil danyal mac cooper va ruggit ayns tree feed as tree-jeig annil,Agh ta fys chymmyltaghtoil Danyal Mac Cooper va ruggit ayns tree feed as tree-jeig Annil.,,1064.58,1074.18,asr,79,1064.58,1074.18
+09128-s264,Speaker 3,va fys eu er shoh my ta,Va fys eu er shoh my ta.,,1074.99,1076.52,asr,45,1074.99,1076.52
+09128-s265,Speaker 3,swampee,Swampee.,,1076.91,1077.81,asr,77,1076.91,1077.81
+09128-s266,Speaker 3,van far ennym echey,Van far ennym echey,,1079.31,1080.54,asr,84,1079.31,1080.54
+09128-s267,Speaker 3,ayns kiare feed as shey-jeig,ayns kiare feed as shey-jeig.,,1082.56,1085.86,asr,91,1082.56,1085.86
+09128-s268,Speaker 3,cheau eh shiaghtin ayns thollane ayns cummal kiarail dy lhiettal,Cheau eh shiaghtin ayns thollane ayns cummal kiarail dy lhiettal,,1087.38,1092.81,asr,95,1087.38,1092.81
+09128-s269,Speaker 3,yn troggal jeh'n ee phartee ayns fa mile ayns divlyn,yn troggal jeh'n ee phartee ayns fa mile ayns Divlyn.,,1093.99,1098.58,asr,89,1093.99,1098.58
+09128-s270,Speaker 3,er lhiam nagh row eh speeideilagh,Er lhiam nagh row eh speeideilagh,,1100.70,1102.35,asr,88,1100.70,1102.35
+09128-s271,Speaker 3,ve imraait ayns ny pabyryn ec yn traa shen,Ve imraait ayns ny pabyryn ec yn traa shen.,,1104.78,1107.60,asr,96,1104.78,1107.60
+09128-s272,Speaker 3,as t'eh foast mygeayrt t'eh foast goll,"As t'eh foast mygeayrt, t'eh foast goll.",,1108.98,1110.90,asr,96,1108.98,1110.90
+09128-s273,Speaker 3,jannoo boirey jeen,Jannoo boirey jeen.,,1112.09,1113.50,asr,93,1112.09,1113.50
+09128-s274,Speaker 3,dooinney mie,Dooinney mie,,1115.20,1116.01,asr,95,1115.20,1116.01
+09128-s275,Speaker 3,ayns nurree daa housane as feed,"ayns nurree, daa housane as feed.",,1116.68,1119.35,asr,95,1116.68,1119.35
+09128-s276,Speaker 3,v'eh goit liorish ny meoiryn shee son goaill ayns laue dy vel,"V'eh goit liorish ny meoiryn shee, son goaill ayns laue dy vel.",,1119.77,1125.38,asr,96,1119.77,1125.38
+09128-s277,Speaker 3,ta yn gow jeh keyl,"Ta, yn gow jeh keyl",,1126.63,1129.37,asr,66,1126.63,1129.37
+09128-s278,Speaker 3,va ve lhieggit ry-hoi jannoo e hie jeshtiu ayns sostyn,va ve lhieggit ry-hoi jannoo e hie jeshtiu ayns Sostyn.,,1130.95,1136.23,asr,82,1130.95,1136.23
+09128-s279,Speaker 3,cha nel mee braew shickyr eddrymey jannoo foddee dy beaghey ayns ayns billey,Cha nel mee braew shickyr eddrymey jannoo foddee dy beaghey ayns ayns Billey.,,1138.46,1142.85,asr,93,1138.46,1142.85
+09128-s280,Speaker 3,ny quoi va'n dooinney ayns mannin v'ad jannoo reddyn myr shen,Ny quoi va'n dooinney ayns Mannin v'ad jannoo reddyn Myr shen,,1144.02,1149.27,asr,96,1144.02,1149.27
+09128-s281,Speaker 3,nee aym,nee aym.,,1151.58,1152.33,asr,74,1151.58,1152.33
+09128-s282,Speaker 3,manninee brishee quoi v'eh dooinney beaghey ayns billey son tammylt,Manninee brishee quoi v'eh dooinney beaghey ayns Billey son tammylt.,,1155.28,1159.84,asr,83,1155.28,1159.84
+09128-s283,Speaker 3,kiarail dy,Kiarail dy,,1161.14,1161.98,asr,92,1161.14,1161.98
+09128-s284,Speaker 3,dy lhiettal eh veih v'eh lhieggit,dy lhiettal eh veih v'eh lhieggit.,,1162.92,1167.36,asr,83,1162.92,1167.36
+09128-s285,Speaker 3,cha nel mee cooinaghtyn as cren bee millish ta enmyssit er losht ta gaase ayns buill vog yn mish malo,Cha nel mee cooinaghtyn as cren bee millish ta enmyssit Er losht ta gaase ayns buill Vog Yn mish Malo.,,1168.76,1176.02,asr,94,1168.76,1176.02
+09128-s286,Speaker 3,losht moal moirrey,Losht moal Moirrey.,,1176.95,1178.96,asr,89,1176.95,1178.96
+09128-s287,Speaker 3,t'eh enmyssit ayns gaelg,T'eh enmyssit ayns Gaelg.,,1179.14,1180.64,asr,96,1179.14,1180.64
+09128-s288,Speaker 3,cha nel mee shickyr aym c'raad hooar shinyn yn ennym shen,Cha nel mee shickyr aym c'raad hooar shinyn yn ennym shen?,,1181.09,1184.72,asr,91,1181.09,1184.72
+09128-s289,Speaker 3,vel eh soit er mysh malo ayns baarle,Vel eh soit er mysh Malo ayns Baarle?,,1185.05,1189.13,asr,95,1185.05,1189.13
+09128-s290,Speaker 3,sorch dy phunney symtagh da'n red ennagh myghin t'ad gra,Sorch dy phunney symtagh da'n red ennagh myghin t'ad gra.,,1190.33,1194.41,asr,81,1190.33,1194.41
+09128-s291,Speaker 3,cha nel eh braew shickyr agh aym,Cha nel eh braew shickyr agh aym.,,1196.04,1197.72,asr,96,1196.04,1197.72
+09128-s292,Speaker 3,cha nel,Cha nel,,1197.75,1198.41,asr,83,1197.75,1198.41
+09128-s293,Speaker 3,veg jeeaghyn hene ayns,veg jeeaghyn hene ayns,,1199.21,1201.52,asr,84,1199.21,1201.52
+09128-s294,Speaker 3,ny sweetly as my ta yn laa t'ayn jiu,ny sweetly as my ta yn laa t'ayn jiu.,,1202.32,1204.60,asr,96,1202.32,1204.60
+09128-s295,Speaker 3,agh keayrt dy row va fraue us yeeassit,Agh keayrt dy row va fraue us yeeassit,,1204.87,1208.77,asr,83,1204.87,1208.77
+09128-s296,Speaker 3,ayns v'ee,ayns v'ee.,,1210.38,1211.58,asr,86,1210.38,1211.58
+09128-s297,Speaker 3,v'ee smooinit dy row,V'ee smooinit dy row,,1211.58,1213.77,asr,85,1211.58,1213.77
+09128-s298,Speaker 3,dy row eh mie son y claynt,dy row eh mie son y claynt,,1216.72,1218.55,asr,81,1216.72,1218.55
+09128-s299,Speaker 3,feer vie,feer vie.,,1220.65,1221.31,asr,97,1220.65,1221.31
+09128-s300,Speaker 3,The three imraaghyn cooatyn,The three imraaghyn cooatyn,en,1225.06,1228.75,asr,77,1225.06,1228.75
+09128-s301,Speaker 3,voish fillymyn ardghooagh dy liooar,voish Fillymyn ardghooagh dy liooar.,,1230.67,1233.01,asr,95,1230.67,1233.01
+09128-s302,Speaker 3,shegin dou gra cre'n fillym tayrn,Shegin dou gra cre'n fillym tayrn,,1233.07,1234.81,asr,93,1233.07,1234.81
+09128-s303,Speaker 3,shiaght,shiaght.,,1236.16,1236.67,asr,48,1236.16,1236.67
+09128-s304,Speaker 3,lhig da dty laueyn niartal tilgey magh ass dty harvaant,Lhig da dty laueyn niartal tilgey magh ass dty harvaant.,,1238.61,1244.28,asr,95,1238.61,1244.28
+09128-s305,Speaker 3,Reagan Therese McNeill,Reagan Therese McNeill,en,1245.08,1247.48,asr,,1245.08,1247.48
+09128-s306,Speaker 3,nagh vod eh veg sodjey cummal ee ayns cappeeys,Nagh vod eh veg sodjey cummal ee ayns cappeeys?,,1249.22,1253.51,asr,96,1249.22,1253.51
+09128-s307,Speaker 3,cre'n fillym,Cre'n fillym,,1255.08,1255.89,asr,92,1255.08,1255.89
+09128-s308,Speaker 3,ta'n shen v'eh,ta'n shen v'eh?,,1257.63,1259.49,asr,74,1257.63,1259.49
+09128-s309,Speaker 3,lhig da dty laue niartal tilgey magh ass dty harvaant,Lhig da dty laue niartal tilgey magh ass dty harvaant.,,1260.78,1265.22,asr,95,1260.78,1265.22
+09128-s310,Speaker 3,Reagan Therese McNeill,Reagan Therese McNeill,en,1265.62,1267.79,asr,,1265.62,1267.79
+09128-s311,Speaker 3,nagh vod eh veg sodjey sodjey cummal ee ayns cappeeys,"Nagh vod eh veg sodjey, Sodjey cummal ee ayns cappeeys?",,1268.59,1273.45,asr,96,1268.59,1273.45
+09128-s312,Speaker 3,cha nee agh ennym my fillym,Cha nee agh ennym my fillym.,,1275.24,1276.98,asr,94,1275.24,1276.98
+09128-s313,Speaker 3,shegin diu cur dou,Shegin diu cur dou,,1277.61,1278.87,asr,95,1277.61,1278.87
+09128-s314,Speaker 3,hoght,hoght,,1281.33,1281.78,asr,36,1281.33,1281.78
+09128-s315,Speaker 3,Wazowski,Wazowski,en,1283.27,1284.17,asr,,1283.27,1284.17
+09128-s316,Speaker 3,cha ren oo cur stiagh yn obbyr phabyr ayd riyr,Cha ren oo cur stiagh yn obbyr phabyr ayd riyr,,1285.32,1289.49,asr,96,1285.32,1289.49
+09128-s317,Speaker 3,Wazowski,Wazowski,en,1291.02,1291.71,asr,,1291.02,1291.71
+09128-s318,Speaker 3,cha ren oo cur stiagh yn obbyr phabyr ayd riyr,Cha ren oo cur stiagh yn obbyr phabyr ayd riyr.,,1293.51,1297.98,asr,75,1293.51,1297.98
+09128-s319,Speaker 3,cre'n fillym,Cre'n fillym?,,1299.12,1299.81,asr,48,1299.12,1299.81
+09128-s320,Speaker 3,as nee,As nee?,,1301.13,1301.73,asr,82,1301.13,1301.73
+09128-s321,Speaker 3,hooar shin fys jeh fer jeh ny lhongyn fo varrey ain jeh'n sorch altar,Hooar shin fys jeh fer jeh ny lhongyn fo varrey ain jeh'n sorch Altar,,1303.29,1310.16,asr,95,1303.29,1310.16
+09128-s322,Speaker 3,son y cheayrt sjerree mygeayrt ny brooinyn mooarey,son y cheayrt sjerree mygeayrt ny brooinyn mooarey.,,1311.08,1315.99,asr,94,1311.08,1315.99
+09128-s323,Speaker 3,hooar shin fys jeh fer jeh ny lhongyn fo varrey ain,Hooar shin fys jeh fer jeh ny lhongyn fo varrey ain,,1319.49,1325.58,asr,96,1319.49,1325.58
+09128-s324,Speaker 3,jeh'n sorch son y cheayrt sjerree mygeayrt ny brooinyn mooarey,jeh'n sorch son y cheayrt sjerree mygeayrt ny brooinyn mooarey.,,1326.92,1333.29,asr,92,1326.92,1333.29
+09128-s325,Speaker 3,ennym yn ellan jeh broogh,Ennym yn Ellan jeh Broogh,,1334.96,1337.34,asr,64,1334.96,1337.34
+09128-s326,Speaker 3,banks y great banks,"Banks, Y Great Banks.",mixed,1339.53,1341.42,asr,82,1339.53,1341.42
+09128-s327,Speaker 3,erlhiam dy vel eh gra ayns baarle,Erlhiam dy vel eh gra ayns Baarle,,1341.69,1343.01,asr,96,1341.69,1343.01
+09128-s328,Speaker 3,tar ny three fillymyn shen,Tar ny three fillymyn shen.,,1345.32,1348.23,asr,85,1345.32,1348.23
+09128-s329,Speaker 3,cre'n fillym,Cre'n fillym,,1349.94,1350.81,asr,96,1349.94,1350.81
+09128-s330,Speaker 3,lhig da dty laueyn niartal,Lhig da dty laueyn niartal?,,1352.19,1354.47,asr,97,1352.19,1354.47
+09128-s331,Speaker 3,tilgey eh magh ass dty harvaant ve gyn turree as mcneale,Tilgey eh magh ass dty harvaant ve gyn turree as Mcneale.,,1355.16,1360.86,asr,81,1355.16,1360.86
+09128-s332,Speaker 3,nagh vod eh veg sodjey cummal ee ayns cappeeys,Nagh vod eh veg sodjey cummal ee ayns cappeeys.,,1361.83,1365.85,asr,97,1361.83,1365.85
+09128-s333,Speaker 3,cre'n fillym va shen nish,Cre'n fillym va shen Nish?,,1366.39,1367.74,asr,97,1366.39,1367.74
+09128-s334,Speaker 3,ny recortyssyn aym,Ny recortyssyn aym?,,1367.89,1369.12,asr,96,1367.89,1369.12
+09128-s335,Speaker 4,"Let your mighty hand cast him out of your servant, Reagan Therese McNeil,","Let your mighty hand cast him out of your servant, Reagan Therese McNeil,",en,1369.50,1374.27,asr,,1369.50,1374.27
+09128-s336,Speaker 4,so he may no longer hold captive this person.,so he may no longer hold captive this person.,en,1375.74,1377.78,asr,,1375.74,1377.78
+09128-s337,Speaker 3,ny foddee dy vel fys eu nish my ta,"Ny foddee dy vel fys eu nish, my ta.",,1380.27,1382.37,asr,88,1380.27,1382.37
+09128-s338,Speaker 3,v'ee ec sy st tree feed as tree-jeig,V'ee ec sy St tree feed as tree-jeig,,1382.70,1386.06,asr,72,1382.70,1386.06
+09128-s339,Speaker 3,mac syn ou,mac syn ou.,,1387.41,1388.58,asr,57,1387.41,1388.58
+09128-s340,Speaker 3,va'n shen saggyrt,Va'n shen saggyrt.,,1388.82,1390.95,asr,89,1388.82,1390.95
+09128-s341,Speaker 3,v'ad feme shen saggyrt,V'ad feme shen saggyrt,,1391.82,1393.62,asr,94,1391.82,1393.62
+09128-s342,Speaker 3,as saggyrt aeg nagh row dy yannoo yn eck sy vel phobble ayns gaelg ain,"as saggyrt aeg, nagh row dy yannoo yn eck sy vel phobble ayns Gaelg ain.",,1394.31,1399.02,asr,93,1394.31,1399.02
+09128-s343,Speaker 3,son shen foddee tilgey magh,"Son shen, foddee tilgey magh",,1399.02,1400.55,asr,97,1399.02,1400.55
+09128-s344,Speaker 3,spyrrydyn ny red ennagh myr shen t'eh gra ayns ny fockleyryn,spyrrydyn ny red ennagh myr shen t'eh gra Ayns ny fockleyryn,,1401.60,1404.33,asr,92,1401.60,1404.33
+09128-s345,Speaker 3,was ou skee,was ou skee.,,1406.27,1407.23,asr,85,1406.27,1407.23
+09128-s346,Speaker 3,cha ren oo cur stiagh yn obbyr phabyr ayd riyr,Cha ren oo cur stiagh yn obbyr phabyr ayd riyr.,,1407.89,1411.67,asr,97,1407.89,1411.67
+09128-s347,Speaker 3,cre'n fillym as enmyssit,Cre'n fillym as enmyssit,,1413.01,1414.24,asr,66,1413.01,1414.24
+09128-s348,Speaker 5,"Good morning, Roz, my succulent little garden snail.","Good morning, Roz, my succulent little garden snail.",en,1415.11,1418.23,asr,,1415.11,1418.23
+09128-s349,Speaker 5,And who would we be scaring today?,And who would we be scaring today?,en,1418.32,1419.55,asr,,1418.32,1419.55
+09128-s350,Speaker 6,"Wazowski, you didn't file your paperwork last night.","Wazowski, you didn't file your paperwork last night.",en,1420.56,1424.19,asr,,1420.56,1424.19
+09128-s351,Speaker 3,monsters,Monsters.,,1425.43,1425.85,asr,88,1425.43,1425.85
+09128-s352,Speaker 3,haink daa housane as nane foddee dy row enn eu eairk kerraghey villy chrystal,"Haink daa housane as nane, Foddee dy row enn eu eairk kerraghey Villy Chrystal.",,1425.85,1431.73,asr,95,1425.85,1431.73
+09128-s353,Speaker 3,cloie mike was eu skee syn shen mychione,Cloie Mike was eu skee syn shen mychione,,1432.77,1436.13,asr,76,1432.77,1436.13
+09128-s354,Speaker 3,bugganeyn t'ad goll stiagh sy lhing hene ec yn oie as gagglagh paitchyn dy ghoaill pooar,bugganeyn t'ad goll stiagh sy lhing hene ec yn oie as gagglagh paitchyn dy ghoaill pooar,,1437.50,1446.08,asr,94,1437.50,1446.08
+09128-s355,Speaker 3,jeh'n veih'n screeagh oc as t'eh sheeanal gollrish fillym atchimagh,"jeh'n veih'n screeagh oc, as t'eh sheeanal gollrish fillym atchimagh,",,1447.44,1454.40,asr,88,1447.44,1454.40
+09128-s356,Speaker 3,agh t'eh kiarit son paitchyn dy,agh t'eh kiarit son paitchyn dy,,1455.80,1457.72,asr,81,1455.80,1457.72
+09128-s357,Speaker 3,as nuy,as nuy.,,1458.67,1459.84,asr,94,1458.67,1459.84
+09128-s358,Speaker 3,hooar shin fys jeh fer jeh ny lhongyn fo varrey ain,Hooar shin fys jeh fer jeh ny lhongyn fo varrey ain,,1460.71,1465.21,asr,96,1460.71,1465.21
+09128-s359,Speaker 3,jeh'n sorch altar son y cheayrt sjerree mygeayrt ny brooinyn mooarey,"jeh'n sorch altar son y cheayrt sjerree mygeayrt ny brooinyn mooarey,",,1466.74,1472.38,asr,90,1466.74,1472.38
+09128-s360,Speaker 3,as t'eh gra neesht cha nel shin er chlashtyn voish son tammylt,"as t'eh gra neesht, Cha nel shin er chlashtyn voish son tammylt",,1474.97,1478.21,asr,95,1474.97,1478.21
+09128-s361,Speaker 3,fillym mychione,fillym mychione,,1479.46,1480.52,asr,90,1479.46,1480.52
+09128-s362,Speaker 3,lhong fo varrey,lhong fo varrey.,,1481.26,1482.64,asr,90,1481.26,1482.64
+09128-s363,Speaker 3,cha nel myr ta paart jeu ayn nagh vel,"Cha nel, myr ta paart jeu ayn nagh vel",,1483.97,1486.13,asr,91,1483.97,1486.13
+09128-s364,Speaker 7,"One of our submarines, an Alpha, was last reported in the area of the Grand Banks.","One of our submarines, an Alpha, was last reported in the area of the Grand Banks.",en,1487.17,1492.15,asr,,1487.17,1492.15
+09128-s365,Speaker 7,We've not heard from her for some time.,We've not heard from her for some time.,en,1494.36,1496.13,asr,,1494.36,1496.13
+09128-s366,Speaker 3,yn shelgey mee s,Yn shelgey mee s,,1499.27,1501.82,asr,88,1499.27,1501.82
+09128-s367,Speaker 3,mee sjerree yn ouyr jiarg tuittym,mee sjerree yn Ouyr Jiarg tuittym,,1504.04,1511.48,asr,82,1504.04,1511.48
+09128-s368,Speaker 3,mychione long fo varrey soviet,mychione long fo varrey soviet,,1512.47,1516.10,asr,96,1512.47,1516.10
+09128-s369,Speaker 3,hie er-shaghryn,hie er-shaghryn.,,1519.25,1520.63,asr,86,1519.25,1520.63
+09128-s370,Speaker 3,cha vel fys aym cuin agh haink yn fillym er kiare feed as jeh,Cha vel fys aym cuin agh haink yn fillym er kiare feed as jeh.,,1521.95,1526.09,asr,94,1521.95,1526.09
+09128-s371,Speaker 3,well,"Well,",,1528.87,1529.23,asr,92,1528.87,1529.23
+09128-s372,Speaker 3,woieaghyn,woieaghyn,,1530.47,1531.02,asr,62,1530.47,1531.02
+09128-s373,Speaker 3,ta shin er chur shaghey yn traa dy braew,ta shin er chur shaghey yn traa dy braew.,,1532.59,1535.50,asr,95,1532.59,1535.50
+09128-s374,Speaker 3,ta mish smooinaghtyn,Ta mish smooinaghtyn.,,1536.90,1537.92,asr,90,1536.90,1537.92
+09128-s375,Speaker 3,tas foddee,Tas foddee,,1540.11,1540.62,asr,76,1540.11,1540.62
+09128-s376,Speaker 3,dy jean shiu ceau yn traa marym reesht,dy jean shiu ceau yn traa marym reesht.,,1544.82,1547.04,asr,97,1544.82,1547.04
+09128-s377,Speaker 3,yn chiaghtin shoh cheet lesh paart dy whestionyn enney,Yn chiaghtin shoh cheet lesh paart dy whestionyn enney.,,1547.13,1551.24,asr,91,1547.13,1551.24
+09128-s378,Speaker 3,oie vie as sliennoo,Oie vie as sliennoo,,1551.57,1552.77,asr,92,1551.57,1552.77
+09128-s379,Speaker 1,jamys jeheiney er radio vannin,Jamys Jeheiney er Radio Vannin.,,1559.28,1561.41,asr,97,1559.28,1561.41
+09128-s380,Speaker 1,am threejeig sheyadhoght fastyr jeheiney,"Am threejeig sheyadhoght fastyr Jeheiney,",mixed,1561.74,1564.41,asr,96,1561.74,1564.41
+09128-s381,Speaker 1,as myr va mee gra rish jamys kinry tra haink mee ny whaiyl ec y chooish,"as myr va mee gra rish Jamys Kinry, tra haink mee ny whaiyl ec y chooish,",,1565.37,1569.42,asr,96,1565.37,1569.42
+09128-s382,Speaker 1,ta'n quoi shoh cur caa yindyssagh dy heet er cooishyn jeh dy chooilley horch as dy loayrt mynyngione sy ghaelg,Ta'n quoi shoh cur caa yindyssagh dy heet er cooishyn jeh dy chooilley horch as dy loayrt mynyngione sy Ghaelg.,,1569.90,1576.41,asr,95,1569.90,1576.41
+09128-s383,Speaker 1,fadane ny arrane beg reesht ayns goll as gaccan fastyr jedoonee dy hoilshaghey magh y fo neeym oc,"Fadane ny arrane beg reesht ayns goll as gaccan, fastyr Jedoonee dy hoilshaghey magh y fo neeym oc.",,1578.16,1585.03,asr,95,1578.16,1585.03
+09128-s384,Speaker 1,as ta aalin clague goaill arrane mychione oghtapus roish my vees phil gawne goll trooid ny fockleyn ernynson as eisht ta shin clashtyn yn arrane reesht,"As ta aalin Clague goaill arrane mychione Oghtapus roish my vees Phil Gawne goll trooid ny fockleyn Ernynson, as eisht ta shin clashtyn yn arrane reesht.",,1585.51,1595.38,asr,93,1585.51,1595.38
+09128-s385,Speaker 1,goll as gaccan,Goll as Gaccan,,1595.99,1596.92,asr,72,1595.99,1596.92
+09128-s386,Speaker 8,shoh cha nel,"Shoh, cha nel.",,1597.40,1598.24,asr,66,1597.40,1598.24
+09128-s387,Speaker 8,ta,Ta.,,1598.79,1598.93,asr,74,1598.79,1598.93
+09128-s388,Speaker 8,bwooise,Bwooise.,,1598.93,1599.30,asr,43,1598.93,1599.30
+09128-s389,Speaker 8,bwoailley,Bwoailley.,,1601.45,1601.93,asr,14,1601.45,1601.93
+09128-s390,Speaker 8,bwoailley,Bwoailley.,,1602.03,1602.33,asr,37,1602.03,1602.33
+09128-s391,Speaker 8,she bwooise da'n lesh shiaghtey,She bwooise da'n lesh shiaghtey.,,1602.33,1604.79,asr,40,1602.33,1604.79
+09128-s392,Speaker 8,bwooise shoh,Bwooise shoh.,,1604.90,1605.98,asr,64,1604.90,1605.98
+09128-s393,Speaker 8,bwoaill,Bwoaill,,1606.46,1606.73,asr,28,1606.46,1606.73
+09128-s394,Speaker 8,dagh,dagh,,1615.56,1615.80,asr,83,1615.56,1615.80
+09128-s395,Speaker 8,bunnys,bunnys.,,1620.92,1621.38,asr,17,1620.92,1621.38
+09128-s396,Speaker 9,shoh yn oghtapus agh agh aghtapus cha nel eh,"Shoh yn Oghtapus, Agh agh Aghtapus, cha nel eh.",,1622.38,1627.21,asr,91,1622.38,1627.21
+09128-s397,Speaker 9,she y puiss cha nel eh shiaghtey puiss,"She y puiss, Cha nel eh shiaghtey puiss.",,1627.33,1630.27,asr,82,1627.33,1630.27
+09128-s398,Speaker 9,shoh yn oghtapus,Shoh yn oghtapus.,,1630.42,1633.63,asr,82,1630.42,1633.63
+09128-s399,Speaker 8,shoh,Shoh,,1654.27,1654.69,asr,70,1654.27,1654.69
+09128-s400,Speaker 2,stationyn adsyn,Stationyn adsyn.,,1663.35,1665.27,asr,17,1663.35,1665.27
+09128-s401,Speaker 2,radio vannin,Radio Vannin.,,1666.02,1667.46,asr,28,1666.02,1667.46
+09128-s402,Speaker 1,goll as gaccan queig as phil gawne va ry chlashtyn ayns goll as gaccan,"Goll as Gaccan, Queig as Phil Gawne va ry chlashtyn ayns goll as Gaccan.",,1668.39,1673.73,asr,86,1668.39,1673.73
+09128-s403,Speaker 1,fastyr jedoonee,"Fastyr Jedoonee,",,1673.94,1674.93,asr,95,1673.94,1674.93
+09128-s404,Speaker 1,fastyr beg yn doonee va skeayleyery ain as teh jeeaghyn dy row eh scruit ec dooinney,"fastyr beg yn Doonee va skeayleyery ain, as teh jeeaghyn dy row eh scruit ec dooinney.",,1676.34,1681.32,asr,95,1676.34,1681.32
+09128-s405,Speaker 1,she'n vaarle ta'n chied chlaare echey agh baarle yn injey,"She'n Vaarle ta'n chied chlaare echey agh Baarle, yn Injey.",,1681.38,1685.55,asr,95,1681.38,1685.55
+09128-s406,Speaker 1,agh t'eh jeeaghyn neesht dy vel ny dy row beeal ronney beaghey ayns steatyn unnaneysit america,Agh t'eh jeeaghyn neesht dy vel ny dy row beeal ronney beaghey ayns Steatyn Unnaneysit America.,,1686.21,1692.27,asr,94,1686.21,1692.27
+09128-s407,Speaker 1,as shoh yn skeerey echey ayns cummey shenn farskeeal ny with agh scruit son shen as ooilley yn ree neuvainshtyragh,"As shoh yn skeerey echey ayns cummey shenn Farskeeal ny With, agh scruit son shen as ooilley yn Ree Neuvainshtyragh.",,1693.10,1701.74,asr,93,1693.10,1701.74
+09128-s408,Speaker 1,keayrt dy row va shorus ny ree neuvyghinagh harrish impiraght vooar,"Keayrt dy row, va Shorus ny Ree neuvyghinagh harrish impiraght vooar.",,1709.03,1714.04,asr,94,1709.03,1714.04
+09128-s409,Speaker 1,ren yn cheshaght chaggee oor varbaragh echey cooney lesh dy ghoaill ymmodee cheeraghyn elley,Ren yn Cheshaght Chaggee oor varbaragh echey cooney lesh dy ghoaill ymmodee cheeraghyn elley.,,1715.36,1720.94,asr,96,1715.36,1720.94
+09128-s410,Speaker 1,v'eh cur yn ree niau mainshtyraght ersyn hene er-yn-oyr nagh ren peiagh erbee rieau cur fo hurd eh,"V'eh cur yn Ree Niau mainshtyraght ersyn hene, er-yn-oyr nagh ren peiagh erbee rieau cur fo hurd eh.",,1722.14,1730.03,asr,91,1722.14,1730.03
+09128-s411,Speaker 1,boayl erbee,Boayl erbee.,,1731.17,1732.04,asr,96,1731.17,1732.04
+09128-s412,Speaker 1,hie yn cheshaght chaggee feer vooar echey,Hie yn Cheshaght Chaggee feer vooar echey.,,1732.04,1734.17,asr,97,1732.04,1734.17
+09128-s413,Speaker 1,yinnagh ny reeaghyn ayns shen roie er-chea dy hauail y ve oc hene,"Yinnagh ny reeaghyn ayns shen roie er-chea dy hauail y ve oc hene,",,1734.77,1739.69,asr,97,1734.77,1739.69
+09128-s414,Speaker 1,ny yinnagh ad cur seose dy hauail ny cummaltee oc veih shorus neuvyghinagh,ny yinnagh ad cur seose dy hauail ny cummaltee oc veih Shorus neuvyghinagh.,,1740.50,1745.12,asr,94,1740.50,1745.12
+09128-s415,Speaker 1,hoght laa dy row,"Hoght laa dy row,",,1746.15,1747.71,asr,86,1746.15,1747.71
+09128-s416,Speaker 1,haghyr red ennagh hug er yn impir neuvainshtyragh ve faase,haghyr red ennagh hug er yn impir neuvainshtyragh ve faase.,,1748.50,1753.33,asr,94,1748.50,1753.33
+09128-s417,Speaker 1,haink e vac ennoil illiam dy ve feer ching,Haink e vac ennoil Illiam dy ve feer ching.,,1754.49,1758.36,asr,97,1754.49,1758.36
+09128-s418,Speaker 1,cha row ee fosley ny sooillyn echey,"Cha row ee fosley ny sooillyn echey,",,1759.70,1761.54,asr,91,1759.70,1761.54
+09128-s419,Speaker 1,as v'eh strepey dty hiarn ennal,as v'eh strepey dty hiarn ennal.,,1762.19,1764.44,asr,82,1762.19,1764.44
+09128-s420,Speaker 1,cha row eh lurg shorus er peiagh erbee erlhimmey jeh er un vac echey,"Cha row eh lurg Shorus er peiagh erbee erlhimmey jeh er un vac echey,",,1766.10,1772.19,asr,92,1766.10,1772.19
+09128-s421,Speaker 1,agh nish va'n un pheiagh as va graih echey er ayns raad y vaaish roish ny sooillyn echey,agh nish va'n un pheiagh as va graih echey er ayns raad y vaaish roish ny sooillyn echey.,,1773.37,1779.04,asr,96,1773.37,1779.04
+09128-s422,Speaker 1,va'n mac ynrican echey illiam surranse liorish chingys va jeeaghyn dy ve gyn cour,"Va'n mac ynrican echey, Illiam, surranse liorish chingys va jeeaghyn dy ve gyn cour.",,1780.34,1786.67,asr,95,1780.34,1786.67
+09128-s423,Speaker 1,cha noddagh shorus jeeaghyn er e vac strepey dty hiarn dagh ennal,Cha noddagh Shorus jeeaghyn er e vac strepey dty hiarn dagh ennal.,,1788.30,1792.29,asr,95,1788.30,1792.29
+09128-s424,Speaker 1,ren ben choarish y ven-rein as deeney cur y foill er shorus,"Ren ben choarish y ven-rein as Deeney, cur y foill er Shorus,",,1793.76,1798.62,asr,88,1793.76,1798.62
+09128-s425,Speaker 1,as dooyrt eh dy row shoh yn eiyrtys jeh ooilley ny loghtyn echey va tayrn mollaght er e vac,"as dooyrt eh dy row shoh yn eiyrtys jeh ooilley ny loghtyn echey va tayrn mollaght er e vac,",,1799.10,1805.25,asr,97,1799.10,1805.25
+09128-s426,Speaker 1,as roie credjal dy row yn jee dy cherraghey son ooilley yn drogh jannoo echey feie ny laghyn echey,as roie credjal dy row yn Jee dy cherraghey son ooilley yn drogh jannoo echey feie ny laghyn echey.,,1805.92,1811.89,asr,95,1805.92,1811.89
+09128-s427,Speaker 1,lurg da fakin angaish y phaitchey haink shorus dy ve ass e cheeayl as smoo barbaragh,"Lurg da fakin angaish y phaitchey, haink Shorus dy ve ass e cheeayl as smoo barbaragh.",,1813.77,1820.31,asr,96,1813.77,1820.31
+09128-s428,Speaker 1,varroo eh dy chooilley fer lhee sy reeriaght echey er-yn-oyr dy ren ad failleil dy chur couyr da'n vac echey va ayns raad y vaaish,"Varroo eh dy chooilley fer lhee sy reeriaght echey, er-yn-oyr dy ren ad failleil dy chur couyr da'n vac echey va ayns raad y vaaish.",,1821.12,1829.13,asr,95,1821.12,1829.13
+09128-s429,Speaker 1,dy leah hug eh sarey da ny sidooryn echey dy ghoaill ooilley ny fir-lhee share ayns reeriaghtyn elley as dy chur lesh ad roish,"Dy leah hug eh sarey da ny sidooryn echey dy ghoaill ooilley ny fir-lhee share ayns reeriaghtyn elley, as dy chur lesh ad roish",,1830.63,1838.67,asr,95,1830.63,1838.67
+09128-s430,Speaker 1,ny sanmee,ny sanmee.,,1840.12,1840.87,asr,88,1840.12,1840.87
+09128-s431,Speaker 1,lurg kiare laghyn ren ny sidooryn roshtyn yn daa fer-lhee share jeig,Lurg kiare laghyn ren ny sidooryn roshtyn yn daa fer-lhee share jeig.,,1840.96,1846.69,asr,90,1840.96,1846.69
+09128-s432,Speaker 1,v'ad ny fir lhee jeh'n ghoo syrjey ass reeriaghtyn elley as v'ad mie er enn son sauail bioys jeh ymmodee sleih ayns cragh,"V'ad ny fir lhee jeh'n ghoo syrjey ass reeriaghtyn elley, as v'ad mie er enn son sauail bioys jeh ymmodee sleih ayns cragh.",,1847.63,1855.97,asr,96,1847.63,1855.97
+09128-s433,Speaker 1,dyn shorus dou,Dyn Shorus dou,,1857.24,1858.35,asr,79,1857.24,1858.35
+09128-s434,Speaker 1,dy beagh e vac geddyn baase,"dy beagh e vac geddyn baase,",,1859.01,1861.08,asr,92,1859.01,1861.08
+09128-s435,Speaker 1,dy jinnagh eh marroo dy chooilley fer lhee,"dy jinnagh eh marroo dy chooilley fer lhee,",,1861.74,1864.38,asr,96,1861.74,1864.38
+09128-s436,Speaker 1,dy beagh ad geearree tannaghtyn bio as faagail y boayl shen veagh eh orroo sauail,"dy beagh ad geearree tannaghtyn bio, as faagail y boayl shen, veagh eh orroo sauail.",,1865.80,1871.74,asr,97,1865.80,1871.74
+09128-s437,Speaker 1,bea y vac,"Bea y Vac,",,1872.01,1873.09,asr,87,1872.01,1873.09
+09128-s438,Speaker 1,va poagey currit da dagh fer lhee as aynsyn va dy chooilley horch dy lus dy aarlaghey medshin erbee,"va poagey currit da dagh fer lhee, as aynsyn va dy chooilley horch dy lus dy aarlaghey medshin erbee.",,1875.13,1882.81,asr,93,1875.13,1882.81
+09128-s439,Speaker 1,dy leah ren ny fir obbee shoh crie as agglit ass,"Dy leah ren ny fir obbee shoh crie as agglit ass,",,1884.17,1888.38,asr,91,1884.17,1888.38
+09128-s440,Speaker 1,goaill toshiaght er aarlaghey red ennagh dy hauail bioys mac liorish chammah's y vioys echey hene,goaill toshiaght er aarlaghey red ennagh dy hauail bioys mac liorish chammah's y vioys echey hene.,,1889.20,1895.35,asr,96,1889.20,1895.35
+09128-s441,Speaker 1,yn oie shen ren ad ooilley soilshaghey magh da kuse dy vedshinyn erlhimmey jeh un fer-lhee va enmyssit colby,Yn oie shen ren ad ooilley soilshaghey magh da kuse dy vedshinyn erlhimmey jeh un fer-lhee va enmyssit Colby.,,1897.15,1906.09,asr,93,1897.15,1906.09
+09128-s442,Speaker 1,cha daink colby as madjin ennagh echey er chor erbee,Cha daink Colby as madjin ennagh echey er chor erbee.,,1907.43,1910.61,asr,92,1907.43,1910.61
+09128-s443,Speaker 1,va'n ree shorus feer chorree fakin dy row laueyn toby follym as dooyrt eh,"Va'n Ree Shorus feer chorree fakin dy row laueyn Toby follym, as dooyrt eh,",,1912.00,1916.44,asr,87,1912.00,1916.44
+09128-s444,Speaker 1,myr shoh cha nel oo son sauail dty vioys hene agh ny jean smooinaghtyn dy jeanym reaghey baase aashagh er-my-hon,"myr shoh, cha nel oo son sauail dty vioys hene, agh ny jean smooinaghtyn dy jeanym reaghey baase aashagh er-my-hon",,1916.98,1924.84,asr,94,1916.98,1924.84
+09128-s445,Speaker 1,ree rish,ree rish.,,1926.51,1927.44,asr,93,1926.51,1927.44
+09128-s446,Speaker 1,ta mee er nakin y chingys shoh roish nish dreggyr colby,"Ta mee er nakin y chingys shoh roish nish, dreggyr Colby.",,1927.65,1930.98,asr,96,1927.65,1930.98
+09128-s447,Speaker 1,by vie lhiam insh diu y firrinys garroo,By vie lhiam insh diu y firrinys garroo.,,1931.83,1933.87,asr,95,1931.83,1933.87
+09128-s448,Speaker 1,cha nel medshin erbee jeant ec my chumraagyn ny fir lhee shoh nee peiagh erbee elley mie dy liooar dy hau eh bioys nyn mac,"Cha nel medshin erbee jeant ec my chumraagyn ny fir lhee shoh, nee peiagh erbee elley mie dy liooar dy hau eh bioys nyn mac.",,1934.44,1943.32,asr,95,1934.44,1943.32
+09128-s449,Speaker 1,myr shoh va mee gennaghtyn nagh new va gaarlaghey red ennagh,Myr shoh va mee gennaghtyn nagh new va gaarlaghey red ennagh.,,1943.95,1948.24,asr,96,1943.95,1948.24
+09128-s450,Speaker 1,myr shoh ta fys ayd er chingys my phaitchey,Myr shoh ta fys ayd er chingys my phaitchey.,,1950.16,1952.68,asr,95,1950.16,1952.68
+09128-s451,Speaker 1,insh dou cre honnick oo eh as cre haink er yn hurransagh,"Insh dou cre honnick oo eh, as cre haink er yn hurransagh.",,1953.44,1956.53,asr,92,1953.44,1956.53
+09128-s452,Speaker 1,ghow eh baaish naght cheddin as dy my vac kiart nish,"Ghow eh baaish naght cheddin, as dy my vac kiart nish,",,1957.47,1960.23,asr,93,1957.47,1960.23
+09128-s453,Speaker 1,ren shorus briaght ayns coraa chorree,ren Shorus briaght ayns coraa chorree.,,1961.07,1963.20,asr,92,1961.07,1963.20
+09128-s454,Speaker 1,cha ren eh tannaghtyn bio,"Cha ren eh tannaghtyn bio,",,1964.82,1966.83,asr,96,1964.82,1966.83
+09128-s455,Speaker 1,as ta'n surransagh shen,as ta'n surransagh shen,,1967.54,1969.31,asr,93,1967.54,1969.31
+09128-s456,Speaker 1,ny hassoo rieau kiart nish dreggyr colby,"ny hassoo rieau kiart nish, dreggyr Colby.",,1969.95,1972.74,asr,94,1969.95,1972.74
+09128-s457,Speaker 1,c'red t'ou dy rea,C'red t'ou dy rea?,,1974.03,1975.23,asr,91,1974.03,1975.23
+09128-s458,Speaker 1,vrie shorus,Vrie Shorus.,,1975.32,1976.13,asr,92,1975.32,1976.13
+09128-s459,Speaker 1,she mish va'n surransagh shen as yn doghan shen jannoo orrym tra va mee my ghuilley aeg as ren my ayr my vioys y hauail dreggyr colby,"She mish va'n surransagh shen, as yn doghan shen jannoo orrym tra va mee my ghuilley aeg, as ren my ayr my vioys y hauail, dreggyr Colby.",,1977.27,1986.33,asr,97,1977.27,1986.33
+09128-s460,Speaker 7,lane fys ayd er y chowrey,Lane fys ayd er y chowrey.,,1988.23,1989.94,asr,91,1988.23,1989.94
+09128-s461,Speaker 1,as t'ou ginsh shoh dou agh nish,"As t'ou ginsh shoh dou, agh nish",,1989.87,1991.90,asr,86,1989.87,1991.90
+09128-s462,Speaker 1,haink shorus dy ve corree agglagh,haink Shorus dy ve corree agglagh.,,1992.61,1994.86,asr,90,1992.61,1994.86
+09128-s463,Speaker 1,nee'm uss y varroo gart nish son yn ymmyrkey bolvaneagh ayd,Nee'm uss y varroo gart nish son yn ymmyrkey bolvaneagh ayd.,,1995.46,1999.57,asr,89,1995.46,1999.57
+09128-s464,Speaker 1,cha insh dou cre'n aght render sauail dty vioys,"Cha insh dou cre'n aght render sauail dty vioys,",,2000.17,2003.38,asr,92,2000.17,2003.38
+09128-s465,Speaker 1,as c'raad t'eh nish,"As c'raad t'eh nish,",,2004.06,2005.17,asr,86,2004.06,2005.17
+09128-s466,Speaker 1,dreggyr colby,dreggyr Colby,,2006.42,2007.20,asr,82,2006.42,2007.20
+09128-s467,Speaker 1,ree rish,"ree rish,",,2008.37,2009.24,asr,48,2008.37,2009.24
+09128-s468,Speaker 1,thummey er marroo,"thummey er marroo,",,2009.87,2011.31,asr,70,2009.87,2011.31
+09128-s469,Speaker 1,agh ny va jeant echey dy hauail mee,agh ny va jeant echey dy hauail mee.,,2012.88,2014.71,asr,95,2012.88,2014.71
+09128-s470,Speaker 1,erlhiam nagh jinnagh shiuish y lheid,"Erlhiam nagh jinnagh shiuish y lheid,",,2015.34,2017.32,asr,91,2015.34,2017.32
+09128-s471,Speaker 1,as shen yn oyr dy row mee smooinaghtyn nagh beagh eh insh diu,"as shen yn oyr dy row mee smooinaghtyn nagh beagh eh insh diu,",,2018.05,2022.19,asr,95,2018.05,2022.19
+09128-s472,Speaker 1,as va mee soiaghey jeh'n vaase,as va mee soiaghey jeh'n vaase.,,2022.89,2025.08,asr,95,2022.89,2025.08
+09128-s473,Speaker 1,ta my chronney,"Ta my chronney,",,2025.11,2025.86,asr,97,2025.11,2025.86
+09128-s474,Speaker 1,dyllee shorus ayns coraa ghroym,dyllee Shorus ayns coraa ghroym.,,2027.24,2029.22,asr,92,2027.24,2029.22
+09128-s475,Speaker 1,ny jean cur eab er cur mee fud-y-cheilley,"Ny jean cur eab er, cur mee fud-y-cheilley.",,2029.49,2032.25,asr,96,2029.49,2032.25
+09128-s476,Speaker 1,insh dou dy cleeir yn aght render sauail,Insh dou dy cleeir yn aght render sauail.,,2032.52,2035.37,asr,97,2032.52,2035.37
+09128-s477,Speaker 1,er-nonney nee'm uss y varroo chelleeragh,"Er-nonney nee'm uss y varroo chelleeragh,",,2035.73,2037.83,asr,96,2035.73,2037.83
+09128-s478,Speaker 1,dreggyr colby ree rish ta fys aym ny jean shiu my varroo derrey vees nyn mac ersooyl,"dreggyr Colby ree rish, Ta fys aym ny jean shiu my varroo derrey vees nyn mac ersooyl.",,2039.68,2045.80,asr,96,2039.68,2045.80
+09128-s479,Speaker 1,ta mee toiggal dy vel y vioys aym as kiart nish smoo leaghar agh nane lurg bioys nyn mac,"Ta mee toiggal dy vel y vioys aym as kiart nish smoo leaghar, agh nane lurg bioys nyn mac.",,2046.46,2052.31,asr,96,2046.46,2052.31
+09128-s480,Speaker 1,she my shorus t'ou kiart shen yn oyr t'ou foast bio as loayrt rhym,"She, my Shorus t'ou kiart, Shen yn oyr t'ou foast bio as loayrt rhym.",,2053.84,2059.21,asr,93,2053.84,2059.21
+09128-s481,Speaker 1,agh my vees oo cur eab erbee elley cur y cheilley mee nee'm uss y varroo chelleeragh,"Agh my vees oo cur eab erbee elley cur y cheilley mee, nee'm uss y varroo chelleeragh.",,2060.06,2065.73,asr,92,2060.06,2065.73
+09128-s482,Speaker 1,cha nel mee ayns shoh dy chur fud-y-cheilley shiu as bee,Cha nel mee ayns shoh dy chur fud-y-cheilley shiu as bee.,,2067.64,2070.82,asr,94,2067.64,2070.82
+09128-s483,Speaker 1,my vees shiu geearree toiggal yn aght ren m'ayr sauail my vioys,My vees shiu geearree toiggal yn aght ren m'ayr sauail my vioys.,,2071.88,2075.30,asr,94,2071.88,2075.30
+09128-s484,Speaker 1,va oural erlheh er ny hebbal echey dy hauail mee,Va oural erlheh er ny hebbal echey dy hauail mee.,,2075.30,2078.53,asr,94,2075.30,2078.53
+09128-s485,Speaker 1,cre va'n oural,Cre va'n oural?,,2080.03,2081.14,asr,92,2080.03,2081.14
+09128-s486,Speaker 1,vrie shorus agh y cheayrt shoh ayns coraa voandagh,"Vrie Shorus, Agh y cheayrt shoh ayns coraa voandagh,",,2081.32,2085.04,asr,94,2081.32,2085.04
+09128-s487,Speaker 1,cre t'ou cheet er,Cre t'ou cheet er?,,2086.22,2087.39,asr,97,2086.22,2087.39
+09128-s488,Speaker 1,insh dou dy baghtal,Insh dou dy baghtal,,2087.90,2089.22,asr,95,2087.90,2089.22
+09128-s489,Speaker 1,cheumooie jeh'n reeriaght shoh,cheumooie jeh'n reeriaght shoh.,,2091.43,2093.35,asr,94,2091.43,2093.35
+09128-s490,Speaker 1,as bee ayns ny junglyn,As bee ayns ny junglyn.,,2093.35,2094.73,asr,89,2093.35,2094.73
+09128-s491,Speaker 1,un myr ta gaase shalmaneyn doo feer neuchadjin,"Un myr ta gaase shalmaneyn doo feer neuchadjin,",,2094.85,2099.41,asr,94,2094.85,2099.41
+09128-s492,Speaker 1,oddys sauail bioys nyn baitchey veih'n chingys shoh ta jeeaghyn dy ve gyn cour,oddys sauail bioys nyn baitchey veih'n chingys shoh ta jeeaghyn dy ve gyn cour.,,2099.92,2105.26,asr,96,2099.92,2105.26
+09128-s493,Speaker 1,tra cheayll eh shoh hug y ree sarey da ny sidooryn echey dy chur lesh back dagh shalmane sy jungyl va jeeaghyn dy ve doo,"Tra cheayll eh shoh, hug y Ree sarey da ny sidooryn echey dy chur lesh back dagh shalmane sy jungyl va jeeaghyn dy ve doo.",,2106.82,2115.64,asr,97,2106.82,2115.64
+09128-s494,Speaker 1,agh dooyrt colby,Agh dooyrt Colby,,2116.97,2117.93,asr,86,2116.97,2117.93
+09128-s495,Speaker 1,ree rish fuirree-jee shegin dou ginsh diu red ennagh elley,"Ree rish, Fuirree-jee, shegin dou ginsh diu red ennagh elley.",,2118.75,2123.10,asr,83,2118.75,2123.10
+09128-s496,Speaker 1,ta mee geaishtagh rhyt,"Ta mee geaishtagh rhyt,",,2124.72,2125.91,asr,96,2124.72,2125.91
+09128-s497,Speaker 1,dreggyr shorus,dreggyr Shorus.,,2126.60,2127.47,asr,92,2126.60,2127.47
+09128-s498,Speaker 1,cre elley t'ou dy yeearree,Cre elley t'ou dy yeearree?,,2128.08,2129.43,asr,87,2128.08,2129.43
+09128-s499,Speaker 1,cha nee yn shalmane neuchadjin ynrican vees femoil dy hauail nyn mec,Cha nee yn shalmane neuchadjin ynrican vees femoil dy hauail nyn mec.,,2131.52,2136.29,asr,91,2131.52,2136.29
+09128-s500,Speaker 1,agh ta feme erriu hene,"Agh ta feme erriu hene,",,2137.20,2138.70,asr,96,2137.20,2138.70
+09128-s501,Speaker 1,ny er yn ven-rein,ny er yn ven-rein.,,2139.26,2140.43,asr,84,2139.26,2140.43
+09128-s502,Speaker 1,shegin da peiagh erbee ta mooinjer folley da'n surransagh ee as shalmane neuchadjin shen,"Shegin da peiagh erbee ta mooinjer folley da'n surransagh ee, as shalmane neuchadjin shen.",,2142.10,2148.07,asr,96,2142.10,2148.07
+09128-s503,Speaker 1,as eisht teh er y pheiagh shen,As eisht teh er y pheiagh shen.,,2148.58,2150.89,asr,96,2148.58,2150.89
+09128-s504,Speaker 1,cur kuse dy vainyn folley stiagh ayns beeallys surransagh rish queig laghyn,"Cur kuse dy vainyn folley stiagh ayns beeallys surransagh rish queig laghyn,",,2151.58,2156.80,asr,85,2151.58,2156.80
+09128-s505,Speaker 1,agh yn sheyoo laa,Agh yn sheyoo laa,,2157.78,2158.92,asr,94,2157.78,2158.92
+09128-s506,Speaker 1,ta'n peiagh er,ta'n peiagh er.,,2159.59,2160.43,asr,92,2159.59,2160.43
+09128-s507,Speaker 1,nee yn shalmane,Nee yn shalmane,,2160.43,2161.75,asr,75,2160.43,2161.75
+09128-s508,Speaker 1,geddyn baase er coontey t'aynsyn,"geddyn baase er coontey t'aynsyn,",,2162.68,2165.44,asr,87,2162.68,2165.44
+09128-s509,Speaker 1,agh ta'n surransagh cowrit dy slane,agh ta'n surransagh cowrit dy slane.,,2166.43,2168.53,asr,95,2166.43,2168.53
+09128-s510,Speaker 1,my so shoh yn arroo t'ou cheet earishyn ree,My so shoh yn arroo t'ou cheet earishyn ree.,,2170.54,2174.05,asr,85,2170.54,2174.05
+09128-s511,Speaker 1,hug eh sarey da ny sidooryn dy hymney y ven-rein,Hug eh sarey da ny sidooryn dy hymney y Ven-rein.,,2175.46,2179.18,asr,92,2175.46,2179.18
+09128-s512,Speaker 1,ren tommy soilshaghey magh jee yn chooish neesht,Ren Tommy soilshaghey magh Jee yn chooish neesht.,,2180.57,2183.36,asr,89,2180.57,2183.36
+09128-s513,Speaker 1,agh dooyrt yn ven-rein aydsina,"Agh dooyrt yn ven-rein aydsina,",,2183.93,2186.00,asr,82,2183.93,2186.00
+09128-s514,Speaker 1,myr ree shoh rish veen vel eh jarroodit ayd,"myr ree, shoh rish veen, Vel eh jarroodit ayd?",,2186.76,2190.03,asr,93,2186.76,2190.03
+09128-s515,Speaker 1,cha nee mish ta moir e vac,"Cha nee mish ta moir e vac,",,2190.60,2192.31,asr,97,2190.60,2192.31
+09128-s516,Speaker 1,ren oo ish y varroo ymmodee bleeantyn er dy henney,Ren oo ish y varroo ymmodee bleeantyn er dy henney.,,2192.98,2195.83,asr,95,2192.98,2195.83
+09128-s517,Speaker 1,tra v'ou ayns droghien,"Tra v'ou ayns droghien,",,2195.89,2197.39,asr,79,2195.89,2197.39
+09128-s518,Speaker 1,son yn chied cheayrt,"son yn chied cheayrt,",,2199.35,2201.09,asr,95,2199.35,2201.09
+09128-s519,Speaker 1,hig yn ree nagh row eh neuvainshtyragh,hig yn Ree nagh row eh neuvainshtyragh.,,2201.78,2205.41,asr,90,2201.78,2205.41
+09128-s520,Speaker 1,as denee dy row yn jee dy feer kerraghey son ny loghtyn echey,As denee dy row yn Jee dy feer kerraghey son ny loghtyn echey.,,2206.15,2210.86,asr,95,2206.15,2210.86
+09128-s521,Speaker 1,dy leah hug eh sarey da ny sidooryn echey,Dy leah hug eh sarey da ny sidooryn echey,,2212.70,2215.67,asr,96,2212.70,2215.67
+09128-s522,Speaker 1,dy lhiggey yn raad da ny fir lhee,"dy lhiggey yn raad da ny fir lhee,",,2216.31,2218.32,asr,95,2216.31,2218.32
+09128-s523,Speaker 1,as ren adsyn siyraghey magh ass y phlaase,as ren adsyn siyraghey magh ass y phlaase.,,2219.41,2222.11,asr,96,2219.41,2222.11
+09128-s524,Speaker 1,er lhimmey jeh colby,Er lhimmey jeh Colby.,,2222.53,2224.09,asr,78,2222.53,2224.09
+09128-s525,Speaker 1,hie yn ree gys shamyr illiam as colby geiyrt ersyn,Hie yn Ree gys shamyr Illiam as Colby geiyrt ersyn.,,2225.66,2229.38,asr,88,2225.66,2229.38
+09128-s526,Speaker 1,honnick ee yn ree shorus cho goaill arrys goaill rish ooilley ny peccaghyn echey,"Honnick ee yn Ree Shorus cho goaill arrys, goaill rish ooilley ny peccaghyn echey,",,2230.73,2238.95,asr,91,2230.73,2238.95
+09128-s527,Speaker 1,as cur y foill ersyn hene son surranse sy phaitchey,as cur y foill ersyn hene son surranse sy phaitchey.,,2239.28,2242.94,asr,96,2239.28,2242.94
+09128-s528,Speaker 1,yn oie shen haink ny sidooryn lesh ny shalmaneyn dooar neuchadjin shen,Yn oie shen haink ny sidooryn lesh ny shalmaneyn dooar neuchadjin shen.,,2244.34,2248.87,asr,94,2244.34,2248.87
+09128-s529,Speaker 1,jee shorus ny shalmaneyn shen,Jee Shorus ny shalmaneyn shen.,,2250.01,2252.32,asr,88,2250.01,2252.32
+09128-s530,Speaker 1,as ren eh lhiggey tuittym paart jeh'n fuill echey stiagh ayns beeal e vac liorish giarrey e laue,As ren eh lhiggey tuittym paart jeh'n fuill echey stiagh ayns beeal e vac liorish giarrey e laue.,,2253.01,2259.28,asr,94,2253.01,2259.28
+09128-s531,Speaker 1,dy leah ghow william toshiaght er sharaghey dagh laa,"Dy leah, ghow William toshiaght er sharaghey dagh laa",,2260.66,2265.37,asr,96,2260.66,2265.37
+09128-s532,Speaker 1,as doshil eh e hooillyn yn wheiggoo laa,as doshil eh e hooillyn yn wheiggoo laa.,,2266.20,2269.20,asr,95,2266.20,2269.20
+09128-s533,Speaker 1,agh yn sheyoo laa,Agh yn sheyoo laa,,2270.72,2272.01,asr,93,2270.72,2272.01
+09128-s534,Speaker 1,hooar shorus baase,hooar Shorus baase,,2272.82,2274.59,asr,87,2272.82,2274.59
+09128-s535,Speaker 1,as daag eh yn impiraght vooar echey son y nah ree,as daag eh yn impiraght vooar echey son y nah ree.,,2275.54,2279.05,asr,96,2275.54,2279.05
+09128-s536,Speaker 1,fy yerrey va ree barbagh currit fo haart liorish y chronney hene,"Fy yerrey, va Ree Barbagh currit fo haart liorish y chronney hene,",,2280.69,2286.27,asr,95,2280.69,2286.27
+09128-s537,Speaker 1,agh hooar er ghraihagh,agh hooar er ghraihagh,,2287.54,2289.28,asr,80,2287.54,2289.28
+09128-s538,Speaker 1,y varriaght,y varriaght,,2290.05,2290.86,asr,90,2290.05,2290.86
+09128-s539,Speaker 1,ree neuvainshtyragh,Ree Neuvainshtyragh.,,2298.37,2300.11,asr,94,2298.37,2300.11
+09128-s540,Speaker 1,va ennym y skeeal shen scruit hoshiaght sy vaarle ec neil rolley as chyndaait sy ghaelg ayns claare ny gael,"Va ennym y skeeal shen scruit hoshiaght sy Vaarle ec Neil Rolley as chyndaait sy Ghaelg ayns Claare ny Gael,",,2300.20,2307.43,asr,96,2300.20,2307.43
+09128-s541,Speaker 1,as shen eh cheayrt shoh voish y folt creeley,as shen eh cheayrt shoh voish y folt creeley.,,2308.51,2310.73,asr,75,2308.51,2310.73
+09128-s542,Speaker 1,abbyr shen reesht,Abbyr shen reesht.,,2311.00,2312.02,asr,93,2311.00,2312.02
+09128-s543,Speaker 1,sliennoo,Sliennoo,,2312.32,2312.77,asr,33,2312.32,2312.77
+09128-s544,Speaker 2,yn,Yn,,2314.36,2314.42,asr,25,2314.36,2314.42
+09128-s545,Speaker 10,Don't sit in the slow lane.,Don't sit in the slow lane.,en,2317.03,2318.45,asr,,2317.03,2318.45
+09128-s546,Speaker 10,Join the fast lane right now with Shure's all-new Superfast Plus Broadband.,Join the fast lane right now with Shure's all-new Superfast Plus Broadband.,en,2318.66,2323.66,asr,,2318.66,2323.66
+09128-s547,Speaker 10,"Enjoy more bandwidth, amazing speeds, and the best value on the island from just mee dy.","Enjoy more bandwidth, amazing speeds, and the best value on the island from just mee dy.",en,2324.14,2329.84,asr,71,2324.14,2329.84
+09128-s548,Speaker 10,So don't be left behind.,So don't be left behind.,en,2330.74,2332.09,asr,,2330.74,2332.09
+09128-s549,Speaker 10,Get a piece of the high-speed action with Superfast Plus Broadband from Shure.,Get a piece of the high-speed action with Superfast Plus Broadband from Shure.,en,2332.30,2336.80,asr,,2332.30,2336.80
+09128-s550,Speaker 10,"For details, visit our stores in Douglas, Ramsey, and Port Erin, or click shure.com.","For details, visit our stores in Douglas, Ramsey, and Port Erin, or click shure.com.",en,2337.38,2342.09,asr,,2337.38,2342.09
+09128-s551,Speaker 2,logh bee ayns shoh,Logh bee ayns shoh.,,2343.41,2344.58,asr,41,2343.41,2344.58
+09128-s552,Speaker 10,Terms and conditions apply.,Terms and conditions apply.,en,2345.39,2346.36,asr,,2345.39,2346.36

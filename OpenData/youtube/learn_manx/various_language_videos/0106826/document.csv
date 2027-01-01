@@ -1,11 +1,21 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-0106826-001,,ta shin cur booise dhyt son yn caa dy heet ry cheilley dy clashtyn skeealyn,Ta shin cur booise dhyt son yn caa dy heet ry cheilley. Dy clashtyn skeealyn,26.71,31.06,asr,64,26.47,31.13
-0106826-002,,ain ayns,ain ayns,33.28,64.00,asr,59,33.04,64.16
-0106826-003,,fidderagh as dollee adam as e ven,fidderagh. As dollee Adam as e ven,64.06,67.30,asr,86,63.76,67.49
-0106826-004,,veih kionfenish y chiarn jee mastey biljyn y gharey,"veih kionfenish y Chiarn Jee mastey biljyn y gharey,",68.17,71.83,asr,90,67.90,72.05
-0106826-005,,as veih yn chiarn as dooyrt eh rish cre vel oo,"as veih yn Chiarn. As dooyrt eh rish, Cre vel oo?",73.15,76.87,asr,88,72.94,77.06
-0106826-006,,as dooyrt eh,"As dooyrt eh,",77.92,78.61,asr,91,77.68,86.96
-0106826-007,,t'ad,T'ad,98.98,99.10,asr,43,87.19,99.32
-0106826-008,,goll boggey kiongoyrt reear boggey yn aggle as myr,goll boggey kiongoyrt reear boggey yn aggle. As myr,99.13,103.84,asr,82,98.92,104.03
-0106826-009,,shoh lhig,"shoh, Lhig",109.24,153.70,asr,59,109.03,153.92
-0106826-010,,lhig dooin goll ny sterrym bethlehem dy akin yn red shoh t'er jeet,lhig dooin goll ny sterrym Bethlehem dy akin yn red shoh t'er jeet,153.58,158.26,asr,62,153.52,158.45
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+0106826-s001,Speaker 1,A St.,A St.,en,0.00,0.57,asr,,0.00,0.57
+0106826-s002,Speaker 1,"Ignatian failure, the","Ignatian failure, the",en,0.81,4.53,asr,,0.81,4.53
+0106826-s003,Speaker 1,firm we trail on shore.,firm we trail on shore.,en,6.72,7.35,asr,,6.72,7.35
+0106826-s004,Speaker 2,o yee ooilleyniarkyl,O Yee ooilleyniarkyl.,,24.68,25.94,asr,75,24.68,25.94
+0106826-s005,Speaker 2,ta shin cur booise dhyt son yn caa dy heet ry cheilley dy chlashtyn skeeallyn oaie inshit trooid yn shenn chengey ain,Ta shin cur booise dhyt son yn caa dy heet ry cheilley Dy chlashtyn skeeallyn oaie inshit trooid yn shenn chengey ain.,,26.69,33.62,asr,73,26.69,33.62
+0106826-s006,Speaker 3,as cur er yn chiarn jee goll trooid y gharey,As cur er yn Chiarn Jee goll trooid y gharey,,59.72,63.02,asr,72,59.72,63.02
+0106826-s007,Speaker 3,ayns faineragh dy laa,ayns faineragh dy laa.,,63.76,65.08,asr,51,63.76,65.08
+0106826-s008,Speaker 3,as doillee adam as y ven y vlein veih kionferrish y chiarn jee mastey biljyn y gharey,"As doillee Adam as y ven y vlein veih kionferrish y Chiarn Jee mastey biljyn y gharey,",,65.87,71.84,asr,83,65.87,71.84
+0106826-s009,Speaker 3,as veih yn chiarn,as veih yn Chiarn.,,73.13,74.15,asr,94,73.13,74.15
+0106826-s010,Speaker 3,as dooyrt eh rish c'raad v'ou,"As dooyrt eh rish, C'raad v'ou?",,75.08,76.85,asr,88,75.08,76.85
+0106826-s011,Speaker 3,as dooyrt eh,"As dooyrt eh,",,77.89,78.58,asr,97,77.89,78.58
+0106826-s012,Speaker 3,heill mee dy hraa sy gharey as va aggle orrin,"Heill mee dy hraa sy gharey, as va aggle orrin",,79.55,83.00,asr,53,79.55,83.00
+0106826-s013,Speaker 4,goll boggey kiongoyrt rhyt,Goll boggey kiongoyrt rhyt.,,99.11,101.03,asr,87,99.11,101.03
+0106826-s014,Speaker 4,ooilley boggey yn aggle,Ooilley boggey yn aggle.,,101.98,103.18,asr,64,101.98,103.18
+0106826-s015,Speaker 4,as my t'ou goll boggey tra t'ad raane er hragh,As my t'ou goll boggey tra t'ad raane er hragh.,,103.57,106.48,asr,68,103.57,106.48
+0106826-s016,Speaker 4,sonsal vrishey'n wind tromeyder as loayr y gheaylin,Sonsal vrishey'n Wind tromeyder as loayr y gheaylin.,mixed,107.66,111.50,asr,48,107.66,111.50
+0106826-s017,Speaker 4,s'lhiass y hron laasagh mooar ayns laa y vidian,S'lhiass y hron laasagh mooar ayns laa y Vidian.,,112.92,116.61,asr,49,112.92,116.61
+0106826-s018,Speaker 5,lhig dooin goll ny sterrym bethlehem dy akin yn red shoh t'er jeet gy kione,Lhig dooin goll ny sterrym Bethlehem dy akin yn red shoh t'er jeet gy kione.,,153.51,158.94,asr,59,153.51,158.94
+0106826-s019,Speaker 5,ta'n chiarn er chosh ec y chooid dooin,Ta'n Chiarn er chosh ec y chooid dooin.,,159.73,161.62,asr,56,159.73,161.62
+0106826-s020,Speaker 1,oh,"Oh,",,182.99,183.05,asr,17,182.99,183.05

@@ -1,23 +1,41 @@
 Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-085443-001,,beeym kiare coloayrtys hoght,Beeym kiare coloayrtys hoght,1.21,3.55,asr,64,1.21,3.77
-085443-002,,lessoon nee cur dty laueyn harrish dty hooillyn as ny jean jeeaghyn my sailt cre,lessoon. Nee cur dty laueyn harrish dty hooillyn. As ny jean jeeaghyn my sailt. Cre,4.72,12.97,asr,93,4.51,13.13
-085443-003,,cha nel oo goll dy chur pronnag ayns my veeal reesht vel,cha nel oo goll dy chur pronnag ayns my veeal reesht? Vel?,14.14,17.05,asr,96,13.90,17.30
-085443-004,,agh va shen feer aitt nagh row shin garaghtee rish ooryn,Agh va shen feer aitt nagh row shin garaghtee rish ooryn.,19.06,23.32,asr,94,18.85,23.54
-085443-005,,vel uss gearaghtee son ooryn va mish gennaghtyn ching,Vel uss gearaghtee son ooryn? Va mish gennaghtyn ching.,24.31,27.46,asr,89,24.07,27.65
-085443-006,,cha nel foym cur red erbee ayns dty veeal yn keayrt shoh,Cha nel foym cur red erbee ayns dty veeal yn keayrt shoh.,28.81,32.23,asr,95,28.60,32.51
-085443-007,,myr shen cur dty laueyn harrish ny sooillynid as jean dooney ad,"Myr shen, cur dty laueyn harrish ny sooillynid. As jean dooney ad.",33.25,38.05,asr,91,33.04,38.24
-085443-008,,ta mee goll dy chur gioot dhyt my she unnish t'ayn reesht cha nel mee laccal eh cha laik lhiam eh shin,"Ta mee goll dy chur gioot dhyt. My she unnish t'ayn reesht, cha nel mee laccal eh. Cha laik lhiam eh shin",38.89,45.88,asr,92,38.65,46.10
-085443-009,,bio nish tayrn ny gow imnea,"bio nish. Tayrn, ny gow imnea,",46.60,49.15,asr,69,46.60,49.46
-085443-010,,feer vie nish tar dys shoh,feer vie. Nish. Tar dys shoh.,50.50,53.41,asr,92,50.26,53.60
-085443-011,,kys oddym cheet dys shen as my hooillyn dooint,Kys oddym cheet dys shen? As my hooillyn dooint?,53.95,56.59,asr,95,53.71,56.84
-085443-012,,mie dy liooar jean fosley ny sooillyn ayd,"Mie dy liooar, Jean fosley ny sooillyn ayd?",58.06,60.67,asr,93,57.85,60.92
-085443-013,,tar dys shoh as eisht jean dooney ad reesht,"Tar dys shoh, As eisht jean dooney ad reesht.",61.24,64.66,asr,92,61.03,64.85
-085443-014,,bhoy feeyn nagh nod oo jus cur eh dou,"Bhoy feeyn, nagh nod oo jus cur eh dou",65.20,68.38,asr,93,64.96,68.60
-085443-015,,oddin ayns shickyrys agh cha nel mee laccal,"oddin ayns shickyrys, Agh cha nel mee laccal",69.16,72.22,asr,95,68.92,72.41
-085443-016,,feer vie nish jean fosley dty hooillyn,feer vie nish. Jean fosley dty hooillyn?,73.72,77.17,asr,93,73.48,77.39
-085443-017,,o she pishin t'ayn gura mie mooar ayd,"O, she pishin t'ayn, Gura mie mooar ayd.",78.43,81.61,asr,92,78.40,81.80
-085443-018,,veg va mee smooinaght dy beagh oo maynrey,"Veg. Va mee smooinaght dy beagh oo maynrey,",82.66,85.78,asr,94,82.42,86.00
-085443-019,,foddee shiu cloie son laa ny jees eisht feer orrym cur eh back da juan,foddee shiu cloie son laa ny jees. Eisht feer orrym. Cur eh back da Juan.,86.77,91.51,asr,92,86.53,91.73
-085443-020,,daa juan laa ny jees,Daa Juan. Laa ny jees.,92.38,94.60,asr,86,92.17,94.79
-085443-021,,aye ta eshyn as e ven eck er goll ersooyl son y jerrey-shiaghtin,"Aye, ta eshyn as e ven eck er goll ersooyl son y jerrey-shiaghtin.",95.68,100.09,asr,84,95.26,100.31
-085443-022,,as ren eh briaght jeem nod in jeeaghyn mysh y fishin oc son laa ny jees,As ren eh briaght jeem. Nod in jeeaghyn mysh y fishin oc? Son laa ny jees.,100.75,105.07,asr,94,100.54,105.23
+085443-s001,,keim kiare,keim kiare,1.10,1.91,asr,66,1.10,1.91
+085443-s002,,coloayrtys hoght,"coloayrtys, hoght",2.54,3.56,asr,62,2.54,3.56
+085443-s003,,lessoon nuy,lessoon nuy.,4.72,5.47,asr,48,4.72,5.47
+085443-s004,,cur dty laueyn harrish dty hooillyn as ny jean jeeaghyn my sailt,"Cur dty laueyn harrish dty hooillyn, as ny jean jeeaghyn my sailt.",7.59,12.33,asr,96,7.59,12.33
+085443-s005,,cre'n oyr,Cre'n oyr,12.66,13.44,asr,78,12.66,13.44
+085443-s006,,cha nel oo goll dy chur pronnag ayns my veeal reesht,cha nel oo goll dy chur pronnag ayns my veeal reesht?,14.13,16.80,asr,97,14.13,16.80
+085443-s007,,vel,Vel?,16.80,17.07,asr,97,16.80,17.07
+085443-s008,,cha nel agh va shen feer aitt nagh row,"Cha nel, agh va shen feer aitt nagh row?",17.91,20.70,asr,96,17.91,20.70
+085443-s009,,va shin gerraghtee rish ooryn,Va shin gerraghtee rish ooryn.,21.65,23.33,asr,87,21.65,23.33
+085443-s010,,vel uss gearaghtee son ooryn,Vel uss gearaghtee son ooryn?,24.31,25.96,asr,83,24.31,25.96
+085443-s011,,va mish gennaghtyn ching,Va mish gennaghtyn ching.,26.29,27.46,asr,94,26.29,27.46
+085443-s012,,well cha nel foym cur red erbee ayns dty veeal yn keayrt shoh,"Well, cha nel foym cur red erbee ayns dty veeal yn keayrt shoh.",28.46,32.24,asr,94,28.46,32.24
+085443-s013,,myr shen cur dty laueyn harrish ny sooillynid as jean dooney ad,"Myr shen, cur dty laueyn harrish ny sooillynid, As jean dooney ad.",33.26,38.03,asr,94,33.26,38.03
+085443-s014,,ta mee goll dy chur gioot dhyt,Ta mee goll dy chur gioot dhyt.,38.89,40.75,asr,94,38.89,40.75
+085443-s015,,my she unnish t'ayn reesht cha nel mee laccal,"My she unnish t'ayn reesht, cha nel mee laccal.",42.03,44.61,asr,95,42.03,44.61
+085443-s016,,cha laik lhiam unnishyn,Cha laik lhiam unnishyn.,44.82,45.90,asr,85,44.82,45.90
+085443-s017,,cha nee unnish tayn,Cha nee unnish tayn.,46.26,47.52,asr,86,46.26,47.52
+085443-s018,,ny gow yn nee,"Ny gow yn, nee",47.94,49.17,asr,76,47.94,49.17
+085443-s019,,feer vie nish,feer vie nish.,50.48,52.28,asr,94,50.48,52.28
+085443-s020,,tar dys shoh,Tar dys shoh.,52.40,53.42,asr,90,52.40,53.42
+085443-s021,,kys oddym cheet dys shen,Kys oddym cheet dys shen?,53.95,55.39,asr,94,53.95,55.39
+085443-s022,,as my hooillyn dooint,As my hooillyn dooint?,55.45,56.65,asr,97,55.45,56.65
+085443-s023,,mie dy liooar jean fosley ny sooillyn ayd,"Mie dy liooar, Jean fosley ny sooillyn ayd?",58.07,60.65,asr,95,58.07,60.65
+085443-s024,,tar dys shoh as eisht jean dooney ad reesht,"Tar dys shoh, As eisht jean dooney ad reesht.",61.24,64.66,asr,90,61.24,64.66
+085443-s025,,bhoy feeyn nagh nod oo jus cur eh dou,"Bhoy feeyn, nagh nod oo jus cur eh dou",65.17,68.38,asr,94,65.17,68.38
+085443-s026,,oddin ayns shickyrys agh cha nel mee laccal,"oddin ayns shickyrys, Agh cha nel mee laccal",69.13,72.22,asr,95,69.13,72.22
+085443-s027,,feer vie nish,feer vie nish.,73.74,75.57,asr,96,73.74,75.57
+085443-s028,,jean fosley dty hooillyn,Jean fosley dty hooillyn?,75.69,77.16,asr,94,75.69,77.16
+085443-s029,,oh she pishin t'ayn gura mie mooar ayd,"Oh she, pishin t'ayn, Gura mie mooar ayd.",77.96,81.62,asr,96,77.96,81.62
+085443-s030,,nabbyr veg,Nabbyr veg.,82.25,83.03,asr,86,82.25,83.03
+085443-s031,,va mee smooinaght dy beagh oo maynrey,"Va mee smooinaght dy beagh oo maynrey,",83.82,85.77,asr,93,83.82,85.77
+085443-s032,,foddee shiu cloie son laa ny jees,foddee shiu cloie son laa ny jees.,86.75,88.89,asr,95,86.75,88.89
+085443-s033,,eisht bee orrym cur eh back da juan,Eisht bee orrym cur eh back da Juan.,89.22,91.50,asr,93,89.22,91.50
+085443-s034,,daa juan,Daa Juan.,92.39,93.08,asr,92,92.39,93.08
+085443-s035,,laa ny jees,Laa ny jees,93.80,94.61,asr,95,93.80,94.61
+085443-s036,,vie,vie.,95.53,95.95,asr,69,95.53,95.95
+085443-s037,,ta eshyn as e ven eck er goll ersooyl son y jerrey-shiaghtin,"Ta eshyn as e ven eck er goll ersooyl son y jerrey-shiaghtin,",96.61,100.09,asr,91,96.61,100.09
+085443-s038,,as ren eh briaght jeem,as ren eh briaght jeem.,100.74,102.06,asr,91,100.74,102.06
+085443-s039,,nod in jeeaghyn mysh y fishin oc,Nod in jeeaghyn mysh y fishin oc?,102.06,103.98,asr,92,102.06,103.98
+085443-s040,,son laa ny jees,Son laa ny jees,103.98,105.06,asr,97,103.98,105.06

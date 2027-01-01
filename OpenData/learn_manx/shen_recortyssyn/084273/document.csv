@@ -1,13 +1,47 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-084273-001,,cur gaelg er ny raaghyn shoh nane,cur Gaelg er ny raaghyn shoh. Nane,1.78,5.38,asr,95,1.57,5.60
-084273-002,,jees ta'n ven fo'n ghleashtan tree,jees ta'n ven fo'n ghleashtan tree.,14.23,25.18,asr,85,13.99,25.37
-084273-003,,ta mee jeeaghyn er yn chuyr echey dy howse,Ta mee jeeaghyn er yn chuyr echey dy howse,32.80,38.89,asr,94,32.56,39.08
-084273-004,,t'ad ec y thie shoh,T'ad ec y thie shoh,43.12,48.76,asr,95,42.88,48.77
-084273-005,,gys y chiarn shey,gys y Chiarn. Shey,53.74,56.29,asr,70,53.53,56.54
-084273-006,,dy howse t'eh er mullagh y thie,dy howse. T'eh er mullagh y thie.,58.39,65.02,asr,72,58.15,65.24
-084273-007,,the pig is on the telephone ta'n vuc er y chellvane,The pig is on the telephone. Ta'n vuc er y chellvane,68.62,77.14,asr,74,68.41,77.36
-084273-008,,hoght ta mee ec bun yn wheeyl nuy,"hoght. Ta mee ec bun yn Wheeyl, nuy",78.73,91.21,asr,94,78.52,91.43
-084273-009,,jeih nane-jeig,jeih nane-jeig,101.41,113.92,asr,85,101.20,114.11
-084273-010,,daa-yeig house,"daa-yeig, house,",125.35,128.71,asr,74,125.11,128.90
-084273-011,,tree-jeig cha mie lesh yn ven da,tree-jeig cha mie lesh yn ven da.,135.94,145.78,asr,74,135.73,145.79
-084273-012,,kiare-jeig queig-jeig,"Kiare-jeig, queig-jeig,",148.09,159.82,asr,93,147.85,160.04
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+084273-s001,,cur gaelg er ny raaghyn shoh,cur Gaelg er ny raaghyn shoh.,,1.81,3.61,asr,94,1.81,3.61
+084273-s002,,nane,Nane.,,4.99,5.41,asr,59,4.99,5.41
+084273-s003,,I'm on the boat.,I'm on the boat.,en,6.59,7.55,asr,,6.59,7.55
+084273-s004,,ta mee er y vaatey,Ta mee er y vaatey,,11.90,12.77,asr,70,11.90,12.77
+084273-s005,,jees,jees.,,14.22,14.67,asr,88,14.22,14.67
+084273-s006,,The woman is under the car.,The woman is under the car.,en,15.84,17.31,asr,,15.84,17.31
+084273-s007,,ta'n ven fo'n ghleashtan,Ta'n ven fo'n ghleashtan,,21.87,23.31,asr,89,21.87,23.31
+084273-s008,,tree,tree.,,24.79,25.15,asr,91,24.79,25.15
+084273-s009,,I'm looking on the sister item.,I'm looking on the sister item.,en,26.31,27.54,asr,,26.31,27.54
+084273-s010,,ta mee jeeaghyn er yn chuyr echey,Ta mee jeeaghyn er yn chuyr echey.,,32.79,34.23,asr,94,32.79,34.23
+084273-s011,,kiare,Kiare,,35.42,35.96,asr,89,35.42,35.96
+084273-s012,,They're at the house.,They're at the house.,en,37.92,38.88,asr,,37.92,38.88
+084273-s013,,t'ad ec y thie,T'ad ec y thie,,43.10,44.00,asr,88,43.10,44.00
+084273-s014,,queig,queig.,,45.85,46.24,asr,88,45.85,46.24
+084273-s015,,The pig is in the shop.,The pig is in the shop.,en,47.33,48.32,asr,,47.33,48.32
+084273-s016,,ta'n vuc ayns y chapp,Ta'n vuc ayns y chapp,,53.34,54.24,asr,85,53.34,54.24
+084273-s017,,shey,shey.,,55.82,56.30,asr,57,55.82,56.30
+084273-s018,,It's on top of the house.,It's on top of the house.,en,57.80,58.94,asr,,57.80,58.94
+084273-s019,,t'eh er mullagh y thie,T'eh er mullagh y thie.,,63.85,65.03,asr,90,63.85,65.03
+084273-s020,,shiaght,Shiaght.,,66.57,67.08,asr,65,66.57,67.08
+084273-s021,,The pig is on the telephone.,The pig is on the telephone.,en,68.63,70.01,asr,,68.63,70.01
+084273-s022,,ta'n vuc er y chellvane,Ta'n vuc er y chellvane,,75.69,77.16,asr,86,75.69,77.16
+084273-s023,,hoght,hoght.,,78.75,79.14,asr,64,78.75,79.14
+084273-s024,,I'm at the bottom of the wheel.,I'm at the bottom of the wheel.,en,80.69,81.89,asr,,80.69,81.89
+084273-s025,,ta mee ec bun yn wheeyl,"Ta mee ec bun yn wheeyl,",,87.72,88.86,asr,91,87.72,88.86
+084273-s026,,nuy,nuy.,,90.87,91.20,asr,64,90.87,91.20
+084273-s027,,Her face is too big.,Her face is too big.,en,92.57,93.83,asr,,92.57,93.83
+084273-s028,,ta'n eddin eck ro vooar,Ta'n eddin eck ro vooar.,,98.67,100.08,asr,69,98.67,100.08
+084273-s029,,jeih,Jeih.,,101.40,101.76,asr,88,101.40,101.76
+084273-s030,,"Pearl, are you on the boat?","Pearl, are you on the boat?",en,103.36,105.07,asr,,103.36,105.07
+084273-s031,,fa fer oo er y vaatey,Fa fer oo er y vaatey?,,109.78,111.64,asr,65,109.78,111.64
+084273-s032,,nane-jeig,Nane-jeig?,,113.36,113.93,asr,32,113.36,113.93
+084273-s033,,I like the colour of your hair.,I like the colour of your hair.,en,115.71,117.09,asr,,115.71,117.09
+084273-s034,,s'mie lhiam daa olteynyn,"S'mie lhiam daa olteynyn,",,122.04,123.42,asr,68,122.04,123.42
+084273-s035,,daa-yeig,daa-yeig.,,125.33,125.87,asr,49,125.33,125.87
+084273-s036,,I don't like the colour of your house.,I don't like the colour of your house.,en,127.15,128.68,asr,,127.15,128.68
+084273-s037,,cha mie lhiam da'n thie ayd,"Cha mie lhiam da'n thie ayd,",,133.09,134.56,asr,75,133.09,134.56
+084273-s038,,tree-jeig,tree-jeig.,,135.96,136.53,asr,91,135.96,136.53
+084273-s039,,The woman doesn't like the colour of the picture.,The woman doesn't like the colour of the picture.,en,138.00,139.86,asr,,138.00,139.86
+084273-s040,,cha mie lesh yn ven da yn jalloo,"Cha mie lesh yn ven da, yn jalloo",,144.60,146.37,asr,65,144.60,146.37
+084273-s041,,kiare-jeig,kiare-jeig.,,148.09,148.69,asr,80,148.09,148.69
+084273-s042,,I like the taste of the salt.,I like the taste of the salt.,en,150.01,151.33,asr,,150.01,151.33
+084273-s043,,s'mie lhiam blass yn thalloo,S'mie lhiam blass yn thalloo,,156.21,157.74,asr,76,156.21,157.74
+084273-s044,,queig-jeig,queig-jeig.,,159.28,159.82,asr,52,159.28,159.82
+084273-s045,,"Well, I like the taste of the sugar.","Well, I like the taste of the sugar.",en,160.96,162.46,asr,,160.96,162.46
+084273-s046,,well s'mie lhiam's blassyn judah,"Well, s'mie lhiam's blassyn judah.",,166.89,168.54,asr,81,166.89,168.54

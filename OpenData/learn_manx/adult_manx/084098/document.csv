@@ -1,223 +1,369 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-084098-001,,kys t'ou vision seshoon,Kys t'ou vision seshoon?,2.77,5.59,asr,72,2.56,5.81
-084098-002,,jees lessoon jees lesson to,Jees lessoon jees lesson to,6.37,8.86,asr,82,6.19,9.11
-084098-003,,jiask where will you bee,jiask. Where will you bee?,11.02,13.57,asr,62,10.96,13.82
-084098-004,,craad vees oo c'raad vees oo,Craad vees oo? C'raad vees oo,18.55,21.28,asr,90,18.34,21.50
-084098-005,,tomorrow c'raad vees oo mairagh,Tomorrow? C'raad vees oo mairagh?,25.87,34.00,asr,83,25.87,34.19
-084098-006,,c'raad vees oo mairagh moghrey morning,C'raad vees oo mairagh? Moghrey morning.,34.69,40.42,asr,96,34.48,40.64
-084098-007,,c'raad vees oo moghrey mairagh c'raad vees oo moghrey mairagh,C'raad vees oo? Moghrey mairagh? C'raad vees oo? Moghrey mairagh?,47.14,50.92,asr,94,46.90,51.14
-084098-008,,obbeeyn house beeym ayns y thie,"Obbeeyn House. Beeym ayns y thie,",53.86,61.54,asr,66,53.62,61.79
-084098-009,,bee'm ayns y thie house,Bee'm ayns y thie House.,62.02,66.25,asr,88,62.02,66.47
-084098-010,,beeym ayns y thie aym bee'm ayns yn thieyn,"Beeym ayns y thie aym, Bee'm ayns yn thieyn.",72.67,75.22,asr,93,72.46,75.44
-084098-011,,beeym house tomorrow morning beeym ayns y thie aym moghrey mairagh,"Beeym house tomorrow morning. Beeym ayns y thie aym, Moghrey mairagh.",77.62,87.73,asr,71,77.62,87.95
-084098-012,,bee'm ayns y thie aym moghrey mairagh juan bee,"Bee'm ayns y thie aym, Moghrey mairagh. Juan. Bee.",88.33,93.94,asr,88,88.12,94.16
-084098-013,,craad vees juan c'raad vees juan,Craad vees Juan? C'raad vees Juan?,99.34,101.80,asr,83,99.13,102.02
-084098-014,,vel juan bee un c'raad vees juan jeheiney,Vel Juan? Bee? Un. C'raad vees Juan? Jeheiney?,104.80,114.58,asr,89,104.74,114.80
-084098-015,,c'raad vees juan jeheiney juan bee on friday afternoon,C'raad vees Juan Jeheiney? Juan bee. On Friday afternoon.,115.27,121.27,asr,91,115.06,121.52
-084098-016,,craad vees juan fastyr jeheiney,Craad vees Juan? Fastyr Jeheiney?,129.22,131.80,asr,91,129.01,132.02
-084098-017,,c'raad vees juan fastyr jeheiney heear bee'n my house,C'raad vees Juan? Fastyr Jeheiney? Heear. Bee'n my house,132.67,139.24,asr,95,132.46,139.43
-084098-018,,sy thie bee ayns y thie,"sy thie. Bee ayns y thie,",145.69,147.94,asr,90,145.69,148.13
-084098-019,,as howse bee eh,as howse. Bee eh,151.30,163.00,asr,53,151.09,163.19
-084098-020,,ayns y thie echey ayns y thie echey,ayns y thie echey. Ayns y thie echey.,163.00,165.85,asr,88,162.79,166.07
-084098-021,,choud's eh hie sinkal pian as howse,Choud's eh. Hie sinkal pian as howse.,167.17,169.93,asr,85,166.96,170.15
-084098-022,,er lhiam dy bee eh ayns y thie echey,Er lhiam dy bee eh ayns y thie echey.,178.30,180.46,asr,93,178.06,180.71
-084098-023,,erlhiam dy bee ayns y thie echey sister bee,Erlhiam dy bee ayns y thie echey. Sister. Bee.,181.48,188.11,asr,84,181.27,188.33
-084098-024,,cre vees yn shuyr ayd c'raad vees yn shuyr ayd,Cre vees yn shuyr ayd? C'raad vees yn shuyr ayd?,195.22,198.85,asr,82,195.01,199.04
-084098-025,,tomorrow morning c'raad vees yn,Tomorrow morning? C'raad vees yn?,203.02,213.10,asr,67,202.90,213.38
-084098-026,,ta'n shuyr ayd moghrey mairagh cre vees yn shuyr ayd moghrey mairagh,Ta'n shuyr ayd? Moghrey mairagh. Cre vees yn shuyr ayd? Moghrey mairagh.,212.98,217.27,asr,92,212.98,217.49
-084098-027,,cha nel fys aym cha nel fys aym,"Cha nel fys aym, Cha nel fys aym",228.79,231.01,asr,94,228.58,231.20
-084098-028,,choud's eh now but she will be ynnyd,"choud's eh, now, but she will be ynnyd.",231.97,235.39,asr,67,231.76,235.61
-084098-029,,cha nel fys aym agh cha bee ee ayns as,"Cha nel fys aym, agh cha bee ee ayns, as",245.38,248.65,asr,93,245.14,248.66
-084098-030,,cha nel fys aym agh erbee ayns eh,cha nel fys aym agh erbee ayns eh.,250.06,251.62,asr,90,249.82,254.72
-084098-031,,cha nel fys aym agh erbee ayns aght,Cha nel fys aym agh erbee ayns aght,267.88,270.67,asr,93,267.67,270.83
-084098-032,,eck cha nel fys aym moghrey bee as uss eck,"eck. Cha nel fys aym moghrey bee, as uss eck",271.03,274.69,asr,87,271.03,274.88
-084098-033,,choud's eh cha row red obbee yn ec y,"choud's eh. Cha row red obbee yn, ec y.",276.85,280.96,asr,71,276.64,281.15
-084098-034,,cha nel fys aym agh erlhiam nagh bee ynsaghey,"Cha nel fys aym, agh erlhiam nagh bee ynsaghey",291.10,294.73,asr,93,290.86,294.92
-084098-035,,eck cha nel fys aym agh erlhiam nagh bee as ayns eck,"eck. Cha nel fys aym agh erlhiam nagh bee, as ayns eck",295.03,299.23,asr,93,295.03,299.42
-084098-036,,choud's eh now but lhig,"choud's eh now, but lhig,",301.33,304.93,asr,70,301.12,305.06
-084098-037,,cha nel,"cha nel,",319.60,319.90,asr,37,306.01,319.91
-084098-038,,cha nel fys aym nagh bee,"cha nel fys aym nagh bee,",319.51,322.81,asr,96,319.51,322.91
-084098-039,,son v'eh fliugh agglagh jeh,son v'eh fliugh agglagh jeh.,324.43,326.44,asr,93,323.53,326.66
-084098-040,,cha nel fys aym agh erlhiam nagh bee as ayns eeboil ec son v'eh fliugh agglagh jeh,"Cha nel fys aym, agh erlhiam nagh bee, as ayns eeboil ec son v'eh fliugh agglagh jeh.",327.58,331.84,asr,89,327.37,332.09
-084098-041,,bee yn dooghys,Bee yn dooghys.,335.62,336.70,asr,69,333.76,336.92
-084098-042,,cuin vees oo ayns doolish cuin vees oo ayns doolish,"Cuin vees oo ayns Doolish, Cuin vees oo ayns Doolish?",342.61,346.24,asr,95,342.40,346.43
-084098-043,,cha nel fys aym cha nel fys aym,"Cha nel fys aym, Cha nel fys aym",352.84,355.45,asr,88,352.63,355.67
-084098-044,,choud's eh now but bee tomorrow,"choud's eh now, but bee tomorrow.",356.50,359.80,asr,67,356.26,360.05
-084098-045,,cha nel fys aym agh cha bee'm ayns shen mairagh,"Cha nel fys aym, agh cha bee'm ayns shen mairagh.",370.57,374.05,asr,95,370.36,374.27
-084098-046,,cha nel fys aym agh cha bee'm ayns shen mairagh,"Cha nel fys aym, agh cha bee'm ayns shen mairagh.",375.10,377.08,asr,93,374.89,377.30
-084098-047,,tomorrow shopping in douglas on saturday,Tomorrow Shopping in Douglas on Saturday.,382.00,385.24,asr,58,381.76,385.49
-084098-048,,cha nel fys aym agh cha bee'm ayns shen mairagh son cha laik lhiam shappal ayns doolish jesarn,"Cha nel fys aym, agh cha bee'm ayns shen mairagh. Son cha laik lhiam shappal ayns Doolish Jesarn.",397.90,404.38,asr,96,397.66,404.60
-084098-049,,cha nel fys aym agh cha bee'm ayns shen mairagh son cha laik lhiam shappal ayns doolish jesarn,"Cha nel fys aym, agh cha bee'm ayns shen mairagh. Son cha laik lhiam shappal ayns Doolish Jesarn.",405.43,409.69,asr,94,405.22,409.91
-084098-050,,juan bee in ramsey cuin vees,Juan. Bee in Ramsey. Cuin vees,413.80,424.09,asr,92,413.59,424.28
-084098-051,,juan ayns rhumsaa cuin vees juan ayns rhumsaa,Juan ayns Rhumsaa? Cuin vees Juan ayns Rhumsaa?,424.18,427.90,asr,95,423.97,428.12
-084098-052,,he wants to buy bread t'eh laccal kionnagh arran,He wants to buy bread? T'eh laccal kionnagh arran.,431.71,441.25,asr,77,431.65,441.50
-084098-053,,t'eh laccal kionnagh arran choud's eh hee-ym ayns braaid so,T'eh laccal kionnagh arran choud's eh. Hee-ym ayns braaid. So,442.09,447.61,asr,94,441.85,447.83
-084098-054,,t'eh laccal kionnagh arran myr shen,"t'eh laccal kionnagh arran. Myr shen,",459.04,461.65,asr,92,458.80,461.90
-084098-055,,bee eh ayns shen jiu t'eh laccal kionnagh arran,bee eh ayns shen jiu? T'eh laccal kionnagh arran.,462.43,465.88,asr,95,462.19,466.10
-084098-056,,shen jiu hee oo ayns braaid,Shen jiu. Hee oo ayns braaid.,466.99,471.58,asr,73,466.99,471.77
-084098-057,,t'eh laccal kionnagh arran myr shen,T'eh laccal kionnagh arran myr shen.,482.74,485.38,asr,94,482.50,485.60
-084098-058,,er lhiam dy bee eh ayns shen jiu,Er lhiam dy bee eh ayns shen jiu.,486.10,488.08,asr,88,485.89,488.33
-084098-059,,t'eh laccal kionnagh arran myr shen erlhiam dy,T'eh laccal kionnagh arran myr shen. Erlhiam dy,489.76,492.04,asr,93,489.52,492.26
-084098-060,,vel fys ayd vel fys ayd cuin,"vel fys ayd, Vel fys ayd? Cuin",501.16,511.48,asr,95,500.92,511.70
-084098-061,,va fys ayd cuin bee yn dunverys,va fys ayd? Cuin bee yn Dunverys?,512.17,518.32,asr,85,511.90,518.51
-084098-062,,vel fys ayd cuin vees bree ayns doolish,Vel fys ayd Cuin vees bree ayns Doolish?,526.75,529.81,asr,90,526.51,530.00
-084098-063,,cuin vees breeshey ayns doolish cha,Cuin vees Breeshey ayns Doolish? Cha,531.52,542.20,asr,81,531.52,542.36
-084098-064,,cha nel cha nel cha nel cha nel fys aym,"cha nel, cha nel, cha nel, cha nel fys aym",541.96,546.16,asr,94,541.96,546.35
-084098-065,,choud's eh now but she dys y shopping ayns,"choud's eh now, but she dys y shopping ayns.",547.21,551.71,asr,84,546.97,551.87
-084098-066,,cha nel cha nel fys aym,"Cha nel, Cha nel fys aym,",561.70,563.77,asr,92,561.49,564.02
-084098-067,,agh cha laik lhee shappal jeheiney,agh cha laik lhee shappal Jeheiney.,564.49,566.50,asr,92,564.25,566.72
-084098-068,,cha nel cha nel fys aym agh cha laik lhee shappal jeheiney,"Cha nel, cha nel fys aym, agh cha laik lhee shappal Jeheiney",567.70,570.55,asr,95,567.49,570.77
-084098-069,,choud's eh now now but she dys y shopping on friday so,"choud's eh now now, but she dys y shopping on Friday so",571.87,577.54,asr,90,571.66,577.76
-084098-070,,obbyr today cha,obbyr today. Cha,577.87,591.52,asr,34,577.87,591.77
-084098-071,,cha nel cha nel agh cha laik lhee shappal jeheiney,"cha nel, cha nel, agh cha Laik lhee shappal Jeheiney",591.37,596.44,asr,93,591.37,596.66
-084098-072,,myr shen cha bee ayns shen jiu,"myr shen, Cha bee ayns shen jiu?",597.19,599.50,asr,94,596.98,599.78
-084098-073,,cha nel cha nel fys aym agh cha laik lhee shappal jeheiney myr shen cha bee aynshen jiu,"Cha nel, cha nel fys aym, agh cha Laik lhee shappal Jeheiney myr shen, cha bee aynshen jiu",600.91,605.83,asr,95,600.70,606.05
-084098-074,,now now,"now, now,",610.60,612.70,asr,94,609.04,612.95
-084098-075,,bushit as y shopping on friday so,bushit as y shopping on Friday. So,613.57,616.39,asr,64,613.57,616.64
-084098-076,,cha nel cha nel fys aym,"cha nel, cha nel fys aym,",631.48,633.64,asr,92,631.24,633.86
-084098-077,,cha laik lhee shappal jeheiney myr shen,Cha Laik lhee shappal Jeheiney myr shen.,634.69,637.63,asr,94,634.45,637.85
-084098-078,,er lhiam nagh bee ayns shen jiu,Er lhiam nagh bee ayns shen jiu?,638.20,640.21,asr,92,637.99,640.46
-084098-079,,cha nel cha nel fys aym agh cha laik lhee shappal jeheiney myr shen er lhiam nagh bee aynshen jiu,"Cha nel, cha nel fys aym, agh cha Laik lhee shappal Jeheiney myr shen. Er lhiam nagh bee aynshen jiu.",643.12,649.21,asr,92,642.91,649.46
-084098-080,,cre'n oyr,Cre'n oyr,657.01,657.85,asr,88,651.40,658.07
-084098-081,,cre'n oyr angry,cre'n oyr? Angry?,659.02,663.91,asr,95,658.78,664.13
-084098-082,,corree corree,Corree. Corree.,671.89,674.65,asr,90,671.68,674.87
-084098-083,,bee angry bee coshee dys yn lhag corree,Bee Angry. Bee coshee dys yn lhag corree.,678.91,689.74,asr,78,678.91,689.96
-084098-084,,son cha laik lesh gobbragh son cha laik lesh gobbragh,"Son cha laik lesh gobbragh, son cha laik lesh gobbragh.",690.19,695.29,asr,96,689.98,695.51
-084098-085,,cre'n oyr cre'n oyr,Cre'n oyr? Cre'n oyr,702.73,705.25,asr,86,702.52,705.53
-084098-086,,choud's bee yn keeill tomorrow,choud's bee Yn Keeill Tomorrow?,706.51,709.69,asr,69,706.30,709.91
-084098-087,,cre'n oyr vees oo ayns purt ny hinshey mairagh,Cre'n oyr vees oo ayns Purt ny Hinshey Mairagh?,719.14,722.14,asr,95,718.90,722.36
-084098-088,,vees oo ayns purt ny hinshey mairagh tomorrow,Vees oo ayns Purt ny Hinshey Mairagh tomorrow?,723.76,730.45,asr,94,723.52,730.70
-084098-089,,aye,Aye.,732.25,732.40,asr,20,731.56,745.10
-084098-090,,bee'm ayns purt ny hinshey mairagh son share lhiam ayns shoprite ayns shen,Bee'm ayns Purt ny Hinshey Mairagh. Son share lhiam ayns Shoprite ayns shen.,744.70,749.47,asr,93,744.70,749.72
-084098-091,,purt ny hinshey mairagh son share lhiam ayns shoprite ayns shen,Purt ny Hinshey Mairagh. Son share lhiam ayns Shoprite ayns shen,751.12,753.70,asr,89,750.76,753.95
-084098-092,,da bee'n as howse cre'n,da. Bee'n as howse. Cre'n,758.56,770.95,asr,40,758.35,771.14
-084098-093,,yn shuyr echey ayns y thie echey,yn shuyr echey ayns y thie echey?,771.64,773.71,asr,92,770.74,773.96
-084098-094,,cre'n oyr vees yn shuyr echey ayns y thie echey bee coshee dys yn,"Cre'n oyr vees yn shuyr echey ayns y thie echey? Bee coshee dys yn,",775.42,784.42,asr,96,775.21,784.64
-084098-095,,bee ayns shen son cha laik lhee gee,"bee ayns shen, son cha laik lhee gee,",795.70,798.64,asr,93,795.46,798.86
-084098-096,,bee ayns shen son cha laik lhee gee eh,"Bee ayns shen, son cha laik lhee gee eh.",800.53,804.40,asr,89,800.32,804.59
-084098-097,,shilby coshee dys y lhag bee,Shilby coshee dys y lhag. Bee,804.97,820.54,asr,68,804.76,820.73
-084098-098,,bio ayns shen son cha laik lhee gee ayns sauchys eck,"bio ayns shen, son cha laik lhee gee ayns sauchys eck.",820.51,823.96,asr,83,820.51,824.15
-084098-099,,bee ayns shen son cha laik lhee gee as ayns eck,"Bee ayns shen, son cha laik lhee gee as ayns eck",825.25,827.80,asr,83,825.01,828.02
-084098-100,,foddey bee coshee dys yn,"foddey. Bee coshee dys yn,",831.01,832.30,asr,76,829.54,832.52
-084098-101,,when it's wet bee ayns shen,"When it's wet? Bee ayns shen,",833.89,848.62,asr,64,833.77,848.84
-084098-102,,son cha laik lhee gee ayns y chryssey eck tra t'eh fliugh,son cha laik lhee gee ayns y chryssey eck. Tra t'eh fliugh,848.86,853.12,asr,96,848.65,853.37
-084098-103,,bio son cha laik lhee gee ayns y tra t'eh fliugh,"bio, son cha laik lhee gee ayns y, tra t'eh fliugh",854.89,858.40,asr,87,854.89,858.59
-084098-104,,yesterday row eh fliugh jeh,yesterday. Row eh fliugh jeh,862.09,869.92,asr,94,861.70,870.14
-084098-105,,jeh ayns y jiass va,"jeh ayns y jiass? Va,",871.21,876.40,asr,60,871.00,876.95
-084098-106,,va choud's eh yiass,"Va, choud's eh yiass",877.45,880.15,asr,62,877.18,880.37
-084098-107,,yesterday daa t'eh fliugh jeh,"yesterday. Daa t'eh fliugh jeh,",881.05,887.59,asr,87,880.84,887.81
-084098-108,,v'eh fliugh jeh yn,V'eh fliugh jeh yn,888.97,894.31,asr,86,888.10,894.50
-084098-109,,day daa,day. Daa,894.82,902.44,asr,45,894.61,902.63
-084098-110,,ve fliugh jeh as t'eh fliugh jiu,"ve fliugh jeh, as t'eh fliugh jiu,",903.04,906.13,asr,93,902.83,906.38
-084098-111,,er ve fliugh jeh as t'eh fliugh jiu choud's eh,"Er. Ve fliugh jeh, as t'eh fliugh jiu choud's eh.",907.48,911.80,asr,84,907.48,912.02
-084098-112,,it was with yesterday its with today and it will be with tomorrow,"It was with yesterday, its with today, and it will be with tomorrow.",913.66,918.31,asr,75,913.45,918.53
-084098-113,,ve fliugh jeh t'eh fliugh jiu,"Ve fliugh jeh, T'eh fliugh jiu,",930.10,933.40,asr,86,929.86,933.62
-084098-114,,as bee eh fliugh mairagh va v'eh fliugh jeh t'eh fliugh jiu as bee eh fliugh mairagh,"As bee eh fliugh mairagh. Va, v'eh fliugh jeh, T'eh fliugh jiu, As bee eh fliugh mairagh",933.94,941.29,asr,92,933.76,941.51
-084098-115,,chouds sunny in port st mary yesterday,"Chouds Sunny in Port St Mary yesterday,",943.75,947.38,asr,82,943.54,947.57
-084098-116,,cha row eh grianagh ayns purt le moirrey jea,Cha row eh grianagh ayns Purt le Moirrey jea.,956.59,959.20,asr,89,956.35,959.45
-084098-117,,grianagh ayns purt le moirrey jea and,Grianagh ayns Purt le Moirrey Jea. And,960.52,964.87,asr,91,960.37,965.03
-084098-118,,now it's sunny in port st mary yesterday,"now it's Sunny in Port St Mary, yesterday.",965.53,968.98,asr,89,965.32,969.20
-084098-119,,cha row cha row eh grianagh ayns purt le moirrey jea,"Cha row, cha row eh grianagh ayns Purt le Moirrey Jea.",976.48,980.68,asr,95,976.24,980.90
-084098-120,,cha row cha row eh grianagh ayns purt le moirrey jea,"Cha row, cha row eh grianagh ayns Purt le Moirrey Jea",981.73,984.58,asr,95,981.52,984.80
-084098-121,,choud's eh now it's sunny in port st mary yesterday,"choud's eh. Now, It's Sunny in Port St Mary yesterday,",986.41,991.27,asr,91,986.20,991.49
-084098-122,,and it's not sunny in port st mary cha,and it's not Sunny in Port St Mary. Cha,991.81,1004.14,asr,59,991.60,1004.33
-084098-123,,cha row cha row eh grianagh ayns purt le moirrey jea as cha nel eh grianagh ayns purt le moirrey jiu,"cha row, cha row eh grianagh ayns Purt le Moirrey Jea, as cha nel eh grianagh ayns Purt le Moirrey Jiu.",1003.93,1010.77,asr,96,1003.93,1011.02
-084098-124,,cha row cha row eh grianagh ayns purt le moirrey jea as cha nel eh grianagh ayns purt le moirrey jiu,"Cha row, cha row eh grianagh ayns Purt le Moirrey Jea. As cha nel eh grianagh ayns Purt le Moirrey Jiu",1012.00,1017.04,asr,96,1011.79,1017.29
-084098-125,,choud's eh now it's sunny in port st mary yesterday its not sunny in port st mary today,"choud's eh. Now, It's Sunny in Port St Mary yesterday, Its not Sunny in Port St Mary today",1019.05,1026.40,asr,87,1018.81,1026.65
-084098-126,,tomorrow cha,Tomorrow. Cha,1028.71,1042.39,asr,44,1028.59,1042.58
-084098-127,,cha row cha row eh grianagh ayns purt le moirrey jea,"cha row, cha row eh grianagh ayns Purt le Moirrey Jea.",1042.18,1046.17,asr,95,1042.18,1046.39
-084098-128,,cha nel eh grianagh ayns purt le moirrey jiu as cha bee eh grianagh ayns purt le moirrey mairagh,"Cha nel eh grianagh ayns Purt le Moirrey Jiu, as cha bee eh grianagh ayns Purt le Moirrey Mairagh.",1046.77,1052.14,asr,96,1046.56,1052.36
-084098-129,,cha row cha row eh grianagh ayns purt le moirrey jea cha nel eh grianagh ayns purt le moirrey jiu as cha bee eh grianagh ayns purt le moirrey mairagh,Cha row. Cha row eh grianagh ayns Purt le Moirrey Jea. Cha nel eh grianagh ayns Purt le Moirrey Jiu. As cha bee eh grianagh ayns Purt le Moirrey Mairagh,1053.22,1060.93,asr,95,1053.01,1061.15
-084098-130,,jedo cre ren oo,Jedo. Cre ren oo?,1065.34,1074.61,asr,87,1065.31,1074.83
-084098-131,,chouds ren oo ec,Chouds ren oo ec,1076.59,1086.70,asr,73,1076.38,1086.86
-084098-132,,ec y jerrey shiaghtin cre ren oo ec y jerrey shiaghtin,ec y jerrey shiaghtin? Cre ren oo ec y jerrey shiaghtin?,1086.46,1090.84,asr,95,1086.46,1091.06
-084098-133,,was very angry mee feer accryssagh,Was very angry. Mee feer accryssagh.,1094.53,1102.84,asr,81,1094.20,1103.03
-084098-134,,va mee feer accryssagh was very hungry ayns aght,Va mee feer accryssagh. Was very hungry ayns aght,1103.59,1108.27,asr,92,1103.35,1108.46
-084098-135,,mee feer accryssagh moghrey jesarn,"mee feer accryssagh, Moghrey Jesarn.",1115.86,1118.17,asr,89,1115.86,1118.39
-084098-136,,ta mee feer accryssagh moghrey jesarn choud's eh,"Ta mee feer accryssagh, Moghrey Jesarn choud's eh.",1119.28,1122.88,asr,88,1119.04,1123.10
-084098-137,,hie was very hungry ayns soie eh,Hie was very hungry ayns soie eh.,1123.54,1126.69,asr,79,1123.48,1126.91
-084098-138,,ren mee feer accryssagh moghrey jesarn,"Ren mee feer accryssagh, Moghrey Jesarn.",1138.93,1141.18,asr,88,1138.69,1141.40
-084098-139,,myr shen ren mee gee cobbyr,Myr shen ren mee gee cobbyr.,1141.96,1144.15,asr,87,1141.75,1144.40
-084098-140,,ta mee feer accryssagh moghrey jesarn my shen ren mee gee cubbon,"Ta mee feer accryssagh, Moghrey Jesarn. My shen ren mee gee cubbon",1145.38,1149.28,asr,91,1145.38,1149.53
-084098-141,,choud's eh was very hungry ayns aghterbee morning so hie eh,"choud's eh. Was very hungry ayns aghterbee, morning, so hie eh.",1151.62,1156.24,asr,90,1151.41,1156.46
-084098-142,,well,"Well,",1158.55,1158.73,asr,8,1157.23,1172.06
-084098-143,,ren mee feer accryssagh moghrey jesarn myr shen ren mee gee,"ren mee feer accryssagh, Moghrey Jesarn. Myr shen ren mee gee,",1171.66,1176.37,asr,91,1171.66,1176.56
-084098-144,,as eisht ren mee cloie va mee feer accryssagh moghrey jesarn myr shen ren mee gee,"as eisht ren mee cloie. Va mee feer accryssagh, Moghrey Jesarn. Myr shen ren mee gee,",1177.51,1184.32,asr,96,1177.33,1184.51
-084098-145,,as eisht ren mee cloie parkman hungry ayns aght t'eh morning,"as eisht ren mee cloie Parkman hungry ayns aght t'eh morning,",1185.25,1191.64,asr,81,1185.07,1191.86
-084098-146,,and then i play with my friends,and then I play with my friends.,1193.77,1196.17,asr,65,1193.65,1196.27
-084098-147,,ta mee feer accryssagh moghrey jesarn,"Ta mee feer accryssagh, Moghrey Jesarn.",1210.24,1212.43,asr,87,1210.24,1212.65
-084098-148,,myr shen ren mee gee as eisht ren mee cloie,"Myr shen ren mee gee, as eisht ren mee cloie",1213.57,1217.62,asr,96,1213.36,1217.84
-084098-149,,marish yn charrey aym ren mee feer accryssagh moghrey jesarn,"marish yn charrey aym. Ren mee feer accryssagh Moghrey Jesarn,",1218.58,1222.93,asr,92,1218.37,1223.12
-084098-150,,ren mee gee coggyl pottyn as eisht ren mee cloie,Ren mee gee coggyl pottyn as eisht ren mee cloie,1223.62,1225.87,asr,93,1223.41,1226.09
-084098-151,,marish yn charrey aym bee,marish yn charrey aym. Bee.,1226.38,1231.72,asr,89,1226.20,1231.91
-084098-152,,vel oo laccal ve fliugh v'eh fliugh,Vel oo laccal ve fliugh? V'eh fliugh.,1239.31,1242.70,asr,93,1239.04,1242.92
-084098-153,,cha nel cha nel choud's eh now,"Cha nel, Cha nel, choud's eh now",1247.68,1251.61,asr,93,1247.47,1251.83
-084098-154,,wet cha nel,"wet. Cha nel,",1253.11,1261.78,asr,51,1253.08,1261.97
-084098-155,,cha laik lhiam feer fliugh cha nel cha laik lhiam ve fliugh,"Cha laik lhiam feer fliugh. Cha nel, Cha laik lhiam ve fliugh.",1262.38,1266.91,asr,94,1262.17,1267.13
-084098-156,,but as we prefer to be with oardreih,But as we prefer to be with oardreih.,1269.01,1272.16,asr,62,1269.01,1272.38
-084098-157,,t'eh fliugh ny chirrym fliugh ny chirrym,T'eh fliugh ny chirrym. Fliugh ny chirrym.,1281.07,1284.19,asr,90,1281.07,1284.41
-084098-158,,cha nel fys aym cha nel fys aym,"Cha nel fys aym, Cha nel fys aym",1291.93,1294.15,asr,95,1291.69,1294.37
-084098-159,,choud's eh now is probably prefer,"choud's eh, now, is probably prefer.",1295.11,1298.62,asr,83,1294.90,1298.84
-084098-160,,cha nel fys aym t'eh licklee dy bare lhiam ve fliugh,"Cha nel fys aym, t'eh licklee dy bare lhiam ve fliugh.",1310.17,1314.37,asr,93,1309.96,1314.56
-084098-161,,cha nel fys aym t'eh licklee dy bare lhiam ve fliugh,"Cha nel fys aym, T'eh licklee dy bare lhiam ve fliugh.",1315.45,1318.39,asr,89,1315.24,1318.61
-084098-162,,now probably prefer to be with with as,"Now, probably prefer to be with with. As",1322.20,1325.20,asr,67,1321.99,1325.36
-084098-163,,cha nel fys aym t'eh licklee dy bare lhiam ve fliugh son cha laik lhiam v'eh chirrym,"cha nel fys aym, T'eh licklee dy bare lhiam ve fliugh, son cha laik lhiam, v'eh chirrym.",1339.48,1345.69,asr,95,1339.48,1345.88
-084098-164,,dy bare lhiam ve fliugh son cha laik lhiam v'eh chirrym,"Dy bare lhiam ve fliugh. Son cha laik lhiam, v'eh chirrym.",1347.97,1350.73,asr,94,1347.73,1350.98
-084098-165,,hie curree laik lhiat curree,Hie curree. Laik lhiat. Curree,1354.18,1360.06,asr,78,1354.18,1360.28
-084098-166,,ny curree curree,ny curree. Curree,1361.23,1365.52,asr,50,1361.17,1365.74
-084098-167,,windy s'laik lhiam curree,"Windy. S'laik lhiam, Curree",1367.29,1376.38,asr,87,1367.11,1376.60
-084098-168,,boght cha laik lhiam s'laik lhiam curree agh cha laik lhiam ve geayagh,"boght. Cha laik lhiam. S'laik lhiam, Curree, agh cha laik lhiam ve geayagh.",1376.92,1382.56,asr,91,1376.92,1382.78
-084098-169,,windy so we dont ee corree ny moanee,"Windy, So we dont ee corree ny moanee.",1387.18,1389.76,asr,79,1386.91,1390.01
-084098-170,,s'laik lhiam curree agh cha laik lhiam ve geayagh,"S'laik lhiam, Curree, agh cha laik lhiam ve geayagh.",1400.41,1404.22,asr,94,1400.20,1404.44
-084098-171,,myr shen cha nel mee gee curree ayns y voghrey,Myr shen. Cha nel mee gee curree ayns y voghrey.,1404.85,1407.46,asr,93,1404.61,1407.65
-084098-172,,s'laik lhiam curree agh cha laik lhiam ve geayagh,"S'laik lhiam, curree, agh cha laik lhiam ve geayagh.",1409.56,1412.23,asr,94,1409.35,1412.42
-084098-173,,son cha nel mee gee curree as y voghrey curree,"Son cha nel mee gee curree, as y voghrey curree.",1412.65,1419.31,asr,90,1412.65,1419.53
-084098-174,,vel urree gee curree vel urree gee curree,Vel urree gee curree? Vel urree gee curree?,1425.16,1428.04,asr,77,1425.16,1428.26
-084098-175,,curree yn mie house urree,Curree yn mie house urree.,1432.06,1442.53,asr,60,1431.82,1442.75
-084098-176,,bee gee curree ayns y thieyn gee curree as yn thieyn,"Bee gee curree ayns y thieyn, gee curree, as yn thieyn",1442.38,1446.82,asr,90,1442.38,1447.04
-084098-177,,howse urree,howse urree.,1452.01,1463.53,asr,45,1450.75,1463.75
-084098-178,,bee gee curree ayns y thie ayd cha nel urree gee curree as yn thieyn,Bee gee curree ayns y thie ayd. Cha nel urree gee curree as yn thieyn.,1463.38,1468.09,asr,85,1463.38,1468.31
-084098-179,,er lhiam's eh she dys yn twoaie corree yn oor howse,Er lhiam's eh. She dys yn twoaie Corree yn oor howse.,1470.55,1473.31,asr,68,1470.28,1473.50
-084098-180,,dyn corree cha,Dyn corree. Cha,1475.11,1487.98,asr,48,1475.05,1488.17
-084098-181,,cha nel urree gee curree ayns y thie er,cha nel urree gee curree ayns y thie. Er,1487.77,1490.02,asr,94,1487.77,1490.24
-084098-182,,gee curree cha nel urree gee curree as yn thieyn,"gee curree. Cha nel urree gee curree, as yn thieyn",1492.00,1495.15,asr,82,1491.79,1495.34
-084098-183,,gee curree dy,gee curree. Dy,1496.35,1499.77,asr,92,1496.14,1499.96
-084098-184,,vel fys ayd vel fys ayd,"vel fys ayd, Vel fys ayd?",1503.13,1505.08,asr,95,1502.86,1505.30
-084098-185,,vel fys ayd quoi va ayns y thie,Vel fys ayd? Quoi va ayns y thie?,1520.59,1522.84,asr,95,1520.32,1523.09
-084098-186,,va fys ayd quoi v'ayns y thie vel,"Va fys ayd, quoi v'ayns y thie? Vel?",1524.25,1541.89,asr,72,1523.98,1542.08
-084098-187,,vel fys ayd quoi va ayns y thie aym,Vel fys ayd? Quoi va ayns y thie aym?,1541.71,1544.08,asr,85,1541.68,1544.33
-084098-188,,vel fys ayd quoi vees yn thie aym er,"Vel fys ayd quoi vees yn thie aym? Er,",1545.19,1565.20,asr,84,1544.92,1565.42
-084098-189,,bare lhiam dy row er lhiam dy row,"Bare lhiam dy row, Er lhiam dy row",1565.02,1569.61,asr,91,1565.02,1569.83
-084098-190,,ayns y thie ayd curree,ayns y thie ayd. Curree.,1570.27,1575.61,asr,91,1570.06,1575.83
-084098-191,,quoi ta gee curree quoi ta gee curree,Quoi ta gee curree? Quoi ta gee curree?,1580.80,1583.86,asr,87,1580.56,1584.08
-084098-192,,curree mie howse cooie ta gee curree ayns yn ellan,Curree mie Howse cooie. Ta gee curree ayns yn Ellan.,1587.52,1597.75,asr,91,1587.28,1598.00
-084098-193,,quoi ta gee curree as yn thieyn choud's eh,Quoi ta gee curree? As yn thieyn choud's eh?,1598.80,1602.97,asr,83,1598.77,1603.19
-084098-194,,hie goll dy lots as curree dy,Hie goll dy lots as curree. Dy,1603.78,1619.20,asr,51,1603.57,1619.39
-084098-195,,dy vel goaldee skee curree ayns y thie ayd,dy vel Goaldee skee curree ayns y thie ayd.,1619.11,1621.87,asr,92,1618.99,1622.09
-084098-196,,er lhiam dy vel goaldee oc skee corree ayns y thie ayd,Er lhiam dy vel Goaldee oc skee corree ayns y thie ayd.,1622.89,1625.62,asr,94,1622.65,1625.84
-084098-197,,quoi vees,Quoi vees,1639.42,1640.08,asr,89,1629.64,1640.27
-084098-198,,geayagh mairagh quoi vees geayagh mairagh,geayagh mairagh? Quoi vees geayagh mairagh,1640.20,1643.11,asr,88,1639.87,1643.33
-084098-199,,choud's goll dy,Choud's goll dy,1645.06,1647.73,asr,40,1644.85,1647.92
-084098-200,,windy tomorrow erlhiam dy bee,"windy tomorrow? Erlhiam dy bee,",1648.42,1658.59,asr,74,1648.21,1658.81
-084098-201,,bee goaldee lockerskeeagh mairagh erlhiam dy bee goaldee lockerskeeagh mairagh,"bee Goaldee lockerskeeagh mairagh. Erlhiam dy bee, Goaldee lockerskeeagh mairagh.",1658.50,1663.81,asr,87,1658.50,1664.00
-084098-202,,boayl bee yn dooghys on friday quoi vees,Boayl bee yn dooghys on Friday? Quoi vees,1668.61,1680.82,asr,69,1668.61,1681.01
-084098-203,,ayns doolish jeheiney cooieys ayns doolish jeheiney,ayns Doolish Jeheiney? Cooieys ayns Doolish Jeheiney,1680.82,1684.66,asr,91,1680.61,1684.85
-084098-204,,choud's eh as haink mee bee in douglas on friday,"choud's eh. As haink mee, Bee in Douglas on Friday.",1689.10,1692.94,asr,71,1688.89,1693.16
-084098-205,,er lhiam dy bee yn carrey aym ayns doolish jeheiney,Er lhiam dy bee yn carrey aym ayns Doolish Jeheiney.,1704.73,1708.30,asr,93,1704.52,1708.49
-084098-206,,erlhiam dy bee yn carrey aym ayns doolish jeheiney,Erlhiam dy bee yn carrey aym ayns Doolish Jeheiney,1709.38,1711.63,asr,90,1709.14,1711.82
-084098-207,,chouds eh my friend erbee in douglas on friday be working,chouds eh. My friend erbee in Douglas on Friday be working.,1713.73,1719.46,asr,77,1713.52,1719.68
-084098-208,,er lhiam dy bee yn carrey aym ayns doolish jeheiney,"Er lhiam dy bee yn carrey aym ayns Doolish Jeheiney,",1729.93,1733.11,asr,86,1729.72,1733.33
-084098-209,,son cha bee eh gobbragh erlhiam dy bee yn carrey aym ayns doolish jeheiney son cha bee eh gobbragh,"son cha bee eh gobbragh. Erlhiam dy bee yn carrey aym ayns Doolish Jeheiney, son cha bee eh gobbragh.",1733.65,1739.95,asr,95,1733.44,1740.14
-084098-210,,howse eh as t'eh my be in douglas on friday,"Howse eh, As t'eh, my be in Douglas on Friday,",1741.51,1745.26,asr,82,1741.30,1745.51
-084098-211,,dy bee yn carrey aym ayns doolish jeheiney,"dy bee yn carrey aym ayns Doolish Jeheiney,",1763.80,1766.20,asr,88,1763.56,1766.42
-084098-212,,son cha bee eh gobbragh ec y jerrey shiaghtin,son cha bee eh gobbragh ec y jerrey shiaghtin.,1766.80,1769.35,asr,94,1766.59,1769.60
-084098-213,,er lhiam dy bee yn carrey aym ayns doolish jeheiney,"Er lhiam dy bee yn carrey aym ayns Doolish Jeheiney,",1771.06,1773.19,asr,92,1770.85,1773.41
-084098-214,,son erbee er gobbragh ec y jerrey shiaghtin,son erbee er gobbragh ec y jerrey shiaghtin.,1773.76,1775.74,asr,93,1773.55,1775.96
-084098-215,,now bee yn mie house,Now bee yn mie house.,1779.67,1781.92,asr,80,1779.61,1782.11
-084098-216,,vel fys ayd quoi is ayns y,Vel fys ayd quoi is ayns y,1795.51,1800.52,asr,89,1795.24,1800.74
-084098-217,,v'ee da,v'ee da?,1806.49,1807.03,asr,70,1803.37,1807.25
-084098-218,,erlhiam dy bee goaldee loayrt ayns shen,Erlhiam dy bee Goaldee loayrt ayns shen.,1811.62,1814.47,asr,80,1811.41,1814.69
-084098-219,,erlhiam dy bee eh,Erlhiam dy bee eh.,1815.67,1819.51,asr,87,1815.46,1819.73
-084098-220,,goaldee with your fish,Goaldee with your fish.,1820.56,1823.08,asr,72,1820.32,1823.27
-084098-221,,er lhiam dy bee goaldee loayrt ayns shen marish yn eeast ayd,Er lhiam dy bee Goaldee loayrt ayns shen marish yn eeast ayd.,1832.26,1836.37,asr,92,1832.05,1836.59
-084098-222,,er lhiam dy bee goaldee marish yn eeast ayd,Er lhiam dy bee Goaldee marish yn eeast ayd.,1837.60,1840.18,asr,92,1837.42,1840.37
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+084098-s001,,kys t'ou,Kys t'ou?,,2.79,3.38,asr,96,2.79,3.38
+084098-s002,,this is the revision session for keim jees lazunjis,This is the revision session for keim jees LAZUNJIS.,mixed,4.25,7.71,asr,96,4.25,7.71
+084098-s003,,Lesson 2.,Lesson 2.,en,8.24,8.90,asr,,8.24,8.90
+084098-s004,,How would you ask?,How would you ask?,en,10.68,11.67,asr,,10.68,11.67
+084098-s005,,Where will you be?,Where will you be?,en,12.40,13.30,asr,,12.40,13.30
+084098-s006,,craad vees oo,Craad vees oo?,,18.56,19.52,asr,79,18.56,19.52
+084098-s007,,c'raad vees oo,C'raad vees oo?,,20.59,21.28,asr,95,20.59,21.28
+084098-s008,,"How would you ask, where will you be tomorrow?","How would you ask, where will you be tomorrow?",en,23.56,26.38,asr,,23.56,26.38
+084098-s009,,c'raad vees oo mairagh,C'raad vees oo mairagh?,,32.48,33.98,asr,92,32.48,33.98
+084098-s010,,c'raad vees oo mairagh,C'raad vees oo mairagh?,,34.68,35.85,asr,92,34.68,35.85
+084098-s011,,"How would you ask, where will you be tomorrow morning?","How would you ask, where will you be tomorrow morning?",en,37.65,40.44,asr,,37.65,40.44
+084098-s012,,c'raad vees oo,C'raad vees oo?,,47.12,47.95,asr,94,47.12,47.95
+084098-s013,,moghrey mairagh,"Moghrey mairagh,",,47.95,48.95,asr,96,47.95,48.95
+084098-s014,,c'raad vees oo,C'raad vees oo?,,49.59,50.07,asr,94,49.59,50.07
+084098-s015,,moghrey mairagh,Moghrey mairagh?,,50.07,50.91,asr,96,50.07,50.91
+084098-s016,,"How would you answer, I'll be in the house?","How would you answer, I'll be in the house?",en,52.47,54.84,asr,,52.47,54.84
+084098-s017,,beeym ayns y thie ayns y thie,"Beeym ayns y thie, ayns y thie.",,60.34,62.89,asr,92,60.34,62.89
+084098-s018,,"How would you say, I'll be in my house?","How would you say, I'll be in my house?",en,64.21,66.25,asr,,64.21,66.25
+084098-s019,,beeym ayns y thie aym,"Beeym ayns y thie aym,",,72.68,73.88,asr,93,72.68,73.88
+084098-s020,,bee'm ayns y thie aym,Bee'm ayns y thie aym.,,74.43,75.21,asr,73,74.43,75.21
+084098-s021,,"I would just say, I'll be at my house tomorrow morning.","I would just say, I'll be at my house tomorrow morning.",en,76.42,78.73,asr,,76.42,78.73
+084098-s022,,beeym ayns y thie aym moghrey mairagh,"Beeym ayns y thie aym, Moghrey mairagh.",,85.79,87.74,asr,93,85.79,87.74
+084098-s023,,beeym ayns y thie aym moghrey mairagh,"Beeym ayns y thie aym, Moghrey mairagh.",,88.32,89.85,asr,81,88.32,89.85
+084098-s024,,"How would you ask, where will Dewan be?","How would you ask, where will Dewan be?",en,91.45,93.73,asr,,91.45,93.73
+084098-s025,,c'raad vees juan,C'raad vees Juan?,,99.34,100.33,asr,93,99.34,100.33
+084098-s026,,c'raad vees juan,C'raad vees Juan?,,101.01,101.79,asr,95,101.01,101.79
+084098-s027,,"How would you ask, where will June be on Friday?","How would you ask, where will June be on Friday?",en,103.34,106.16,asr,,103.34,106.16
+084098-s028,,craad vees juan jeheiney,Craad vees Juan Jeheiney?,,112.86,114.60,asr,80,112.86,114.60
+084098-s029,,c'raad vees juan jeheiney,C'raad vees Juan Jeheiney?,,115.27,116.53,asr,92,115.27,116.53
+084098-s030,,Why would you ask?,Why would you ask?,en,117.93,118.65,asr,,117.93,118.65
+084098-s031,,Where will Tuan be on Friday afternoon?,Where will Tuan be on Friday afternoon?,en,119.22,121.29,asr,,119.22,121.29
+084098-s032,,craad vees juan,Craad vees Juan?,,129.22,130.54,asr,85,129.22,130.54
+084098-s033,,fastyr jeheiney,Fastyr Jeheiney?,,130.54,131.80,asr,96,130.54,131.80
+084098-s034,,cre vees juan,Cre vees Juan?,,132.67,133.42,asr,84,132.67,133.42
+084098-s035,,fastyr jeheiney,Fastyr Jeheiney?,,133.42,134.38,asr,96,133.42,134.38
+084098-s036,,"How would you answer, he'll be in the house?","How would you answer, he'll be in the house?",en,136.65,139.17,asr,,136.65,139.17
+084098-s037,,bee eh ayns y thie,"Bee eh ayns y thie,",,145.07,146.42,asr,89,145.07,146.42
+084098-s038,,bee ayns y thie,Bee ayns y thie,,147.09,147.93,asr,88,147.09,147.93
+084098-s039,,houses eh,houses eh.,mixed,149.50,150.19,asr,60,149.50,150.19
+084098-s040,,He'll be in his house.,He'll be in his house.,en,150.76,151.99,asr,,150.76,151.99
+084098-s041,,bee eh ayns yn thie echey,Bee eh ayns yn thie echey.,,162.59,164.03,asr,88,162.59,164.03
+084098-s042,,bee eh ayns y thie echey,Bee eh ayns y thie echey.,,164.88,165.84,asr,78,164.88,165.84
+084098-s043,,How would you say...,How would you say...,en,167.18,167.84,asr,,167.18,167.84
+084098-s044,,I think he'll be in his house.,I think he'll be in his house.,en,168.47,169.94,asr,,168.47,169.94
+084098-s045,,ferlhiam dy bee eh ayns y thie echey,Ferlhiam dy bee eh ayns y thie echey.,,178.27,180.49,asr,90,178.27,180.49
+084098-s046,,erlhiam dy bee ayns y thie echey,Erlhiam dy bee ayns y thie echey.,,181.48,182.89,asr,91,181.48,182.89
+084098-s047,,How would you ask,How would you ask,en,185.19,186.15,asr,,185.19,186.15
+084098-s048,,Where will your sister be?,Where will your sister be?,en,186.68,188.03,asr,,186.68,188.03
+084098-s049,,c'raad shuyr ayd,C'raad shuyr ayd?,,195.21,196.83,asr,86,195.21,196.83
+084098-s050,,cre vees yn shuyr ayd,Cre vees yn shuyr ayd?,,197.74,198.85,asr,74,197.74,198.85
+084098-s051,,"How would you ask, where will your sister be tomorrow morning?","How would you ask, where will your sister be tomorrow morning?",en,200.81,203.78,asr,,200.81,203.78
+084098-s052,,c'raad shuyr ayd,C'raad shuyr ayd?,,212.42,213.77,asr,87,212.42,213.77
+084098-s053,,moghrey mairagh,Moghrey mairagh.,,213.77,214.73,asr,96,213.77,214.73
+084098-s054,,cre vees yn shuyr ayd,Cre vees yn shuyr ayd?,,215.54,216.44,asr,91,215.54,216.44
+084098-s055,,moghrey mairagh,Moghrey mairagh?,,216.44,217.28,asr,96,216.44,217.28
+084098-s056,,How would you answer?,How would you answer?,en,218.36,219.14,asr,,218.36,219.14
+084098-s057,,I don't know.,I don't know.,en,219.53,220.04,asr,,219.53,220.04
+084098-s058,,An Alphys M.,An Alphys M.,en,228.82,230.29,asr,,228.82,230.29
+084098-s059,,nel fys aym,nel fys aym.,,230.29,231.01,asr,97,230.29,231.01
+084098-s060,,How would you say?,How would you say?,en,231.95,232.61,asr,,231.95,232.61
+084098-s061,,"Now,","Now,",en,233.57,233.93,asr,87,233.57,233.93
+084098-s062,,But she won't be in the gazebo.,But she won't be in the gazebo.,en,234.56,235.91,asr,,234.56,235.91
+084098-s063,,cha nel fys aym agh cha bee ee ayns zeboim,"Cha nel fys aym, agh cha bee ee ayns zeboim.",,245.36,249.05,asr,89,245.36,249.05
+084098-s064,,cha nel fys aym agh erbee ayns aght,Cha nel fys aym agh erbee ayns aght.,,250.05,251.76,asr,85,250.05,251.76
+084098-s065,,"How to say, I don't know, but she won't be in a gazebo.","How to say, I don't know, but she won't be in a gazebo.",en,253.87,257.05,asr,,253.87,257.05
+084098-s066,,cha nel fys aym agh erbee ayns as ebow eck,Cha nel fys aym agh erbee ayns as ebow eck.,,267.88,271.54,asr,83,267.88,271.54
+084098-s067,,cha nel fys aym agh erbee as zeboim,Cha nel fys aym agh erbee as zeboim.,,272.49,274.47,asr,84,272.49,274.47
+084098-s068,,How would you say...,How would you say...,en,276.85,277.63,asr,,276.85,277.63
+084098-s069,,"I don't know, but I don't think she'll be in a gazebo.","I don't know, but I don't think she'll be in a gazebo.",en,278.57,281.42,asr,,278.57,281.42
+084098-s070,,cha nel fys aym,"Cha nel fys aym,",,291.09,292.14,asr,97,291.09,292.14
+084098-s071,,agh er lhiam nagh bee ee ynsaghey eck,agh er lhiam nagh bee ee ynsaghey eck.,,292.69,295.54,asr,57,292.69,295.54
+084098-s072,,cha nel fys aym agh erlhiam nagh bee eh ayns aght,"Cha nel fys aym, agh erlhiam nagh bee eh ayns aght.",,296.56,298.51,asr,88,296.56,298.51
+084098-s073,,"How would you say, I don't know?","How would you say, I don't know?",en,301.32,303.00,asr,,301.32,303.00
+084098-s074,,"But I don't think she'll be in a gazebo, because it was wet awful yesterday.","But I don't think she'll be in a gazebo, because it was wet awful yesterday.",en,303.64,307.90,asr,,303.64,307.90
+084098-s075,,cha nel fys aym agh er lhiam nagh bee ayns aghys eebyrt eck son ve fliugh agglagh jeh,"Cha nel fys aym, agh er lhiam nagh bee ayns aghys eebyrt eck, son ve fliugh agglagh jeh.",,319.60,326.44,asr,79,319.60,326.44
+084098-s076,,cha nel fys aym agh erlhiam nagh bee as zeboim son v'eh fliugh agglagh jeh,"Cha nel fys aym, agh erlhiam nagh bee, as zeboim, son v'eh fliugh agglagh jeh.",,327.59,331.85,asr,88,327.59,331.85
+084098-s077,,"How would you ask, when will you be in Douglas?","How would you ask, when will you be in Douglas?",en,333.55,336.70,asr,,333.55,336.70
+084098-s078,,cuin vees oo ayns doolish,Cuin vees oo ayns Doolish?,,342.63,344.46,asr,91,342.63,344.46
+084098-s079,,cuin vees oo ayns doolish,Cuin vees oo ayns Doolish?,,345.04,346.24,asr,94,345.04,346.24
+084098-s080,,"How would you answer, I don't know?","How would you answer, I don't know?",en,347.42,349.13,asr,,347.42,349.13
+084098-s081,,cha nel fys aym,"Cha nel fys aym,",,352.86,353.85,asr,97,352.86,353.85
+084098-s082,,cha nel fys aym,Cha nel fys aym.,,354.73,355.45,asr,86,354.73,355.45
+084098-s083,,"How would you say, I don't know, but I won't be there tomorrow?","How would you say, I don't know, but I won't be there tomorrow?",en,356.49,359.81,asr,,356.49,359.81
+084098-s084,,cha nel fys aym agh cha bee'm ayns shen mairagh,"Cha nel fys aym, agh cha bee'm ayns shen mairagh.",,370.55,374.06,asr,96,370.55,374.06
+084098-s085,,cha nel fys aym agh cha bee'm as er mairagh,"Cha nel fys aym, agh cha bee'm as er mairagh.",,375.09,377.07,asr,94,375.09,377.07
+084098-s086,,"How would you say, I don't know, but I won't be there tomorrow, because I don't like shopping in Douglas on Saturday.","How would you say, I don't know, but I won't be there tomorrow, because I don't like shopping in Douglas on Saturday.",en,379.01,385.25,asr,,379.01,385.25
+084098-s087,,cha nel fys aym agh cha bee'm ayns shen mairagh son cha laik lhiam shappal ayns doolish jesarn,"Cha nel fys aym, agh cha bee'm ayns shen mairagh, son cha laik lhiam shappal ayns Doolish Jesarn.",,397.90,404.38,asr,96,397.90,404.38
+084098-s088,,cha nel fys aym agh cha bee'm ayns shen mairagh son cha laik lhiam shappal ayns doolish jesarn,"Cha nel fys aym, agh cha bee'm ayns shen mairagh, Son cha laik lhiam shappal ayns Doolish Jesarn.",,405.44,409.69,asr,92,405.44,409.69
+084098-s089,,"How would you ask, when will Dewan be in Ramsey?","How would you ask, when will Dewan be in Ramsey?",en,411.97,415.27,asr,,411.97,415.27
+084098-s090,,cuin vees juan ayns rhumsaa,Cuin vees Juan ayns Rhumsaa?,,423.43,425.53,asr,95,423.43,425.53
+084098-s091,,cuin vees juan ayns rhumsaa,Cuin vees Juan ayns Rhumsaa?,,426.43,427.90,asr,94,426.43,427.90
+084098-s092,,"How would you answer, he wants to buy bread?","How would you answer, he wants to buy bread?",en,430.21,432.85,asr,,430.21,432.85
+084098-s093,,t'eh laccal kionnagh arran,"T'eh laccal kionnagh arran,",,439.93,441.25,asr,88,439.93,441.25
+084098-s094,,t'eh laccal kionnagh arran,T'eh laccal kionnagh arran.,,442.07,443.21,asr,94,442.07,443.21
+084098-s095,,"How would you say, he wants to buy bread, so he'll be there today.","How would you say, he wants to buy bread, so he'll be there today.",en,444.67,448.75,asr,,444.67,448.75
+084098-s096,,t'eh laccal kionnagh arran,"T'eh laccal kionnagh arran,",,459.02,460.34,asr,88,459.02,460.34
+084098-s097,,myr shen,myr shen.,,461.12,461.66,asr,92,461.12,461.66
+084098-s098,,bee eh ayns shen jiu,Bee eh ayns shen jiu?,,462.44,463.67,asr,94,462.44,463.67
+084098-s099,,t'eh laccal kionnagh arran myr shen,"T'eh laccal kionnagh arran, myr shen.",,464.82,466.59,asr,82,464.82,466.59
+084098-s100,,bioys aym jiu,Bioys aym jiu,,466.59,467.52,asr,52,466.59,467.52
+084098-s101,,choud's eh,choud's eh.,,469.04,469.70,asr,30,469.04,469.70
+084098-s102,,He wants to buy bread.,He wants to buy bread.,en,470.26,471.58,asr,,470.26,471.58
+084098-s103,,So I think he'll be there today.,So I think he'll be there today.,en,472.17,473.64,asr,,472.17,473.64
+084098-s104,,t'eh laccal kionnagh arran,T'eh laccal kionnagh arran,,482.74,484.15,asr,88,482.74,484.15
+084098-s105,,myr shen,myr shen.,,484.87,485.38,asr,93,484.87,485.38
+084098-s106,,erlhiam dy bee eh ayns shen jiu,Erlhiam dy bee eh ayns shen jiu.,,486.10,488.11,asr,91,486.10,488.11
+084098-s107,,t'eh laccal kionnagh arran myr shen,T'eh laccal kionnagh arran myr shen.,,489.74,491.54,asr,97,489.74,491.54
+084098-s108,,er lhiam dy bee eh aynshen jiu,Er lhiam dy bee eh aynshen jiu.,,491.54,492.95,asr,86,491.54,492.95
+084098-s109,,"How would you ask, do you know?","How would you ask, do you know?",en,495.08,496.91,asr,,495.08,496.91
+084098-s110,,vel fys ayd,Vel fys ayd?,,501.17,501.92,asr,96,501.17,501.92
+084098-s111,,vel fys ayd,Vel fys ayd?,,502.55,503.09,asr,94,502.55,503.09
+084098-s112,,"How to ask, do you know when?","How to ask, do you know when?",en,504.04,506.05,asr,,504.04,506.05
+084098-s113,,vel fys ayd,Vel fys ayd?,,510.33,510.99,asr,97,510.33,510.99
+084098-s114,,cuin,Cuin,,510.99,511.47,asr,78,510.99,511.47
+084098-s115,,va fys ayd,va fys ayd?,,512.18,512.60,asr,87,512.18,512.60
+084098-s116,,cuin,Cuin?,,512.60,513.02,asr,92,512.60,513.02
+084098-s117,,"How would you ask, do you know when Brescia will be in Douglas?","How would you ask, do you know when Brescia will be in Douglas?",en,514.97,518.30,asr,,514.97,518.30
+084098-s118,,vel fys ayd,Vel fys ayd?,,526.75,527.53,asr,90,526.75,527.53
+084098-s119,,cuin vees bree ayns doolish,Cuin vees bree ayns Doolish?,,527.65,529.81,asr,89,527.65,529.81
+084098-s120,,vel fys ayd cre'n vees breeshey ayns doolish,Vel fys ayd cre'n vees Breeshey ayns Doolish?,,531.04,533.02,asr,82,531.04,533.02
+084098-s121,,"How would you answer no, I don't know?","How would you answer no, I don't know?",en,535.14,537.33,asr,,535.14,537.33
+084098-s122,,cha nel cha nel fys aym,"Cha nel, cha nel fys aym.",,542.03,544.04,asr,86,542.03,544.04
+084098-s123,,cha nel cha nel fys aym,"Cha nel, cha nel fys aym.",,544.90,546.13,asr,88,544.90,546.13
+084098-s124,,"How would you say, no, I don't know.","How would you say, no, I don't know.",en,547.19,549.68,asr,,547.19,549.68
+084098-s125,,But she doesn't like shopping on Friday.,But she doesn't like shopping on Friday.,en,550.37,552.14,asr,,550.37,552.14
+084098-s126,,cha nel cha nel fys aym,"Cha nel, cha nel fys aym,",,561.69,563.76,asr,95,561.69,563.76
+084098-s127,,agh cha laik lhee shappal jeheiney,agh cha laik lhee shappal Jeheiney.,,564.48,566.49,asr,92,564.48,566.49
+084098-s128,,cha nel cha nel fys aym agh cha laik lhee shappal jeheiney,"Cha nel, cha nel fys aym, agh cha laik lhee shappal Jeheiney.",,567.69,570.57,asr,94,567.69,570.57
+084098-s129,,How would you say?,How would you say?,en,571.89,572.46,asr,,571.89,572.46
+084098-s130,,"No, I don't know, but she doesn't like shopping on Friday, so she won't be there today.","No, I don't know, but she doesn't like shopping on Friday, so she won't be there today.",en,573.12,578.76,asr,,573.12,578.76
+084098-s131,,cha nel cha nel fys aym,"Cha nel, cha nel fys aym,",,591.39,593.46,asr,97,591.39,593.46
+084098-s132,,agh cha laik lhee shappal jeheiney,"agh cha Laik lhee shappal Jeheiney,",,594.33,596.43,asr,85,594.33,596.43
+084098-s133,,myr shen cha bee ayns shen jiu,"myr shen, cha bee ayns shen jiu.",,597.20,599.51,asr,93,597.20,599.51
+084098-s134,,cha nel cha nel fys aym cha laik lhee shappal jeheiney,"Cha nel, cha nel fys aym, Cha Laik lhee shappal Jeheiney.",,600.92,604.04,asr,97,600.92,604.04
+084098-s135,,myr shen cha bee aynshen jiu,"Myr shen, cha bee aynshen jiu.",,604.43,605.81,asr,94,604.43,605.81
+084098-s136,,how would you say,how would you say,en,608.95,609.79,asr,,608.95,609.79
+084098-s137,,No.,No.,en,610.60,611.05,asr,,610.60,611.05
+084098-s138,,I don't know.,I don't know.,en,611.99,612.71,asr,,611.99,612.71
+084098-s139,,But she doesn't like shopping on Friday.,But she doesn't like shopping on Friday.,en,613.52,615.35,asr,,613.52,615.35
+084098-s140,,So I don't think she'll be there today.,So I don't think she'll be there today.,en,616.22,617.96,asr,,616.22,617.96
+084098-s141,,cha nel cha nel fys aym,"Cha nel, cha nel fys aym,",,631.47,633.63,asr,92,631.47,633.63
+084098-s142,,agh cha laik lhee shappal jeheiney,agh cha Laik lhee shappal Jeheiney,,634.46,636.44,asr,86,634.46,636.44
+084098-s143,,myr shen,myr shen.,,637.13,637.64,asr,90,637.13,637.64
+084098-s144,,er lhiam nagh bee ayns shen jiu,Er lhiam nagh bee ayns shen jiu?,,638.21,640.22,asr,93,638.21,640.22
+084098-s145,,cha nel cha nel fys aym,"Cha nel, cha nel fys aym,",,643.15,644.53,asr,94,643.15,644.53
+084098-s146,,agh cha laik lhee shappal jeheiney myr shen,agh cha Laik lhee shappal Jeheiney myr shen.,,645.14,647.63,asr,96,645.14,647.63
+084098-s147,,erlhiam nagh bee aynshen jiu,Erlhiam nagh bee aynshen jiu.,,647.63,649.22,asr,88,647.63,649.22
+084098-s148,,How would you ask why?,How would you ask why?,en,651.16,652.63,asr,,651.16,652.63
+084098-s149,,cre'n oyr,Cre'n oyr?,,657.02,657.84,asr,90,657.02,657.84
+084098-s150,,cre'n oyr,Cre'n oyr.,,659.03,659.57,asr,92,659.03,659.57
+084098-s151,,"How would you ask, why will he be angry?","How would you ask, why will he be angry?",en,661.30,663.91,asr,,661.30,663.91
+084098-s152,,cre'n oyr vees eh corree,Cre'n oyr vees eh corree?,,670.54,672.28,asr,84,670.54,672.28
+084098-s153,,cre'n oyr vees eh corree,Cre'n oyr vees eh corree?,,673.70,674.66,asr,54,673.70,674.66
+084098-s154,,"How would you answer, he'll be angry because he doesn't like working.","How would you answer, he'll be angry because he doesn't like working.",en,677.25,681.21,asr,,677.25,681.21
+084098-s155,,bee eh son cha laik lesh gobbragh,"Bee eh, son cha laik, lesh gobbragh,",,688.94,691.91,asr,93,688.94,691.91
+084098-s156,,corree son cha laik lesh gobbragh,"corree, son cha laik lesh gobbragh.",,693.45,695.30,asr,95,693.45,695.30
+084098-s157,,How would you ask why?,How would you ask why?,en,697.26,698.55,asr,,697.26,698.55
+084098-s158,,cre'n oyr,"Cre'n oyr,",,702.76,703.57,asr,88,702.76,703.57
+084098-s159,,cre'n oyr,Cre'n oyr?,,704.51,705.26,asr,92,704.51,705.26
+084098-s160,,How would you ask,How would you ask,en,706.54,707.38,asr,,706.54,707.38
+084098-s161,,Why will you be in Peel tomorrow?,Why will you be in Peel tomorrow?,en,708.13,709.69,asr,,708.13,709.69
+084098-s162,,cre'n oyr vees oo ayns purt ny hinshey mairagh,Cre'n oyr vees oo ayns Purt ny Hinshey Mairagh?,,719.14,722.14,asr,95,719.14,722.14
+084098-s163,,cre'n oyr vees oo ayns purt ny hinshey mairagh,Cre'n oyr vees oo ayns Purt ny Hinshey Mairagh?,,723.31,725.35,asr,95,723.31,725.35
+084098-s164,,"How would you answer, I'll be in Peel tomorrow because I prefer the shop right there.","How would you answer, I'll be in Peel tomorrow because I prefer the shop right there.",en,727.70,732.77,asr,,727.70,732.77
+084098-s165,,beeym ayns purt ny hinshey mairagh son share lhiam ayns shoprite ayns shen,"Beeym ayns Purt ny Hinshey Mairagh, son share lhiam ayns Shoprite ayns shen.",,744.71,749.48,asr,95,744.71,749.48
+084098-s166,,beeym ayns purt ny hinshey mairagh son share lhiam ayns shoprite dys shen,"Beeym ayns Purt ny Hinshey Mairagh, Son share lhiam ayns Shoprite dys shen.",,750.83,753.71,asr,91,750.83,753.71
+084098-s167,,"How would you ask, why will his sister be in his house?","How would you ask, why will his sister be in his house?",en,756.33,759.60,asr,,756.33,759.60
+084098-s168,,cre'n oyr shuyr echey ayns y thie echey,Cre'n oyr shuyr echey ayns y thie echey?,,770.60,773.72,asr,95,770.60,773.72
+084098-s169,,cre'n oyr vees yn shuyr echey ayns y thie echey,Cre'n oyr vees yn shuyr echey ayns y thie echey?,,775.42,777.25,asr,94,775.42,777.25
+084098-s170,,"How would you answer, she'll be there because she doesn't like eating?","How would you answer, she'll be there because she doesn't like eating?",en,781.18,785.44,asr,,781.18,785.44
+084098-s171,,bee ayns shen son cha laik lhee gee,"Bee ayns shen, son cha laik lhee gee,",,795.69,798.66,asr,96,795.69,798.66
+084098-s172,,son cha laik lhee gee,son cha laik lhee gee.,,801.12,802.32,asr,87,801.12,802.32
+084098-s173,,How would you say?,How would you say?,en,803.81,804.38,asr,,803.81,804.38
+084098-s174,,She'll be there because she doesn't like eating in her gazebo.,She'll be there because she doesn't like eating in her gazebo.,en,804.99,808.16,asr,,804.99,808.16
+084098-s175,,bee ayns shen son cha laik lhee gee ayns sauchys ebow,"Bee ayns shen, son cha Laik lhee gee ayns sauchys ebow.",,820.24,823.63,asr,84,820.24,823.63
+084098-s176,,bee ayns shen son cha laik lhee gee ayns aght zeboim,"Bee ayns shen, son cha Laik lhee gee ayns aght zeboim.",,825.24,827.61,asr,56,825.24,827.61
+084098-s177,,"How would you say, she'll be there because she doesn't like eating in her gazebo when it's wet.","How would you say, she'll be there because she doesn't like eating in her gazebo when it's wet.",en,829.76,834.65,asr,,829.76,834.65
+084098-s178,,bee ayns shen son cha laik lhee gee ayns y chryssey eck,"Bee ayns shen, son cha Laik lhee gee ayns y chryssey eck.",,847.63,851.83,asr,94,847.63,851.83
+084098-s179,,tra t'eh fliugh,"Tra t'eh fliugh,",,852.01,853.12,asr,97,852.01,853.12
+084098-s180,,bee ayns shen son cha laik lhee gee ayns y zeboim ec tra t'eh fliugh,"Bee ayns shen, son cha laik lhee gee ayns y zeboim ec tra t'eh fliugh.",,854.80,858.37,asr,88,854.80,858.37
+084098-s181,,"How would you ask, was it wet yesterday?","How would you ask, was it wet yesterday?",en,860.42,862.67,asr,,860.42,862.67
+084098-s182,,row eh fliugh jeh,"Row eh fliugh jeh,",,868.51,869.92,asr,93,868.51,869.92
+084098-s183,,ro fliugh jeh,ro fliugh jeh.,,870.64,871.66,asr,59,870.64,871.66
+084098-s184,,How would you answer yes?,How would you answer yes?,en,872.53,873.61,asr,,872.53,873.61
+084098-s185,,va va,"Va, va.",,876.26,877.88,asr,44,876.26,877.88
+084098-s186,,"How would you say, yes, it was wet yesterday?","How would you say, yes, it was wet yesterday?",en,878.66,881.54,asr,,878.66,881.54
+084098-s187,,How would you,How would you,en,886.70,889.43,asr,,886.70,889.43
+084098-s188,,say?,say?,en,891.17,891.47,asr,,891.17,891.47
+084098-s189,,"Yes, it was wet yesterday and it's wet today.","Yes, it was wet yesterday and it's wet today.",en,892.07,895.10,asr,,892.07,895.10
+084098-s190,,v'eh fliugh jeh as t'eh fliugh jiu,"V'eh fliugh jeh, as t'eh fliugh jiu.",,903.02,906.14,asr,91,903.02,906.14
+084098-s191,,v'eh fliugh jeh as t'eh fliugh jiu,"V'eh fliugh jeh, as t'eh fliugh jiu.",,907.66,909.55,asr,95,907.66,909.55
+084098-s192,,"How would you say, yes, it was wet yesterday, it's wet today, and it'll be wet tomorrow.","How would you say, yes, it was wet yesterday, it's wet today, and it'll be wet tomorrow.",en,911.10,918.30,asr,,911.10,918.30
+084098-s193,,da,Da.,,929.10,929.58,asr,20,929.10,929.58
+084098-s194,,ve fliugh jeh t'eh fliugh jiu,"Ve fliugh jeh, T'eh fliugh jiu.",,930.12,933.42,asr,81,930.12,933.42
+084098-s195,,as bee eh fliugh mairagh,As bee eh fliugh mairagh.,,933.96,935.76,asr,97,933.96,935.76
+084098-s196,,va v'eh fliugh jeh t'eh fliugh jiu as bee eh fliugh mairagh,"Va, v'eh fliugh jeh, T'eh fliugh jiu, As bee eh fliugh mairagh.",,937.21,941.29,asr,94,937.21,941.29
+084098-s197,,"How would you ask, was it sunny in Port St Mary yesterday?","How would you ask, was it sunny in Port St Mary yesterday?",en,943.77,947.37,asr,,943.77,947.37
+084098-s198,,vel eh grianagh ayns purt le moirrey jea,Vel eh grianagh ayns Purt le Moirrey Jea?,,956.71,959.20,asr,90,956.71,959.20
+084098-s199,,ro grianagh ayns purt le moirrey jea,Ro grianagh ayns Purt le Moirrey Jea.,,960.32,962.21,asr,91,960.32,962.21
+084098-s200,,How would you answer no?,How would you answer no?,en,964.09,965.95,asr,,964.09,965.95
+084098-s201,,It wasn't sunny in Port St Mary yesterday.,It wasn't sunny in Port St Mary yesterday.,en,966.69,968.97,asr,,966.69,968.97
+084098-s202,,cha row cha row eh grianagh ayns purt le moirrey jea,"Cha row, cha row eh grianagh ayns Purt le Moirrey jea.",,976.47,980.67,asr,96,976.47,980.67
+084098-s203,,cha row cha row eh grianagh ayns purt le moirrey jea,"Cha row, Cha row eh grianagh ayns Purt le Moirrey Jea.",,981.72,984.60,asr,96,981.72,984.60
+084098-s204,,"How would you say, no, it wasn't sunny in Port St Mary yesterday and it's not sunny in Port St Mary today.","How would you say, no, it wasn't sunny in Port St Mary yesterday and it's not sunny in Port St Mary today.",en,986.41,993.97,asr,,986.41,993.97
+084098-s205,,cha row cha row eh grianagh ayns purt le moirrey jea as cha nel eh grianagh ayns purt le moirrey jiu,"Cha row, cha row eh grianagh ayns Purt le Moirrey Jea, as cha nel eh grianagh ayns Purt le Moirrey Jiu.",,1003.97,1010.77,asr,96,1003.97,1010.77
+084098-s206,,cha row cha row eh grianagh ayns purt le moirrey jea as cha nel eh grianagh ayns purt le moirrey jiu,"Cha row, cha row eh grianagh ayns Purt le Moirrey Jea, as cha nel eh grianagh ayns Purt le Moirrey Jiu.",,1011.99,1017.03,asr,94,1011.99,1017.03
+084098-s207,,How would you say no?,How would you say no?,en,1019.07,1020.60,asr,,1019.07,1020.60
+084098-s208,,"It wasn't sunny in Port St Mary yesterday, it's not sunny in Port St Mary today, and it won't be sunny in Port St Mary tomorrow.","It wasn't sunny in Port St Mary yesterday, it's not sunny in Port St Mary today, and it won't be sunny in Port St Mary tomorrow.",en,1021.32,1029.12,asr,,1021.32,1029.12
+084098-s209,,cha row cha row eh grianagh ayns purt le moirrey jea,"Cha row, Cha row eh grianagh ayns Purt le Moirrey Jea.",,1042.24,1046.17,asr,95,1042.24,1046.17
+084098-s210,,cha nel eh grianagh ayns purt le moirrey jiu as cha bee eh grianagh ayns purt le moirrey mairagh,"Cha nel eh grianagh ayns Purt le Moirrey Jiu, as cha bee eh grianagh ayns Purt le Moirrey Mairagh.",,1046.79,1052.16,asr,96,1046.79,1052.16
+084098-s211,,cha row cha row eh grianagh ayns purt le moirrey jea,"Cha row, cha row eh grianagh ayns Purt le Moirrey Jea.",,1053.23,1056.17,asr,96,1053.23,1056.17
+084098-s212,,cha nel eh grianagh ayns purt le moirrey jiu as cha bee eh grianagh ayns purt le moirrey mairagh,"Cha nel eh grianagh ayns Purt le Moirrey Jiu, as cha bee eh grianagh ayns Purt le Moirrey Mairagh.",,1056.59,1060.91,asr,96,1056.59,1060.91
+084098-s213,,How would you ask,How would you ask,en,1063.46,1064.39,asr,,1063.46,1064.39
+084098-s214,,What did you do?,What did you do?,en,1064.93,1065.89,asr,,1064.93,1065.89
+084098-s215,,cre ren oo,Cre ren oo?,,1072.15,1073.14,asr,95,1072.15,1073.14
+084098-s216,,cre ren oo,Cre ren oo?,,1073.86,1074.58,asr,92,1073.86,1074.58
+084098-s217,,"How would you ask, what did you do at the weekend?","How would you ask, what did you do at the weekend?",en,1076.61,1079.43,asr,,1076.61,1079.43
+084098-s218,,cre ren oo ec y jerrey shiaghtin,Cre ren oo ec y jerrey shiaghtin?,,1085.54,1087.69,asr,93,1085.54,1087.69
+084098-s219,,cre ren oo ec y jerrey shiaghtin,Cre ren oo ec y jerrey shiaghtin?,,1089.38,1090.85,asr,95,1089.38,1090.85
+084098-s220,,"How would you answer ""I was very hungry""?","How would you answer ""I was very hungry""?",en,1093.02,1095.30,asr,,1093.02,1095.30
+084098-s221,,mee feer accryssagh,Mee feer accryssagh.,,1101.36,1102.83,asr,92,1101.36,1102.83
+084098-s222,,va mee feer accryssagh,Va mee feer accryssagh.,,1103.59,1104.73,asr,87,1103.59,1104.73
+084098-s223,,"I would just say,","I would just say,",en,1105.78,1106.32,asr,,1105.78,1106.32
+084098-s224,,I was very hungry on Saturday morning.,I was very hungry on Saturday morning.,en,1106.89,1108.84,asr,,1106.89,1108.84
+084098-s225,,mee feer accryssagh,Mee feer accryssagh.,,1115.84,1117.31,asr,92,1115.84,1117.31
+084098-s226,,moghrey jesarn,Moghrey Jesarn.,,1117.31,1118.15,asr,96,1117.31,1118.15
+084098-s227,,ta mee feer accryssagh,Ta mee feer accryssagh.,,1119.30,1120.38,asr,86,1119.30,1120.38
+084098-s228,,moghrey jesarn,Moghrey Jesarn.,,1120.38,1121.16,asr,96,1120.38,1121.16
+084098-s229,,How would you say?,How would you say?,en,1122.27,1122.87,asr,,1122.27,1122.87
+084098-s230,,"I was very hungry on Saturday morning, so I ate Coco Pops.","I was very hungry on Saturday morning, so I ate Coco Pops.",en,1123.55,1127.66,asr,,1123.55,1127.66
+084098-s231,,ta mee feer accryssagh moghrey jesarn,"Ta mee feer accryssagh, Moghrey Jesarn.",,1138.94,1141.16,asr,85,1138.94,1141.16
+084098-s232,,myr shen ren mee gee cobbyr,Myr shen ren mee gee cobbyr.,,1141.96,1144.15,asr,90,1141.96,1144.15
+084098-s233,,ta mee feer accryssagh moghrey jesarn,"Ta mee feer accryssagh, Moghrey Jesarn.",,1145.51,1147.34,asr,92,1145.51,1147.34
+084098-s234,,my shen ren mee gee cubbon,My shen ren mee gee cubbon.,,1147.76,1149.29,asr,94,1147.76,1149.29
+084098-s235,,How would you say?,How would you say?,en,1151.60,1152.23,asr,,1151.60,1152.23
+084098-s236,,"I was very hungry on Saturday morning, so I ate Coco Pops and then I played Pac-Man.","I was very hungry on Saturday morning, so I ate Coco Pops and then I played Pac-Man.",en,1153.01,1158.71,asr,,1153.01,1158.71
+084098-s237,,mee feer accryssagh moghrey jesarn,"Mee feer accryssagh, Moghrey Jesarn.",,1171.75,1173.79,asr,92,1171.75,1173.79
+084098-s238,,myr shen ren mee gee,"Myr shen ren mee gee,",,1174.80,1176.39,asr,96,1174.80,1176.39
+084098-s239,,as eisht ren mee cloie placement,as eisht ren mee cloie placement.,,1177.53,1179.69,asr,82,1177.53,1179.69
+084098-s240,,ta mee feer accryssagh moghrey jesarn,"Ta mee feer accryssagh, Moghrey Jesarn.",,1181.13,1182.93,asr,85,1181.13,1182.93
+084098-s241,,my shen ren mee gee cubbon as eisht ren mee cloie parkman,"My shen ren mee gee cubbon, as eisht ren mee cloie Parkman.",,1183.44,1186.80,asr,86,1183.44,1186.80
+084098-s242,,"How would you say,","How would you say,",en,1188.01,1188.79,asr,,1188.01,1188.79
+084098-s243,,"I was very hungry on Saturday morning, so I ate Coco Pops and then I played Pac-Man with my friend.","I was very hungry on Saturday morning, so I ate Coco Pops and then I played Pac-Man with my friend.",en,1189.70,1196.18,asr,,1189.70,1196.18
+084098-s244,,ta mee feer accryssagh moghrey jesarn,"Ta mee feer accryssagh, Moghrey Jesarn.",,1210.32,1212.42,asr,84,1210.32,1212.42
+084098-s245,,myr shen ren mee gee,"Myr shen ren mee gee,",,1213.60,1215.04,asr,95,1213.60,1215.04
+084098-s246,,as eisht ren mee cloie patman marish yn charrey aym,as eisht ren mee cloie Patman marish yn charrey aym.,,1216.27,1219.63,asr,91,1216.27,1219.63
+084098-s247,,ren mee feer accryssagh moghrey jesarn gee coggyl pottyn as eisht ren mee cloie patman marish yn charrey aym,"Ren mee feer accryssagh, Moghrey Jesarn gee coggyl pottyn, as eisht ren mee cloie Patman marish yn charrey aym.",,1221.16,1227.25,asr,90,1221.16,1227.25
+084098-s248,,How would you ask?,How would you ask?,en,1229.27,1230.17,asr,,1229.27,1230.17
+084098-s249,,Do you want to be wet?,Do you want to be wet?,en,1230.77,1232.27,asr,,1230.77,1232.27
+084098-s250,,vel oo laccal ve fliugh,Vel oo laccal ve fliugh?,,1239.29,1240.91,asr,91,1239.29,1240.91
+084098-s251,,vel oo laccal v'eh fliugh,Vel oo laccal v'eh Fliugh?,,1241.65,1242.67,asr,86,1241.65,1242.67
+084098-s252,,How would you answer no?,How would you answer no?,en,1243.87,1245.01,asr,,1243.87,1245.01
+084098-s253,,Hanel.,Hanel.,en,1247.69,1248.26,asr,,1247.69,1248.26
+084098-s254,,Hanel.,Hanel.,en,1248.89,1249.40,asr,,1248.89,1249.40
+084098-s255,,"How would you say, no, I don't like being wet.","How would you say, no, I don't like being wet.",en,1250.18,1253.48,asr,,1250.18,1253.48
+084098-s256,,cha nel cha laik lhiam ve fliugh,"Cha nel, Cha laik lhiam ve fliugh.",,1261.22,1264.07,asr,94,1261.22,1264.07
+084098-s257,,cha nel cha laik lhiam ve fliugh,"Cha nel, Cha laik lhiam ve fliugh.",,1264.86,1266.90,asr,95,1264.86,1266.90
+084098-s258,,"How would you ask, would you prefer to be wet or dry?","How would you ask, would you prefer to be wet or dry?",en,1268.78,1271.87,asr,,1268.78,1271.87
+084098-s259,,bare lhiat ny chirrym,Bare lhiat ny chirrym.,,1280.37,1282.35,asr,86,1280.37,1282.35
+084098-s260,,fliugh ny chirrym,Fliugh ny chirrym.,,1283.46,1284.21,asr,94,1283.46,1284.21
+084098-s261,,"How would you answer, I don't know?","How would you answer, I don't know?",en,1285.90,1287.49,asr,,1285.90,1287.49
+084098-s262,,cha nel fys aym cha nel fys aym,"Cha nel fys aym, Cha nel fys aym.",,1291.92,1294.14,asr,94,1291.92,1294.14
+084098-s263,,How would you say?,How would you say?,en,1295.10,1295.67,asr,,1295.10,1295.67
+084098-s264,,I don't know.,I don't know.,en,1296.24,1296.87,asr,,1296.24,1296.87
+084098-s265,,I'd probably prefer to be wet.,I'd probably prefer to be wet.,en,1297.41,1299.45,asr,,1297.41,1299.45
+084098-s266,,cha nel fys aym,"Cha nel fys aym,",,1310.17,1311.13,asr,97,1310.17,1311.13
+084098-s267,,t'eh licklee dy bare lhiam ve fliugh,"T'eh licklee, dy bare lhiam ve fliugh.",,1311.77,1314.35,asr,92,1311.77,1314.35
+084098-s268,,cha nel fys aym t'eh licklee dy bare lhiam ve fliugh,"Cha nel fys aym, T'eh licklee dy bare lhiam ve fliugh.",,1315.47,1318.38,asr,95,1315.47,1318.38
+084098-s269,,"How to say, I don't know, I'd probably prefer to be wet, because I don't like being dry.","How to say, I don't know, I'd probably prefer to be wet, because I don't like being dry.",en,1321.08,1326.48,asr,,1321.08,1326.48
+084098-s270,,cha nel fys aym,"Cha nel fys aym,",,1339.71,1340.58,asr,96,1339.71,1340.58
+084098-s271,,t'eh licklee dy bare lhiam ve fliugh son cha laik lhiam v'eh chirrym,"T'eh licklee, dy bare lhiam ve fliugh, son cha laik lhiam, v'eh chirrym.",,1341.46,1345.69,asr,95,1341.46,1345.69
+084098-s272,,cha nel fys aym t'eh licklee dy bare lhiam ve fliugh son cha laik lhiam v'eh chirrym,"Cha nel fys aym, t'eh licklee dy bare lhiam ve fliugh, Son cha laik lhiam, v'eh chirrym.",,1346.74,1350.73,asr,91,1346.74,1350.73
+084098-s273,,"How would you ask, do you like curry?","How would you ask, do you like curry?",en,1352.68,1354.78,asr,,1352.68,1354.78
+084098-s274,,laik lhiat curree,"Laik, lhiat, Curree,",,1359.11,1360.04,asr,91,1359.11,1360.04
+084098-s275,,Cuirree,Cuirree,en,1361.36,1361.75,asr,8,1361.36,1361.75
+084098-s276,,chouds eh,chouds eh.,,1363.08,1363.80,asr,58,1363.08,1363.80
+084098-s277,,"I like curry, but I don't like being windy.","I like curry, but I don't like being windy.",en,1364.69,1367.78,asr,,1364.69,1367.78
+084098-s278,,s'laik lhiam curree agh cha laik lhiam ve geayagh,"S'laik lhiam Curree, agh cha laik lhiam ve geayagh.",,1375.11,1378.92,asr,95,1375.11,1378.92
+084098-s279,,s'laik lhiam curree agh cha laik lhiam ve geayagh,"S'laik lhiam Curree, agh cha laik lhiam ve geayagh.",,1379.83,1382.56,asr,95,1379.83,1382.56
+084098-s280,,"How would you say, I like curry, but I don't like being windy, so I don't eat curry in the morning.","How would you say, I like curry, but I don't like being windy, so I don't eat curry in the morning.",en,1383.92,1389.77,asr,,1383.92,1389.77
+084098-s281,,s'laik lhiam curree,"S'laik lhiam Curree,",,1400.41,1401.58,asr,95,1400.41,1401.58
+084098-s282,,agh cha laik lhiam ve geayagh,agh cha laik lhiam ve geayagh,,1402.36,1404.25,asr,94,1402.36,1404.25
+084098-s283,,myr shen,myr shen.,,1404.85,1405.24,asr,92,1404.85,1405.24
+084098-s284,,cha nel mee gee curree ayns y voghrey,Cha nel mee gee curree ayns y voghrey.,,1405.78,1407.46,asr,93,1405.78,1407.46
+084098-s285,,s'laik lhiam curree agh cha laik lhiam ve geayagh myr shen,"S'laik lhiam curree, agh cha laik lhiam ve geayagh myr shen.",,1409.55,1412.82,asr,91,1409.55,1412.82
+084098-s286,,cha nel mee gee curree ayns y voghrey,Cha nel mee gee curree ayns y voghrey.,,1412.85,1414.41,asr,93,1412.85,1414.41
+084098-s287,,"How would you ask, does she have to eat curry?","How would you ask, does she have to eat curry?",en,1416.86,1419.29,asr,,1416.86,1419.29
+084098-s288,,vel urree gee curree,Vel urree gee curree?,,1425.09,1426.35,asr,74,1425.09,1426.35
+084098-s289,,vel urree gee curree,Vel urree gee curree?,,1427.10,1428.03,asr,62,1427.10,1428.03
+084098-s290,,How do you say?,How do you say?,en,1429.63,1430.20,asr,,1429.63,1430.20
+084098-s291,,Does she have to eat curry in my house?,Does she have to eat curry in my house?,en,1431.04,1433.17,asr,,1431.04,1433.17
+084098-s292,,vel urree gee curree ayns y thieyn,Vel urree gee curree ayns y thieyn?,,1441.86,1444.08,asr,91,1441.86,1444.08
+084098-s293,,foddee gee curree as yn thieyn,Foddee gee curree as yn thieyn,,1445.26,1446.82,asr,81,1445.26,1446.82
+084098-s294,,choud's eh,choud's eh.,,1448.80,1449.46,asr,88,1448.80,1449.46
+084098-s295,,"She doesn't have to eat curry in your house, blah.","She doesn't have to eat curry in your house, blah.",en,1450.08,1452.60,asr,,1450.08,1452.60
+084098-s296,,cha nel urree gee curree ayns y thie ayd,Cha nel urree gee curree ayns y thie ayd.,,1462.92,1464.96,asr,86,1462.92,1464.96
+084098-s297,,bwo,Bwo.,,1465.05,1465.23,asr,35,1465.05,1465.23
+084098-s298,,cha nel urree gee curree as yn thieyn,Cha nel urree gee curree as yn thieyn.,,1466.55,1468.08,asr,71,1466.55,1468.08
+084098-s299,,bwo,Bwo.,,1468.14,1468.26,asr,68,1468.14,1468.26
+084098-s300,,"How do you say, she doesn't have to eat curry in your house, what?","How do you say, she doesn't have to eat curry in your house, what?",en,1470.51,1473.57,asr,,1470.51,1473.57
+084098-s301,,But she likes eating curry.,But she likes eating curry.,en,1474.35,1475.55,asr,,1474.35,1475.55
+084098-s302,,cha nel urree gee curree ayns y thie er,Cha nel urree gee curree ayns y thie er.,,1487.86,1490.05,asr,95,1487.86,1490.05
+084098-s303,,bwo,Bwo.,,1490.11,1490.23,asr,69,1490.11,1490.23
+084098-s304,,hoght s'laik lhee gee curree,"Hoght, s'laik lhee gee curree.",,1491.12,1492.65,asr,83,1491.12,1492.65
+084098-s305,,cha nel urree gee curree as yn thieyn agh s'laik lhee gee curree,"Cha nel urree gee curree as yn thieyn, agh s'laik lhee gee curree.",,1493.67,1496.88,asr,79,1493.67,1496.88
+084098-s306,,"How would you ask, do you know?","How would you ask, do you know?",en,1498.43,1500.38,asr,,1498.43,1500.38
+084098-s307,,vel fys ayd,Vel fys ayd?,,1503.12,1503.78,asr,95,1503.12,1503.78
+084098-s308,,vel fys ayd,Vel fys ayd?,,1504.47,1505.10,asr,96,1504.47,1505.10
+084098-s309,,How would you ask,How would you ask,en,1506.53,1507.31,asr,,1506.53,1507.31
+084098-s310,,Do you know who was in the house?,Do you know who was in the house?,en,1508.03,1510.01,asr,,1508.03,1510.01
+084098-s311,,vel fys ayd quoi va ayns y thie,Vel fys ayd quoi va ayns y thie?,,1520.60,1522.85,asr,96,1520.60,1522.85
+084098-s312,,va fys ayd quoi v'ayns y thie,"Va fys ayd, quoi v'ayns y thie.",,1524.23,1525.61,asr,83,1524.23,1525.61
+084098-s313,,How would you ask?,How would you ask?,en,1527.89,1528.70,asr,,1527.89,1528.70
+084098-s314,,Do you know who was in my house?,Do you know who was in my house?,en,1529.63,1531.34,asr,,1529.63,1531.34
+084098-s315,,vel fys ayd quoi va ayns y thie aym,Vel fys ayd quoi va ayns y thie aym?,,1541.66,1544.09,asr,92,1541.66,1544.09
+084098-s316,,vel fys ayd quoi vees yn thie aym,Vel fys ayd quoi vees yn thie aym,,1545.19,1546.57,asr,88,1545.19,1546.57
+084098-s317,,choud's eh,choud's eh?,,1549.24,1550.05,asr,90,1549.24,1550.05
+084098-s318,,I think Goldilocks was in your house.,I think Goldilocks was in your house.,en,1550.80,1552.66,asr,,1550.80,1552.66
+084098-s319,,er lhiam dy row goaldee lock s ayns y thie,"Er lhiam dy row, Goaldee lock s ayns y thie.",,1565.02,1567.75,asr,70,1565.02,1567.75
+084098-s320,,er lhiam dy row goaldee lots ayns y thie ayd,"Er lhiam dy row, Goaldee lots ayns y thie ayd.",,1568.99,1570.91,asr,82,1568.99,1570.91
+084098-s321,,How would you ask,How would you ask,en,1572.92,1573.76,asr,,1572.92,1573.76
+084098-s322,,Who's eating curry?,Who's eating curry?,en,1574.53,1575.58,asr,,1574.53,1575.58
+084098-s323,,quoi ta gee curree,Quoi ta gee curree?,,1580.78,1582.16,asr,65,1580.78,1582.16
+084098-s324,,quoi ta gee curree,Quoi ta gee curree?,,1582.94,1583.87,asr,84,1582.94,1583.87
+084098-s325,,How would you ask?,How would you ask?,en,1585.37,1586.09,asr,,1585.37,1586.09
+084098-s326,,Who's eating curry in my house?,Who's eating curry in my house?,en,1586.74,1589.23,asr,,1586.74,1589.23
+084098-s327,,quoi ta gee curree ayns y thieyn,Quoi ta gee curree ayns y thieyn?,,1595.40,1597.74,asr,82,1595.40,1597.74
+084098-s328,,quoi ta gee curree,Quoi ta gee curree?,,1598.79,1599.57,asr,86,1598.79,1599.57
+084098-s329,,as yn thieyn,As yn thieyn,,1599.57,1600.19,asr,95,1599.57,1600.19
+084098-s330,,choud's eh,choud's eh?,,1602.27,1602.95,asr,35,1602.27,1602.95
+084098-s331,,I think Goldilocks is eating curry in your house.,I think Goldilocks is eating curry in your house.,en,1603.81,1606.45,asr,,1603.81,1606.45
+084098-s332,,er lhiam dy vel goaldee lock skee curree ayns y thie ayd,Er lhiam dy vel Goaldee lock skee curree ayns y thie ayd.,,1618.47,1621.86,asr,85,1618.47,1621.86
+084098-s333,,er lhiam dy vel goaldee oc skee corree ayns y thie ayd,"Er lhiam dy vel goaldee oc, Skee corree ayns y thie ayd.",,1622.88,1625.64,asr,94,1622.88,1625.64
+084098-s334,,How would you ask?,How would you ask?,en,1628.35,1629.19,asr,,1628.35,1629.19
+084098-s335,,Who will be windy tomorrow?,Who will be windy tomorrow?,en,1629.88,1631.17,asr,,1629.88,1631.17
+084098-s336,,quoi vees geayagh mairagh,Quoi vees geayagh mairagh?,,1639.42,1641.25,asr,96,1639.42,1641.25
+084098-s337,,quoi vees geayagh mairagh,Quoi vees geayagh mairagh?,,1641.76,1643.11,asr,89,1641.76,1643.11
+084098-s338,,How would you answer...,How would you answer...,en,1645.06,1645.93,asr,,1645.06,1645.93
+084098-s339,,I think Goldilocks will be windy tomorrow.,I think Goldilocks will be windy tomorrow.,en,1646.71,1649.23,asr,,1646.71,1649.23
+084098-s340,,er lhiam dy bee goaldee lockerskeeagh mairagh,Er lhiam dy bee goaldee lockerskeeagh mairagh.,,1657.31,1660.61,asr,91,1657.31,1660.61
+084098-s341,,erlhiam dy bee goaldee geayagh mairagh,Erlhiam dy bee goaldee geayagh mairagh.,,1661.42,1663.79,asr,82,1661.42,1663.79
+084098-s342,,"How would you ask, who will be in Douglas on Friday?","How would you ask, who will be in Douglas on Friday?",en,1667.07,1670.58,asr,,1667.07,1670.58
+084098-s343,,quoi vees ayns doolish jeheiney,Quoi vees ayns Doolish Jeheiney?,,1680.13,1682.35,asr,85,1680.13,1682.35
+084098-s344,,quoi vees ayns doolish jeheiney,Quoi vees ayns Doolish Jeheiney?,,1683.19,1684.66,asr,83,1683.19,1684.66
+084098-s345,,"How would you say, I think my friend will be in Douglas on Friday.","How would you say, I think my friend will be in Douglas on Friday.",en,1689.10,1692.94,asr,,1689.10,1692.94
+084098-s346,,er lhiam dy bee yn carrey aym ayns doolish jeheiney,Er lhiam dy bee yn carrey aym ayns Doolish Jeheiney.,,1704.73,1708.30,asr,94,1704.73,1708.30
+084098-s347,,erlhiam dy bee yn carrey aym ayns doolish jeheiney,Erlhiam dy bee yn carrey aym ayns Doolish Jeheiney.,,1709.38,1711.63,asr,91,1709.38,1711.63
+084098-s348,,how would you say,how would you say,en,1713.74,1714.46,asr,,1713.74,1714.46
+084098-s349,,"I think my friend will be in Douglas on Friday, because he won't be working.","I think my friend will be in Douglas on Friday, because he won't be working.",en,1715.11,1719.46,asr,,1715.11,1719.46
+084098-s350,,erlhiam dy bee yn carrey aym ayns doolish jeheiney son cha bee eh gobbragh,"Erlhiam dy bee yn carrey aym ayns Doolish Jeheiney, son cha bee eh gobbragh.",,1729.95,1735.14,asr,94,1729.95,1735.14
+084098-s351,,erlhiam dy bee yn carrey aym ayns doolish jeheiney son cha bee eh gobbragh,"Erlhiam dy bee yn carrey aym ayns Doolish Jeheiney, son cha bee eh gobbragh.",,1736.33,1739.93,asr,92,1736.33,1739.93
+084098-s352,,How would you say?,How would you say?,en,1741.50,1742.07,asr,,1741.50,1742.07
+084098-s353,,"I think my friend will be in Douglas on Friday, because he won't be working at the weekend.","I think my friend will be in Douglas on Friday, because he won't be working at the weekend.",en,1742.78,1747.93,asr,,1742.78,1747.93
+084098-s354,,er lhiam dy bee yn carrey aym ayns doolish jeheiney,"Er lhiam dy bee yn carrey aym ayns Doolish Jeheiney,",,1763.10,1766.22,asr,88,1763.10,1766.22
+084098-s355,,son cha bee eh gobbragh ec y jerrey shiaghtin,son cha bee eh gobbragh ec y jerrey shiaghtin,,1766.79,1769.34,asr,96,1766.79,1769.34
+084098-s356,,dy bee yn carrey aym ayns doolish jeheiney,"dy bee yn carrey aym ayns Doolish Jeheiney,",,1771.40,1773.20,asr,97,1771.40,1773.20
+084098-s357,,son erbee er gobbragh ec y jerrey shiaghtin,son erbee er gobbragh ec y jerrey shiaghtin.,,1773.78,1775.76,asr,93,1773.78,1775.76
+084098-s358,,How would you ask?,How would you ask?,en,1777.88,1778.69,asr,,1777.88,1778.69
+084098-s359,,Do you know who will be in my house?,Do you know who will be in my house?,en,1779.36,1781.91,asr,,1779.36,1781.91
+084098-s360,,vel fys ayd quoi vees ayns y thie a,Vel fys ayd quoi vees ayns y thie a?,,1795.50,1798.05,asr,80,1795.50,1798.05
+084098-s361,,vel fys ayd quoi vees ayns y thie aym,Vel fys ayd quoi vees ayns y thie aym?,,1799.46,1801.02,asr,85,1799.46,1801.02
+084098-s362,,How would you answer?,How would you answer?,en,1803.16,1804.03,asr,,1803.16,1804.03
+084098-s363,,I think Goldilocks will be there.,I think Goldilocks will be there.,en,1805.11,1807.03,asr,,1805.11,1807.03
+084098-s364,,er lhiam dy bee goaldee loayrt ayns shen,Er lhiam dy bee Goaldee loayrt ayns shen.,,1811.63,1814.45,asr,80,1811.63,1814.45
+084098-s365,,er lhiam dy bee goaldee lots ayns shen,Er lhiam dy bee Goaldee lots ayns shen.,,1815.66,1817.31,asr,63,1815.66,1817.31
+084098-s366,,"How would you say, I think Goldilocks will be there with your fish.","How would you say, I think Goldilocks will be there with your fish.",en,1819.00,1823.08,asr,,1819.00,1823.08
+084098-s367,,er lhiam dy bee goaldee loayrt ayns shen marish yn eeast ayd,Er lhiam dy bee Goaldee loayrt ayns shen marish yn eeast ayd.,,1832.27,1836.38,asr,91,1832.27,1836.38
+084098-s368,,er lhiam dy bee goaldee marish yn eeast ayd,Er lhiam dy bee Goaldee marish yn eeast ayd.,,1837.63,1840.18,asr,92,1837.63,1840.18

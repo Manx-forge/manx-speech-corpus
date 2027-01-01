@@ -1,10 +1,11 @@
-"""Confidence of the ASR words (Step 3, D118-D131): the probability that a word is right, fitted on human transcripts.
+"""Confidence of the AI words (Step 3, D118-D131; on the transcripts of turns.py since Step 4): the probability that a word is right, fitted on human transcripts.
 
   python scripts/confidence.py fit     compare the methods on held-out recordings and speakers, choose one, and write the fit
                                        to scripts/confidence.json (used until the next fit, D131)
-  python scripts/confidence.py words   apply it to every ASR segment -> asr/word_confidence.tsv (only what is new)
-Test material: the Loayr-v2 test sets (asr/calib.b1.score.jsonl) and the interviews (asr_interviews/, decoded with ASR_WORK).
-The report goes to work/step3/: report.txt, reliability.png, words.tsv (every scored word), missing.tsv.
+  python scripts/confidence.py words   apply it to every recording of turns/text -> turns/confidence/<id>.json (only what is new):
+                                       [version of the fit, {turn: the confidence of each of its words, "" for the English recogniser's}]
+Test material: the Loayr-v2 test sets (turns.py loayr) and the interviews, both taken through turns.py up to its `text`.
+The report goes to work/step4/confidence/: report.txt, reliability.png, words.tsv (every scored word), missing.tsv.
 A better method replaces a simpler one only if its gain in NCE has a 95% interval, over recordings, above zero.
 """
 import collections
@@ -19,15 +20,15 @@ from pathlib import Path
 import numpy as np
 
 import asr
+import turns
 
 DATA = Path("/store/store3/data/Manx_Resources/manx_speech_corpus")
 INTERVIEWS = {"0001": "Kneen", "0003": "Kneen", "0004": "Kneen", "0005": "Kneen", "0009": "Maddrell", "0010": "Maddrell"}
-OUT = DATA / "work/step3"
+OUT = DATA / "work/step4/confidence"
 LM_TEXT = Path("/exp/exp5/acp24csb/language_modelling/data/train/norm")
 FIT = Path(__file__).with_name("confidence.json")
-WORDS = asr.WORK / "word_confidence.tsv"
+WORDS = turns.WORK / "confidence"
 GREEN, AMBER = 80, 60  # the site's colours (D132)
-LONG = "piecewise linear on agreement"  # segments over 30 s have agreement only (D129)
 WILD = None  # unclear in the human transcript: whatever the ASR has there is not scored (D101)
 FILLERS = {"err", "erm", "um", "umm", "uh", "uhm", "hmm", "mm", "mmm"}  # not er, which is a Manx word
 JOIN = 4  # words that may be written as one: er lhiam, coar ny hastan
@@ -122,43 +123,43 @@ def hits(words, other):
     return m
 
 
-def evidence(cands, weights):
-    """The picked text's words and, for each, the values of EVIDENCE"""
-    text = asr.pick(cands, weights)
-    words = text.split()
+def evidence(words, cands):
+    """For each word of a turn's text, which need not be one candidate's, the values of EVIDENCE"""
+    words = [w.lower().strip(".,?!") for w in words]
     tdnn = next((c[0] for c in cands if c[2]["tdnn"]), "")
-    sc = np.array([c[1] + sum(weights.get(k, 0) * c[2][k] for k in asr.FEATS) for c in cands])
+    sc = np.array([c[1] + sum(v * c[2][k] for k, v in turns.WEIGHTS.items()) for c in cands])
     share = np.exp(sc - sc.max())
     share /= share.sum()
     has = np.array([hits(words, c[0].split()) for c in cands]).reshape(len(cands), len(words))
-    logp = max(-5.0, next(c[1] for c in cands if c[0] == text) / max(1, len(text)))
-    n = len(words)
-    return words, np.c_[np.full(n, asr.agreement(cands)), hits(words, tdnn.split()), hits(words, cands[0][0].split()),
-                        share @ has, has.mean(0), np.full(n, logp), [min(len(w), 12) for w in words]]
+    best, n = cands[int(sc.argmax())], len(words)
+    return np.c_[np.full(n, asr.agreement(cands)), hits(words, tdnn.split()), hits(words, cands[0][0].split()),
+                 share @ has, has.mean(0), np.full(n, max(-5.0, best[1] / max(1, len(best[0])))), [min(len(w), 12) for w in words]]
+
+
+def heard(rid, lm):
+    """A recording's turns that are not English, in order: the turn, its words, their evidence, and which are the Manx recogniser's"""
+    nbest = turns.by_id(rid, "ft")
+    for t in sorted(turns.rows(turns.WORK / "text" / f"{rid}.jsonl"), key=lambda t: t["start"]):
+        if t["text"] and t["lang"] != "en":
+            words = t["text"].split()
+            yield t, words, evidence(words, turns.candidates(nbest[t["id"]], t["end"] - t["start"], lm)), t["is_manx"] or [True] * len(words)
 
 
 def material():
     """One row per ASR word of the test material: set, group (recording), speaker, segment, word, human word, right, evidence"""
     import kenlm
-    weights = json.loads((asr.WORK / "weights.json").read_text())
     lm = kenlm.Model(asr.LM)
     rows, missing = [], []
     ref, segs = asr.calib_split()
-    feats = asr.features(asr.WORK / "calib.b1.score.jsonl", lm)
+    said = {t["id"]: x for f in sorted((turns.WORK / "text").glob("loayr-*.jsonl")) for t, *x in heard(f.stem, lm)}
     for s in segs:
-        if s in feats:
-            words, ev = evidence(feats[s], weights)
-            keep = [i for i, w in enumerate(words) if norm(w)]
-            tokens = human_tokens(ref[s])
-            right, opp, miss = match([norm(words[i]) for i in keep], tokens)
-            rec = s.rpartition("-")[0]
-            rows += [["Loayr", rec, rec, s, words[i], o, r, *ev[i]] for i, r, o in zip(keep, right, opp)]
-            missing.append(("Loayr", rec, s, len(miss), sum(c for _, c in tokens)))
-    work = DATA / "asr_interviews"
-    feats = {}
-    for f in work.glob("segments.b1*.score.jsonl"):
-        feats.update(asr.features(f, lm))
-    times = {l.split()[0]: l.split()[1:] for l in open(work / "kaldi/data/interviews/segments_lmwt9")}
+        words, ev, own = said.get(s, ([], [], []))
+        keep = [i for i, w in enumerate(words) if norm(w)]
+        tokens = human_tokens(ref[s])
+        right, opp, miss = match([norm(words[i]) for i in keep], tokens)
+        rec = s.rpartition("-")[0]
+        rows += [["Loayr", rec, rec, s, words[i], o, r, *ev[i]] for i, r, o in zip(keep, right, opp) if own[i]]
+        missing.append(("Loayr", rec, s, len(miss), sum(c for _, c in tokens)))
     for sa, speaker in INTERVIEWS.items():
         rec = f"msd-UOSH-HOYFM-SA{sa}"
         tokens, rtime, lines, last = [], [], list(csv.DictReader(open(next(asr.REPO.glob(f"OpenData/*/*/{rec}/document.csv")), encoding="utf-8"))), 0.0
@@ -170,21 +171,17 @@ def material():
             rtime += [a + (b - a) * (k + 0.5) / len(ts) for k in range(len(ts))]
             last = b
         rtime = list(np.maximum.accumulate(rtime)) if rtime else []
-        hyp, htime, info = [], [], []
-        for s in sorted((s for s in feats if times[s][0] == rec), key=lambda s: float(times[s][1])):
-            words, ev = evidence(feats[s], weights)
-            a, b = float(times[s][1]), float(times[s][2])
-            for i, w in enumerate(words):
-                if norm(w):
-                    hyp.append(norm(w))
-                    htime.append(a + (b - a) * (i + 0.5) / len(words))
-                    info.append((s, w, ev[i]))
-        right, opp, miss = match(hyp, tokens, htime, rtime)
-        rows += [["interviews", rec, speaker, s, w, o, r, *e] for (s, w, e), r, o in zip(info, right, opp)]
-        spans = [(float(times[s][1]), float(times[s][2]), s) for s in feats if times[s][0] == rec]
+        info, spans = [], []
+        for t, words, ev, own in heard(rec, lm):
+            a, b = t["start"], t["end"]
+            spans.append((a, b, t["id"]))
+            info += [(a + (b - a) * (i + 0.5) / len(words), t["id"], w, ev[i], own[i]) for i, w in enumerate(words) if norm(w)]
+        info.sort(key=lambda x: x[0])
+        right, opp, miss = match([norm(x[2]) for x in info], tokens, [x[0] for x in info], rtime)
+        rows += [["interviews", rec, speaker, s, w, o, r, *e] for (_, s, w, e, mine), r, o in zip(info, right, opp) if mine]
         gone = set(miss)
         for k, (_, counts) in enumerate(tokens):
-            if counts:  # each human word under the segment nearest its time
+            if counts:  # each human word under the turn nearest its time
                 d, s = min((max(a - rtime[k], rtime[k] - b, 0), s) for a, b, s in spans)
                 missing.append(("interviews", rec, s if d <= 1 else "", int(k in gone), 1))
     return rows, missing
@@ -381,7 +378,7 @@ def compare():
     w = equal_weight(sets[i])
     FIT.write_text(json.dumps({
         "version": f"{date.today()} {'+'.join(train)}", "method": chosen,
-        "coefficients": {m: [round(float(c), 6) for c in logistic(METHODS[m](ev[i]), y[i], w)] for m in dict.fromkeys((chosen, LONG))}},
+        "coefficients": {m: [round(float(c), 6) for c in logistic(METHODS[m](ev[i]), y[i], w)] for m in (chosen,)}},
         indent=2) + "\n", encoding="utf-8")
 
 
@@ -412,49 +409,36 @@ def apply_fit(fitted, method, ev):
     return np.rint(100 / (1 + np.exp(-(c[0] + METHODS[method](ev) @ c[1:])))).astype(int)
 
 
-def scored_words(line):
-    """A line of a score file -> its segment, picked text and each word's confidence"""
-    (seg, cands), = asr.features([line], LM_).items()
-    words, ev = evidence(cands, WEIGHTS)
-    return seg, " ".join(words), " ".join(map(str, apply_fit(FITTED, FITTED["method"], ev)))
+def apply_to(rid):
+    """One recording's turns/confidence/<id>.json"""
+    conf = {}
+    for t, words, ev, own in heard(rid, LM_):
+        conf[t["id"]] = [int(c) if mine else "" for c, mine in zip(apply_fit(FITTED, FITTED["method"], ev), own, strict=True)]
+    for t in turns.rows(turns.WORK / "text" / f"{rid}.jsonl"):
+        if t["text"]:
+            conf.setdefault(t["id"], [""] * len(t["text"].split()))  # English
+    tmp = WORDS / f"{rid}.tmp"
+    tmp.write_text(json.dumps([FITTED["version"], conf]), encoding="utf-8")
+    tmp.replace(WORDS / f"{rid}.json")
 
 
 def words():
-    """asr/word_confidence.tsv: version, segment, text, the confidence of each word of the text"""
-    global LM_, WEIGHTS, FITTED
+    """turns/confidence/<id>.json for every recording whose text is newer than it, or whose fit was another"""
+    global LM_, FITTED
     from multiprocessing import Pool
     import kenlm
-    FITTED, WEIGHTS = json.loads(FIT.read_text()), json.loads((asr.WORK / "weights.json").read_text())
-    segments = list(csv.DictReader(open(asr.WORK / "asr_segments.tsv", encoding="utf-8"), delimiter="\t"))
-    done = {}
-    if WORDS.exists():
-        done = {(r["segment"], r["text"]): r["confidence"] for r in csv.DictReader(open(WORDS, encoding="utf-8"), delimiter="\t")
-                if r["version"] == FITTED["version"]}
-    need = {s["segment"]: s for s in segments if (s["segment"], s["text"]) not in done}
-    print(f"words: {len(need)} of {len(segments)} segments to do", flush=True)
-    for s in list(need.values()):
-        if s["text_source"] == "tdnn_longform":
-            n = len(s["text"].split())
-            ev = np.tile([float(s["confidence"]) / 100] + [0.0] * (len(EVIDENCE) - 1), (n, 1))
-            done[s["segment"], s["text"]] = " ".join(map(str, apply_fit(FITTED, LONG, ev)))
-            del need[s["segment"]]
-    if need:
-        LM_ = kenlm.Model(asr.LM)
-        lines = {}
-        for f in sorted(asr.WORK.glob(f"segments.b{WEIGHTS['beam']}*.score.jsonl")):
-            for l in open(f, encoding="utf-8"):
-                if (seg := json.loads(l)["seg"]) in need:
-                    lines[seg] = l
-        with Pool(8) as pool:
-            for seg, text, conf in pool.imap_unordered(scored_words, lines.values(), 200):
-                done[seg, text] = conf
-    with open(WORDS.with_suffix(".tmp"), "w", encoding="utf-8", newline="") as f:
-        w = csv.writer(f, delimiter="\t", lineterminator="\n")
-        w.writerow(["version", "segment", "text", "confidence"])
-        for s in segments:
-            w.writerow([FITTED["version"], s["segment"], s["text"], done[s["segment"], s["text"]]])
-    WORDS.with_suffix(".tmp").replace(WORDS)
-    print(f"words: {len(segments)} segments -> {WORDS}")
+    FITTED, LM_ = json.loads(FIT.read_text()), kenlm.Model(asr.LM)
+    WORDS.mkdir(exist_ok=True)
+
+    def done(f):
+        c = WORDS / f"{f.stem}.json"
+        return c.exists() and c.stat().st_mtime > f.stat().st_mtime and json.loads(c.read_text())[0] == FITTED["version"]
+    every = sorted((turns.WORK / "text").glob("*.jsonl"))
+    need = [f.stem for f in every if not done(f)]
+    print(f"words: {len(need)} of {len(every)} recordings to do", flush=True)
+    with Pool(8) as pool:
+        for _ in pool.imap_unordered(apply_to, need, 4):
+            pass
 
 
 if __name__ == "__main__":

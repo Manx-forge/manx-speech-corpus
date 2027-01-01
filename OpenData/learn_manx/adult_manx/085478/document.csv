@@ -1,221 +1,389 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-085478-001,,kys t'ou vision seshoon keim kiare lessoon queig,Kys t'ou vision seshoon keim Kiare lessoon queig,0.94,5.92,asr,84,0.70,6.14
-085478-002,,choud's eh it's hot cheh t'eh cheh,"choud's eh. It's hot cheh, T'eh cheh.",7.45,16.30,asr,77,7.24,16.52
-085478-003,,te,Te,28.42,28.78,asr,51,17.23,28.97
-085478-004,,mee cheh ayns laksaa jiu,mee cheh ayns Laksaa Jiu?,28.69,31.51,asr,87,28.69,31.76
-085478-005,,t'eh cheh ayns laksaa jiu myr,T'eh cheh ayns Laksaa Jiu. Myr,32.65,47.86,asr,92,32.44,48.05
-085478-006,,te cheh ayns laksaa,te cheh ayns Laksaa.,48.16,50.20,asr,81,47.92,50.42
-085478-007,,my t'eh cheh ayns laksaa laksey,"My t'eh cheh ayns Laksaa, Laksey,",51.16,56.56,asr,94,50.95,56.81
-085478-008,,mat,Mat,67.69,68.23,asr,7,57.34,68.24
-085478-009,,te cheh ayns laksaa neemayd goll dys y traie,te cheh ayns Laksaa. Neemayd goll dys y traie.,68.17,72.58,asr,89,67.96,72.80
-085478-010,,my t'eh cheh ayns laksaa neemayd goll dys y traie,"My t'eh cheh ayns Laksaa, Neemayd goll dys y traie.",74.23,76.66,asr,95,73.99,76.88
-085478-011,,oo ta myr,"Oo, ta, myr",81.52,91.78,asr,43,81.52,92.00
-085478-012,,agh cheh ayns laksaa neemayd goll dys y traie ny sanmee,agh cheh ayns Laksaa. Neemayd goll dys y traie ny sanmee.,91.60,96.34,asr,89,91.60,96.56
-085478-013,,so neemayd goll dys y traie ny sanmee gow-jee sea,So neemayd goll dys y traie ny sanmee. Gow-jee sea,98.86,103.54,asr,83,98.86,103.76
-085478-014,,dy beagh eh cheh,dy beagh eh cheh,111.64,113.35,asr,44,104.59,113.54
-085478-015,,dy beagh ad dy,dy beagh ad dy,114.16,128.71,asr,80,113.92,128.87
-085478-016,,dy beagh eh cheh ayns laksaa,dy beagh eh cheh ayns Laksaa.,128.56,130.93,asr,88,128.47,131.12
-085478-017,,dy beagh eh cheh ayns laksaa cheh ayns laksaa,Dy beagh eh cheh ayns Laksaa. Cheh ayns Laksaa.,132.19,155.86,asr,91,131.95,156.08
-085478-018,,yinnagh shin goll dys y traie,Yinnagh shin goll dys y traie.,156.76,159.16,asr,94,156.49,159.41
-085478-019,,dy beagh eh cheh ayns laksaa yinnagh shin goll dys y traie,Dy beagh eh cheh ayns Laksaa. Yinnagh shin goll dys y traie.,160.33,163.48,asr,94,160.09,163.67
-085478-020,,dy beagh eh feayr dy beagh eh feayr,"Dy beagh eh feayr, dy beagh eh feayr.",173.59,177.22,asr,90,173.35,177.44
-085478-021,,dy beagh eh feayr cha jinnagh shin goll,Dy beagh eh feayr. Cha jinnagh shin goll.,192.31,195.67,asr,93,192.04,195.92
-085478-022,,dy beagh eh feayr cha jinnagh shin goll,Dy beagh eh feayr. Cha jinnagh shin goll.,196.60,198.55,asr,94,196.36,198.80
-085478-023,,prin laksey beeym ayns laksaa,Prin Laksey. Beeym ayns Laksaa.,202.66,216.22,asr,48,202.60,216.41
-085478-024,,dy beign ayns laksaa laksey,Dy beign ayns Laksaa Laksey.,217.39,222.19,asr,86,217.18,222.44
-085478-025,,ayns laksaa yinnin cur shilley er,Ayns Laksaa. Yinnin cur shilley er,234.64,238.06,asr,88,234.64,238.31
-085478-026,,beayney s'laksaa yinnin cur shilley ad,beayney. S'laksaa Yinnin cur shilley ad,239.26,247.96,asr,80,239.26,248.15
-085478-027,,ayns laksaa yinnin cur shilley er dty yishag,ayns Laksaa. Yinnin cur shilley er dty Yishag.,261.73,266.05,asr,89,261.55,266.24
-085478-028,,dy beign ayns laksaa yinnin cur shilley er dty yishag,Dy beign ayns Laksaa yinnin cur shilley er dty Yishag.,267.25,270.31,asr,88,267.01,270.50
-085478-029,,pooar dy been feayr,Pooar dy been feayr,280.75,283.36,asr,76,280.45,283.58
-085478-030,,un phooar cha jinnin goll magh,un phooar. Cha jinnin goll magh,298.84,301.72,asr,86,298.81,301.94
-085478-031,,dy been feayr cha jinnin goll magh,dy been feayr. Cha jinnin goll magh,302.95,305.08,asr,92,302.71,305.30
-085478-032,,if it is in mannagh,if it is in. Mannagh,308.80,319.36,asr,61,308.77,319.55
-085478-033,,cha vel eh feayr mannagh vel eh feayr,"cha vel eh feayr, mannagh vel eh feayr",319.24,322.69,asr,85,319.24,322.94
-085478-034,,yn keeill mannagh vel eh feayr,"yn Keeill, mannagh vel eh feayr",327.04,336.67,asr,91,326.38,336.83
-085478-035,,purt ny hinshey mannagh vel eh feayr ayns purt ny h-inshey,Purt ny Hinshey mannagh vel eh feayr ayns Purt ny H-inshey,336.97,341.38,asr,91,336.43,341.54
-085478-036,,the keeill mannagh,the Keeill. Mannagh,345.49,359.08,asr,74,344.74,359.33
-085478-037,,cha vel eh feayr ayns purt ny hinshey,"cha vel eh feayr ayns Purt ny Hinshey,",358.93,361.72,asr,84,358.93,361.91
-085478-038,,nee ad goll dys y chashtal mannagh vel eh feayr as purt ny hinshey goll dys y chashtal,nee ad goll dys y Chashtal mannagh vel eh feayr as Purt ny Hinshey goll dys y Chashtal,362.20,369.37,asr,95,362.02,369.59
-085478-039,,boaldyn keeill mannagh,Boaldyn Keeill. Mannagh,373.15,388.90,asr,61,373.15,389.12
-085478-040,,vel eh feayr ayns purt ny hinshey nee ad goll dys er chosh jouyl ny sanmee,"vel eh feayr ayns Purt ny Hinshey, nee ad goll dys er chosh Jouyl ny Sanmee.",388.96,394.45,asr,83,388.72,394.67
-085478-041,,mannagh vel eh feayr as purt ny hinshey goll dys y chashtal ny sanmee,Mannagh vel eh feayr as Purt ny Hinshey goll dys y Chashtal ny Sanmee,395.56,398.89,asr,92,395.35,399.11
-085478-042,,mannagh bee eh feayr,"mannagh bee eh feayr,",412.69,415.30,asr,88,412.45,415.55
-085478-043,,mannagh beagh y phooar dugal speech,mannagh beagh y phooar dugal speech.,416.26,424.87,asr,88,416.02,425.06
-085478-044,,mannagh beagh eh feayr,"Mannagh beagh eh feayr,",435.58,437.83,asr,92,435.37,438.05
-085478-045,,veagh shin er traie ghoolish,veagh shin er traie Ghoolish.,438.49,441.19,asr,94,438.28,441.38
-085478-046,,mannagh beagh y phooar veagh shin er traie ghoolish,Mannagh beagh y phooar veagh shin er traie Ghoolish.,442.57,445.42,asr,91,442.36,445.61
-085478-047,,mannagh,Mannagh,461.29,461.95,asr,42,449.41,462.17
-085478-048,,nagh beagh eh feayr veagh shin er traie ghoolish nish,"nagh beagh eh feayr, veagh shin er traie Ghoolish nish,",461.80,466.87,asr,90,461.77,467.06
-085478-049,,mannagh beagh y phooar veagh shin er traie ghoolish nish,mannagh beagh y phooar veagh shin er traie Ghoolish nish.,467.71,470.77,asr,95,467.47,470.99
-085478-050,,just say mannagh,"Just say, mannagh",473.26,486.04,asr,65,472.78,486.26
-085478-051,,been berchagh mannagh beign berchagh,"been berchagh, mannagh beign berchagh",486.22,489.97,asr,87,486.01,490.19
-085478-052,,rich mannagh,Rich? Mannagh,493.48,506.56,asr,39,493.33,506.78
-085478-053,,been berchagh cha jinnin shappal,"been berchagh, cha jinnin shappal.",506.65,509.89,asr,86,506.38,510.11
-085478-054,,mannagh beign berchagh cha jeanym shappal,"Mannagh beign berchagh, cha jeanym shappal",510.73,513.01,asr,90,510.49,513.23
-085478-055,,howl just say if you want rich veih shop in aym as ass,"howl. Just say, if you want rich veih shop in aym as ass.",514.63,519.58,asr,56,514.42,519.80
-085478-056,,mannagh beign berchagh cha jinnin shappal ayns ms,"Mannagh beign berchagh, cha jinnin shappal ayns Ms.",531.70,537.52,asr,91,531.49,537.74
-085478-057,,mannagh beign berchagh cha jeanym shappal ayns ms,"Mannagh beign berchagh, cha jeanym shappal ayns Ms.",538.48,541.33,asr,93,538.27,541.55
-085478-058,,dy beagh oo boght,"Dy beagh oo boght,",551.95,553.51,asr,92,543.70,553.73
-085478-059,,dy beagh oo boght hooar,dy beagh oo boght? Hooar,554.59,560.53,asr,95,554.35,560.75
-085478-060,,bark dy beagh oo,"bark. Dy beagh oo,",561.76,571.81,asr,53,561.58,572.00
-085478-061,,cha jinnagh oo gobbragh,cha jinnagh oo gobbragh.,572.44,574.54,asr,78,571.69,574.76
-085478-062,,dy beagh oo jinnagh oo gobbragh,Dy beagh oo jinnagh oo gobbragh.,575.74,577.90,asr,96,575.53,578.12
-085478-063,,if you pooar work for my broddey,If you pooar work for my broddey?,581.44,584.05,asr,69,581.20,584.24
-085478-064,,dy beagh oo boght,"Dy beagh oo boght,",595.03,596.35,asr,94,592.75,596.57
-085478-065,,jinnagh oo gobbragh son my vraar,Jinnagh oo gobbragh son my vraar?,596.98,599.17,asr,93,596.77,599.39
-085478-066,,dy beagh oo boght jinnagh oo gobbragh son my vraar,"Dy beagh oo boght, jinnagh oo gobbragh son my vraar?",600.55,603.19,asr,95,600.34,603.41
-085478-067,,ny beayn boght hooar,Ny beayn boght hooar,616.03,622.96,asr,64,616.00,623.15
-085478-068,,gyn boght yinnin gobbragh son peiagh erbee,gyn boght. Yinnin gobbragh son peiagh erbee,637.21,641.14,asr,84,637.21,641.36
-085478-069,,dy been yinnin gobbragh son peiagh erbee,Dy been yinnin gobbragh son peiagh erbee.,641.98,644.80,asr,95,641.74,645.02
-085478-070,,yinnagh oo kionnagh yinnagh oo kionnagh,Yinnagh oo kionnagh? Yinnagh oo kionnagh,659.29,662.98,asr,94,659.08,663.17
-085478-071,,watch,watch?,665.74,666.13,asr,45,665.56,679.64
-085478-072,,yinnagh oo kionnagh dy beagh oo berchagh,Yinnagh oo kionnagh? Dy beagh oo berchagh?,679.78,683.56,asr,96,679.57,683.78
-085478-073,,cre yinnagh oo kionnagh dy beagh oo berchagh,Cre yinnagh oo kionnagh? Dy beagh oo berchagh,684.67,686.95,asr,95,684.46,687.14
-085478-074,,veih dogs yinnin kionnagh daa,veih dogs? Yinnin kionnagh daa.,690.25,700.42,asr,83,690.25,700.58
-085478-075,,yinnin kionnagh daa voddey dog,"Yinnin kionnagh daa voddey dog,",702.04,707.59,asr,92,701.86,707.78
-085478-076,,kionnagh daa voddey dy beign berchagh,Kionnagh daa voddey dy beign berchagh.,718.27,721.57,asr,86,718.03,721.79
-085478-077,,yinnin kionnagh daa voddey dy beign berchagh,Yinnin kionnagh daa voddey dy beign berchagh.,722.38,724.84,asr,93,722.17,725.03
-085478-078,,t'ou just say he has a dog moddey echey,"T'ou just say, he has a dog moddey echey.",726.16,735.73,asr,85,725.95,735.92
-085478-079,,ta moddey echey dog,Ta moddey echey. Dog,736.51,741.67,asr,87,736.27,741.86
-085478-080,,mac echey myr ta moddey echey,mac echey. Myr ta moddey echey.,748.45,751.93,asr,90,748.24,752.15
-085478-081,,my ta moddey echey cha nel fys aym cre te,"My ta moddey echey, cha nel fys aym cre te,",769.81,774.22,asr,84,769.60,774.44
-085478-082,,my ta moddey echey as c'raad myr,my ta moddey echey. As c'raad myr,775.66,793.18,asr,82,775.45,793.40
-085478-083,,moddey echey cha nel fys aym c'raad t'eh nish,"moddey echey? Cha nel fys aym c'raad t'eh nish,",793.60,797.47,asr,95,793.42,797.66
-085478-084,,my ta moddey echey as c'red t'eh nish,"my ta moddey echey, as c'red t'eh nish?",798.43,800.98,asr,87,798.19,801.17
-085478-085,,buird have a dog dy,Buird have a dog dy,806.62,817.33,asr,52,806.62,817.49
-085478-086,,dy beagh moddey echey dy beagh moddey echey,dy beagh moddey echey. Dy beagh moddey echey.,817.18,821.32,asr,91,817.09,821.54
-085478-087,,had a dog dy,Had a dog dy,825.13,839.41,asr,61,824.92,839.60
-085478-088,,dy beagh moddey echey cha beagh fys aym,dy beagh moddey echey. Cha beagh fys aym,839.32,842.50,asr,92,839.20,842.72
-085478-089,,dy beagh moddey echey cha beagh eh,"dy beagh moddey echey, cha beagh eh",843.40,847.57,asr,96,843.16,847.79
-085478-090,,dy beagh moddey echey cha beagh fys aym c'raad v'eh,"dy beagh moddey echey. Cha beagh fys aym c'raad v'eh,",864.28,868.63,asr,88,864.04,868.85
-085478-091,,dy beagh moddey echey cha beagh fys aym cre,dy beagh moddey echey. Cha beagh fys aym cre,869.59,871.81,asr,85,869.35,872.00
-085478-092,,dog was now,dog was now.,875.47,877.66,asr,90,874.78,877.91
-085478-093,,dy beagh moddey echey cha beagh fys aym,"Dy beagh moddey echey, Cha beagh fys aym",891.94,895.03,asr,92,891.70,895.25
-085478-094,,nish dy beagh moddey echey cha beagh fys aym cre v'eh nish,"nish, dy beagh moddey echey, cha beagh fys aym cre v'eh nish.",895.78,900.28,asr,95,895.60,900.50
-085478-095,,if you have a cat if you have a cat,If you have a cat? If you have a cat?,904.06,907.75,asr,68,903.97,907.97
-085478-096,,mannagh beagh kayt aym,"Mannagh beagh kayt aym,",917.08,919.36,asr,92,916.87,919.58
-085478-097,,mannagh beagh kayt aym cat,"mannagh beagh kayt aym, Cat.",919.90,925.18,asr,87,919.69,925.40
-085478-098,,mannagh beagh kayt cha jinnagh ee cheet,"Mannagh beagh kayt, cha jinnagh ee cheet,",936.10,939.64,asr,95,935.86,939.86
-085478-099,,mannagh beagh kayt cha jinnagh ee cheet,"Mannagh beagh kayt, cha jinnagh ee cheet.",940.27,942.46,asr,91,940.06,942.65
-085478-100,,if you have a cart come to mie,If you have a cart come to mie.,945.73,948.52,asr,73,945.64,948.71
-085478-101,,mannagh beagh kayt cha jinnagh ee cheet dys my hie,"Mannagh beagh kayt, cha jinnagh ee cheet dys my hie.",960.07,964.33,asr,94,959.86,964.55
-085478-102,,mannagh beagh kayt cha jinnagh ee cheet dys my hie,"Mannagh beagh kayt, cha jinnagh ee cheet dys my hie",965.26,967.96,asr,94,965.02,968.18
-085478-103,,eh is,eh is.,970.42,971.68,asr,19,970.18,973.07
-085478-104,,choud's,Choud's,974.44,974.74,asr,9,973.75,985.88
-085478-105,,nagh beagh kayt cha jinnagh ee cheet dys my hie dy akin mee,"nagh beagh kayt, cha jinnagh ee cheet dys my hie dy akin mee",985.51,990.34,asr,91,985.48,990.56
-085478-106,,mannagh bee as cha jinnagh ee cheet dys my hie dy akin ee,"mannagh bee, as cha jinnagh ee cheet dys my hie dy akin ee.",991.39,994.57,asr,84,991.18,994.79
-085478-107,,vel braar eck vel braar eck,Vel braar eck? Vel braar eck?,1005.16,1007.56,asr,86,997.69,1007.75
-085478-108,,myr ta nane eck cha nel mee er nakin eh,Myr ta nane eck? Cha nel mee er nakin eh.,1023.58,1028.05,asr,95,1023.37,1028.27
-085478-109,,my ta nane eck cha nel mee er nakin eh,"My ta nane eck, cha nel mee er nakin eh.",1029.49,1031.50,asr,91,1029.25,1031.72
-085478-110,,dy beagh braar echey,Dy beagh braar echey?,1043.44,1045.33,asr,86,1035.25,1045.55
-085478-111,,dy beagh braar echey broddey,Dy beagh braar echey broddey?,1045.96,1051.33,asr,95,1045.72,1051.55
-085478-112,,bee so strange dy,Bee so strange dy,1051.93,1062.19,asr,62,1051.75,1062.35
-085478-113,,dy beagh braar echey cha beagh eh cha quaagh,"dy beagh braar echey, cha beagh eh cha quaagh.",1062.07,1066.33,asr,92,1061.95,1066.61
-085478-114,,dy beagh braar echey cha beaghey quaagh,Dy beagh braar echey cha beaghey quaagh.,1067.83,1070.62,asr,85,1067.59,1070.84
-085478-115,,probably,Probably.,1075.63,1076.08,asr,86,1075.21,1087.34
-085478-116,,dy beagh braar echey graihagh,Dy beagh braar echey graihagh.,1087.03,1090.78,asr,79,1086.94,1092.86
-085478-117,,dy beagh braar echey t'eh licklee nagh beagh eh quaagh,Dy beagh braar echey. T'eh licklee. Nagh beagh eh quaagh.,1094.05,1096.96,asr,92,1093.84,1097.18
-085478-118,,pooar fastyr dy,Pooar fastyr dy,1102.66,1114.06,asr,44,1102.66,1114.25
-085478-119,,dy bee ny stappee dy beaghey ny stappee,dy bee ny stappee. Dy beaghey ny stappee.,1113.94,1117.66,asr,85,1113.85,1117.88
-085478-120,,if you were fastyr dy,If you were fastyr dy,1120.45,1135.45,asr,50,1120.36,1135.64
-085478-121,,dy bee eh ny stappee cha beagh shin anmagh,dy bee eh ny stappee. Cha beagh shin anmagh,1135.33,1139.62,asr,92,1135.24,1139.81
-085478-122,,dy beagh eh ny stappee cha beagh shin anmagh,dy beagh eh ny stappee. Cha beagh shin anmagh,1140.67,1143.25,asr,89,1140.43,1143.44
-085478-123,,mannagh beagh ad mannagh beagh eh dy moal,"mannagh beagh ad, mannagh beagh eh dy moal.",1157.11,1161.82,asr,90,1156.90,1162.04
-085478-124,,slow mannagh,"Slow, mannagh",1165.27,1176.61,asr,71,1164.97,1176.86
-085478-125,,cha beagh ad cha moal veagh shin ayns shen nish,cha beagh ad cha moal. Veagh shin ayns shen nish,1176.46,1180.63,asr,92,1176.46,1180.82
-085478-126,,mannagh beagh eh dy beagh shin aynshen nish,mannagh beagh eh dy beagh shin aynshen Nish.,1181.95,1184.50,asr,80,1181.74,1184.69
-085478-127,,ta orrym goll ta orrym goll,Ta orrym goll. Ta orrym goll.,1194.13,1196.62,asr,93,1193.89,1196.84
-085478-128,,hie oo goll nish,Hie oo goll nish.,1198.63,1206.37,asr,74,1198.42,1206.56
-085478-129,,goll nish sorry,"Goll nish. Sorry,",1207.09,1210.39,asr,89,1206.91,1210.58
-085478-130,,gow my leshtal ta orrym goll nish,"Gow my leshtal, ta orrym goll nish.",1218.25,1221.10,asr,96,1218.04,1221.29
-085478-131,,gow my leshtal ta orrym goll nish dy,"Gow my leshtal, ta orrym goll nish. Dy",1221.91,1227.97,asr,94,1221.67,1228.19
-085478-132,,feeagh orrym goll orrym goll,feeagh orrym goll. Orrym goll.,1236.34,1239.52,asr,87,1236.13,1239.77
-085478-133,,bee as atchim now churrym goll nish bee orrym,"Bee, as atchim. Now churrym goll nish. Bee orrym",1241.80,1252.30,asr,78,1241.80,1252.52
-085478-134,,goll nish dog,goll nish. Dog,1252.30,1257.52,asr,84,1252.12,1257.74
-085478-135,,veagh orrym goll nish dy beagh moddey aym,"veagh orrym goll nish. Dy beagh moddey aym,",1267.36,1270.42,asr,93,1267.12,1270.64
-085478-136,,beagh orrym goll nish dy beagh moddey aym,"Beagh orrym goll nish. Dy beagh moddey aym,",1271.29,1273.30,asr,86,1271.05,1273.49
-085478-137,,dob,Dob,1277.98,1278.28,asr,26,1276.60,1292.42
-085478-138,,chirrym goll nish dy beagh moddey aym,"chirrym goll nish. Dy beagh moddey aym,",1292.02,1294.84,asr,88,1292.02,1295.06
-085478-139,,agh cha nel goll nish dy beagh moddey aym cha nel enn aym,"agh cha nel goll nish. Dy beagh moddey aym, Cha nel enn aym",1295.65,1301.14,asr,87,1295.44,1301.33
-085478-140,,dy buy potatoes nagh,dy buy potatoes nagh,1305.34,1319.14,asr,32,1305.13,1319.36
-085478-141,,but kionnagh praaseyn nagh beagh ad kionnagh raaidyn,but kionnagh praaseyn. Nagh beagh ad kionnagh raaidyn,1320.01,1324.48,asr,85,1320.01,1324.70
-085478-142,,agh dy buy potatoes garden,agh dy buy potatoes garden?,1328.17,1331.35,asr,67,1328.17,1331.60
-085478-143,,nagh beagh oo kionnagh praaseyn mannagh beagh garey ayd,"Nagh beagh oo kionnagh praaseyn mannagh beagh garey ayd,",1343.35,1348.24,asr,87,1343.14,1348.46
-085478-144,,nagh beagh oyr kionnagh praaseyn mannagh beagh ayd,Nagh beagh oyr kionnagh praaseyn mannagh beagh ayd.,1349.32,1352.20,asr,87,1349.08,1352.39
-085478-145,,yes feeagh,"Yes, feeagh",1354.51,1357.84,asr,50,1354.30,1358.03
-085478-146,,veagh eh,veagh eh.,1358.68,1361.74,asr,66,1358.47,1361.96
-085478-147,,t'ou dy veagh,T'ou dy veagh,1363.06,1375.21,asr,43,1363.06,1375.40
-085478-148,,orrym kionnagh yn neesht,orrym. Kionnagh yn neesht.,1376.44,1378.69,asr,90,1376.23,1378.91
-085478-149,,veagh orrym kionnaghey yn neesht,Veagh orrym kionnaghey yn neesht.,1379.59,1382.44,asr,84,1379.35,1382.66
-085478-150,,ta mee my ayr ta mee my ayr obbee,"Ta mee my ayr, ta mee my ayr obbee.",1395.28,1398.91,asr,93,1395.04,1399.13
-085478-151,,say dy,Say dy,1401.25,1414.24,asr,46,1401.22,1414.37
-085478-152,,bee ny fir-obbee dy beign er obbee,bee ny fir-obbee. Dy beign er obbee,1414.36,1418.65,asr,85,1413.97,1418.84
-085478-153,,able to see mee dy,"able to see mee dy,",1424.05,1438.06,asr,53,1424.05,1438.34
-085478-154,,cha beagh oo abyl fakin nee,cha beagh oo abyl fakin nee,1440.43,1442.98,asr,90,1438.51,1443.23
-085478-155,,oo abyl fakin mee dy,oo abyl fakin mee dy,1445.98,1452.01,asr,83,1445.98,1452.20
-085478-156,,dy bee my ayr obbee cha beagh oo abyl fakin mee nish,"dy bee my ayr obbee. Cha beagh oo abyl fakin mee nish,",1464.19,1468.90,asr,91,1463.95,1469.09
-085478-157,,dy beeym er obbee cha beagh oo abyl fakin mee nish,"dy beeym er obbee. Cha beagh oo abyl fakin mee nish,",1469.86,1473.01,asr,93,1469.62,1473.20
-085478-158,,mannagh been mannagh beign my,"mannagh been, mannagh beign, my",1486.81,1490.65,asr,85,1486.60,1490.84
-085478-159,,probably mannagh,"probably, mannagh",1496.68,1510.84,asr,58,1496.14,1511.06
-085478-160,,been t'eh licklee dy bee my ven obbee,"been. T'eh licklee dy bee my ven obbee,",1510.96,1515.61,asr,88,1510.75,1515.83
-085478-161,,mannagh bee my t'eh licklee dy bee my ven obbee,"mannagh bee. My t'eh licklee, dy bee my ven obbee",1516.69,1519.90,asr,87,1516.45,1520.12
-085478-162,,eh dy beagh my,eh. Dy beagh my,1522.54,1537.63,asr,33,1522.27,1537.85
-085478-163,,my vraar ny fir-obbee dy beagh my vraar my ayr obbee,my vraar ny fir-obbee. Dy beagh my vraar my ayr obbee.,1537.45,1542.46,asr,90,1537.45,1542.65
-085478-164,,howl just say is my brooder was ayd hee bee yn jurby,"Howl Just say, is my brooder was ayd. Hee bee yn Jurby.",1544.98,1549.63,asr,66,1544.77,1549.85
-085478-165,,dy beagh my vraar ny fir-obbee,"Dy beagh my vraar ny fir-obbee,",1563.49,1565.86,asr,90,1563.25,1566.05
-085478-166,,cha bee ayns jurby dy beagh my vraar er obbee cha beaghey ayns jurby,Cha bee ayns Jurby. Dy beagh my vraar er obbee. Cha beaghey ayns Jurby.,1566.73,1573.42,asr,92,1566.73,1573.61
-085478-167,,bee,Bee.,1579.78,1579.99,asr,38,1577.89,1592.57
-085478-168,,dy beagh my vraar my ayr obbee,Dy beagh my vraar my ayr obbee.,1592.29,1594.36,asr,83,1592.17,1594.58
-085478-169,,t'eh licklee nagh beagh eh ayns jurby,T'eh licklee nagh beagh eh ayns Jurby.,1595.08,1597.69,asr,95,1594.84,1597.88
-085478-170,,dy beagh my vraar ny fir-obbee t'eh licklee nagh beaghey ayns jurby,"Dy beagh my vraar ny fir-obbee, t'eh licklee nagh beaghey ayns Jurby.",1598.92,1602.79,asr,92,1598.68,1603.01
-085478-171,,he probably bee yn jurby now dy,"He probably bee yn Jurby now, dy",1607.08,1620.73,asr,54,1606.87,1620.92
-085478-172,,dy beagh my vraar my ayr obbee,dy beagh my vraar my ayr obbee.,1620.64,1622.74,asr,80,1620.52,1622.99
-085478-173,,t'eh licklee nagh beagh eh ayns jurby nish,T'eh licklee nagh beagh eh ayns Jurby nish.,1623.55,1626.49,asr,94,1623.31,1626.68
-085478-174,,dy beagh my vraar ny fir-obbee t'eh licklee nagh beaghey ayns jurby nish,"Dy beagh my vraar ny fir-obbee, t'eh licklee nagh beaghey ayns Jurby nish.",1627.69,1631.53,asr,86,1627.45,1631.72
-085478-175,,cha nel fys aym as,"Cha nel fys aym, as",1638.55,1640.80,asr,91,1638.34,1640.99
-085478-176,,cha nel fys,"cha nel fys,",1652.50,1653.64,asr,87,1643.20,1653.83
-085478-177,,cha vel eh grianagh,cha vel eh grianagh,1653.43,1656.07,asr,64,1653.43,1656.32
-085478-178,,as vel eh grianagh day,as vel eh grianagh day.,1657.84,1663.78,asr,86,1657.66,1664.00
-085478-179,,cha nel fys aym grianagh jiu,Cha nel fys aym grianagh jiu,1675.09,1678.90,asr,95,1674.88,1679.12
-085478-180,,dy vel eh grianagh jiu day,dy vel eh grianagh jiu day,1680.52,1687.30,asr,89,1680.46,1687.52
-085478-181,,yesterday cha,yesterday. Cha,1689.10,1702.48,asr,48,1688.89,1702.79
-085478-182,,cha nel fys aym vel eh grianagh jiu,"cha nel fys aym, Vel eh grianagh jiu?",1702.39,1705.48,asr,90,1702.39,1705.73
-085478-183,,as cha nel fys aym row eh grianagh jeh,As cha nel fys aym row eh grianagh jeh?,1706.44,1709.71,asr,92,1706.44,1709.93
-085478-184,,cha vel eh grianagh jiu as cha row eh grianagh,"Cha vel eh grianagh jiu, As cha row eh grianagh",1711.15,1714.12,asr,94,1710.79,1714.31
-085478-185,,myr t'eh grianagh my t'eh grianagh,"myr t'eh grianagh, my t'eh grianagh.",1725.07,1727.74,asr,89,1717.90,1727.93
-085478-186,,if it's sunny grianagh,If it's Sunny Grianagh.,1730.59,1745.53,asr,66,1730.56,1745.75
-085478-187,,lhig dooin goll dys y gharey,Lhig dooin goll dys y gharey.,1746.19,1748.20,asr,92,1745.98,1748.42
-085478-188,,my t'eh grianagh lhig dooin goll dys y gharey,"My t'eh grianagh, lhig dooin goll dys y gharey.",1749.13,1751.29,asr,95,1748.92,1751.48
-085478-189,,how just say sunny,How just say Sunny,1752.85,1754.80,asr,80,1752.61,1755.02
-085478-190,,myr,Myr,1771.72,1772.05,asr,32,1756.03,1772.27
-085478-191,,bath t'eh grianagh lhig dooin goll dys y ghra dy chloie ping,bath t'eh grianagh. Lhig dooin goll dys y ghra dy chloie ping.,1771.87,1776.97,asr,91,1771.87,1777.16
-085478-192,,my t'eh grianagh lhig dooin goll dys y gharey dy chloie ping thom,"My t'eh grianagh, lhig dooin goll dys y gharey dy chloie ping. Thom.",1778.53,1781.83,asr,92,1778.32,1782.08
-085478-193,,dy beagh eh grianagh dy beagh eh grianagh,Dy beagh eh grianagh. Dy beagh eh grianagh.,1791.94,1796.05,asr,94,1791.73,1796.24
-085478-194,,bee yn ny goan,Bee yn ny goan.,1802.02,1802.86,asr,65,1799.98,1803.11
-085478-195,,dy beagh eh grianagh shin,Dy beagh eh grianagh shin.,1811.59,1814.62,asr,95,1811.32,1814.84
-085478-196,,dy beagh eh grianagh veagh shin ayns y gharey,Dy beagh eh grianagh Veagh shin ayns y gharey,1816.75,1818.97,asr,88,1816.51,1819.19
-085478-197,,sunny bee yn ny goan plaiynt ping thom,Sunny. Bee yn ny goan plaiynt Ping Thom.,1823.02,1826.02,asr,80,1823.02,1826.27
-085478-198,,dy beagh eh grianagh veagh shin ayns y gharey cloie ping,"Dy beagh eh grianagh, veagh shin ayns y gharey cloie ping.",1838.53,1843.00,asr,95,1838.29,1843.19
-085478-199,,dy beagh eh grianagh veagh shin ayns y gharey cloie,Dy beagh eh grianagh veagh shin ayns y gharey cloie,1844.68,1847.11,asr,83,1844.47,1847.33
-085478-200,,un plain ping thom eu dy,"un plain Ping Thom eu, dy",1852.33,1866.73,asr,35,1852.33,1866.92
-085478-201,,dy beagh eh grianagh sy gharey cloie ping nish,dy beagh eh grianagh sy gharey cloie ping nish.,1866.64,1871.89,asr,87,1866.52,1872.08
-085478-202,,dy beagh eh grianagh shin ayns y gharey,Dy beagh eh grianagh shin ayns y gharey,1873.12,1875.16,asr,96,1872.88,1875.32
-085478-203,,pon nish cha,pon nish. Cha,1875.73,1886.80,asr,80,1875.67,1887.02
-085478-204,,cha nel mee shickyr cha nel mee shickyr,cha nel mee shickyr. Cha nel mee shickyr.,1886.62,1889.20,asr,95,1886.62,1889.42
-085478-205,,cha nel mee shickyr bee eh ayns shen,Cha nel mee shickyr. Bee eh ayns shen.,1903.90,1907.23,asr,95,1903.90,1907.45
-085478-206,,cha nel mee shickyr eh,Cha nel mee shickyr eh.,1908.25,1912.21,asr,95,1908.01,1912.43
-085478-207,,cha nel,"Cha nel,",1925.35,1925.71,asr,26,1912.72,1925.72
-085478-208,,cha nel mee shickyr bee eh ayns shen agh,"Cha nel mee shickyr. Bee eh ayns shen, agh",1925.32,1928.62,asr,94,1925.32,1928.81
-085478-209,,cha nel mee shickyr nagh bee da,cha nel mee shickyr. Nagh bee da.,1929.91,1938.97,asr,90,1929.70,1939.19
-085478-210,,cha nel mee shickyr ayns shen,Cha nel mee shickyr ayns shen.,1949.26,1952.44,asr,96,1949.05,1952.66
-085478-211,,cha nel mee shickyr beaghey vel,Cha nel mee shickyr. Beaghey. Vel?,1953.40,1963.66,asr,91,1953.16,1963.88
-085478-212,,vel fys ayd vel fys ayd,Vel fys ayd? Vel fys ayd?,1963.48,1965.82,asr,82,1963.48,1966.04
-085478-213,,vel fys bee e churrym goaill arrane,Vel fys bee e churrym goaill arrane?,1984.75,1987.63,asr,93,1984.51,1987.85
-085478-214,,vel fys ayd orrym goaill arrane cha nel,"Vel fys ayd Orrym goaill arrane? Cha nel,",1988.47,1996.75,asr,94,1988.23,1996.97
-085478-215,,cha nel cha,Cha nel. Cha,1997.59,2015.05,asr,80,1997.38,2015.21
-085478-216,,cha nel agh dy beagh ort goaill arrane,"cha nel, agh dy beagh ort goaill arrane?",2014.81,2018.89,asr,77,2014.81,2019.11
-085478-217,,cha nel agh dy beagh ad goaill arrane,"Cha nel, agh dy beagh ad goaill arrane?",2019.58,2021.80,asr,86,2019.37,2022.05
-085478-218,,cha nel agh dy beagh,"Cha nel, agh dy beagh",2037.10,2039.35,asr,87,2036.89,2039.57
-085478-219,,balley yinnin goll thie,Balley Yinnin goll thie.,2039.86,2042.05,asr,85,2039.86,2042.27
-085478-220,,cha nel agh dy beagh ad goaill arrane yinnin goll thie,"Cha nel, agh dy beagh ad goaill arrane. Yinnin goll thie.",2042.98,2045.77,asr,93,2042.77,2045.99
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+085478-s001,,kys t'ou vees as trooid vershion,Kys t'ou vees as trooid vershion?,,0.93,2.91,asr,57,0.93,2.91
+085478-s002,,s eshyn,S eshyn.,,2.91,3.42,asr,32,2.91,3.42
+085478-s003,,keim kiare lessoon queig,"Keim, kiare lessoon queig.",,3.75,5.91,asr,96,3.75,5.91
+085478-s004,,"How would you say, it's hot?","How would you say, it's hot?",en,7.47,9.42,asr,,7.47,9.42
+085478-s005,,t'eh cheh t'eh cheh,"T'eh cheh, t'eh cheh.",,13.82,16.31,asr,70,13.82,16.31
+085478-s006,,"How would you say, it's hot and lax-y today?","How would you say, it's hot and lax-y today?",en,17.45,20.87,asr,,17.45,20.87
+085478-s007,,t'eh cheh ayns laksaa jiu,T'eh cheh ayns Laksaa Jiu?,,28.43,31.52,asr,82,28.43,31.52
+085478-s008,,t'eh cheh as laksaa jiu,"T'eh cheh, as Laksaa Jiu.",,32.67,33.87,asr,80,32.67,33.87
+085478-s009,,"How would you say, if it's hot in Laxey...","How would you say, if it's hot in Laxey...",en,35.76,38.52,asr,,35.76,38.52
+085478-s010,,myr te cheh ayns laksaa,"Myr te cheh ayns Laksaa,",,47.38,50.20,asr,92,47.38,50.20
+085478-s011,,my t'eh cheh ayns laksaa,My t'eh cheh ayns Laksaa,,51.18,52.35,asr,89,51.18,52.35
+085478-s012,,choud's eh,"choud's eh,",,53.48,54.32,asr,70,53.48,54.32
+085478-s013,,"If it's hot and laxy, we'll go to the beach.","If it's hot and laxy, we'll go to the beach.",en,55.08,58.17,asr,,55.08,58.17
+085478-s014,,my cheh ayns laksaa,"My cheh ayns Laksaa,",,67.69,69.91,asr,84,67.69,69.91
+085478-s015,,neemayd goll dys y traie,Neemayd goll dys y traie.,,70.60,72.58,asr,91,70.60,72.58
+085478-s016,,my t'eh cheh ayns laksaa neemayd goll dys y traie,"My t'eh cheh ayns Laksaa, Neemayd goll dys y traie.",,74.21,76.67,asr,96,74.21,76.67
+085478-s017,,"How would you say, if it's hot in Laxey, we'll go to the beach later.","How would you say, if it's hot in Laxey, we'll go to the beach later.",en,78.28,82.57,asr,,78.28,82.57
+085478-s018,,myr cheh ayns laksaa neemayd goll dys y traie ny sanmee,"Myr cheh ayns Laksaa, Neemayd goll dys y Traie ny Sanmee.",,91.43,96.32,asr,90,91.43,96.32
+085478-s019,,my t'eh cheh ayns laksaa neemayd goll dys y traie ny sanmee,"My t'eh cheh ayns Laksaa, Neemayd goll dys y traie ny Sanmee.",,97.97,100.73,asr,90,97.97,100.73
+085478-s020,,How would you say 'if it were hot'?,How would you say 'if it were hot'?,en,102.63,105.30,asr,,102.63,105.30
+085478-s021,,dy beagh eh cheh,"Dy beagh eh cheh,",,111.66,113.34,asr,92,111.66,113.34
+085478-s022,,dy beagh ad,dy beagh ad.,,114.14,114.68,asr,59,114.14,114.68
+085478-s023,,she,She.,,114.68,115.16,asr,20,114.68,115.16
+085478-s024,,"How would you say, if it were hot and lax-y?","How would you say, if it were hot and lax-y?",en,116.37,118.92,asr,,116.37,118.92
+085478-s025,,dy beagh eh cheh ayns laksaa,Dy beagh eh cheh ayns Laksaa.,,128.55,130.92,asr,89,128.55,130.92
+085478-s026,,dy beagh eh cheh ayns laksaa,Dy beagh eh cheh ayns Laksaa,,132.18,133.56,asr,85,132.18,133.56
+085478-s027,,choud's eh,choud's eh.,,135.34,136.18,asr,46,135.34,136.18
+085478-s028,,"If it were hot in Laxey, we'd go to the beach.","If it were hot in Laxey, we'd go to the beach.",en,137.07,140.13,asr,,137.07,140.13
+085478-s029,,dy beagh eh cheh ayns laksaa,"Dy beagh eh cheh ayns Laksaa,",,153.37,155.86,asr,93,153.37,155.86
+085478-s030,,yinnagh shin goll dys y traie,yinnagh shin goll dys y traie.,,156.75,159.15,asr,95,156.75,159.15
+085478-s031,,dy beagh eh cheh ayns laksaa yinnagh shin goll dys y traie,"Dy beagh eh cheh ayns Laksaa, yinnagh shin goll dys y traie.",,160.31,163.46,asr,92,160.31,163.46
+085478-s032,,"How would you say, if it were cold?","How would you say, if it were cold?",en,165.25,167.59,asr,,165.25,167.59
+085478-s033,,dy beagh eh feayr,"Dy beagh eh feayr,",,173.61,175.29,asr,86,173.61,175.29
+085478-s034,,dy beagh eh feayr,dy beagh eh feayr,,176.24,177.20,asr,81,176.24,177.20
+085478-s035,,choud's eh,"choud's eh,",,179.82,180.69,asr,60,179.82,180.69
+085478-s036,,"If it were cold, we wouldn't go.","If it were cold, we wouldn't go.",en,181.36,183.40,asr,,181.36,183.40
+085478-s037,,dy beagh eh feayr cha jinnagh shin goll,"Dy beagh eh feayr, cha jinnagh shin goll,",,192.30,195.66,asr,94,192.30,195.66
+085478-s038,,dy beagh eh feayr cha jinnagh shin goll,"Dy beagh eh feayr, cha jinnagh shin goll.",,196.59,198.54,asr,90,196.59,198.54
+085478-s039,,How would you say...,How would you say...,en,200.54,201.32,asr,,200.54,201.32
+085478-s040,,"If I were in Laxey,","If I were in Laxey,",en,202.26,203.19,asr,,202.26,203.19
+085478-s041,,dy bee ayns laksaa,"dy bee ayns Laksaa,",,214.31,216.23,asr,81,214.31,216.23
+085478-s042,,dy bee ayns laksaa,Dy bee ayns Laksaa.,,217.40,218.36,asr,66,217.40,218.36
+085478-s043,,"How would you say, if I were in Laxey, I'd visit him?","How would you say, if I were in Laxey, I'd visit him?",en,219.87,223.13,asr,,219.87,223.13
+085478-s044,,dy bee ayns laksaa,Dy bee ayns Laksaa.,,233.76,235.44,asr,69,233.76,235.44
+085478-s045,,yinnin cur shilley er,Yinnin cur shilley er.,,236.29,238.03,asr,94,236.29,238.03
+085478-s046,,dy bee neesht,Dy bee neesht.,,239.09,239.60,asr,64,239.09,239.60
+085478-s047,,laksaa yinnin cur shilley er,"Laksaa, Yinnin cur shilley er.",,239.60,241.44,asr,92,239.60,241.44
+085478-s048,,how would you say,how would you say,en,243.19,244.12,asr,,243.19,244.12
+085478-s049,,"If I were in Laxey, I'd visit your dad.","If I were in Laxey, I'd visit your dad.",en,245.25,247.95,asr,,245.25,247.95
+085478-s050,,dy bee ayns laksaa,"Dy bee ayns Laksaa,",,260.94,262.56,asr,78,260.94,262.56
+085478-s051,,yinnin cur shilley er dty yishag,"Yinnin, cur shilley er dty Yishag",,263.50,266.05,asr,94,263.50,266.05
+085478-s052,,dy been ayns laksaa,dy been ayns Laksaa.,,267.23,268.37,asr,82,267.23,268.37
+085478-s053,,yinnin cur shilley er dty yishag,"Yinnin, cur shilley er dty Yishag.",,268.64,270.29,asr,96,268.64,270.29
+085478-s054,,"How would you say, if I were called...","How would you say, if I were called...",en,272.35,274.72,asr,,272.35,274.72
+085478-s055,,dy been feayr,"Dy been feayr,",,279.85,281.26,asr,82,279.85,281.26
+085478-s056,,dy been feayr,dy been feayr.,,282.42,283.35,asr,69,282.42,283.35
+085478-s057,,how would you say,how would you say,en,286.62,287.52,asr,,286.62,287.52
+085478-s058,,If I were called...,If I were called...,en,288.22,289.45,asr,,288.22,289.45
+085478-s059,,I wouldn't go out.,I wouldn't go out.,en,290.07,291.21,asr,,290.07,291.21
+085478-s060,,dy been feayr,Dy been feayr.,,298.28,299.57,asr,74,298.28,299.57
+085478-s061,,cha jinnin goll magh,"Cha jinnin goll magh,",,300.08,301.73,asr,96,300.08,301.73
+085478-s062,,dy been feayr cha jinnin goll magh,"dy been feayr, cha jinnin goll magh.",,302.95,305.08,asr,87,302.95,305.08
+085478-s063,,"How would you say, if it isn't cold?","How would you say, if it isn't cold?",en,307.24,309.94,asr,,307.24,309.94
+085478-s064,,mannagh vel eh feayr,"Mannagh vel eh feayr,",,318.50,320.71,asr,92,318.50,320.71
+085478-s065,,mannagh vel eh feayr,mannagh vel eh feayr,,321.62,322.70,asr,86,321.62,322.70
+085478-s066,,choud's eh,choud's eh.,,324.20,325.07,asr,36,324.20,325.07
+085478-s067,,"If it isn't cold in Peel,","If it isn't cold in Peel,",en,326.13,327.57,asr,,326.13,327.57
+085478-s068,,mannagh vel eh feayr ayns purt ny hinshey,Mannagh vel eh feayr ayns Purt ny Hinshey?,,334.76,338.00,asr,92,334.76,338.00
+085478-s069,,mannagh vel eh feayr ayns purt ny hinshey,Mannagh vel eh feayr ayns Purt ny Hinshey,,339.46,341.38,asr,95,339.46,341.38
+085478-s070,,choud's sea,choud's sea?,mixed,342.83,343.70,asr,36,342.83,343.70
+085478-s071,,"If it isn't cold in Peel, they'll go to the castle.","If it isn't cold in Peel, they'll go to the castle.",en,344.43,347.61,asr,,344.43,347.61
+085478-s072,,mannagh vel eh feayr ayns purt ny hinshey nee ad goll dys y chashtal,"Mannagh vel eh feayr ayns Purt ny Hinshey, nee ad goll dys y Chashtal?",,358.42,364.18,asr,96,358.42,364.18
+085478-s073,,mannagh vel eh feayr as purt ny hinshey goll dys y chashtal,Mannagh vel eh feayr as Purt ny Hinshey goll dys y Chashtal.,,366.42,369.36,asr,96,366.42,369.36
+085478-s074,,"How would you say,","How would you say,",en,371.03,371.90,asr,,371.03,371.90
+085478-s075,,"If it isn't cold and pale, they'll go to the castle later.","If it isn't cold and pale, they'll go to the castle later.",en,372.52,375.50,asr,,372.52,375.50
+085478-s076,,mannagh vel eh feayr ayns purt ny hinshey nee ad goll dys y chashtal ny sanmee,Mannagh vel eh feayr ayns Purt ny Hinshey nee ad goll dys y Chashtal ny sanmee.,,388.11,394.44,asr,91,388.11,394.44
+085478-s077,,mannagh vel eh feayr as purt ny hinshey goll dys y chashtal ny sanmee,Mannagh vel eh feayr as Purt ny Hinshey goll dys y Chashtal ny sanmee?,,395.56,398.89,asr,92,395.56,398.89
+085478-s078,,How would you say if it weren't cold?,How would you say if it weren't cold?,en,402.35,405.11,asr,,402.35,405.11
+085478-s079,,mannagh bee eh feayr,"Mannagh bee eh feayr,",,412.69,415.30,asr,88,412.69,415.30
+085478-s080,,mannagh beagh eh feayr,"mannagh beagh eh feayr,",,416.24,417.47,asr,66,416.24,417.47
+085478-s081,,"How would you say, if it weren't cold,","How would you say, if it weren't cold,",en,419.85,422.76,asr,,419.85,422.76
+085478-s082,,We'd be on Douglas Beach,We'd be on Douglas Beach,en,423.35,424.88,asr,,423.35,424.88
+085478-s083,,mannagh beagh eh feayr veagh shin er traie ghoolish,"Mannagh beagh eh feayr, veagh shin er Traie Ghoolish.",,435.58,441.19,asr,96,435.58,441.19
+085478-s084,,mannagh beagh y phooar veagh shin er traie ghoolish,Mannagh beagh y phooar veagh shin er Traie Ghoolish.,,442.58,445.43,asr,91,442.58,445.43
+085478-s085,,"How would you say, if it weren't cold, we'd be on Douglas Beach now?","How would you say, if it weren't cold, we'd be on Douglas Beach now?",en,446.87,450.68,asr,,446.87,450.68
+085478-s086,,mannagh beagh eh feayr veagh shin er traie ghoolish nish,"Mannagh beagh eh feayr, veagh shin er Traie Ghoolish nish,",,461.30,466.88,asr,96,461.30,466.88
+085478-s087,,mannagh beagh y phooar veagh shin er traie ghoolish nish,Mannagh beagh y phooar veagh shin er Traie Ghoolish nish.,,467.70,470.76,asr,95,467.70,470.76
+085478-s088,,how would you say,how would you say,en,472.97,473.93,asr,,472.97,473.93
+085478-s089,,If I weren't rich...,If I weren't rich...,en,474.69,476.22,asr,,474.69,476.22
+085478-s090,,mannagh beign berchagh,"Mannagh beign berchagh,",,485.24,487.85,asr,77,485.24,487.85
+085478-s091,,mannagh beign berchagh,mannagh beign berchagh.,,488.44,489.94,asr,89,488.44,489.94
+085478-s092,,"How would you say, if I weren't rich, I wouldn't shop?","How would you say, if I weren't rich, I wouldn't shop?",en,491.37,495.18,asr,,491.37,495.18
+085478-s093,,mannagh beign berchagh cha jinnin shappal,"Mannagh beign berchagh, cha jinnin shappal.",,505.72,509.89,asr,89,505.72,509.89
+085478-s094,,mannagh beign berchagh cha jeanym shappal,"Mannagh beign berchagh, cha jeanym shappal.",,510.72,513.03,asr,94,510.72,513.03
+085478-s095,,"How would you say, if I weren't rich, I wouldn't shop in MSS?","How would you say, if I weren't rich, I wouldn't shop in MSS?",en,514.64,519.59,asr,,514.64,519.59
+085478-s096,,mannagh beign berchagh,"Mannagh beign berchagh,",,531.73,533.89,asr,80,531.73,533.89
+085478-s097,,cha jinnin shappal ayns ms,Cha jinnin shappal ayns Ms.,,534.40,537.52,asr,92,534.40,537.52
+085478-s098,,mannagh beign berchagh cha jeanym shappal ayns ms,"Mannagh beign berchagh, cha jeanym shappal ayns Ms.",,538.48,541.33,asr,94,538.48,541.33
+085478-s099,,"How would you say, if you were poor?","How would you say, if you were poor?",en,542.73,544.80,asr,,542.73,544.80
+085478-s100,,dy beagh oo boght,"Dy beagh oo boght,",,551.98,553.48,asr,92,551.98,553.48
+085478-s101,,dy beagh oo boght,dy beagh oo boght.,,554.59,555.61,asr,91,554.59,555.61
+085478-s102,,"How would you say, if you were poor, would you work?","How would you say, if you were poor, would you work?",en,557.80,562.06,asr,,557.80,562.06
+085478-s103,,dy beagh oo boght,"Dy beagh oo boght,",,570.97,572.56,asr,91,570.97,572.56
+085478-s104,,jinnagh oo gobbragh,jinnagh oo gobbragh.,,573.16,574.54,asr,92,573.16,574.54
+085478-s105,,dy beagh oo jinnagh oo gobbragh,"Dy beagh oo, jinnagh oo gobbragh.",,575.74,577.90,asr,95,575.74,577.90
+085478-s106,,"How would you ask, if you were poor, would you work for my brother?","How would you ask, if you were poor, would you work for my brother?",en,579.96,584.04,asr,,579.96,584.04
+085478-s107,,dy beagh oo boght,"Dy beagh oo boght,",,595.06,596.35,asr,88,595.06,596.35
+085478-s108,,jinnagh oo gobbragh son my vraar,jinnagh oo gobbragh son my vraar.,,596.97,599.19,asr,92,596.97,599.19
+085478-s109,,dy beagh oo boght jinnagh oo gobbragh son my vraar,"Dy beagh oo boght, jinnagh oo gobbragh son my vraar.",,600.56,603.20,asr,95,600.56,603.20
+085478-s110,,"How would you say, if I were poor...","How would you say, if I were poor...",en,604.82,606.74,asr,,604.82,606.74
+085478-s111,,da been boght,"Da been boght,",,615.90,617.31,asr,58,615.90,617.31
+085478-s112,,dy been boght,dy been boght.,,618.24,619.20,asr,46,618.24,619.20
+085478-s113,,"How would you say, if I were poor, I would work for anyone?","How would you say, if I were poor, I would work for anyone?",en,621.32,625.04,asr,,621.32,625.04
+085478-s114,,dy been boght,Dy been boght.,,636.76,638.02,asr,77,636.76,638.02
+085478-s115,,yinnin gobbragh son peiagh erbee,"Yinnin gobbragh son peiagh erbee,",,638.50,641.14,asr,96,638.50,641.14
+085478-s116,,dy been yinnin gobbragh son peiagh erbee,"dy been, yinnin gobbragh son peiagh erbee.",,641.99,644.80,asr,91,641.99,644.80
+085478-s117,,"How would you ask, what would you buy?","How would you ask, what would you buy?",en,646.78,650.09,asr,,646.78,650.09
+085478-s118,,cre yinnagh oo kionnagh,Cre yinnagh oo kionnagh?,,658.45,660.88,asr,88,658.45,660.88
+085478-s119,,cre yinnagh oo kionnagh,Cre yinnagh oo kionnagh?,,661.75,662.98,asr,93,661.75,662.98
+085478-s120,,"How would you ask, what would you buy if you were rich?","How would you ask, what would you buy if you were rich?",en,664.34,668.77,asr,,664.34,668.77
+085478-s121,,cre yinnagh oo kionnagh,Cre yinnagh oo kionnagh?,,679.18,681.13,asr,93,679.18,681.13
+085478-s122,,dy beagh oo berchagh,Dy beagh oo berchagh?,,681.71,683.57,asr,93,681.71,683.57
+085478-s123,,cre yinnagh oo kionnagh,Cre yinnagh oo kionnagh?,,684.67,685.75,asr,90,684.67,685.75
+085478-s124,,dy beagh oo berchagh,Dy beagh oo berchagh?,,685.78,686.95,asr,96,685.78,686.95
+085478-s125,,How would you answer?,How would you answer?,en,688.62,689.46,asr,,688.62,689.46
+085478-s126,,I'd buy two dogs.,I'd buy two dogs.,en,689.90,691.23,asr,,689.90,691.23
+085478-s127,,yinnin kionnagh daa voddey,Yinnin kionnagh daa voddey.,,698.77,700.96,asr,90,698.77,700.96
+085478-s128,,yinnin kionnagh daa voddey,Yinnin kionnagh daa voddey.,,702.06,703.62,asr,92,702.06,703.62
+085478-s129,,"How would you say, I'd buy two dogs if I were rich?","How would you say, I'd buy two dogs if I were rich?",en,705.03,708.54,asr,,705.03,708.54
+085478-s130,,yinnin kionnagh daa voddey dy beign berchagh,"Yinnin kionnagh, daa voddey dy beign berchagh.",,717.75,721.56,asr,86,717.75,721.56
+085478-s131,,yinnin kionnagh daa voddey dy beign berchagh,Yinnin kionnagh daa voddey dy beign berchagh.,,722.38,724.84,asr,95,722.38,724.84
+085478-s132,,How would you say?,How would you say?,en,726.15,726.87,asr,,726.15,726.87
+085478-s133,,He has a dog.,He has a dog.,en,727.46,728.27,asr,,727.46,728.27
+085478-s134,,ta moddey echey,Ta moddey echey.,,734.29,735.70,asr,76,734.29,735.70
+085478-s135,,ta moddey echey,Ta moddey echey.,,736.51,737.26,asr,73,736.51,737.26
+085478-s136,,Just say,Just say,en,739.23,739.92,asr,76,739.23,739.92
+085478-s137,,"If he has a dog,","If he has a dog,",en,740.74,741.67,asr,,740.74,741.67
+085478-s138,,mac echey,mac echey.,,748.43,750.35,asr,92,748.43,750.35
+085478-s139,,my ta moddey echey,My ta moddey echey.,,750.83,751.94,asr,82,750.83,751.94
+085478-s140,,How would you say?,How would you say?,en,753.41,753.99,asr,,753.41,753.99
+085478-s141,,"If he's got a dog, I don't know where it is.","If he's got a dog, I don't know where it is.",en,755.42,757.91,asr,,755.42,757.91
+085478-s142,,myr ta moddey echey,"Myr ta moddey echey,",,769.82,771.56,asr,52,769.82,771.56
+085478-s143,,cha nel fys aym c'raad t'eh,"cha nel fys aym c'raad t'eh,",,772.20,774.21,asr,81,772.20,774.21
+085478-s144,,my ta moddey echey as c'raad t'eh,"my ta moddey echey, As c'raad t'eh?",,775.69,777.64,asr,78,775.69,777.64
+085478-s145,,"I would just say,","I would just say,",en,779.16,779.85,asr,,779.16,779.85
+085478-s146,,"If he's got a dog, I don't know where it is now.","If he's got a dog, I don't know where it is now.",en,780.83,783.11,asr,,780.83,783.11
+085478-s147,,myr ta moddey echey,"Myr ta moddey echey,",,792.88,794.57,asr,80,792.88,794.57
+085478-s148,,cha nel fys aym c'raad t'eh nish,"cha nel fys aym c'raad t'eh nish,",,795.17,797.63,asr,95,795.17,797.63
+085478-s149,,my ta moddey echey as c'red t'eh nish,"my ta moddey echey, As c'red t'eh nish?",,798.42,800.97,asr,84,798.42,800.97
+085478-s150,,Just say,Just say,en,802.71,803.31,asr,76,802.71,803.31
+085478-s151,,If he had a dog.,If he had a dog.,en,804.49,805.54,asr,,804.49,805.54
+085478-s152,,If he were to have a dog.,If he were to have a dog.,en,806.30,807.62,asr,,806.30,807.62
+085478-s153,,dy beagh moddey echey,"Dy beagh moddey echey,",,817.17,818.91,asr,92,817.17,818.91
+085478-s154,,dy beagh moddey echey,Dy beagh moddey echey.,,820.00,821.32,asr,91,820.00,821.32
+085478-s155,,How would you say,How would you say,en,823.40,824.18,asr,,823.40,824.18
+085478-s156,,"If he had a dog,","If he had a dog,",en,824.81,825.95,asr,,824.81,825.95
+085478-s157,,I wouldn't know.,I wouldn't know.,en,826.65,827.79,asr,,826.65,827.79
+085478-s158,,dy beagh moddey echey,Dy beagh moddey echey.,,839.33,840.88,asr,96,839.33,840.88
+085478-s159,,cha beagh fys aym,Cha beagh fys aym,,841.39,842.50,asr,91,841.39,842.50
+085478-s160,,dy beagh moddey echey cha beagh fys aym,"dy beagh moddey echey, Cha beagh fys aym",,843.39,845.25,asr,84,843.39,845.25
+085478-s161,,chouds eh,"chouds eh,",,846.79,847.57,asr,64,846.79,847.57
+085478-s162,,"If he had a dog,","If he had a dog,",en,848.20,849.34,asr,,848.20,849.34
+085478-s163,,I wouldn't know where it was.,I wouldn't know where it was.,en,850.02,851.46,asr,,850.02,851.46
+085478-s164,,dy beagh moddey echey,"Dy beagh moddey echey,",,864.28,865.72,asr,94,864.28,865.72
+085478-s165,,cha beagh fys aym cre v'eh,"cha beagh fys aym cre v'eh,",,866.41,868.63,asr,91,866.41,868.63
+085478-s166,,dy beagh moddey echey,dy beagh moddey echey.,,869.60,870.68,asr,92,869.60,870.68
+085478-s167,,cha beagh fys aym c'raad v'eh,Cha beagh fys aym c'raad v'eh.,,870.71,872.18,asr,82,870.71,872.18
+085478-s168,,"How would you say, if he had a dog, I wouldn't know where it was now.","How would you say, if he had a dog, I wouldn't know where it was now.",en,873.80,877.67,asr,,873.80,877.67
+085478-s169,,dy beagh moddey echey cha beagh fys aym cre nish,"Dy beagh moddey echey, Cha beagh fys aym cre nish",,891.94,896.35,asr,94,891.94,896.35
+085478-s170,,dy beagh moddey echey,dy beagh moddey echey.,,897.50,898.52,asr,96,897.50,898.52
+085478-s171,,cha beagh fys aym cre v'eh nish,Cha beagh fys aym cre v'eh nish.,,898.55,900.29,asr,91,898.55,900.29
+085478-s172,,How would you say,How would you say,en,901.71,902.58,asr,,901.71,902.58
+085478-s173,,"If I didn't have a cat, if I weren't to have a cat.","If I didn't have a cat, if I weren't to have a cat.",en,904.06,907.75,asr,,904.06,907.75
+085478-s174,,mannagh beagh mannagh beagh kayt aym,"Mannagh beagh, mannagh beagh kayt aym.",,917.07,921.30,asr,94,917.07,921.30
+085478-s175,,"How would you say, if I didn't have a cat, she wouldn't come?","How would you say, if I didn't have a cat, she wouldn't come?",en,922.89,926.07,asr,,922.89,926.07
+085478-s176,,mannagh beagh kayt cha jinnagh ee cheet,"Mannagh beagh kayt, cha jinnagh ee cheet.",,936.09,939.66,asr,95,936.09,939.66
+085478-s177,,mannagh beagh kayt cha jinnagh ee cheet,"Mannagh beagh kayt, cha jinnagh ee cheet.",,940.27,942.46,asr,92,940.27,942.46
+085478-s178,,"How would you say, if I didn't have a cat, she wouldn't come to my house?","How would you say, if I didn't have a cat, she wouldn't come to my house?",en,944.16,949.02,asr,,944.16,949.02
+085478-s179,,mannagh beagh kayt cha jinnagh ee cheet dys my hie,"Mannagh beagh kayt, cha jinnagh ee cheet dys my hie,",,960.05,964.34,asr,95,960.05,964.34
+085478-s180,,mannagh beagh kayt cha jinnagh ee cheet dys my hie,"Mannagh beagh kayt, cha jinnagh ee cheet dys my hie.",,965.26,967.96,asr,94,965.26,967.96
+085478-s181,,How would you say,How would you say,en,969.74,970.54,asr,,969.74,970.54
+085478-s182,,"If I didn't have a cat,","If I didn't have a cat,",en,971.59,972.85,asr,,971.59,972.85
+085478-s183,,She wouldn't come to my house to see me.,She wouldn't come to my house to see me.,en,973.50,975.30,asr,,973.50,975.30
+085478-s184,,mannagh beagh kayt cha jinnagh ee cheet dys my hie dy akin mee,"Mannagh beagh kayt, cha jinnagh ee cheet dys my hie dy akin mee,",,985.29,990.33,asr,97,985.29,990.33
+085478-s185,,mannagh beagh cha jinnagh ee cheet dys my hie dy akin mee,Mannagh beagh cha jinnagh ee cheet dys my hie dy akin mee.,,991.40,994.58,asr,92,991.40,994.58
+085478-s186,,"How would you ask, does she have a brother?","How would you ask, does she have a brother?",en,996.77,999.17,asr,,996.77,999.17
+085478-s187,,vel braar eck,Vel braar eck?,,1005.12,1006.32,asr,93,1005.12,1006.32
+085478-s188,,vel braar,Vel braar?,,1006.65,1007.16,asr,62,1006.65,1007.16
+085478-s189,,how would you say,how would you say,en,1008.86,1009.70,asr,,1008.86,1009.70
+085478-s190,,"If she has one,","If she has one,",en,1010.62,1011.82,asr,,1010.62,1011.82
+085478-s191,,I haven't seen him.,I haven't seen him.,en,1012.56,1013.49,asr,,1012.56,1013.49
+085478-s192,,myr ta nane eh,"Myr ta nane eh,",,1023.58,1025.20,asr,67,1023.58,1025.20
+085478-s193,,cha nel mee er nakin eh,"Cha nel mee er nakin eh,",,1026.16,1028.06,asr,95,1026.16,1028.06
+085478-s194,,my ta nane eck cha nel mee er nakin eh,"My ta nane eck, cha nel mee er nakin eh.",,1029.49,1031.50,asr,78,1029.49,1031.50
+085478-s195,,How would you say?,How would you say?,en,1033.20,1034.40,asr,,1033.20,1034.40
+085478-s196,,If he had a brother.,If he had a brother.,en,1035.26,1036.58,asr,,1035.26,1036.58
+085478-s197,,dy beagh braar echey,"Dy beagh braar echey,",,1043.46,1045.32,asr,84,1043.46,1045.32
+085478-s198,,dy beagh braar echey,dy beagh braar echey.,,1045.94,1047.14,asr,92,1045.94,1047.14
+085478-s199,,How would you say?,How would you say?,en,1049.07,1049.85,asr,,1049.07,1049.85
+085478-s200,,"If he had a brother, he wouldn't be so strange.","If he had a brother, he wouldn't be so strange.",en,1050.33,1053.15,asr,,1050.33,1053.15
+085478-s201,,dy beagh braar echey,"Dy beagh braar echey,",,1062.08,1063.66,asr,83,1062.08,1063.66
+085478-s202,,cha beagh eh cho quaagh,Cha beagh eh cho quaagh,,1064.36,1066.34,asr,82,1064.36,1066.34
+085478-s203,,dy beagh gra echey cha beaghey quaagh,"dy beagh gra echey, cha beaghey quaagh.",,1067.83,1070.62,asr,88,1067.83,1070.62
+085478-s204,,"How would you say, if he had a brother, he probably wouldn't be so strange.","How would you say, if he had a brother, he probably wouldn't be so strange.",en,1072.98,1077.48,asr,,1072.98,1077.48
+085478-s205,,dy beagh braar echey,Dy beagh braar echey.,,1087.05,1088.61,asr,74,1087.05,1088.61
+085478-s206,,t'eh licklee nagh beagh eh quaagh,"T'eh licklee, nagh beagh eh quaagh.",,1089.36,1092.65,asr,85,1089.36,1092.65
+085478-s207,,dy beagh braar echey t'eh licklee nagh beagh eh quaagh,"Dy beagh braar echey, T'eh licklee, nagh beagh eh quaagh.",,1094.05,1096.96,asr,86,1094.05,1096.96
+085478-s208,,How would you say...,How would you say...,en,1099.90,1100.77,asr,,1099.90,1100.77
+085478-s209,,if he were faster.,if he were faster.,en,1102.30,1103.53,asr,,1102.30,1103.53
+085478-s210,,dy bee eh ny stappee,"Dy bee eh ny stappee,",,1113.95,1115.78,asr,85,1113.95,1115.78
+085478-s211,,dy beagh eh ny stappee,dy beagh eh ny stappee.,,1116.51,1117.65,asr,81,1116.51,1117.65
+085478-s212,,how would you say,how would you say,en,1119.00,1119.72,asr,,1119.00,1119.72
+085478-s213,,"If he were faster, we wouldn't be so late.","If he were faster, we wouldn't be so late.",en,1120.46,1123.10,asr,,1120.46,1123.10
+085478-s214,,dy bee eh ny stappee,Dy bee eh ny stappee.,,1135.33,1137.10,asr,87,1135.33,1137.10
+085478-s215,,cha beagh shin anmagh,Cha beagh shin anmagh,,1137.64,1139.62,asr,96,1137.64,1139.62
+085478-s216,,dy beagh eh ny stappee erbee agh shin anmagh,dy beagh eh ny stappee erbee agh shin anmagh.,,1140.66,1143.24,asr,90,1140.66,1143.24
+085478-s217,,"How would you say, if they weren't so slow?","How would you say, if they weren't so slow?",en,1145.27,1147.94,asr,,1145.27,1147.94
+085478-s218,,mannagh beagh ad cha moal,Mannagh beagh ad cha moal,,1157.12,1159.55,asr,94,1157.12,1159.55
+085478-s219,,mannagh beagh eh dy moal,mannagh beagh eh dy moal.,,1160.44,1161.82,asr,89,1160.44,1161.82
+085478-s220,,"How would you say, if they weren't so slow, we'd be there now?","How would you say, if they weren't so slow, we'd be there now?",en,1163.23,1167.10,asr,,1163.23,1167.10
+085478-s221,,mannagh beagh ad cha moal,Mannagh beagh ad cha moal.,,1175.82,1178.31,asr,95,1175.82,1178.31
+085478-s222,,veagh shin ayns shen nish,"Veagh shin ayns shen nish,",,1178.88,1180.62,asr,95,1178.88,1180.62
+085478-s223,,mannagh beagh eh dy beagh shin ayns shen nish,mannagh beagh eh dy beagh shin ayns shen nish.,,1181.95,1184.51,asr,85,1181.95,1184.51
+085478-s224,,"How do you say, I have to go?","How do you say, I have to go?",en,1186.53,1187.94,asr,,1186.53,1187.94
+085478-s225,,ta orrym goll,Ta orrym goll.,,1194.13,1195.33,asr,93,1194.13,1195.33
+085478-s226,,ta orrym goll,Ta orrym goll.,,1195.90,1196.62,asr,95,1195.90,1196.62
+085478-s227,,"How would you say, I have to go now?","How would you say, I have to go now?",en,1197.97,1199.50,asr,,1197.97,1199.50
+085478-s228,,ta orrym goll nish,Ta orrym goll nish.,,1204.80,1206.36,asr,92,1204.80,1206.36
+085478-s229,,goll nish,Goll nish.,,1207.08,1207.80,asr,96,1207.08,1207.80
+085478-s230,,"How would you say, sorry, I have to go now?","How would you say, sorry, I have to go now?",en,1209.19,1211.35,asr,,1209.19,1211.35
+085478-s231,,gow my leshtal,"Gow my leshtal,",,1218.26,1219.13,asr,97,1218.26,1219.13
+085478-s232,,ta orrym goll nish,ta orrym goll nish.,,1219.83,1221.09,asr,94,1219.83,1221.09
+085478-s233,,gow my leshtal ta orrym goll nish,"Gow my leshtal, ta orrym goll nish.",,1221.91,1223.47,asr,93,1221.91,1223.47
+085478-s234,,How would you say,How would you say,en,1225.21,1226.20,asr,,1225.21,1226.20
+085478-s235,,I'd have to go.,I'd have to go.,en,1227.16,1228.06,asr,,1227.16,1228.06
+085478-s236,,veagh orrym goll,"Veagh orrym goll,",,1236.27,1237.83,asr,88,1236.27,1237.83
+085478-s237,,chirrym goll,Chirrym goll.,,1238.74,1239.52,asr,49,1238.74,1239.52
+085478-s238,,"How would you say, I'd have to go now?","How would you say, I'd have to go now?",en,1240.87,1242.88,asr,,1240.87,1242.88
+085478-s239,,leah orrym goll nish,Leah orrym goll nish.,,1249.72,1251.38,asr,87,1249.72,1251.38
+085478-s240,,orrym goll nish,Orrym goll nish.,,1252.01,1253.06,asr,95,1252.01,1253.06
+085478-s241,,"Howl, just say,","Howl, just say,",en,1254.07,1255.00,asr,66,1254.07,1255.00
+085478-s242,,I'd have to go now if I had a dog.,I'd have to go now if I had a dog.,en,1255.61,1257.53,asr,,1255.61,1257.53
+085478-s243,,veagh orrym goll nish,Veagh orrym goll nish.,,1267.38,1269.00,asr,90,1267.38,1269.00
+085478-s244,,dy beagh moddey aym,Dy beagh moddey aym.,,1269.15,1270.41,asr,90,1269.15,1270.41
+085478-s245,,veagh orrym goll nish,Veagh orrym goll nish.,,1271.31,1272.27,asr,71,1271.31,1272.27
+085478-s246,,dy beagh moddey aym,Dy beagh moddey aym.,,1272.27,1273.29,asr,96,1272.27,1273.29
+085478-s247,,"How would you say, ""I'd have to go now if I had a dog, but I don't have one""?","How would you say, ""I'd have to go now if I had a dog, but I don't have one""?",en,1274.94,1279.65,asr,,1274.94,1279.65
+085478-s248,,veagh orrym goll nish,Veagh orrym goll nish.,,1291.88,1293.47,asr,94,1291.88,1293.47
+085478-s249,,dy beagh moddey aym,Dy beagh moddey aym.,,1293.53,1294.82,asr,95,1293.53,1294.82
+085478-s250,,cha nel nane aym,"Cha nel nane aym,",,1295.87,1296.83,asr,65,1295.87,1296.83
+085478-s251,,t'eh orrym goll nish,T'eh orrym goll nish.,,1298.07,1299.00,asr,80,1298.07,1299.00
+085478-s252,,dy beagh moddey aym cha nel enney,"Dy beagh moddey aym, Cha nel enney.",,1299.00,1300.98,asr,88,1299.00,1300.98
+085478-s253,,How would you ask,How would you ask,en,1302.80,1303.67,asr,,1302.80,1303.67
+085478-s254,,Wouldn't you have to buy potatoes?,Wouldn't you have to buy potatoes?,en,1304.36,1306.82,asr,,1304.36,1306.82
+085478-s255,,nagh bee eh,Nagh bee eh?,,1318.64,1319.54,asr,74,1318.64,1319.54
+085478-s256,,kionnagh praaseyn,"Kionnagh praaseyn,",,1320.26,1321.46,asr,95,1320.26,1321.46
+085478-s257,,nagh beagh oyr kionnagh praaseyn,"Nagh beagh oyr, kionnagh praaseyn.",,1322.85,1324.47,asr,77,1322.85,1324.47
+085478-s258,,how would you say,how would you say,en,1326.14,1326.98,asr,,1326.14,1326.98
+085478-s259,,Wouldn't you have to buy potatoes if you didn't have a garden?,Wouldn't you have to buy potatoes if you didn't have a garden?,en,1327.62,1331.37,asr,,1327.62,1331.37
+085478-s260,,nagh beagh oo kionnagh praaseyn mannagh beagh garey ayd,"Nagh beagh oo kionnagh praaseyn, mannagh beagh garey ayd,",,1343.34,1348.26,asr,89,1343.34,1348.26
+085478-s261,,nagh beagh oyr kionnagh praaseyn mannagh beagh ayd,Nagh beagh oyr kionnagh praaseyn mannagh beagh ayd.,,1349.30,1352.17,asr,81,1349.30,1352.17
+085478-s262,,How would you answer yes?,How would you answer yes?,en,1353.67,1354.99,asr,,1353.67,1354.99
+085478-s263,,veagh veagh,Veagh veagh.,,1357.39,1359.19,asr,46,1357.39,1359.19
+085478-s264,,"How would you say, ""Yes, I'd have to buy apples too""?","How would you say, ""Yes, I'd have to buy apples too""?",en,1360.77,1364.31,asr,,1360.77,1364.31
+085478-s265,,veagh veagh orrym kionnagh yn neesht,"Veagh, veagh orrym, kionnagh yn neesht.",,1374.57,1378.68,asr,92,1374.57,1378.68
+085478-s266,,veagh orrym kionnaghey yn neesht,Veagh orrym kionnaghey yn neesht.,,1379.58,1382.46,asr,86,1379.58,1382.46
+085478-s267,,"How would you say, I'm a wizard?","How would you say, I'm a wizard?",en,1384.34,1386.50,asr,,1384.34,1386.50
+085478-s268,,ta mee my ayr obbee,"Ta mee my ayr obbee,",,1395.26,1396.97,asr,72,1395.26,1396.97
+085478-s269,,ta mee my ayr obbee,ta mee my ayr obbee.,,1397.92,1398.91,asr,78,1397.92,1398.91
+085478-s270,,How would you say?,How would you say?,en,1400.73,1401.66,asr,,1400.73,1401.66
+085478-s271,,"If I were a wizard,","If I were a wizard,",en,1402.41,1403.67,asr,,1402.41,1403.67
+085478-s272,,dy bee ny fir-obbee,"Dy bee ny fir-obbee,",,1414.01,1415.84,asr,80,1414.01,1415.84
+085478-s273,,dy bee my ayr obbee,dy bee my ayr obbee.,,1417.39,1418.62,asr,48,1417.39,1418.62
+085478-s274,,how would you say,how would you say,en,1420.07,1420.90,asr,,1420.07,1420.90
+085478-s275,,If I were a wizard...,If I were a wizard...,en,1421.53,1422.61,asr,,1421.53,1422.61
+085478-s276,,You wouldn't be able to see me.,You wouldn't be able to see me.,en,1423.27,1424.86,asr,,1423.27,1424.86
+085478-s277,,dy bee my ayr obbee,Dy bee my ayr obbee.,,1437.97,1439.77,asr,73,1437.97,1439.77
+085478-s278,,cha beagh oo abyl fakin nee,Cha beagh oo abyl fakin nee,,1440.40,1442.98,asr,92,1440.40,1442.98
+085478-s279,,dy beem er obbee,dy beem er obbee.,,1444.65,1445.70,asr,48,1444.65,1445.70
+085478-s280,,cha beagh oo abyl fakin,Cha beagh oo abyl fakin.,,1445.73,1447.05,asr,95,1445.73,1447.05
+085478-s281,,"How would you say, if I were a wizard, you wouldn't be able to see me now.","How would you say, if I were a wizard, you wouldn't be able to see me now.",en,1448.94,1452.69,asr,,1448.94,1452.69
+085478-s282,,dooyrt mee cha beagh oo abyl fakin mee nish,"Dooyrt mee, Cha beagh oo abyl fakin mee nish,",,1464.21,1468.92,asr,82,1464.21,1468.92
+085478-s283,,er obbee,er obbee.,,1470.31,1470.88,asr,86,1470.31,1470.88
+085478-s284,,cha beagh oo abyl fakin mee nish,Cha beagh oo abyl fakin mee nish,,1471.24,1473.01,asr,95,1471.24,1473.01
+085478-s285,,choud's eh,choud's eh.,,1474.74,1475.76,asr,30,1474.74,1475.76
+085478-s286,,"If I weren't a guru,","If I weren't a guru,",en,1476.42,1477.80,asr,,1476.42,1477.80
+085478-s287,,mannagh bee oo,"Mannagh bee oo,",,1486.82,1489.10,asr,58,1486.82,1489.10
+085478-s288,,mannagh bee my ooilley,mannagh bee my ooilley.,,1489.91,1491.11,asr,70,1489.91,1491.11
+085478-s289,,"How would you say, if I weren't a guru,","How would you say, if I weren't a guru,",en,1493.30,1495.70,asr,,1493.30,1495.70
+085478-s290,,I'd probably be a witch.,I'd probably be a witch.,en,1496.37,1498.02,asr,,1496.37,1498.02
+085478-s291,,mannagh bee my hooar oo,"Mannagh bee my hooar oo,",,1510.09,1512.01,asr,61,1510.09,1512.01
+085478-s292,,t'eh licklee dy beeym my ven obbee,t'eh licklee dy beeym my ven obbee.,,1512.97,1515.62,asr,85,1512.97,1515.62
+085478-s293,,mannagh bee my t'eh licklee dy bee my ven obbee,Mannagh bee my t'eh licklee dy bee my ven obbee.,,1516.67,1519.91,asr,87,1516.67,1519.91
+085478-s294,,how would you say,how would you say,en,1521.90,1522.68,asr,,1521.90,1522.68
+085478-s295,,If my brother were a wizard...,If my brother were a wizard...,en,1523.37,1524.81,asr,,1523.37,1524.81
+085478-s296,,dy beagh my vraar ny fir-obbee,"Dy beagh my vraar ny fir-obbee,",,1536.63,1539.45,asr,91,1536.63,1539.45
+085478-s297,,dy beagh my vraar my ayr obbee,Dy beagh my vraar my ayr obbee.,,1540.60,1542.46,asr,76,1540.60,1542.46
+085478-s298,,"How would you say, if my brother were a wizard?","How would you say, if my brother were a wizard?",en,1544.99,1547.78,asr,,1544.99,1547.78
+085478-s299,,He wouldn't be in Jerby.,He wouldn't be in Jerby.,en,1548.38,1549.61,asr,,1548.38,1549.61
+085478-s300,,dy beagh my vraar ny fir-obbee,"Dy beagh my vraar ny fir-obbee,",,1563.48,1565.85,asr,90,1563.48,1565.85
+085478-s301,,cha beagh eh ayns jurby,cha beagh eh ayns Jurby.,,1566.61,1568.56,asr,93,1566.61,1568.56
+085478-s302,,dy beagh my vraar er obbee cha beaghey ayns jurby,"Dy beagh my vraar er obbee, cha beaghey ayns Jurby",,1570.16,1573.40,asr,90,1570.16,1573.40
+085478-s303,,choud's eh,choud's eh.,,1574.57,1575.47,asr,36,1574.57,1575.47
+085478-s304,,"If my brother were a wizard, he probably wouldn't be in Jerby.","If my brother were a wizard, he probably wouldn't be in Jerby.",en,1576.26,1579.95,asr,,1576.26,1579.95
+085478-s305,,dy beagh my vraar my ayr obbee,Dy beagh my vraar my ayr obbee.,,1592.29,1594.36,asr,83,1592.29,1594.36
+085478-s306,,t'eh licklee nagh beagh eh ayns jurby,T'eh licklee nagh beagh eh ayns Jurby.,,1595.08,1597.69,asr,95,1595.08,1597.69
+085478-s307,,dy beagh my vraar ny fir-obbee t'eh licklee nagh beaghey ayns jurby,"Dy beagh my vraar ny fir-obbee, t'eh licklee nagh beaghey ayns Jurby.",,1598.92,1602.79,asr,90,1598.92,1602.79
+085478-s308,,"How would you say, if my brother were a wizard, he probably wouldn't be in Jerby now.","How would you say, if my brother were a wizard, he probably wouldn't be in Jerby now.",en,1604.41,1609.03,asr,,1604.41,1609.03
+085478-s309,,dy beagh my vraar my ayr obbee,"Dy beagh my vraar my ayr obbee,",,1620.64,1622.77,asr,75,1620.64,1622.77
+085478-s310,,t'eh licklee nagh beagh eh ayns jurby nish,t'eh licklee nagh beagh eh ayns Jurby nish.,,1623.54,1626.51,asr,94,1623.54,1626.51
+085478-s311,,dy beagh my vraar ny fir-obbee t'eh licklee nagh beaghey ayns jurby nish,"Dy beagh my vraar ny fir-obbee, t'eh licklee nagh beaghey ayns Jurby nish.",,1627.67,1631.55,asr,90,1627.67,1631.55
+085478-s312,,"How would you say, I don't know?","How would you say, I don't know?",en,1633.18,1634.95,asr,,1633.18,1634.95
+085478-s313,,cha nel fys aym as,"Cha nel fys aym, as",,1638.55,1640.80,asr,96,1638.55,1640.80
+085478-s314,,"How would you say, I don't know if it's sunny?","How would you say, I don't know if it's sunny?",en,1642.24,1645.21,asr,,1642.24,1645.21
+085478-s315,,cha nel fys aym vel eh grianagh,"Cha nel fys aym, Vel eh grianagh?",,1652.48,1656.09,asr,79,1652.48,1656.09
+085478-s316,,cha vel eh grianagh,Cha vel eh grianagh.,,1657.83,1659.21,asr,90,1657.83,1659.21
+085478-s317,,"How would you say, ""I don't know if it's sunny today,","How would you say, ""I don't know if it's sunny today,",en,1660.75,1663.78,asr,,1660.75,1663.78
+085478-s318,,cha nel fys aym grianagh jiu,"Cha nel fys aym, Grianagh jiu,",,1675.08,1678.89,asr,96,1675.08,1678.89
+085478-s319,,cha vel eh grianagh jiu,Cha vel eh grianagh jiu.,,1680.49,1681.87,asr,86,1680.49,1681.87
+085478-s320,,"I would just say,","I would just say,",en,1683.94,1684.69,asr,,1683.94,1684.69
+085478-s321,,"I don't know if it's sunny today, and I don't know if it was sunny yesterday.","I don't know if it's sunny today, and I don't know if it was sunny yesterday.",en,1685.59,1689.64,asr,,1685.59,1689.64
+085478-s322,,cha nel fys aym grianagh jiu,"Cha nel fys aym grianagh jiu,",,1702.37,1705.49,asr,96,1702.37,1705.49
+085478-s323,,as cha nel fys aym row eh grianagh jeh,As cha nel fys aym Row eh grianagh jeh?,,1706.35,1709.71,asr,96,1706.35,1709.71
+085478-s324,,cha vel eh grianagh jiu as cha row eh grianagh jeh,"Cha vel eh grianagh jiu, as cha row eh grianagh jeh.",,1711.14,1714.59,asr,93,1711.14,1714.59
+085478-s325,,"How would you say, if it's sunny...","How would you say, if it's sunny...",en,1716.58,1718.53,asr,,1716.58,1718.53
+085478-s326,,myr t'eh grianagh my t'eh grianagh,"Myr t'eh grianagh, my t'eh grianagh.",,1725.06,1727.73,asr,91,1725.06,1727.73
+085478-s327,,"How would you say, if it's sunny, let's go to the garden.","How would you say, if it's sunny, let's go to the garden.",en,1729.46,1732.67,asr,,1729.46,1732.67
+085478-s328,,myr grianagh,"Myr grianagh,",,1744.03,1745.53,asr,75,1744.03,1745.53
+085478-s329,,lhig dooin goll dys y gharey,Lhig dooin goll dys y gharey.,,1746.20,1748.21,asr,94,1746.20,1748.21
+085478-s330,,my t'eh grianagh lhig dooin goll dys y gharey,"My t'eh grianagh, lhig dooin goll dys y gharey.",,1749.15,1751.28,asr,94,1749.15,1751.28
+085478-s331,,"How would you say, if it's sunny, let's go to the garden to play ping pong.","How would you say, if it's sunny, let's go to the garden to play ping pong.",en,1752.84,1757.22,asr,,1752.84,1757.22
+085478-s332,,myr t'eh grianagh,Myr t'eh grianagh.,,1771.71,1773.24,asr,85,1771.71,1773.24
+085478-s333,,lhig dooin goll dys y ghra dy chloie ping thom,Lhig dooin goll dys y ghra dy chloie Ping Thom.,,1773.69,1777.38,asr,92,1773.69,1777.38
+085478-s334,,myr t'eh grianagh,Myr t'eh grianagh.,,1778.54,1779.53,asr,80,1778.54,1779.53
+085478-s335,,lhig dooin goll dys y gharey dy chloie ping thom,Lhig dooin goll dys y gharey dy chloie ping Thom.,,1779.59,1781.84,asr,94,1779.59,1781.84
+085478-s336,,"How would you say, if it was sunny...","How would you say, if it was sunny...",en,1783.65,1785.27,asr,,1783.65,1785.27
+085478-s337,,dy beagh eh grianagh,Dy beagh eh grianagh,,1791.94,1793.89,asr,78,1791.94,1793.89
+085478-s338,,dy beagh eh grianagh,dy beagh eh grianagh.,,1794.81,1796.04,asr,90,1794.81,1796.04
+085478-s339,,"Howl, Just say,","Howl, Just say,",en,1797.95,1798.94,asr,57,1797.95,1798.94
+085478-s340,,"If it was sunny,","If it was sunny,",en,1799.71,1800.64,asr,,1799.71,1800.64
+085478-s341,,We'd be in the garden.,We'd be in the garden.,en,1801.84,1802.86,asr,,1801.84,1802.86
+085478-s342,,dy beagh eh grianagh,"Dy beagh eh grianagh,",,1811.57,1813.28,asr,86,1811.57,1813.28
+085478-s343,,veagh shin ayns y gharey,"Veagh shin ayns y gharey,",,1813.91,1815.65,asr,94,1813.91,1815.65
+085478-s344,,dy beagh eh grianagh veagh shin as y fer,"dy beagh eh grianagh, veagh shin as y fer.",,1816.74,1818.96,asr,93,1816.74,1818.96
+085478-s345,,"How would you say, if it were sunny, we'd be in the garden playing ping pong?","How would you say, if it were sunny, we'd be in the garden playing ping pong?",en,1821.39,1826.04,asr,,1821.39,1826.04
+085478-s346,,dy beagh eh grianagh,"Dy beagh eh grianagh,",,1838.55,1840.11,asr,82,1838.55,1840.11
+085478-s347,,veagh shin ayns y gharey cloie ping thom,veagh shin ayns y gharey cloie Ping Thom.,,1840.68,1843.35,asr,90,1840.68,1843.35
+085478-s348,,dy beagh eh grianagh as y gharey-cloie ping thom,Dy beagh eh grianagh as y gharey-cloie ping Thom.,,1844.69,1847.72,asr,78,1844.69,1847.72
+085478-s349,,"How would you say, if it were sunny, we'd be in the garden playing ping pong now?","How would you say, if it were sunny, we'd be in the garden playing ping pong now?",en,1849.48,1853.65,asr,,1849.48,1853.65
+085478-s350,,dy beagh eh grianagh,"Dy beagh eh grianagh,",,1866.66,1868.13,asr,86,1866.66,1868.13
+085478-s351,,veagh shin ayns y gharey cloie ping nish,veagh shin ayns y gharey cloie Ping nish.,,1868.77,1871.89,asr,95,1868.77,1871.89
+085478-s352,,dy beagh eh grianagh shin ayns y gharey cloie ping punt nish,Dy beagh eh grianagh shin ayns y gharey cloie Ping punt nish.,,1873.12,1876.30,asr,84,1873.12,1876.30
+085478-s353,,"How would you say, I'm not sure?","How would you say, I'm not sure?",en,1878.13,1880.32,asr,,1878.13,1880.32
+085478-s354,,cha nel mee shickyr cha nel mee shickyr,"Cha nel mee shickyr, Cha nel mee shickyr.",,1886.66,1889.21,asr,96,1886.66,1889.21
+085478-s355,,"How would you say, ""I'm not sure if he'll be there""?","How would you say, ""I'm not sure if he'll be there""?",en,1890.81,1894.02,asr,,1890.81,1894.02
+085478-s356,,cha nel mee shickyr,Cha nel mee shickyr.,,1904.12,1905.62,asr,97,1904.12,1905.62
+085478-s357,,bee eh ayns shen,Bee eh ayns shen.,,1906.20,1907.22,asr,93,1906.20,1907.22
+085478-s358,,cha nel mee shickyr shen,Cha nel mee shickyr shen.,,1908.23,1909.82,asr,90,1908.23,1909.82
+085478-s359,,"How would you say, I'm not sure if he'll be there tonight?","How would you say, I'm not sure if he'll be there tonight?",en,1911.49,1914.91,asr,,1911.49,1914.91
+085478-s360,,cha nel mee shickyr,Cha nel mee shickyr.,,1925.36,1926.68,asr,97,1925.36,1926.68
+085478-s361,,bee eh ayns shen agh,"Bee eh ayns shen, agh",,1927.22,1928.60,asr,90,1927.22,1928.60
+085478-s362,,cha nel mee shickyr,cha nel mee shickyr.,,1929.91,1930.63,asr,97,1929.91,1930.63
+085478-s363,,bee eh ayns shen agh,"Bee eh ayns shen, agh",,1930.63,1931.68,asr,29,1930.63,1931.68
+085478-s364,,how would you say,how would you say,en,1934.40,1935.27,asr,,1934.40,1935.27
+085478-s365,,I'm not sure if he'd be there.,I'm not sure if he'd be there.,en,1936.16,1938.98,asr,,1936.16,1938.98
+085478-s366,,cha nel mee shickyr,Cha nel mee shickyr,,1949.25,1950.66,asr,97,1949.25,1950.66
+085478-s367,,beagh eh ayns shen,beagh eh ayns shen.,,1951.29,1952.46,asr,85,1951.29,1952.46
+085478-s368,,cha nel mee shickyr beaghey aynshen,Cha nel mee shickyr beaghey aynshen.,,1953.37,1955.02,asr,80,1953.37,1955.02
+085478-s369,,"How would you ask, do you know?","How would you ask, do you know?",en,1957.11,1959.03,asr,,1957.11,1959.03
+085478-s370,,vel fys ayd,Vel fys ayd?,,1963.37,1964.36,asr,95,1963.37,1964.36
+085478-s371,,vel fys ayd,Vel fys ayd?,,1965.22,1965.83,asr,94,1965.22,1965.83
+085478-s372,,How would you ask?,How would you ask?,en,1967.22,1968.18,asr,,1967.22,1968.18
+085478-s373,,gee yn now,"Gee yn, now,",,1969.12,1970.08,asr,29,1969.12,1970.08
+085478-s374,,if I would have to sing.,if I would have to sing.,en,1970.77,1972.30,asr,,1970.77,1972.30
+085478-s375,,vel fys bee e churrym goaill arrane,Vel fys bee e churrym goaill arrane?,,1984.77,1987.62,asr,94,1984.77,1987.62
+085478-s376,,vel fys ayd orrym goaill arrane,Vel fys ayd orrym goaill arrane?,,1988.46,1990.32,asr,83,1988.46,1990.32
+085478-s377,,How would you answer no?,How would you answer no?,en,1991.63,1992.81,asr,,1991.63,1992.81
+085478-s378,,cha nel,"Cha nel,",,1996.05,1996.77,asr,96,1996.05,1996.77
+085478-s379,,cha nel,Cha nel.,,1997.59,1998.31,asr,93,1997.59,1998.31
+085478-s380,,"How would you say, no,","How would you say, no,",en,1999.62,2001.06,asr,,1999.62,2001.06
+085478-s381,,but if you had to sing?,but if you had to sing?,en,2002.11,2003.52,asr,,2002.11,2003.52
+085478-s382,,cha nel agh dy beagh goaill arrane,"Cha nel, agh dy beagh goaill arrane.",,2014.84,2018.89,asr,90,2014.84,2018.89
+085478-s383,,cha nel agh dy beagh ad goaill arrane,"Cha nel, agh dy beagh ad goaill arrane.",,2019.58,2021.80,asr,76,2019.58,2021.80
+085478-s384,,"How would you say, no, but if you had to sing, I'd go home.","How would you say, no, but if you had to sing, I'd go home.",en,2023.19,2027.28,asr,,2023.19,2027.28
+085478-s385,,cha nel agh dy beagh ad goaill arrane,"Cha nel, agh dy beagh ad goaill arrane.",,2037.09,2040.60,asr,89,2037.09,2040.60
+085478-s386,,yinnin goll thie,Yinnin goll thie.,,2040.99,2042.04,asr,97,2040.99,2042.04
+085478-s387,,cha nel agh dy beagh ad goaill arrane,"Cha nel, agh dy beagh ad goaill arrane.",,2042.97,2044.86,asr,91,2042.97,2044.86
+085478-s388,,yinnin goll thie,Yinnin goll thie.,,2044.86,2045.76,asr,96,2044.86,2045.76

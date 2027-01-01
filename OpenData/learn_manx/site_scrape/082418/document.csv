@@ -1,12 +1,20 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-082418-001,,by vie lhiat caffee coffee,By vie lhiat caffee? Coffee?,0.34,4.12,asr,91,0.13,4.34
-082418-002,,by vie lhiat caffee by vie lhiam,By vie lhiat caffee? By vie lhiam.,5.56,9.61,asr,91,5.35,9.83
-082418-003,,yes by vie lhiam,Yes. By vie lhiam.,10.66,12.94,asr,81,10.63,13.19
-082418-004,,by vie lhiam caffee lesh agh gyn shugyr,By vie lhiam caffee lesh agh gyn shugyr.,14.77,19.45,asr,94,14.56,19.67
-082418-005,,coffee with milk shugyr,Coffee with milk. Shugyr.,21.61,24.10,asr,91,21.43,24.35
-082418-006,,by vie lhiam lesh bainney,By vie lhiam Lesh bainney.,25.51,27.49,asr,95,25.27,27.68
-082418-007,,shugyr shoh dhyt,Shugyr. Shoh dhyt,28.27,31.54,asr,80,28.06,31.76
-082418-008,,geddyn shugyr coffee with shugyr,geddyn. Shugyr. Coffee with shugyr.,33.76,39.37,asr,81,33.52,39.59
-082418-009,,tree bane shugyr gura mie ayd whooinney,Tree bane. Shugyr. Gura mie ayd. Whooinney.,42.01,46.90,asr,80,42.01,47.12
-082418-010,,gura mie ayd whooinney shee dy vea,Gura mie ayd. Whooinney. Shee dy vea.,50.08,53.86,asr,68,49.87,54.08
-082418-011,,you're welcome she dty vea,You're welcome. She dty vea.,55.03,57.73,asr,59,54.94,57.92
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+082418-s001,,by vie lhiat caffee,By vie lhiat caffee?,,0.33,1.77,asr,95,0.33,1.77
+082418-s002,,Would you like a coffee?,Would you like a coffee?,en,2.88,4.11,asr,,2.88,4.11
+082418-s003,,by vie lhiat caffee,By vie lhiat caffee?,,5.57,6.79,asr,86,5.57,6.79
+082418-s004,,by vie lhiam,By vie lhiam.,,8.76,9.60,asr,79,8.76,9.60
+082418-s005,,Yes.,Yes.,en,10.66,11.11,asr,66,10.66,11.11
+082418-s006,,by vie lhiam,By vie lhiam.,,12.26,12.92,asr,70,12.26,12.92
+082418-s007,,by vie lhiam caffee lesh agh gyn shugyr,"By vie lhiam caffee lesh, agh gyn shugyr.",,14.77,19.45,asr,94,14.77,19.45
+082418-s008,,I would like a coffee with milk and no sugar.,I would like a coffee with milk and no sugar.,en,20.80,24.13,asr,,20.80,24.13
+082418-s009,,by vie lhiam caffee lesh bainney agh gyn shugyr,By vie lhiam caffee lesh bainney agh gyn shugyr.,,25.51,28.78,asr,79,25.51,28.78
+082418-s010,,shoh dhyt,Shoh dhyt,,30.78,31.56,asr,54,30.78,31.56
+082418-s011,,appee bane gyn shugyr,"appee bane, gyn shugyr.",,32.36,34.64,asr,49,32.36,34.64
+082418-s012,,"Here you go, a white coffee without sugar.","Here you go, a white coffee without sugar.",en,36.11,39.35,asr,,36.11,39.35
+082418-s013,,shoh dooyrt caffee bane geddyn shugyr,"Shoh, dooyrt Caffee bane, geddyn shugyr.",,40.62,43.44,asr,66,40.62,43.44
+082418-s014,,gura mie ayd whooinney,"Gura mie ayd, Whooinney",,45.42,46.86,asr,85,45.42,46.86
+082418-s015,,gastey,gastey.,,48.58,49.03,asr,19,48.58,49.03
+082418-s016,,gura mie ayd whooinney,"Gura mie ayd, Whooinney.",,50.08,51.31,asr,86,50.08,51.31
+082418-s017,,she dty vea,She dty vea.,,52.88,53.84,asr,85,52.88,53.84
+082418-s018,,You're welcome.,You're welcome.,en,55.07,55.61,asr,24,55.07,55.61
+082418-s019,,she dty vea,She dty vea.,,56.82,57.72,asr,55,56.82,57.72

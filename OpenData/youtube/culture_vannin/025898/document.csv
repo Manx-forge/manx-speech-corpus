@@ -1,29 +1,44 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-025898-001,,ta cooinaghtyn ayms er dooinney woish share,Ta cooinaghtyn ayms er dooinney woish share,1.87,5.89,asr,82,1.63,6.05
-025898-002,,ny sleityn as va shenn dooinney,ny sleityn. As va shenn dooinney,6.67,15.91,asr,92,6.43,16.10
-025898-003,,er y thalloo taggloo yn aspick,"er y thalloo taggloo yn aspick,",16.93,19.69,asr,88,16.69,19.88
-025898-004,,as v'eh cheet magh ass y ghailck,as v'eh cheet magh ass y Ghailck,20.65,24.28,asr,90,20.47,24.47
-025898-005,,as ren eh ymmyd jeh,as ren eh ymmyd jeh,25.00,28.72,asr,77,24.79,28.94
-025898-006,,yn fockle meadragh,yn fockle meadragh,30.31,33.07,asr,71,30.19,33.26
-025898-007,,ginsh dou dy row eh lhottit,ginsh dou dy row eh lhottit,34.87,41.05,asr,93,34.63,41.24
-025898-008,,meadragh as cha row mee rieau clashtyn,"meadragh, as cha row mee rieau clashtyn",44.38,48.40,asr,83,44.11,48.62
-025898-009,,shen ta mee aeg as,shen. Ta mee aeg as,50.41,53.32,asr,58,50.17,53.54
-025898-010,,ass lioar ayms ayns yn oik,ass lioar ayms ayns yn oik,53.92,56.32,asr,86,53.71,56.51
-025898-011,,lesh ooilleyn ny focklyn ayn dy row mee rieau clashtyn,lesh ooilleyn ny focklyn ayn dy row mee rieau clashtyn,56.98,61.45,asr,88,56.95,61.70
-025898-012,,sy ghaelg screeu er dy lhie sheese,sy Ghaelg. Screeu er dy lhie sheese.,62.08,64.48,asr,64,62.08,64.67
-025898-013,,v'ad screeu sheese as t'ad symoil jiu ta mee sheein dy vel,V'ad screeu sheese as t'ad symoil jiu. Ta mee sheein dy vel.,65.83,71.17,asr,83,65.23,71.39
-025898-014,,as va mee cowrey,As va mee cowrey,71.77,74.17,asr,86,71.56,74.36
-025898-015,,yn dooinney ayns,yn dooinney ayns,77.35,78.58,asr,80,75.37,78.77
-025898-016,,balley keeill voirrey as,"Balley Keeill Voirrey, as",84.16,89.74,asr,49,84.01,90.05
-025898-017,,by vie lhiam jannoo coip jeu thie-tashtee,by vie lhiam jannoo coip jeu thie-tashtee.,92.89,95.92,asr,93,92.65,96.11
-025898-018,,as hug mee fys da ny lioaryn foast ayn honnick mee ad,As hug mee fys da ny lioaryn foast ayn. Honnick mee ad,96.52,102.43,asr,89,96.31,102.71
-025898-019,,yn earish ta stoo,yn earish. Ta stoo,103.66,107.41,asr,65,103.63,107.60
-025898-020,,ymmydoil ayms er yn oyr nagh row yn chooid smoo jeh ny lioaryn shoh,"ymmydoil ayms, er yn oyr nagh row yn chooid smoo jeh ny lioaryn shoh",109.81,115.42,asr,91,109.57,115.61
-025898-021,,dy cadjin dy cadjin goll er loayrt,Dy cadjin dy cadjin goll er loayrt.,117.43,121.90,asr,84,117.19,122.09
-025898-022,,well shen y fa t'ad cho scanshoil shen eh as cha nel ad ooilley,"Well, shen y fa t'ad cho scanshoil, shen eh. As cha nel ad ooilley",122.74,127.78,asr,90,122.53,127.97
-025898-023,,eer ayns y vible ny ayns ny fockleyryn,"eer ayns y Vible, ny ayns ny fockleyryn",129.13,132.43,asr,90,128.89,132.62
-025898-024,,fockleyryn shen ny red keayrtyn tra va jannoo recoyrtyssyn jeh ny loayreyderyn sjerree,"fockleyryn shen ny red keayrtyn tra va jannoo recoyrtyssyn jeh ny loayreyderyn sjerree,",133.69,140.11,asr,80,133.60,140.30
-025898-025,,kuse dy ockleyn nagh row ayns,"kuse dy ockleyn nagh row ayns,",141.34,144.04,asr,86,141.10,144.26
-025898-026,,ayns ny teksyn ayns ny fockleyryn noadyr,"ayns ny teksyn, ayns ny fockleyryn noadyr.",144.94,149.68,asr,96,144.73,149.90
-025898-027,,as shen y fa t'eh scanshoil dy yannoo,"As shen y fa t'eh scanshoil dy yannoo,",150.91,153.01,asr,86,150.67,153.20
-025898-028,,dy yannoo recortys jeh ny focklyn shen gyn ourys erbee,dy yannoo recortys jeh ny focklyn shen. Gyn ourys erbee,154.72,159.16,asr,96,154.48,159.35
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+025898-s001,Speaker 1,ta cooinaghtyn ayms er dooinney woish,Ta cooinaghtyn ayms er dooinney woish,,1.85,5.30,asr,85,1.85,5.30
+025898-s002,Speaker 1,ny sleityn erskyn yn,"ny sleityn erskyn yn,",,6.65,8.66,asr,84,6.65,8.66
+025898-s003,Speaker 1,erskyn billey lah,erskyn billey Lah.,,12.07,13.43,asr,49,12.07,13.43
+025898-s004,Speaker 1,as va shenn dooinney,As va shenn dooinney,,14.38,15.91,asr,93,14.38,15.91
+025898-s005,Speaker 1,er y thalloo taggloo yn aspick,er y thalloo taggloo yn aspick.,,16.90,19.66,asr,90,16.90,19.66
+025898-s006,Speaker 1,as va,"As va,",,20.65,21.34,asr,72,20.65,21.34
+025898-s007,Speaker 1,v'eh cheet magh ass y ghaelg as,"v'eh cheet magh ass y Ghaelg, as",,22.55,25.34,asr,93,22.55,25.34
+025898-s008,Speaker 1,ren ee ymmodee,ren ee ymmodee,,26.87,28.10,asr,73,26.87,28.10
+025898-s009,Speaker 1,yn fockle meadlagh,yn fockle Meadlagh.,,30.05,33.08,asr,69,30.05,33.08
+025898-s010,Speaker 1,ginsh dou dy row eh ram,Ginsh dou dy row eh ram,,34.85,37.70,asr,89,34.85,37.70
+025898-s011,Speaker 1,lhottit er yn un lurgey,lhottit er yn un lurgey,,40.55,43.25,asr,74,40.55,43.25
+025898-s012,Speaker 1,meadlagh meadlagh,Meadlagh Meadlagh.,,44.33,45.77,asr,57,44.33,45.77
+025898-s013,Speaker 1,as cha row mee rieau clashtyn,As cha row mee rieau clashtyn,,47.03,48.44,asr,93,47.03,48.44
+025898-s014,Speaker 1,bwoaie,"bwoaie,",,48.79,49.21,asr,40,48.79,49.21
+025898-s015,Speaker 1,as as liorym's ayns yn oik as ooilley ny focklyn ayn dy row mee rieau clashtyn as gaelg,"as, as liorym's ayns yn oik as ooilley ny focklyn ayn dy row mee rieau clashtyn as Gaelg.",,52.90,62.71,asr,85,52.90,62.71
+025898-s016,Speaker 1,t'ou,T'ou,,62.95,63.13,asr,57,62.95,63.13
+025898-s017,Speaker 2,screeu er dy lhie sheese,Screeu er dy lhie sheese.,,63.17,64.47,asr,63,63.17,64.47
+025898-s018,Speaker 1,as v'ad ad screeu sheese dy chooilley nhee mnr,As v'ad ad screeu sheese dy chooilley nhee Mnr,,64.21,67.99,asr,72,64.21,67.99
+025898-s019,Speaker 1,bentyn,bentyn.,,67.60,67.90,asr,15,67.60,67.90
+025898-s020,Speaker 1,as t'ad symoil jiu ta mee sheein dy vel as va mee va mee cur,"As t'ad symoil jiu, Ta mee sheein dy vel, as va mee, Va mee cur",,68.65,73.81,asr,83,68.65,73.81
+025898-s021,Speaker 1,y lheid jeh,y lheid jeh,,74.95,75.85,asr,69,74.95,75.85
+025898-s022,Speaker 1,dooinney ayns y,dooinney ayns y,,77.50,79.00,asr,67,77.50,79.00
+025898-s023,Speaker 1,balley keeill voirrey,"Balley Keeill Voirrey,",,84.13,85.42,asr,52,84.13,85.42
+025898-s024,Speaker 1,as dooyrt eshyn by vie lhiam jannoo coip jeu da'n thie-tashtee as hug mee fys da,"as dooyrt eshyn, By vie lhiam jannoo coip jeu da'n thie-tashtee, as hug mee fys da",,89.30,97.97,asr,90,89.30,97.97
+025898-s025,Speaker 1,ny lioaryn foast ayn,ny lioaryn foast ayn.,,99.95,101.30,asr,95,99.95,101.30
+025898-s026,Speaker 1,ta stoo,"Ta stoo,",,106.43,107.36,asr,86,106.43,107.36
+025898-s027,Speaker 1,ta stoo ymmydoil aym's,"ta stoo ymmydoil aym's,",,108.59,110.96,asr,68,108.59,110.96
+025898-s028,Speaker 1,er yn oyr nagh row yn chooid smoo jeh ny lioaryn shoh,er yn oyr nagh row yn chooid smoo jeh ny lioaryn shoh,,111.50,115.40,asr,95,111.50,115.40
+025898-s029,Speaker 1,dy chadjin,dy chadjin,,117.42,118.20,asr,80,117.42,118.20
+025898-s030,Speaker 2,Rowhtey,Rowhtey,en,118.91,119.45,asr,11,118.91,119.45
+025898-s031,Speaker 1,dy cadjin goll er loayrt,Dy cadjin goll er loayrt.,,120.39,121.89,asr,90,120.39,121.89
+025898-s032,Speaker 2,well shen y fa t'ad cho scanshoil shen eh,"Well, shen y fa t'ad cho scanshoil, shen eh.",,122.74,125.74,asr,82,122.74,125.74
+025898-s033,Speaker 1,as cha nel ad ooilley ry gheddyn ayns eer ayns y vible,"As cha nel ad ooilley ry gheddyn ayns, eer ayns y Vible.",,126.52,130.21,asr,85,126.52,130.21
+025898-s034,Speaker 2,ny ayns ny fockleyryn,Ny ayns ny fockleyryn,,130.40,132.41,asr,95,130.40,132.41
+025898-s035,Speaker 1,oc,Oc,,132.94,133.06,asr,36,132.94,133.06
+025898-s036,Speaker 2,claareyn,Claareyn,,133.83,134.31,asr,83,133.83,134.31
+025898-s037,Speaker 2,tra va jannoo recoyrtyssyn jeh ny loayreyderyn sjerree hooar eh kuse dy ocklyn nagh row ayns,"tra va jannoo recoyrtyssyn jeh ny loayreyderyn sjerree hooar eh kuse dy ocklyn nagh row ayns,",,136.92,144.06,asr,90,136.92,144.06
+025898-s038,Speaker 2,ayns ny teksyn,"ayns ny teksyn,",,144.92,146.27,asr,81,144.92,146.27
+025898-s039,Speaker 2,ny ayns ny fockleyryn noadyr,"ny, ayns ny fockleyryn noadyr.",,147.01,149.68,asr,94,147.01,149.68
+025898-s040,Speaker 2,as shen y fa t'eh scanshoil dy yannoo,As shen y fa t'eh scanshoil dy yannoo,,150.89,152.99,asr,94,150.89,152.99
+025898-s041,Speaker 2,dy yannoo recortys jeh,dy yannoo recortys jeh,,154.72,155.96,asr,95,154.72,155.96
+025898-s042,Speaker 2,ny focklyn shen,ny focklyn shen.,,156.97,157.88,asr,97,156.97,157.88
+025898-s043,Speaker 1,gyn ourys erbee ghooinney,Gyn ourys erbee ghooinney,,158.08,159.49,asr,84,158.08,159.49

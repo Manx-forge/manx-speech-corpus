@@ -1,26 +1,57 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-088598-001,,earroo jees aalin,Earroo jees aalin,3.16,6.70,asr,87,2.95,6.86
-088598-002,,e,e,10.69,10.72,asr,7,7.96,11.36
-088598-003,,sassey egg,sassey. Egg,12.61,15.61,asr,53,12.40,15.86
-088598-004,,ard,ard.,19.90,20.44,asr,61,16.87,20.54
-088598-005,,syrjey beg,Syrjey beg.,21.97,25.12,asr,94,21.76,25.34
-088598-006,,sloo moom,Sloo moom,26.68,29.68,asr,78,26.47,29.87
-088598-007,,cheh s'choe,"cheh, s'choe,",40.48,43.60,asr,50,40.24,43.82
-088598-008,,chionn s'chenney,"chionn, s'chenney,",45.85,48.46,asr,48,45.61,48.74
-088598-009,,chiu s'chee,"chiu, s'chee,",50.59,53.41,asr,74,50.35,53.63
-088598-010,,faggys sniessey,"faggys sniessey,",55.09,57.91,asr,81,54.91,58.10
-088598-011,,foddey sodjey,"foddey, sodjey,",60.01,62.68,asr,80,59.83,62.87
-088598-012,,garroo s'girroo,"garroo, s'girroo,",64.39,66.94,asr,91,64.15,67.16
-088598-013,,gial s'gilley,"gial, s'gilley,",68.80,71.59,asr,76,68.59,71.75
-088598-014,,giare s'girrey,"giare, s'girrey,",73.66,76.21,asr,90,73.45,76.43
-088598-015,,lhean shlea,"lhean, shlea.",87.52,90.55,asr,50,87.28,90.65
-088598-016,,liauyr s'liurey,"Liauyr, s'liurey,",92.44,95.56,asr,79,92.23,95.75
-088598-017,,mie share,mie share,97.21,99.82,asr,82,96.97,100.07
-088598-018,,moal smelley,moal. Smelley.,101.86,104.68,asr,54,101.62,104.93
-088598-019,,mooar smoo,Mooar smoo,106.33,109.06,asr,79,106.09,109.28
-088598-020,,smessey reagh,smessey reagh.,112.69,116.23,asr,48,112.48,116.24
-088598-021,,stroie rouyr,Stroie rouyr.,117.67,120.88,asr,68,117.46,121.04
-088598-022,,shrooarey shenn or alas shenn,Shrooarey. Shenn or alas. Shenn,122.14,129.10,asr,60,121.93,129.29
-088598-023,,shinney thanney,"shinney, thanney,",132.37,135.46,asr,72,132.16,135.65
-088598-024,,s'theinney trome,s'theinney trome.,136.99,139.90,asr,52,136.75,140.12
-088598-025,,strimmey ymmodee,Strimmey ymmodee,141.19,144.22,asr,90,141.01,144.41
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+088598-s001,Speaker 1,apendix,Apendix.,,1.89,2.64,asr,25,1.89,2.64
+088598-s002,Speaker 1,earroo jees,Earroo jees.,,3.15,4.44,asr,94,3.15,4.44
+088598-s003,Speaker 1,aalin,Aalin,,6.13,6.67,asr,57,6.13,6.67
+088598-s004,Speaker 1,s'aaley,s'aaley.,,8.18,8.87,asr,26,8.18,8.87
+088598-s005,Speaker 1,aashag,Aashag.,,10.58,11.21,asr,29,10.58,11.21
+088598-s006,Speaker 1,sassey,Sassey.,,12.63,13.32,asr,61,12.63,13.32
+088598-s007,Speaker 1,aeg sy,Aeg sy,,15.20,17.33,asr,92,15.20,17.33
+088598-s008,Speaker 1,ard,ard.,,19.91,20.45,asr,95,19.91,20.45
+088598-s009,Speaker 1,syrjey,Syrjey,,21.97,22.72,asr,91,21.97,22.72
+088598-s010,Speaker 1,beg,beg.,,24.68,25.10,asr,96,24.68,25.10
+088598-s011,Speaker 1,sloo,Sloo,,26.71,27.34,asr,80,26.71,27.34
+088598-s012,Speaker 1,mook.,mook.,en,29.34,29.97,asr,17,29.34,29.97
+088598-s013,Speaker 1,sbuiggey,Sbuiggey,,31.21,32.02,asr,10,31.21,32.02
+088598-s014,Speaker 1,bwaagh,bwaagh.,,35.05,35.71,asr,18,35.05,35.71
+088598-s015,Speaker 1,spwey,Spwey.,,37.11,37.98,asr,10,37.11,37.98
+088598-s016,Speaker 1,shey,Shey,,40.48,41.05,asr,56,40.48,41.05
+088598-s017,Speaker 2,jeu,Jeu.,,43.14,43.59,asr,15,43.14,43.59
+088598-s018,Speaker 2,chionn,Chionn,,45.83,46.37,asr,47,45.83,46.37
+088598-s019,Speaker 2,s'chenney,s'chenney,mixed,47.76,48.45,asr,18,47.76,48.45
+088598-s020,Speaker 2,jiu,jiu.,,50.59,51.04,asr,87,50.59,51.04
+088598-s021,Speaker 2,jee,Jee.,,52.98,53.40,asr,54,52.98,53.40
+088598-s022,Speaker 2,faggys sniessey,Faggys sniessey.,,55.10,57.89,asr,92,55.10,57.89
+088598-s023,Speaker 2,foddey,Foddey.,,60.02,60.59,asr,90,60.02,60.59
+088598-s024,Speaker 2,sodjey,"Sodjey,",,61.99,62.68,asr,65,61.99,62.68
+088598-s025,Speaker 2,garroo s'girroo,"garroo, s'girroo,",,64.39,66.94,asr,88,64.39,66.94
+088598-s026,Speaker 2,gial s'gilley,"gial, s'gilley,",,68.81,71.57,asr,85,68.81,71.57
+088598-s027,Speaker 2,giare s'girrey,"giare, s'girrey,",,73.67,76.22,asr,85,73.67,76.22
+088598-s028,Speaker 2,lajer,lajer.,,77.97,78.60,asr,41,77.97,78.60
+088598-s029,Speaker 2,stroshey,Stroshey.,,79.99,80.95,asr,21,79.99,80.95
+088598-s030,Speaker 2,laa,Laa.,,83.31,83.49,asr,14,83.31,83.49
+088598-s031,Speaker 2,shleiy,Shleiy.,,84.89,85.43,asr,35,84.89,85.43
+088598-s032,Speaker 2,lhean,Lhean.,,87.52,88.15,asr,95,87.52,88.15
+088598-s033,Speaker 2,shlea,Shlea,,89.84,90.44,asr,29,89.84,90.44
+088598-s034,Speaker 2,liauyr,liauyr.,,92.45,93.02,asr,92,92.45,93.02
+088598-s035,Speaker 2,shliurey,Shliurey.,,94.78,95.56,asr,52,94.78,95.56
+088598-s036,Speaker 2,mie,Mie.,,97.21,97.78,asr,97,97.21,97.78
+088598-s037,Speaker 2,share,Share,,99.15,99.81,asr,55,99.15,99.81
+088598-s038,Speaker 2,moal,moal.,,101.85,102.12,asr,63,101.85,102.12
+088598-s039,Speaker 2,smeylley,Smeylley,,103.90,104.68,asr,25,103.90,104.68
+088598-s040,Speaker 2,mooar,mooar.,,106.32,106.95,asr,78,106.32,106.95
+088598-s041,Speaker 2,smoo,Smoo,,108.47,109.07,asr,90,108.47,109.07
+088598-s042,Speaker 2,uill,uill.,,110.71,110.92,asr,28,110.71,110.92
+088598-s043,Speaker 2,smessey,"Smessey,",,112.72,113.38,asr,61,112.72,113.38
+088598-s044,Speaker 2,raa,raa.,,115.62,116.04,asr,23,115.62,116.04
+088598-s045,Speaker 2,s'treih,S'treih,,117.66,118.32,asr,25,117.66,118.32
+088598-s046,Speaker 2,roauyrshrooarey,roauyrshrooarey.,,122.19,122.91,asr,15,122.19,122.91
+088598-s047,Speaker 2,Sheddan.,Sheddan.,en,125.44,125.98,asr,57,125.44,125.98
+088598-s048,Speaker 2,shenn yn oardyn,Shenn yn oardyn.,,128.50,130.34,asr,65,128.50,130.34
+088598-s049,Speaker 2,Manx.,Manx.,en,130.51,130.75,asr,71,130.51,130.75
+088598-s050,Speaker 2,shinney,Shinney,,132.38,132.86,asr,85,132.38,132.86
+088598-s051,Speaker 2,thanney,thanney.,,135.02,135.47,asr,55,135.02,135.47
+088598-s052,Speaker 2,stainney,Stainney,,136.97,137.72,asr,28,136.97,137.72
+088598-s053,Speaker 2,trome,trome.,,139.37,139.91,asr,85,139.37,139.91
+088598-s054,Speaker 2,strimmey,Strimmey,,141.20,141.92,asr,84,141.20,141.92
+088598-s055,Speaker 2,ymmodee,ymmodee,,143.68,144.22,asr,86,143.68,144.22
+088598-s056,Speaker 2,shlee,shlee.,,145.69,146.29,asr,45,145.69,146.29

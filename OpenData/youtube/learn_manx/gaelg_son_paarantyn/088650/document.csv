@@ -1,24 +1,55 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-088650-001,,goll magh goll magh,goll magh. Goll magh.,9.07,13.60,asr,95,8.80,13.73
-088650-002,,by vie lhiat by vie lhiat,"By vie lhiat? By vie lhiat,",20.20,24.40,asr,93,19.93,24.56
-088650-003,,cloie cloie,Cloie. Cloie.,30.34,34.36,asr,86,30.10,34.52
-088650-004,,like to play by vie lhiat goll magh cloie,"Like to play. By vie lhiat goll magh, Cloie?",39.70,44.38,asr,93,39.49,44.54
-088650-005,,by vie lhiat goll magh cloie bluckan-coshey,By vie lhiat goll magh. Cloie Bluckan-coshey.,46.69,53.05,asr,94,46.42,53.21
-088650-006,,bluckan-coshey football,Bluckan-coshey Football.,55.48,62.08,asr,66,55.21,62.27
-088650-007,,by vie lhiat cloie bluckan-coshey,"By vie lhiat, Cloie Bluckan-coshey?",63.19,65.35,asr,92,62.92,65.51
-088650-008,,by vie lhiat cloie bluckan-coshey play with lhieggal,"By vie lhiat, Cloie Bluckan-coshey. Play with lhieggal.",66.85,73.12,asr,85,66.58,73.34
-088650-009,,cloie lesh lhieggal cloie lesh lhieggal,Cloie lesh lhieggal. Cloie lesh lhieggal.,73.96,78.46,asr,73,73.69,78.47
-088650-010,,play jiass cloie feeal,Play jiass. Cloie feeal.,82.72,85.15,asr,85,82.45,85.34
-088650-011,,cloie feeal skibbylt,Cloie feeal. Skibbylt.,87.85,95.26,asr,79,87.61,95.42
-088650-012,,skibbyltey daa wheeyl,Skibbyltey. Daa wheeyl.,98.29,106.18,asr,80,98.02,106.37
-088650-013,,daa wheeyl cre mychione,Daa wheeyl. Cre mychione?,109.15,117.55,asr,94,108.88,117.71
-088650-014,,cre mychione cre mychione goll magh er daa-wheeyl,Cre mychione? Cre mychione goll magh er? Daa-wheeyl.,120.28,130.33,asr,91,120.01,130.49
-088650-015,,cre mychione goll magh er daa wheeyl,Cre mychione goll magh er? Daa wheeyl.,131.08,133.42,asr,93,130.81,133.61
-088650-016,,yn shegin dou stiagh nish my saillt,Yn shegin dou stiagh nish. My saillt.,135.91,140.20,asr,80,135.64,140.36
-088650-017,,stiagh nish my saillt now,Stiagh nish. My saillt. Now,141.82,147.40,asr,84,141.58,147.56
-088650-018,,magh nish my saillt magh nish my saillt,magh nish. My saillt. Magh nish. My saillt.,148.48,153.64,asr,93,148.21,153.83
-088650-019,,take care please gow kiarail my sailt,Take care please? Gow kiarail my sailt.,157.42,160.90,asr,83,157.18,161.06
-088650-020,,cheayll my sailt one too free now,Cheayll my sailt. One too free. Now.,163.48,170.50,asr,73,163.48,170.66
-088650-021,,nane jees tree nish nane jees tree nish,Nane jees tree nish. Nane jees tree nish.,171.13,175.78,asr,95,170.89,175.94
-088650-022,,jeant dy mie jeant dy mie,Jeant dy mie. Jeant dy mie.,180.64,185.62,asr,94,180.37,185.78
-088650-023,,oh,Oh,191.02,191.17,asr,12,191.02,195.59
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+088650-s001,,Going out.,Going out.,en,7.49,8.18,asr,,7.49,8.18
+088650-s002,,goll magh,"Goll magh,",,9.04,9.64,asr,90,9.04,9.64
+088650-s003,,goll magh,Goll magh.,,12.87,13.56,asr,94,12.87,13.56
+088650-s004,,Would you like to?,Would you like to?,en,18.12,18.90,asr,,18.12,18.90
+088650-s005,,by vie lhiat,By vie lhiat.,,20.14,20.84,asr,97,20.14,20.84
+088650-s006,,by vie lhiat,By vie lhiat.,,23.62,24.37,asr,97,23.62,24.37
+088650-s007,,playing cloie,Playing Cloie,,28.55,30.77,asr,52,28.55,30.77
+088650-s008,,cloie,Cloie.,,33.93,34.32,asr,88,33.93,34.32
+088650-s009,,Would you like to go out to play?,Would you like to go out to play?,en,39.35,41.15,asr,,39.35,41.15
+088650-s010,,by vie lhiat goll magh cloie,"By vie lhiat, Goll magh, cloie.",,42.40,44.35,asr,95,42.40,44.35
+088650-s011,,by vie lhiat goll magh,"By vie lhiat, goll magh.",,46.64,47.78,asr,96,46.64,47.78
+088650-s012,,cloie,Cloie,,47.78,48.23,asr,95,47.78,48.23
+088650-s013,,football,Football.,,50.43,50.97,asr,46,50.43,50.97
+088650-s014,,bluckan-coshey,Bluckan-coshey.,,52.20,53.01,asr,91,52.20,53.01
+088650-s015,,bluckan-coshey,Bluckan-coshey.,,55.43,56.33,asr,74,55.43,56.33
+088650-s016,,Would you like to play football?,Would you like to play football?,en,60.72,62.04,asr,,60.72,62.04
+088650-s017,,by vie lhiat cloie,"By vie lhiat, Cloie.",,63.16,64.36,asr,96,63.16,64.36
+088650-s018,,bluckan-coshey,Bluckan-coshey.,,64.63,65.32,asr,91,64.63,65.32
+088650-s019,,by vie lhiat cloie bluckan-coshey,"By vie lhiat, Cloie, Bluckan-coshey.",,66.81,68.75,asr,92,66.81,68.75
+088650-s020,,Play with LEGO.,Play with LEGO.,en,72.04,73.09,asr,,72.04,73.09
+088650-s021,,cloie leshtal echey,Cloie leshtal echey.,,73.92,75.12,asr,79,73.92,75.12
+088650-s022,,cloie lesh lhieggal,Cloie lesh lhieggal.,,77.36,78.47,asr,79,77.36,78.47
+088650-s023,,queig jiass,Queig jiass.,,82.68,83.37,asr,72,82.68,83.37
+088650-s024,,cloie feeal,Cloie feeal.,,84.30,85.11,asr,96,84.30,85.11
+088650-s025,,cloie feeal,Cloie feeal.,,87.83,88.61,asr,93,87.83,88.61
+088650-s026,,Skip.,Skip.,en,93.01,93.46,asr,64,93.01,93.46
+088650-s027,,skibbylt,Skibbylt,mixed,94.72,95.23,asr,48,94.72,95.23
+088650-s028,,skibbylt,Skibbylt,mixed,98.23,98.80,asr,67,98.23,98.80
+088650-s029,,Bicycle.,Bicycle.,en,103.69,104.29,asr,,103.69,104.29
+088650-s030,,Dare wheel.,Dare wheel.,en,105.34,106.09,asr,,105.34,106.09
+088650-s031,,daa wheeyl,Daa wheeyl.,,109.11,109.83,asr,94,109.11,109.83
+088650-s032,,What about?,What about?,en,114.70,115.57,asr,,114.70,115.57
+088650-s033,,cre mychione,Cre mychione?,,116.68,117.49,asr,96,116.68,117.49
+088650-s034,,cre mychione,Cre mychione?,,120.25,121.15,asr,96,120.25,121.15
+088650-s035,,What about going out on a bicycle?,What about going out on a bicycle?,en,125.38,126.91,asr,,125.38,126.91
+088650-s036,,cre mychione goll magh er,Cre mychione goll magh er?,,127.80,129.62,asr,97,127.80,129.62
+088650-s037,,daawheeyl,Daawheeyl?,,129.62,130.28,asr,26,129.62,130.28
+088650-s038,,cre mychione goll magh er,Cre mychione goll magh er?,,131.04,132.75,asr,96,131.04,132.75
+088650-s039,,daawheeyl,Daawheeyl?,,132.75,133.38,asr,39,132.75,133.38
+088650-s040,,Inside now please.,Inside now please.,en,135.89,137.39,asr,71,135.89,137.39
+088650-s041,,stiagh nish my saillt,"Stiagh nish, my saillt.",,138.17,140.15,asr,93,138.17,140.15
+088650-s042,,stiagh nish,Stiagh nish.,,141.80,142.73,asr,93,141.80,142.73
+088650-s043,,my sailt,My sailt.,,142.73,143.33,asr,82,142.73,143.33
+088650-s044,,Outside now please.,Outside now please.,en,146.50,147.79,asr,72,146.50,147.79
+088650-s045,,magh nish my saillt,"Magh nish, my saillt.",,148.46,150.22,asr,89,148.46,150.22
+088650-s046,,magh nish my saillt,"Magh nish, my saillt.",,151.91,153.62,asr,88,151.91,153.62
+088650-s047,,Take care please?,Take care please?,en,157.41,158.61,asr,57,157.41,158.61
+088650-s048,,gow kiarail my sailt,Gow kiarail my sailt.,,159.36,160.86,asr,88,159.36,160.86
+088650-s049,,gow kiarail my sailt,Gow kiarail my sailt.,,162.86,164.27,asr,84,162.86,164.27
+088650-s050,,"One, two, three, now.","One, two, three, now.",en,168.32,170.42,asr,,168.32,170.42
+088650-s051,,nane jees tree nish,Nane jees tree nish.,,171.08,173.00,asr,97,171.08,173.00
+088650-s052,,nane jees tree nish,Nane jees tree nish.,,173.87,175.73,asr,90,173.87,175.73
+088650-s053,,well dooin jeant dy mie,"Well dooin jeant dy mie,",,179.29,181.57,asr,94,179.29,181.57
+088650-s054,,jeant dy mie,Jeant dy mie.,,184.59,185.58,asr,96,184.59,185.58

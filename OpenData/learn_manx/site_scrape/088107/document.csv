@@ -1,10 +1,20 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-088107-001,,cre'n traa t'ou goll dys yn albert,Cre'n traa t'ou goll dys yn Albert?,0.37,3.19,asr,89,0.13,3.41
-088107-002,,what time are you going to be albert,What time are you going to be Albert?,4.42,6.61,asr,65,4.36,6.83
-088107-003,,cre'n traa t'ou goll dys yn albert ta mee goll ec kerroo dys nuy,Cre'n traa t'ou goll dys yn Albert? Ta mee goll ec kerroo dys nuy.,8.05,13.96,asr,90,7.84,14.21
-088107-004,,going at quarter to nuy ta mee goll ec kerroo dys nuy,Going at quarter to nuy. Ta mee goll ec kerroo dys nuy.,15.64,20.38,asr,83,15.46,20.66
-088107-005,,share anmagh share narn magh,"Share anmagh, share narn magh",22.18,27.28,asr,70,21.97,27.53
-088107-006,,whooinney noa,whooinney noa.,31.12,33.19,asr,54,30.91,33.44
-088107-007,,cha nel traa dy liooar ghooinney,Cha nel traa dy liooar ghooinney,36.16,38.74,asr,87,35.92,38.96
-088107-008,,braew hee'm oo ec yn albert ec,braew. Hee'm oo ec yn Albert ec,40.57,43.60,asr,73,40.33,43.61
-088107-009,,hie see you er dy albert at nuy,hie see you er dy Albert at nuy.,45.64,48.85,asr,65,45.40,49.10
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+088107-s001,,cre'n traa t'ou goll dys yn albert,Cre'n traa t'ou goll dys yn Albert?,,0.37,3.19,asr,93,0.37,3.19
+088107-s002,,What time are you going to the Albert?,What time are you going to the Albert?,en,4.42,6.61,asr,,4.42,6.61
+088107-s003,,cre'n traa t'ou goll dys yn albert,Cre'n traa t'ou goll dys yn Albert?,,8.05,10.21,asr,90,8.05,10.21
+088107-s004,,ta mee goll ec kerroo dys nuy,Ta mee goll ec Kerroo dys nuy.,,11.88,13.95,asr,95,11.88,13.95
+088107-s005,,I am going at quarter to nine.,I am going at quarter to nine.,en,15.39,17.31,asr,,15.39,17.31
+088107-s006,,ta mee goll ec kerroo dys nuy,Ta mee goll ec kerroo dys nuy.,,18.35,20.39,asr,94,18.35,20.39
+088107-s007,,share anmagh,Share anmagh.,,22.19,23.54,asr,60,22.19,23.54
+088107-s008,,That's late.,That's late.,en,24.55,25.30,asr,,24.55,25.30
+088107-s009,,share anmagh,Share anmagh.,,26.19,27.27,asr,52,26.19,27.27
+088107-s010,,cha nel traa dy liooar whooinney,"Cha nel, traa dy liooar whooinney.",,28.85,31.61,asr,57,28.85,31.61
+088107-s011,,No.,No.,en,32.72,32.99,asr,,32.72,32.99
+088107-s012,,thie my noght yesa,"Thie my noght, Yesa.",,33.85,35.05,asr,62,33.85,35.05
+088107-s013,,cha nel traa dy liooar ghooinney,"Cha nel, traa dy liooar ghooinney.",,36.16,38.74,asr,84,36.16,38.74
+088107-s014,,braew,Braew,,40.58,41.00,asr,94,40.58,41.00
+088107-s015,,albert ec nuy,Albert ec nuy.,,42.84,44.22,asr,86,42.84,44.22
+088107-s016,,aye,"Aye,",,45.79,46.03,asr,19,45.79,46.03
+088107-s017,,See you at the Albert at nine.,See you at the Albert at nine.,en,46.84,48.85,asr,,46.84,48.85
+088107-s018,,braew,Braew.,,49.66,50.08,asr,67,49.66,50.08
+088107-s019,,hee'm oo ec yn albert ec nuy,Hee'm oo ec yn Albert ec nuy.,,51.03,52.53,asr,68,51.03,52.53

@@ -1,13 +1,30 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-083279-001,,unnid nane-jeig cre'n traa ta,unnid nane-jeig. Cre'n traa? Ta.,0.91,4.33,asr,93,0.70,4.82
-083279-002,,cre'n fa cre'n sorch cre'n dooinney,Cre'n fa? Cre'n sorch? Cre'n dooinney?,7.15,12.34,asr,82,6.91,12.53
-083279-003,,c'red t'ou jannoo c'red v'ou jannoo ec tree,C'red t'ou jannoo? C'red v'ou jannoo ec tree?,14.41,17.89,asr,94,14.17,18.14
-083279-004,,cre dooyrt eh cre s'mie lhiat,Cre dooyrt eh? Cre s'mie lhiat?,19.21,24.34,asr,95,18.97,24.53
-083279-005,,c'raad ta juan c'raad vees jonee,C'raad ta Juan? C'raad vees Jonee?,26.92,29.92,asr,95,26.68,30.17
-083279-006,,c'raad hie oo kys t'ou,C'raad hie oo? Kys t'ou?,31.06,34.69,asr,93,30.82,34.88
-083279-007,,cre'n aght va'n ven cre'n aght t'eh goll dys obbyr,Cre'n aght va'n ven? Cre'n aght t'eh goll dys obbyr?,36.64,40.75,asr,95,36.43,41.00
-083279-008,,quoi ta cheet quoi vees ayn,Quoi ta cheet? Quoi vees ayn,43.75,46.90,asr,95,43.51,47.09
-083279-009,,ren goaill arrane cuin,ren goaill arrane? Cuin,48.49,51.61,asr,80,48.49,51.83
-083279-010,,cuin vees oo ayns jurby cuin ren oo gobbraghey,cuin vees oo ayns Jurby? Cuin ren oo gobbraghey?,52.87,57.07,asr,93,52.63,57.26
-083279-011,,quoid t'eh costal,Quoid t'eh costal,58.69,61.69,asr,96,58.45,61.94
-083279-012,,cosney huggey t'ou geearree,cosney? Huggey t'ou geearree.,63.76,67.18,asr,92,63.55,67.40
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+083279-s001,Speaker 1,unnid nane-jeig,unnid nane-jeig.,,0.93,1.86,asr,92,0.93,1.86
+083279-s002,Speaker 1,cre'n traa,Cre'n traa?,,3.76,4.18,asr,60,3.76,4.18
+083279-s003,Speaker 1,ta,Ta.,,4.18,4.36,asr,71,4.18,4.36
+083279-s004,Speaker 1,cre'n laa t'eh,Cre'n laa t'eh,,5.57,6.38,asr,44,5.57,6.38
+083279-s005,Speaker 1,Confair.,Confair.,en,7.14,7.77,asr,,7.14,7.77
+083279-s006,Speaker 1,Kendaratey?,Kendaratey?,en,8.52,9.09,asr,13,8.52,9.09
+083279-s007,Speaker 1,cre'n sorch,Cre'n sorch?,,10.24,11.11,asr,74,10.24,11.11
+083279-s008,Speaker 1,cre'n dooinney,Cre'n dooinney?,,11.74,12.34,asr,75,11.74,12.34
+083279-s009,Speaker 1,c'red t'ou jannoo,C'red t'ou jannoo?,,14.41,15.22,asr,96,14.41,15.22
+083279-s010,Speaker 1,c'red v'ou jannoo ec tree,C'red v'ou jannoo ec tree?,,16.45,17.89,asr,93,16.45,17.89
+083279-s011,Speaker 1,cre dooyrt eh,Cre dooyrt eh?,,19.20,19.92,asr,92,19.20,19.92
+083279-s012,Speaker 1,cre neemayd,Cre neemayd?,,21.34,22.03,asr,72,21.34,22.03
+083279-s013,Speaker 1,cre s'mie lhiat,Cre s'mie lhiat?,,23.29,24.34,asr,96,23.29,24.34
+083279-s014,Speaker 1,c'raad ta juan,C'raad ta Juan?,,26.92,27.76,asr,95,26.92,27.76
+083279-s015,Speaker 1,c'raad vees jonee,C'raad vees Jonee?,,28.92,29.91,asr,95,28.92,29.91
+083279-s016,Speaker 1,c'raad hie oo,C'raad hie oo?,,31.05,31.80,asr,95,31.05,31.80
+083279-s017,Speaker 1,kys t'ou,Kys t'ou?,,33.97,34.63,asr,96,33.97,34.63
+083279-s018,Speaker 2,cre'n aght va'n ven,Cre'n aght va'n ven?,,36.65,37.67,asr,93,36.65,37.67
+083279-s019,Speaker 2,cre'n aght t'eh goll dys obbyr,Cre'n aght t'eh goll dys obbyr?,,39.44,40.76,asr,93,39.44,40.76
+083279-s020,Speaker 2,quoi ta cheet,Quoi ta cheet?,,43.75,44.50,asr,96,43.75,44.50
+083279-s021,Speaker 2,quoi vees ayn,Quoi vees ayn?,,46.02,46.89,asr,96,46.02,46.89
+083279-s022,Speaker 2,quoi ren goaill arrane,Quoi ren goaill arrane?,,48.24,49.50,asr,83,48.24,49.50
+083279-s023,Speaker 2,cuin,Cuin,,51.15,51.62,asr,87,51.15,51.62
+083279-s024,Speaker 2,cuin vees oo ayns jourby,cuin vees oo ayns jourby?,,52.88,54.14,asr,85,52.88,54.14
+083279-s025,Speaker 2,cuin ren oo gobbraghey,Cuin ren oo gobbraghey,,55.94,57.05,asr,95,55.94,57.05
+083279-s026,Speaker 2,cooid,cooid?,,58.70,59.01,asr,72,58.70,59.01
+083279-s027,Speaker 2,quoid t'eh costal,Quoid t'eh costal?,,60.73,61.69,asr,83,60.73,61.69
+083279-s028,Speaker 2,quoid ren ee cosney,Quoid ren ee cosney?,,63.20,64.31,asr,90,63.20,64.31
+083279-s029,Speaker 2,quoi ta huggey t'ou geearree,Quoi ta huggey t'ou geearree?,,65.89,67.15,asr,74,65.89,67.15

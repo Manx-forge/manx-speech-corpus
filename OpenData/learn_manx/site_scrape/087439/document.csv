@@ -1,18 +1,48 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-087439-001,,lessoon nuy-jeig lessoon,"lessoon nuy-jeig, Lessoon",0.28,3.67,asr,72,0.07,3.89
-087439-002,,pointing nagh row eh,pointing. Nagh row eh?,4.15,10.36,asr,70,4.15,10.55
-087439-003,,c'red v'eh yn kied,C'red v'eh Yn kied,11.89,15.73,asr,62,11.65,15.95
-087439-004,,moddey cabbil,moddey? Cabbil?,17.89,24.31,asr,48,17.80,24.59
-087439-005,,ny crouyn kayt ny crouyn moddey ny,"Ny crouyn kayt? Ny crouyn moddey. Ny,",32.83,40.03,asr,57,32.65,40.25
-087439-006,,ny crouyn cabbil ny crouyn athol,"ny crouyn cabbil, ny crouyn Athol.",43.96,49.33,asr,52,43.75,49.52
-087439-007,,un v'ee ayns thie elley,Un v'ee ayns thie elley,54.37,59.59,asr,91,54.13,59.75
-087439-008,,shen c'raad va'n cabbyl gobbraghey,shen. C'raad va'n cabbyl gobbraghey,64.00,69.82,asr,94,64.00,70.04
-087439-009,,ec yn dorrys ny,ec yn dorrys ny,74.89,78.91,asr,88,74.68,79.10
-087439-010,,cheet sy ghleashtan c'red va'n,cheet sy ghleashtan? C'red va'n,80.38,84.58,asr,89,80.14,84.83
-087439-011,,ersooyl nish,ersooyl nish?,88.36,91.48,asr,86,88.18,91.67
-087439-012,,foddey ram sleih,Foddey ram sleih.,96.19,99.61,asr,81,96.10,99.74
-087439-013,,va fys aym dy row minnid,Va fys aym dy row minnid,101.98,106.54,asr,96,101.77,106.76
-087439-014,,fuirraghtyn ort cloie,fuirraghtyn ort. Cloie,109.15,113.02,asr,85,108.94,113.27
-087439-015,,c'raad v'ou va mee,C'raad v'ou? Va mee,118.78,121.81,asr,62,118.78,121.82
-087439-016,,ersooyl rish traa feer foddey,ersooyl rish traa feer foddey.,125.53,128.08,asr,90,125.53,128.27
-087439-017,,va ram sleih ayn v'ou cloie er yn raad as y cosoylagh,Va ram sleih ayn v'ou cloie er yn raad as y cosoylagh.,128.98,133.69,asr,87,128.74,133.94
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+087439-s001,Speaker 1,lessoon nuy-jeig,lessoon nuy-jeig.,,0.30,2.25,asr,80,0.30,2.25
+087439-s002,Speaker 1,Lesson twentyn.,Lesson twentyn.,en,3.22,4.72,asr,52,3.22,4.72
+087439-s003,Speaker 1,un,Un,,7.20,7.56,asr,62,7.20,7.56
+087439-s004,Speaker 1,nagh row eh,nagh row eh,,9.32,10.35,asr,92,9.32,10.35
+087439-s005,Speaker 1,c'red v'eh,c'red v'eh,,11.88,12.72,asr,71,11.88,12.72
+087439-s006,Speaker 1,cheet,cheet.,,15.45,15.96,asr,18,15.45,15.96
+087439-s007,Speaker 1,moddey,Moddey,,17.95,18.55,asr,63,17.95,18.55
+087439-s008,Speaker 1,yn voir,yn voir?,,20.63,21.11,asr,39,20.63,21.11
+087439-s009,Speaker 1,cabbyl,Cabbyl,,23.88,24.30,asr,36,23.88,24.30
+087439-s010,Speaker 1,yn assyl,"yn assyl,",,26.32,27.10,asr,68,26.32,27.10
+087439-s011,Speaker 1,yn gharey,"yn gharey,",,29.62,29.92,asr,33,29.62,29.92
+087439-s012,Speaker 1,ny cronkite,ny cronkite.,,32.83,33.82,asr,44,32.83,33.82
+087439-s013,Speaker 1,hooill,Hooill.,,34.06,34.39,asr,13,34.06,34.39
+087439-s014,Speaker 1,ny crowyn moddey,Ny crowyn moddey.,,36.26,37.43,asr,52,36.26,37.43
+087439-s015,Speaker 1,un,Un,,37.88,38.18,asr,36,37.88,38.18
+087439-s016,Speaker 1,ny crowyn vooar,ny Crowyn vooar.,,39.87,41.19,asr,54,39.87,41.19
+087439-s017,Speaker 1,un,Un,,41.73,42.03,asr,59,41.73,42.03
+087439-s018,Speaker 1,ny cabbil un,"ny cabbil, un",,43.97,46.34,asr,87,43.97,46.34
+087439-s019,Speaker 1,ny ground athol,ny Ground Athol.,mixed,48.15,49.32,asr,35,48.15,49.32
+087439-s020,Speaker 1,un,Un,,50.16,50.40,asr,71,50.16,50.40
+087439-s021,Speaker 1,ny crowyn charrey,ny Crowyn charrey.,,52.34,53.84,asr,30,52.34,53.84
+087439-s022,Speaker 1,un,Un.,,54.35,54.65,asr,82,54.35,54.65
+087439-s023,Speaker 1,v'eh ayns thie elley,V'eh ayns thie elley,,57.84,59.58,asr,81,57.84,59.58
+087439-s024,Speaker 1,nagh row yn charrey faase,nagh row yn charrey faase.,,61.92,63.87,asr,82,61.92,63.87
+087439-s025,Speaker 1,shen gee,Shen gee.,,64.23,65.31,asr,97,64.23,65.31
+087439-s026,Speaker 1,c'raad va'n cabbyl gobbraghey jeh,C'raad va'n cabbyl gobbraghey jeh?,,68.02,70.54,asr,88,68.02,70.54
+087439-s027,Speaker 1,va'n assyl fuirraghtyn ec yn dorrys,"Va'n assyl fuirraghtyn ec yn dorrys,",,73.00,75.79,asr,70,73.00,75.79
+087439-s028,Speaker 1,ny fer-ynsee cheet sy ghleashtan,ny fer-ynsee cheet sy ghleashtan.,,78.77,81.71,asr,89,78.77,81.71
+087439-s029,Speaker 1,c'raad va'n bayr jeh,C'raad va'n bayr jeh,,84.08,85.97,asr,72,84.08,85.97
+087439-s030,Speaker 1,ersooyl,ersooyl,,88.38,88.92,asr,80,88.38,88.92
+087439-s031,Speaker 1,rish,rish,,90.88,91.48,asr,35,90.88,91.48
+087439-s032,Speaker 1,traa,traa,,93.52,94.12,asr,64,93.52,94.12
+087439-s033,Speaker 1,foddey,foddey?,,95.93,96.53,asr,45,95.93,96.53
+087439-s034,Speaker 1,ram sleih,Ram sleih,,98.39,99.59,asr,97,98.39,99.59
+087439-s035,Speaker 1,va fys aym dy row,va fys aym dy row,,101.98,103.36,asr,95,101.98,103.36
+087439-s036,Speaker 1,minnid ny ghaa,minnid ny ghaa,,106.23,107.40,asr,85,106.23,107.40
+087439-s037,Speaker 1,fuirraghtyn ort,fuirraghtyn ort.,,109.16,110.75,asr,84,109.16,110.75
+087439-s038,Speaker 1,cloie,Cloie,,112.60,113.02,asr,63,112.60,113.02
+087439-s039,Speaker 2,v'ou ersooyl rish traa foddey voirrey,V'ou ersooyl rish traa foddey voirrey.,,116.09,118.55,asr,64,116.09,118.55
+087439-s040,Speaker 2,c'raad v'ou,C'raad v'ou?,,118.97,119.84,asr,76,118.97,119.84
+087439-s041,Speaker 2,va mee sy shapp,Va mee sy shapp.,,121.50,122.40,asr,61,121.50,122.40
+087439-s042,Speaker 2,ta fys aym,Ta fys aym,,123.45,124.32,asr,65,123.45,124.32
+087439-s043,Speaker 2,hoght vou ersooyl rish traa feer foddey,hoght vou ersooyl rish traa feer foddey.,,125.06,128.06,asr,76,125.06,128.06
+087439-s044,Speaker 2,va ram sleih ayn v'ou cloie er yn raad as y cosoylagh,Va ram sleih ayn v'ou cloie er yn raad as y cosoylagh.,,128.97,133.71,asr,89,128.97,133.71
+087439-s045,Speaker 2,va rish minnid ny ghaa,Va rish minnid ny ghaa.,,134.74,136.51,asr,88,134.74,136.51
+087439-s046,Speaker 2,va fys aym dy row,"Va fys aym dy row,",,137.32,138.64,asr,71,137.32,138.64
+087439-s047,Speaker 2,va mish voirraghtyn ort,va mish voirraghtyn ort.,,139.33,140.80,asr,75,139.33,140.80

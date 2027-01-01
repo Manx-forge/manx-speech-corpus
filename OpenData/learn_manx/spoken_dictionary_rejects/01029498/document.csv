@@ -1,5 +1,13 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-01029498-001,,focklyn scanshoil cabbal,Focklyn scanshoil. Cabbal,0.12,5.79,asr,89,0.00,6.02
-01029498-002,,aspick saggyrt,Aspick Saggyrt,10.09,13.09,asr,88,9.88,13.28
-01029498-003,,bible casherick noo,"Bible, Casherick Noo",15.07,18.91,asr,87,14.86,19.16
-01029498-004,,rhullick nollick,Rhullick Nollick,20.86,23.83,asr,56,20.65,23.99
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+01029498-s001,,focklyn scanshoil,Focklyn Scanshoil,,0.15,1.47,asr,55,0.15,1.47
+01029498-s002,,keeill,Keeill,,2.75,3.26,asr,91,2.75,3.26
+01029498-s003,,cabbal,"Cabbal,",,5.33,5.81,asr,87,5.33,5.81
+01029498-s004,,padjer,Padjer,,7.51,8.14,asr,87,7.51,8.14
+01029498-s005,,aspick,"Aspick,",,10.09,10.78,asr,86,10.09,10.78
+01029498-s006,,saggyrt,Saggyrt,,12.30,13.08,asr,93,12.30,13.08
+01029498-s007,,bible casherick,"Bible Casherick,",,15.08,16.46,asr,91,15.08,16.46
+01029498-s008,,noo,Noo,,18.49,18.88,asr,91,18.49,18.88
+01029498-s009,,rullick,Rullick,,20.88,21.42,asr,91,20.88,21.42
+01029498-s010,,nollick,Nollick,,23.23,23.80,asr,96,23.23,23.80
+01029498-s011,,caisht,Caisht,,25.65,26.22,asr,51,25.65,26.22
+01029498-s012,,Aspickys,Aspickys,en,27.89,28.79,asr,89,27.89,28.79

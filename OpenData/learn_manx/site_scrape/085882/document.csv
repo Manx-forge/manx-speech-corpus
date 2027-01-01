@@ -1,6 +1,14 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-085882-001,,quoi eshyn quoi eshyn,Quoi eshyn? Quoi eshyn?,0.79,4.42,asr,93,0.55,4.64
-085882-002,,she tommy karran eshyn he's tommy karran,She Tommy Karran eshyn. He's Tommy Karran.,5.71,9.61,asr,90,5.50,9.83
-085882-003,,she tommy karran eshyn she dooinney stoamey eshyn,She Tommy Karran eshyn. She dooinney stoamey eshyn.,10.66,15.70,asr,95,10.45,15.92
-085882-004,,she dooinney stoamey eshyn stoamey oc,"She dooinney stoamey eshyn. Stoamey oc,",19.03,22.54,asr,87,18.82,22.55
-085882-005,,erlhuckey but y fo stoamey agh bleb,erlhuckey but y fo stoamey. Agh bleb.,24.28,28.33,asr,70,24.28,28.61
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+085882-s001,,quoi eshyn,Quoi eshyn?,,0.78,1.47,asr,96,0.78,1.47
+085882-s002,,Who is he?,Who is he?,en,2.20,2.71,asr,,2.20,2.71
+085882-s003,,quoi eshyn,Quoi eshyn?,,3.66,4.41,asr,96,3.66,4.41
+085882-s004,,she tommy karran eshyn,She Tommy Karran eshyn.,mixed,5.72,7.46,asr,92,5.72,7.46
+085882-s005,,He's Tommy Caron.,He's Tommy Caron.,en,8.37,9.60,asr,,8.37,9.60
+085882-s006,,she tommy karran eshyn,She Tommy Karran eshyn.,mixed,10.64,12.36,asr,96,10.64,12.36
+085882-s007,,she dooinney stoamey eshyn,She dooinney stoamey eshyn.,,13.87,15.70,asr,94,13.87,15.70
+085882-s008,,He's a bit of a looker.,He's a bit of a looker.,en,16.74,18.00,asr,,16.74,18.00
+085882-s009,,she dooinney stoamey eshyn,"She dooinney stoamey, eshyn.",,19.03,20.62,asr,96,19.03,20.62
+085882-s010,,stoamey oc,Stoamey oc.,,21.76,22.75,asr,56,21.76,22.75
+085882-s011,,bleb,Bleb.,,22.75,22.96,asr,46,22.75,22.96
+085882-s012,,A looker but a fool.,A looker but a fool.,en,24.39,25.83,asr,,24.39,25.83
+085882-s013,,stoamey agh bleb,Stoamey agh bleb.,,26.70,28.35,asr,71,26.70,28.35

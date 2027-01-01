@@ -1,10 +1,20 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-084338-001,,quoi nish hooar shee,Quoi nish? Hooar Shee?,0.46,2.71,asr,55,0.46,2.99
-084338-002,,quoi nish she,"Quoi nish? She,",3.70,6.04,asr,74,3.46,6.26
-084338-003,,ish she ellan,ish. She Ellan,7.12,11.11,asr,83,6.91,11.27
-084338-004,,nish mie lhiat ee,"nish. Mie lhiat ee,",11.77,14.38,asr,85,11.56,14.63
-084338-005,,mie lhiat ee s'mie lhiam ee,Mie lhiat ee. S'mie lhiam ee.,17.26,20.83,asr,90,17.02,21.08
-084338-006,,aye s'mie lhiam ee,"Aye, S'mie lhiam ee.",21.52,24.31,asr,91,21.52,24.53
-084338-007,,erlhiam dy vel graih aym urree,Erlhiam dy vel graih aym urree.,26.41,28.75,asr,94,26.20,28.97
-084338-008,,erlhiam dy vel graih aym urree,Erlhiam dy vel graih aym urree.,32.26,34.24,asr,93,32.05,34.46
-084338-009,,jee bannee mee my god,"Jee bannee mee, my god.",35.71,38.89,asr,77,35.50,39.08
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+084338-s001,,quoi nish,Quoi nish?,,0.37,1.09,asr,59,0.37,1.09
+084338-s002,,Who is she?,Who is she?,en,2.16,2.67,asr,,2.16,2.67
+084338-s003,,quoi nish,Quoi nish?,,3.70,4.36,asr,61,3.70,4.36
+084338-s004,,She Helan Smith?,She Helan Smith?,en,5.79,6.87,asr,48,5.79,6.87
+084338-s005,,ish,Ish.,,7.11,7.53,asr,59,7.11,7.53
+084338-s006,,She's Helen Smith.,She's Helen Smith.,en,8.32,9.40,asr,,8.32,9.40
+084338-s007,,she helan smith nish,She Helan Smith Nish.,mixed,10.54,12.16,asr,76,10.54,12.16
+084338-s008,,mie lhiat ee,Mie lhiat ee.,,13.48,14.35,asr,94,13.48,14.35
+084338-s009,,Do you like her?,Do you like her?,en,15.40,15.88,asr,,15.40,15.88
+084338-s010,,mie lhiat ee,Mie lhiat ee.,,17.26,18.22,asr,94,17.26,18.22
+084338-s011,,s'mie lhiam ee,"S'mie lhiam ee,",,19.79,20.84,asr,90,19.79,20.84
+084338-s012,,I like her.,I like her.,en,21.54,22.26,asr,,21.54,22.26
+084338-s013,,s'mie lhiam ee,S'mie lhiam ee.,,23.22,24.30,asr,91,23.22,24.30
+084338-s014,,erlhiam dy vel graih aym urree,Erlhiam dy vel graih aym urree.,,26.42,28.73,asr,96,26.42,28.73
+084338-s015,,I reckon I'm in love.,I reckon I'm in love.,en,29.69,31.04,asr,,29.69,31.04
+084338-s016,,erlhiam dy vel graih aym urree,Erlhiam dy vel graih aym urree.,,32.26,34.24,asr,91,32.26,34.24
+084338-s017,,jee bannee mee,"Jee bannee mee,",,35.72,36.95,asr,92,35.72,36.95
+084338-s018,,My god,My god,en,38.05,38.89,asr,56,38.05,38.89
+084338-s019,,jee bannee mee,Jee bannee mee.,,40.01,41.15,asr,92,40.01,41.15

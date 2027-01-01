@@ -1,22 +1,66 @@
 Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-083414-001,,bee oo ayns doolish mairagh beeym jannoo gimman dys doolish nee,Bee oo ayns Doolish mairagh? Beeym jannoo gimman dys Doolish. Nee,0.49,4.99,asr,89,0.25,5.21
-083414-002,,jannoo gimman dys tesco cha jean cha bee'm ayns,jannoo gimman dys tesco? Cha jean. Cha bee'm ayns,5.62,8.68,asr,88,5.41,8.90
-083414-003,,nagh bee oo cha beeym bee'm ayns,"nagh bee oo. Cha beeym, bee'm ayns,",9.43,11.59,asr,76,9.22,11.75
-083414-004,,cha bee'm ayns doolish mairagh cha jeanym shappal,cha bee'm ayns Doolish mairagh. Cha jeanym shappal.,12.64,15.28,asr,94,12.43,15.50
-083414-005,,bee oo scooyrit mairagh bee'm school's agglagh,Bee oo scooyrit mairagh. Bee'm school's agglagh.,17.74,21.13,asr,89,17.53,21.32
-083414-006,,cha bee c'raad vees oo mairagh neeym tannaghtyn sthie shen quaagh,Cha bee. C'raad vees oo mairagh? Neeym tannaghtyn sthie shen quaagh.,22.66,27.19,asr,93,22.45,27.38
-083414-007,,neeym tannaghtyn sthie as neeym giu jee as tee cha jeanym tannaghtyn sthie bee'm ayns y thie-bane,Neeym tannaghtyn sthie as neeym giu Jee as tee. Cha jeanym tannaghtyn sthie. Bee'm ayns y thie-bane.,27.70,34.18,asr,92,27.49,34.40
-083414-008,,jean oo shooyl er y traie mairagh bee oo er y traie ayns maayl cha bee c'raad vees oo bee'm er y traie ayns doolish,Jean oo shooyl er y traie mairagh? Bee oo er y traie ayns Maayl? Cha bee. C'raad vees oo? Bee'm er y traie ayns Doolish.,37.12,45.61,asr,92,36.91,45.80
-083414-009,,jannoo gimman dys doolish s'mie shen bee'm er y traie ayns maayl mairagh,Jannoo gimman dys Doolish. S'mie shen. Bee'm er y traie ayns Maayl Mairagh.,46.12,51.19,asr,89,45.91,51.44
-083414-010,,bee oo ayns langlish mairagh beeym jannoo loayrt rish jeremy cha jeanym agh nee juan,"Bee oo ayns Langlish mairagh? Beeym jannoo loayrt rish Jeremy. Cha jeanym, agh nee Juan.",52.78,58.06,asr,84,52.57,58.28
-083414-011,,jean juan loayrt rish jeremy juan ayns langlish mairagh,Jean Juan loayrt rish Jeremy. Juan ayns Langlish Mairagh.,58.60,63.13,asr,92,58.57,63.29
-083414-012,,bee as nee eh loayrt rish jeremy jee bannee mee,Bee. As nee eh loayrt rish Jeremy. Jee bannee mee.,63.64,67.18,asr,94,63.40,67.40
-083414-013,,jean oo gobbragh mairagh nuy c'raad nee oo gobbragh ayns purt ny hinshey agh bee oo ayns doolish mairagh cha bee,"Jean oo gobbragh mairagh nuy? C'raad nee oo gobbragh ayns Purt ny Hinshey? Agh bee oo ayns Doolish Mairagh? Cha bee,",69.07,75.64,asr,94,68.86,75.86
-083414-014,,neeym gobbragh ayns rhumsaa mairagh cha bee'm ayns rhumsaa mairagh neeym gobbraghey ayns purt ny hinshey,neeym gobbragh ayns Rhumsaa Mairagh. Cha bee'm. Ayns Rhumsaa mairagh. Neeym gobbraghey ayns Purt ny Hinshey.,76.24,81.64,asr,95,76.03,81.86
-083414-015,,jannoo jeeaghyn er y chellveeish mairagh bee'm sthie jannoo geaishtagh rish yn radio neeym as uss hene cha jeanym geaishtagh,"Jannoo jeeaghyn er y chellveeish mairagh. Bee'm sthie jannoo geaishtagh rish yn radio, neeym as uss hene. Cha jeanym geaishtagh",83.65,93.91,asr,94,83.41,94.10
-083414-016,,rish yn radio mairagh bee oo sthie,"rish yn radio mairagh. Bee oo sthie,",93.91,96.28,asr,93,93.70,96.50
-083414-017,,agh bee'm skee bee'm ayns purt le moirrey mairagh,agh bee'm skee. Bee'm ayns Purt le Moirrey Mairagh.,97.09,102.19,asr,93,96.88,102.38
-083414-018,,bee cha bee eh jannoo goll dys yn ablet neeym,Bee. Cha bee eh jannoo goll dys yn Ablet. Neeym.,103.27,107.11,asr,91,103.03,107.33
-083414-019,,bee oo scooyrit cha beign scooyrit cha jeanym giu monney,"Bee oo scooyrit, Cha beign scooyrit. Cha jeanym giu monney.",107.65,111.22,asr,94,107.44,111.44
-083414-020,,cur shilley er juan mairagh cha jean cha bee'm ayns doolish nee'm cur shilley er juan jannoo,Cur shilley er Juan Mairagh. Cha jean. Cha bee'm ayns Doolish. Nee'm cur shilley er Juan Jannoo,113.95,119.65,asr,96,113.53,119.87
-083414-021,,shen bee'm ayns doolish as nee'm cur shilley er juan hee'm oo,"shen. Bee'm ayns Doolish, as nee'm cur shilley er Juan. Hee'm oo",121.03,124.96,asr,95,120.82,125.24
+083414-s001,,bee oo ayns doolish mairagh,Bee oo ayns Doolish Mairagh?,0.47,1.64,asr,90,0.47,1.64
+083414-s002,,beeym jannoo gimman dys doolish nuy,"Beeym jannoo gimman dys Doolish, nuy.",2.43,4.95,asr,86,2.43,4.95
+083414-s003,,jean oo gimman dys tesco,Jean oo gimman dys tesco?,5.62,6.76,asr,73,5.62,6.76
+083414-s004,,cha jean,Cha jean.,7.24,7.78,asr,96,7.24,7.78
+083414-s005,,cha bee'm ayns tesco,Cha bee'm ayns tesco.,8.05,9.25,asr,90,8.05,9.25
+083414-s006,,nagh bee oo,Nagh bee oo?,9.43,9.97,asr,96,9.43,9.97
+083414-s007,,cha bee'm,Cha bee'm.,10.51,10.99,asr,82,10.51,10.99
+083414-s008,,bee'm ayns ms,Bee'm ayns Ms.,11.23,12.25,asr,86,11.23,12.25
+083414-s009,,cha bee'm ayns doolish mairagh,Cha bee'm ayns Doolish mairagh.,12.64,14.08,asr,96,12.64,14.08
+083414-s010,,cha jeanym shappal,Cha jeanym shappal.,14.41,15.28,asr,96,14.41,15.28
+083414-s011,,bee oo scooyrit mairagh,Bee oo scooyrit mairagh.,17.75,18.80,asr,86,17.75,18.80
+083414-s012,,beeym scuirr as agglagh,Beeym scuirr as agglagh.,19.66,21.13,asr,66,19.66,21.13
+083414-s013,,bee oo ayns yn ablet,Bee oo ayns yn Ablet?,21.49,22.36,asr,89,21.49,22.36
+083414-s014,,cha bee,Cha bee.,22.66,23.20,asr,97,22.66,23.20
+083414-s015,,c'raad vees oo mairagh,C'raad vees oo mairagh?,23.65,24.64,asr,96,23.65,24.64
+083414-s016,,neeym tannaghtyn sthie shen quaagh,Neeym tannaghtyn sthie shen quaagh.,25.00,27.19,asr,92,25.00,27.19
+083414-s017,,neeym tannaghtyn sthie as neeym giu jee as tee,"Neeym tannaghtyn sthie, as neeym giu Jee as tee.",27.70,30.73,asr,91,27.70,30.73
+083414-s018,,cha jeanym tannaghtyn sthie,Cha jeanym tannaghtyn sthie.,31.18,32.62,asr,96,31.18,32.62
+083414-s019,,beeym ayns y thie-bane,Beeym ayns y thie-bane.,33.10,34.18,asr,74,33.10,34.18
+083414-s020,,jean oo shooyl er y traie mairagh,Jean oo shooyl er y traie mairagh?,37.12,38.74,asr,89,37.12,38.74
+083414-s021,,neeym,Neeym?,39.13,39.55,asr,61,39.13,39.55
+083414-s022,,bee oo er y traie ayns maayl,Bee oo er y traie ayns maayl.,40.41,41.79,asr,97,40.41,41.79
+083414-s023,,cha bee,Cha bee.,41.94,42.48,asr,97,41.94,42.48
+083414-s024,,c'raad vees oo,C'raad vees oo?,42.99,43.62,asr,97,42.99,43.62
+083414-s025,,bee'm er y traie ayns doolish,Bee'm er y traie ayns Doolish.,43.98,45.60,asr,97,43.98,45.60
+083414-s026,,jannoo gimman dys doolish,Jannoo gimman dys Doolish.,46.11,47.28,asr,96,46.11,47.28
+083414-s027,,neeym s'mie shen,"Neeym, s'mie shen.",47.64,49.20,asr,93,47.64,49.20
+083414-s028,,bee'm er y traie ayns maayl mairagh,Bee'm er y traie ayns Maayl mairagh.,49.53,51.18,asr,93,49.53,51.18
+083414-s029,,bee oo ayns langlish mairagh,Bee oo ayns Langlish mairagh.,52.78,53.95,asr,90,52.78,53.95
+083414-s030,,beeym,Beeym.,54.22,54.58,asr,85,54.22,54.58
+083414-s031,,jean oo loayrt rish jeremy,Jean oo loayrt rish Jeremy?,55.14,56.22,asr,63,55.14,56.22
+083414-s032,,cha jeanym,Cha jeanym.,56.40,56.94,asr,93,56.40,56.94
+083414-s033,,agh nee juan,Agh nee Juan.,57.06,58.08,asr,87,57.06,58.08
+083414-s034,,jean juan loayrt as jeremy,Jean Juan loayrt as Jeremy.,58.59,59.85,asr,72,58.59,59.85
+083414-s035,,nee eh,Nee eh,60.12,60.63,asr,86,60.12,60.63
+083414-s036,,juan ayns langlish mairagh,Juan ayns Langlish mairagh.,61.78,63.10,asr,86,61.78,63.10
+083414-s037,,bee,Bee.,63.65,64.03,asr,83,63.65,64.03
+083414-s038,,as nee eh loayrt rish jeremy,As nee eh loayrt rish Jeremy.,64.12,65.83,asr,97,64.12,65.83
+083414-s039,,jee bannee mee,Jee bannee mee.,66.22,67.19,asr,93,66.22,67.19
+083414-s040,,jean oo gobbragh mairagh,Jean oo gobbragh mairagh?,69.07,70.15,asr,76,69.07,70.15
+083414-s041,,nee,Nee?,70.27,70.66,asr,30,70.27,70.66
+083414-s042,,c'raad nee oo gobbragh ayns purt ny hinshey,C'raad nee oo gobbragh ayns Purt ny Hinshey?,71.23,73.15,asr,94,71.23,73.15
+083414-s043,,nagh bee oo ayns doolish mairagh,Nagh bee oo ayns Doolish Mairagh?,73.69,75.01,asr,90,73.69,75.01
+083414-s044,,cha bee,Cha bee.,75.10,75.64,asr,96,75.10,75.64
+083414-s045,,neeym gobbragh ayns rhumsaa mairagh,Neeym gobbragh ayns Rhumsaa Mairagh.,76.25,77.97,asr,96,76.25,77.97
+083414-s046,,cha bee'm,Cha bee'm.,78.47,78.83,asr,91,78.47,78.83
+083414-s047,,ayns rhumsaa mairagh,Ayns Rhumsaa mairagh.,78.83,80.03,asr,96,78.83,80.03
+083414-s048,,neeym gobbraghey ayns purt ny hinshey,Neeym gobbraghey ayns Purt ny Hinshey,80.03,81.66,asr,93,80.03,81.66
+083414-s049,,jeeaghyn er y chellveeish mairagh,jeeaghyn er y chellveeish mairagh.,83.86,85.27,asr,94,83.86,85.27
+083414-s050,,cha jean,Cha jean.,85.42,85.96,asr,78,85.42,85.96
+083414-s051,,bee oo sthie mairagh,Bee oo sthie mairagh.,86.70,87.69,asr,74,86.70,87.69
+083414-s052,,beeym sthie jannoo geaishtagh rish yn radio neeym as uss hene,"Beeym sthie jannoo geaishtagh rish yn radio, Neeym as uss hene.",88.14,92.67,asr,95,88.14,92.67
+083414-s053,,cha jeanym geaishtagh rish yn radio mairagh,Cha jeanym geaishtagh rish yn Radio mairagh.,93.06,94.97,asr,96,93.06,94.97
+083414-s054,,bee oo sthie beeym agh bee'm skee,"Bee oo sthie, beeym, agh bee'm skee.",95.48,98.12,asr,92,95.48,98.12
+083414-s055,,bee oo ayns purt le moirrey mairagh,Bee oo ayns Purt le Moirrey Mairagh?,100.77,102.21,asr,95,100.77,102.21
+083414-s056,,beeym,Beeym.,102.21,102.63,asr,48,102.21,102.63
+083414-s057,,bee bob cha bee eh,"Bee Bob, cha bee eh.",103.25,104.69,asr,76,103.25,104.69
+083414-s058,,jean oo goll dys yn ablet,Jean oo goll dys yn ablet?,105.28,106.36,asr,82,105.28,106.36
+083414-s059,,neeym,Neeym?,106.63,107.11,asr,85,106.63,107.11
+083414-s060,,bee oo scooyrit cha beign scooyrit cha jeanym giu monney,"Bee oo scooyrit, Cha beign scooyrit, Cha jeanym giu monney.",107.66,111.22,asr,94,107.66,111.22
+083414-s061,,jean oo cur shilley er juan mairagh,Jean oo cur shilley er Juan mairagh?,113.72,115.46,asr,91,113.72,115.46
+083414-s062,,cha jean,Cha jean.,115.58,116.15,asr,97,115.58,116.15
+083414-s063,,cha bee'm ayns doolish nee'm cur shilley er juan jannoo nee'm ayns myr shen,"Cha bee'm ayns Doolish, nee'm cur shilley er Juan Jannoo, Nee'm ayns myr shen.",116.39,121.37,asr,93,116.39,121.37
+083414-s064,,bee'm ayns doolish as nee'm cur shilley er juan,"Bee'm ayns Doolish, as nee'm cur shilley er Juan.",121.82,124.01,asr,97,121.82,124.01
+083414-s065,,hee'm oo,Hee'm oo,124.52,124.97,asr,97,124.52,124.97

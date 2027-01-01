@@ -1,4 +1,6 @@
-"""P3 ASR: Whisper (unfreeze_top12) over TDNN-segmented audio, with Whisper–TDNN agreement as confidence, and P3b
+"""The method before Step 4; turns.py replaced it for the corpus and uses its models, scores and test split.
+
+P3 ASR: Whisper (unfreeze_top12) over TDNN-segmented audio, with Whisper–TDNN agreement as confidence, and P3b
 post-correction: each segment's candidates rescored with Whisper log-prob + KenLM (as Triskelion).
 
   prepare  write the decode CSVs: asr/segments.csv (every ASR-needed segment, transcript = TDNN LMWT 9 text)

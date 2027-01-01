@@ -1,14 +1,41 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-081303-001,,time is it times ayd,Time is it times ayd?,0.64,7.21,asr,40,0.40,7.43
-081303-002,,cre'n traa t'eh cre'n traa t'eh,Cre'n traa t'eh? Cre'n traa t'eh?,8.44,11.29,asr,88,8.23,11.51
-081303-003,,t'eh kerroo lurg tree t'eh kerroo lurg tree,"T'eh kerroo? Lurg tree, t'eh kerroo. Lurg tree,",19.84,23.56,asr,94,19.63,23.78
-081303-004,,t'eh queig dys kiare queig dys kiare,"t'eh queig dys kiare, queig dys kiare.",31.30,35.32,asr,95,31.09,35.54
-081303-005,,too too,Too too.,36.76,41.47,asr,82,36.55,41.69
-081303-006,,lieh oor lurg jees lieh oor lurg jees,Lieh oor lurg jees. Lieh oor lurg jees.,42.28,45.79,asr,76,42.10,46.01
-081303-007,,t'eh anmagh t'eh anmagh,"T'eh anmagh, t'eh anmagh.",51.76,54.34,asr,93,51.55,54.53
-081303-008,,t'eh traa dy goll dy valley t'eh traa dy gholl dy valley,T'eh traa dy goll dy valley. T'eh traa dy gholl dy valley.,63.19,66.61,asr,96,62.98,66.83
-081303-009,,at nine o'clock ta mee gee anjeeal ec nuy ta mee gee anjeeal ec nuy,"At nine o'clock. Ta mee gee anjeeal ec nuy, ta mee gee anjeeal ec nuy.",74.26,80.86,asr,86,74.05,81.08
-081303-010,,cre'n traa t'ou girree seose cre'n traa t'ou girree seose,Cre'n traa t'ou girree seose? Cre'n traa t'ou girree seose?,89.11,93.43,asr,92,88.90,93.62
-081303-011,,time cre'n traa ren oo girree seose,Time? Cre'n traa ren oo girree seose?,99.49,103.12,asr,95,99.25,103.37
-081303-012,,cre'n traa ren oo girree seose cre'n fa,Cre'n traa ren oo girree seose? Cre'n fa,103.81,113.86,asr,96,103.57,114.05
-081303-013,,nee oo girree seose mairagh c'ren traa nee oo girree seose mairagh,nee oo girree seose mairagh? C'ren traa nee oo girree seose mairagh?,113.86,118.63,asr,95,113.65,118.82
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+081303-s001,,What time is it?,What time is it?,en,0.42,1.26,asr,,0.42,1.26
+081303-s002,,What time is it?,What time is it?,en,6.34,7.12,asr,,6.34,7.12
+081303-s003,,cre'n traa t'eh,Cre'n traa t'eh?,,8.45,9.41,asr,93,8.45,9.41
+081303-s004,,cre'n traa t'eh,Cre'n traa t'eh?,,10.34,11.30,asr,92,10.34,11.30
+081303-s005,,It's a quarter past three.,It's a quarter past three.,en,12.96,14.25,asr,,12.96,14.25
+081303-s006,,It's a quarter past three.,It's a quarter past three.,en,17.70,19.08,asr,,17.70,19.08
+081303-s007,,t'eh kerroo lurg tree,"T'eh kerroo, lurg tree.",,19.86,21.39,asr,96,19.86,21.39
+081303-s008,,t'eh kerroo lurg tree,"T'eh kerroo, lurg tree.",,21.89,23.57,asr,96,21.89,23.57
+081303-s009,,It's five to four.,It's five to four.,en,24.61,25.60,asr,,24.61,25.60
+081303-s010,,It's five to four.,It's five to four.,en,29.34,30.33,asr,,29.34,30.33
+081303-s011,,t'eh queig dys kiare,T'eh queig dys kiare.,,31.30,33.31,asr,95,31.30,33.31
+081303-s012,,queig dys kiare,Queig dys kiare.,,33.85,35.32,asr,97,33.85,35.32
+081303-s013,,It's half past two.,It's half past two.,en,36.14,37.16,asr,,36.14,37.16
+081303-s014,,It's half past two.,It's half past two.,en,40.36,41.44,asr,,40.36,41.44
+081303-s015,,t'eh lieh ard-lurg jees,T'eh lieh ard-lurg jees.,,42.12,43.71,asr,76,42.12,43.71
+081303-s016,,t'eh lieh ard-lurg jees,T'eh lieh ard-lurg jees.,,44.10,45.81,asr,77,44.10,45.81
+081303-s017,,"It's late,","It's late,",en,46.50,47.04,asr,68,46.50,47.04
+081303-s018,,It's late.,It's late.,en,50.23,50.86,asr,,50.23,50.86
+081303-s019,,te anmagh,Te anmagh.,mixed,51.76,52.60,asr,88,51.76,52.60
+081303-s020,,te anmagh,Te anmagh.,mixed,53.47,54.34,asr,95,53.47,54.34
+081303-s021,,It's time to go home.,It's time to go home.,en,55.58,56.87,asr,,55.58,56.87
+081303-s022,,It's time to go home.,It's time to go home.,en,61.45,62.84,asr,,61.45,62.84
+081303-s023,,t'eh traa dy gholl dy valley,T'eh traa dy gholl dy valley.,,63.20,64.67,asr,82,63.20,64.67
+081303-s024,,t'eh traa dy goll dy valley,T'eh traa dy goll dy valley.,,65.14,66.61,asr,82,65.14,66.61
+081303-s025,,I eat breakfast at nine o'clock.,I eat breakfast at nine o'clock.,en,67.92,69.86,asr,,67.92,69.86
+081303-s026,,I eat breakfast at nine o'clock.,I eat breakfast at nine o'clock.,en,73.08,75.27,asr,,73.08,75.27
+081303-s027,,ta mee gee anjeeal ec nuy,Ta mee gee anjeeal ec nuy.,,75.95,78.08,asr,97,75.95,78.08
+081303-s028,,ta mee gee anjeeal ec nuy,Ta mee gee anjeeal ec nuy.,,78.65,80.87,asr,96,78.65,80.87
+081303-s029,,What time do you get up?,What time do you get up?,en,81.69,82.58,asr,,81.69,82.58
+081303-s030,,What time do you get up?,What time do you get up?,en,87.07,88.06,asr,,87.07,88.06
+081303-s031,,cre'n traa t'ou girree seose,Cre'n traa t'ou girree seose?,,89.10,90.66,asr,93,89.10,90.66
+081303-s032,,cre'n traa t'ou girree seose,Cre'n traa t'ou girree seose?,,91.85,93.41,asr,94,91.85,93.41
+081303-s033,,What time did you get up?,What time did you get up?,en,94.90,96.19,asr,,94.90,96.19
+081303-s034,,What time did you get up?,What time did you get up?,en,99.24,100.71,asr,,99.24,100.71
+081303-s035,,cre'n traa ren oo girree seose,Cre'n traa ren oo girree seose?,,101.43,103.11,asr,96,101.43,103.11
+081303-s036,,cre'n traa ren oo girree seose,Cre'n traa ren oo girree seose?,,103.80,105.60,asr,95,103.80,105.60
+081303-s037,,What time will you get up tomorrow?,What time will you get up tomorrow?,en,106.77,108.42,asr,,106.77,108.42
+081303-s038,,What time will you get up tomorrow?,What time will you get up tomorrow?,en,110.86,112.64,asr,,110.86,112.64
+081303-s039,,cre'n traa nee oo girree seose mairagh,Cre'n traa nee oo girree seose mairagh?,,113.31,115.47,asr,90,113.31,115.47
+081303-s040,,cre'n traa nee oo girree seose mairagh,Cre'n traa nee oo girree seose mairagh?,,116.11,118.63,asr,95,116.11,118.63

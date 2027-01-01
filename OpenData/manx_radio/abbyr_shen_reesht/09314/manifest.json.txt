@@ -8,12 +8,12 @@
   "domain": "podcast",
   "resource_id": "09314",
   "origin": "asr",
-  "asr_model": "Whisper large-v3 fine-tuned (unfreeze_top12), n-best rescored with TDNN + KenLM (P3b)",
-  "confidence_model": "2026-12-30 Loayr+interviews",
+  "asr_model": "Whisper large-v3 fine-tuned (unfreeze_top12), n-best rescored with TDNN + KenLM; spoken English by Whisper large-v3; speakers by pyannote",
+  "confidence_model": "2027-01-01 Loayr+interviews",
+  "punctuation_model": "manx-punctuation 2026-12-30",
   "aligner": "timestamper",
   "duration": 621.0,
   "deep_link": "https://episodes.captivate.fm/episode/6f289752-46af-4b70-a24f-56f976989ada.mp3#t={t}",
   "alt_urls": [],
-  "link_status": "ok",
-  "punctuation_model": "manx-punctuation 2026-12-30"
+  "link_status": "ok"
 }

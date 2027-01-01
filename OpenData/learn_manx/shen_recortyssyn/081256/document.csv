@@ -1,55 +1,228 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-081256-001,,kirree shen shee ny,Kirree. Shen Shee ny,0.15,2.73,asr,82,0.00,2.93
-081256-002,,bee,bee,12.40,12.70,asr,49,11.14,18.68
-081256-003,,voish,voish,21.34,21.52,asr,30,20.89,25.94
-081256-004,,goll dy moghrey cha nel,goll dy moghrey. Cha nel.,27.25,30.73,asr,65,27.04,30.95
-081256-005,,what is that what is that,What is that? What is that,40.63,50.44,asr,59,38.74,50.90
-081256-006,,tree bleeaney d'eash yn tennis ren oo clashtyn yn tennis,tree bleeaney d'eash? Yn tennis? Ren oo clashtyn yn tennis?,53.02,57.28,asr,60,52.78,57.47
-081256-007,,va shen,Va shen,65.20,65.65,asr,58,59.83,67.01
-081256-008,,kirree as eisht v'eh gimman as,"Kirree. As eisht v'eh gimman, as,",67.51,80.35,asr,59,67.21,80.54
-081256-009,,as lurg shen yn aalin shen yn baarle jeh nagh vel yn,"as lurg shen yn aalin, shen yn Baarle jeh. Nagh vel yn",80.14,82.90,asr,65,80.14,83.06
-081256-010,,shen yn jiass yn,"shen yn jiass? Yn,",92.98,97.78,asr,84,92.74,98.75
-081256-011,,ec yn,ec yn.,119.77,120.01,asr,90,115.54,120.11
-081256-012,,vel oo clashtyn shen ec yn ooir shen y vlein eisht ec yn,Vel oo clashtyn? Shen ec yn ooir? Shen y vlein eisht ec yn,121.48,124.90,asr,62,121.45,125.12
-081256-013,,albinagh gobbragh marym ayns africa as va eshyn toiggal ny,Albinagh gobbragh marym ayns Africa. As va eshyn toiggal ny,128.32,131.08,asr,66,128.11,131.27
-081256-014,,shenn phobbleyn dy tra ta,"shenn phobbleyn dy tra Ta,",137.44,140.44,asr,65,137.20,140.45
-081256-015,,t'ad bochilley t'ou,t'ad bochilley t'ou.,142.81,145.03,asr,44,142.81,145.49
-081256-016,,ta freayll rick er ny kirree oh she,Ta freayll rick er ny kirree. Oh she.,148.39,150.85,asr,85,148.15,151.16
-081256-017,,ooilley,Ooilley,167.71,168.01,asr,88,158.65,168.23
-081256-018,,lesh laue,lesh laue.,172.42,175.72,asr,47,172.21,175.94
-081256-019,,tra va bochil gobbraghey lesh moddey,Tra va bochil gobbraghey lesh moddey.,181.42,184.57,asr,64,181.18,184.76
-081256-020,,v'eh gra rish yn moddey cha row,V'eh gra rish yn moddey. Cha row,189.55,199.99,asr,68,189.46,201.74
-081256-021,,ec y traa shen,ec y traa shen,204.79,212.23,asr,65,204.79,212.42
-081256-022,,mish va'n laa,mish. Va'n laa,216.55,219.79,asr,71,216.34,219.98
-081256-023,,bunnys ersooyl nish,bunnys ersooyl nish,221.44,229.42,asr,96,221.20,229.64
-081256-024,,er yn ennym er yn ennym er y boayl va ny kirree va,"er yn ennym er, yn ennym er y boayl va ny kirree. Va.",231.73,235.81,asr,60,231.52,236.00
-081256-025,,v'ou boalley ooilley cha nee ooilley,"V'ou boalley ooilley, cha nee ooilley",244.75,247.78,asr,52,244.54,248.03
-081256-026,,peel,peel.,249.43,249.91,asr,12,249.22,253.25
-081256-027,,well that was,"Well that was,",260.17,262.78,asr,58,259.93,263.06
-081256-028,,laa'l paayl ta jannoo,Laa'l Paayl ta jannoo,269.62,271.48,asr,48,269.26,272.30
-081256-029,,yn girree as y vullee ayns y vullee,yn girree as y vullee. Ayns y vullee.,273.31,275.92,asr,65,273.22,276.11
-081256-030,,will will never heard that,Will will never heard that.,279.46,282.16,asr,49,279.25,282.71
-081256-031,,bwoaillee glass ta ram,Bwoaillee glass ta ram,285.88,289.99,asr,37,285.70,290.00
-081256-032,,enmyssit willy v'eh geearree,enmyssit Willy v'eh geearree.,291.07,299.41,asr,71,290.86,299.63
-081256-033,,well ta mee gra,"Well, ta mee gra,",303.34,304.93,asr,51,302.14,304.94
-081256-034,,the magher is in shen as t'eh enmyssit ooilley dowin,"The magher is in shen, as t'eh enmyssit ooilley dowin",307.84,316.72,asr,66,307.66,316.91
-081256-035,,er gerrey da ny scoaryn ooilley,er gerrey da ny scoaryn ooilley.,324.52,329.65,asr,73,324.31,329.84
-081256-036,,t'ou uss gra ny scoillyn,T'ou uss gra ny scoillyn.,336.22,337.51,asr,94,334.81,337.73
-081256-037,,as te scruit ayns y ayns yn well,"As te scruit ayns y, ayns yn. Well,",339.28,343.06,asr,57,339.07,343.28
-081256-038,,foddee dy vel shen kiart agh,"foddee dy vel shen kiart, agh",346.60,348.61,asr,88,346.36,348.80
-081256-039,,v'ad gra dy,v'ad gra dy,350.47,352.57,asr,63,350.26,352.79
-081256-040,,laa,laa.,360.55,360.94,asr,46,352.99,361.13
-081256-041,,as cre ta'n fockle shen son yn stoo shen ta,As cre ta'n fockle shen son yn stoo shen Ta,377.74,381.46,asr,64,377.74,381.50
-081256-042,,cur lhieu yn stoo shen sheese ooilley as c'red yn stoo,cur lhieu yn stoo shen sheese ooilley. As c'red yn stoo,382.09,399.07,asr,47,381.79,399.35
-081256-043,,stoo shen ta uss geddyn assyl streng leshyn,"stoo shen? Ta uss geddyn assyl, streng leshyn.",398.95,402.16,asr,62,398.95,402.38
-081256-044,,vel oo clashtyn shen roie ta well t'eh,"Vel oo clashtyn shen roie? Ta, well, t'eh,",406.03,413.47,asr,61,406.00,413.69
-081256-045,,ta mee clashtyn eh ta mee clashtyn eh braew an,ta mee clashtyn eh. Ta mee clashtyn eh. Braew an,419.68,424.18,asr,59,419.68,424.43
-081256-046,,braddan shen eh braddan braddan braddan,braddan. Shen eh. Braddan. Braddan. Braddan.,425.89,428.53,asr,55,425.68,428.81
-081256-047,,kys beeal and,Kys beeal? And,449.59,453.46,asr,57,432.52,455.42
-081256-048,,bee long,bee? Long,459.49,459.94,asr,43,458.32,463.13
-081256-049,,ta mee er foddey dys dys,"ta mee er foddey dys dys,",472.21,476.44,asr,56,472.21,476.66
-081256-050,,cha beagh eh foddey cha beagh eh cha beagh cha beagh eh foddey,"Cha beagh eh foddey, cha beagh eh, Cha beagh, cha beagh eh foddey.",484.72,488.56,asr,59,484.72,488.78
-081256-051,,ansherbee,"Ansherbee,",496.30,496.81,asr,9,491.53,498.35
-081256-052,,dy bee as tra bee yindys yindys make difference in the,"dy bee. As tra bee yindys, yindys make difference in the",510.16,516.46,asr,57,510.10,516.68
-081256-053,,beagh feer,beagh feer,522.64,530.08,asr,72,522.46,530.30
-081256-054,,stoo is with,stoo is with,533.29,536.41,asr,55,533.14,536.69
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+081256-s001,Speaker 1,kirree,Kirree.,,0.15,0.66,asr,74,0.15,0.66
+081256-s002,Speaker 2,shen,Shen.,,1.80,2.10,asr,73,1.80,2.10
+081256-s003,Speaker 2,shee ny well shen she,"Shee ny well, shen, She,",,2.10,3.57,asr,51,2.10,3.57
+081256-s004,Speaker 2,"Well, Craig, what's the single of that?","Well, Craig, what's the single of that?",en,4.08,6.27,asr,,4.08,6.27
+081256-s005,Speaker 2,kiarey,Kiarey.,,9.87,10.23,asr,14,9.87,10.23
+081256-s006,Speaker 2,killadoo as killabane,Killadoo as killabane.,mixed,11.26,13.03,asr,27,11.26,13.03
+081256-s007,Speaker 2,as c'red ta moal,As c'red ta moal?,,13.85,14.87,asr,80,13.85,14.87
+081256-s008,Speaker 2,- Malt.,- Malt.,en,15.40,16.48,asr,,15.40,16.48
+081256-s009,Speaker 2,- Malt?,- Malt?,en,16.48,17.32,asr,,16.48,17.32
+081256-s010,Speaker 2,- Malt.,- Malt.,en,17.32,17.98,asr,,17.32,17.98
+081256-s011,Speaker 2,- That'll be castrated.,- That'll be castrated.,en,17.98,20.57,asr,,17.98,20.57
+081256-s012,Speaker 1,fegooish clarke ain,Fegooish clarke ain.,,21.16,22.24,asr,49,21.16,22.24
+081256-s013,Speaker 1,mow the,Mow the,,23.07,23.37,asr,22,23.07,23.37
+081256-s014,Speaker 2,"Well, it's not a term.","Well, it's not a term.",en,24.75,25.74,asr,,24.75,25.74
+081256-s015,Speaker 2,"It's called a mutton, you call them.","It's called a mutton, you call them.",en,26.04,27.75,asr,,26.04,27.75
+081256-s016,Speaker 1,as yn oast,As yn oast,,31.46,32.19,asr,75,31.46,32.19
+081256-s017,Speaker 2,At,At,en,33.17,33.32,asr,,33.17,33.32
+081256-s018,Speaker 2,the mains classes it used to be embarrassing me a bit when some of the women would ask some of these questions.,the mains classes it used to be embarrassing me a bit when some of the women would ask some of these questions.,en,37.37,43.91,asr,,37.37,43.91
+081256-s019,Speaker 2,quoi,Quoi?,,44.79,45.09,asr,28,44.79,45.09
+081256-s020,Speaker 1,hey what's the tenets,"Hey, what's the tenets?",mixed,45.13,46.57,asr,,45.13,46.57
+081256-s021,Speaker 1,kinnid kinnid shen eh,"Kinnid, Kinnid, Shen eh.",,47.37,49.14,asr,26,47.37,49.14
+081256-s022,Speaker 2,cha nel eh as va,"Cha nel eh, as va.",,48.93,49.77,asr,47,48.93,49.77
+081256-s023,Speaker 1,ta shen y gheddyn tree bleeaney d'eash,Ta shen y gheddyn tree bleeaney d'eash.,,50.34,53.79,asr,62,50.34,53.79
+081256-s024,Speaker 1,yn pennit ren oo clashtyn,Yn pennit ren oo clashtyn?,,55.35,56.91,asr,49,55.35,56.91
+081256-s025,Speaker 1,yn pennit as yn oast,Yn pennit as yn oast,,56.91,58.11,asr,57,56.91,58.11
+081256-s026,Speaker 2,shen as ooilley'n,Shen as ooilley'n,,59.78,60.56,asr,34,59.78,60.56
+081256-s027,Speaker 2,purt,purt,,62.19,62.37,asr,16,62.19,62.37
+081256-s028,Speaker 1,clashtyn eh,Clashtyn eh.,,62.88,63.51,asr,59,62.88,63.51
+081256-s029,Speaker 1,shen troggal v'ad currit ec kirree,Shen troggal v'ad currit ec Kirree,,65.37,67.92,asr,62,65.37,67.92
+081256-s030,Speaker 1,tra va'n kirree,tra va'n Kirree,,68.72,69.26,asr,56,68.72,69.26
+081256-s031,Speaker 1,hoshiaght tra v'eh,"hoshiaght, tra v'eh,",,71.00,72.47,asr,76,71.00,72.47
+081256-s032,Speaker 1,as eisht v'eh yernyn,"as eisht v'eh Yernyn,",,73.58,75.50,asr,36,73.58,75.50
+081256-s033,Speaker 1,as eisht v'eh yernyn,as eisht v'eh Yernyn.,,78.17,79.28,asr,60,78.17,79.28
+081256-s034,Speaker 1,as lurg shen yn yeealyn ta shen yn baarle jeh dy vel yn yeeallyn,As lurg shen yn yeealyn ta shen yn Baarle jeh dy vel yn yeeallyn,,80.15,83.33,asr,67,80.15,83.33
+081256-s035,Speaker 1,"One year, old, One year old.","One year, old, One year old.",en,84.63,86.91,asr,56,84.63,86.91
+081256-s036,Speaker 1,aye ec yn tinnid,"Aye, ec yn tinnid",,87.18,88.35,asr,57,87.18,88.35
+081256-s037,Speaker 1,tinnid,tinnid.,,91.47,91.71,asr,17,91.47,91.71
+081256-s038,Speaker 1,aw tinnid cheh,"Aw, tinnid cheh.",,91.83,92.49,asr,34,91.83,92.49
+081256-s039,Speaker 1,well shen yn jiass yn,Well shen yn jiass yn,,92.76,94.23,asr,61,92.76,94.23
+081256-s040,Speaker 2,shen,Shen,,95.85,96.24,asr,80,95.85,96.24
+081256-s041,Speaker 2,"lesh the one, the year, the year.","lesh the one, the year, the year.",en,97.49,99.50,asr,53,97.49,99.50
+081256-s042,Speaker 2,ansherbee,Ansherbee.,,105.02,105.59,asr,13,105.02,105.59
+081256-s043,Speaker 1,ta ny well in yn oltey dy aile as jeh ny tinnyd tinnyd ec y tinnyd,"Ta, ny, well in yn oltey dy aile, as jeh ny tinnyd tinnyd ec y tinnyd",,111.89,116.27,asr,36,111.89,116.27
+081256-s044,Speaker 2,beggan,Beggan,,116.73,116.94,asr,12,116.73,116.94
+081256-s045,Speaker 1,as fer elley,As fer elley.,,116.78,118.28,asr,66,116.78,118.28
+081256-s046,Speaker 1,ec yn oast ta mee clashtyn shen as daa blein eisht ec yn oast,Ec yn oast ta mee clashtyn shen as daa blein eisht ec yn oast,,119.75,125.47,asr,66,119.75,125.47
+081256-s047,Speaker 1,albinagh,Albinagh.,,128.33,128.84,asr,89,128.33,128.84
+081256-s048,Speaker 1,gobbragh marym ayns africa,Gobbragh marym ayns Africa.,,128.84,130.22,asr,77,128.84,130.22
+081256-s049,Speaker 1,eshyn toiggal ny pobbylyn shen eu ta echey,Eshyn toiggal ny pobbylyn shen eu ta echey?,,130.37,133.07,asr,61,130.37,133.07
+081256-s050,Speaker 1,va,Va,,133.46,133.55,asr,50,133.46,133.55
+081256-s051,Speaker 1,gallic,Gallic.,,133.92,134.34,asr,57,133.92,134.34
+081256-s052,Speaker 1,yeah,Yeah.,,134.58,134.88,asr,54,134.58,134.88
+081256-s053,Speaker 1,ny shenn shenn focklyn dy,Ny shenn shenn focklyn dy,,136.76,138.59,asr,47,136.76,138.59
+081256-s054,Speaker 2,tra va,Tra va,,139.70,140.63,asr,62,139.70,140.63
+081256-s055,Speaker 2,bochilley t'ou toiggal bochilley,"bochilley, t'ou toiggal bochilley.",,143.75,145.97,asr,80,143.75,145.97
+081256-s056,Speaker 2,dooinney ta freayll rick er ny kirree,Dooinney ta freayll rick er ny kirree.,,147.36,150.00,asr,84,147.36,150.00
+081256-s057,Speaker 2,boght,Boght.,,151.26,151.41,asr,67,151.26,151.41
+081256-s058,Speaker 2,boght,Boght.,,151.41,151.74,asr,67,151.41,151.74
+081256-s059,Speaker 2,Oh the Shepperyn.,Oh the Shepperyn.,en,152.01,152.97,asr,48,152.01,152.97
+081256-s060,Speaker 2,shepperyn troggal boght,Shepperyn Troggal boght.,,153.75,155.82,asr,25,153.75,155.82
+081256-s061,Speaker 1,vockle,Vockle.,,162.18,162.72,asr,43,162.18,162.72
+081256-s062,Speaker 1,v'eh bochilley,V'eh bochilley.,,164.13,165.09,asr,45,164.13,165.09
+081256-s063,Speaker 1,bochilley,Bochilley.,,165.39,165.84,asr,44,165.39,165.84
+081256-s064,Speaker 1,ooilley ooilley ayns y dys jeu,"Ooilley ooilley ayns y, dys jeu",,167.76,169.02,asr,48,167.76,169.02
+081256-s065,Speaker 2,dys y,Dys y.,,168.87,169.32,asr,21,168.87,169.32
+081256-s066,Speaker 2,t'eh abyl dy,T'eh abyl dy,,169.92,170.28,asr,44,169.92,170.28
+081256-s067,Speaker 2,with the labour and the labour,with the labour and the labour,en,172.44,176.28,asr,79,172.44,176.28
+081256-s068,Speaker 1,gaelg goll er loayrt voish,Gaelg goll er loayrt voish,,178.80,180.51,asr,53,178.80,180.51
+081256-s069,Speaker 2,tra va bockle gobbraghey lesh lesh moddey,Tra va bockle gobbraghey lesh lesh moddey.,,181.40,184.55,asr,68,181.40,184.55
+081256-s070,Speaker 2,yeah as v'eh laccal yn moddey dy heet,"Yeah, As v'eh laccal yn moddey dy heet.",,185.18,188.15,asr,74,185.18,188.15
+081256-s071,Speaker 2,c'raad v'eh gra rish y moddey,C'raad v'eh gra rish y moddey?,,189.25,190.87,asr,70,189.25,190.87
+081256-s072,Speaker 2,cha row mee shiu clashtyn,Cha row mee shiu clashtyn,,192.78,194.52,asr,85,192.78,194.52
+081256-s073,Speaker 2,as v'ad goaill bitchey ny kirree ad hene,as v'ad goaill bitchey ny kirree ad hene.,,196.14,199.02,asr,83,196.14,199.02
+081256-s074,Speaker 2,cha row mee,Cha row mee,,199.53,200.25,asr,90,199.53,200.25
+081256-s075,Speaker 2,shiu clashtyn as gra veg rish shee,shiu clashtyn as gra veg rish shee.,,201.39,203.34,asr,85,201.39,203.34
+081256-s076,Speaker 2,cha row monney gaelg echey da ny deiney t'eh,"Cha row monney Gaelg echey da, ny deiney t'eh.",,204.21,207.96,asr,79,204.21,207.96
+081256-s077,Speaker 2,v'eh osneyderyn ayms,"V'eh osneyderyn ayms,",,208.56,210.72,asr,42,208.56,210.72
+081256-s078,Speaker 2,ny shenn,ny shenn,,211.47,212.22,asr,62,211.47,212.22
+081256-s079,Speaker 2,ny wooar,ny wooar.,,214.96,215.38,asr,36,214.96,215.38
+081256-s080,Speaker 2,ta'n jinnagh mish,Ta'n jinnagh mish.,,215.80,217.06,asr,60,215.80,217.06
+081256-s081,Speaker 2,va'n laa ennagh,Va'n laa ennagh,,218.02,220.06,asr,65,218.02,220.06
+081256-s082,Speaker 2,bunnys as,bunnys as,,221.44,221.89,asr,58,221.44,221.89
+081256-s083,Speaker 1,ersooyl,"Ersooyl,",,221.84,222.17,asr,50,221.84,222.17
+081256-s084,Speaker 1,bunnys ersooyl ny,bunnys ersooyl ny,,226.15,227.47,asr,40,226.15,227.47
+081256-s085,Speaker 2,nish,Nish.,,228.97,229.42,asr,96,228.97,229.42
+081256-s086,Speaker 2,vel fys ayd er yn ennym er yn ennym er y boayl,Vel fys ayd er yn ennym er yn ennym er y boayl?,,230.43,234.48,asr,65,230.43,234.48
+081256-s087,Speaker 2,va ny kirree va chymnit,Va ny kirree va chymnit.,,235.02,236.40,asr,63,235.02,236.40
+081256-s088,Speaker 2,o fuirree t'ayms ny,"O fuirree t'ayms, Ny",,238.09,239.98,asr,48,238.09,239.98
+081256-s089,Speaker 2,ooilley nagh vel,"ooilley, nagh vel?",,244.18,244.93,asr,64,244.18,244.93
+081256-s090,Speaker 2,ooilley ooilley,Ooilley ooilley?,,246.22,247.78,asr,36,246.22,247.78
+081256-s091,Speaker 2,cha nee ooilley caillt,Cha nee ooilley caillt.,,248.47,249.88,asr,52,248.47,249.88
+081256-s092,Speaker 2,paiyl paiyl,"Paiyl, paiyl.",,250.34,251.09,asr,11,250.34,251.09
+081256-s093,Speaker 2,That's a pen.,That's a pen.,en,252.78,254.07,asr,,252.78,254.07
+081256-s094,Speaker 2,A pell.,A pell.,en,256.26,256.92,asr,,256.26,256.92
+081256-s095,Speaker 2,"What would they say for a fold, a sheep fold?","What would they say for a fold, a sheep fold?",en,257.10,259.98,asr,,257.10,259.98
+081256-s096,Speaker 2,"Well, you can put it that way if you like.","Well, you can put it that way if you like.",en,260.16,263.16,asr,,260.16,263.16
+081256-s097,Speaker 2,It's where the sheep are collected.,It's where the sheep are collected.,en,264.06,265.59,asr,,264.06,265.59
+081256-s098,Speaker 2,That's a pen.,That's a pen.,en,266.04,266.91,asr,,266.04,266.91
+081256-s099,Speaker 2,"But in the old days, it's a pell.","But in the old days, it's a pell.",en,267.93,270.36,asr,,267.93,270.36
+081256-s100,Speaker 1,t'ou toiggal,T'ou toiggal.,,271.38,271.74,asr,37,271.38,271.74
+081256-s101,Speaker 1,c'red ta'n uullee eisht,C'red ta'n uullee eisht?,,271.83,272.82,asr,50,271.83,272.82
+081256-s102,Speaker 1,cha nel,Cha nel.,,273.12,273.39,asr,60,273.12,273.39
+081256-s103,Speaker 1,kirree as y uullee,Kirree as y uullee,,273.39,274.32,asr,52,273.39,274.32
+081256-s104,Speaker 1,ayns ooilley,ayns ooilley,,275.30,275.89,asr,46,275.30,275.89
+081256-s105,Speaker 1,yn,yn,,276.90,277.02,asr,83,276.90,277.02
+081256-s106,Speaker 2,bwoaillee,Bwoaillee.,,278.06,278.45,asr,19,278.06,278.45
+081256-s107,Speaker 1,bwoaillee,Bwoaillee.,,279.95,280.25,asr,43,279.95,280.25
+081256-s108,Speaker 2,"Well, as I heard that.","Well, as I heard that.",en,281.42,282.14,asr,,281.42,282.14
+081256-s109,Speaker 1,vel,Vel?,,282.81,282.90,asr,24,282.81,282.90
+081256-s110,Speaker 1,ooilley,Ooilley?,,283.95,284.34,asr,37,283.95,284.34
+081256-s111,Speaker 1,bwoaillee,Bwoaillee.,,285.52,285.85,asr,16,285.52,285.85
+081256-s112,Speaker 1,bwoaillee,Bwoaillee.,,285.85,286.21,asr,16,285.85,286.21
+081256-s113,Speaker 1,willy glass,Willy glass.,,289.03,289.69,asr,36,289.03,289.69
+081256-s114,Speaker 1,ta ram magher yn un as ta enmyssit willy glass as willy,"Ta ram magher yn un as ta enmyssit Willy Glass, as willy.",,289.69,292.81,asr,59,289.69,292.81
+081256-s115,Speaker 1,well,"Well,",,292.81,292.99,asr,32,292.81,292.99
+081256-s116,Speaker 2,bwoaill yeesey pleayst,Bwoaill Yeesey Pleayst.,,293.93,295.01,asr,42,293.93,295.01
+081256-s117,Speaker 1,bwoaillee,bwoaillee.,,293.97,294.24,asr,21,293.97,294.24
+081256-s118,Speaker 2,cha heard cha,"Cha heard, cha",,295.22,296.06,asr,45,295.22,296.06
+081256-s119,Speaker 2,bleayst,bleayst.,,296.12,296.42,asr,23,296.12,296.42
+081256-s120,Speaker 2,Will you anything as heard.,Will you anything as heard.,en,296.42,297.86,asr,24,296.42,297.86
+081256-s121,Speaker 2,aye yes geearree yes as ollagh,"Aye, yes, geearree, Yes, as ollagh.",mixed,298.06,300.92,asr,48,298.06,300.92
+081256-s122,Speaker 2,vel oo gra rish shen,Vel oo gra rish shen?,,304.50,306.21,asr,60,304.50,306.21
+081256-s123,Speaker 2,nish ta magher,Nish ta magher,,306.57,308.46,asr,62,306.57,308.46
+081256-s124,Speaker 2,jesus shen,Jesus shen?,,310.85,311.48,asr,38,310.85,311.48
+081256-s125,Speaker 2,as t'eh gra t'eh enmyssit,"As t'eh gra, t'eh enmyssit.",,312.59,314.72,asr,61,312.59,314.72
+081256-s126,Speaker 2,ooilley d'ou ooilley d'ou ooilley shoh,"Ooilley d'ou, ooilley d'ou, ooilley shoh.",,315.96,318.60,asr,84,315.96,318.60
+081256-s127,Speaker 2,cha nee ooilley d'ou,"Cha nee ooilley d'ou,",,319.71,320.31,asr,83,319.71,320.31
+081256-s128,Speaker 2,ooilley er gerrey da ny scarryn,ooilley er gerrey da ny scarryn.,,321.72,326.13,asr,62,321.72,326.13
+081256-s129,Speaker 2,cha nel,Cha nel,,326.49,326.94,asr,54,326.49,326.94
+081256-s130,Speaker 2,ooilley,ooilley.,,329.43,329.64,asr,87,329.43,329.64
+081256-s131,Speaker 1,row,Row?,,334.51,334.72,asr,43,334.51,334.72
+081256-s132,Speaker 1,phillie,Phillie?,,334.72,335.17,asr,27,334.72,335.17
+081256-s133,Speaker 1,t'ou uss gra ny scoillyn,T'ou uss gra ny scoillyn.,,336.19,337.54,asr,95,336.19,337.54
+081256-s134,Speaker 1,as te scruit ayns yn podlioar my scoyrtyn,As te scruit ayns yn podlioar my scoyrtyn.,,339.28,341.92,asr,57,339.28,341.92
+081256-s135,Speaker 1,well va,"Well, va",,342.76,343.39,asr,89,342.76,343.39
+081256-s136,Speaker 2,shen as coyrt as eshyn,"Shen as coyrt, as eshyn.",,344.14,345.40,asr,43,344.14,345.40
+081256-s137,Speaker 2,foddee dy vel shen kiart agh cha nee shen v'ad,"Foddee dy vel shen kiart, agh cha nee shen v'ad",,346.62,350.67,asr,86,346.62,350.67
+081256-s138,Speaker 2,gra ny scoaryn v'ad gra,"gra, Ny scoaryn v'ad gra",,352.19,354.12,asr,84,352.19,354.12
+081256-s139,Speaker 2,sheese,sheese.,,355.38,355.88,asr,83,355.38,355.88
+081256-s140,Speaker 1,tra va mish,Tra va mish,,356.25,357.54,asr,56,356.25,357.54
+081256-s141,Speaker 2,v'eh cheet yn sleih gra niau,V'eh cheet yn sleih gra Niau.,,362.31,364.23,asr,28,362.31,364.23
+081256-s142,Speaker 2,goll niau,Goll niau.,,365.07,365.46,asr,14,365.07,365.46
+081256-s143,Speaker 2,goll roin,Goll roin.,,366.12,367.59,asr,14,366.12,367.59
+081256-s144,Speaker 2,roin,Roin.,,367.74,368.07,asr,11,367.74,368.07
+081256-s145,Speaker 2,garey da ny scoaryn,Garey da ny scoaryn.,,370.71,372.06,asr,67,370.71,372.06
+081256-s146,Speaker 1,Don't go too near to the chasms.,Don't go too near to the chasms.,en,373.64,376.13,asr,,373.64,376.13
+081256-s147,Speaker 1,as cre ta'n fockle shen son,As cre ta'n fockle shen son,,377.79,379.35,asr,67,377.79,379.35
+081256-s148,Speaker 1,yn stoo shen,yn stoo shen?,,380.46,381.33,asr,68,380.46,381.33
+081256-s149,Speaker 1,t'ou geddyn ayns y corneil yn toolyn aynshoh,T'ou geddyn ayns y corneil yn toolyn aynshoh?,,381.33,384.00,asr,61,381.33,384.00
+081256-s150,Speaker 1,well,"Well,",,385.44,385.56,asr,30,385.44,385.56
+081256-s151,Speaker 1,"Quint,","Quint,",en,391.93,392.20,asr,19,391.93,392.20
+081256-s152,Speaker 1,wooinney,wooinney.,,395.91,396.27,asr,29,395.91,396.27
+081256-s153,Speaker 2,as,As,,396.18,396.44,asr,95,396.18,396.44
+081256-s154,Speaker 1,c'red yn stoo shen,C'red yn stoo shen?,,398.22,399.48,asr,74,398.22,399.48
+081256-s155,Speaker 1,tou uss geddyn assyl,Tou uss geddyn assyl?,,399.48,400.53,asr,58,399.48,400.53
+081256-s156,Speaker 1,stroin,Stroin,,401.31,401.85,asr,82,401.31,401.85
+081256-s157,Speaker 2,lesh yn neareyd,Lesh yn neareyd.,,401.82,402.72,asr,46,401.82,402.72
+081256-s158,Speaker 2,as ta,"As ta,",,402.72,402.99,asr,50,402.72,402.99
+081256-s159,Speaker 2,ta shen clashtyn shen roie,"Ta shen clashtyn, shen roie.",,402.72,407.49,asr,66,402.72,407.49
+081256-s160,Speaker 2,ta,Ta.,,407.49,407.82,asr,68,407.49,407.82
+081256-s161,Speaker 2,well t'eh jarroodit aym cha nel ish,"Well, t'eh jarroodit aym, Cha nel ish",,409.62,411.45,asr,59,409.62,411.45
+081256-s162,Speaker 1,tra v'ou jarroodit,Tra v'ou jarroodit.,,411.43,413.86,asr,37,411.43,413.86
+081256-s163,Speaker 2,as t'ad ooilley ny unnidyn,As t'ad ooilley ny unnidyn.,,414.74,416.00,asr,46,414.74,416.00
+081256-s164,Speaker 2,vel eh jarroodit aym,Vel eh jarroodit aym,,416.33,419.12,asr,51,416.33,419.12
+081256-s165,Speaker 1,mee clashtyn,Mee clashtyn.,,419.90,420.47,asr,72,419.90,420.47
+081256-s166,Speaker 1,ta mee clashtyn eh,Ta mee clashtyn eh.,,422.65,423.40,asr,68,422.65,423.40
+081256-s167,Speaker 1,brabban shen eh,"Brabban, Shen eh.",,425.89,426.85,asr,65,425.89,426.85
+081256-s168,Speaker 1,brabban brabban shen jean my mee lane,"Brabban, brabban, Shen jean my mee lane",,427.51,431.38,asr,46,427.51,431.38
+081256-s169,Speaker 2,put conjeeal son yn ostyl,Put conjeeal son yn ostyl.,,432.16,434.35,asr,42,432.16,434.35
+081256-s170,Speaker 2,she,She.,mixed,434.35,434.62,asr,51,434.35,434.62
+081256-s171,Speaker 2,shen eh,Shen eh.,,435.43,435.85,asr,52,435.43,435.85
+081256-s172,Speaker 2,troghad mie aym,Troghad mie aym.,,437.96,439.01,asr,23,437.96,439.01
+081256-s173,Speaker 2,va oo gollish ny va oo gollish,"Va oo gollish, ny va oo gollish.",,444.10,446.62,asr,20,444.10,446.62
+081256-s174,Speaker 2,cha nel mee gollish edyr,Cha nel mee gollish edyr.,,446.62,447.55,asr,29,446.62,447.55
+081256-s175,Speaker 2,cha nel,Cha nel.,,448.15,449.29,asr,31,448.15,449.29
+081256-s176,Speaker 2,kys yiarragh oo,Kys yiarragh oo?,,450.72,451.65,asr,21,450.72,451.65
+081256-s177,Speaker 2,"It will be long now,","It will be long now,",en,452.40,454.11,asr,25,452.40,454.11
+081256-s178,Speaker 2,cha bee eh foddey nish,Cha bee eh foddey nish.,,455.28,456.51,asr,32,455.28,456.51
+081256-s179,Speaker 2,cha bee eh foddey nish,Cha bee eh foddey nish.,,456.51,457.41,asr,69,456.51,457.41
+081256-s180,Speaker 1,How would you say it wouldn't be long then?,How would you say it wouldn't be long then?,en,458.58,460.26,asr,,458.58,460.26
+081256-s181,Speaker 1,lhong ren eh dy liooar,Lhong ren eh dy liooar.,,462.95,464.78,asr,48,462.95,464.78
+081256-s182,Speaker 1,bee finished,Bee finished.,,464.78,465.35,asr,35,464.78,465.35
+081256-s183,Speaker 1,How do you say that though?,How do you say that though?,en,466.52,467.36,asr,,466.52,467.36
+081256-s184,Speaker 2,"It would be long,","It would be long,",en,468.07,468.88,asr,44,468.07,468.88
+081256-s185,Speaker 2,It would be long,It would be long,en,470.20,470.92,asr,42,470.20,470.92
+081256-s186,Speaker 2,"Until he was finished, you see, until he was...","Until he was finished, you see, until he was...",en,470.81,473.27,asr,,470.81,473.27
+081256-s187,Speaker 2,How many times?,How many times?,en,473.27,473.87,asr,,473.27,473.87
+081256-s188,Speaker 2,scuirr,Scuirr?,,479.27,480.05,asr,50,479.27,480.05
+081256-s189,Speaker 2,I will tell you later.,I will tell you later.,en,481.99,483.28,asr,,481.99,483.28
+081256-s190,Speaker 2,Finish.,Finish.,en,483.28,483.67,asr,,483.28,483.67
+081256-s191,Speaker 2,Beelzebub.,Beelzebub.,en,484.79,485.06,asr,8,484.79,485.06
+081256-s192,Speaker 2,cha bee eh cha,"Cha bee eh, cha",,485.78,487.22,asr,33,485.78,487.22
+081256-s193,Speaker 2,cha bee eh foddey,"cha bee eh foddey,",,487.47,488.55,asr,16,487.47,488.55
+081256-s194,Speaker 2,"The fierce squirrel, that is, won't be long till he's been finished.","The fierce squirrel, that is, won't be long till he's been finished.",en,489.22,492.19,asr,,489.22,492.19
+081256-s195,Speaker 2,A bureaucrat.,A bureaucrat.,en,493.15,493.69,asr,,493.15,493.69
+081256-s196,Speaker 2,"No, nothing won't be.","No, nothing won't be.",en,494.70,495.69,asr,,494.70,495.69
+081256-s197,Speaker 2,It wouldn't be.,It wouldn't be.,en,495.84,496.77,asr,,495.84,496.77
+081256-s198,Speaker 2,cha bee eh,"Cha bee eh,",,505.69,507.76,asr,53,505.69,507.76
+081256-s199,Speaker 2,cha bee eh,cha bee eh.,,511.43,514.63,asr,57,511.43,514.63
+081256-s200,Speaker 1,What was beer?,What was beer?,en,518.18,519.26,asr,,518.18,519.26
+081256-s201,Speaker 2,beayn,Beayn?,,520.08,520.32,asr,14,520.08,520.32
+081256-s202,Speaker 2,feayr,Feayr.,,521.42,521.73,asr,14,521.42,521.73
+081256-s203,Speaker 2,beayn,Beayn.,,522.65,522.89,asr,14,522.65,522.89
+081256-s204,Speaker 2,feagh,Feagh.,,523.94,524.09,asr,58,523.94,524.09
+081256-s205,Speaker 2,well feagh is feayr,"Well, feagh is feayr.",mixed,524.51,526.16,asr,72,524.51,526.16
+081256-s206,Speaker 2,"But fear, and faith is another word, too.","But fear, and faith is another word, too.",en,529.07,533.78,asr,,529.07,533.78
+081256-s207,Speaker 2,with,With.,,536.67,536.94,asr,39,536.67,536.94
+081256-s208,Speaker 2,cha row shen cha row shen,"Cha row shen, cha row shen,",,537.36,539.55,asr,62,537.36,539.55
+081256-s209,Speaker 2,cha beagh peesh cha beagh peesh peesh moghrey yn,"Cha beagh peesh, Cha beagh peesh peesh Moghrey yn.",,540.63,543.51,asr,19,540.63,543.51
+081256-s210,Speaker 2,cha bee eh,Cha bee eh,,545.02,545.38,asr,88,545.02,545.38
+081256-s211,Speaker 1,balloo,Balloo.,,545.72,546.14,asr,13,545.72,546.14
+081256-s212,Speaker 1,oh va'n va va'n,"Oh va'n, va, va'n",,546.32,547.43,asr,61,546.32,547.43
+081256-s213,Speaker 1,tommy karran dy kinjagh gra cha,"Tommy Karran dy kinjagh gra, Cha",,548.68,552.16,asr,64,548.68,552.16
+081256-s214,Speaker 1,v'ad gra,"v'ad gra,",,553.27,553.54,asr,24,553.27,553.54
+081256-s215,Speaker 1,cha beagh shen cha beagh shen monney cha,"Cha beagh shen, cha beagh shen monney, cha",,555.16,557.44,asr,62,555.16,557.44
+081256-s216,Speaker 1,shen eh dy ghra,shen eh dy ghra.,,559.18,559.87,asr,38,559.18,559.87
+081256-s217,Speaker 1,ta mee myge,Ta mee myge.,,561.03,561.78,asr,16,561.03,561.78
+081256-s218,Speaker 1,cha beagh shen,Cha beagh shen.,,562.05,563.46,asr,38,562.05,563.46
+081256-s219,Speaker 2,cha nel,Cha nel.,,563.78,564.20,asr,15,563.78,564.20
+081256-s220,Speaker 1,cha row shen jeeaghyn beg,Cha row shen jeeaghyn beg.,,564.38,565.82,asr,57,564.38,565.82
+081256-s221,Speaker 1,cha row shen,"Cha row shen,",,566.18,566.87,asr,74,566.18,566.87
+081256-s222,Speaker 1,cha row shen feer,cha row shen feer,,567.25,568.30,asr,54,567.25,568.30
+081256-s223,Speaker 2,monney,Monney.,,568.43,568.76,asr,82,568.43,568.76
+081256-s224,Speaker 2,That was not,That was not,en,568.76,569.93,asr,85,568.76,569.93
+081256-s225,Speaker 1,shamyr,Shamyr,,572.01,572.37,asr,12,572.01,572.37
+081256-s226,Speaker 2,In Scottish they say,In Scottish they say,en,572.53,576.10,asr,,572.53,576.10
+081256-s227,Speaker 2,more and more.,more and more.,en,577.66,578.50,asr,,577.66,578.50

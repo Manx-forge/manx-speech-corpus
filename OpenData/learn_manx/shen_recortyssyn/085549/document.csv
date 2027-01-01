@@ -1,23 +1,57 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-085549-001,,cre'n laa t'eh cre'n laa ta,Cre'n laa t'eh? Cre'n laa? Ta.,7.27,9.85,asr,90,7.06,9.86
-085549-002,,but color as it coloayrtys it,"But color as it. Coloayrtys it,",11.02,16.54,asr,58,11.02,16.88
-085549-003,,partee doing at three o'clock,Partee doing at three o'clock,19.36,23.26,asr,50,19.36,23.45
-085549-004,,the clock c'red t'ou jannoo y tree,the clock. C'red t'ou jannoo y tree?,28.24,30.91,asr,87,27.64,31.13
-085549-005,,c'red t'ou jannoo ec tree yesterday,"C'red t'ou jannoo ec tree? Yesterday,",31.72,38.65,asr,92,31.48,38.87
-085549-006,,yesterday cre ren oo jea,yesterday. Cre ren oo jea?,42.52,45.16,asr,95,42.31,45.35
-085549-007,,cre ren oo jea juan doo tomorrow,Cre ren oo jea? Juan Doo tomorrow.,45.73,50.11,asr,93,45.49,50.33
-085549-008,,juan doo tomorrow cre nee juan mairagh,Juan Doo tomorrow. Cre nee Juan Mairagh?,54.97,58.84,asr,91,54.76,59.03
-085549-009,,cre nee juan mairagh yesterday,"Cre nee Juan Mairagh? Yesterday,",59.38,63.19,asr,96,59.14,63.41
-085549-010,,yesterday c'raad v'ou jea,yesterday. C'raad v'ou jea?,67.99,71.08,asr,94,67.81,71.30
-085549-011,,c'raad v'ou jea c'raad,C'raad v'ou jea? C'raad,71.68,83.86,asr,95,71.47,84.02
-085549-012,,c'raad vees ad mairagh c'raad vees ad mairagh,c'raad vees ad mairagh? C'raad vees ad mairagh?,83.62,87.61,asr,89,83.62,87.83
-085549-013,,woish shee shee,"Woish shee, shee.",89.53,93.49,asr,75,89.47,93.68
-085549-014,,kys v'ee kys v'ee,Kys v'ee? Kys v'ee?,94.45,96.49,asr,72,94.21,96.71
-085549-015,,coming he was coming,Coming? He was coming.,98.32,103.51,asr,88,98.14,103.73
-085549-016,,quoi ta cheet quoi ta cheet,Quoi ta cheet? Quoi ta cheet?,104.14,106.48,asr,94,103.90,106.67
-085549-017,,quoi honnick oo riyr quoi honnick oo riyr,Quoi honnick oo riyr? Quoi honnick oo riyr?,115.12,118.27,asr,96,114.91,118.49
-085549-018,,cre'n laa hie oo dys sostyn cre'n laa hie oo dys sostyn,Cre'n laa hie oo dys Sostyn? Cre'n laa hie oo dys Sostyn?,126.97,131.35,asr,96,126.76,131.57
-085549-019,,cuin hie oo dy valley cuin hie oo dy valley,Cuin hie oo dy valley? Cuin hie oo dy valley?,139.51,142.99,asr,88,139.27,143.21
-085549-020,,with how much is it,With how much is it?,144.25,148.72,asr,56,143.89,148.94
-085549-021,,quoid t'eh quoid t'eh,Quoid t'eh? Quoid t'eh?,149.32,151.72,asr,89,149.11,151.97
-085549-022,,quoid v'eh quoid v'eh,"Quoid v'eh, Quoid v'eh",159.34,161.65,asr,86,159.10,161.87
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+085549-s001,,What day is it?,What day is it?,en,0.15,0.99,asr,78,0.15,0.99
+085549-s002,,What day is it?,What day is it?,en,5.47,6.37,asr,,5.47,6.37
+085549-s003,,cre'n laa t'eh,Cre'n laa t'eh?,,7.27,8.35,asr,89,7.27,8.35
+085549-s004,,cre'n laa t'eh,Cre'n laa t'eh?,,8.95,10.06,asr,87,8.95,10.06
+085549-s005,,What colour is it?,What colour is it?,en,11.01,11.88,asr,,11.01,11.88
+085549-s006,,What colour is it?,What colour is it?,en,15.45,16.53,asr,,15.45,16.53
+085549-s007,,Crendate.,Crendate.,en,17.28,17.94,asr,,17.28,17.94
+085549-s008,,Crendate.,Crendate.,en,18.78,19.44,asr,,18.78,19.44
+085549-s009,,What are you doing at 3 o'clock?,What are you doing at 3 o'clock?,en,21.48,23.25,asr,,21.48,23.25
+085549-s010,,What are you doing at 3 o'clock?,What are you doing at 3 o'clock?,en,26.95,28.81,asr,,26.95,28.81
+085549-s011,,c'red t'ou jannoo ec tree,C'red t'ou jannoo ec tree?,,29.41,30.91,asr,90,29.41,30.91
+085549-s012,,c'red t'ou jannoo ec tree,C'red t'ou jannoo ec tree?,,31.72,33.28,asr,96,31.72,33.28
+085549-s013,,What did you do yesterday?,What did you do yesterday?,en,37.32,38.64,asr,,37.32,38.64
+085549-s014,,What did you do yesterday?,What did you do yesterday?,en,41.81,43.28,asr,,41.81,43.28
+085549-s015,,cre ren oo jea,Cre ren oo jea?,,43.96,45.16,asr,96,43.96,45.16
+085549-s016,,cre ren oo jea,Cre ren oo jea?,,45.73,46.93,asr,97,45.73,46.93
+085549-s017,,What will Dewan do tomorrow?,What will Dewan do tomorrow?,en,48.49,50.11,asr,,48.49,50.11
+085549-s018,,What will Dewan do tomorrow?,What will Dewan do tomorrow?,en,54.60,56.22,asr,,54.60,56.22
+085549-s019,,cre nee juan mairagh,Cre nee Juan mairagh?,,57.25,58.84,asr,92,57.25,58.84
+085549-s020,,cre nee juan mairagh,Cre nee Juan mairagh?,,59.38,60.88,asr,92,59.38,60.88
+085549-s021,,Where were you yesterday?,Where were you yesterday?,en,61.60,63.19,asr,,61.60,63.19
+085549-s022,,Where were you yesterday?,Where were you yesterday?,en,67.16,68.87,asr,,67.16,68.87
+085549-s023,,c'raad v'ou jea,C'raad v'ou jea?,,69.71,71.09,asr,96,69.71,71.09
+085549-s024,,c'raad v'ou jea,C'raad v'ou jea?,,71.69,73.10,asr,94,71.69,73.10
+085549-s025,,Where will they be tomorrow?,Where will they be tomorrow?,en,74.06,75.86,asr,,74.06,75.86
+085549-s026,,Where will they be tomorrow?,Where will they be tomorrow?,en,81.11,82.77,asr,,81.11,82.77
+085549-s027,,credvis ad mairagh,Credvis ad mairagh.,mixed,83.52,85.22,asr,92,83.52,85.22
+085549-s028,,cre vees ad mairagh,Cre vees ad mairagh?,,85.96,87.61,asr,89,85.96,87.61
+085549-s029,,How was she?,How was she?,en,89.37,90.03,asr,,89.37,90.03
+085549-s030,,How was she?,How was she?,en,92.66,93.47,asr,,92.66,93.47
+085549-s031,,kisht bee,Kisht bee.,,94.45,95.08,asr,64,94.45,95.08
+085549-s032,,kys bee,Kys bee?,,95.83,96.49,asr,61,95.83,96.49
+085549-s033,,Who is coming?,Who is coming?,en,98.13,98.85,asr,,98.13,98.85
+085549-s034,,Who is coming?,Who is coming?,en,102.68,103.49,asr,,102.68,103.49
+085549-s035,,quoi ta cheet,Quoi ta cheet?,,104.13,105.00,asr,94,104.13,105.00
+085549-s036,,quoi ta cheet,Quoi ta cheet?,,105.57,106.47,asr,95,105.57,106.47
+085549-s037,,Who did you see last night?,Who did you see last night?,en,108.09,109.68,asr,,108.09,109.68
+085549-s038,,Who did you see last night?,Who did you see last night?,en,112.77,114.51,asr,,112.77,114.51
+085549-s039,,quoi honnick oo riyr,Quoi honnick oo riyr.,,115.14,116.49,asr,94,115.14,116.49
+085549-s040,,quoi honnick oo riyr,Quoi honnick oo riyr.,,116.94,118.26,asr,94,116.94,118.26
+085549-s041,,What day did you go to England?,What day did you go to England?,en,119.38,121.18,asr,,119.38,121.18
+085549-s042,,What day did you go to England?,What day did you go to England?,en,124.82,126.62,asr,,124.82,126.62
+085549-s043,,cre'n laa oo dys sostyn,Cre'n laa oo dys Sostyn?,,126.98,128.99,asr,95,126.98,128.99
+085549-s044,,cre'n laa hie oo dys sostyn,Cre'n laa hie oo dys Sostyn?,,129.35,131.33,asr,95,129.35,131.33
+085549-s045,,When did you go home?,When did you go home?,en,132.92,134.09,asr,,132.92,134.09
+085549-s046,,When do you go home?,When do you go home?,en,137.76,139.02,asr,74,137.76,139.02
+085549-s047,,cuin hie oo dy valley,Cuin hie oo dy valley?,,139.50,140.94,asr,89,139.50,140.94
+085549-s048,,cuin hie oo dy valley,Cuin hie oo dy valley?,,141.42,142.98,asr,93,141.42,142.98
+085549-s049,,How much is it?,How much is it?,en,143.60,144.32,asr,,143.60,144.32
+085549-s050,,How much is it?,How much is it?,en,147.78,148.62,asr,,147.78,148.62
+085549-s051,,quoid t'eh,Quoid t'eh?,,149.34,150.09,asr,94,149.34,150.09
+085549-s052,,quoid t'eh,Quoid t'eh?,,150.95,151.73,asr,90,150.95,151.73
+085549-s053,,How much was it?,How much was it?,en,152.85,153.66,asr,,152.85,153.66
+085549-s054,,How much was it?,How much was it?,en,157.66,158.59,asr,,157.66,158.59
+085549-s055,,quoid v'eh,Quoid v'eh?,,159.35,160.10,asr,81,159.35,160.10
+085549-s056,,quoid v'eh,Quoid v'eh?,,160.88,161.66,asr,86,160.88,161.66

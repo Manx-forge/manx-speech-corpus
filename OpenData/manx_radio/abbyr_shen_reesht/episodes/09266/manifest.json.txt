@@ -8,12 +8,12 @@
   "domain": "podcast",
   "resource_id": "09266",
   "origin": "asr",
-  "asr_model": "Whisper large-v3 fine-tuned (unfreeze_top12), n-best rescored with TDNN + KenLM (P3b)",
-  "confidence_model": "2026-12-30 Loayr+interviews",
+  "asr_model": "Whisper large-v3 fine-tuned (unfreeze_top12), n-best rescored with TDNN + KenLM; spoken English by Whisper large-v3; speakers by pyannote",
+  "confidence_model": "2027-01-01 Loayr+interviews",
+  "punctuation_model": "manx-punctuation 2026-12-30",
   "aligner": "timestamper",
   "duration": 1668.96,
   "deep_link": "https://podcasts.captivate.fm/media/da84ea82-48c4-4719-b1d7-389a32dc5a7f/Abbyr-Shen-Reesht-2024-09-20-converted.mp3#t={t}",
   "alt_urls": [],
-  "link_status": "ok",
-  "punctuation_model": "manx-punctuation 2026-12-30"
+  "link_status": "ok"
 }

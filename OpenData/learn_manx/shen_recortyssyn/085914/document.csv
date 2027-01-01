@@ -1,17 +1,49 @@
 Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-085914-001,,geayll oo yn sterrym riyr cha geayll nagh geayll cha geayll mee veg shen quaagh hie mee dy lhie mysh nuy ta mee toiggal va mee skee as cha geayll mee veg mie,"Geayll oo yn sterrym riyr? Cha geayll nagh geayll. Cha geayll mee veg shen quaagh. Hie mee dy lhie mysh nuy ta mee toiggal, Va mee skee, as cha geayll mee veg, Mie",0.43,10.75,asr,96,0.19,10.91
-085914-002,,mie dy liooar geayll oo yn naight cheayll mee eh moghrey jiu,"mie dy liooar. Geayll oo yn naight? Cheayll mee eh, Moghrey jiu.",10.51,15.40,asr,91,10.51,15.65
-085914-003,,cheayll mee eh riyr c'ren tra cheayll oo eh mysh jeih riyr s'mie shen,Cheayll mee eh riyr. C'ren? Tra cheayll oo eh mysh jeih riyr. S'mie shen.,16.12,21.13,asr,94,15.91,21.38
-085914-004,,ayns my hie cheayll mee eh ec yn thie-lhionney,"Ayns my hie, Cheayll mee eh ec yn thie-lhionney.",22.93,25.57,asr,93,22.72,25.82
-085914-005,,ny paitchyn caggey riyr cheeayl v'eh agglagh nagh row,Ny paitchyn caggey riyr. Cheeayl v'eh agglagh nagh row,29.89,33.49,asr,93,29.68,33.71
-085914-006,,veg moghrey jiu mish noadyr s'mie shen,veg Moghrey jiu. Mish noadyr. S'mie shen.,35.17,37.78,asr,93,34.93,38.06
-085914-007,,hee'm oo hee'm oo cheayll mee juan er radio vannin,"Hee'm oo, hee'm oo. Cheayll mee Juan er Radio Vannin.",38.44,43.24,asr,93,38.20,43.43
-085914-008,,yn keeill cre'n traa cheayll juan mysh jeih cha geayll mee yn radio atreih cha ren mee geaishtagh rish yn radio nagh ren,"Yn keeill. Cre'n traa Cheayll Juan mysh jeih. Cha geayll mee yn radio. Atreih. Cha ren mee geaishtagh rish yn radio, Nagh ren?",43.87,51.88,asr,92,43.84,52.13
-085914-009,,cre'n traa haink oo dy valley riyr cha daink mee dy valley riyr nagh daink,"Cre'n traa haink oo dy valley riyr? Cha daink mee dy valley riyr, nagh daink",55.27,59.32,asr,93,55.09,59.51
-085914-010,,shen scammyltagh ta mee toiggal cre'n traa haink oo dy valley moghrey jiu mysh kiare,shen scammyltagh. Ta mee toiggal cre'n traa haink oo dy valley? Moghrey jiu. Mysh kiare,60.34,65.77,asr,95,60.13,65.93
-085914-011,,daink oo er y varroose cha daink oo er y traen haink mee ayns gleashtan s'mie shen haink mee dy valley ec nuy daink oo,"daink oo er y varroose. Cha daink oo er y traen. Haink mee ayns gleashtan. S'mie shen, haink mee dy valley ec nuy daink oo",67.81,75.52,asr,95,67.57,75.71
-085914-012,,ben juan dys mannin er y vaatey cha daink nagh daink haink eh er yn etlan feer vie,ben Juan dys Mannin er y vaatey. Cha daink nagh daink Haink eh er yn etlan feer vie.,80.23,86.05,asr,94,79.99,86.30
-085914-013,,haink eh er yn etlan riyr c'ren traa haink eh mysh nuy,"Haink eh er yn etlan riyr. C'ren traa haink eh mysh nuy,",86.89,90.58,asr,93,86.68,90.83
-085914-014,,geayll oo yn ronneeaght ec yn thie-lhionney riyr,Geayll oo yn ronneeaght ec yn thie-lhionney riyr?,93.13,95.26,asr,78,92.89,95.45
-085914-015,,cha jagh mee dys yn thie-lhionney riyr c'raad hie mee dys doolish cre'n traa haink oo dy valley hie mee dy valley ec mean oie,Cha jagh mee dys yn thie-lhionney riyr c'raad hie mee dys Doolish. Cre'n traa haink oo dy valley? Hie mee dy valley ec mean oie.,95.80,103.39,asr,93,95.59,103.61
-085914-016,,hie mee dys yn thie-lhionney riyr as honnick mee yn ronneeaght,Hie mee dys yn thie-lhionney riyr as honnick mee yn ronneeaght,103.99,106.99,asr,94,103.75,107.21
+085914-s001,,geayll oo yn sterrym riyr,Geayll oo yn sterrym riyr?,0.43,1.67,asr,92,0.43,1.67
+085914-s002,,cha geayll nagh geayll,Cha geayll nagh geayll.,1.84,3.31,asr,95,1.84,3.31
+085914-s003,,cha geayll mee veg shen quaagh,Cha geayll mee veg shen quaagh.,3.52,5.24,asr,97,3.52,5.24
+085914-s004,,hie mee dy lhie mysh nuy ta mee toiggal va mee skee as cha geayll mee veg mie dy liooar,"Hie mee dy lhie mysh nuy ta mee toiggal, Va mee skee, as cha geayll mee veg mie dy liooar.",5.45,11.14,asr,97,5.45,11.14
+085914-s005,,geayll oo yn naight,Geayll oo yn naight?,13.18,14.02,asr,93,13.18,14.02
+085914-s006,,cheayll mee eh moghrey jiu,"Cheayll mee eh, Moghrey jiu.",14.20,15.37,asr,96,14.20,15.37
+085914-s007,,cheayll mee eh riyr,Cheayll mee eh riyr.,16.13,17.03,asr,82,16.13,17.03
+085914-s008,,cre'n traa cheayll oo eh mysh jeih riyr,Cre'n traa cheayll oo eh mysh jeih riyr?,17.63,20.21,asr,91,17.63,20.21
+085914-s009,,s'mie shen,S'mie shen.,20.39,21.11,asr,96,20.39,21.11
+085914-s010,,c'raad cheayll oo eh ayns my hie,C'raad cheayll oo eh ayns my hie?,21.66,23.73,asr,92,21.66,23.73
+085914-s011,,cheayll mee eh ec yn thie-lhionney,Cheayll mee eh ec yn thie-lhionney.,24.09,25.59,asr,95,24.09,25.59
+085914-s012,,geayll oo ny paitchyn caggey riyr,Geayll oo ny paitchyn caggey riyr.,29.57,31.25,asr,87,29.57,31.25
+085914-s013,,cheeayl v'eh agglagh nagh row,Cheeayl v'eh agglagh nagh row?,31.57,33.49,asr,87,31.57,33.49
+085914-s014,,va,Va.,33.62,33.91,asr,83,33.62,33.91
+085914-s015,,cha geayll mee veg moghrey jiu,"Cha geayll mee veg, Moghrey jiu.",34.70,36.12,asr,96,34.70,36.12
+085914-s016,,mish noadyr,Mish noadyr.,36.33,36.98,asr,96,36.33,36.98
+085914-s017,,s'mie shen,S'mie shen.,37.05,37.83,asr,96,37.05,37.83
+085914-s018,,hee'm oo hee'm oo,"Hee'm oo, Hee'm oo.",38.42,39.51,asr,91,38.42,39.51
+085914-s019,,cheayll mee juan er radio vannin,Cheayll mee Juan er Radio Vannin.,41.55,43.20,asr,96,41.55,43.20
+085914-s020,,geayll oo cheeayl,Geayll oo cheeayl.,43.53,44.46,asr,76,43.53,44.46
+085914-s021,,cre'n traa cheayll oo juan mysh jeih,Cre'n traa cheayll oo Juan Mysh jeih?,44.73,46.92,asr,88,44.73,46.92
+085914-s022,,cha geayll mee yn radio,Cha geayll mee yn radio.,47.25,48.45,asr,97,47.25,48.45
+085914-s023,,atreih,Atreih.,48.60,49.26,asr,96,48.60,49.26
+085914-s024,,cha ren mee geaishtagh rish yn radio nagh ren,"Cha ren mee geaishtagh rish yn radio, Nagh ren?",49.56,51.93,asr,95,49.56,51.93
+085914-s025,,cre'n traa haink oo dy valley riyr,Cre'n traa haink oo dy valley riyr?,55.27,56.80,asr,90,55.27,56.80
+085914-s026,,cha daink mee dy valley riyr nagh daink,"Cha daink mee dy valley riyr, nagh daink.",57.28,59.32,asr,97,57.28,59.32
+085914-s027,,cha daink shen scammyltagh,Cha daink shen scammyltagh.,59.53,61.45,asr,91,59.53,61.45
+085914-s028,,ta mee toiggal cre'n traa haink oo dy valley,Ta mee toiggal cre'n traa haink oo dy valley?,61.60,63.97,asr,96,61.60,63.97
+085914-s029,,moghrey jiu,Moghrey jiu?,63.97,64.66,asr,96,63.97,64.66
+085914-s030,,mysh kiare,Mysh kiare,64.96,65.77,asr,97,64.96,65.77
+085914-s031,,daink oo er y varroose,daink oo er y varroose.,67.80,68.79,asr,95,67.80,68.79
+085914-s032,,cha daink,Cha daink,68.88,69.36,asr,96,68.88,69.36
+085914-s033,,daink oo er y traen,daink oo er y traen.,69.98,70.94,asr,93,69.98,70.94
+085914-s034,,haink mee ayns gleashtan,Haink mee ayns gleashtan.,71.21,72.32,asr,96,71.21,72.32
+085914-s035,,s'mie shen haink mee dy valley ec nuy daink oo haink,"S'mie shen, haink mee dy valley ec nuy daink oo, haink.",72.41,76.04,asr,97,72.41,76.04
+085914-s036,,s'mie shen,S'mie shen.,76.19,76.82,asr,97,76.19,76.82
+085914-s037,,daink juan dys mannin er y vaatey,Daink Juan dys Mannin er y vaatey.,80.22,81.81,asr,89,80.22,81.81
+085914-s038,,cha daink nagh daink,Cha daink nagh daink.,82.11,83.52,asr,94,82.11,83.52
+085914-s039,,haink eh er yn etlan feer vie,Haink eh er yn etlan feer vie.,84.00,86.04,asr,97,84.00,86.04
+085914-s040,,haink eh er yn etlan riyr,Haink eh er yn etlan riyr.,86.90,88.25,asr,96,86.90,88.25
+085914-s041,,c'ren traa haink eh,C'ren traa haink eh.,88.79,89.69,asr,94,88.79,89.69
+085914-s042,,mysh nuy,Mysh nuy,89.99,90.59,asr,97,89.99,90.59
+085914-s043,,oo yn ronneeaght ec yn thie-lhionney riyr,oo yn ronneeaght ec yn thie-lhionney riyr.,93.34,95.26,asr,90,93.34,95.26
+085914-s044,,cha jagh mee dys yn thie-lhionney riyr c'raad hie mee,Cha jagh mee dys yn thie-lhionney riyr C'raad hie mee?,95.80,98.77,asr,94,95.80,98.77
+085914-s045,,hie mee dys doolish,Hie mee dys Doolish.,98.92,99.91,asr,95,98.92,99.91
+085914-s046,,c'raad haink oo dy valley,C'raad haink oo dy valley?,100.45,101.71,asr,86,100.45,101.71
+085914-s047,,hie mee dy valley ec mean oie,Hie mee dy valley ec mean oie.,101.95,103.39,asr,93,101.95,103.39
+085914-s048,,hie mee dys yn thie-lhionney riyr as honnick mee yn ronneeaght,Hie mee dys yn thie-lhionney riyr as honnick mee yn ronneeaght,103.96,106.99,asr,94,103.96,106.99

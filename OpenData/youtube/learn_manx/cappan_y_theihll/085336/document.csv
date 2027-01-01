@@ -1,5 +1,15 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-085336-001,,well noght ta sostyn,"Well, noght ta Sostyn,",0.21,2.49,asr,76,0.00,2.69
-085336-002,,jean as eu er lhiam's so lhig dooin,jean as eu er lhiam's. So lhig dooin,3.28,5.80,asr,84,3.04,5.99
-085336-003,,c'red t'ou smooinaghtyn cre'n sorch dy,C'red t'ou smooinaghtyn? Cre'n sorch dy,8.56,13.93,asr,68,8.29,14.09
-085336-004,,mie dy liooar as c'red t'ou smooinaghtyn foddee well cha nel mee shickyr as c'red t'ou smooinaghtyn,mie dy liooar? As c'red t'ou smooinaghtyn? Foddee? Well cha nel mee shickyr As c'red t'ou smooinaghtyn?,17.23,24.52,asr,73,16.99,24.71
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+085336-s001,Speaker 1,well noght ta sostyn cloie chymmeyder,"Well, noght, ta Sostyn cloie Chymmeyder,",,0.15,3.63,asr,77,0.15,3.63
+085336-s002,Speaker 1,so lhig dooin gessal yn scoill noght,so lhig dooin gessal yn scoill noght.,,5.19,7.29,asr,73,5.19,7.29
+085336-s003,Speaker 1,c'red t'ou smooinaghtyn,C'red t'ou smooinaghtyn?,,8.52,9.42,asr,93,8.52,9.42
+085336-s004,Speaker 1,cre'n scoill noght sostyn,Cre'n scoill noght Sostyn?,,9.42,10.86,asr,72,9.42,10.86
+085336-s005,Speaker 1,chymmeyder,Chymmeyder.,,10.86,11.28,asr,31,10.86,11.28
+085336-s006,Speaker 2,sostyn jees as troosyn ny,"Sostyn, jees as troosyn ny",,13.33,16.96,asr,48,13.33,16.96
+085336-s007,Speaker 1,mie dy liooar,Mie dy liooar.,,17.20,17.86,asr,89,17.20,17.86
+085336-s008,Speaker 1,as c'red t'ou smooinaghtyn,As c'red t'ou smooinaghtyn?,,18.22,19.36,asr,54,18.22,19.36
+085336-s009,Speaker 2,cha nel mee nane,Cha nel mee nane.,,19.94,20.93,asr,39,19.94,20.93
+085336-s010,Speaker 1,foddee,Foddee.,,21.89,22.18,asr,83,21.89,22.18
+085336-s011,Speaker 1,well cha nel mee shickyr,"Well, cha nel mee shickyr.",,22.57,23.36,asr,72,22.57,23.36
+085336-s012,Speaker 1,as c'red t'ou smooinaghtyn,As c'red t'ou smooinaghtyn?,,23.41,24.50,asr,62,23.41,24.50
+085336-s013,Speaker 2,- tree tree man,"- Tree, tree man.",mixed,26.17,27.73,asr,,26.17,27.73
+085336-s014,Speaker 1,Atkinson.,Atkinson.,en,27.51,27.96,asr,10,27.51,27.96

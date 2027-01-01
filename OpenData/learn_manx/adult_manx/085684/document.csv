@@ -1,19 +1,30 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-085684-001,,coloayrtys shee lessoon shiaght,Coloayrtys Shee lessoon shiaght.,2.98,5.35,asr,88,2.74,5.60
-085684-002,,moghrey mie yamys cre yn red shen erskyn dty,"Moghrey mie, Yamys. Cre yn red shen erskyn dty",7.66,12.07,asr,92,7.45,12.08
-085684-003,,gurrin t'ayn gurrin,gurrin t'ayn? Gurrin,13.30,15.55,asr,51,13.06,15.74
-085684-004,,te jeeaghyn myr pomegranate ta mee goaill yindys dy vel oo foast abyl dy,"te jeeaghyn myr pomegranate. Ta mee goaill yindys dy vel oo foast abyl dy,",16.39,21.40,asr,92,16.18,21.62
-085684-005,,as yn red shen gaase ass y chiarn,as yn red shen gaase ass y Chiarn.,22.15,24.28,asr,91,21.94,24.50
-085684-006,,ta foym goll dys yn photecaree ayns minnid dy gheddyn paart dy helliu dty choraa,Ta foym goll dys yn Photecaree ayns minnid dy gheddyn paart dy helliu dty choraa.,25.51,29.98,asr,95,25.30,30.17
-085684-007,,erlhiam dy vel yn brout shen feme ny smoo na shelliu,Erlhiam dy vel yn brout shen feme ny smoo na shelliu.,30.82,33.94,asr,87,30.58,34.13
-085684-008,,yinnin's goll dy akin er ven lhee,"Yinnin's goll dy akin er ven lhee,",35.23,37.30,asr,90,34.99,37.49
-085684-009,,agh cha beagh shen cairagh ghooinney,"Agh cha beagh shen cairagh, ghooinney",38.23,40.48,asr,94,38.02,40.70
-085684-010,,cairagh she ben-lhee shen yn obbyr eck cha beagh eh kiart ny jesh,"cairagh. She ben-lhee, shen yn obbyr eck. Cha beagh eh kiart ny jesh",41.14,47.05,asr,94,40.93,47.24
-085684-011,,mec clettyn ayd cha nel oo laccal yn ven,mec clettyn ayd. Cha nel oo laccal yn ven,47.62,50.47,asr,88,47.38,50.63
-085684-012,,beggan y gurrin shen son e yeearree ayd urree,beggan y gurrin shen son e yeearree ayd urree.,51.10,53.89,asr,84,51.10,54.14
-085684-013,,friplas dy ghooinney myr tou ta shen kiart,Friplas dy ghooinney myr tou. Ta shen kiart.,54.58,58.33,asr,88,54.34,58.55
-085684-014,,agh dy beagh yn gurrin shen ort as dy beagh yeearree ayd sarey da'n yee as dy beagh uss ta ry-chlas cha beagh uss laccal ee dy akin oo noadyr,"Agh dy beagh yn gurrin shen ort, as dy beagh yeearree ayd sarey da'n Yee, as dy beagh uss ta ry-chlas. Cha beagh uss laccal ee dy akin oo noadyr.",58.84,68.68,asr,90,58.66,68.90
-085684-015,,well ny jean gra nagh dug mee raaue dhyt,"Well, ny jean gra nagh dug mee raaue dhyt.",69.73,73.33,asr,92,69.46,73.52
-085684-016,,mie dy liooar mie dy liooar t'ou kiart,"Mie dy liooar, Mie dy liooar, t'ou kiart.",74.20,76.96,asr,96,73.99,77.15
-085684-017,,cha noddym faag elley myr shoh bee ort's traastey eh er my hon,"Cha noddym faag elley myr shoh, bee ort's traastey eh. Er my hon.",77.35,81.46,asr,94,77.35,81.65
-085684-018,,jin geddyn ny pinjooryn t'ad er y skelloo erskyn yn aile,Jin geddyn ny pinjooryn t'ad er y skelloo erskyn yn aile.,82.99,86.53,asr,91,82.78,86.78
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+085684-s001,Speaker 1,keim kiare cologeyryn,Keim kiare Cologeyryn,,1.71,3.27,asr,50,1.71,3.27
+085684-s002,Speaker 2,coloayrtys shee,Coloayrtys Shee,,2.79,4.11,asr,75,2.79,4.11
+085684-s003,Speaker 2,lessoon shiaght,Lessoon shiaght.,,4.62,5.37,asr,80,4.62,5.37
+085684-s004,Speaker 2,moghrey mie yamys,"Moghrey mie, Yamys.",,7.67,8.96,asr,86,7.67,8.96
+085684-s005,Speaker 2,cre yn red shen erskyn dty hooill,Cre yn red shen erskyn dty hooill?,,9.93,12.39,asr,93,9.93,12.39
+085684-s006,Speaker 2,gurrin t'ayn gurrin,"Gurrin t'ayn, Gurrin",mixed,13.29,15.54,asr,71,13.29,15.54
+085684-s007,Speaker 2,t'eh jeeaghyn myr pomegranate,t'eh jeeaghyn myr Pomegranate.,,16.40,18.08,asr,92,16.40,18.08
+085684-s008,Speaker 2,ta mee goaill yindys dy vel oo foast abyl dy hooyl,Ta mee goaill yindys dy vel oo foast abyl dy hooyl.,,18.99,21.90,asr,97,18.99,21.90
+085684-s009,Speaker 2,as yn red shen gaase ass y chiarn,As yn red shen gaase ass y Chiarn.,,22.14,24.30,asr,93,22.14,24.30
+085684-s010,Speaker 1,ta foym goll dys yn photecaree ayns minnid dy gheddyn paart dy helliu dty choraa,Ta foym goll dys yn Photecaree ayns minnid dy gheddyn paart dy helliu dty choraa.,,25.53,29.97,asr,92,25.53,29.97
+085684-s011,Speaker 2,erlhiam dy vel yn brout shen feme ny smoo na shelliu bwo,Erlhiam dy vel yn brout shen feme ny smoo na shelliu bwo.,,30.80,34.13,asr,89,30.80,34.13
+085684-s012,Speaker 2,yinnin's goll dy akin er ven lhee,Yinnin's goll dy akin er ven lhee.,,35.22,37.31,asr,82,35.22,37.31
+085684-s013,Speaker 2,agh cha beagh,Agh cha beagh,,38.27,39.23,asr,87,38.27,39.23
+085684-s014,Speaker 1,beagh shen cairagh,Beagh shen cairagh,,38.88,40.11,asr,73,38.88,40.11
+085684-s015,Speaker 2,bac ghooinney,Bac ghooinney.,,39.95,40.49,asr,68,39.95,40.49
+085684-s016,Speaker 2,kiare er,Kiare er.,,41.16,41.78,asr,19,41.16,41.78
+085684-s017,Speaker 2,she ben-lhee,She ben-lhee.,,42.41,43.43,asr,94,42.41,43.43
+085684-s018,Speaker 2,shen yn obbyr eh,Shen yn obbyr eh.,,43.88,44.69,asr,90,43.88,44.69
+085684-s019,Speaker 2,cha beagh eh kiart ny jesh,Cha beagh eh kiart ny jesh.,,45.28,47.05,asr,96,45.28,47.05
+085684-s020,Speaker 2,mec lettyn eh,Mec Lettyn eh.,,47.62,48.40,asr,55,47.62,48.40
+085684-s021,Speaker 2,cha nel oo laccal y ven lhee dy akin y gurrin shen son ta yeearree ayd urree,"Cha nel oo laccal y ven lhee dy akin y gurrin shen, son ta yeearree ayd urree.",,49.32,53.88,asr,89,49.32,53.88
+085684-s022,Speaker 2,friplas dy ghooinney myr tou,Friplas dy ghooinney myr tou.,,54.56,56.33,asr,86,54.56,56.33
+085684-s023,Speaker 1,ta shen kiart,Ta shen kiart.,,57.29,58.34,asr,92,57.29,58.34
+085684-s024,Speaker 1,agh dy beagh yn gurrin shen ort as dy beagh yeearree ayds er e ven yee,"Agh dy beagh yn gurrin shen ort, as dy beagh yeearree ayds er e ven Yee,",,58.85,64.01,asr,92,58.85,64.01
+085684-s025,Speaker 1,as dy beagh uss dyiplas cha beagh uss laccal ee dy akin oo noadyr,"as dy beagh uss dyiplas, cha beagh uss laccal ee dy akin oo noadyr.",,64.55,68.69,asr,92,64.55,68.69
+085684-s026,Speaker 2,well ny jean gra nagh dug mee raaue dhyt,"Well, ny jean gra nagh dug mee raaue dhyt.",,69.71,73.34,asr,92,69.71,73.34
+085684-s027,Speaker 1,mie dy liooar mie dy liooar t'ou kiart,"Mie dy liooar, Mie dy liooar, t'ou kiart.",,74.18,76.94,asr,97,74.18,76.94
+085684-s028,Speaker 1,cha noddym faag elley myr shoh bee ort's traastey eh er my hon,"Cha noddym faag elley myr shoh, bee ort's traastey eh er my hon.",,77.58,81.44,asr,96,77.58,81.44
+085684-s029,Speaker 1,jean geddyn ny pinjooryn t'ad er y skelloo erskyn yn aile,Jean geddyn ny pinjooryn t'ad er y skelloo erskyn yn aile.,,83.00,86.55,asr,96,83.00,86.55

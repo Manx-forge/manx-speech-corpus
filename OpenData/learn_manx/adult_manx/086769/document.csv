@@ -1,19 +1,36 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-086769-001,,tree coloayrtys hoght conversation,tree coloayrtys hoght conversation.,2.29,5.29,asr,78,2.05,5.42
-086769-002,,cre t'ou jannoo laa cre'n oyr nagh vel oo ec obbyr,Cre t'ou jannoo laa? Cre'n oyr nagh vel oo ec obbyr?,8.14,11.89,asr,95,7.90,12.20
-086769-003,,ren mee cur seose cour,Ren mee cur seose cour,12.94,15.19,asr,86,12.70,15.35
-086769-004,,cre'n oyr ta mee skee jeh paitchyn cha laik lhiam ad t'ad cur sneih orrym,"cre'n oyr ta mee skee jeh paitchyn? Cha laik lhiam ad, T'ad cur sneih orrym.",16.36,22.00,asr,95,16.15,22.22
-086769-005,,ta mee toiggal cur oohyn ayns ny braagyn ayd reesht,Ta mee toiggal. Cur oohyn ayns ny braagyn ayd reesht.,23.53,28.39,asr,88,23.32,28.61
-086769-006,,cha ren ren ad marroo tom as cur eh as e choavin,Cha ren. Ren ad marroo Tom as cur eh as e choavin.,28.99,33.16,asr,96,28.78,33.44
-086769-007,,quoi tom yn eeast eu,Quoi Tom yn eeast eu?,35.14,37.36,asr,94,34.90,37.61
-086769-008,,t'eh er ve aym son jeih bleeaney ta shen agglagh dy jarroo ta paitchyn agglagh,T'eh er ve aym son jeih bleeaney. Ta shen agglagh. Dy jarroo. Ta paitchyn agglagh.,38.08,43.90,asr,93,37.87,44.12
-086769-009,,agh t'ad ny share tra t'ad gaase ny shinney,Agh t'ad ny share tra t'ad gaase ny shinney.,45.61,48.10,asr,89,45.40,48.29
-086769-010,,well cha nel ad nyn baitchyn tra t'ad gaase ny shinney vel,"Well, cha nel ad nyn baitchyn tra t'ad gaase ny shinney. Vel?",48.76,51.85,asr,94,48.52,52.10
-086769-011,,ta mee sheein nagh vel cre ren oo,Ta mee sheein nagh vel? Cre ren oo?,52.87,56.59,asr,93,52.66,56.84
-086769-012,,ren mee ceau yn copy er y vlebbin ren marroo tom,Ren mee ceau yn copy er y vlebbin ren marroo Tom.,57.37,60.13,asr,84,57.16,60.38
-086769-013,,cha row edyr,"Cha row edyr,",63.37,64.36,asr,93,61.63,64.58
-086769-014,,agh ren yn guilley gra rish yn ard-venainshtyr dy row eh ny s'diuney ve ayns firrinys,agh ren yn guilley gra rish yn ard-venainshtyr dy row eh ny s'diuney ve ayns firrinys.,64.99,69.91,asr,89,64.81,70.13
-086769-015,,tra t'ou gra dy vel oo er chur obbyrsheis,Tra t'ou gra dy vel oo er chur obbyrsheis,73.42,76.45,asr,83,73.21,76.70
-086769-016,,tou meanal dy vel oo er ve ceaut magh,tou meanal dy vel oo er ve ceaut magh.,77.11,79.84,asr,94,76.90,80.06
-086769-017,,ta cre nee oo nish eisht ta mee goll dy aase lossreeyn ayns y gharey,"Ta. Cre nee oo nish? Eisht ta mee goll dy aase lossreeyn ayns y gharey,",80.41,86.17,asr,91,80.20,86.39
-086769-018,,ny sassey na gobbragh ayns schoill,ny sassey na gobbragh ayns schoill.,86.98,88.69,asr,92,86.62,88.91
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+086769-s001,Speaker 1,keimtree coloayrtys hoght,Keimtree Coloayrtys Hoght,,1.91,4.01,asr,68,1.91,4.01
+086769-s002,Speaker 1,Conversation eight.,Conversation eight.,en,4.64,5.72,asr,,4.64,5.72
+086769-s003,Speaker 1,cre t'ou jannoo laa,Cre t'ou jannoo laa?,,8.13,9.36,asr,90,8.13,9.36
+086769-s004,Speaker 1,cre'n oyr nagh vel oo ec obbyr,Cre'n oyr nagh vel oo ec obbyr?,,10.29,11.88,asr,74,10.29,11.88
+086769-s005,Speaker 1,ren mee cur seose,Ren mee cur seose.,,12.93,13.89,asr,94,12.93,13.89
+086769-s006,Speaker 1,ren,Ren?,,15.06,15.54,asr,79,15.06,15.54
+086769-s007,Speaker 1,cre'n oyr ta mee skee jeh paitchyn,Cre'n oyr ta mee skee jeh paitchyn?,,16.35,19.32,asr,97,16.35,19.32
+086769-s008,Speaker 1,cha laik lhiam ad t'ad cur sneih orrym,"Cha laik lhiam ad, T'ad cur sneih orrym.",,19.53,21.99,asr,96,19.53,21.99
+086769-s009,Speaker 1,ta mee toiggal,Ta mee toiggal.,,23.52,24.30,asr,97,23.52,24.30
+086769-s010,Speaker 1,ren ad cur oohyn ayns ny braagyn ayd reesht,Ren ad cur oohyn ayns ny braagyn ayd reesht.,,25.36,28.39,asr,65,25.36,28.39
+086769-s011,Speaker 1,cha ren,Cha ren.,,29.01,29.64,asr,94,29.01,29.64
+086769-s012,Speaker 1,ren ad marroo tom as cur eh as e choavin,Ren ad marroo Tom as cur eh as e choavin.,,30.24,33.15,asr,95,30.24,33.15
+086769-s013,Speaker 1,agh,Agh,,33.90,34.29,asr,47,33.90,34.29
+086769-s014,Speaker 1,quoi tom yn eeast eu,quoi Tom yn eeast eu?,,35.16,37.35,asr,91,35.16,37.35
+086769-s015,Speaker 1,t'eh er ve aym son jeih bleeaney,T'eh er ve aym son jeih bleeaney.,,38.07,39.87,asr,95,38.07,39.87
+086769-s016,Speaker 1,shen agglagh,Shen agglagh.,,40.74,41.73,asr,94,40.74,41.73
+086769-s017,Speaker 1,dy jarroo,Dy jarroo.,,41.79,42.33,asr,82,41.79,42.33
+086769-s018,Speaker 1,ta paitchyn agglagh,Ta paitchyn agglagh,,42.72,43.92,asr,90,42.72,43.92
+086769-s019,Speaker 2,hie,Hie.,,44.52,44.82,asr,86,44.52,44.82
+086769-s020,Speaker 2,agh t'ad,Agh t'ad,,45.63,45.96,asr,94,45.63,45.96
+086769-s021,Speaker 1,share tra t'ad gaase ny shinney,Share tra t'ad gaase ny shinney.,,46.17,48.09,asr,93,46.17,48.09
+086769-s022,Speaker 1,well cha nel ad nyn baitchyn tra t'ad gaase ny shinney,"Well, cha nel ad nyn baitchyn tra t'ad gaase ny shinney.",,48.75,51.60,asr,96,48.75,51.60
+086769-s023,Speaker 1,vel,Vel?,,51.60,51.87,asr,84,51.60,51.87
+086769-s024,Speaker 1,ta mee sheein nagh vel,Ta mee sheein nagh vel?,,52.87,53.98,asr,95,52.87,53.98
+086769-s025,Speaker 1,myr shen cre ren oo,"Myr shen, Cre ren oo?",,55.09,56.59,asr,73,55.09,56.59
+086769-s026,Speaker 1,ren mee ceau yn copy er y vlebbin ren marroo tom,Ren mee ceau yn copy er y vlebbin ren marroo Tom.,,57.38,60.13,asr,87,57.38,60.13
+086769-s027,Speaker 2,hmmm,Hmmm.,mixed,60.81,60.93,asr,16,60.81,60.93
+086769-s028,Speaker 1,"But I went, gee.","But I went, gee.",en,61.60,62.38,asr,,61.60,62.38
+086769-s029,Speaker 1,cha row edyr,"Cha row edyr,",,63.37,64.39,asr,82,63.37,64.39
+086769-s030,Speaker 1,agh ren yn guilley gra rish yn ard-venainshtyr dy row eh ny s'diuney ve ayns firrinys,agh ren yn guilley gra rish yn ard-venainshtyr dy row eh ny s'diuney ve ayns firrinys.,,65.00,69.92,asr,88,65.00,69.92
+086769-s031,Speaker 2,myr shen tra t'ou gra dy vel oo er chur obbyrsheose,"Myr shen, tra t'ou gra dy vel oo er chur obbyrsheose,",,72.32,76.49,asr,88,72.32,76.49
+086769-s032,Speaker 2,t'ou meanal dy vel oo er ve ceaut magh,t'ou meanal dy vel oo er ve ceaut magh.,,77.13,79.86,asr,95,77.13,79.86
+086769-s033,Speaker 1,cre nee oo nish,Cre nee oo nish?,,82.19,83.06,asr,86,82.19,83.06
+086769-s034,Speaker 1,eisht ta mee goll dy aase lossreeyn ayns y gharey,"Eisht ta mee goll dy aase lossreeyn ayns y gharey,",,83.06,86.19,asr,92,83.06,86.19
+086769-s035,Speaker 1,ny sassey na gobbragh ayns schoill,ny sassey na gobbragh ayns schoill.,,86.97,88.70,asr,93,86.97,88.70

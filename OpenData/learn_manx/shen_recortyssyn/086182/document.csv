@@ -1,23 +1,78 @@
 Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-086182-001,,row uss doolish jea va mee,Row? Uss Doolish jea? Va mee.,0.97,2.98,asr,90,0.76,3.20
-086182-002,,vel oo gimman dys doolish ren gimman dys scoill cha ren cha row mee ayns,"Vel oo gimman dys Doolish? Ren? Gimman dys scoill? Cha ren. Cha row mee ayns,",3.43,8.11,asr,90,3.40,8.30
-086182-003,,nagh row cha row agh va mee ayns ms cha row mee ayns doolish jea cha ren mee shappal,nagh row? Cha row. Agh va mee ayns Ms. Cha row mee ayns Doolish jea. Cha ren mee shappal.,8.83,15.19,asr,97,8.62,15.44
-086182-004,,row oo scooyrit riyr va mee scooyrit agglagh,Row oo scooyrit riyr? Va mee scooyrit agglagh.,18.40,21.49,asr,90,18.10,21.71
-086182-005,,cha row c'raad v'ou riyr ren mee tannaghtyn sthie shen quaagh,Cha row. C'raad v'ou riyr? Ren mee tannaghtyn sthie shen quaagh?,22.96,27.49,asr,95,22.06,27.71
-086182-006,,ren mee tannaghtyn sthie as ren mee giu jee as,"Ren mee tannaghtyn sthie As ren mee giu Jee, As",28.09,30.94,asr,92,27.85,31.16
-086182-007,,cha ren mee tannaghtyn sthie va mee ayns y thie-bane,cha ren mee tannaghtyn sthie. Va mee ayns y thie-bane.,31.93,35.02,asr,93,31.72,35.21
-086182-008,,vel oo shooyl er y traie jea ren,Vel oo shooyl er y traie jea? Ren?,36.79,38.98,asr,83,36.76,39.23
-086182-009,,v'ou er y traie ayns maayl cha row c'raad v'ou va mee er y traie ayns doolish gimman dys doolish ren s'mie shen va mee er y traie ayns maayl,"V'ou er y traie ayns Maayl. Cha row. C'raad v'ou? Va mee er y traie ayns Doolish. Gimman dys Doolish. Ren? S'mie shen, va mee er y traie ayns Maayl.",39.76,49.96,asr,96,39.52,50.12
-086182-010,,row uss langlish jea va mee,Row uss Langlish jea? Va mee.,51.19,53.02,asr,92,49.72,53.24
-086182-011,,vel oo loayrt rish jeremy cha ren mee agh ren juan ren juan loayrt rish jeremy ren,"Vel oo loayrt rish Jeremy? Cha ren mee, agh ren Juan. Ren Juan loayrt rish Jeremy. Ren?",53.59,59.80,asr,92,53.56,60.05
-086182-012,,brou juan ayns langlish jea va as ren oo loayrt rish jeremy jee bannee mee,Brou Juan ayns Langlish jea? Va. As ren oo loayrt rish Jeremy Jee? Bannee mee,60.34,65.35,asr,88,60.34,65.54
-086182-013,,gobbragh jea ren c'raad ren oo gobbragh ayns purt ny hinshey,gobbragh jea. Ren? C'raad ren oo gobbragh ayns Purt ny Hinshey?,68.29,72.91,asr,95,68.14,73.10
-086182-014,,nagh row oo ayns doolish jea cha row ren mee gobbragh ayns rhumsaa jea,Nagh row oo ayns Doolish jea? Cha row. Ren mee gobbragh ayns Rhumsaa jea?,73.45,77.74,asr,91,73.24,77.99
-086182-015,,cha row mee ayns rhumsaa jea ren mee gobbraghey ayns purt ny hinshey,Cha row mee ayns Rhumsaa jea. Ren mee gobbraghey ayns Purt ny Hinshey.,78.43,81.97,asr,95,78.22,82.16
-086182-016,,vel oo jeeaghyn er y chellveeish jea cha ren,Vel oo jeeaghyn er y chellveeish jea? Cha ren.,85.03,87.37,asr,92,84.82,87.59
-086182-017,,row oo sthie jea va mee sthie ren oo geaishtagh rish yn radio ren as uss hene cha ren mee geaishtagh rish yn radio jeh row uss sthie va mee,Row oo sthie jea? Va mee sthie. Ren oo geaishtagh rish yn radio? Ren? As uss hene? Cha ren mee geaishtagh rish yn radio jeh. Row uss sthie? Va mee,88.03,98.47,asr,89,88.03,98.48
-086182-018,,vannee agh va mee skee purt le moirrey jea va mee,"Vannee, agh va mee skee. Purt le Moirrey Jea. Va mee.",98.14,104.98,asr,88,98.08,105.17
-086182-019,,cha row eh ren oo goll dys yn albert ren mee,Cha row eh. Ren oo goll dys yn Albert? Ren mee,106.45,109.51,asr,92,105.37,109.73
-086182-020,,scooyrit cha row mee scooyrit cha ren mee giu monney,scooyrit? Cha row mee scooyrit. Cha ren mee giu monney.,110.11,113.80,asr,94,109.90,113.99
-086182-021,,ren oo cur shilley er juan jea cha ren cha row mee ayns doolish,Ren oo cur shilley er Juan jea? Cha ren. Cha row mee ayns Doolish.,115.27,118.75,asr,94,115.03,118.94
-086182-022,,ren mee cur shilley er juan ren raad noght v'eh ching row eh v'eh ching agglagh atreih,Ren mee cur shilley er Juan. Ren. Raad noght v'eh ching. Row eh? V'eh ching agglagh. Atreih.,119.38,126.34,asr,93,119.14,126.56
+086182-s001,,row,Row?,0.98,1.22,asr,97,0.98,1.22
+086182-s002,,uss doolish jea,Uss Doolish jea?,1.22,2.06,asr,97,1.22,2.06
+086182-s003,,va mee,Va mee.,2.57,2.99,asr,97,2.57,2.99
+086182-s004,,ren oo gimman dys doolish,Ren oo gimman dys Doolish?,3.38,4.49,asr,90,3.38,4.49
+086182-s005,,ren,Ren?,4.67,5.06,asr,97,4.67,5.06
+086182-s006,,gimman dys tesco,Gimman dys Tesco?,5.57,6.50,asr,89,5.57,6.50
+086182-s007,,cha ren,Cha ren.,6.68,7.25,asr,97,6.68,7.25
+086182-s008,,cha row mee ayns nagh row,"Cha row mee ayns, nagh row?",7.37,9.44,asr,97,7.37,9.44
+086182-s009,,cha row,Cha row.,9.98,10.52,asr,97,9.98,10.52
+086182-s010,,agh va mee ayns ms,Agh va mee ayns Ms.,10.58,12.20,asr,97,10.58,12.20
+086182-s011,,cha row mee ayns doolish jea,Cha row mee ayns Doolish jea.,12.65,14.00,asr,97,12.65,14.00
+086182-s012,,cha ren mee shappal,Cha ren mee shappal.,14.36,15.20,asr,96,14.36,15.20
+086182-s013,,row oo scooyrit riyr,Row oo scooyrit riyr?,18.36,19.44,asr,95,18.36,19.44
+086182-s014,,va mee scooyrit agglagh,Va mee scooyrit agglagh.,19.92,21.48,asr,96,19.92,21.48
+086182-s015,,row,Row?,21.84,22.08,asr,51,21.84,22.08
+086182-s016,,ayns yn ablet,Ayns yn Ablet?,22.08,22.74,asr,81,22.08,22.74
+086182-s017,,cha row,Cha row.,22.95,23.55,asr,92,22.95,23.55
+086182-s018,,c'raad v'ou riyr,C'raad v'ou riyr?,24.00,24.87,asr,97,24.00,24.87
+086182-s019,,ren mee tannaghtyn sthie shen quaagh,Ren mee tannaghtyn sthie shen quaagh?,25.26,27.48,asr,96,25.26,27.48
+086182-s020,,ren mee tannaghtyn sthie as ren mee giu jee as t,"Ren mee tannaghtyn sthie, as ren mee giu Jee as t.",28.09,31.06,asr,91,28.09,31.06
+086182-s021,,cha ren mee tannaghtyn sthie,Cha ren mee tannaghtyn sthie.,31.93,33.43,asr,97,31.93,33.43
+086182-s022,,va mee ayns y thie-bane,Va mee ayns y thie-bane.,33.79,34.99,asr,94,33.79,34.99
+086182-s023,,vel oo shooyl er y traie jea,Vel oo shooyl er y traie jea?,36.78,38.19,asr,91,36.78,38.19
+086182-s024,,ren,Ren?,38.58,38.97,asr,96,38.58,38.97
+086182-s025,,v'ou er y traie ayns maayl,V'ou er y traie ayns maayl?,39.77,41.24,asr,93,39.77,41.24
+086182-s026,,cha row,Cha row.,41.39,42.08,asr,96,41.39,42.08
+086182-s027,,c'raad v'ou,C'raad v'ou?,42.41,43.07,asr,97,42.41,43.07
+086182-s028,,va mee er y traie ayns doolish,Va mee er y traie ayns Doolish.,43.49,45.23,asr,97,43.49,45.23
+086182-s029,,gimman dys doolish,Gimman dys Doolish.,45.65,46.64,asr,97,45.65,46.64
+086182-s030,,ren,Ren?,46.73,47.15,asr,97,46.73,47.15
+086182-s031,,s'mie shen va mee er y traie ayns maayl jea,"S'mie shen, va mee er y traie ayns Maayl jea.",47.42,50.30,asr,97,47.42,50.30
+086182-s032,,row uss langlish jea,Row uss Langlish jea?,51.18,52.35,asr,84,51.18,52.35
+086182-s033,,va mee,Va mee.,52.59,53.01,asr,80,52.59,53.01
+086182-s034,,ren oo loayrt rish jeremy,Ren oo loayrt rish Jeremy?,53.52,54.69,asr,94,53.52,54.69
+086182-s035,,cha ren mee agh ren juan,"Cha ren mee, agh ren Juan.",55.36,57.25,asr,96,55.36,57.25
+086182-s036,,ren juan loayrt rish jeremy,Ren Juan loayrt rish Jeremy.,57.75,59.19,asr,95,57.75,59.19
+086182-s037,,ren,Ren?,59.37,59.82,asr,95,59.37,59.82
+086182-s038,,row juan ayns langlish jea,Row Juan ayns Langlish jea?,60.38,61.66,asr,82,60.38,61.66
+086182-s039,,va,Va.,62.12,62.48,asr,54,62.12,62.48
+086182-s040,,as ren oo loayrt rish jeremy jee,As ren oo loayrt rish Jeremy Jee?,62.59,64.67,asr,96,62.59,64.67
+086182-s041,,bannee mee,Bannee mee.,64.67,65.36,asr,96,64.67,65.36
+086182-s042,,vel oo gobbragh jea,Vel oo gobbragh jea?,68.14,69.13,asr,94,68.14,69.13
+086182-s043,,ren,Ren?,69.46,69.79,asr,94,69.46,69.79
+086182-s044,,c'raad ren oo gobbragh ayns purt ny hinshey,C'raad ren oo gobbragh ayns Purt ny Hinshey?,70.57,72.91,asr,95,70.57,72.91
+086182-s045,,nagh row,Nagh row?,73.45,73.87,asr,94,73.45,73.87
+086182-s046,,ayns doolish jea,Ayns Doolish jea?,73.87,74.74,asr,96,73.87,74.74
+086182-s047,,cha row,Cha row.,74.86,75.49,asr,96,74.86,75.49
+086182-s048,,ren mee gobbragh ayns rhumsaa jea,Ren mee gobbragh ayns Rhumsaa jea?,76.02,77.76,asr,91,76.02,77.76
+086182-s049,,cha row mee ayns rhumsaa jea,Cha row mee ayns Rhumsaa jea.,78.43,79.90,asr,96,78.43,79.90
+086182-s050,,ren mee gobbraghey ayns purt ny hinshey,Ren mee gobbraghey ayns Purt ny Hinshey.,80.08,81.97,asr,96,80.08,81.97
+086182-s051,,vel oo jeeaghyn er y chellveeish jea,Vel oo jeeaghyn er y chellveeish jea?,85.03,86.59,asr,89,85.03,86.59
+086182-s052,,cha ren,Cha ren.,86.83,87.37,asr,97,86.83,87.37
+086182-s053,,row oo sthie jea,Row oo sthie jea?,88.07,89.03,asr,80,88.07,89.03
+086182-s054,,va mee sthie,Va mee sthie.,89.33,90.14,asr,96,89.33,90.14
+086182-s055,,ren oo geaishtagh rish yn radio,Ren oo geaishtagh rish yn radio?,90.62,92.00,asr,88,90.62,92.00
+086182-s056,,ren,Ren?,92.39,92.81,asr,95,92.39,92.81
+086182-s057,,as uss hene,As uss hene?,93.14,93.92,asr,96,93.14,93.92
+086182-s058,,cha row mee geaishtagh rish yn radio jea,Cha row mee geaishtagh rish yn radio jea.,94.38,96.33,asr,96,94.38,96.33
+086182-s059,,row uss sthie,Row uss sthie?,96.72,97.68,asr,89,96.72,97.68
+086182-s060,,va mee agh va mee skee,"Va mee, agh va mee skee.",98.16,99.87,asr,97,98.16,99.87
+086182-s061,,row oo ayns purt le moirrey jea,Row oo ayns Purt le Moirrey jea?,102.94,104.29,asr,79,102.94,104.29
+086182-s062,,va mee,Va mee.,104.56,104.98,asr,94,104.56,104.98
+086182-s063,,row bob,Row Bob?,105.40,105.91,asr,80,105.40,105.91
+086182-s064,,cha row eh,Cha row eh.,106.46,107.06,asr,97,106.46,107.06
+086182-s065,,ren oo goll dys yn ablet,Ren oo goll dys yn Ablet?,107.60,108.68,asr,96,107.60,108.68
+086182-s066,,ren mee,Ren mee.,109.07,109.52,asr,97,109.07,109.52
+086182-s067,,row oo scooyrit,Row oo scooyrit?,109.85,110.63,asr,67,109.85,110.63
+086182-s068,,cha row mee scooyrit,Cha row mee scooyrit.,110.90,112.04,asr,96,110.90,112.04
+086182-s069,,cha ren mee giu monney,Cha ren mee giu monney.,112.46,113.78,asr,97,112.46,113.78
+086182-s070,,vel oo cur shilley er juan jea,Vel oo cur shilley er Juan jea?,115.25,116.78,asr,90,115.25,116.78
+086182-s071,,cha ren,Cha ren.,117.08,117.56,asr,96,117.08,117.56
+086182-s072,,cha row mee ayns doolish,Cha row mee ayns Doolish.,117.65,118.73,asr,97,117.65,118.73
+086182-s073,,ren mee cur shilley er juan,Ren mee cur shilley er Juan.,119.39,120.77,asr,97,119.39,120.77
+086182-s074,,ren raane agh v'eh ching,Ren Raane agh v'eh ching.,120.95,123.05,asr,79,120.95,123.05
+086182-s075,,row eh,Row eh?,123.32,123.89,asr,96,123.32,123.89
+086182-s076,,v'eh ching agglagh,V'eh ching agglagh.,124.04,125.21,asr,95,124.04,125.21
+086182-s077,,atreih,Atreih.,125.48,126.35,asr,97,125.48,126.35

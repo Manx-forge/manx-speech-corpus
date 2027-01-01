@@ -1,19 +1,35 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-083126-001,,lessoon jees ta mee cummal ayns doolish,Lessoon jees. Ta mee cummal ayns Doolish,1.60,6.04,asr,93,1.36,6.23
-083126-002,,tou goll magh ayns colby t'eh gee peetsey ayns balley chashtal,tou goll magh ayns Colby. T'eh gee peetsey ayns Balley Chashtal.,7.81,13.27,asr,91,7.57,13.49
-083126-003,,t'ee giu caffee ayns balley keeill eoin,T'ee giu caffee ayns Balley Keeill Eoin,16.24,18.46,asr,93,16.00,18.65
-083126-004,,ta cummal ayns doardee ta'n dooinney gobbragh,ta cummal ayns Doardee. Ta'n dooinney gobbragh.,20.77,25.54,asr,95,20.53,25.76
-083126-005,,cha nel mee jeeaghyn er fillymyn cha nel oo cloie bluckan coshey ayns laksaa,Cha nel mee jeeaghyn er fillymyn. Cha nel oo cloie bluckan coshey ayns Laksaa.,29.02,35.23,asr,95,28.81,35.45
-083126-006,,cha nel ad gobbragh ayns purt ny hinshey,Cha nel ad gobbragh ayns Purt ny Hinshey.,36.85,39.13,asr,94,36.85,39.29
-083126-007,,cha nel ee gynsagh gaelg cha nel moghrey cloie,Cha nel ee gynsagh Gaelg. Cha nel moghrey cloie.,40.99,45.61,asr,88,40.78,45.83
-083126-008,,cha nel yn dooinney gee bonnag churmee cloie er y choearrooder,Cha nel yn dooinney gee bonnag. Churmee cloie er y choearrooder.,47.71,54.85,asr,91,47.50,55.04
-083126-009,,vel oo cummal ayns rhumsaa vel eh gee peetsey,Vel oo cummal ayns Rhumsaa? Vel eh gee peetsey?,57.94,62.89,asr,86,57.61,63.11
-083126-010,,vel eh giu tey jonee gynsagh gaelg,Vel eh giu tey Jonee gynsagh Gaelg?,65.05,70.18,asr,86,64.81,70.37
-083126-011,,un dooinney gynsagh gaelg nagh vel mee cloie ayns purt le moirrey,Un dooinney gynsagh Gaelg? Nagh vel mee cloie ayns Purt le Moirrey?,72.55,79.90,asr,92,72.52,80.12
-083126-012,,nagh vel oo gobbragh ayns purt chiarn nagh gynsagh gaelg,Nagh vel oo gobbragh ayns Purt Chiarn? Nagh gynsagh Gaelg?,82.57,88.30,asr,93,82.36,88.49
-083126-013,,nagh vel eh gee bonnag nagh,Nagh vel eh gee bonnag? Nagh,90.79,94.87,asr,86,90.58,95.03
-083126-014,,giu ushtey nagh vod dooinney gee bonnag,giu ushtey? Nagh vod dooinney gee bonnag?,95.20,99.85,asr,87,95.17,100.04
-083126-015,,c'raad t'ou cummal c'raad t'eh gobbragh,C'raad t'ou cummal? C'raad t'eh gobbragh?,103.03,107.68,asr,94,102.82,107.87
-083126-016,,c'raad t'ee goll magh c'raad ta juan gee,C'raad t'ee goll magh? C'raad ta Juan gee?,109.60,114.58,asr,95,109.36,114.89
-083126-017,,c'raad ta'n dooinney giu quoi ta gee peetsey,C'raad ta'n dooinney giu? Quoi ta gee peetsey?,116.26,122.53,asr,91,116.05,122.75
-083126-018,,quoi ta cummal ayns balley keeill eoin,Quoi ta cummal ayns Balley Keeill Eoin?,124.27,126.19,asr,94,124.00,126.41
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+083126-s001,,lessoon jees,Lessoon Jees,,1.59,2.55,asr,60,1.59,2.55
+083126-s002,,ta mee cummal ayns doolish,Ta mee cummal ayns Doolish.,,4.44,6.03,asr,96,4.44,6.03
+083126-s003,,t'ou goll magh ayns colby,T'ou goll magh ayns Colby.,,7.78,9.46,asr,95,7.78,9.46
+083126-s004,,t'eh gee peetsey ayns balley chashtal,T'eh gee peetsey ayns Balley Chashtal.,,11.10,13.26,asr,91,11.10,13.26
+083126-s005,,t'ee giu caffee ayns balley keeill eoin,T'ee giu caffee ayns Balley Keeill Eoin,,16.23,18.45,asr,94,16.23,18.45
+083126-s006,,ta cummal ayns dalby,ta cummal ayns Dalby.,,20.77,22.42,asr,76,20.77,22.42
+083126-s007,,ta'n dooinney gobbragh,Ta'n dooinney gobbragh.,,24.28,25.57,asr,94,24.28,25.57
+083126-s008,,cha nel mee jeeaghyn er filmyn,Cha nel mee jeeaghyn er filmyn.,,29.01,30.63,asr,92,29.01,30.63
+083126-s009,,cha nel oo cloie bluckan coshey ayns laksaa,Cha nel oo cloie bluckan coshey ayns Laksaa.,,32.45,35.24,asr,95,32.45,35.24
+083126-s010,,cha nel ad gobbragh ayns purt ny hinshey,Cha nel ad gobbragh ayns Purt ny Hinshey.,,37.06,39.16,asr,94,37.06,39.16
+083126-s011,,cha nel ee gynsagh gaelg,Cha nel ee gynsagh Gaelg.,,40.99,42.46,asr,94,40.99,42.46
+083126-s012,,cha nel monney cloie,Cha nel monney cloie.,,44.41,45.62,asr,67,44.41,45.62
+083126-s013,,cha nel yn dooinney gee bonnag,Cha nel yn dooinney gee bonnag.,,47.71,49.36,asr,96,47.71,49.36
+083126-s014,,mee cloie er y choearrooder,Mee cloie er y choearrooder.,,53.66,54.86,asr,93,53.66,54.86
+083126-s015,,vel oo cummal ayns rhumsaa,Vel oo cummal ayns Rhumsaa?,,57.94,59.38,asr,81,57.94,59.38
+083126-s016,,vel eh gee peetsey,Vel eh gee peetsey?,,61.85,62.90,asr,85,61.85,62.90
+083126-s017,,vel eh giu tey,Vel eh giu tey?,,65.05,66.10,asr,61,65.05,66.10
+083126-s018,,vel jonee gynsagh gaelg,Vel Jonee gynsagh Gaelg?,,68.63,70.16,asr,83,68.63,70.16
+083126-s019,,vel yn dooinney gynsagh gaelg,Vel yn dooinney gynsagh Gaelg?,,72.42,73.83,asr,86,72.42,73.83
+083126-s020,,nagh vel mee cloie ayns purt le moirrey,Nagh vel mee cloie ayns Purt le Moirrey?,,78.13,79.90,asr,95,78.13,79.90
+083126-s021,,nagh vel oo gobbragh ayns purt chiarn,Nagh vel oo gobbragh ayns Purt Chiarn?,,82.58,84.32,asr,92,82.58,84.32
+083126-s022,,nagh gynsagh gaelg,Nagh gynsagh Gaelg?,,86.91,88.32,asr,95,86.91,88.32
+083126-s023,,nagh vel ee gee bonnag,Nagh vel ee gee bonnag?,,90.80,92.09,asr,91,90.80,92.09
+083126-s024,,nagh vel orry giu ushtey,Nagh vel Orry giu ushtey?,,94.65,96.09,asr,94,94.65,96.09
+083126-s025,,nagh volley dooinney gee bonnag,Nagh volley dooinney gee bonnag?,,98.26,99.85,asr,71,98.26,99.85
+083126-s026,,c'raad t'ou cummal,C'raad t'ou cummal?,,103.04,104.03,asr,92,103.04,104.03
+083126-s027,,c'raad t'eh gobbragh,C'raad t'eh gobbragh?,,106.48,107.68,asr,95,106.48,107.68
+083126-s028,,c'raad t'ee goll magh,C'raad t'ee goll magh?,,109.60,111.01,asr,93,109.60,111.01
+083126-s029,,c'raad ta juan gee,C'raad ta Juan gee?,,113.19,114.51,asr,93,113.19,114.51
+083126-s030,,c'raad ta'n dooinney giu,C'raad ta'n dooinney giu?,,116.28,117.66,asr,84,116.28,117.66
+083126-s031,,quoi ta gee peetsey,Quoi ta gee peetsey?,,121.43,122.54,asr,93,121.43,122.54
+083126-s032,,quoi ta cummal ayns balley keeill eoin,Quoi ta cummal ayns Balley Keeill Eoin?,,124.26,126.21,asr,95,124.26,126.21
+083126-s033,,quoi ta gynsagh gaelg,Quoi ta gynsagh Gaelg?,,128.18,129.50,asr,80,128.18,129.50
+083126-s034,,shlee my hine,Shlee my hine.,mixed,133.57,134.59,asr,53,133.57,134.59

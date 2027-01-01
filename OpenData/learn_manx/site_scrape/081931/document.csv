@@ -1,17 +1,39 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-081931-001,,lesson ten eh hene jiu,Lesson ten eh hene jiu.,2.74,7.51,asr,54,2.50,7.70
-081931-002,,haghyr langor haghyr jinnair,Haghyr langor. Haghyr jinnair,8.65,11.53,asr,49,8.26,11.75
-081931-003,,ec e h-anjeeal ec,"ec e h-anjeeal ec,",12.64,14.83,asr,82,12.40,15.05
-081931-004,,haghyr caabyl haghyr tey,haghyr caabyl. Haghyr tey.,16.72,19.87,asr,42,16.54,20.09
-081931-005,,paitchey ny paitchyn,Paitchey ny paitchyn,21.49,24.37,asr,84,21.25,24.62
-081931-006,,yn ven ynsee t'ee echey lhongey t'ee echey hayngiool,"yn ven ynsee. T'ee echey lhongey. T'ee echey hayngiool,",25.27,33.19,asr,60,25.03,33.44
-081931-007,,t'ee echey kirbyl t'ee ec y jinnair,t'ee echey kirbyl. T'ee ec y jinnair.,34.69,38.08,asr,91,34.45,38.27
-081931-008,,t'ee ec e shibbyr t'ee echey t'eh,T'ee ec e shibbyr. T'ee echey. T'eh.,39.55,42.79,asr,84,39.31,43.01
-081931-009,,vel ny paitchyn ec yn chapp nish,Vel ny paitchyn ec yn chapp nish?,45.34,47.35,asr,95,45.10,47.54
-081931-010,,cha nel peiagh erbee ec yn thie,Cha nel peiagh erbee ec yn thie,48.64,50.68,asr,93,48.40,50.93
-081931-011,,ta mee ec yn dorrys vel inneen echey tey,ta mee ec yn dorrys. Vel inneen echey Tey.,52.51,56.74,asr,87,52.30,56.96
-081931-012,,va'n ben-ynsee ec e shibbyr cha nel ny paitchyn ec y stashoon,Va'n ben-ynsee ec e shibbyr. Cha nel ny paitchyn ec y stashoon,58.15,63.49,asr,90,57.94,63.71
-081931-013,,ooilley nyn girbyl foast c'red ta ny paitchyn elley yuan,ooilley nyn girbyl foast. C'red ta ny paitchyn elley? Yuan?,66.37,76.60,asr,83,66.16,76.82
-081931-014,,t'ad ooilley sy scoill ec nyn gabbil,T'ad ooilley sy scoill ec nyn gabbil.,77.59,80.74,asr,93,77.38,80.96
-081931-015,,as c'raad ta'n ben insee sy thie,As c'raad ta'n ben insee sy thie?,81.79,85.12,asr,88,81.61,85.31
-081931-016,,t'ee ec e kirbyl vel moirrey echey foast ta t'ee sthie sy scoill,"T'ee ec e kirbyl. Vel moirrey echey foast? Ta, T'ee sthie sy scoill.",85.81,92.83,asr,95,85.57,93.02
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+081931-s001,Speaker 1,lessoon jea,Lessoon jea.,,1.16,2.33,asr,68,1.16,2.33
+081931-s002,Speaker 1,lessoon ta,Lessoon ta,,2.72,3.50,asr,42,2.72,3.50
+081931-s003,Speaker 1,erhanjeyl,erhanjeyl.,,6.46,7.51,asr,7,6.46,7.51
+081931-s004,Speaker 1,hig eh langey,"Hig eh langey,",,8.62,9.52,asr,27,8.62,9.52
+081931-s005,Speaker 1,cha cheayll jinnair,cha cheayll jinnair.,,10.45,11.56,asr,37,10.45,11.56
+081931-s006,Speaker 1,cha nel,Cha nel,,13.03,13.81,asr,51,13.03,13.81
+081931-s007,Speaker 1,ec eh chibbyr,ec eh chibbyr,,14.66,15.59,asr,46,14.66,15.59
+081931-s008,Speaker 1,e kirbyl,e kirbyl.,,16.76,17.78,asr,56,16.76,17.78
+081931-s009,Speaker 1,hig eh tey,Hig eh tey.,,18.96,19.86,asr,46,18.96,19.86
+081931-s010,Speaker 1,paitchey,Paitchey,,21.47,22.16,asr,80,21.47,22.16
+081931-s011,Speaker 1,ny paitchyn,ny paitchyn.,,23.42,24.38,asr,94,23.42,24.38
+081931-s012,Speaker 1,yn ven ynsee,Yn ven ynsee.,,25.26,26.31,asr,64,25.26,26.31
+081931-s013,Speaker 2,t'ee ec y lhongey,T'ee ec y lhongey.,,29.61,30.60,asr,86,29.61,30.60
+081931-s014,Speaker 2,t'ee echey hayngiool,T'ee echey hayngiool.,,32.03,33.20,asr,63,32.03,33.20
+081931-s015,Speaker 2,t'ee echey kirbyl,T'ee echey kirbyl.,,34.68,35.73,asr,66,34.68,35.73
+081931-s016,Speaker 2,t'ee ec y jinnair,T'ee ec y jinnair.,,37.04,38.06,asr,83,37.04,38.06
+081931-s017,Speaker 2,the aga shibbyr,The Aga Shibbyr.,mixed,39.55,40.45,asr,87,39.55,40.45
+081931-s018,Speaker 2,t'ee echey,T'ee echey.,,41.86,42.31,asr,92,41.86,42.31
+081931-s019,Speaker 2,t'eh,T'eh.,,42.31,42.79,asr,33,42.31,42.79
+081931-s020,Speaker 2,vel ny paitchyn ec yn chapp nish,Vel ny paitchyn ec yn chapp nish?,,45.34,47.35,asr,95,45.34,47.35
+081931-s021,Speaker 2,cha nel peiagh erbee ec yn thie,Cha nel peiagh erbee ec yn thie.,,48.62,50.69,asr,95,48.62,50.69
+081931-s022,Speaker 2,ta mee ec yn dorrys,Ta mee ec yn dorrys.,,52.50,53.67,asr,93,52.50,53.67
+081931-s023,Speaker 2,vel inneen echey tey,Vel inneen echey tey?,,55.13,56.72,asr,82,55.13,56.72
+081931-s024,Speaker 2,ta'n ven-ynsee ec e shibbyr,Ta'n ven-ynsee ec e shibbyr.,,58.13,59.91,asr,83,58.13,59.91
+081931-s025,Speaker 2,cha nel ny paitchyn ec yn stashoon,Cha nel ny paitchyn ec yn stashoon,,61.17,63.48,asr,88,61.17,63.48
+081931-s026,Speaker 3,nyn,Nyn,,64.81,65.29,asr,34,64.81,65.29
+081931-s027,Speaker 3,ooilley,ooilley,,66.38,66.71,asr,88,66.38,66.71
+081931-s028,Speaker 3,nyn girbyl foast,nyn girbyl foast.,,67.77,69.81,asr,67,67.77,69.81
+081931-s029,Speaker 4,c'red ta ny paitchyn elley,C'red ta ny paitchyn elley?,,73.98,75.84,asr,91,73.98,75.84
+081931-s030,Speaker 3,yuan,Yuan?,,76.27,76.60,asr,82,76.27,76.60
+081931-s031,Speaker 3,t'ad ooilley sy scoill,"T'ad ooilley sy scoill,",,77.60,78.80,asr,92,77.60,78.80
+081931-s032,Speaker 3,t'ad ec nyn gabbil,t'ad ec nyn gabbil.,,79.68,80.73,asr,66,79.68,80.73
+081931-s033,Speaker 4,as c'raad ta'n ben insee,As c'raad ta'n ben insee,,81.79,83.35,asr,80,81.79,83.35
+081931-s034,Speaker 3,sy thie,Sy thie?,,84.41,85.13,asr,90,84.41,85.13
+081931-s035,Speaker 3,t'ee ec y kirbyl,T'ee ec y kirbyl.,,85.81,86.74,asr,86,85.81,86.74
+081931-s036,Speaker 4,vel moirrey echey foast,Vel Moirrey echey foast?,,88.18,90.31,asr,93,88.18,90.31
+081931-s037,Speaker 4,cre,Cre,,90.67,90.85,asr,49,90.67,90.85
+081931-s038,Speaker 3,ta t'ee sthie sy scoill,"Ta, T'ee sthie sy scoill?",,90.67,92.83,asr,86,90.67,92.83

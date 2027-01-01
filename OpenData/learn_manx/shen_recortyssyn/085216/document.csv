@@ -1,23 +1,38 @@
 Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-085216-000024,,lessoon s'mie lhiam,lessoon. S'mie lhiam,3.40,8.59,asr,84,3.19,8.78
-085216-000025,,cheet dy whaiyl y charrey,cheet dy whaiyl y charrey.,8.98,11.71,asr,84,8.98,11.93
-085216-000026,,cheayll mee dy row eh murran eh,Cheayll mee dy row eh murran eh.,13.15,15.70,asr,84,12.85,15.95
-085216-000027,,oh va shen kuse dy laghyn er dy henney,Oh va shen kuse dy laghyn er dy henney.,17.23,19.81,asr,93,16.99,20.09
-085216-000028,,ta mee couyral nish as gaase ny share as ny stroshey dagh laa,Ta mee couyral nish as gaase ny share as ny stroshey dagh laa.,21.19,25.78,asr,95,20.98,25.97
-085216-000029,,ny vel shiu gobbragh da juan robin,Ny vel shiu gobbragh da Juan Robin?,26.80,29.23,asr,86,26.71,29.51
-085216-000030,,cha nel obbyr ry gheddyn ec y traa t'ayn,Cha nel obbyr ry gheddyn ec y traa t'ayn.,30.61,33.10,asr,92,30.37,33.32
-085216-000031,,ta mee er ve my haaue rish three shiaghtin,Ta mee er ve my haaue rish three shiaghtin.,34.60,37.51,asr,93,34.39,37.73
-085216-000032,,she scammyltagh eh keeadyn dy gheiney,She scammyltagh eh keeadyn dy gheiney,39.91,43.75,asr,88,39.70,43.97
-085216-000033,,gyn obbyr gyn obbyr oc dy yannoo,gyn obbyr gyn obbyr oc dy yannoo.,44.53,50.02,asr,89,44.32,50.24
-085216-000034,,she agh cha jeanym shassoo er ny sodjey,She. Agh cha jeanym shassoo er ny sodjey.,51.58,54.88,asr,92,51.37,55.10
-085216-000035,,c'red t'ou kiarail dy yannoo eisht t'eh foym goll harrish yn ushtey,C'red t'ou kiarail dy yannoo eisht? T'eh foym goll harrish yn ushtey,56.44,61.60,asr,94,56.20,61.82
-085216-000036,,gys sostyn cha nee dys canada,gys Sostyn. Cha nee dys Canada.,62.80,66.70,asr,84,62.59,66.92
-085216-000037,,shee bannee mee s'foddey yn cheer shen,Shee bannee mee. S'foddey yn cheer shen.,67.87,71.14,asr,85,67.63,71.36
-085216-000038,,foddee nagh vel arragh oo,Foddee nagh vel arragh oo,72.85,76.48,asr,80,72.64,76.70
-085216-000039,,noble shen higyms er-ash gys ellan vannin laa ennagh,Noble shen? Higyms er-ash gys Ellan Vannin laa ennagh,78.01,82.63,asr,88,77.80,82.85
-085216-000040,,as vees argid dy liooar atreih,as vees argid dy liooar. Atreih.,84.70,87.85,asr,88,84.70,88.07
-085216-000041,,s'doogh lhiam nagh bee cooish ain,S'doogh lhiam nagh bee cooish ain,88.48,91.87,asr,89,88.48,92.09
-085216-000042,,sy traa ry heet agh ta my chree as my yeearreeyn mie goll mayrts ghooinney veen,sy traa ry heet. Agh ta my chree as my yeearreeyn mie goll mayrts ghooinney veen.,93.04,101.29,asr,92,92.83,101.48
-085216-000043,,aigh vie ort as sonnys ort sy cheer,"Aigh vie ort, as sonnys ort sy cheer.",102.82,106.90,asr,94,102.61,107.09
-085216-000044,,ny gow er syn aght shen cha nel mee er chee geddyn baase,"Ny gow er syn aght shen, cha nel mee er chee geddyn baase.",108.64,112.96,asr,92,108.43,113.18
-085216-000045,,hig mysh nyn guaiyl reesht roish my,Hig mysh nyn guaiyl reesht roish my,114.40,116.77,asr,82,114.37,116.99
+085216-s001,Speaker 1,yn eedoo lessoon,yn eedoo lessoon.,2.52,3.99,asr,62,2.52,3.99
+085216-s002,Speaker 1,s'mie lhiam,S'mie lhiam,7.68,8.52,asr,86,7.68,8.52
+085216-s003,Speaker 1,cheet dy whaiyl y charrey,cheet dy whaiyl y charrey.,9.16,11.71,asr,80,9.16,11.71
+085216-s004,Speaker 1,cheayll mee,Cheayll mee,13.15,13.90,asr,68,13.15,13.90
+085216-s005,Speaker 1,dy row y murran ayd,dy row y murran ayd.,14.66,15.74,asr,60,14.66,15.74
+085216-s006,Speaker 2,oh va shen kuse dy laghyn er dy henney,Oh va shen kuse dy laghyn er dy henney.,17.23,19.84,asr,93,17.23,19.84
+085216-s007,Speaker 2,ta mee couyral nish,Ta mee couyral nish,21.21,22.35,asr,92,21.21,22.35
+085216-s008,Speaker 2,as gaase ny share as ny stroshey dagh laa,as gaase ny share as ny stroshey dagh laa.,22.95,25.77,asr,96,22.95,25.77
+085216-s009,Speaker 2,nagh vel shiu gobbragh da juan robin,Nagh vel shiu gobbragh da Juan Robin?,26.92,29.23,asr,94,26.92,29.23
+085216-s010,Speaker 2,cha nel obbyr ry-gheddyn ec y traa t'ayn,Cha nel obbyr ry-gheddyn ec y traa t'ayn.,30.62,33.12,asr,90,30.62,33.12
+085216-s011,Speaker 2,ta mee er ve my haaue rish three shiaghtin,Ta mee er ve my haaue rish three shiaghtin.,34.61,37.52,asr,94,34.61,37.52
+085216-s012,Speaker 1,she scammyltagh eh,She scammyltagh eh,39.93,41.28,asr,92,39.93,41.28
+085216-s013,Speaker 1,keeadyn dy gheiney,"keeadyn dy gheiney,",42.40,43.75,asr,47,42.40,43.75
+085216-s014,Speaker 1,gyn obbyr,"gyn obbyr,",44.53,45.40,asr,96,44.53,45.40
+085216-s015,Speaker 1,gyn obbyr oc dy yannoo,gyn obbyr oc dy yannoo.,48.75,50.01,asr,94,48.75,50.01
+085216-s016,Speaker 2,she,She.,51.59,52.04,asr,85,51.59,52.04
+085216-s017,Speaker 2,agh cha jeanym shassoo er ny sodjey,Agh cha jeanym shassoo er ny sodjey.,52.58,54.89,asr,93,52.58,54.89
+085216-s018,Speaker 1,c'red t'ou kiarail dy yannoo eisht,C'red t'ou kiarail dy yannoo eisht?,56.44,58.36,asr,94,56.44,58.36
+085216-s019,Speaker 2,t'eh goll harrish yn ushtey,T'eh goll harrish yn ushtey,59.50,61.63,asr,94,59.50,61.63
+085216-s020,Speaker 1,dowin,Dowin.,63.47,63.70,asr,16,63.47,63.70
+085216-s021,Speaker 2,chamoo dys canada,Chamoo dys Canada.,65.02,66.70,asr,67,65.02,66.70
+085216-s022,Speaker 1,shee bannee mee,Shee bannee mee.,67.84,68.74,asr,90,67.84,68.74
+085216-s023,Speaker 1,foddey ren sheear shen,Foddey ren sheear shen.,69.75,71.13,asr,74,69.75,71.13
+085216-s024,Speaker 1,foddee nagh vad ayns,Foddee nagh vad ayns,72.85,74.92,asr,65,72.85,74.92
+085216-s025,Speaker 1,orragh oo,orragh oo,75.80,76.48,asr,76,75.80,76.48
+085216-s026,Speaker 2,nobbyr shen,Nobbyr shen?,78.00,78.78,asr,62,78.00,78.78
+085216-s027,Speaker 2,higyms erash gys ellan vannin laa ennagh,Higyms erash gys Ellan Vannin Laa ennagh,79.59,82.65,asr,91,79.59,82.65
+085216-s028,Speaker 2,cho leah's vees argid dy liooar aym,cho leah's vees argid dy liooar aym.,84.19,86.26,asr,85,84.19,86.26
+085216-s029,Speaker 1,atreih,Atreih.,87.16,87.85,asr,96,87.16,87.85
+085216-s030,Speaker 1,s'doogh lhiam nagh bee cooish ain,S'doogh lhiam nagh bee cooish ain,88.69,91.87,asr,90,88.69,91.87
+085216-s031,Speaker 1,sy traa ryheet,sy traa ryheet.,93.06,94.32,asr,76,93.06,94.32
+085216-s032,Speaker 1,agh ta my chree as my yeearreeyn mie goll mayrts ghooinney veen,Agh ta my chree as my yeearreeyn mie goll mayrts ghooinney veen.,96.00,101.28,asr,96,96.00,101.28
+085216-s033,Speaker 1,aigh vie ort,"Aigh vie ort,",102.80,103.88,asr,65,102.80,103.88
+085216-s034,Speaker 1,er son y sorch,er son y sorch,104.53,105.64,asr,49,104.53,105.64
+085216-s035,Speaker 1,sy cheer noa,sy cheer noa.,106.16,107.27,asr,84,106.16,107.27
+085216-s036,Speaker 2,ny gow er syn aght shen cha nel mee er chee geddyn baase,"Ny gow er syn aght shen, cha nel mee er chee geddyn baase.",108.66,112.97,asr,90,108.66,112.97
+085216-s037,Speaker 2,hig mysh nyn guaiyl reesht roish my hadym stroie-ym,Hig mysh nyn guaiyl reesht roish my hadym stroie-ym,114.34,117.64,asr,81,114.34,117.64

@@ -1,8 +1,11 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-010756058-001,,mion captal kiare,Mion Captal kiare,2.74,6.79,asr,64,2.53,6.98
-010756058-002,,hoght-jeig as feed as myr va yeesey shooyl liorish keayn ghalilee,"hoght-jeig as feed. As myr va Yeesey shooyl liorish keayn Ghalilee,",7.66,14.17,asr,95,7.42,14.39
-010756058-003,,honnick eh daa vraar simon va enmyssit peddyr,honnick eh daa vraar Simon va enmyssit Peddyr,15.28,19.42,asr,96,15.07,19.64
-010756058-004,,as andreays e vraar cur magh lieen sy cheayn,"as Andreays e vraar cur magh lieen sy cheayn,",20.20,24.10,asr,97,19.99,24.29
-010756058-005,,son v'ad nyn eeasteyryn as dooyrt eh roo,"son v'ad nyn eeasteyryn. As dooyrt eh roo,",25.06,29.17,asr,92,24.85,29.39
-010756058-006,,eiyr-jee orrym's as neem's shiu nyn eeasteyryn dy,"Eiyr-jee orrym's, as neem's shiu nyn eeasteyryn dy.",30.31,34.36,asr,90,30.10,34.37
-010756058-007,,as chelleeragh daag ad nyn lieenteenyn,As chelleeragh daag ad nyn lieenteenyn.,36.31,39.40,asr,95,36.10,39.65
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+010756058-s001,,mion captal kiare,Mion Captal kiare,mixed,2.74,6.76,asr,63,2.74,6.76
+010756058-s002,,hoght-jeig as feed,hoght-jeig as feed.,,7.67,9.32,asr,94,7.67,9.32
+010756058-s003,,as myr va yeesey shooyl liorish keayn ghalilee,"As myr va Yeesey shooyl liorish keayn Ghalilee,",,10.72,14.17,asr,94,10.72,14.17
+010756058-s004,,honnick eh daa vraar,honnick eh daa vraar,,15.29,16.75,asr,93,15.29,16.75
+010756058-s005,,simon va enmyssit peddyr,Simon va enmyssit Peddyr,,17.37,19.41,asr,96,17.37,19.41
+010756058-s006,,as andreays e vraar cur magh lieen sy cheayn,"as Andreays e vraar cur magh lieen sy cheayn,",,20.18,24.11,asr,97,20.18,24.11
+010756058-s007,,son v'ad nyn eeasteyryn,son v'ad nyn eeasteyryn.,,25.05,26.85,asr,94,25.05,26.85
+010756058-s008,,as dooyrt eh roo,"As dooyrt eh roo,",,28.13,29.15,asr,94,28.13,29.15
+010756058-s009,,eiyr-jee orrym's as neem's shiu nyn eeasteyryn dy gheiney,"Eiyr-jee orrym's, as neem's shiu nyn eeasteyryn dy gheiney.",,30.32,35.06,asr,94,30.32,35.06
+010756058-s010,,as chelleeragh daag ad nyn lieenteenyn as deiyr ad eh,"As chelleeragh daag ad nyn lieenteenyn, as deiyr ad eh",,36.30,41.34,asr,94,36.30,41.34

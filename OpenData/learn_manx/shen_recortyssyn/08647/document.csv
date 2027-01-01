@@ -1,24 +1,54 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-08647-001,,talking to her i'm talking to her,talking to her. I'm talking to her.,1.75,8.65,asr,47,1.75,8.84
-08647-002,,ta mee loayrt ree ta mee loayrt ree,Ta mee loayrt ree. Ta mee loayrt ree.,9.64,12.34,asr,95,9.43,12.59
-08647-003,,hie mec aym yesterday hie mettey yesterday,"Hie mec aym, yesterday, hie Mettey yesterday,",13.63,22.15,asr,86,13.42,22.34
-08647-004,,ren mee meeteil roo jea ren mee meeteil roo jea,Ren mee meeteil roo jea. Ren mee meeteil roo jea.,22.84,26.65,asr,96,22.63,26.87
-08647-005,,mary mary ren oo fuirraghtyn rish mary ren oo fuirraghtyn rish,Mary. Mary. Ren oo fuirraghtyn rish Mary? Ren oo fuirraghtyn rish,28.18,38.74,asr,92,27.97,38.75
-08647-006,,rish mary uss,rish Mary. Uss,38.56,43.09,asr,68,38.35,43.28
-08647-007,,is he was vel eh geaishtagh rhym vel eh geaishtagh rhym,is he was. Vel eh geaishtagh rhym? Vel eh geaishtagh rhym?,48.16,52.57,asr,88,47.95,52.79
-08647-008,,he's not meeting he's not meeting,"He's not meeting, he's not meeting.",53.89,61.21,asr,92,53.68,61.43
-08647-009,,cha nel eh meeteil ree cha nel eh meeteil ree,Cha nel eh meeteil ree. Cha nel eh meeteil ree.,62.20,65.74,asr,94,62.20,65.96
-08647-010,,jeanym meeteil rhyt mairagh jeanym meeteil rhyt mairagh,Jeanym meeteil rhyt mairagh. Jeanym meeteil rhyt Mairagh.,76.03,79.66,asr,88,75.82,79.88
-08647-011,,tomorrow night tomorrow night,Tomorrow night. Tomorrow night.,81.64,89.53,asr,60,81.52,89.72
-08647-012,,nee ee loayrt rhym oie ny vairagh nee ee loayrt rhym oie ny vairagh,"Nee ee loayrt rhym? Oie ny vairagh, nee ee loayrt rhym? Oie ny vairagh.",90.07,94.45,asr,94,89.86,94.67
-08647-013,,you you nagh ren eh geaishtagh rhyt nagh ren eh geaishtagh rhyt,You you? Nagh ren eh geaishtagh rhyt? Nagh ren eh geaishtagh rhyt?,96.28,105.55,asr,92,96.07,105.77
-08647-014,,v'eh agree with mee va agree with mee cha ren ad coardail rhym cha ren ad,"V'eh agree with mee. Va agree with mee. Cha ren ad coardail rhym, Cha ren ad",106.15,116.14,asr,92,105.94,116.36
-08647-015,,coardail rhym juan,coardail rhym. Juan,116.20,117.73,asr,81,115.96,124.28
-08647-016,,tomorrow nee juan loayrt rhyt mairagh,Tomorrow Nee Juan loayrt rhyt mairagh?,124.84,128.11,asr,89,124.84,128.33
-08647-017,,niee juan loayrt rhyt mairagh,Niee Juan loayrt rhyt mairagh.,128.65,130.63,asr,81,128.44,130.85
-08647-018,,listening to you too quoi t'ou geaishtagh rish quoi t'ou,Listening to you too. Quoi t'ou geaishtagh rish? Quoi t'ou?,132.13,142.12,asr,90,131.86,142.34
-08647-019,,t'ou geaishtagh rish hooar shilley mee tomorrow,"T'ou geaishtagh rish? Hooar shilley mee Tomorrow,",141.94,145.36,asr,73,141.94,145.61
-08647-020,,hooar shilley mee tomorrow quoi nee oo meeteil rish mairagh quoi nee oo meeteil rish mairagh,hooar shilley mee tomorrow. Quoi nee oo meeteil rish mairagh? Quoi nee oo meeteil rish mairagh?,150.46,157.15,asr,91,150.22,157.34
-08647-021,,c'raad ren oo fuirraghtyn rhym c'raad ren oo fuirraghtyn rhym,C'raad ren oo fuirraghtyn rhym? C'raad ren oo fuirraghtyn rhym?,165.52,169.09,asr,94,165.31,169.31
-08647-022,,mie dooyrt eh listen to her,"Mie, dooyrt eh. Listen to her.",170.68,177.73,asr,59,170.47,177.92
-08647-023,,cre'n fa ren oo geaishtagh ree cre'n fa ren oo geaishtagh ree,Cre'n fa ren oo geaishtagh ree? Cre'n fa ren oo geaishtagh ree?,178.27,182.29,asr,95,178.06,182.51
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+08647-s001,,I am speaking to her.,I am speaking to her.,en,1.11,2.37,asr,,1.11,2.37
+08647-s002,,hie'n ta mee loayrt ree,Hie'n ta mee loayrt ree.,,7.20,10.74,asr,86,7.20,10.74
+08647-s003,,ta mee loayrt ree,Ta mee loayrt ree.,,11.31,12.36,asr,96,11.31,12.36
+08647-s004,,I met them yesterday.,I met them yesterday.,en,13.66,15.22,asr,,13.66,15.22
+08647-s005,,I met them yesterday.,I met them yesterday.,en,20.50,22.12,asr,,20.50,22.12
+08647-s006,,ren mee,Ren mee.,,22.84,23.14,asr,97,22.84,23.14
+08647-s007,,ren mee,ren mee.,,24.97,25.27,asr,94,24.97,25.27
+08647-s008,,Did you wait for Mary?,Did you wait for Mary?,en,27.64,28.66,asr,,27.64,28.66
+08647-s009,,summary,Summary?,,34.73,35.41,asr,40,34.73,35.41
+08647-s010,,ren oo fuirraghtyn rish mary,Ren oo fuirraghtyn rish Mary?,,35.66,37.22,asr,96,35.66,37.22
+08647-s011,,ren oo fuirraghtyn rish mary,Ren oo fuirraghtyn rish Mary?,,37.63,39.28,asr,96,37.63,39.28
+08647-s012,,Is he listening to us?,Is he listening to us?,en,41.91,43.05,asr,,41.91,43.05
+08647-s013,,Is he listening to us.,Is he listening to us.,en,48.17,49.31,asr,79,48.17,49.31
+08647-s014,,vel eh geaishtagh run,Vel eh geaishtagh run?,,49.83,50.99,asr,84,49.83,50.99
+08647-s015,,vel eh geaishtagh run,Vel eh geaishtagh run?,,51.38,52.59,asr,84,51.38,52.59
+08647-s016,,He is not meeting her.,He is not meeting her.,en,53.90,55.52,asr,,53.90,55.52
+08647-s017,,He is not meeting her.,He is not meeting her.,en,60.11,61.55,asr,,60.11,61.55
+08647-s018,,henele medail re,Henele medail re.,mixed,62.39,63.83,asr,,62.39,63.83
+08647-s019,,henele medail re,Henele medail re.,mixed,64.22,65.72,asr,,64.22,65.72
+08647-s020,,Shall I meet you tomorrow?,Shall I meet you tomorrow?,en,66.77,68.03,asr,,66.77,68.03
+08647-s021,,Shall i meet you tomorrow?,Shall i meet you tomorrow?,en,73.89,75.30,asr,68,73.89,75.30
+08647-s022,,jinnin meeteil rhyt mairagh,Jinnin meeteil rhyt mairagh.,,76.02,77.64,asr,81,76.02,77.64
+08647-s023,,jinnin meeteil rhyt mairagh,Jinnin meeteil rhyt mairagh.,,78.00,79.68,asr,82,78.00,79.68
+08647-s024,,She will speak to me tomorrow night.,She will speak to me tomorrow night.,en,80.58,82.44,asr,,80.58,82.44
+08647-s025,,She will speak to me tomorrow night.,She will speak to me tomorrow night.,en,87.78,89.52,asr,74,87.78,89.52
+08647-s026,,nee ee loayrt rhym oie ny vairagh,"Nee ee loayrt rhym, Oie ny vairagh.",,90.09,92.04,asr,91,90.09,92.04
+08647-s027,,nee ee loayrt rhym oie ny vairagh,"Nee ee loayrt rhym, Oie ny vairagh.",,92.49,94.44,asr,93,92.49,94.44
+08647-s028,,Didn't he listen to you?,Didn't he listen to you?,en,95.34,96.51,asr,,95.34,96.51
+08647-s029,,didn't he listen to nagh ren eh geaishtagh rhyt nagh ren eh geaishtagh you,"Didn't he listen to Nagh ren eh geaishtagh rhyt, nagh ren eh geaishtagh you?",mixed,100.69,105.40,asr,96,100.69,105.40
+08647-s030,,They didn't agree with me.,They didn't agree with me.,en,106.15,107.62,asr,,106.15,107.62
+08647-s031,,They didn't agree with me.,They didn't agree with me.,en,111.66,113.16,asr,,111.66,113.16
+08647-s032,,cha ren ad coardail rum,Cha ren ad coardail rum.,mixed,113.69,115.25,asr,96,113.69,115.25
+08647-s033,,cha ren ad coardail rum,Cha ren ad coardail rum.,mixed,115.53,117.06,asr,96,115.53,117.06
+08647-s034,,June will speak to you tomorrow.,June will speak to you tomorrow.,en,117.47,119.00,asr,,117.47,119.00
+08647-s035,,Juan will speak to you tomorrow?,Juan will speak to you tomorrow?,en,123.73,125.41,asr,77,123.73,125.41
+08647-s036,,nee juan loayrt rhyt mairagh,Nee Juan loayrt rhyt mairagh?,,126.13,128.11,asr,95,126.13,128.11
+08647-s037,,nee juan loayrt rhyt mairagh,Nee Juan loayrt rhyt mairagh?,,128.65,130.63,asr,95,128.65,130.63
+08647-s038,,Who are you listening to?,Who are you listening to?,en,131.71,132.79,asr,,131.71,132.79
+08647-s039,,Who are you listening to?,Who are you listening to?,en,137.97,139.14,asr,,137.97,139.14
+08647-s040,,quoi t'ou geaishtagh rish,Quoi t'ou geaishtagh rish?,,139.35,141.06,asr,96,139.35,141.06
+08647-s041,,quoi t'ou geaishtagh rish,Quoi t'ou geaishtagh rish?,,141.39,143.19,asr,96,141.39,143.19
+08647-s042,,Who shall you meet tomorrow?,Who shall you meet tomorrow?,en,144.18,145.35,asr,,144.18,145.35
+08647-s043,,hooar shilley mee tomorrow,Hooar shilley mee tomorrow.,,150.45,151.83,asr,66,150.45,151.83
+08647-s044,,quoi nee oo meeteil rish mairagh,Quoi nee oo meeteil rish mairagh?,,152.37,154.53,asr,97,152.37,154.53
+08647-s045,,quoi nee oo meeteil rish mairagh,Quoi nee oo meeteil rish mairagh?,,154.98,157.14,asr,97,154.98,157.14
+08647-s046,,Where did you wait for me?,Where did you wait for me?,en,158.60,159.80,asr,,158.60,159.80
+08647-s047,,Were?,Were?,en,163.80,164.07,asr,32,163.80,164.07
+08647-s048,,c'raad ren oo fuirraghtyn rhym,C'raad ren oo fuirraghtyn rhym?,,165.54,166.95,asr,96,165.54,166.95
+08647-s049,,c'raad ren oo fuirraghtyn rhym,C'raad ren oo fuirraghtyn rhym?,,167.52,169.11,asr,96,167.52,169.11
+08647-s050,,Why did you listen to her?,Why did you listen to her?,en,170.72,171.89,asr,,170.72,171.89
+08647-s051,,Why did you listen to her?,Why did you listen to her?,en,176.34,177.72,asr,,176.34,177.72
+08647-s052,,cre'n fa ren oo geaishtagh ree,Cre'n fa ren oo geaishtagh ree?,,178.29,180.00,asr,96,178.29,180.00
+08647-s053,,cre'n fa ren oo geaishtagh ree,Cre'n fa ren oo geaishtagh ree?,,180.39,182.31,asr,96,180.39,182.31

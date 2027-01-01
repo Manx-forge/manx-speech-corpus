@@ -1,18 +1,18 @@
 {
   "ident": "speech-01029482",
-  "name": "“ayr ain t'ayns niau casherick dy…” (Learn Manx app)",
+  "name": "“ayr ain t'ayns niau casherick…” (Learn Manx app)",
   "source": null,
   "platform": "learn_manx",
   "domain": "education",
   "style": "spoken_dictionary",
   "resource_id": "01029482",
   "origin": "asr",
-  "asr_model": "Whisper large-v3 fine-tuned (unfreeze_top12), n-best rescored with TDNN + KenLM (P3b)",
-  "confidence_model": "2026-12-30 Loayr+interviews",
+  "asr_model": "Whisper large-v3 fine-tuned (unfreeze_top12), n-best rescored with TDNN + KenLM; spoken English by Whisper large-v3; speakers by pyannote",
+  "confidence_model": "2027-01-01 Loayr+interviews",
+  "punctuation_model": "manx-punctuation 2026-12-30",
   "aligner": "timestamper",
   "duration": 54.28,
   "deep_link": null,
   "alt_urls": [],
-  "link_status": "LearnManx app dump; no public URL",
-  "punctuation_model": "manx-punctuation 2026-12-30"
+  "link_status": "LearnManx app dump; no public URL"
 }

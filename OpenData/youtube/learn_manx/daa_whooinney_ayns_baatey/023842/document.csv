@@ -1,11 +1,27 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-023842-001,,ny neesht jin toshiaght gynsaghey gaelg ayns purt ny hinshey ayns purt ny hinshey ayns purt ny hinshey ayns purt ny hinshey ayns purt ny hinshey ayns purt ny hinshey ayns purt ny hinshey ayns purt,ny neesht jin toshiaght gynsaghey Gaelg ayns Purt ny Hinshey ayns Purt ny Hinshey ayns Purt ny Hinshey ayns Purt ny Hinshey ayns Purt ny Hinshey ayns Purt ny Hinshey ayns Purt ny Hinshey ayns Purt.,6.61,9.83,asr,53,6.61,9.83
-023842-002,,er lhiam's dy row eh nuy cheead jeig,"Er lhiam's dy row eh nuy cheead jeig,",10.48,12.88,asr,89,10.27,13.07
-023842-003,,tree jeig as tree feed as gow shin,tree jeig as tree feed. As gow shin,13.60,16.12,asr,80,13.39,16.34
-023842-004,,ayns doolish as shinyn er ve caarjyn neayr's shen she shin er ve nyn gaarjyn as,"ayns Doolish, as shinyn er ve caarjyn neayr's shen, She shin er ve nyn gaarjyn as",17.65,24.61,asr,73,17.44,24.80
-023842-005,,va shen kuse dy vleeantyn er dy henney nish va cha nel mee ayns ny bleeantyn shenn,"va shen kuse dy vleeantyn er dy henney. Nish. Va, cha nel mee ayns ny bleeantyn shenn,",31.90,42.13,asr,60,31.66,42.14
-023842-006,,as va mee,as va mee,45.91,46.45,asr,81,43.57,46.64
-023842-007,,cur shilley er keayrtyn as,cur shilley er keayrtyn as,46.96,49.33,asr,74,46.96,49.49
-023842-008,,bannee mee ayns shen as,bannee mee ayns shen. As,53.20,55.66,asr,84,52.99,55.88
-023842-009,,va shin goll eeastagh voish well cha nel voish yn traie voish,"va shin goll eeastagh voish. Well cha nel, voish, yn traie, voish",56.56,60.46,asr,83,56.32,60.65
-023842-010,,as yn lheid she as bollanyn neesht va ram bollan ayn aynshen she cha nel,"as yn lheid. She, As bollanyn neesht. Va ram bollan ayn aynshen. She. Cha nel",64.36,74.38,asr,58,64.15,74.60
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+023842-s001,Speaker 1,gow ny neesht jin toshiaght gynsaghey gaelg ayns er lhiam's dy row eh nuy cheead jeig,"Gow ny neesht jin toshiaght gynsaghey Gaelg ayns er lhiam's dy row eh nuy cheead jeig,",,6.83,12.87,asr,86,6.83,12.87
+023842-s002,Speaker 1,tree jeig as tree feed,tree jeig as tree feed.,,13.59,15.06,asr,86,13.59,15.06
+023842-s003,Speaker 1,as gow shiu toshiaght ayns brastyllyn ayns doolish,As gow shiu toshiaght ayns brastyllyn ayns Doolish.,,15.54,18.42,asr,85,15.54,18.42
+023842-s004,Speaker 1,va shinyn er ve caarjyn neayr's shen,Va shinyn er ve caarjyn neayr's shen.,,19.19,21.29,asr,77,19.19,21.29
+023842-s005,Speaker 1,she va shin er ve nyn gaarjyn as va davy mac eeasteyr va eshyn sy vrastyl cheddin neesht,"She va shin er ve nyn gaarjyn As va Davy mac Eeasteyr, va eshyn sy vrastyl cheddin neesht.",,21.95,28.43,asr,63,21.95,28.43
+023842-s006,Speaker 1,as fiona mcardle,As Fiona Mcardle.,mixed,29.12,30.32,asr,68,29.12,30.32
+023842-s007,Speaker 1,she,"She,",,30.56,30.95,asr,60,30.56,30.95
+023842-s008,Speaker 1,va shen kuse dy vleeantyn er dy henney,va shen kuse dy vleeantyn er dy henney.,,31.92,33.60,asr,64,31.92,33.60
+023842-s009,Speaker 1,nish,Nish.,,33.60,33.90,asr,89,33.60,33.90
+023842-s010,Speaker 1,va,Va.,,35.01,35.10,asr,31,35.01,35.10
+023842-s011,Speaker 2,vel oo goll dys yn colloo monney,Vel oo goll dys yn colloo monney?,,37.41,38.73,asr,59,37.41,38.73
+023842-s012,Speaker 1,cha nel mee ayns ny bleeantyn shiar va carrey aym's as she freilleyder y carroo ve as va mee cliaghtey cur shilley er keayrtyn as yn,"Cha nel mee ayns ny bleeantyn shiar va carrey aym's, as she freilleyder y carroo ve, As va mee cliaghtey cur shilley er keayrtyn as yn,",,40.09,49.54,asr,70,40.09,49.54
+023842-s013,Speaker 1,ta mee er,ta mee er.,,51.33,52.05,asr,68,51.33,52.05
+023842-s014,Speaker 1,bannee mee ayns shen,Bannee mee ayns shen.,,53.21,54.74,asr,93,53.21,54.74
+023842-s015,Speaker 1,as va shin goll eeastagh voish voish,As va shin goll eeastagh voish voish.,,55.34,58.46,asr,81,55.34,58.46
+023842-s016,Speaker 1,well cha nel voish yn traie voish ny carraghyn,"Well cha nel, voish yn traie, voish ny carraghyn.",,58.82,61.07,asr,76,58.82,61.07
+023842-s017,Speaker 1,she,She.,,62.11,62.50,asr,79,62.11,62.50
+023842-s018,Speaker 1,as geddyn callig as yn lheid,As geddyn callig as yn lheid.,,62.77,64.93,asr,52,62.77,64.93
+023842-s019,Speaker 1,she,She.,,65.56,66.01,asr,81,65.56,66.01
+023842-s020,Speaker 1,as bollanyn neesht,As bollanyn neesht.,,66.85,67.90,asr,87,66.85,67.90
+023842-s021,Speaker 1,va ram bollan ayn ayns shen,Va ram bollan ayn ayns shen.,,68.26,69.70,asr,82,68.26,69.70
+023842-s022,Speaker 1,she,She.,,70.66,71.02,asr,87,70.66,71.02
+023842-s023,Speaker 1,cha nel mee shickyr,Cha nel mee shickyr.,,73.81,74.89,asr,68,73.81,74.89
+023842-s024,Speaker 1,va ta feailleyder ayn nish,"Va, Ta feailleyder ayn nish.",,74.95,76.51,asr,56,74.95,76.51
+023842-s025,Speaker 1,fer ta jeeaghyn er ny ushagyn as y lheid,Fer ta jeeaghyn er ny ushagyn as y lheid.,,77.55,81.18,asr,64,77.55,81.18
+023842-s026,Speaker 1,cha nel mee shickyr my ta fer olmadyn,Cha nel mee shickyr my ta fer olmadyn,,81.69,83.40,asr,60,81.69,83.40

@@ -1,15 +1,35 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-080217-001,,keim nane coloayrtys queig,keim nane coloayrtys queig,1.18,3.34,asr,90,0.94,3.56
-080217-002,,conversation moghrey,conversation. Moghrey.,4.27,8.26,asr,44,4.03,8.42
-080217-003,,vel oo mie dy liooar cha nel cha nel mee feer vie edyr,"Vel oo mie dy liooar? Cha nel, Cha nel mee feer vie edyr.",9.64,13.93,asr,92,9.64,14.18
-080217-004,,cha nel fys aym c'raad v'ou count,Cha nel fys aym C'raad v'ou Count?,14.62,18.91,asr,89,14.38,19.07
-080217-005,,ta mee caillt ta mee toiggal,"Ta mee caillt, ta mee toiggal.",20.14,23.23,asr,94,19.21,23.45
-080217-006,,t'ou ayns purt chiarn ayns purt chiarn cha nel mee laccal ve ayns purt chiarn edyr,T'ou ayns Purt Chiarn. Ayns Purt Chiarn. Cha nel mee laccal ve ayns Purt Chiarn edyr.,24.07,29.86,asr,95,23.83,30.11
-080217-007,,c'red t'ou laccal ve ta mee laccal ve ayns thie-bee ayns purt ny hinshey,C'red t'ou laccal ve? Ta mee laccal ve Ayns thie-bee ayns Purt ny Hinshey.,31.90,37.42,asr,95,31.66,37.64
-080217-008,,ta thie-bee feer vie ayns purt chiarn,Ta thie-bee feer vie ayns Purt Chiarn.,38.74,41.14,asr,89,38.74,41.36
-080217-009,,nagh vel fys eu oh vel vel oo laccal goll,"Nagh vel fys eu? Oh, vel, vel oo laccal goll?",41.83,45.28,asr,90,41.62,45.56
-080217-010,,cre t'ou laccal giu laa dooble my sailt,Cre t'ou laccal giu? Laa dooble my sailt,48.40,54.61,asr,81,48.16,54.80
-080217-011,,boght cha laik lhiam as ta mish laccal russian jiarg,boght. Cha laik lhiam as ta mish laccal Russian jiarg.,55.24,59.68,asr,86,55.00,59.87
-080217-012,,cre rushen jiarg copy as,Cre Rushen jiarg? Copy As,60.46,63.25,asr,70,60.46,63.38
-080217-013,,s'laik lhiam rish nyn jiarg as y varrey,s'laik lhiam rish nyn jiarg as y varrey.,64.75,66.91,asr,94,64.54,67.10
-080217-014,,s'mie shen slaynt,S'mie shen slaynt,68.53,70.69,asr,78,68.32,70.97
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+080217-s001,Speaker 1,keim nane coloayrtys queig,keim nane coloayrtys queig,,1.18,3.34,asr,90,1.18,3.34
+080217-s002,Speaker 1,Conversation five.,Conversation five.,en,4.28,5.36,asr,,4.28,5.36
+080217-s003,Speaker 2,moghrey mie,Moghrey mie.,,8.00,8.74,asr,62,8.00,8.74
+080217-s004,Speaker 2,vel oo mie dy,Vel oo mie dy?,,9.60,10.14,asr,45,9.60,10.14
+080217-s005,Speaker 1,cha nel,Cha nel.,,11.44,11.98,asr,94,11.44,11.98
+080217-s006,Speaker 1,cha nel mee feer vie edyr,Cha nel mee feer vie edyr.,,12.49,13.93,asr,91,12.49,13.93
+080217-s007,Speaker 1,cha nel fys aym c'raad ta mee,Cha nel fys aym c'raad ta mee.,,14.60,15.98,asr,94,14.60,15.98
+080217-s008,Speaker 2,vel oo caillt,Vel oo caillt?,,18.02,18.89,asr,78,18.02,18.89
+080217-s009,Speaker 1,ta ta mee caillt,"Ta, Ta mee caillt.",,19.44,20.85,asr,90,19.44,20.85
+080217-s010,Speaker 2,ta mee toiggal,Ta mee toiggal.,,22.42,23.20,asr,97,22.42,23.20
+080217-s011,Speaker 2,well tou ayns purt chiarn,Well tou ayns Purt Chiarn.,,23.50,25.39,asr,86,23.50,25.39
+080217-s012,Speaker 1,ayns purt chiarn,Ayns Purt Chiarn.,,26.22,27.36,asr,97,26.22,27.36
+080217-s013,Speaker 1,cha nel mee laccal ve ayns purt chiarn eddyr,Cha nel mee laccal ve ayns Purt Chiarn eddyr.,,27.78,29.88,asr,94,27.78,29.88
+080217-s014,Speaker 1,oh ny,Oh ny,,30.36,30.96,asr,80,30.36,30.96
+080217-s015,Speaker 1,well c'red t'ou laccal ve,"well, C'red t'ou laccal ve?",,31.03,33.37,asr,79,31.03,33.37
+080217-s016,Speaker 1,ta mee laccal v'eh ayns thie-bee ayns purt ny,Ta mee laccal v'eh ayns thie-bee ayns Purt ny,,34.19,36.98,asr,92,34.19,36.98
+080217-s017,Speaker 2,inshey,Inshey.,,37.00,37.45,asr,22,37.00,37.45
+080217-s018,Speaker 2,well ta thie-bee feer vie ayns purt,"Well, ta thie-bee feer vie ayns Purt.",,38.29,40.63,asr,91,38.29,40.63
+080217-s019,Speaker 2,nagh vel fys eu,Nagh vel fys eu?,,41.81,42.71,asr,96,41.81,42.71
+080217-s020,Speaker 2,o,O.,,43.39,43.60,asr,59,43.39,43.60
+080217-s021,Speaker 2,vel vel oo laccal goll,"Vel, vel oo laccal goll",,43.60,45.28,asr,92,43.60,45.28
+080217-s022,Speaker 2,mie dy liooar,mie dy liooar.,,46.11,46.74,asr,75,46.11,46.74
+080217-s023,Speaker 2,cre t'ou laccal giu eh,Cre t'ou laccal giu eh?,,48.38,49.58,asr,78,48.38,49.58
+080217-s024,Speaker 2,ta mee laccal eshyn,Ta mee laccal eshyn.,,50.89,52.21,asr,62,50.89,52.21
+080217-s025,Speaker 2,dooble my sailt,Dooble my sailt.,,53.54,54.62,asr,79,53.54,54.62
+080217-s026,Speaker 1,ugh cha laik lhiam as,Ugh cha laik lhiam as,,55.24,56.95,asr,84,55.24,56.95
+080217-s027,Speaker 1,ta mish laccal rushen jiarg,ta mish laccal Rushen Jiarg.,,58.03,59.68,asr,87,58.03,59.68
+080217-s028,Speaker 1,cre rushen jiarg,Cre Rushen Jiarg?,,60.51,61.56,asr,46,60.51,61.56
+080217-s029,Speaker 1,bwa,Bwa.,mixed,61.56,61.86,asr,44,61.56,61.86
+080217-s030,Speaker 1,copy as soo tomatoes,Copy as soo tomatoes.,mixed,62.44,64.15,asr,46,62.44,64.15
+080217-s031,Speaker 1,s'laik lhiam rushenyn jiarg ayns y voghrey,S'laik lhiam Rushenyn jiarg ayns y voghrey.,,64.76,66.89,asr,84,64.76,66.89
+080217-s032,Speaker 1,well s'mie shen,"Well, s'mie shen.",,67.46,69.32,asr,77,67.46,69.32
+080217-s033,Speaker 1,slaynt vie slaynt vie,"Slaynt vie, Slaynt vie.",,70.39,72.19,asr,72,70.39,72.19
+080217-s034,Speaker 1,va,Va,,72.19,72.50,asr,20,72.19,72.50

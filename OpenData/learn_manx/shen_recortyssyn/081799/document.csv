@@ -1,21 +1,43 @@
 Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-081799-001,,lessoon nane quoi uss,lessoon nane. Quoi uss,1.15,5.08,asr,88,0.91,5.27
-081799-002,,cooie shoh mish tar,cooie shoh? Mish tar,6.52,9.19,asr,76,6.31,9.38
-081799-003,,shoh kys t'ou,shoh. Kys t'ou?,10.60,13.81,asr,94,10.39,14.03
-081799-004,,ta mee braew t'ou beggan ching,Ta mee braew? T'ou beggan ching?,15.97,19.00,asr,85,15.76,19.25
-081799-005,,t'eh beggan skee ta shin cheh,T'eh beggan skee. Ta shin cheh.,22.24,25.24,asr,90,22.00,25.88
-081799-006,,ta shiu feayr t'ad scarrit,"Ta shiu feayr, T'ad scarrit.",26.35,29.17,asr,93,26.14,29.45
-081799-007,,thalloo quaagh ta'n dooinney beg,"Thalloo quaagh. Ta'n dooinney beg,",30.07,33.04,asr,91,29.83,33.11
-081799-008,,cha nel mee feayr cha nel oo cheh,"Cha nel mee feayr. Cha nel oo cheh,",35.71,39.76,asr,93,35.50,39.98
-081799-009,,cha nel eh feer vie cha nel eh scooyrit,"Cha nel eh feer vie, cha nel eh scooyrit.",41.53,46.06,asr,92,41.53,46.28
-081799-010,,cha nel shin skee cha nel shiu roie,"Cha nel shin skee, Cha nel shiu roie.",47.50,51.94,asr,96,47.29,52.19
-081799-011,,cha nel ad feayr cha nel tom quaagh,Cha nel ad feayr. Cha nel Tom quaagh.,53.89,58.03,asr,90,53.68,58.22
-081799-012,,cha nel yn ven ching trome scarrit,Cha nel yn ven ching trome scarrit.,59.59,65.71,asr,90,59.38,65.93
-081799-013,,tappee really quaagh,Tappee. Really quaagh.,67.96,73.24,asr,58,67.72,73.52
-081799-014,,vel shin niartal vel shiu chea,Vel shin niartal? Vel shiu chea?,75.07,78.94,asr,90,74.83,79.16
-081799-015,,vel ad feer vie jamys ching,Vel ad feer vie? Jamys Ching?,81.01,85.09,asr,90,80.95,85.31
-081799-016,,vel yn ven feayr nagh vel mee mie,Vel yn ven feayr? Nagh vel mee mie?,87.13,92.29,asr,93,86.86,92.48
-081799-017,,nagh vel oo skee nagh vel ad chea,Nagh vel oo skee? Nagh vel ad chea?,94.63,98.17,asr,91,94.42,98.42
-081799-018,,nagh vel ee ching nagh vel shin feayr,Nagh vel ee ching? Nagh vel shin feayr?,99.34,103.15,asr,96,99.13,103.40
-081799-019,,nagh vel shiu mie nagh vel ad quaagh,Nagh vel shiu mie? Nagh vel ad quaagh?,104.50,108.46,asr,92,104.29,108.68
-081799-020,,nagh vel beg nagh vel yn ven chea,Nagh vel beg? Nagh vel yn ven chea?,109.81,113.86,asr,92,109.60,114.08
+081799-s001,,lessoon nane,lessoon nane.,1.14,2.07,asr,64,1.14,2.07
+081799-s002,,quoi uss,Quoi uss,4.33,4.99,asr,64,4.33,4.99
+081799-s003,,cooie shoh,cooie shoh?,6.55,7.33,asr,54,6.55,7.33
+081799-s004,,mish tarzan,Mish Tarzan.,8.60,9.47,asr,61,8.60,9.47
+081799-s005,,shoh jean,Shoh jean.,10.62,11.54,asr,58,10.62,11.54
+081799-s006,,kys t'ou,Kys t'ou?,13.16,13.82,asr,96,13.16,13.82
+081799-s007,,ta mee braew,Ta mee braew?,15.98,16.85,asr,94,15.98,16.85
+081799-s008,,t'ou beggan ching,T'ou beggan ching?,17.97,19.02,asr,88,17.97,19.02
+081799-s009,,t'eh mie,"T'eh mie,",20.35,20.98,asr,63,20.35,20.98
+081799-s010,,t'eh beggan skee,T'eh beggan skee.,22.24,23.32,asr,94,22.24,23.32
+081799-s011,,ta shin cheh,Ta shin cheh.,24.41,25.25,asr,52,24.41,25.25
+081799-s012,,ta shiu feayr,"Ta shiu feayr,",26.36,27.20,asr,84,26.36,27.20
+081799-s013,,t'ad scarrit,t'ad scarrit.,28.18,29.17,asr,67,28.18,29.17
+081799-s014,,thalloo quaagh,Thalloo quaagh.,30.07,31.09,asr,88,30.07,31.09
+081799-s015,,ta'n dooinney beg,Ta'n dooinney beg.,31.96,33.04,asr,89,31.96,33.04
+081799-s016,,cha nel mee feayr,Cha nel mee feayr.,35.73,36.69,asr,97,35.73,36.69
+081799-s017,,cha nel oo cheh,"Cha nel oo cheh,",38.64,39.75,asr,87,38.64,39.75
+081799-s018,,cha nel eh feer vie,Cha nel eh feer vie.,41.75,43.16,asr,93,41.75,43.16
+081799-s019,,cha nel ee scooyrit,Cha nel ee scooyrit.,44.94,46.05,asr,92,44.94,46.05
+081799-s020,,cha nel shin skee,"Cha nel shin skee,",47.50,48.67,asr,89,47.50,48.67
+081799-s021,,cha nel shiu roie,Cha nel shiu roie.,50.81,51.95,asr,94,50.81,51.95
+081799-s022,,cha nel ad feayr,Cha nel ad feayr.,53.88,54.96,asr,95,53.88,54.96
+081799-s023,,cha nel tom quaagh,Cha nel Tom quaagh.,56.60,58.01,asr,78,56.60,58.01
+081799-s024,,cha nel yn ven ching,Cha nel yn ven ching,59.62,60.97,asr,94,59.62,60.97
+081799-s025,,ren mee scooyrit,Ren mee scooyrit.,64.79,65.72,asr,70,64.79,65.72
+081799-s026,,vel oo tappee,Vel oo tappee?,67.60,68.50,asr,71,67.60,68.50
+081799-s027,,vel eh moal,Vel eh moal?,70.08,70.61,asr,53,70.08,70.61
+081799-s028,,vel eh quaagh,Vel eh quaagh?,72.39,73.32,asr,73,72.39,73.32
+081799-s029,,vel shin niartal,Vel shin niartal?,75.06,76.08,asr,88,75.06,76.08
+081799-s030,,vel shiu cheh,Vel shiu cheh?,77.98,78.94,asr,78,77.98,78.94
+081799-s031,,vel ad feer vie,Vel ad feer vie?,80.96,82.16,asr,85,80.96,82.16
+081799-s032,,vel jamys ching,Vel Jamys ching?,83.95,85.12,asr,88,83.95,85.12
+081799-s033,,vel yn ven feayr,Vel yn ven feayr?,87.11,88.36,asr,87,87.11,88.36
+081799-s034,,nagh vel mee mie,Nagh vel mee mie?,91.09,92.26,asr,90,91.09,92.26
+081799-s035,,nagh vel oo skee,Nagh vel oo skee?,94.65,95.82,asr,94,94.65,95.82
+081799-s036,,nagh vel eh cheh,Nagh vel eh cheh?,97.01,98.18,asr,79,97.01,98.18
+081799-s037,,nagh vel ee ching,Nagh vel ee ching?,99.34,100.45,asr,96,99.34,100.45
+081799-s038,,nagh vel shin feayr,Nagh vel shin feayr?,101.92,103.21,asr,95,101.92,103.21
+081799-s039,,nagh vel shiu mie,Nagh vel shiu mie?,104.50,105.82,asr,91,104.50,105.82
+081799-s040,,nagh vel ad quaagh,Nagh vel ad quaagh?,107.21,108.47,asr,78,107.21,108.47
+081799-s041,,nagh vel beg,Nagh vel beg?,109.82,111.26,asr,97,109.82,111.26
+081799-s042,,nagh vel yn ven chea,Nagh vel yn ven chea?,112.44,113.88,asr,86,112.44,113.88

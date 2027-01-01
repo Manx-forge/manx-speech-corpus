@@ -1,20 +1,40 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-084785-001,,lessoon shiaght she manninagh mish,Lessoon shiaght. She Manninagh mish.,2.44,7.48,asr,82,2.23,7.67
-084785-002,,she albinagh she bretnagh eshyn,She Albinagh. She Bretnagh eshyn.,9.07,12.88,asr,95,8.86,13.10
-084785-003,,she yernagh ish she elveeishagh,She Yernagh ish. She Elveeishagh.,14.05,17.29,asr,91,13.84,17.51
-084785-004,,she albinee shinyn she bretnee shiuish,She Albinee shinyn. She Bretnee shiuish.,19.12,22.48,asr,94,18.91,22.70
-084785-005,,she manninee juan as moghrey,She Manninee Juan as moghrey.,25.39,27.01,asr,89,23.80,27.20
-084785-006,,she eirinagh yn dooinney eck nee meshtallagh mish,"She eirinagh yn dooinney eck, nee meshtallagh mish.",27.79,33.04,asr,93,27.55,33.23
-084785-007,,ny eirinagh uss ny arranagh eshyn,Ny eirinagh. Uss. Ny arranagh. Eshyn.,33.85,37.06,asr,75,33.64,37.28
-084785-008,,nee kiaulleyder rish nee meshtyllee shinyn,"Nee kiaulleyder rish, nee meshtyllee shinyn.",38.02,41.23,asr,91,37.81,41.42
-084785-009,,ny eirinee shiuish ny arranee adsyn,Ny eirinee shiuish. Ny arranee adsyn.,42.01,45.01,asr,91,41.80,45.23
-084785-010,,cha nee cloieder nish cha nee moddey doo as,"Cha nee cloieder nish. Cha nee moddey doo, as",46.54,50.17,asr,85,46.30,50.39
-084785-011,,cha nee dooinney eshyn cha nee ben veg,cha nee dooinney eshyn. Cha nee ben veg.,50.83,53.83,asr,92,50.62,54.05
-084785-012,,nagh nee raanagh feer vie mish,Nagh nee raanagh feer vie mish.,57.43,59.53,asr,84,57.22,59.72
-084785-013,,nagh nee dooinney quaagh uss nagh nee ynseyder eshyn,Nagh nee dooinney quaagh uss? Nagh nee ynseyder eshyn?,60.46,64.69,asr,95,60.25,64.91
-084785-014,,nagh nee dooinney ish she yn dooinney eshyn,Nagh nee dooinney ish. She yn dooinney eshyn.,65.71,70.78,asr,90,65.50,71.00
-084785-015,,she yn ynseyder ish she yn mainshter uss,She yn ynseyder ish. She yn mainshter uss.,71.86,75.37,asr,89,71.62,75.59
-084785-016,,yn ven echey mish she moddey t'ayn,Yn ven echey mish. She moddey t'ayn.,76.60,80.74,asr,89,76.39,80.96
-084785-017,,she ooyl t'ayn nuyoo t'ayn,She ooyl t'ayn. Nuyoo t'ayn.,81.55,84.49,asr,74,81.34,84.68
-084785-018,,ta mee goll ta mee skee,"Ta mee goll, Ta mee skee.",86.17,88.63,asr,93,85.93,88.85
-084785-019,,gura mie ayd she dty vea,Gura mie ayd. She dty vea.,89.98,91.99,asr,91,89.74,92.21
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+084785-s001,,losseryn shiaght,"Losseryn shiaght,",,2.43,3.48,asr,74,2.43,3.48
+084785-s002,,she manninagh mish,She Manninagh mish.,,6.04,7.46,asr,90,6.04,7.46
+084785-s003,,she albinagh us,She Albinagh us.,mixed,9.08,10.55,asr,89,9.08,10.55
+084785-s004,,she bretnagh eshyn,She Bretnagh eshyn.,,11.66,12.89,asr,92,11.66,12.89
+084785-s005,,she yernagh ish,She Yernagh ish.,,14.04,15.30,asr,86,14.04,15.30
+084785-s006,,she elveeishagh maayl,She Elveeishagh Maayl.,mixed,16.37,17.72,asr,77,16.37,17.72
+084785-s007,,she albinee shinyn,She Albinee shinyn.,,19.12,20.32,asr,94,19.12,20.32
+084785-s008,,she bretnee shiuish,She Bretnee shiuish.,,21.20,22.48,asr,63,21.20,22.48
+084785-s009,,she yernee adsyn,She Yernee adsyn.,,23.22,24.45,asr,81,23.22,24.45
+084785-s010,,she manninee juan as moghrey,She Manninee Juan as Moghrey.,,25.39,27.01,asr,87,25.39,27.01
+084785-s011,,she eirinagh yn dooinney eck,She eirinagh yn dooinney eck.,,27.79,29.53,asr,92,27.79,29.53
+084785-s012,,nee meshtallagh mish,Nee meshtallagh mish.,,31.72,33.04,asr,88,31.72,33.04
+084785-s013,,ny eirinagh,Ny eirinagh.,,33.85,34.66,asr,86,33.85,34.66
+084785-s014,,uss,Uss.,,34.66,35.11,asr,95,34.66,35.11
+084785-s015,,ny arranagh,Ny arranagh.,,36.04,36.73,asr,84,36.04,36.73
+084785-s016,,eshyn,Eshyn.,,36.73,37.06,asr,95,36.73,37.06
+084785-s017,,nee kiaulleyder rish,"Nee kiaulleyder rish,",,38.03,39.41,asr,81,38.03,39.41
+084785-s018,,nee meshtallee shinyn,nee meshtallee shinyn.,,40.09,41.20,asr,81,40.09,41.20
+084785-s019,,ny eirinee shiuish,Ny eirinee shiuish.,,42.02,43.30,asr,74,42.02,43.30
+084785-s020,,ny arranee adsyn,Ny arranee adsyn.,,43.91,45.02,asr,83,43.91,45.02
+084785-s021,,cha nee cloieder nish,Cha nee cloieder nish.,,46.52,47.88,asr,60,46.52,47.88
+084785-s022,,cha nee moddey doo uss,"Cha nee moddey doo, uss.",,48.75,50.19,asr,69,48.75,50.19
+084785-s023,,cha nee dooinney eshyn,Cha nee dooinney eshyn.,,50.81,52.01,asr,95,50.81,52.01
+084785-s024,,cha nee beg ish,Cha nee beg ish.,,52.87,54.28,asr,69,52.87,54.28
+084785-s025,,nagh nee raanagh feer vie mish,Nagh nee raanagh feer vie mish.,,57.43,59.53,asr,86,57.43,59.53
+084785-s026,,nagh nee dooinney quaagh uss,Nagh nee dooinney quaagh uss?,,60.46,62.11,asr,94,60.46,62.11
+084785-s027,,nagh nee ynseyder eshyn,Nagh nee ynseyder eshyn?,,63.31,64.69,asr,94,63.31,64.69
+084785-s028,,nagh nee dooinney ish,Nagh nee dooinney ish.,,65.72,67.10,asr,89,65.72,67.10
+084785-s029,,she yn dooinney eshyn,She yn dooinney eshyn.,,69.69,70.77,asr,92,69.69,70.77
+084785-s030,,she yn ynseyder ish,She yn ynseyder ish.,,71.85,73.17,asr,86,71.85,73.17
+084785-s031,,she yn mainshter uss,She yn mainshter uss.,,74.08,75.34,asr,71,74.08,75.34
+084785-s032,,nee yn ven echey mish,Nee yn ven echey mish.,,76.42,77.77,asr,89,76.42,77.77
+084785-s033,,she moddey t'ayn,She moddey t'ayn.,,79.60,80.74,asr,78,79.60,80.74
+084785-s034,,she goll t'ayn,She goll t'ayn.,,81.54,82.71,asr,48,81.54,82.71
+084785-s035,,ny iu t'ayn,Ny iu t'ayn.,,83.66,84.50,asr,90,83.66,84.50
+084785-s036,,ta mee goll,"Ta mee goll,",,86.18,86.93,asr,77,86.18,86.93
+084785-s037,,ta mee skee,ta mee skee.,,87.78,88.62,asr,93,87.78,88.62
+084785-s038,,gura mie ayd,Gura mie ayd.,,89.97,90.63,asr,97,89.97,90.63
+084785-s039,,she dty vea,She dty vea.,,91.29,91.98,asr,93,91.29,91.98

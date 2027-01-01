@@ -1,5 +1,6 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-sps-42309-000001,,tra va mee aeg hie mee dys,"Tra va mee aeg, hie mee dys",2.20,4.03,asr,95,1.99,4.58
-sps-42309-000002,,hie armeeyn tammylt as,hie armeeyn tammylt as,7.18,9.61,asr,69,6.97,9.83
-sps-42309-000003,,dy chooney lesh lunney nollick,dy chooney lesh lunney Nollick,12.25,17.32,asr,91,12.04,17.33
-sps-42309-000004,,lurg y nollick son sleih gyn lught-thie,lurg y Nollick son sleih gyn lught-thie.,19.36,23.86,asr,87,19.15,24.05
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+sps-42309-s001,,tra va mee aeg hie mee dys,Tra va mee aeg hie mee dys,,2.18,4.04,asr,97,2.18,4.04
+sps-42309-s002,,thie armeeynowaltys er laa'l steaoin dy chooney lesh,thie armeeynowaltys er laa'l steaoin dy chooney lesh,,7.17,13.41,asr,70,7.17,13.41
+sps-42309-s003,,Lunneynollickson.,Lunneynollickson.,en,15.82,17.35,asr,21,15.82,17.35
+sps-42309-s004,,Lunneynollickson,Lunneynollickson,en,19.36,20.68,asr,21,19.36,20.68
+sps-42309-s005,,sleih gyn lught thie,sleih gyn lught thie,,22.08,23.88,asr,76,22.08,23.88

@@ -1,23 +1,43 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-086469-001,,lessoon shiaght as feed,lessoon shiaght as feed,0.37,2.77,asr,96,0.16,2.96
-086469-002,,lesson twenty lessoon,Lesson twenty lessoon,3.91,8.83,asr,74,3.67,9.02
-086469-003,,lessoonyn dooyrt yn guilley,lessoonyn. Dooyrt yn guilley.,11.14,15.28,asr,92,10.90,15.44
-086469-004,,ren yn guilley hooar yn guilley,Ren yn guilley hooar yn guilley,17.05,20.83,asr,88,16.84,21.02
-086469-005,,fer-ynsee hug fer-ynsee,fer-ynsee hug fer-ynsee.,24.19,28.18,asr,66,23.95,28.37
-086469-006,,deaisht yn fer-ynsee dooyrt yn guilley ny lessoonyn,"Deaisht yn fer-ynsee, dooyrt yn guilley ny lessoonyn.",29.83,36.43,asr,86,29.59,36.65
-086469-007,,yn fer-ynsee ny lessoonyn,Yn fer-ynsee. Ny lessoonyn.,39.49,41.59,asr,89,38.74,41.81
-086469-008,,ren yn guilley ny lessoonyn hug yn fer-ynsee ny lessoonyn,Ren yn guilley ny lessoonyn. Hug yn fer-ynsee. Ny lessoonyn.,44.08,50.80,asr,92,43.84,51.02
-086469-009,,hooar yn guilley ny lessoonyn,Hooar yn guilley ny lessoonyn.,53.08,56.11,asr,92,52.87,56.30
-086469-010,,deaisht yn fer-ynsee rish ny lessoonyn,Deaisht yn fer-ynsee rish ny lessoonyn.,58.09,61.72,asr,85,57.85,62.00
-086469-011,,ren ny lurg yn thie ec kiare er y chlag,"Ren ny lurg yn thie ec kiare er y chlag,",64.12,67.63,asr,83,63.91,67.82
-086469-012,,ny guillyn yn fer-ynsee cheet,ny guillyn yn fer-ynsee cheet.,70.45,73.03,asr,83,70.21,73.22
-086469-013,,hooar mee yn chooid shen,Hooar mee yn chooid shen.,75.22,77.74,asr,88,74.98,77.96
-086469-014,,dooyrt yn saggyrt shen honnick yn moir,Dooyrt yn saggyrt shen. Honnick yn moir,80.23,85.87,asr,65,79.99,86.06
-086469-015,,juan er yn daa hug yn fer-ynsee,Juan er yn daa hug yn fer-ynsee,86.92,92.95,asr,87,86.68,93.17
-086469-016,,queig pingyn dhyt,queig pingyn. Dhyt,93.67,97.48,asr,63,93.43,97.64
-086469-017,,foddey shoh dhyt,"foddey. Shoh dhyt,",101.35,104.20,asr,85,101.11,104.39
-086469-018,,erash kay riojey,Erash Kay riojey.,105.88,109.75,asr,67,105.67,109.94
-086469-019,,shoh hooar mee yn pabyr dhyt yishag,Shoh hooar mee yn pabyr dhyt. Yishag,111.01,116.98,asr,94,110.80,117.17
-086469-020,,shoh cha row mee dys yn chapp as erash,"shoh. Cha row mee dys yn chapp, as erash.",117.67,123.85,asr,92,117.49,124.04
-086469-021,,she guilley feer vie oo hooar oo kay-rodjey hooar son shickyrys,She guilley feer vie oo. Hooar oo kay-rodjey. Hooar son shickyrys.,124.48,131.17,asr,86,124.27,131.36
-086469-022,,shoh dhyt ny shey pingyn kiart dy liooar gura mie ayd,"Shoh dhyt ny shey pingyn. Kiart dy liooar, Gura mie ayd.",132.31,136.69,asr,94,132.10,136.88
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+086469-s001,Speaker 1,lessoon shiaght as feed,lessoon shiaght as feed,,0.39,2.76,asr,92,0.39,2.76
+086469-s002,Speaker 1,Lesson twenty Satan.,Lesson twenty Satan.,en,3.90,5.46,asr,78,3.90,5.46
+086469-s003,Speaker 1,un lessoon,Un lessoon,,7.64,8.63,asr,73,7.64,8.63
+086469-s004,Speaker 1,ny lessoonyn,ny lessoonyn?,,10.66,11.77,asr,92,10.66,11.77
+086469-s005,Speaker 1,dooyrt yn guilley,Dooyrt yn guilley.,,14.29,15.25,asr,90,14.29,15.25
+086469-s006,Speaker 1,ren yn guilley,Ren yn guilley,,17.05,17.98,asr,94,17.05,17.98
+086469-s007,Speaker 1,hooar yn guilley,hooar yn guilley.,,19.77,20.82,asr,90,19.77,20.82
+086469-s008,Speaker 1,hannick yn fer-ynsee,Hannick yn fer-ynsee.,,23.35,24.88,asr,52,23.35,24.88
+086469-s009,Speaker 1,hug and fer-ynsee,Hug and fer-ynsee.,mixed,26.76,28.17,asr,82,26.76,28.17
+086469-s010,Speaker 1,deaisht yn fer-ynsee,"Deaisht yn fer-ynsee,",,29.84,31.52,asr,83,29.84,31.52
+086469-s011,Speaker 1,dooyrt yn guilley ny lessoonyn,dooyrt yn guilley ny lessoonyn.,,34.51,36.43,asr,90,34.51,36.43
+086469-s012,Speaker 1,hannick yn fer-ynsee,Hannick yn fer-ynsee,,38.74,40.27,asr,50,38.74,40.27
+086469-s013,Speaker 1,ny lessoonyn,ny lessoonyn.,,40.88,41.60,asr,92,40.88,41.60
+086469-s014,Speaker 1,ren yn guilley ny lessoonyn,Ren yn guilley ny lessoonyn.,,44.07,45.96,asr,97,44.07,45.96
+086469-s015,Speaker 1,hug yn fer-ynsee,Hug yn fer-ynsee.,,48.28,49.69,asr,90,48.28,49.69
+086469-s016,Speaker 1,ny lessoonyn,Ny lessoonyn.,,50.05,50.80,asr,96,50.05,50.80
+086469-s017,Speaker 1,hooar yn guilley,Hooar yn guilley,,53.10,54.33,asr,93,53.10,54.33
+086469-s018,Speaker 1,ny lessoonyn,ny lessoonyn.,,55.17,56.10,asr,92,55.17,56.10
+086469-s019,Speaker 1,deaisht yn fer-ynsee rish ny lessoonyn,Deaisht yn fer-ynsee rish ny lessoonyn.,,58.10,61.73,asr,80,58.10,61.73
+086469-s020,Speaker 1,ren mummig yn thie ec kiare er y chlag,"Ren mummig yn thie ec kiare er y chlag,",,64.12,67.63,asr,84,64.12,67.63
+086469-s021,Speaker 1,ny guillyn yn fer-ynsee cheet,ny guillyn yn fer-ynsee cheet.,,70.43,73.01,asr,91,70.43,73.01
+086469-s022,Speaker 1,hooar mee yn chooid shen,"Hooar mee yn chooid shen,",,75.19,77.74,asr,91,75.19,77.74
+086469-s023,Speaker 1,dooyrt yn saggyrt shen sy scoill,dooyrt yn saggyrt shen sy scoill.,,80.23,82.57,asr,83,80.23,82.57
+086469-s024,Speaker 1,hannick yn meoir-shee juan,Hannick yn meoir-shee Juan,,84.86,87.32,asr,64,84.86,87.32
+086469-s025,Speaker 1,er yn daa wheeyl,"er yn daa wheeyl,",,88.11,89.49,asr,72,88.11,89.49
+086469-s026,Speaker 1,hug yn fer-ynsee queig pingyn,hug yn fer-ynsee queig pingyn.,,91.85,94.79,asr,93,91.85,94.79
+086469-s027,Speaker 1,pabyr,Pabyr,,99.20,99.62,asr,68,99.20,99.62
+086469-s028,Speaker 1,foddey,foddey.,,101.35,101.89,asr,85,101.35,101.89
+086469-s029,Speaker 1,shoh dhyt,Shoh dhyt.,,103.36,104.20,asr,92,103.36,104.20
+086469-s030,Speaker 1,erash,Erash,,105.88,106.60,asr,92,105.88,106.60
+086469-s031,Speaker 1,kayriojey,Kayriojey.,,109.08,109.74,asr,16,109.08,109.74
+086469-s032,Speaker 1,shoh,Shoh.,,111.02,111.32,asr,55,111.02,111.32
+086469-s033,Speaker 1,hooar mee yn pabyr dhyt yishag shoh,Hooar mee yn pabyr dhyt Yishag shoh.,,114.68,118.01,asr,93,114.68,118.01
+086469-s034,Speaker 2,cha row uss foddey,Cha row uss foddey,,119.20,120.25,asr,62,119.20,120.25
+086469-s035,Speaker 1,roie mee dys yn chapp as erash,"Roie mee dys yn chapp, as erash.",,121.31,123.83,asr,96,121.31,123.83
+086469-s036,Speaker 2,she guilley feer vie oo,She guilley feer vie oo.,,124.48,126.04,asr,92,124.48,126.04
+086469-s037,Speaker 1,hooar oo kayriojey,Hooar oo kayriojey.,,127.20,128.64,asr,53,127.20,128.64
+086469-s038,Speaker 1,hooar son shickyrys,Hooar son shickyrys.,,129.36,131.16,asr,85,129.36,131.16
+086469-s039,Speaker 1,shoh dhyt ny shey pingyn,Shoh dhyt ny shey pingyn.,,132.31,133.99,asr,91,132.31,133.99
+086469-s040,Speaker 2,kiart dy liooar,Kiart dy liooar.,,134.57,135.35,asr,97,134.57,135.35
+086469-s041,Speaker 2,gura mie ayd,Gura mie ayd.,,135.90,136.71,asr,95,135.90,136.71
+086469-s042,Speaker 1,my charrey,My charrey.,,137.59,138.01,asr,16,137.59,138.01

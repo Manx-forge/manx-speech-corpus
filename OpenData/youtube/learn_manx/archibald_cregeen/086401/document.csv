@@ -1,5 +1,32 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-086401-001,,cur twoaie dowiney,Cur twoaie dowiney,15.16,19.66,asr,56,14.95,19.85
-086401-002,,donnag,Donnag,70.06,70.48,asr,64,65.95,70.64
-086401-003,,sleetchal broutagh,sleetchal broutagh.,76.66,84.97,asr,83,76.45,85.07
-086401-004,,crivassan geayshteenagh ramie,Crivassan Geayshteenagh. Ramie.,87.82,110.17,asr,50,87.58,110.39
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+086401-s001,,bwoaillee,Bwoaillee.,mixed,4.62,4.98,asr,63,4.62,4.98
+086401-s002,,birrag,Birrag,,8.19,8.67,asr,54,8.19,8.67
+086401-s003,,scuirr,scuirr.,,11.40,11.97,asr,62,11.40,11.97
+086401-s004,,cur twoaieaghey,Cur twoaieaghey,,15.14,15.92,asr,50,15.14,15.92
+086401-s005,,dowin,dowin.,,19.17,19.56,asr,31,19.17,19.56
+086401-s006,,Oanluckeyder.,Oanluckeyder.,en,22.78,23.59,asr,14,22.78,23.59
+086401-s007,,Jiastyn,Jiastyn,en,26.49,26.94,asr,42,26.49,26.94
+086401-s008,,labbal,labbal.,,30.05,30.53,asr,90,30.05,30.53
+086401-s009,,lussan mea,Lussan mea.,,33.25,34.24,asr,26,33.25,34.24
+086401-s010,,Pollen.,Pollen.,en,37.32,37.62,asr,,37.32,37.62
+086401-s011,,Taish,Taish,en,40.92,41.22,asr,34,40.92,41.22
+086401-s012,,aallagh,aallagh.,,44.51,45.08,asr,10,44.51,45.08
+086401-s013,,guilley ny ushtey,Guilley ny ushtey.,,47.58,48.60,asr,80,47.58,48.60
+086401-s014,,donk,Donk,,51.67,51.91,asr,15,51.67,51.91
+086401-s015,,oash,oash.,,54.99,55.23,asr,17,54.99,55.23
+086401-s016,,Bocklane.,Bocklane.,en,58.74,59.40,asr,24,58.74,59.40
+086401-s017,,cleaysh lheeah,Cleaysh lheeah.,,62.40,63.75,asr,70,62.40,63.75
+086401-s018,,coshee ghoaldey,Coshee ghoaldey.,,66.16,67.21,asr,48,66.16,67.21
+086401-s019,,donnag,Donnag,,70.03,70.45,asr,79,70.03,70.45
+086401-s020,,mac sole,mac Sole.,,73.36,73.97,asr,56,73.36,73.97
+086401-s021,,sleetchal,Sleetchal,,76.67,77.42,asr,25,76.67,77.42
+086401-s022,,staaney,staaney.,,80.59,81.25,asr,21,80.59,81.25
+086401-s023,,broutagh,Broutagh.,,84.34,84.88,asr,72,84.34,84.88
+086401-s024,,Crivassan.,Crivassan.,en,87.80,88.43,asr,45,87.80,88.43
+086401-s025,,Dianagh.,Dianagh.,en,91.52,92.39,asr,32,91.52,92.39
+086401-s026,,Flipperagh.,Flipperagh.,en,95.27,95.78,asr,17,95.27,95.78
+086401-s027,,flout,Flout.,mixed,98.77,99.31,asr,92,98.77,99.31
+086401-s028,,geayshteenagh,Geayshteenagh.,,102.53,103.40,asr,55,102.53,103.40
+086401-s029,,mooadjinagh,Mooadjinagh.,,105.94,106.75,asr,7,105.94,106.75
+086401-s030,,rannee,Rannee,,109.80,110.16,asr,86,109.80,110.16
+086401-s031,,smarage,smarage.,,113.62,114.46,asr,30,113.62,114.46

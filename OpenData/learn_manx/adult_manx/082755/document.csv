@@ -1,215 +1,331 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-082755-001,,kys t'ou visions eshyn,Kys t'ou visions eshyn,1.15,3.52,asr,79,0.91,3.71
-082755-002,,lessoon jeh the first day,lessoon jeh? The first day,5.23,10.66,asr,86,5.05,10.88
-082755-003,,yn chied laa yn chied laa,"yn chied laa. Yn chied laa,",15.10,18.13,asr,96,14.89,18.35
-082755-004,,honnick mee eh honnick mee eh,"honnick mee eh, honnick mee eh.",27.16,29.38,asr,95,21.34,29.57
-082755-005,,the first day honnick mee eh er,"The first day, honnick mee eh er,",32.59,42.82,asr,82,32.38,43.01
-082755-006,,er y chied laa honnick mee er y chied laa,er y chied laa. Honnick mee er y chied laa.,42.61,46.33,asr,95,42.61,46.52
-082755-007,,the first day honnick,"The first day, honnick",49.66,63.73,asr,55,49.57,63.95
-082755-008,,mee eh er y chied laa,mee eh Er y chied laa.,63.76,65.80,asr,88,63.55,65.99
-082755-009,,v'eh gee ayns y gharey honnick mee er y chied laa v'eh gee ayns y gharey,V'eh gee ayns y gharey. Honnick mee er y chied laa. V'eh gee ayns y gharey.,66.58,72.16,asr,96,66.34,72.41
-082755-010,,bunnys da as goan,Bunnys da as goan.,75.73,77.89,asr,74,75.43,78.11
-082755-011,,honnick mee er y chied laa,Honnick mee er y chied laa.,87.28,89.77,asr,96,87.04,89.99
-082755-012,,gee ayns y gharey echey honnick mee er y chied laa v'eh gee ayns y gharey echey,Gee ayns y gharey echey. Honnick mee er y chied laa. V'eh gee ayns y gharey echey.,90.76,96.22,asr,95,90.55,96.44
-082755-013,,the first potato yn chied frass,The first Potato Yn chied frass.,98.68,106.54,asr,74,98.44,106.73
-082755-014,,chied frass choud's eh,Chied frass choud's eh.,107.71,110.98,asr,59,107.71,111.23
-082755-015,,shop gow dys y chapp gow dys y chapp,"Shop. Gow dys y chapp, Gow dys y chapp.",111.70,119.68,asr,90,111.40,120.02
-082755-016,,the shop and buy the first,The shop and buy the first.,122.83,125.38,asr,74,122.83,125.57
-082755-017,,gow dys y chapp as jean kionnagh yn chied frass,"Gow dys y chapp, As jean kionnagh yn chied frass?",136.12,140.98,asr,93,135.88,141.20
-082755-018,,gow dys y chapp as jean kionnagh yn chied phraase,"Gow dys y chapp, as jean kionnagh yn chied phraase.",142.21,144.70,asr,90,141.97,144.92
-082755-019,,go to the shop and buy the first,Go to the shop and buy the first,147.52,149.68,asr,76,147.49,149.90
-082755-020,,dys,dys.,163.12,163.21,asr,19,150.16,163.22
-082755-021,,gow dys y chapp as jean kionnagh yn chied frass t'ou fakin,"Gow dys y chapp, As jean kionnagh yn chied frass? T'ou fakin",162.82,168.28,asr,91,162.82,168.53
-082755-022,,goll dys y chapp as jean kionnagh yn chied praase t'ou fakin,"goll dys y chapp, As jean kionnagh yn chied praase t'ou fakin?",169.60,172.51,asr,95,169.36,172.73
-082755-023,,the second day yn nah laa,"The second day. Yn nah laa,",175.39,182.71,asr,72,174.70,182.93
-082755-024,,y nah laa port erin,"Y nah laa, Port Erin.",183.79,189.85,asr,65,183.58,190.04
-082755-025,,hie mee dys purt chiarn,"Hie mee dys Purt Chiarn,",195.76,198.16,asr,97,195.52,198.38
-082755-026,,hie mee dys purt chiarn choud's,Hie mee dys Purt Chiarn choud's,199.03,201.97,asr,88,198.79,202.16
-082755-027,,went to port erin on the second day hie,"went to Port Erin. On the second day hie,",203.08,214.06,asr,61,203.05,214.28
-082755-028,,hie mee dys purt chiarn er y nah laa,hie mee dys Purt Chiarn er y nah laa.,213.94,217.42,asr,95,213.88,217.64
-082755-029,,hie mee dys purt chiarn er y nah laa,Hie mee dys Purt Chiarn er y nah laa.,218.26,220.30,asr,94,218.02,220.49
-082755-030,,the day is oie y phrent,The day is Oie y Phrent.,224.32,226.51,asr,65,224.32,226.73
-082755-031,,hie mee dys purt chiarn er y nah laa,"Hie mee dys Purt Chiarn er y nah laa,",238.96,242.35,asr,96,238.72,242.57
-082755-032,,as honnick mee dty charrey hie mee dys purt chiarn er y nah laa as honnick mee dty charrey,"as honnick mee dty charrey. Hie mee dys Purt Chiarn er y nah laa, as honnick mee dty charrey.",243.19,249.10,asr,96,242.98,249.32
-082755-033,,the day is ooilley freayll eh,The day is ooilley freayll eh.,253.00,255.28,asr,50,253.00,255.50
-082755-034,,hie mee dys purt chiarn er y nah laa,"Hie mee dys Purt Chiarn er y nah laa,",268.93,272.20,asr,95,268.69,272.42
-082755-035,,as honnick mee dty charrey ayns shen,as honnick mee dty charrey ayns shen.,272.89,275.35,asr,86,272.71,275.57
-082755-036,,hie mee dys purt chiarn er y nah laa as honnick mee dy,"Hie mee dys Purt Chiarn er y nah laa, as honnick mee dy",276.31,278.80,asr,96,276.07,278.96
-082755-037,,chouds sea the second son,chouds sea the second son,280.78,283.39,asr,54,280.57,283.58
-082755-038,,yn nah phronnag yn phronnag,Yn nah phronnag. Yn phronnag,290.17,293.35,asr,79,289.93,293.57
-082755-039,,dooin gee yn,dooin. Gee yn,296.05,306.34,asr,70,295.81,306.56
-082755-040,,phronnag gee yn phronnag,phronnag gee yn phronnag,306.85,309.82,asr,74,306.64,310.01
-082755-041,,dooin jee yn,"dooin. Jee yn,",311.89,325.90,asr,63,311.65,326.09
-082755-042,,yn nah phronnag ta mish laccal unnane shen,yn nah phronnag. Ta mish laccal unnane shen,325.72,330.13,asr,75,325.69,330.35
-082755-043,,choud's eh mee,choud's eh mee.,331.18,336.94,asr,60,330.94,337.13
-082755-044,,yn trass,"Yn trass,",348.79,349.54,asr,71,341.02,349.73
-082755-045,,yn dress v'ee jagh,yn dress v'ee. Jagh,350.83,366.43,asr,78,350.62,366.62
-082755-046,,oo dys my armee jagh oo dys,oo dys my armee. Jagh oo dys,366.22,368.59,asr,80,366.22,368.78
-082755-047,,jagh oo dys,"jagh oo, dys",382.75,383.65,asr,55,373.96,383.84
-082755-048,,jagh oo dys my lhiam's yn traa v'ee cha jagh,"jagh oo dys my lhiam's yn traa v'ee. Cha jagh,",386.77,395.17,asr,81,386.56,395.36
-082755-049,,cha jagh eh,cha jagh eh.,396.25,398.35,asr,87,396.01,399.11
-082755-050,,its in the second of the jough,Its in the second of the jough.,400.30,414.88,asr,49,400.09,415.07
-082755-051,,shey yn nah hie mee,Shey yn nah hie mee.,415.72,418.60,asr,91,415.48,418.79
-082755-052,,cha jagh she as y nah vee thieyn,"Cha jagh. She, as y nah vee, Thieyn",419.56,424.99,asr,91,419.32,425.18
-082755-053,,ny caesyn cuirt,ny caesyn cuirt,425.74,432.34,asr,32,425.50,432.53
-082755-054,,kaart first time,Kaart. First time.,433.24,436.84,asr,79,433.03,437.09
-082755-055,,yn chied cheayrt y chied cheayrt,"Yn chied cheayrt, y chied cheayrt,",443.11,446.41,asr,79,442.87,446.63
-082755-056,,hie sodor honnick mee ee,"hie Sodor. Honnick mee ee,",448.84,456.19,asr,59,448.81,456.41
-082755-057,,honnick mee eh isoarey for the first time,honnick mee eh isoarey for the first time.,456.76,460.93,asr,70,456.52,461.15
-082755-058,,honnick mee ee son yn chied cheayrt,Honnick mee ee son yn chied cheayrt.,468.88,472.03,asr,93,468.61,472.22
-082755-059,,honnick mee son yn chied cheayrt he,"Honnick mee son yn chied cheayrt. He,",472.87,477.58,asr,89,472.66,479.03
-082755-060,,son y chied cheayrt honnick mee son y chied cheayrt jeh,son y chied cheayrt. Honnick mee son y chied cheayrt jeh.,488.17,492.82,asr,93,487.96,493.04
-082755-061,,yesterday she was in the,"Yesterday, she was in the,",496.45,498.76,asr,77,496.24,498.92
-082755-062,,honnick mee son y chied cheayrt jeh,Honnick mee son y chied cheayrt jeh,511.69,514.96,asr,93,511.48,515.18
-082755-063,,veih farkiagh ayns y gharey,veih farkiagh ayns y gharey.,515.77,518.14,asr,86,515.53,518.36
-082755-064,,honnick mee son y chied cheayrt jeh veih farkiagh ayns y gharey,Honnick mee son y chied cheayrt jeh veih farkiagh ayns y gharey,519.40,522.76,asr,92,519.16,522.98
-082755-065,,choud's eh yn nah cheayrt,"choud's eh, yn nah cheayrt,",524.14,532.81,asr,86,523.90,533.00
-082755-066,,cheayrt choud's eh,"cheayrt, choud's eh",533.80,536.29,asr,65,533.56,536.51
-082755-067,,visitor hug mee shilley urree hug mee shilley urree,Visitor. Hug mee shilley urree. Hug mee shilley urree,536.98,547.15,asr,85,536.74,547.37
-082755-068,,visitor for the second time hug,Visitor for the second time. Hug,550.06,563.14,asr,52,550.03,563.33
-082755-069,,mee shilley urree son y nah cheayrt,mee shilley urree son y nah cheayrt.,563.20,566.47,asr,93,562.99,566.66
-082755-070,,hug mee shilley urree son y nah cheayrt as,"Hug mee shilley urree son y nah cheayrt, as",567.10,570.55,asr,93,566.86,571.76
-082755-071,,hug mee shilley urree son y nah cheayrt jardain,hug mee shilley urree son y nah cheayrt jardain.,587.20,591.28,asr,94,586.99,591.50
-082755-072,,hug mee shilley urree son y nah cheayrt jerdein,Hug mee shilley urree son y nah cheayrt Jerdein.,591.94,594.31,asr,91,591.70,594.53
-082755-073,,the second time on thursday jeusyn,"The second time on thursday jeusyn,",597.37,599.83,asr,58,597.37,600.02
-082755-074,,hug mee shilley urree son y nah,hug mee shilley urree son y nah,615.34,617.74,asr,92,615.10,617.93
-082755-075,,jardain veih red beg corree,"jardain, veih red beg corree.",618.37,621.19,asr,91,618.13,621.41
-082755-076,,hug mee shilley urree son y nah cheayrt jardain veih red beg corree,Hug mee shilley urree son y nah cheayrt jardain veih red beg corree.,622.72,626.35,asr,93,622.48,626.57
-082755-077,,go to the second house gow dys yn nah hie,Go to the second house. Gow dys yn nah hie.,629.14,639.73,asr,61,628.90,639.98
-082755-078,,yn gow dys y nah,"Yn gow dys y nah,",646.15,656.41,asr,54,645.94,656.81
-082755-079,,cha jean briaght,cha jean briaght,656.62,658.93,asr,78,656.41,659.15
-082755-080,,as jean briaght second,as jean briaght. Second,660.61,666.10,asr,79,660.61,666.29
-082755-081,,and ask if juan as gow,"and ask if Juan? As gow,",666.73,679.63,asr,42,666.52,679.82
-082755-082,,gow dys yn nah hie as jean briaght vel juan ayns shen,gow dys yn nah hie. As jean briaght. Vel Juan ayns shen?,679.45,684.67,asr,93,679.42,684.89
-082755-083,,bar hie as jean briaght vel juan towse,Bar Hie. As jean briaght. Vel Juan towse?,686.29,692.08,asr,92,686.29,692.27
-082755-084,,juan,Juan.,693.07,693.34,asr,35,692.86,706.55
-082755-085,,gow dys yn nah hie as jean briaght vel juan beaghey aynshen,"Gow dys yn nah hie, As jean briaght. Vel Juan beaghey aynshen?",706.18,711.55,asr,88,706.15,711.80
-082755-086,,gow dys y nah hie as jean briaght vel juan beaghey ayns shen,"Gow dys y nah hie, As jean briaght. Vel Juan beaghey ayns shen?",712.33,715.06,asr,91,712.09,715.31
-082755-087,,visit mee ny cur,Visit mee Ny cur,718.39,729.01,asr,55,718.18,729.20
-082755-088,,jee shilley orrym ny cur-jee shilley orrym,"jee shilley orrym, Ny cur-jee shilley orrym",728.89,732.28,asr,91,728.80,732.53
-082755-089,,dooin visit mee day,dooin. Visit Mee Day.,734.95,737.11,asr,82,734.71,737.33
-082755-090,,ny cur-jee shilley orrym er y trass laa,Ny cur-jee shilley orrym er y trass laa.,745.90,749.59,asr,89,745.69,749.81
-082755-091,,ny cur-jee shilley orrym er y trass laa,Ny cur-jee shilley orrym er y trass laa.,750.28,752.41,asr,92,750.07,752.60
-082755-092,,visit mee day,Visit Mee Day.,755.38,757.42,asr,76,755.14,757.64
-082755-093,,curjee shilley orrym er y trass laa,Curjee shilley orrym er y trass laa.,769.78,773.26,asr,88,769.57,773.45
-082755-094,,son cha bee'm ayns shoh ny gow-jee shilley orrym er y trass laa myr shoh,"Son cha bee'm ayns shoh. Ny gow-jee shilley orrym er y trass laa. Myr shoh,",774.01,779.89,asr,94,773.80,780.14
-082755-095,,come yinnagh oo cheet,"Come, yinnagh oo cheet",783.40,792.43,asr,78,782.74,792.62
-082755-096,,boght cheet first,boght cheet. First,793.09,797.17,asr,79,793.09,797.36
-082755-097,,oo cheet ayns y chied vee,oo cheet ayns y chied vee?,805.66,807.85,asr,74,805.66,808.07
-082755-098,,oo cheet dys yn chied vee gow-jee sea,"Oo cheet dys yn chied vee? Gow-jee Sea,",809.11,812.38,asr,88,808.90,812.63
-082755-099,,coming first moon lhisagh oo cheet,coming first moon. Lhisagh oo cheet,813.55,829.63,asr,54,813.34,829.85
-082755-100,,yn chied vee son bee eh ny s'grianee,"yn chied vee, son bee eh ny s'grianee",830.29,834.31,asr,90,830.23,834.53
-082755-101,,trooid cheet dys yn chied vee son bee eh ny s'grianee,"trooid cheet dys yn chied vee, son bee eh ny s'grianee",835.81,838.21,asr,90,835.81,838.43
-082755-102,,coming the first of the,coming the first of the,840.91,843.13,asr,53,840.70,843.50
-082755-103,,boght cheet ayns y chied vee,"boght. Cheet ayns y chied vee,",856.84,859.27,asr,69,856.84,859.49
-082755-104,,son bee eh ny s'grianee ec y traa shen,son bee eh ny s'grianee ec y traa shen.,859.81,863.35,asr,96,859.60,863.57
-082755-105,,yinnagh oo cheet dys y chied vee son bee eh ny s'grianee ec y traa shen,"Yinnagh oo cheet dys y chied vee, son bee eh ny s'grianee ec y traa shen.",864.76,868.21,asr,92,864.55,868.46
-082755-106,,choud's sea is,Choud's sea is,869.80,871.78,asr,65,869.59,872.00
-082755-107,,yn wheiggoo ven yn wheiggoo ven,"yn wheiggoo ven, yn wheiggoo ven,",877.75,880.84,asr,84,877.69,881.06
-082755-108,,as dy vel,As dy vel,884.59,896.50,asr,55,884.32,896.72
-082755-109,,yn wheiggoo ven vel oo,yn wheiggoo ven. Vel oo?,896.59,899.50,asr,75,896.32,899.69
-082755-110,,as ta fys woman yet vel,As ta fys woman yet? Vel?,903.31,915.07,asr,54,903.07,915.35
-082755-111,,vel yn wheiggoo ven foast,Vel yn wheiggoo ven foast?,914.98,917.56,asr,80,914.95,917.78
-082755-112,,vel yn wheiggoo ven er n'ee foast cha nel,"Vel yn wheiggoo ven er n'ee foast? Cha nel,",918.31,926.77,asr,63,918.07,926.99
-082755-113,,cha nel choud's eh now,"Cha nel, choud's eh. Now,",927.49,930.37,asr,90,927.28,930.62
-082755-114,,cha nel ee gee ansoor,Cha nel ee gee ansoor.,939.04,942.64,asr,93,939.04,942.86
-082755-115,,cha nel ee gee as oor now shillee ta ny,"Cha nel ee gee as oor. Now shillee ta, ny,",943.42,948.04,asr,96,943.21,948.20
-082755-116,,cha nel ee gee ayns mysh oor,"cha nel ee gee. Ayns mysh oor,",955.36,958.90,asr,93,955.15,959.12
-082755-117,,gee as mysh oor gow-jee sea,gee as mysh oor. Gow-jee sea,960.07,962.92,asr,75,959.86,963.14
-082755-118,,drink yn cheyoo yough,drink Yn cheyoo yough,963.97,973.09,asr,60,963.73,973.25
-082755-119,,yiarn heese drinking his drink,yiarn. Heese. Drinking his drink.,974.14,980.02,asr,76,973.96,980.27
-082755-120,,giu yn cheyoo yough echey,"Giu yn cheyoo yough echey,",992.20,994.51,asr,80,991.99,994.70
-082755-121,,t'eh giu yn cheu yough echey drinking,T'eh giu yn cheu yough echey. Drinking,995.17,999.58,asr,86,994.93,999.77
-082755-122,,drink giu,drink. Giu,1000.51,1011.67,asr,74,1000.30,1011.86
-082755-123,,yn sheyoo yough echey ec y traa t'ayn,yn sheyoo yough echey ec y traa t'ayn.,1011.73,1014.61,asr,91,1011.46,1014.80
-082755-124,,dy iu yn cheu yough echey ec y traa t'ayn,Dy iu yn cheu yough echey ec y traa t'ayn.,1015.36,1017.64,asr,88,1015.12,1017.86
-082755-125,,cha jeanym loayrt rish eisht,"Cha jeanym loayrt rish, eisht,",1029.55,1031.80,asr,82,1029.34,1032.02
-082755-126,,cha jeanym loayrt rish eisht chouds eh,cha jeanym loayrt rish eisht. Chouds eh,1032.49,1035.94,asr,83,1032.28,1036.19
-082755-127,,sheese shoh honnick ee hoght,"sheese shoh, honnick ee hoght,",1036.30,1046.53,asr,81,1036.30,1046.75
-082755-128,,honnick ee hoght muckyn,honnick ee hoght muckyn.,1047.70,1048.90,asr,88,1046.38,1049.12
-082755-129,,just say shoh eh but,Just say shoh eh. But,1050.28,1053.07,asr,73,1050.10,1053.20
-082755-130,,honnick ee hoght muckyn agh cha laik lhee yn chiaghtoo nane,"honnick ee hoght muckyn, agh cha laik lhee yn chiaghtoo nane.",1064.80,1069.81,asr,92,1064.56,1070.03
-082755-131,,honnick ee hoght muckyn agh cha blaik lhee yn chiaghtoo nane,"Honnick ee hoght muckyn, agh cha blaik lhee yn chiaghtoo nane.",1070.80,1074.04,asr,92,1070.56,1074.29
-082755-132,,the bible rich dy beign berchagh,"The Bible Rich. Dy beign berchagh,",1076.17,1084.39,asr,50,1075.75,1084.61
-082755-133,,dy beign berchagh hie,"Dy beign berchagh, Hie",1084.96,1090.15,asr,88,1084.75,1090.34
-082755-134,,dy beign berchagh yinnin kionnagh yn nuyoo verreen,dy beign berchagh. Yinnin kionnagh yn nuyoo Verreen.,1099.87,1104.67,asr,93,1099.63,1104.89
-082755-135,,dy beign berchagh yinnin kionnagh yn nuyoo verreen,Dy beign berchagh. Yinnin Kionnagh yn nuyoo Verreen,1105.57,1108.21,asr,92,1105.33,1108.43
-082755-136,,chouds sea for cake,chouds sea for cake.,1109.59,1112.89,asr,58,1109.35,1113.11
-082755-137,,share sy chiarroo verreen,Share Sy chiarroo Verreen.,1121.89,1124.53,asr,91,1121.65,1124.75
-082755-138,,garroo verreen tar,"Garroo Verreen. Tar,",1126.03,1132.84,asr,69,1126.03,1133.03
-082755-139,,tar tar,"Tar, Tar,",1134.61,1147.33,asr,96,1134.40,1147.52
-082755-140,,ny hidoor tar lurg yn chied oor,ny hidoor. Tar lurg yn chied oor,1147.96,1150.93,asr,80,1147.75,1151.15
-082755-141,,choud's eh day,choud's eh Day.,1152.64,1155.46,asr,68,1152.43,1155.71
-082755-142,,yn un laa jeig yn un laa jeig,Yn un laa jeig. Yn un laa jeig.,1161.22,1163.83,asr,94,1160.89,1164.02
-082755-143,,just say visitor,Just say Visitor.,1165.60,1167.73,asr,92,1165.33,1167.95
-082755-144,,cur shilley urree ny cur shilley urree,"Cur shilley urree, ny cur shilley urree",1174.33,1177.21,asr,93,1174.12,1177.43
-082755-145,,dooin visitor on the elefant day,dooin Visitor on the Elefant Day.,1179.19,1181.17,asr,48,1178.95,1181.39
-082755-146,,cur shilley urree er yn un laa jeig,Cur shilley urree er yn un laa jeig.,1192.93,1196.05,asr,94,1192.72,1196.24
-082755-147,,ny cur shilley urree er yn un laa jeig choud's,Ny cur shilley urree er yn un laa jeig. Choud's,1196.98,1200.70,asr,87,1196.74,1200.89
-082755-148,,bee shiu bee yn sy vel,"bee shiu, bee yn sy vel",1203.01,1204.27,asr,70,1201.63,1204.49
-082755-149,,cur shilley urree er yn un laa jeig,"cur shilley urree er yn un laa jeig,",1214.20,1217.62,asr,96,1213.99,1217.87
-082755-150,,son bee ayns ny cur shilley urree er yn un laa jeig son bee as cha vel,"Son bee ayns ny cur shilley urree er yn un laa jeig. Son bee, as cha vel",1218.07,1224.49,asr,96,1218.07,1224.71
-082755-151,,yn nah laa yeig yn nah laa yeig,yn nah laa yeig. Yn nah laa yeig.,1234.93,1238.14,asr,95,1234.72,1238.33
-082755-152,,ask nagh,Ask nagh,1241.02,1253.41,asr,57,1240.81,1253.60
-082755-153,,cha noddagh shiu getlagh nagh noddagh shiu getlagh,cha noddagh shiu getlagh? Nagh noddagh shiu getlagh,1253.20,1257.49,asr,90,1253.20,1257.71
-082755-154,,choud's eh nagh,choud's eh? Nagh,1258.48,1270.33,asr,45,1258.24,1270.55
-082755-155,,cha noddagh shiu getlagh dys mannin,cha noddagh shiu getlagh dys Mannin?,1270.15,1272.85,asr,89,1270.15,1273.04
-082755-156,,nagh noddagh shiu getlagh dys mannin my,Nagh noddagh shiu getlagh dys Mannin? My,1273.69,1280.92,asr,94,1273.48,1281.11
-082755-157,,nagh noddagh shiu getlagh dys my annym,nagh noddagh shiu getlagh dys my annym.,1292.74,1296.16,asr,81,1292.53,1296.35
-082755-158,,er y nah laa yeig nagh noddagh oo getlagh dys mannin er y nah laa yeig,"Er y nah laa yeig, nagh noddagh oo getlagh dys Mannin? Er y nah laa yeig.",1296.82,1301.98,asr,93,1296.61,1302.17
-082755-159,,ny lhig,Ny lhig,1320.82,1321.06,asr,38,1308.19,1321.28
-082755-160,,bee oddagh shin t'eh licklee dy oddagh shin,"bee oddagh shin. T'eh licklee dy oddagh shin,",1321.36,1324.93,asr,89,1321.36,1325.18
-082755-161,,but jonee dys y lhag flying t'eh,but Jonee dys y lhag flying. T'eh,1331.26,1342.12,asr,62,1331.26,1342.40
-082755-162,,liklee dy noddagh shin agh cha laik lesh jonee getlagh,"liklee dy noddagh shin, agh cha laik lesh Jonee getlagh.",1342.15,1346.92,asr,91,1342.00,1347.14
-082755-163,,t'eh licklee dy noddagh shin loayrt rish jonee getlagh,T'eh licklee dy noddagh shin loayrt rish Jonee getlagh.,1347.85,1350.76,asr,86,1347.61,1350.98
-082755-164,,day yn eedoo laa,"Day yn eedoo laa,",1353.52,1360.27,asr,92,1352.56,1360.46
-082755-165,,yn eedoo laa choud's,yn eedoo laa choud's,1361.26,1363.87,asr,86,1361.02,1364.03
-082755-166,,the day of the moon doo,"the day of the Moon doo,",1365.40,1376.50,asr,67,1365.40,1376.81
-082755-167,,laa jeeaghyn vee yn eedoo laa jeh'n vee,"Laa jeeaghyn vee, yn eedoo laa jeh'n vee,",1376.59,1380.43,asr,84,1376.41,1380.65
-082755-168,,hie ad,"Hie ad,",1387.54,1388.02,asr,84,1382.41,1388.21
-082755-169,,hie ad choud's eh,hie ad choud's eh.,1388.77,1391.20,asr,58,1388.53,1391.42
-082755-170,,bunnys twenty as daeed hie,Bunnys twenty as daeed hie,1392.46,1403.98,asr,64,1392.46,1404.20
-082755-171,,hie ad derrey yn eedoo laa jeh'n vee,"hie ad derrey yn eedoo laa jeh'n vee,",1403.83,1406.65,asr,89,1403.80,1406.90
-082755-172,,hie ad er yn eedoo laa jeh'n vee gow-jee sea,hie ad er. Yn eedoo laa jeh'n vee. Gow-jee Sea,1407.64,1412.74,asr,93,1407.43,1412.99
-082755-173,,the first day yn un laa jeig,the first day yn un laa jeig,1413.34,1423.69,asr,93,1413.13,1423.88
-082755-174,,beg as feed yn un laa jeig as feed,"beg as feed, yn un laa jeig as feed",1423.48,1426.42,asr,88,1423.48,1426.61
-082755-175,,choud's sea was born,"choud's sea was born,",1427.71,1429.90,asr,82,1427.50,1430.09
-082755-176,,va mee ruggit va mee ruggit,Va mee ruggit. Va mee ruggit,1434.19,1436.47,asr,94,1433.95,1436.66
-082755-177,,choud's sea was born on the first,choud's sea was born on the first,1437.19,1440.70,asr,72,1436.98,1440.92
-082755-178,,er yn un laa jeig as feed,er yn un laa jeig as feed.,1452.43,1454.77,asr,92,1452.43,1454.96
-082755-179,,va mee ruggit er yn un laa jeig as feed,Va mee ruggit er yn un laa jeig as feed.,1455.79,1457.74,asr,95,1455.52,1457.93
-082755-180,,oddys sea was born on the first day of the moon ven,Oddys sea was born on the first day of the moon? Ven,1459.30,1474.27,asr,67,1459.09,1474.55
-082755-181,,ben mee jerrey yn un laa jeig as feed jeh'n vee,ben mee jerrey yn un laa jeig as feed jeh'n vee.,1474.15,1478.86,asr,93,1474.15,1479.11
-082755-182,,va mee ruggit er yn un laa jeig as feed jeh'n vee,Va mee ruggit er yn un laa jeig as feed jeh'n vee.,1479.73,1482.16,asr,96,1479.49,1482.35
-082755-183,,but day cre'n laa,"But day, cre'n laa,",1484.86,1491.34,asr,62,1484.86,1491.56
-082755-184,,cre'n laa day,Cre'n laa. Day.,1491.70,1496.14,asr,66,1491.70,1496.33
-082755-185,,laa v'ou uss ruggit v'ou uss ruggit,"Laa v'ou uss ruggit, V'ou uss ruggit.",1505.74,1509.55,asr,94,1505.65,1509.77
-082755-186,,the day were you born juan,The day were you born? Juan.,1512.37,1514.53,asr,68,1512.37,1514.78
-082755-187,,yn laa v'ou uss ruggit as ruggyr juan,"Yn laa, V'ou uss ruggit as ruggyr Juan",1523.74,1528.33,asr,79,1523.65,1528.55
-082755-188,,bio as born on the day,bio as born on the day.,1531.03,1533.97,asr,64,1530.82,1534.19
-082755-189,,va mish ruggit er yn nuyoo laa jeig,Va mish ruggit er yn nuyoo laa jeig.,1544.38,1548.28,asr,94,1544.17,1548.47
-082755-190,,va mish ruggit er yn nuyoo laa jeig as,"Va mish ruggit er yn nuyoo laa jeig, as",1549.33,1555.99,asr,89,1549.09,1556.18
-082755-191,,va,"va,",1556.53,1556.59,asr,18,1556.29,1569.02
-082755-192,,va mish ruggit er yn nuyoo laa as feed,Va mish ruggit er yn nuyoo laa as feed.,1568.68,1572.01,asr,94,1568.62,1572.23
-082755-193,,va mish ruggit er yn nuyoo laa as feed prow-jee say,"Va mish ruggit er yn nuyoo laa as feed, Prow-jee say,",1573.36,1577.62,asr,89,1573.12,1577.84
-082755-194,,was born on the twenty day of the first,was born on the twenty day of the first.,1578.43,1582.63,asr,71,1578.22,1582.85
-082755-195,,va mish ruggit er yn nuyoo laa as feed jeh'n chied vee,Va mish ruggit er yn nuyoo laa as feed jeh'n chied vee.,1595.23,1600.57,asr,96,1594.96,1600.79
-082755-196,,va mish ruggit er yn nuyoo laa as feed jeh'n chied vee,Va mish ruggit er yn nuyoo laa as feed jeh'n chied vee.,1601.56,1604.14,asr,95,1601.32,1604.36
-082755-197,,how many birds quoid ushag,How many birds? Quoid ushag?,1607.11,1613.77,asr,75,1606.87,1613.96
-082755-198,,bee birds dy iu ushag honnick,Bee birds dy iu? Ushag? Honnick,1617.37,1627.69,asr,68,1617.37,1627.94
-082755-199,,shiu honnick shiu,"shiu, honnick shiu",1627.54,1629.79,asr,92,1627.54,1630.07
-082755-200,,choud's we only shoh,choud's we only shoh.,1631.68,1634.32,asr,79,1631.47,1634.54
-082755-201,,cha vaik shin agh kiare,"Cha vaik shin agh kiare,",1643.44,1646.08,asr,95,1643.20,1646.30
-082755-202,,cha vaik shin agh kiare choud's,Cha vaik shin agh kiare choud's,1647.01,1650.22,asr,79,1646.77,1650.38
-082755-203,,mee shoh fo but we shenn complaint,"mee shoh fo, But we shenn complaint,",1651.09,1654.60,asr,55,1651.09,1654.82
-082755-204,,bushin agh kiare agh lhisagh shin gaccan,"Bushin agh kiare, agh lhisagh shin gaccan.",1664.71,1669.51,asr,87,1664.47,1669.73
-082755-205,,cha vaik shin agh kiare agh cha lhisagh shin gaccan,"Cha vaik shin agh kiare, agh cha lhisagh shin gaccan,",1670.44,1673.41,asr,94,1670.20,1673.63
-082755-206,,but we shen complaint cha,but we shen complaint. Cha,1678.72,1697.05,asr,53,1678.72,1697.24
-082755-207,,cha vaik shin agh kiare agh cha voddagh shin gaccan,"cha vaik shin agh kiare, agh cha voddagh shin gaccan,",1696.87,1701.67,asr,90,1696.87,1701.89
-082755-208,,son honnick shin ram yn chied cheayrt,son honnick shin ram yn chied cheayrt.,1702.33,1705.00,asr,94,1702.09,1705.19
-082755-209,,cha vaik shin agh kiare agh cha lhisagh shin gaccan son honnick shin ram yn chied cheayrt,"Cha vaik shin agh kiare, agh cha lhisagh shin gaccan, son honnick shin Ram yn chied cheayrt",1706.26,1710.76,asr,94,1706.05,1710.95
-082755-210,,wheeshyn bee,wheeshyn Bee,1714.99,1717.00,asr,70,1713.64,1717.22
-082755-211,,the first time we were here cha,the first time we were here. Cha,1718.11,1734.73,asr,27,1717.87,1734.92
-082755-212,,cha vaik shin agh kiare,"cha vaik shin agh kiare,",1734.61,1736.95,asr,85,1734.61,1737.17
-082755-213,,agh cha voddagh shin gaccan son honnick shin ram yn chied cheayrt veshyn ayns shoh,"agh cha voddagh shin gaccan, son honnick shin Ram yn chied cheayrt veshyn ayns shoh.",1737.67,1743.94,asr,92,1737.49,1744.16
-082755-214,,cha vaik shin agh kiare agh cha lhisagh shin gaccan son honnick shin ram yn chied cheayrt va shin ayns shoh,"Cha vaik shin agh kiare, agh cha lhisagh shin gaccan, son honnick shin Ram yn chied cheayrt va shin ayns shoh.",1745.41,1750.45,asr,90,1745.17,1750.67
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+082755-s001,,kys t'ou visions,Kys t'ou visions?,,1.17,3.17,asr,65,1.17,3.17
+082755-s002,,eshyn va keim kiare lessoon jeh,Eshyn va keim kiare lessoon jeh.,,3.17,6.42,asr,87,3.17,6.42
+082755-s003,,"How would you say, the first day?","How would you say, the first day?",en,8.01,10.65,asr,,8.01,10.65
+082755-s004,,yn chied laa,"Yn chied laa,",,15.11,16.43,asr,94,15.11,16.43
+082755-s005,,yn chied laa,yn chied laa.,,17.26,18.13,asr,97,17.26,18.13
+082755-s006,,"How would you say, I saw him?","How would you say, I saw him?",en,19.95,22.44,asr,,19.95,22.44
+082755-s007,,honnick mee eh honnick mee eh,"Honnick mee eh, honnick mee eh.",,27.17,29.36,asr,94,27.17,29.36
+082755-s008,,"How would you say, I saw him on the first day?","How would you say, I saw him on the first day?",en,30.46,33.61,asr,,30.46,33.61
+082755-s009,,honnick mee er y chied laa,"Honnick mee er y chied laa,",,41.17,43.84,asr,97,41.17,43.84
+082755-s010,,honnick mee er y chied laa,Honnick mee er y chied laa.,,44.82,46.32,asr,96,44.82,46.32
+082755-s011,,How would you say?,How would you say?,en,47.79,48.54,asr,,47.79,48.54
+082755-s012,,I saw him on the first day.,I saw him on the first day.,en,48.99,50.55,asr,,48.99,50.55
+082755-s013,,He was hidden in the garden.,He was hidden in the garden.,en,50.94,52.14,asr,,50.94,52.14
+082755-s014,,honnick mee eh er y chied laa,"Honnick mee eh er y chied laa,",,63.20,65.78,asr,95,63.20,65.78
+082755-s015,,v'eh gee ayns y gharey,V'eh gee ayns y gharey.,,66.58,68.23,asr,93,66.58,68.23
+082755-s016,,honnick mee er y chied laa v'eh gee ayns y gharey,"Honnick mee er y chied laa, V'eh gee ayns y gharey.",,69.41,72.17,asr,93,69.41,72.17
+082755-s017,,"How would you say, I saw him on the first day.","How would you say, I saw him on the first day.",en,73.95,76.47,asr,,73.95,76.47
+082755-s018,,He was eating in his garden.,He was eating in his garden.,en,76.62,77.88,asr,,76.62,77.88
+082755-s019,,honnick mee er y chied laa ve gee ayns y gharey echey,"Honnick mee er y chied laa, ve gee ayns y gharey echey.",,87.27,92.49,asr,93,87.27,92.49
+082755-s020,,honnick mee er y chied laa v'eh gee ayns y gharey echey,"Honnick mee er y chied laa, v'eh gee ayns y gharey echey.",,93.30,96.21,asr,95,93.30,96.21
+082755-s021,,How would you say the first potato?,How would you say the first potato?,en,97.60,100.09,asr,,97.60,100.09
+082755-s022,,yn chied frass,Yn chied frass.,,105.01,106.51,asr,94,105.01,106.51
+082755-s023,,yn chied frass,Yn chied frass.,,107.62,108.70,asr,74,107.62,108.70
+082755-s024,,"How would you say, go to the shop?","How would you say, go to the shop?",en,110.24,112.07,asr,,110.24,112.07
+082755-s025,,gow dys y chapp gow dys y chapp,"Gow dys y chapp, Gow dys y chapp.",,117.11,119.66,asr,90,117.11,119.66
+082755-s026,,How would you say,How would you say,en,120.99,121.92,asr,,120.99,121.92
+082755-s027,,Go to the shop.,Go to the shop.,en,122.53,123.52,asr,,122.53,123.52
+082755-s028,,And by the first potato.,And by the first potato.,en,124.25,126.05,asr,,124.25,126.05
+082755-s029,,gow dys y chapp as jean kionnagh yn chied frass,"Gow dys y chapp, As jean kionnagh yn chied frass.",,136.11,140.97,asr,94,136.11,140.97
+082755-s030,,gow dys y chapp as jean kionnagh yn chied frass,"Gow dys y chapp, as jean kionnagh yn chied frass.",,142.22,144.71,asr,89,142.22,144.71
+082755-s031,,How would you say...,How would you say...,en,145.93,146.74,asr,,145.93,146.74
+082755-s032,,Go to the shop and buy the first potato that you see.,Go to the shop and buy the first potato that you see.,en,147.39,151.05,asr,,147.39,151.05
+082755-s033,,gow dys y chapp,"Gow dys y chapp,",,162.57,163.86,asr,86,162.57,163.86
+082755-s034,,as jean kionnagh yn chied frass,as jean kionnagh yn chied frass.,,164.43,167.37,asr,89,164.43,167.37
+082755-s035,,t'ou fakin,T'ou fakin.,,167.46,168.30,asr,94,167.46,168.30
+082755-s036,,goll dys y chapp as jean kionnagh yn chied praase t'ou fakin,"Goll dys y chapp, as jean kionnagh yn chied praase t'ou fakin.",,169.59,172.50,asr,94,169.59,172.50
+082755-s037,,How would you say the second day?,How would you say the second day?,en,174.30,176.31,asr,,174.30,176.31
+082755-s038,,yn nah laa,Yn nah laa.,,181.37,182.69,asr,77,181.37,182.69
+082755-s039,,y nah laa,Y nah laa.,,183.79,184.57,asr,63,183.79,184.57
+082755-s040,,"How would you say, I went to Port Erin?","How would you say, I went to Port Erin?",en,186.16,189.85,asr,,186.16,189.85
+082755-s041,,hie mee dys purt chiarn,"Hie mee dys Purt Chiarn,",,195.75,198.18,asr,94,195.75,198.18
+082755-s042,,hie mee dys purt chiarn,hie mee dys Purt Chiarn.,,199.02,200.22,asr,97,199.02,200.22
+082755-s043,,How would you say?,How would you say?,en,201.59,202.37,asr,,201.59,202.37
+082755-s044,,I went to Port Erin on the second day.,I went to Port Erin on the second day.,en,202.97,204.89,asr,,202.97,204.89
+082755-s045,,hie mee dys purt chiarn er y nah laa,Hie mee dys Purt Chiarn er y nah laa.,,213.46,217.42,asr,94,213.46,217.42
+082755-s046,,hie mee dys purt chiarn er y nah laa,Hie mee dys Purt Chiarn er y nah laa.,,218.25,220.28,asr,95,218.25,220.28
+082755-s047,,"How would you say, I went to Port Erin on the second day and I saw your friend?","How would you say, I went to Port Erin on the second day and I saw your friend?",en,221.53,226.51,asr,,221.53,226.51
+082755-s048,,hie mee dys purt chiarn er y nah laa,"Hie mee dys Purt Chiarn er y nah laa,",,238.97,242.36,asr,96,238.97,242.36
+082755-s049,,as honnick mee dty charrey,as honnick mee dty charrey.,,243.20,244.82,asr,95,243.20,244.82
+082755-s050,,hie mee dys purt chiarn er y nah laa as honnick mee dty charrey,"Hie mee dys Purt Chiarn er y nah laa, as honnick mee dty charrey.",,245.77,249.10,asr,96,245.77,249.10
+082755-s051,,"How would you say, I went to Port Erin on the second day and I saw your friend there.","How would you say, I went to Port Erin on the second day and I saw your friend there.",en,250.46,255.28,asr,,250.46,255.28
+082755-s052,,hie mee dys purt chiarn er y nah laa,"Hie mee dys Purt Chiarn er y nah laa,",,268.91,272.21,asr,96,268.91,272.21
+082755-s053,,as honnick mee dty charrey ayns shen,as honnick mee dty charrey ayns shen.,,272.92,275.35,asr,90,272.92,275.35
+082755-s054,,hie mee dys purt chiarn er y nah laa as honnick mee dy charrey shen,"Hie mee dys Purt Chiarn er y nah laa, as honnick mee dy charrey shen.",,276.30,279.38,asr,93,276.30,279.38
+082755-s055,,How would you say...,How would you say...,en,280.78,281.68,asr,,280.78,281.68
+082755-s056,,the second sausage,the second sausage,en,282.40,283.60,asr,,282.40,283.60
+082755-s057,,yn phronnag,"Yn Phronnag,",,290.16,291.48,asr,80,290.16,291.48
+082755-s058,,y nah phronnag,y nah Phronnag?,,292.40,293.36,asr,80,292.40,293.36
+082755-s059,,"How would you say, don't eat the second sausage?","How would you say, don't eat the second sausage?",en,294.72,297.48,asr,,294.72,297.48
+082755-s060,,ny jean gee yn phronnag,Ny jean gee yn phronnag.,,304.80,307.31,asr,92,304.80,307.31
+082755-s061,,ny jean gee yn phronnag,Ny jean gee yn phronnag.,,308.55,309.81,asr,85,308.55,309.81
+082755-s062,,"How would you say, don't eat the second sausage, I want that one.","How would you say, don't eat the second sausage, I want that one.",en,310.80,314.67,asr,,310.80,314.67
+082755-s063,,ny jean gee yn nah phronnag,Ny jean gee yn nah Phronnag.,,324.24,327.03,asr,84,324.24,327.03
+082755-s064,,ta mish laccal unnane,Ta mish laccal unnane.,,327.99,329.64,asr,95,327.99,329.64
+082755-s065,,shen myr,Shen myr,,329.64,332.70,asr,86,329.64,332.70
+082755-s066,,mee,mee,,336.35,336.92,asr,78,336.35,336.92
+082755-s067,,mee,"mee,",,338.03,338.66,asr,86,338.03,338.66
+082755-s068,,How would you say the third month?,How would you say the third month?,en,340.19,341.96,asr,,340.19,341.96
+082755-s069,,yn trass vee yn trass vee,"Yn trass vee, Yn trass vee.",,348.79,351.79,asr,73,348.79,351.79
+082755-s070,,How would you say,How would you say,en,353.70,354.78,asr,,353.70,354.78
+082755-s071,,Did you go to Miami?,Did you go to Miami?,en,355.63,356.92,asr,,355.63,356.92
+082755-s072,,jagh oo dys mie armee,Jagh oo dys mie armee.,,366.02,367.76,asr,81,366.02,367.76
+082755-s073,,jagh oo dys mie armee,Jagh oo dys mie armee.,,368.12,369.14,asr,93,368.12,369.14
+082755-s074,,How would you say...,How would you say...,en,370.47,371.28,asr,,370.47,371.28
+082755-s075,,Did you go to Miami in the third month?,Did you go to Miami in the third month?,en,371.97,373.80,asr,,371.97,373.80
+082755-s076,,jagh oo dys mie armee,"Jagh oo dys mie, armee.",,382.77,384.42,asr,97,382.77,384.42
+082755-s077,,ayns y trass vee,"Ayns y trass vee,",,384.42,385.83,asr,87,384.42,385.83
+082755-s078,,jagh oo dys mie armee,Jagh oo dys mie armee.,,386.79,387.65,asr,81,386.79,387.65
+082755-s079,,ayns y trass vee,Ayns y trass vee.,,387.65,388.52,asr,50,387.65,388.52
+082755-s080,,How would you answer no?,How would you answer no?,en,389.69,391.07,asr,,389.69,391.07
+082755-s081,,cha jagh,"Cha jagh,",,393.81,395.13,asr,36,393.81,395.13
+082755-s082,,cha jagh,cha jagh.,,396.25,396.92,asr,92,396.25,396.92
+082755-s083,,"How would you say, no, it's in the second month that I went?","How would you say, no, it's in the second month that I went?",en,397.95,402.63,asr,,397.95,402.63
+082755-s084,,cha jagh,Cha jagh,,413.71,414.50,asr,62,413.71,414.50
+082755-s085,,shey yn nah hie mee,shey Yn nah hie mee.,,415.72,418.60,asr,92,415.72,418.60
+082755-s086,,cha jagh,Cha jagh.,,419.56,420.16,asr,97,419.56,420.16
+082755-s087,,she as y nah vee hie mee,"She, as y nah vee, hie mee.",,420.16,421.42,asr,95,420.16,421.42
+082755-s088,,How would you say time or an occasion?,How would you say time or an occasion?,en,422.90,426.44,asr,,422.90,426.44
+082755-s089,,kaart kaart,Kaart Kaart.,,431.73,433.83,asr,32,431.73,433.83
+082755-s090,,How would you say the first time?,How would you say the first time?,en,434.77,436.84,asr,,434.77,436.84
+082755-s091,,yn chied cheayrt,Yn chied cheayrt,,443.10,444.48,asr,95,443.10,444.48
+082755-s092,,shoh,"shoh,",,449.01,449.58,asr,76,449.01,449.58
+082755-s093,,honnick mee ee honnick mee,"honnick mee ee, honnick mee,",,454.93,457.36,asr,91,454.93,457.36
+082755-s094,,How would you say I saw her for the first time?,How would you say I saw her for the first time?,en,458.62,460.90,asr,,458.62,460.90
+082755-s095,,honnick mee ee son yn chied cheayrt,Honnick mee ee son yn chied cheayrt.,,468.89,472.04,asr,94,468.89,472.04
+082755-s096,,honnick mee son yn chied cheayrt,Honnick mee son yn chied cheayrt.,,472.88,474.44,asr,90,472.88,474.44
+082755-s097,,"How would you say, I saw her for the first time yesterday.","How would you say, I saw her for the first time yesterday.",en,476.06,478.82,asr,,476.06,478.82
+082755-s098,,honnick mee son y chied cheayrt jeh,Honnick mee son y chied cheayrt jeh.,,486.62,490.10,asr,89,486.62,490.10
+082755-s099,,honnick mee son y chied cheayrt jeh,Honnick mee son y chied cheayrt jeh.,,491.00,492.82,asr,94,491.00,492.82
+082755-s100,,"How would you say, I saw her for the first time yesterday.","How would you say, I saw her for the first time yesterday.",en,494.35,496.99,asr,,494.35,496.99
+082755-s101,,She was waiting in the garden.,She was waiting in the garden.,en,497.83,499.27,asr,,497.83,499.27
+082755-s102,,honnick mee son y chied cheayrt jeh,Honnick mee son y chied cheayrt jeh,,511.68,514.95,asr,94,511.68,514.95
+082755-s103,,veih farkiagh ayns y gharey,veih farkiagh ayns y gharey.,,515.78,518.15,asr,92,515.78,518.15
+082755-s104,,honnick mee son y chied cheayrt jeh veih farkiagh ayns y gharey,Honnick mee son y chied cheayrt jeh veih farkiagh ayns y gharey.,,519.40,522.76,asr,90,519.40,522.76
+082755-s105,,How would you say the second time?,How would you say the second time?,en,524.13,525.93,asr,,524.13,525.93
+082755-s106,,yn nah cheayrt,Yn nah cheayrt?,,531.63,532.80,asr,96,531.63,532.80
+082755-s107,,yn nah cheayrt,Yn nah cheayrt.,,533.46,534.30,asr,89,533.46,534.30
+082755-s108,,"How would you say, I visited her?","How would you say, I visited her?",en,535.49,537.62,asr,,535.49,537.62
+082755-s109,,hug mee shilley urree hug mee shilley urree,"Hug mee shilley urree, hug mee shilley urree.",,543.87,547.14,asr,96,543.87,547.14
+082755-s110,,"How would you say, I visited her for the second time?","How would you say, I visited her for the second time?",en,548.47,551.80,asr,,548.47,551.80
+082755-s111,,hug mee shilley urree son y nah cheayrt,Hug mee shilley urree son y nah cheayrt.,,562.80,566.46,asr,95,562.80,566.46
+082755-s112,,hug mee shilley urree son y nah cheayrt,Hug mee shilley urree son y nah cheayrt.,,567.09,569.01,asr,97,567.09,569.01
+082755-s113,,"How would you say, I visited her for the second time on Thursday?","How would you say, I visited her for the second time on Thursday?",en,570.25,573.46,asr,,570.25,573.46
+082755-s114,,hug mee shilley urree son y nah cheayrt jardain,Hug mee shilley urree son y nah cheayrt jardain.,,587.20,591.28,asr,94,587.20,591.28
+082755-s115,,hug mee shilley urree son y nah cheayrt jerdein,Hug mee shilley urree son y nah cheayrt Jerdein.,,591.94,594.31,asr,91,591.94,594.31
+082755-s116,,"How would you say, I visited her for the second time on Thursday.","How would you say, I visited her for the second time on Thursday.",en,595.84,598.96,asr,,595.84,598.96
+082755-s117,,She was a little bit angry.,She was a little bit angry.,en,599.44,600.58,asr,,599.44,600.58
+082755-s118,,hug mee shilley urree son y nah cheayrt jardain,"Hug mee shilley urree son y nah cheayrt jardain,",,615.33,619.29,asr,94,615.33,619.29
+082755-s119,,veih red beg corree,veih red beg corree.,,619.80,621.21,asr,93,619.80,621.21
+082755-s120,,mee shilley urree son y nah cheayrt jardain veih red beg corree,"Mee shilley urree son y nah cheayrt jardain, veih red beg corree.",,622.84,626.35,asr,96,622.84,626.35
+082755-s121,,"How would you say, go to the second house?","How would you say, go to the second house?",en,627.83,630.56,asr,,627.83,630.56
+082755-s122,,gow dys yn nah hie,"Gow dys yn nah hie,",,637.52,639.74,asr,67,637.52,639.74
+082755-s123,,gow dys yn nah hie,Gow dys yn nah hie.,,640.48,641.62,asr,63,640.48,641.62
+082755-s124,,"Just say,","Just say,",en,643.13,643.58,asr,50,643.13,643.58
+082755-s125,,Go to the second out and ask.,Go to the second out and ask.,en,644.28,646.77,asr,,644.28,646.77
+082755-s126,,gow dys y nah hie as jean briaght,"Gow dys y nah hie, as jean briaght.",,655.31,658.94,asr,79,655.31,658.94
+082755-s127,,gow dys y nah hie as jean briaght,"Gow dys y nah hie, as jean briaght.",,659.84,661.64,asr,90,659.84,661.64
+082755-s128,,"How would you say,","How would you say,",en,663.76,664.42,asr,,663.76,664.42
+082755-s129,,Go to the second house and ask if Dewan's there.,Go to the second house and ask if Dewan's there.,en,665.26,668.35,asr,,665.26,668.35
+082755-s130,,gow dys yn nah hie as jean briaght,"Gow dys yn nah hie, as jean briaght.",,679.20,683.01,asr,94,679.20,683.01
+082755-s131,,vel juan ayns shen,Vel Juan ayns shen?,,683.40,684.66,asr,97,683.40,684.66
+082755-s132,,gow dys y nah hie as jean briaght,"Gow dys y nah hie, as jean briaght.",,685.76,687.44,asr,89,685.76,687.44
+082755-s133,,vel juan ayns shen,Vel Juan ayns shen?,,687.44,688.31,asr,92,687.44,688.31
+082755-s134,,"How would you say, go to the second house and ask if Dewan lives there?","How would you say, go to the second house and ask if Dewan lives there?",en,689.65,693.91,asr,,689.65,693.91
+082755-s135,,gow dys yn nah hie as jean briaght,"Gow dys yn nah hie, as jean briaght.",,705.93,709.68,asr,95,705.93,709.68
+082755-s136,,vel juan beaghey aynshen,Vel Juan beaghey aynshen?,,710.01,711.57,asr,89,710.01,711.57
+082755-s137,,gow dys y nah hie as jean briaght,"Gow dys y nah hie, as jean briaght.",,712.32,713.94,asr,92,712.32,713.94
+082755-s138,,vel juan beaghey ayns shen,Vel Juan beaghey ayns shen?,,713.94,715.05,asr,93,713.94,715.05
+082755-s139,,"How would you say, don't visit me, when speaking to multiple people?","How would you say, don't visit me, when speaking to multiple people?",en,716.63,720.86,asr,,716.63,720.86
+082755-s140,,ny cur-jee shilley orrym,"Ny cur-jee shilley orrym,",,728.22,730.23,asr,88,728.22,730.23
+082755-s141,,ny cur-jee shilley orrym,Ny cur-jee shilley orrym.,,731.02,732.28,asr,90,731.02,732.28
+082755-s142,,"How would you say, don't visit me on the third day?","How would you say, don't visit me on the third day?",en,733.71,737.12,asr,,733.71,737.12
+082755-s143,,lurg jee shilley orrym er y trass laa,Lurg jee shilley orrym er y trass laa.,,746.02,749.60,asr,88,746.02,749.60
+082755-s144,,ny cur-jee shilley orrym er y trass laa,Ny cur-jee shilley orrym er y trass laa.,,750.28,752.38,asr,94,750.28,752.38
+082755-s145,,"How would you say, don't visit me on the third day because I won't be here?","How would you say, don't visit me on the third day because I won't be here?",en,753.67,759.01,asr,,753.67,759.01
+082755-s146,,lurg jee shilley orrym er y trass laa,"Lurg jee shilley orrym er y trass laa,",,770.07,773.25,asr,84,770.07,773.25
+082755-s147,,son cha bee'm ayns shoh,"Son cha bee'm ayns shoh,",,774.01,775.69,asr,95,774.01,775.69
+082755-s148,,ny curjee shilley orrym er y trass laa,Ny curjee shilley orrym er y trass laa.,,776.90,778.88,asr,90,776.90,778.88
+082755-s149,,myr shoh,Myr shoh.,,779.07,779.88,asr,74,779.07,779.88
+082755-s150,,"How would you say, you should come?","How would you say, you should come?",en,781.85,783.80,asr,,781.85,783.80
+082755-s151,,lhisagh oo cheet lhisagh oo cheet,"Lhisagh oo cheet, lhisagh oo cheet.",,791.08,793.78,asr,78,791.08,793.78
+082755-s152,,"How would you say, you should come in the first month?","How would you say, you should come in the first month?",en,794.66,797.51,asr,,794.66,797.51
+082755-s153,,lhisagh oo cheet sy chied vee,"Lhisagh oo cheet sy chied vee,",,804.71,807.83,asr,90,804.71,807.83
+082755-s154,,cho cheet dys yn chied vee,Cho cheet dys yn chied vee.,,809.03,810.32,asr,87,809.03,810.32
+082755-s155,,How would you say...,How would you say...,en,811.60,812.38,asr,,811.60,812.38
+082755-s156,,You should come in the first month.,You should come in the first month.,en,813.22,814.72,asr,,813.22,814.72
+082755-s157,,because it'll be sunnier.,because it'll be sunnier.,en,815.33,816.52,asr,,815.33,816.52
+082755-s158,,lhisagh oo cheet ayns y chied vee,"Lhisagh oo cheet ayns y chied vee,",,828.06,831.30,asr,84,828.06,831.30
+082755-s159,,son bee eh ny s'grianee,son bee eh ny s'grianee.,,832.12,834.31,asr,96,832.12,834.31
+082755-s160,,lhisagh oo cheet dys yn chied vee son bee eh ny s'grianee,"Lhisagh oo cheet dys yn chied vee, son bee eh ny s'grianee.",,835.56,838.23,asr,89,835.56,838.23
+082755-s161,,"How would you say, you should come in the first month.","How would you say, you should come in the first month.",en,839.51,841.97,asr,,839.51,841.97
+082755-s162,,"Because it'll be sunnier at that time,","Because it'll be sunnier at that time,",en,842.61,844.44,asr,,842.61,844.44
+082755-s163,,lhisagh oo cheet ayns y chied vee son bee eh ny s'grianee,"Lhisagh oo cheet ayns y chied vee, son bee eh ny s'grianee.",,856.14,862.20,asr,92,856.14,862.20
+082755-s164,,ec y traa shen,Ec y traa shen.,,862.20,863.34,asr,97,862.20,863.34
+082755-s165,,yinnagh oo cheet dys y chied vee son bee eh ny s'grianee ec y traa shen,"Yinnagh oo cheet dys y chied vee, son bee eh ny s'grianee ec y traa shen.",,864.76,868.21,asr,92,864.76,868.21
+082755-s166,,How would you say the fifth woman?,How would you say the fifth woman?,en,869.80,872.23,asr,,869.80,872.23
+082755-s167,,yn wheiggoo ven,"Yn wheiggoo ven,",,877.55,879.02,asr,86,877.55,879.02
+082755-s168,,yn wheiggoo ven,Yn wheiggoo ven.,,879.98,880.82,asr,93,879.98,880.82
+082755-s169,,How would you ask?,How would you ask?,en,882.75,883.68,asr,,882.75,883.68
+082755-s170,,Has the fifth woman eaten?,Has the fifth woman eaten?,en,884.55,886.32,asr,,884.55,886.32
+082755-s171,,vel yn wheiggoo ven,Vel yn wheiggoo ven?,,896.28,897.93,asr,91,896.28,897.93
+082755-s172,,nee,Nee?,,898.23,898.71,asr,78,898.23,898.71
+082755-s173,,yn wheiggoo ven erbee,Yn wheiggoo ven erbee.,,899.40,900.69,asr,77,899.40,900.69
+082755-s174,,How would you ask?,How would you ask?,en,901.80,902.64,asr,,901.80,902.64
+082755-s175,,Has the fifth woman eaten yet?,Has the fifth woman eaten yet?,en,903.31,904.81,asr,,903.31,904.81
+082755-s176,,vel yn wheiggoo ven foast,Vel yn wheiggoo ven foast?,,914.92,917.57,asr,82,914.92,917.57
+082755-s177,,vel yn wheiggoo ven foast,Vel yn wheiggoo ven foast?,,918.30,920.13,asr,87,918.30,920.13
+082755-s178,,How would you answer no?,How would you answer no?,en,921.83,923.36,asr,,921.83,923.36
+082755-s179,,cha nel,"Cha nel,",,926.05,926.74,asr,92,926.05,926.74
+082755-s180,,cha nel,Cha nel.,,927.50,928.13,asr,88,927.50,928.13
+082755-s181,,"How would you say, no, she'll eat in an hour.","How would you say, no, she'll eat in an hour.",en,928.80,932.19,asr,,928.80,932.19
+082755-s182,,cha nel ee gee ansoor,Cha nel ee gee ansoor.,,939.25,942.64,asr,84,939.25,942.64
+082755-s183,,cha nel ee gee as oor,Cha nel ee gee as oor.,,943.41,944.79,asr,88,943.41,944.79
+082755-s184,,"How would you say, no, she'll eat in about an hour.","How would you say, no, she'll eat in about an hour.",en,946.08,948.72,asr,,946.08,948.72
+082755-s185,,cha nel ee gee ayns mysh oor,"Cha nel, ee gee ayns mysh oor.",,955.38,958.89,asr,95,955.38,958.89
+082755-s186,,cha nel ee gee as mysh oor,Cha nel ee gee as mysh oor.,,959.40,960.90,asr,90,959.40,960.90
+082755-s187,,How would you say the sixth drink?,How would you say the sixth drink?,en,962.07,964.47,asr,,962.07,964.47
+082755-s188,,yn cheyoo yough yn cheyoo yough,"Yn cheyoo yough, yn cheyoo yough.",,971.36,974.77,asr,75,971.36,974.77
+082755-s189,,How would you say he's drinking his sixth drink?,How would you say he's drinking his sixth drink?,en,976.20,980.01,asr,,976.20,980.01
+082755-s190,,yn cheyoo yough echey,Yn cheyoo yough echey.,,992.03,994.49,asr,94,992.03,994.49
+082755-s191,,giu yn cheyoo yough echey,Giu yn cheyoo yough echey.,,995.27,996.59,asr,82,995.27,996.59
+082755-s192,,"How would you say, he's drinking his sixth drink at the moment.","How would you say, he's drinking his sixth drink at the moment.",en,997.51,1001.92,asr,,997.51,1001.92
+082755-s193,,t'eh giu yn sheyoo yough echey ec y traa t'ayn,T'eh giu yn sheyoo yough echey ec y traa t'ayn.,,1011.00,1014.60,asr,94,1011.00,1014.60
+082755-s194,,ta juan yioghe echey ec y traa t'ayn,Ta Juan yioghe echey ec y traa t'ayn.,,1015.38,1017.63,asr,89,1015.38,1017.63
+082755-s195,,How would you say?,How would you say?,en,1018.93,1019.71,asr,,1018.93,1019.71
+082755-s196,,I won't talk to him then.,I won't talk to him then.,en,1020.64,1021.78,asr,,1020.64,1021.78
+082755-s197,,cha jeanym loayrt rish eisht,"Cha jeanym loayrt rish, eisht,",,1029.56,1031.81,asr,84,1029.56,1031.81
+082755-s198,,cha jeanym loayrt rish eisht,cha jeanym loayrt rish eisht.,,1032.49,1033.78,asr,92,1032.49,1033.78
+082755-s199,,How would you say she saw eight pigs?,How would you say she saw eight pigs?,en,1035.16,1038.07,asr,,1035.16,1038.07
+082755-s200,,honnick ee hoght muckyn honnick ee hoght muckyn,"Honnick ee, hoght muckyn, Honnick ee, hoght muckyn.",,1045.34,1048.88,asr,95,1045.34,1048.88
+082755-s201,,"How would you say she saw eight pigs, but she didn't like the seventh one?","How would you say she saw eight pigs, but she didn't like the seventh one?",en,1050.02,1054.37,asr,,1050.02,1054.37
+082755-s202,,honnick ee hoght muckyn,"Honnick ee hoght muckyn,",,1064.83,1066.54,asr,94,1064.83,1066.54
+082755-s203,,agh cha laik lhee yn chiaghtoo nane,agh cha laik lhee yn chiaghtoo nane.,,1067.30,1069.82,asr,91,1067.30,1069.82
+082755-s204,,honnick ee hoght muckyn agh cha blaik lhee yn chiaghtoo nane,"Honnick ee hoght muckyn, agh cha blaik lhee yn chiaghtoo nane.",,1070.80,1074.04,asr,93,1070.80,1074.04
+082755-s205,,"How would you say, if I were rich?","How would you say, if I were rich?",en,1075.49,1077.71,asr,,1075.49,1077.71
+082755-s206,,dy been berchagh,Dy been berchagh?,,1082.62,1084.39,asr,74,1082.62,1084.39
+082755-s207,,dy beign berchagh,Dy beign berchagh,,1084.97,1086.14,asr,77,1084.97,1086.14
+082755-s208,,choud's eh,choud's eh.,,1087.48,1088.17,asr,72,1087.48,1088.17
+082755-s209,,"If I were rich, I'd buy the ninth cake.","If I were rich, I'd buy the ninth cake.",en,1088.91,1091.37,asr,,1088.91,1091.37
+082755-s210,,dy beign berchagh,Dy beign berchagh.,,1099.88,1101.49,asr,88,1099.88,1101.49
+082755-s211,,yinnin kionnagh yn nuyoo verreen,Yinnin Kionnagh yn nuyoo Verreen?,,1102.04,1104.67,asr,95,1102.04,1104.67
+082755-s212,,dy beign berchagh,Dy beign berchagh.,,1105.59,1106.55,asr,96,1105.59,1106.55
+082755-s213,,yinnin kionnagh yn nuyoo verreen,Yinnin Kionnagh yn nuyoo Verreen.,,1106.58,1108.23,asr,93,1106.58,1108.23
+082755-s214,,"How would you say,","How would you say,",en,1109.60,1110.43,asr,,1109.60,1110.43
+082755-s215,,I prefer the fourth cake.,I prefer the fourth cake.,en,1111.52,1112.89,asr,,1111.52,1112.89
+082755-s216,,share lhiam syn chiarroo verreen,Share lhiam syn chiarroo Verreen.,,1121.88,1124.52,asr,58,1121.88,1124.52
+082755-s217,,share lhiam sy chiarroo verreen,Share lhiam sy chiarroo Verreen.,,1125.17,1126.73,asr,87,1125.17,1126.73
+082755-s218,,How would you say come?,How would you say come?,en,1127.97,1129.08,asr,,1127.97,1129.08
+082755-s219,,tar,"Tar,",,1132.31,1132.82,asr,71,1132.31,1132.82
+082755-s220,,tar,"Tar,",,1134.60,1135.17,asr,59,1134.60,1135.17
+082755-s221,,"How would you say, come after the first hour?","How would you say, come after the first hour?",en,1136.55,1139.58,asr,,1136.55,1139.58
+082755-s222,,tar lurg yn chied oor,"Tar, lurg yn chied oor.",,1146.68,1148.84,asr,62,1146.68,1148.84
+082755-s223,,tar lurg yn chied oor,"Tar, lurg yn chied oor.",,1149.57,1150.92,asr,95,1149.57,1150.92
+082755-s224,,How would you say...,How would you say...,en,1152.66,1153.44,asr,,1152.66,1153.44
+082755-s225,,THE ELEVENTH DAY,THE ELEVENTH DAY,en,1154.07,1155.48,asr,,1154.07,1155.48
+082755-s226,,un laa jeig,"Un laa jeig,",,1161.38,1162.35,asr,96,1161.38,1162.35
+082755-s227,,yn un laa jeig,yn un laa jeig,,1162.87,1163.83,asr,95,1162.87,1163.83
+082755-s228,,choud's sea,choud's sea.,mixed,1165.30,1166.23,asr,42,1165.30,1166.23
+082755-s229,,Don't visit her.,Don't visit her.,en,1166.88,1167.75,asr,,1166.88,1167.75
+082755-s230,,cur shilley urree ny cur shilley urree,"Cur shilley urree, ny cur shilley urree.",,1174.31,1177.19,asr,96,1174.31,1177.19
+082755-s231,,"How would you say, don't visit her on the 11th day?","How would you say, don't visit her on the 11th day?",en,1178.30,1181.18,asr,,1178.30,1181.18
+082755-s232,,cur shilley urree er yn un laa jeig,"Cur shilley urree er yn un laa jeig,",,1192.93,1196.05,asr,96,1192.93,1196.05
+082755-s233,,ny cur shilley urree er yn un laa jeig,Ny cur shilley urree er yn un laa jeig.,,1196.99,1198.88,asr,91,1196.99,1198.88
+082755-s234,,"How would you say, don't visit her on the 11th, because she'll be in Seville?","How would you say, don't visit her on the 11th, because she'll be in Seville?",en,1200.40,1204.27,asr,,1200.40,1204.27
+082755-s235,,dy cur shilley urree er yn un laa jeig,"Dy cur shilley urree er yn un laa jeig,",,1213.85,1217.63,asr,91,1213.85,1217.63
+082755-s236,,son bee ayns y veeal,"Son bee ayns y veeal,",,1218.28,1220.41,asr,66,1218.28,1220.41
+082755-s237,,ny cur shilley urree er yn un laa jeig son bee as cha vel,"ny cur shilley urree er yn un laa jeig, Son bee as cha vel.",,1221.53,1224.50,asr,94,1221.53,1224.50
+082755-s238,,How would you say the twelfth day?,How would you say the twelfth day?,en,1226.76,1228.77,asr,,1226.76,1228.77
+082755-s239,,yn nah laa yeig,Yn nah laa yeig.,,1234.93,1236.43,asr,96,1234.93,1236.43
+082755-s240,,yn nah laa yeig,Yn nah laa yeig.,,1237.08,1238.13,asr,95,1237.08,1238.13
+082755-s241,,How would you ask?,How would you ask?,en,1240.41,1241.46,asr,,1240.41,1241.46
+082755-s242,,Couldn't use fly.,Couldn't use fly.,en,1242.57,1244.22,asr,,1242.57,1244.22
+082755-s243,,nagh noddagh shiu getlagh,Nagh noddagh shiu getlagh?,,1252.88,1255.34,asr,94,1252.88,1255.34
+082755-s244,,nagh noddagh shiu getlagh,Nagh noddagh shiu getlagh?,,1256.04,1257.51,asr,93,1256.04,1257.51
+082755-s245,,"How would you say, couldn't use fly to the Isle of Man?","How would you say, couldn't use fly to the Isle of Man?",en,1258.45,1261.57,asr,,1258.45,1261.57
+082755-s246,,noddagh shiu getlagh dys mannin,Noddagh shiu getlagh dys Mannin?,,1270.09,1272.85,asr,96,1270.09,1272.85
+082755-s247,,nagh noddagh shiu getlagh dys mannin,Nagh noddagh shiu getlagh dys Mannin?,,1273.69,1275.55,asr,94,1273.69,1275.55
+082755-s248,,How would you say...,How would you say...,en,1277.18,1277.93,asr,,1277.18,1277.93
+082755-s249,,Couldn't you fly to the Isle of Man on the 12th?,Couldn't you fly to the Isle of Man on the 12th?,en,1279.00,1281.01,asr,,1279.00,1281.01
+082755-s250,,nagh noddagh shiu getlagh dys my annym,"Nagh noddagh shiu getlagh dys my annym,",,1292.74,1296.16,asr,86,1292.74,1296.16
+082755-s251,,er y nah laa yeig,"Er y nah laa yeig,",,1296.81,1298.43,asr,96,1296.81,1298.43
+082755-s252,,nagh noddagh shiu getlagh dys mannin,Nagh noddagh shiu getlagh dys Mannin.,,1299.22,1300.93,asr,92,1299.22,1300.93
+082755-s253,,er y nah laa yeig,Er y nah laa yeig.,,1300.93,1301.98,asr,97,1300.93,1301.98
+082755-s254,,How would you answer?,How would you answer?,en,1304.55,1305.45,asr,,1304.55,1305.45
+082755-s255,,It's likely that we could.,It's likely that we could.,en,1307.24,1308.87,asr,,1307.24,1308.87
+082755-s256,,t'eh licklee oddagh shin,"T'eh licklee oddagh shin,",,1320.52,1322.53,asr,42,1320.52,1322.53
+082755-s257,,t'eh licklee dy noddagh shin,T'eh licklee dy noddagh shin.,,1323.72,1324.95,asr,91,1323.72,1324.95
+082755-s258,,How would you say...,How would you say...,en,1326.36,1327.17,asr,,1326.36,1327.17
+082755-s259,,It's likely that we could.,It's likely that we could.,en,1328.92,1330.45,asr,,1328.92,1330.45
+082755-s260,,But Joanie doesn't like flying.,But Joanie doesn't like flying.,en,1331.27,1332.97,asr,,1331.27,1332.97
+082755-s261,,t'eh licklee dy noddagh shin agh cha laik lesh jonee getlagh,"T'eh licklee dy noddagh shin, agh cha laik lesh Jonee getlagh.",,1341.95,1346.93,asr,89,1341.95,1346.93
+082755-s262,,t'eh licklee dy noddagh shin loayrt rish jonee getlagh,T'eh licklee dy noddagh shin loayrt rish Jonee getlagh.,,1347.87,1350.75,asr,82,1347.87,1350.75
+082755-s263,,How would you say the 20th day?,How would you say the 20th day?,en,1351.90,1353.88,asr,,1351.90,1353.88
+082755-s264,,yn eedoo laa,"Yn eedoo laa,",,1358.86,1360.27,asr,92,1358.86,1360.27
+082755-s265,,yn eedoo laa,yn eedoo laa.,,1361.26,1362.28,asr,95,1361.26,1362.28
+082755-s266,,How would you say the 20th day of the month?,How would you say the 20th day of the month?,en,1363.48,1366.93,asr,,1363.48,1366.93
+082755-s267,,yn eedoo laa jeean vee,"Yn eedoo laa jeean vee,",,1375.77,1378.17,asr,62,1375.77,1378.17
+082755-s268,,yn eedoo laa jeh'n vee,Yn eedoo laa jeh'n vee.,,1379.05,1380.43,asr,96,1379.05,1380.43
+082755-s269,,How would you say they went?,How would you say they went?,en,1381.69,1383.25,asr,,1381.69,1383.25
+082755-s270,,hie ad hie ad,"Hie ad, hie ad.",,1387.53,1389.24,asr,98,1387.53,1389.24
+082755-s271,,How would you say they went on the twentieth day of the month?,How would you say they went on the twentieth day of the month?,en,1390.39,1394.20,asr,,1390.39,1394.20
+082755-s272,,hie ad derrey yn eedoo laa jeh'n vee,"Hie ad derrey yn eedoo laa jeh'n vee,",,1403.68,1406.65,asr,92,1403.68,1406.65
+082755-s273,,hie ad er yn eedoo laa jeh'n vee,"Hie ad er, yn eedoo laa jeh'n vee.",,1407.66,1409.46,asr,97,1407.66,1409.46
+082755-s274,,How would you say the thirty-first day?,How would you say the thirty-first day?,en,1411.69,1414.93,asr,,1411.69,1414.93
+082755-s275,,yn un laa jeig as feed,Yn un laa jeig as feed.,,1422.38,1424.44,asr,96,1422.38,1424.44
+082755-s276,,yn un laa jeig as feed,Yn un laa jeig as feed.,,1425.22,1426.42,asr,94,1425.22,1426.42
+082755-s277,,How would you say I was born?,How would you say I was born?,en,1427.71,1429.90,asr,,1427.71,1429.90
+082755-s278,,va mee ruggit va mee ruggit,"Va mee ruggit, va mee ruggit.",,1434.21,1436.46,asr,94,1434.21,1436.46
+082755-s279,,How would you say?,How would you say?,en,1437.22,1438.03,asr,,1437.22,1438.03
+082755-s280,,"He was born on the first,","He was born on the first,",en,1438.69,1440.73,asr,72,1438.69,1440.73
+082755-s281,,va mee ruggit er yn un laa jeig as feed,"Va mee ruggit er, yn un laa jeig as feed.",,1450.96,1454.77,asr,80,1450.96,1454.77
+082755-s282,,va mee ruggit er yn un laa jeig as feed,Va mee ruggit er yn un laa jeig as feed.,,1455.77,1457.72,asr,96,1455.77,1457.72
+082755-s283,,"I would just say, I was born on the 31st day of the month.","I would just say, I was born on the 31st day of the month.",en,1459.33,1462.69,asr,,1459.33,1462.69
+082755-s284,,va mee jerrey yn un laa jeig as feed jeh'n vee,Va mee jerrey yn un laa jeig as feed jeh'n vee.,,1474.13,1478.84,asr,92,1474.13,1478.84
+082755-s285,,va mee ruggit er yn un laa jeig as feed jeh'n vee,Va mee ruggit er yn un laa jeig as feed jeh'n vee.,,1479.73,1482.16,asr,96,1479.73,1482.16
+082755-s286,,How would you ask what date?,How would you ask what date?,en,1483.61,1485.44,asr,,1483.61,1485.44
+082755-s287,,cre'n laa ta'n laa,Cre'n laa ta'n laa?,,1489.98,1492.32,asr,70,1489.98,1492.32
+082755-s288,,"How would you ask, what day were you born?","How would you ask, what day were you born?",en,1493.89,1497.34,asr,,1493.89,1497.34
+082755-s289,,cre'n laa v'ou uss ruggit,Cre'n laa v'ou uss ruggit?,,1505.28,1507.49,asr,86,1505.28,1507.49
+082755-s290,,uss ruggit,Uss ruggit?,,1509.03,1509.54,asr,90,1509.03,1509.54
+082755-s291,,"How would you ask, what day were you born, Dewan?","How would you ask, what day were you born, Dewan?",en,1510.87,1514.53,asr,,1510.87,1514.53
+082755-s292,,cre'n laa v'ou uss ruggit,Cre'n laa v'ou uss ruggit?,,1523.48,1525.52,asr,87,1523.48,1525.52
+082755-s293,,yuan,Yuan?,,1525.58,1525.91,asr,95,1525.58,1525.91
+082755-s294,,cre'n laa va ayns ruggyr juan,Cre'n laa va ayns ruggyr Juan?,,1527.05,1528.34,asr,59,1527.05,1528.34
+082755-s295,,How would you say I was born on the 19th day?,How would you say I was born on the 19th day?,en,1529.89,1533.97,asr,,1529.89,1533.97
+082755-s296,,va mish ruggit,Va mish ruggit,,1544.44,1545.61,asr,84,1544.44,1545.61
+082755-s297,,er yn nuyoo laa jeig,er yn nuyoo laa jeig.,,1546.29,1548.27,asr,89,1546.29,1548.27
+082755-s298,,va mish ruggit er yn nuyoo laa jeig,Va mish ruggit er yn nuyoo laa jeig.,,1549.34,1551.17,asr,90,1549.34,1551.17
+082755-s299,,How would you say...,How would you say...,en,1553.48,1554.47,asr,,1553.48,1554.47
+082755-s300,,I was born on the 29th.,I was born on the 29th.,en,1555.56,1556.70,asr,,1555.56,1556.70
+082755-s301,,va mish ruggit er yn nuyoo laa as feed,Va mish ruggit er yn nuyoo laa as feed.,,1568.61,1572.03,asr,96,1568.61,1572.03
+082755-s302,,va mish ruggit er yn nuyoo laa as feed,Va mish ruggit er yn nuyoo laa as feed.,,1573.35,1575.15,asr,94,1573.35,1575.15
+082755-s303,,"How would you say, I was born on the 29th","How would you say, I was born on the 29th",en,1576.77,1579.95,asr,,1576.77,1579.95
+082755-s304,,day of the first month?,day of the first month?,en,1581.03,1582.98,asr,,1581.03,1582.98
+082755-s305,,va mish ruggit er yn nuyoo laa as feed jeh'n chied vee,Va mish ruggit er yn nuyoo laa as feed jeh'n chied vee.,,1595.22,1600.59,asr,94,1595.22,1600.59
+082755-s306,,va mish ruggit er yn nuyoo laa as feed jeh'n chied vee,Va mish ruggit er yn nuyoo laa as feed jeh'n chied vee.,,1601.58,1604.13,asr,93,1601.58,1604.13
+082755-s307,,"How would you ask, how many birds?","How would you ask, how many birds?",en,1605.67,1608.28,asr,,1605.67,1608.28
+082755-s308,,Quoidushag Quoidushag,Quoidushag Quoidushag,en,1611.50,1613.75,asr,27,1611.50,1613.75
+082755-s309,,How would you ask,How would you ask,en,1615.27,1616.05,asr,,1615.27,1616.05
+082755-s310,,How many birds did you see?,How many birds did you see?,en,1616.77,1619.29,asr,,1616.77,1619.29
+082755-s311,,quoid ushag honnick shiu,Quoid ushag honnick shiu?,,1625.98,1628.09,asr,83,1625.98,1628.09
+082755-s312,,quoid ushag honnick shiu,Quoid ushag honnick shiu?,,1628.69,1629.80,asr,70,1628.69,1629.80
+082755-s313,,"How would you answer, we only saw four?","How would you answer, we only saw four?",en,1631.69,1635.02,asr,,1631.69,1635.02
+082755-s314,,cha vaik shin agh kiare,"Cha vaik shin agh kiare,",,1643.43,1646.10,asr,95,1643.43,1646.10
+082755-s315,,cha vaik shin agh kiare,cha vaik shin agh kiare.,,1647.01,1648.27,asr,88,1647.01,1648.27
+082755-s316,,"How would you say, we only saw four, but we shouldn't complain.","How would you say, we only saw four, but we shouldn't complain.",en,1649.87,1654.61,asr,,1649.87,1654.61
+082755-s317,,cha vaik shin agh kiare,"Cha vaik shin agh kiare,",,1663.92,1666.41,asr,94,1663.92,1666.41
+082755-s318,,agh lhisagh shin gaccan,agh lhisagh shin gaccan.,,1667.18,1669.49,asr,92,1667.18,1669.49
+082755-s319,,cha vaik shin agh kiare agh cha lhisagh shin gaccan,"Cha vaik shin agh kiare, agh cha lhisagh shin gaccan.",,1670.42,1673.39,asr,94,1670.42,1673.39
+082755-s320,,how would you say,how would you say,en,1675.00,1675.84,asr,,1675.00,1675.84
+082755-s321,,"We only saw four, but we shouldn't complain because we saw lots the first time.","We only saw four, but we shouldn't complain because we saw lots the first time.",en,1676.56,1683.46,asr,,1676.56,1683.46
+082755-s322,,cha vaik shin agh kiare,"Cha vaik shin agh kiare,",,1696.80,1699.05,asr,94,1696.80,1699.05
+082755-s323,,agh cha voddagh shin gaccan,"agh cha voddagh shin gaccan,",,1699.64,1701.65,asr,86,1699.64,1701.65
+082755-s324,,son honnick shin ram yn chied cheayrt,son honnick shin ram yn chied cheayrt.,,1702.31,1704.98,asr,95,1702.31,1704.98
+082755-s325,,cha vaik shin agh kiare agh lhisagh shin gaccan son honnick shin ram yn chied cheayrt,"Cha vaik shin agh kiare, agh lhisagh shin gaccan, son honnick shin ram yn chied cheayrt.",,1706.28,1710.75,asr,93,1706.28,1710.75
+082755-s326,,"How would you say, we only saw four, but we shouldn't complain, because we saw a lot the first time we were here.","How would you say, we only saw four, but we shouldn't complain, because we saw a lot the first time we were here.",en,1712.30,1719.50,asr,,1712.30,1719.50
+082755-s327,,cha vaik shin agh kiare,"Cha vaik shin agh kiare,",,1734.45,1736.97,asr,95,1734.45,1736.97
+082755-s328,,agh cha voddagh shin gaccan son honnick shin ram yn chied cheayrt v'eshyn ayns shoh,"agh cha voddagh shin gaccan, son honnick shin, Ram yn chied cheayrt v'eshyn ayns shoh.",,1737.68,1743.95,asr,93,1737.68,1743.95
+082755-s329,,cha vaik shin agh kiare cho lhisagh shin gaccan son honnick shin ram yn chied cheayrt,"Cha vaik shin agh kiare, cho lhisagh shin gaccan, son honnick shin, Ram yn chied cheayrt.",,1745.41,1749.73,asr,91,1745.41,1749.73
+082755-s330,,va shin ayns shoh,Va shin ayns shoh.,,1749.73,1750.45,asr,96,1749.73,1750.45

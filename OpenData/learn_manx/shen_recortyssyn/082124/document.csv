@@ -1,206 +1,399 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-082124-001,,ta mish,Ta mish,31.00,47.05,asr,59,7.24,47.27
-082124-002,,jamys as ta shiu geaishtagh rish jamys jeheiney,Jamys as ta shiu geaishtagh rish Jamys Jeheiney,47.11,49.18,asr,93,46.87,49.34
-082124-003,,gleck er radio vannin eddyr queig as she jeheiney,"gleck er Radio Vannin eddyr queig, as she Jeheiney",49.87,53.11,asr,89,49.69,53.27
-082124-004,,ayns claare fastyr jiu bee skeet skeeallyn raaghyn dorraghey as nee mayd geaishtagh rish kiaull veih nherin nalbin america mollee as yn injey agh hoshiaght ooilley yn naight,"ayns claare fastyr jiu bee skeet skeeallyn raaghyn dorraghey, as nee mayd geaishtagh rish kiaull veih Nherin, Nalbin, America, Mollee as yn Injey. Agh hoshiaght ooilley yn naight,",53.53,62.05,asr,91,53.38,62.21
-082124-005,,ta meoiryn shee vannin er chur raaue da paarantyn yn ellan,ta meoiryn Shee Vannin er chur raaue da paarantyn yn Ellan,69.46,72.70,asr,70,69.46,72.89
-082124-006,,jeanjee shickyr dy vel fys eu c'raad ta nyn gloan,"Jeanjee, Shickyr dy vel fys eu c'raad ta nyn gloan.",73.33,76.09,asr,91,73.12,76.40
-082124-007,,hie fys cur er ny meoiryn shee dys thie ayns y jiass yn ellan yn chiaghtin shoh,"Hie fys cur er ny meoiryn shee dys thie ayns y jiass yn Ellan yn chiaghtin shoh,",77.05,81.13,asr,92,77.05,81.35
-082124-008,,eddyr mysh jeih as feed dy chooilley gyn-yss da nyn baarantyn,eddyr mysh jeih as feed dy chooilley gyn-yss da nyn baarantyn.,81.64,85.51,asr,80,81.64,85.70
-082124-009,,dooyrt ny meoiryn shee dy row hiu sy thie as dy row jeant er,Dooyrt ny meoiryn Shee dy row hiu sy thie as dy row jeant er.,86.23,90.73,asr,94,86.02,90.95
-082124-010,,she ratcheyder conor cummins cheet dy ve yn chied charrey jeh shirveishyn,She Ratcheyder Conor Cummins cheet dy ve yn chied charrey jeh shirveishyn,91.99,96.52,asr,91,91.78,96.74
-082124-011,,oarn ta shen dy ghra jones ambulance,"oarn, ta shen dy ghra, Jones Ambulance.",97.00,99.55,asr,71,97.00,99.71
-082124-012,,ta caarjyn shirveish neesht ny shalee noa va currit er bun yn vee shoh as she cummins ta fer toshee yn monney,"Ta caarjyn shirveish neesht, ny shalee noa va currit er bun yn vee shoh, as she cummins ta fer toshee yn monney",100.21,106.66,asr,84,100.00,106.88
-082124-013,,liorish coyrt jeih punt foddee peiagh erbee goaill ayrn ayns ynsagh spooilley'n sauail bunneydagh er yn ellan,liorish coyrt jeih punt. Foddee peiagh erbee goaill ayrn ayns ynsagh spooilley'n sauail bunneydagh er yn ellan.,107.29,112.81,asr,93,107.05,113.00
-082124-014,,dooyrt cummins dy vel shirveishyn lane ennoil da,Dooyrt cummins dy vel shirveishyn lane ennoil da,113.47,116.68,asr,80,113.26,116.87
-082124-015,,skeeal ny hemshyr tannee eh feayr as bodjallagh noght as frassyn sniaghtee er y thalloo as she kiare keim tempreilys stoyl y laa jiu as she un cheim vees yn tempreilys stiurey noght,"skeeal ny hemshyr. Tannee eh feayr as bodjallagh noght as frassyn sniaghtee er y thalloo, as she kiare keim tempreilys stoyl y laa jiu, as she un cheim vees yn tempreilys stiurey noght,",128.44,138.61,asr,94,128.23,138.80
-082124-016,,red beg stoyl mairagh as geay neear ass ayns frassyn er lheh ayn y ghrian dy lhie mysh jeih minnid er dy henney as irree eer,"red beg stoyl mairagh, as geay neear ass ayns frassyn er lheh ayn. Y ghrian dy lhie mysh jeih minnid er dy henney, as irree eer",139.45,147.91,asr,92,139.06,148.13
-082124-017,,un vinnid lurg hoght moghrey mairagh s'mie,un vinnid lurg hoght moghrey mairagh. S'mie,149.32,392.23,asr,93,149.08,392.42
-082124-018,,shen she yoga va shen as va ny karran enmyssit bill,"shen. She yoga va shen, as va ny karran enmyssit Bill,",392.02,395.35,asr,93,392.02,395.54
-082124-019,,as my ta shiu geearree geaishtagh rish y raa ny carr liorish foddee shiu cur post-l da jamys jeheiney she jamys jeheiney ec manx nethin enmys,"As my ta shiu geearree geaishtagh rish y raa ny carr liorish, foddee shiu cur post-l da Jamys Jeheiney. She Jamys Jeheiney ec Manx Nethin enmys,",396.46,405.94,asr,90,396.25,406.07
-082124-020,,as screeu shiu kiaull ec toshiaght yn chaghteraght,as screeu shiu kiaull ec toshiaght yn chaghteraght.,406.48,408.88,asr,88,406.27,409.04
-082124-021,,nish dagh shiaghtin ayns jamys jeheiney ta mee jannoo spooneraght jeh ayn as shegin jiuish goaill tastey jeh,"Nish. Dagh shiaghtin ayns Jamys Jeheiney, ta mee jannoo spooneraght jeh ayn, as shegin jiuish goaill tastey jeh",416.86,422.17,asr,94,416.65,422.36
-082124-022,,kegeesh er dy henney ayns ynnyd magh bible dooyrt mee part nobles jeant dy mie dy chooilley pheiagh ren clashtyn shen as freayll ny cleayshyn birragh son dy bee fer elley ain yn chiaghtin shoh,"kegeesh er dy henney. Ayns ynnyd magh Bible, dooyrt mee, Part Nobles jeant dy mie dy chooilley pheiagh ren clashtyn shen as freayll ny cleayshyn birragh, son dy bee fer elley ain yn chiaghtin shoh.",422.68,432.79,asr,92,422.47,432.95
-082124-023,,my ta shiu gra dy vel shiu er chlashtyn eh cur shiu post albert jamys jeheiney she jamys jeheiney ec manx,"My ta shiu gra dy vel shiu er chlashtyn eh, cur shiu post Albert Jamys Jeheiney. She Jamys Jeheiney ec Manx",433.39,438.61,asr,86,433.18,438.80
-082124-024,,yn enmys screeu shiu spooneraght ec toshiaght yn chaghteraght,yn enmys. Screeu shiu spooneraght ec toshiaght yn chaghteraght,439.12,442.33,asr,86,439.06,442.34
-082124-025,,goaill lheid,goaill lheid.,509.86,515.56,asr,59,488.35,689.33
-082124-026,,myr shen shen gow-jee as muster-ath va te ollee carn,"Myr shen, shen, gow-jee as muster-ath va te ollee Carn.",746.44,749.68,asr,72,746.44,749.87
-082124-027,,well she yn trass laa jerrey geuree t'ayn jiu,"Well, she yn trass laa jerrey geuree t'ayn jiu.",758.29,760.81,asr,93,758.26,760.97
-082124-028,,shoh yn chiarroo laa jeig as daeed jeh'n vlein as ta three cheead laa nane-jeig as daeed er mayrn dys jerrey ny bleeaney,Shoh yn chiarroo laa jeig as daeed jeh'n vlein. As ta three cheead laa nane-jeig as daeed er mayrn dys jerrey ny bleeaney.,761.14,767.41,asr,95,761.14,767.57
-082124-029,,she sets t'ayn as y chapaan jiu taghyrt my ta sleih feaillaghey toshiaght yn niarree liorish ceau poanraghyn,She sets t'ayn as y chapaan jiu taghyrt. My ta sleih feaillaghey toshiaght yn niarree liorish ceau poanraghyn,768.04,774.43,asr,87,768.04,774.56
-082124-030,,bun kingston yn raa nagh row eh ruggit er yn laa shoh ayns nuy cheead jeig kiare feed as jeih,bun Kingston yn raa nagh row eh ruggit er yn laa shoh ayns nuy cheead jeig kiare feed as jeih.,775.48,779.98,asr,90,775.48,780.14
-082124-031,,as hooar buddee holly ritchie as jee bee reddyn son,"As hooar buddee Holly, Ritchie as Jee. Bee reddyn son",780.61,783.52,asr,80,780.43,783.71
-082124-032,,er y laa shoh ayns nuy cheead jeig nuy-jeig as daeed ayns,"er y laa shoh, ayns nuy cheead jeig nuy-jeig as daeed ayns",783.85,786.97,asr,88,783.85,787.16
-082124-033,,cha laa ren done by clean genmys,cha laa. Ren done by clean genmys,787.33,789.94,asr,84,787.33,790.10
-082124-034,,bee dty ayns yn arrane echey american,bee dty ayns yn arrane echey American.,790.30,792.58,asr,81,790.30,792.74
-082124-035,,va thomas yn cheerey thomas yn jeihoo ayrn jeh daa currit gy baase er y laa shoh ayns queig cheead jeig shiaght-jeig as feed son irree-magh myr grian yn hoghtoo henry,"Va Thomas yn cheerey Thomas yn jeihoo ayrn jeh daa currit gy baase er y laa shoh, ayns queig cheead jeig shiaght-jeig as feed son irree-magh myr grian, yn hoghtoo henry",794.32,804.61,asr,91,794.11,804.83
-082124-036,,jeh sostyn as er y laa shoh ayns nuy cheead jeig tree feed as shey ren yn sport soveidjagh lhunney nee cheet er thalloo dy sauchey,"jeh Sostyn. As er y laa shoh, ayns nuy cheead jeig tree feed as shey ren yn Sport Soveidjagh lhunney nee cheet er thalloo dy sauchey.",804.67,813.13,asr,91,804.43,813.32
-082124-037,,yn chied saagh spoar shoh y yannoo if,Yn chied saagh spoar shoh y yannoo. If,814.15,823.54,asr,86,813.94,823.73
-082124-038,,the,the,1059.94,1060.03,asr,35,1054.63,1071.89
-082124-039,,s'mie shen hoshiaght aynshen agh as dooinney ny stroamee liorish battle,"s'mie shen, hoshiaght aynshen, agh as dooinney ny stroamee liorish battle.",1147.69,1151.32,asr,75,1147.48,1151.33
-082124-040,,eisht lurg shen va caffee rhym liorish mooie,Eisht lurg shen va caffee rhym liorish mooie,1151.92,1154.65,asr,62,1151.71,1154.84
-082124-041,,ta goll yn jerrey shiaghtin shoh ec shamyr fillym thie ny marrinagh as derrey'n nuyoo laa toshiaght arree bee dy simpsons ry akin fillymyn mychione yn mooinjerys eddyr shellooder hallooin,"ta goll yn jerrey shiaghtin shoh ec shamyr fillym thie ny marrinagh, as derrey'n nuyoo laa Toshiaght Arree, bee dy simpsons ry akin fillymyn mychione yn mooinjerys eddyr shellooder hallooin,",1162.75,1171.90,asr,90,1162.36,1172.09
-082124-042,,but cooinee as yn daa inneen vullagh echey ghow mee shen toshiaght ec lieh oor lurg shiaght,but cooinee as yn daa inneen vullagh echey. Ghow mee shen toshiaght ec lieh oor lurg shiaght.,1172.32,1177.48,asr,88,1172.32,1177.64
-082124-043,,bee seshoonyn kiaullee noght ec yn aspick ayns rhumsaa as ec yn tinvaal ayns balley keeill eoin as seshoon kiaullee toshiaghteyryn beggan cloie ayns balley chashtal,Bee seshoonyn kiaullee noght ec yn Aspick ayns Rhumsaa as ec yn Tinvaal ayns Balley Keeill Eoin. As seshoon kiaullee toshiaghteyryn beggan cloie ayns Balley Chashtal.,1177.96,1186.96,asr,93,1177.75,1187.15
-082124-044,,oie ny vairagh seshoon er cummal ec yn ablet ayns purt le moirrey,Oie ny vairagh seshoon er cummal ec yn Ablet ayns Purt le Moirrey.,1187.47,1191.10,asr,96,1187.26,1191.23
-082124-045,,cre gollroo harrishjee,Cre gollroo harrishjee?,1206.79,1210.12,asr,35,1206.79,1210.43
-082124-046,,oh,Oh,1217.32,1217.71,asr,40,1211.80,1220.42
-082124-047,,oh,"oh,",1232.68,1232.89,asr,53,1226.89,1234.70
-082124-048,,oh,oh,1237.21,1237.54,asr,40,1236.19,1239.20
-082124-049,,bee,"bee,",1244.44,1244.71,asr,36,1242.76,1248.74
-082124-050,,nah,"nah,",1256.41,1256.62,asr,56,1255.81,1260.20
-082124-051,,oh,oh,1266.85,1267.03,asr,20,1264.90,1273.43
-082124-052,,goll,goll,1283.02,1283.35,asr,10,1282.24,1289.87
-082124-053,,hiarn,"Hiarn,",1294.87,1295.17,asr,26,1293.10,1303.85
-082124-054,,oie shoh cho hee,Oie shoh cho hee.,1311.16,1314.19,asr,64,1311.16,1314.41
-082124-055,,oh,Oh,1324.57,1325.14,asr,41,1319.92,1329.89
-082124-056,,oh,oh,1336.21,1336.45,asr,17,1335.97,1364.00
-082124-057,,cho,cho,1370.92,1371.58,asr,32,1366.27,1374.41
-082124-058,,garroo lheim nagh oo ta mee tayrn ayns oh,garroo lheim Nagh oo? Ta mee tayrn ayns. Oh,1377.91,1383.16,asr,59,1376.59,1383.29
-082124-059,,o,o.,1384.09,1384.12,asr,12,1384.06,1390.55
-082124-060,,oh hee oo,Oh hee oo.,1398.37,1400.50,asr,42,1398.16,1400.69
-082124-061,,oh,Oh,1414.57,1415.38,asr,75,1405.36,1415.60
-082124-062,,cha row eh,cha row eh,1426.00,1433.38,asr,48,1421.56,1435.10
-082124-063,,goll she criggyr awree vees shen as she kerraghey ny va,"goll. She, criggyr Awree vees shen, as she kerraghey ny va,",1451.11,1455.70,asr,69,1444.96,1455.89
-082124-064,,va ennym yn arrane shoh raa dorraghey son t'eh red beg gollrish yn fer,"va ennym yn arrane shoh raa dorraghey, son t'eh red beg gollrish yn fer",1455.64,1466.05,asr,92,1455.58,1466.24
-082124-065,,va'n kegeesh er dy henney agh gyn yn marranys beg ren mee jeh yioin,"va'n kegeesh er dy henney, agh gyn yn marranys beg ren mee jeh yioin.",1466.05,1469.50,asr,95,1465.84,1469.72
-082124-066,,ta kuse dy gheiney as kuse dy chirree loghtyn ayns soalt,Ta kuse dy gheiney as kuse dy chirree loghtyn ayns soalt,1470.40,1473.40,asr,95,1470.19,1473.59
-082124-067,,ooilley cooidjagh ta daa chione as feed ayns yn toalt as tree feed as daa-yeig,ooilley cooidjagh. Ta daa chione as feed ayns yn toalt as tree feed as daa-yeig.,1473.97,1478.62,asr,93,1473.76,1478.75
-082124-068,,cooid cree loghtyn t'ayn as deiney,"Cooid cree loghtyn t'ayn as deiney,",1479.13,1481.86,asr,95,1478.92,1481.99
-082124-069,,as reeshtagh ta kuse dy gheiney as kuse dy chirree loghtyn ayns soalt,as reeshtagh. Ta kuse dy gheiney as kuse dy chirree loghtyn ayns soalt,1482.73,1487.11,asr,95,1482.52,1487.27
-082124-070,,ooilley cooidjagh ta daa chione as feed as yn toalt as tree feed as daa-yeig cooid cree loghtyn t'ayn as deiney,"ooilley cooidjagh. Ta daa chione as feed, as yn toalt as tree feed as daa-yeig. Cooid cree loghtyn t'ayn as deiney.",1487.77,1495.03,asr,94,1487.56,1495.16
-082124-071,,well ta credjal dy vel fys ayd cur post-l da jamys jeheiney she jamys jeheiney ec mayd polt my ta'n er my,"Well, ta credjal dy vel fys ayd cur post-l da Jamys Jeheiney. She Jamys Jeheiney ec mayd polt my ta'n er my",1496.17,1501.69,asr,85,1496.05,1501.85
-082124-072,,screeu raa dorraghey ec toshiaght yn chaghteraght sheeyntoose,screeu raa dorraghey ec toshiaght yn chaghteraght sheeyntoose,1502.29,1527.46,asr,87,1502.08,1527.71
-082124-073,,was a strange thing ta doo kinstal,was a strange thing ta doo. Kinstal.,1542.64,1546.45,asr,58,1542.61,1546.64
-082124-074,,streng,Streng,1553.35,1553.89,asr,13,1550.89,1554.68
-082124-075,,shoulder,Shoulder.,1559.89,1560.43,asr,16,1559.68,1563.95
-082124-076,,abbyr shen haink yn nah joarey,Abbyr shen. Haink yn nah joarey,1571.89,1582.21,asr,58,1571.62,1582.37
-082124-077,,simon syn un for you i hug,Simon syn un for you. I hug,1584.13,1599.31,asr,58,1583.77,1599.59
-082124-078,,mean ayns way down ny lhie reddyn ny sleih aym ec yn ard y shiaull,mean ayns way down ny lhie reddyn ny sleih aym ec yn ard y shiaull.,1600.18,1606.69,asr,26,1599.91,1606.94
-082124-079,,dooyrt y,"Dooyrt y,",1620.55,1621.60,asr,38,1617.40,1621.79
-082124-080,,yn red back trag yn fer ny cheere shenn ny keayrt son foddey loungyn ayns shiu fastyr as y jiass as,"yn red back, trag, yn fer ny cheere shenn ny keayrt son foddey loungyn ayns shiu fastyr as y jiass. As",1626.34,1637.11,asr,61,1626.31,1637.27
-082124-081,,she,she,1657.48,1657.69,asr,81,1649.20,1661.96
-082124-082,,jerree,Jerree,1699.39,1699.84,asr,48,1699.24,1708.34
-082124-083,,spyrryd company angry sy blake,Spyrryd company Angry sy Blake.,1723.72,1740.73,asr,60,1723.72,1740.92
-082124-084,,vel shen,Vel shen?,1759.18,1760.26,asr,70,1749.19,1760.51
-082124-085,,she put a penny in the spot va shen liorish fin reeghyn nish quoi va'n manninagh,She put a penny in the spot va shen liorish Fin Reeghyn. Nish quoi va'n Manninagh?,1760.35,1765.54,asr,76,1760.11,1765.67
-082124-086,,the other keylid ny yn fouyr manninagh ruggit ayns sulby ayns hoght cheead jeig kiare as feed,The other Keylid ny yn fouyr Manninagh ruggit ayns Sulby ayns hoght cheead jeig Kiare as Feed,1773.28,1778.26,asr,88,1773.28,1778.42
-082124-087,,va ymmodee braaraghyn as shayraghyn echey agh she eshyn yn ynsaghey fir ny mast'oc va'n yrjid ec yn neuchadjin,"va ymmodee braaraghyn as shayraghyn echey, agh she eshyn yn ynsaghey fir ny mast'oc va'n yrjid ec yn neuchadjin.",1778.86,1784.26,asr,91,1778.65,1784.42
-082124-088,,dy jarroo v'eh toallee agglagh tra v'eh jees as feed v'eh shiaght traie shey oarlagh er ardjyn as un hoght as feed er trimmid as t'eh gra dy ren eh gaase ollagh ny,"Dy jarroo, v'eh toallee agglagh, tra v'eh jees as feed, v'eh shiaght traie shey oarlagh er ardjyn, as un hoght as feed er trimmid, as t'eh gra dy ren eh gaase ollagh ny",1784.89,1794.97,asr,95,1784.65,1795.13
-082124-089,,ta ny jees mee goll shen ve echey t'eh licklee dy re eshyn son dooinney syrjey sy theihll,ta ny jees mee goll shen ve echey. T'eh licklee dy re eshyn son dooinney syrjey sy theihll,1794.73,1800.49,asr,89,1794.73,1800.65
-082124-090,,ayns hoght cheead jeig daayeig as hie eh dys lunnin myr ayrn jeh taishbynys as tammylt giare lurg shen obbyr ayns perree rish,ayns hoght cheead jeig daayeig. As hie eh dys Lunnin myr ayrn jeh taishbynys as tammylt giare lurg shen obbyr ayns Perree rish,1801.33,1808.62,asr,92,1801.12,1808.78
-082124-091,,reayrtagh as hooar baase ayns shen as va oanluckit ayns hoght cheead jeig three-jeig as daeed,"reayrtagh, as hooar baase ayns shen, as va oanluckit ayns hoght cheead jeig three-jeig as daeed",1809.73,1815.88,asr,88,1809.52,1816.04
-082124-092,,my urryssagh jeh daa housane punt er y ve echey,"my urryssagh jeh daa housane punt er y ve echey,",1816.72,1820.56,asr,87,1816.51,1820.72
-082124-093,,as t'eh quaagh dy daink dooinney rish blein ny jees ny lurg ayns new york va jeeaghyn gollrish,as t'eh quaagh dy daink dooinney rish blein ny jees ny lurg ayns New York va jeeaghyn gollrish.,1821.01,1826.08,asr,96,1820.83,1826.27
-082124-094,,ta ymmodee sleih credjal dy re molteyrys urryssaght ta'n baase echey as nagh row eshyn agh coyrt villey hie er oanluckey ayns perree,Ta ymmodee sleih credjal dy re molteyrys urryssaght ta'n baase echey. As nagh row eshyn agh coyrt villey hie er oanluckey ayns Perree.,1827.13,1834.75,asr,93,1827.13,1834.94
-082124-095,,s'mie shen ta cailleeyn mouth vanninagh,"S'mie shen, ta cailleeyn mouth Vanninagh",1841.83,1844.80,asr,88,1841.83,1844.96
-082124-096,,kiaull veih shoh myr shoh v'eh ayn she,"kiaull veih shoh myr shoh v'eh ayn. She,",1845.64,2064.28,asr,97,1845.40,2064.56
-082124-097,,he was jeig as meeteil dys jeig va chenn liorish shoh myr shoh,he was jeig as meeteil dys jeig va chenn liorish shoh myr shoh,2064.52,2067.55,asr,87,2064.49,2067.74
-082124-098,,nish son shiaghtin ny jees ayns jamys jeheiney ta mee er ve lhaih magh skeeal enmyssit cha nee ynsaghey son y nollick,"nish, son shiaghtin ny jees ayns Jamys Jeheiney, ta mee er ve lhaih magh skeeal enmyssit Cha nee ynsaghey son y Nollick.",2068.72,2074.30,asr,94,2068.54,2074.46
-082124-099,,sy chied chabbal ren bannee mooar feedyn chellvane veih y fa nagh row mee er nakin rish ny shlee na feed blein as ren ad reaghey dy fardail ayns thie-lhionney,"Sy chied chabbal, ren bannee mooar feedyn chellvane veih y fa nagh row mee er nakin rish ny shlee na feed blein, as ren ad reaghey dy fardail ayns thie-lhionney",2074.72,2084.38,asr,91,2074.72,2084.57
-082124-100,,nish t'eh goll ny whaiyl er y varroose cooinaghtyn er y tra v'ad aeg as yn sleih va enney oc orroo shoh yn cooinaghtyn echey er dooinney enmyssit willie dooin,"nish. T'eh goll ny whaiyl er y varroose. Cooinaghtyn er y tra v'ad aeg as yn sleih va enney oc orroo. Shoh yn cooinaghtyn echey er dooinney enmyssit Willie Dooin,",2085.04,2093.26,asr,93,2084.83,2093.42
-082124-101,,cathal shey bwilleen sluggit as daa pint dy vainney dooyrt billy dooin rish,"Cathal shey, Bwilleen, Sluggit, as daa pint dy vainney. Dooyrt Billy dooin rish",2094.88,2100.46,asr,90,2094.70,2100.59
-082124-102,,yn inneen cooyl voayrd-coontee va danny tree-jeig,yn inneen cooyl voayrd-coontee Va Danny Tree-jeig.,2101.03,2104.66,asr,93,2100.82,2104.79
-082124-103,,t'ee goaill goaill goaill goaill goaill goaill goaill goaill,"T'ee goaill goaill goaill goaill goaill goaill, goaill goaill",2105.11,2108.44,asr,58,2104.93,2108.60
-082124-104,,veih aalin ta mee dy kinjagh goll dys y traa son y voir ynsaghey son dy akin kay,"veih aalin. Ta mee dy kinjagh goll dys y traa son y voir, ynsaghey son dy akin kay.",2109.19,2115.04,asr,91,2108.98,2115.20
-082124-105,,va billy dooin dy kinjagh goll dys y chapp son y voghrey gys y neesht agh va billy dooin blein dy eash,"Va Billy dooin dy kinjagh goll dys y chapp son y voghrey gys y neesht, agh va Billy dooin blein dy eash,",2115.88,2121.82,asr,93,2115.67,2121.95
-082124-106,,as billy dooin ren mee bunnys jarrood,"as Billy dooin. Ren mee bunnys jarrood,",2123.17,2125.42,asr,93,2123.02,2125.55
-082124-107,,peesh vie dy aile as va shen eh,"Peesh vie dy aile, as va shen eh,",2126.02,2129.35,asr,94,2125.81,2129.51
-082124-108,,hug bannee yn ennym er as roish jerrey yn laa va billy dooin mainshter peesh vie dy,"hug bannee yn ennym er. As roish jerrey yn laa va Billy dooin, Mainshter. Peesh vie dy",2129.86,2134.60,asr,91,2129.62,2134.76
-082124-109,,kiart myr shen as choud's v'eh bio v'eh mainshter peesh vie dy gholl,"kiart myr shen, as choud's v'eh bio, v'eh mainshter. Peesh vie dy gholl,",2135.68,2140.33,asr,91,2135.47,2140.52
-082124-110,,ta eer mooar as danny gra mainshter peesh vie ta,"Ta eer mooar, as Danny gra, Mainshter. Peesh vie, ta",2141.32,2144.23,asr,85,2141.14,2144.42
-082124-111,,vuc rish oirr ny saggyrt ny skeerey ghow shin toshiaght dy ghra mainshter peesh vie dy aile vuc fy-yerrey,"vuc rish oirr ny saggyrt ny skeerey. Ghow shin toshiaght dy ghra, Mainshter. Peesh vie dy aile vuc. Fy-yerrey",2144.59,2151.19,asr,87,2144.56,2151.35
-082124-112,,hooar mee dooin blein dy eash as cummal ec y thie marish e voir,hooar mee dooin blein dy eash as cummal ec y thie marish e voir.,2152.30,2156.68,asr,86,2151.94,2156.81
-082124-113,,lhisagh ee ceau eh magh va ayr ta mee dy mennick gra,"Lhisagh ee ceau eh magh, va Ayr, ta mee dy mennick gra,",2157.76,2160.97,asr,90,2157.61,2161.10
-082124-114,,lhisagh eh geddyn doodee daa cheayn cloie follaghey,Lhisagh eh geddyn doodee daa cheayn. Cloie follaghey,2161.48,2164.66,asr,70,2161.27,2164.82
-082124-115,,oo gra agh eisht hooar mooar phillie dooin baase,"oo gra, Agh eisht hooar mooar Phillie dooin baase,",2165.59,2169.40,asr,92,2165.59,2169.53
-082124-116,,as roish my row ee marroo shiaghtin va doodee ec billy dy jarroo as ren ee garraghey stiagh sy thie marish billy dooin,"as roish my row ee marroo shiaghtin, va doodee ec Billy dy jarroo, as ren ee garraghey stiagh sy thie marish Billy dooin,",2169.82,2176.42,asr,95,2169.64,2176.61
-082124-117,,doardee as mooar bannee mee tree feed ec chooid sloo,"doardee as mooar. Bannee. Mee tree feed ec chooid sloo,",2177.23,2180.92,asr,85,2177.02,2181.08
-082124-118,,ren bannee as jimmee soie er balley phillie dooin v'ad feeu er phillie dooin,"ren bannee, as Jimmee soie er Balley Phillie dooin. V'ad feeu er Phillie dooin",2181.55,2185.84,asr,84,2181.34,2185.97
-082124-119,,oo fakin yn doodee echey va billy dooin croo cheet thie ec yn traa cheddin,oo fakin yn doodee echey. Va Billy dooin croo cheet thie ec yn traa cheddin.,2186.41,2191.75,asr,92,2186.23,2191.88
-082124-120,,jeih minnid dys shey v'eh geddyn as y varroose cheddin dagh laa,Jeih minnid dys shey v'eh geddyn as y varroose cheddin dagh laa.,2192.29,2195.95,asr,91,2192.08,2196.08
-082124-121,,ta mummig gra dy vel ee tree feed as bannee,Ta Mummig gra dy vel ee tree feed as bannee.,2197.18,2199.82,asr,91,2197.00,2199.98
-082124-122,,ta jishag gra nagh vel eh veg smoo na queig-jeig as daeed as jimmee,Ta Jishag gra nagh vel eh veg smoo na queig-jeig as daeed. As Jimmee.,2200.69,2204.47,asr,95,2200.48,2204.63
-082124-123,,ta shen foast bleeantyn shinney na billy as bannee queig-jeig as jimmee foddee feed as bannee,"Ta shen foast bleeantyn shinney na Billy as bannee. Queig-jeig, as Jimmee. Foddee feed as bannee.",2205.13,2211.61,asr,92,2204.95,2211.77
-082124-124,,cha row veih'n chiarn agh kiare bleeaney shinney na bannee,Cha row veih'n Chiarn agh kiare bleeaney shinney na bannee.,2212.27,2215.54,asr,92,2212.27,2215.67
-082124-125,,agh va fys ec danny cha row treishteil echey,Agh va fys ec Danny. Cha row treishteil echey,2216.02,2219.17,asr,86,2215.84,2219.33
-082124-126,,veih goll magh marish va,veih goll magh marish. Va,2219.74,2222.56,asr,96,2219.56,2222.75
-082124-127,,feed blein dy eash as va daa wheeyl bree echey,feed blein dy eash as va daa wheeyl bree echey,2223.37,2226.52,asr,95,2223.16,2226.68
-082124-128,,cre va feallagh phillie dooin cha row wheesh dowill cadjin echey,cre va feallagh Phillie dooin. Cha row wheesh dowill cadjin echey.,2227.42,2231.29,asr,90,2227.21,2231.45
-082124-129,,bad nish as jimmee hooar billy doonaght sy varroose,"Bad nish, as Jimmee. Hooar Billy doonaght sy varroose.",2232.49,2235.88,asr,74,2232.43,2236.04
-082124-130,,hooar y doodee echey as ny yei cha row ad kiart eddyr as jimmee,"Hooar y doodee echey, as ny yei, cha row ad kiart eddyr. As Jimmee.",2236.39,2241.10,asr,92,2236.18,2241.23
-082124-131,,cha row as bannee cha row ee shen edyr,"Cha row, as bannee. Cha row ee shen edyr.",2241.58,2244.88,asr,91,2241.37,2245.01
-082124-132,,ec y chooid sloo cha row ee beg shinney na billy dooin,"Ec y chooid sloo, cha row ee beg shinney na Billy dooin.",2245.69,2248.51,asr,95,2245.51,2248.64
-082124-133,,cha row eh ny doodee agh cha row eh ny ny smoo,"Cha row eh ny doodee, agh cha row eh ny ny smoo,",2249.29,2252.29,asr,92,2248.87,2252.48
-082124-134,,ny ben ben eirinagh stoamey as veih cummal well,"ny ben ben eirinagh stoamey as veih cummal. Well,",2253.28,2259.37,asr,86,2253.10,2259.41
-082124-135,,ta'n jees oc garey as shooyl seose y raad,ta'n jees oc garey as shooyl seose y raad.,2260.45,2262.73,asr,94,2260.24,2262.89
-082124-136,,ren bannee as jimmee feeu va daa mea lioree,"Ren bannee, as Jimmee feeu. Va daa mea lioree.",2263.36,2266.63,asr,81,2263.15,2266.79
-082124-137,,va bun yn ard eck va poagey laue yesh you are,"Va bun yn ard eck, va poagey laue yesh. You are.",2267.14,2270.92,asr,81,2266.96,2271.11
-082124-138,,ren oo garey bannee as jimmee fastyr mie vainshter peesh vie dy aile as jimmee,"Ren oo garey? Bannee? As Jimmee. Fastyr mie, Vainshter. Peesh vie dy aile. As Jimmee.",2271.61,2277.97,asr,89,2271.61,2278.10
-082124-139,,fastyr mie vainshter peesh vie dy aile,"Fastyr mie, Vainshter. Peesh vie dy aile,",2278.72,2281.03,asr,92,2278.51,2281.07
-082124-140,,as bannee ren ad lheim jeh'n fo as roie er-chea,as bannee. Ren ad lheim jeh'n fo as roie er-chea.,2281.51,2284.90,asr,85,2281.33,2285.09
-082124-141,,cheayll ad billie dooin tar shiu back ayns shoh,Cheayll ad Billie dooin. Tar shiu back ayns shoh.,2285.62,2288.47,asr,89,2285.41,2288.63
-082124-142,,lhig dooin ny jean boirey mychione oc son william ren oo,Lhig dooin ny jean boirey mychione oc. Son William ren oo.,2289.25,2293.24,asr,88,2289.22,2293.43
-082124-143,,cha nel ad agh guillyn beggey graih yee orroo,Cha nel ad agh guillyn beggey. Graih Yee orroo.,2293.72,2296.87,asr,95,2293.72,2297.03
-082124-144,,ren bannee as jimmee roie as garaghtee,Ren bannee as jimmee roie as garaghtee.,2297.47,2299.51,asr,92,2297.26,2299.70
-082124-145,,cheayll ad doodee phillie dooin reesht guillyn beggey roie er chea cha nel ad feeu geiyrt,Cheayll ad doodee Phillie dooin reesht. Guillyn beggey. Roie er chea. Cha nel ad feeu geiyrt.,2300.02,2306.05,asr,94,2299.81,2306.09
-082124-146,,s'mie shen neemayd clashtyn tooilley as yn skeeal shen yn chiaghtin shoh cheet,S'mie shen. Neemayd clashtyn tooilley as yn skeeal shen Yn chiaghtin shoh cheet.,2308.27,2311.81,asr,92,2308.06,2312.00
-082124-147,,ta nish kiaull veih'n affrick short story about,Ta nish kiaull veih'n Affrick. Short Story about,2312.11,2314.93,asr,80,2312.11,2315.12
-082124-148,,the s'mie,the s'mie,2468.38,2537.23,asr,59,2468.38,2578.37
-082124-149,,hie shen she ta ny reewnyn myr shen as va'n arrane enmyssit claare ratchal,hie shen. She. Ta ny reewnyn myr shen. As va'n arrane enmyssit Claare ratchal.,2578.00,2582.17,asr,85,2577.97,2582.36
-082124-150,,nish hug mee shilley er adrian cain yn chiaghtin shoh dy gheddyn magh vel eh geaishtagh rish jiass,"Nish hug mee shilley er Adrian Cain, yn chiaghtin shoh dy gheddyn magh. Vel eh geaishtagh rish jiass?",2582.80,2587.63,asr,92,2582.59,2587.85
-082124-151,,fastyr mie ghooinney fastyr mie as gys t'eh hene braew braew uss ta mee,"Fastyr mie, ghooinney, fastyr mie. As gys t'eh hene braew braew uss. Ta mee,",2589.04,2593.09,asr,78,2588.83,2593.31
-082124-152,,cha nel mee gaccan ansherbee c'red t'ou er n'yannoo yn chiaghtin shoh,Cha nel mee gaccan. Ansherbee. C'red t'ou er n'yannoo yn chiaghtin shoh?,2593.72,2597.05,asr,87,2593.72,2597.24
-082124-153,,yn shiaghtin shoh ta mee er ve beggan,Yn shiaghtin shoh ta mee er ve beggan,2597.62,2600.05,asr,92,2597.41,2600.30
-082124-154,,er tarroogh yn chiaghtin shoh shen eh ta mee er ve gynsaghey gaelg t'ou toiggal ta mee er ve,er tarroogh yn chiaghtin shoh. Shen eh. Ta mee er ve gynsaghey Gaelg. T'ou toiggal. Ta mee er ve,2600.77,2606.68,asr,93,2600.77,2606.90
-082124-155,,lesh shilley er my ta mee er ve goll magh marish my vac orry as,"lesh shilley er, my ta mee er ve goll magh marish my vac, Orry, as",2607.22,2613.58,asr,88,2607.19,2613.77
-082124-156,,yeah shen eh son y chooid smoo just gobbraghey as,"yeah, shen eh, son y chooid smoo, just gobbraghey as",2614.09,2617.33,asr,86,2614.06,2617.52
-082124-157,,cur shilley er my lughtthie quoi t'ou er loayrt rish yn chiaghtin shoh,cur shilley er my lughtthie. Quoi t'ou er loayrt rish yn chiaghtin shoh?,2617.84,2622.16,asr,92,2617.66,2622.38
-082124-158,,ta mee loayrt rish my vummig ta mee loayrt rish my ven,"Ta mee loayrt rish my vummig, ta mee loayrt rish my ven,",2623.15,2626.87,asr,96,2622.94,2627.06
-082124-159,,as ta mee loayrt rish,as ta mee loayrt rish,2627.44,2629.57,asr,92,2627.23,2629.67
-082124-160,,orry my vac as ta mee er ve loayrt rhyt,"Orry, my vac, as ta mee er ve loayrt rhyt",2630.50,2632.99,asr,91,2630.29,2633.15
-082124-161,,urree er loayrt rhyts yn shiaghtin shoh,"urree er loayrt rhyts. Yn shiaghtin shoh,",2634.55,2636.80,asr,76,2634.31,2636.99
-082124-162,,ta er ve loayrt rhym gyn dooyt erbee as t'eh er ve loayrt rhym ayns gaelg as ayns baarle as ta mee er ve loayrt rish ayns gaelg t'ou toiggal jus gaelg as,"ta er ve loayrt rhym gyn dooyt erbee, as t'eh er ve loayrt rhym ayns Gaelg as ayns Baarle, As ta mee er ve loayrt rish ayns Gaelg. T'ou toiggal jus Gaelg As",2637.52,2646.22,asr,87,2637.28,2646.38
-082124-163,,ta mee loayrt rhyt ayns gaelg as ta mee er ve loayrt rish my ven ayns gaelg as baarle,"ta mee loayrt rhyt ayns Gaelg, as ta mee er ve loayrt rish my ven ayns Gaelg as Baarle",2646.97,2652.28,asr,95,2646.76,2652.50
-082124-164,,as my vummig well ta mee er ve loayrt ree ayns baarle son y chooid smoo as loayrt rish gobbal yn chiaghtin shoh bwooise da jee cha nel mee er ve loayrt rish gobbal,"as my vummig. Well, ta mee er ve loayrt ree ayns Baarle son y chooid smoo, as loayrt rish gobbal yn chiaghtin shoh, Bwooise da Jee. Cha nel mee er ve loayrt rish gobbal.",2652.85,2662.72,asr,93,2652.64,2663.21
-082124-165,,well as loayrt rish spainagh ram speinyn ghooinney,"Well, as loayrt rish Spainagh, ram speinyn ghooinney,",2663.56,2667.70,asr,83,2663.53,2667.89
-082124-166,,as ta mee er ve loayrt roo yn chiaghtin shoh gyn dooyt erbee aym sy jiass ansherbee,"as ta mee er ve loayrt roo yn chiaghtin shoh, gyn dooyt erbee aym sy jiass. Ansherbee,",2668.21,2673.22,asr,92,2668.00,2673.44
-082124-167,,as loayrt rish butty ghoolish yn shiaghtin,as loayrt rish butty Ghoolish Yn shiaghtin,2673.79,2676.01,asr,82,2673.58,2676.20
-082124-168,,ta mee er ve loayrt rish,"ta mee er ve loayrt rish,",2678.35,2679.79,asr,92,2677.18,2679.95
-082124-169,,t'ee ny ghaa ansherbee shen kiart as row monney symoil oc cha row cha nel monney,"T'ee ny ghaa. Ansherbee, shen kiart. As row monney symoil oc? Cha row, Cha nel monney",2680.60,2686.30,asr,87,2680.60,2686.52
-082124-170,,ec ny boteilyn t'ou toiggal cha nel monney oc troggal eh geaishtagh rish yn radio yn chiaghtin shoh ta mee er ve,"ec ny boteilyn t'ou toiggal, Cha nel monney oc. Troggal eh geaishtagh rish yn radio. Yn chiaghtin shoh ta mee er ve,",2687.41,2693.20,asr,87,2687.20,2693.30
-082124-171,,ta mee er ve geaishtagh rish yn radio ta mee er ve geaishtagh rish radio vannin gyn dooyt erbee ta mee er ve geaishtagh rhyt,Ta mee er ve geaishtagh rish yn radio. Ta mee er ve geaishtagh rish Radio Vannin gyn dooyt erbee. Ta mee er ve geaishtagh rhyt,2694.07,2700.79,asr,93,2693.41,2700.98
-082124-172,,er radio vannin as rish bob carswell er radio vannin as ta mee er ve geaishtagh rish ram sleih radio vannin cre ny claareyn share lhiat radio well,"er Radio Vannin as rish Bob Carswell er Radio Vannin, As ta mee er ve geaishtagh rish ram sleih Radio Vannin. Cre ny claareyn? Share lhiat Radio? Well,",2701.33,2712.13,asr,94,2701.12,2712.38
-082124-173,,share lhiam ram stoo er yn radio radio vannin well share lhiam gyn dooyt erbee,"share lhiam ram stoo er yn radio, Radio Vannin. Well share lhiam gyn dooyt erbee.",2712.49,2716.84,asr,91,2712.28,2717.06
-082124-174,,t'eh just red yindyssagh traa dy liooar moghrey jedoonee as s'mie lhiam geaishtagh rish,"T'eh just red yindyssagh traa dy liooar, Moghrey Jedoonee. As s'mie lhiam geaishtagh rish",2717.80,2724.34,asr,95,2717.56,2724.44
-082124-175,,radio vannin as er radio kiare s'mie lhiam geaishtagh rish yn,"Radio Vannin as er radio kiare. S'mie lhiam, geaishtagh rish yn",2726.53,2730.19,asr,95,2726.29,2730.38
-082124-176,,radio kiare vel oo er n'eaishtagh rish kiaull erbee yn shiaghtin shoh well ta mee,"Radio kiare. Vel oo er n'eaishtagh rish kiaull erbee yn shiaghtin shoh? Well ta mee,",2730.64,2735.77,asr,85,2730.49,2735.99
-082124-177,,ta mee er ve geaishtagh rish kiaull just er yn radio son yn chooid smoo as ayns my gleashtan shen eh ta mee er ve geaishtagh rish kiaull ayns my gleashtan ta mee er ve geaishtagh rish,"ta mee er ve geaishtagh rish kiaull, just er yn radio, son yn chooid smoo, As ayns my gleashtan. Shen eh. Ta mee er ve geaishtagh rish kiaull ayns my gleashtan. Ta mee er ve geaishtagh rish",2736.64,2746.30,asr,91,2736.46,2746.46
-082124-178,,davis ayns dy jarroo cha nel mee geaishtagh rish,Davis. Ayns dy jarroo. Cha nel mee geaishtagh rish.,2748.07,2751.04,asr,96,2747.53,2751.23
-082124-179,,cha mie lhiam jiass monney agh s'mie lhiam s'mie lhiam,"Cha mie lhiam jiass monney, Agh s'mie lhiam, S'mie lhiam,",2753.08,2756.83,asr,73,2752.90,2757.08
-082124-180,,t'eh yindyssagh as cre mychione,"t'eh yindyssagh, As cre mychione?",2757.88,2760.28,asr,86,2757.88,2760.47
-082124-181,,cha nel mee er ve geaishtagh ree rish tammylt nish ghooinney,Cha nel mee er ve geaishtagh ree rish tammylt nish ghooinney.,2761.45,2765.20,asr,94,2761.45,2765.42
-082124-182,,well s'mie lhiam rouyr vel oo er nakin yn fillym noa stiurit ec quincey smoo-jee jeh,"Well, s'mie lhiam rouyr, Vel oo er nakin yn fillym noa stiurit ec Quincey? Smoo-jee jeh",2766.73,2772.10,asr,79,2766.52,2772.32
-082124-183,,jeh cha nel mee er nakin shen vel oo er nakin eh tra honnick mee shen,jeh. Cha nel mee er nakin shen. Vel oo er nakin eh tra honnick mee shen,2773.24,2777.74,asr,94,2773.03,2777.93
-082124-184,,yn chiaghtin shoh chaie well by vie lhiam shen y yannoo gyn dooyt erbee s'mie lhiam jeeaghyn er fillymyn agh cha nel monney tra aym's son shen nish t'ou toiggal,"yn chiaghtin shoh chaie. Well by vie lhiam shen y yannoo, gyn dooyt erbee. S'mie lhiam jeeaghyn er fillymyn, agh cha nel monney tra aym's son shen. Nish t'ou toiggal,",2778.07,2788.45,asr,94,2778.04,2788.70
-082124-185,,ta mee toiggal tra va mee ayns molter honnick mee coontey,ta mee toiggal. Tra va mee ayns Molter honnick mee coontey,2788.54,2791.24,asr,85,2788.30,2791.43
-082124-186,,feer chooyl dooyrt eh,"feer chooyl, dooyrt eh,",2795.17,2797.39,asr,79,2794.93,2797.55
-082124-187,,un credjal shen ghooinney vel oo cordail rish,Un credjal shen ghooinney. Vel oo cordail rish?,2798.41,2801.05,asr,89,2798.32,2801.21
-082124-188,,cha nel mee cordail rhyt as cha nel mee cordail rish cliant eastwood noadyr ghooinney ayns y,"Cha nel mee cordail rhyt, as cha nel mee cordail rish Cliant Eastwood noadyr. Ghooinney ayns y.",2802.01,2807.95,asr,91,2801.83,2808.17
-082124-189,,c'red ta cooyl c'red ta cooyl well ta mish gyn dooyt erbee as well ta'n gaelg cooyl gyn dooyt erbee,"C'red ta cooyl? C'red ta cooyl? Well, ta mish gyn dooyt erbee. As well, ta'n Gaelg cooyl gyn dooyt erbee,",2808.91,2815.69,asr,89,2808.70,2815.91
-082124-190,,as giu campari as giu drambuie,As giu campari as giu drambuie,2816.23,2819.62,asr,83,2816.02,2819.84
-082124-191,,erskyn towse giu drambuie loayrt gaelg geaishtagh rish,"erskyn towse, Giu drambuie loayrt Gaelg geaishtagh rish",2821.18,2827.00,asr,83,2820.97,2827.16
-082124-192,,goll dys yn albert cre mychione daunsey,goll dys yn Albert. Cre mychione daunsey?,2829.22,2832.85,asr,95,2828.98,2833.07
-082124-193,,cha nel cha nel adsyn agh ta mish jannoo eh ansherbee gyn dooyt erbee,"Cha nel, Cha nel, adsyn agh ta mish jannoo eh. Ansherbee, gyn dooyt erbee,",2833.87,2839.27,asr,95,2833.66,2839.49
-082124-194,,gyn kiaull erbee but foddee oo ta mee er nakin sleih elley ramsey as t'eh jeeaghyn,gyn kiaull erbee. But foddee oo. Ta mee er nakin sleih elley Ramsey as t'eh jeeaghyn,2839.84,2844.01,asr,87,2839.60,2844.20
-082124-195,,agh mish cha nel mish kiaull as mish daunsin,agh mish. Cha nel. Mish kiaull as mish daunsin.,2844.67,2847.37,asr,84,2844.46,2847.62
-082124-196,,well gura mie ayd son loayr ayms oo ghooinney ny veg t'eh yindyssagh loayrt rhyt ghooinney,"Well, gura mie ayd, son loayr ayms oo ghooinney ny veg. T'eh yindyssagh loayrt rhyt ghooinney.",2848.09,2852.50,asr,72,2848.06,2852.75
-082124-197,,s'mie shen son yn glenneyder adrian cain,S'mie shen son yn glenneyder. Adrian Cain.,2853.67,2856.43,asr,91,2853.67,2856.62
-082124-198,,nish kiaull liorish between sound,"Nish, Kiaull liorish between sound",2856.97,2859.16,asr,85,2856.76,2859.35
-082124-199,,eh goll eh goll lhiattey da'n bee phobble goll eddyr ny,"eh, Goll eh, Goll lhiattey da'n bee phobble goll eddyr. Ny",2880.79,2889.88,asr,49,2880.79,2893.52
-082124-200,,dooyrt eh,dooyrt eh.,2949.40,3033.37,asr,71,2949.19,3037.43
-082124-201,,home,Home.,3039.64,3039.76,asr,35,3037.36,3040.13
-082124-202,,oh,"Oh,",3041.89,3041.95,asr,36,3041.77,3044.57
-082124-203,,s'mie shen as myr shoh liorish between clash,"s'mie shen, as myr shoh liorish between clash.",3045.55,3049.57,asr,87,3045.55,3049.73
-082124-204,,well ta shin bunnys ec y jerrey jeh ram elley jeh jamys jeheiney as by vie lhiam cur my wooise da dy chooilley pheiagh ren geaishtagh rish y claare fastyr jiu as ta'n voish hooar shin yn argid,"Well, ta shin bunnys ec y jerrey jeh ram elley jeh Jamys Jeheiney, as by vie lhiam cur my wooise da dy chooilley pheiagh ren geaishtagh rish y claare fastyr jiu, as ta'n voish hooar shin yn argid",3050.26,3059.62,asr,93,3050.05,3059.81
-082124-205,,erjerrey shoh paart dy vucsaghey liorish billy my comish,erjerrey shoh paart dy vucsaghey liorish Billy my Comish.,3060.37,3063.46,asr,79,3060.16,3063.65
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+082124-s001,Speaker 1,jeeaghyn ayns dalby,jeeaghyn ayns Dalby.,,1.86,2.82,asr,56,1.86,2.82
+082124-s002,Speaker 2,radio vannin,Radio Vannin.,,4.88,5.45,asr,40,4.88,5.45
+082124-s003,Speaker 3,fastyr mie ooilley mish jamys as ta shiu geaishtagh rish jamys jeheiney claasaghyn gleck er radio vannin ec eddyr queig as she jeheiney,"Fastyr mie ooilley mish Jamys, As ta shiu geaishtagh rish Jamys Jeheiney Claasaghyn gleck er Radio Vannin ec eddyr queig, as she Jeheiney",,46.09,53.11,asr,87,46.09,53.11
+082124-s004,Speaker 3,ayns claare fastyr jiu bee skeet skeeallyn raaghyn dorraghey as nish geaishtagh rish kiaull veih nherin nalbin america marley as yn injey,"ayns claare fastyr jiu bee skeet skeeallyn raaghyn dorraghey, as nish geaishtagh rish kiaull veih Nherin, Nalbin, America, Marley, as yn Injey.",,53.53,60.22,asr,90,53.53,60.22
+082124-s005,Speaker 3,agh hoshiaght ooilley yn naight,"Agh hoshiaght ooilley yn naight,",,60.61,62.05,asr,96,60.61,62.05
+082124-s006,Speaker 3,ta meoiryn-shee vannin er chur raaue da paarantyn yn ellan,ta meoiryn-shee Vannin er chur raaue da paarantyn yn Ellan,,69.58,72.70,asr,57,69.58,72.70
+082124-s007,Speaker 3,jeanjee,Jeanjee.,,73.35,73.74,asr,79,73.35,73.74
+082124-s008,Speaker 3,shickyr dy vel fys eu c'raad ta nyn gloan,Shickyr dy vel fys eu c'raad ta nyn gloan.,,73.74,76.08,asr,96,73.74,76.08
+082124-s009,Speaker 3,hie fys cur er ny meoiryn shee dys thie ayns jiass yn ellan yn chiaghtin shoh reddyn mysh jeih as feed dy ollee echey,Hie fys cur er ny meoiryn shee dys thie ayns jiass yn Ellan Yn chiaghtin shoh reddyn mysh jeih as feed dy ollee echey.,,77.01,83.40,asr,91,77.01,83.40
+082124-s010,Speaker 3,fardail guinness,Fardail Guinness.,,83.67,84.48,asr,57,83.67,84.48
+082124-s011,Speaker 3,baarantyn dooyrt ny meoiryn shee dy row alcoal goll echey sy thie as dy row jeant er,"Baarantyn, dooyrt ny meoiryn, Shee dy row alcoal goll echey sy thie as dy row jeant er.",,84.99,90.75,asr,91,84.99,90.75
+082124-s012,Speaker 3,she ratcheyder t'ee t'ee conor,"She ratcheyder t'ee, t'ee, Conor.",,92.00,93.47,asr,71,92.00,93.47
+082124-s013,Speaker 3,cummins t'ou cheet dy ve yn chied charrey jeh shirveish-lheeys new york ta shen dy ghra jones ambulance,"Cummins t'ou cheet dy ve yn chied charrey jeh Shirveish-lheeys New York, ta shen dy ghra, Jones Ambulance.",,93.47,99.53,asr,67,93.47,99.53
+082124-s014,Speaker 3,ta caarjyn shirveish-lheeys new york ny shalee noa va currit er bun yn vee shoh as she cummins ta fer toshee yn lunney liorish cur jeih punt,"Ta caarjyn Shirveish-lheeys New York ny shalee noa va currit er bun yn vee shoh, as she cummins ta fer toshee yn lunney liorish cur jeih punt.",,100.22,108.28,asr,29,100.22,108.28
+082124-s015,Speaker 3,foddee peiagh erbee goaill ayrn ayns ynsagh spooilley'n sauail bunneydagh er yn ellan,Foddee peiagh erbee goaill ayrn ayns ynsagh spooilley'n sauail bunneydagh er yn Ellan.,,108.44,112.81,asr,42,108.44,112.81
+082124-s016,Speaker 3,cummins dy vel shirveish lheeys eoin lane anoayl da,Cummins dy vel Shirveish Lheeys Eoin lane anoayl da,,113.66,116.69,asr,50,113.66,116.69
+082124-s017,Speaker 3,skeeal ny hemshyr tannee eh feayr as bodjallagh noght as frassyn sniaghtee er y thalloo as,"skeeal ny hemshyr, tannee eh feayr as bodjallagh noght as frassyn sniaghtee er y thalloo, as",,128.44,133.03,asr,93,128.44,133.03
+082124-s018,Speaker 3,she kiare keim tempreilys stoyl jiu as she un cheim vees yn tempreilys stiurey noght,"she kiare keim tempreilys stoyl jiu, as she un cheim vees yn tempreilys stiurey noght.",,133.45,138.61,asr,94,133.45,138.61
+082124-s019,Speaker 3,bee eh red beg stoyl mairagh as geay neear ass as frassyn erlheh ayn,"Bee eh red beg stoyl mairagh, as geay neear ass as frassyn erlheh ayn.",,139.27,143.14,asr,93,139.27,143.14
+082124-s020,Speaker 3,y ghrian dy lhie mysh jeih minnid er dy henney as irree eer ec,"Y ghrian dy lhie mysh jeih minnid er dy henney, As irree eer ec",,143.62,148.24,asr,96,143.62,148.24
+082124-s021,Speaker 3,un vinnid lurg hoght moghrey mairagh,un vinnid lurg hoght moghrey mairagh.,,149.32,151.15,asr,96,149.32,151.15
+082124-s022,Speaker 1,cha nel,Cha nel.,,253.95,254.49,asr,20,253.95,254.49
+082124-s023,Speaker 3,ta,Ta.,,391.60,391.75,asr,82,391.60,391.75
+082124-s024,Speaker 3,s'mie shen,S'mie shen.,,391.87,392.56,asr,96,391.87,392.56
+082124-s025,Speaker 3,she bioghey vees shen,She bioghey vees shen.,,392.56,393.88,asr,92,392.56,393.88
+082124-s026,Speaker 3,as va ny karran enmyssit bill hart spooilley as as v'eh magnus,"As va ny karran enmyssit Bill Hart spooilley, as, as v'eh Magnus.",,393.97,397.51,asr,88,393.97,397.51
+082124-s027,Speaker 3,my ta shiu geearree geaishtagh rish y raa ny s'mie lhiat foddee shiu cur post-l da jamys jeheiney,"My ta shiu geearree geaishtagh rish y raa ny s'mie lhiat, foddee shiu cur post-l da Jamys Jeheiney.",,398.05,403.03,asr,90,398.05,403.03
+082124-s028,Speaker 3,she jamys jeheiney ec manx nethin enmyssil as screeu kiaull ec toshiaght yn chaghteraght,She Jamys Jeheiney ec Manx Nethin enmyssil as screeu kiaull ec toshiaght yn chaghteraght.,,403.33,408.88,asr,88,403.33,408.88
+082124-s029,Speaker 3,nish dagh shiaghtin ayns jamys jeheiney ta mee jannoo spooneraght jeh yioin as shegin diu as goaill tastey jeh kegeesh er dy henney,"Nish dagh shiaghtin ayns Jamys Jeheiney, ta mee jannoo spooneraght jeh yioin, as shegin diu as goaill tastey jeh kegeesh er dy henney.",,416.86,423.46,asr,95,416.86,423.46
+082124-s030,Speaker 3,ayns ynnyd mac peepal dooyrt mee pat mee jeant mooar dy chooilley pheiagh ren clashtyn shen as freayll-jee ny cleayshyn birragh son dy bee fer elley ain yn chiaghtin shoh,"Ayns ynnyd Mac Peepal, dooyrt mee, Pat mee jeant mooar dy chooilley pheiagh ren clashtyn shen, as freayll-jee ny cleayshyn birragh, son dy bee fer elley ain yn chiaghtin shoh.",,423.49,432.79,asr,94,423.49,432.79
+082124-s031,Speaker 3,my ta shiu gra dy vel shiu er chlashtyn eh cur shiu post albert jamys jeheiney,"My ta shiu gra dy vel shiu er chlashtyn eh, Cur shiu post Albert, Jamys Jeheiney.",,433.39,436.96,asr,91,433.39,436.96
+082124-s032,Speaker 3,she jamys jeheiney ec manx yn enmys ell screeu spooneraght ec toshiaght yn chaghteraghteraght,She Jamys Jeheiney ec Manx yn enmys Ell Screeu spooneraght ec toshiaght yn Chaghteraghteraght,,437.23,442.63,asr,84,437.23,442.63
+082124-s033,Speaker 1,va doo t'ee goll,"Va doo, t'ee goll",,474.92,477.17,asr,46,474.92,477.17
+082124-s034,Speaker 1,eh,eh.,,487.79,487.85,asr,19,487.79,487.85
+082124-s035,Speaker 1,goaill man di,"Goaill man di,",mixed,488.60,490.58,asr,40,488.60,490.58
+082124-s036,Speaker 1,rut lang goaill di,rut lang goaill di.,mixed,492.38,495.20,asr,57,492.38,495.20
+082124-s037,Speaker 1,son,son,,521.15,521.27,asr,17,521.15,521.27
+082124-s038,Speaker 1,the Manx is.,the Manx is.,en,526.80,529.95,asr,50,526.80,529.95
+082124-s039,Speaker 1,oh,Oh,,544.51,544.60,asr,30,544.51,544.60
+082124-s040,Speaker 1,I will drink from the,I will drink from the,en,545.87,546.79,asr,,545.87,546.79
+082124-s041,Speaker 1,cup,cup,en,550.66,550.90,asr,,550.66,550.90
+082124-s042,Speaker 1,tra t'eh er ve ayns purt ny hinshey magher,tra t'eh er ve ayns Purt ny Hinshey Magher,,567.69,569.28,asr,85,567.69,569.28
+082124-s043,Speaker 1,track,Track.,,687.97,688.12,asr,17,687.97,688.12
+082124-s044,Speaker 1,I can keep my eyes on you,I can keep my eyes on you,en,688.70,689.96,asr,,688.70,689.96
+082124-s045,Speaker 1,gaelg,Gaelg?,,696.20,696.38,asr,42,696.20,696.38
+082124-s046,Speaker 1,oh,Oh,,706.15,706.21,asr,36,706.15,706.21
+082124-s047,Speaker 1,bee,bee.,,719.10,719.31,asr,51,719.10,719.31
+082124-s048,Speaker 1,ta skee mad,Ta skee mad,,724.16,725.42,asr,32,724.16,725.42
+082124-s049,Speaker 1,dys beemayd,dys beemayd.,,729.63,730.92,asr,21,729.63,730.92
+082124-s050,Speaker 3,s'mie shen shen gowdee as musterat,"S'mie shen, shen, gowdee as musterat.",,746.53,748.57,asr,78,746.53,748.57
+082124-s051,Speaker 3,va,Va.,,748.72,748.78,asr,82,748.72,748.78
+082124-s052,Speaker 3,te ollee carn,Te ollee Carn.,,748.78,749.68,asr,75,748.78,749.68
+082124-s053,Speaker 3,well she yn trass laa jerrey geuree t'ayn jiu,Well she yn trass laa jerrey geuree t'ayn jiu.,,758.26,760.81,asr,94,758.26,760.81
+082124-s054,Speaker 3,shoh yn chiarroo laa jeig as daeed jeh'n phlane as ta tree feed as nane-jeig as daeed er dys jerrey ny bleeaney,"Shoh yn chiarroo laa jeig as daeed jeh'n phlane, as ta tree feed as nane-jeig as daeed er dys jerrey ny bleeaney.",,761.32,767.44,asr,91,761.32,767.44
+082124-s055,Speaker 3,she sets y bun t'ayn as y japan jiu,She sets y bun t'ayn as y Japan Jiu,,768.25,770.26,asr,83,768.25,770.26
+082124-s056,Speaker 3,taghyrt raad ta sleih feaillaghey toshiaght yn yiarree liorish ceau poanraghyn,"taghyrt, raad ta sleih feaillaghey toshiaght yn yiarree liorish ceau poanraghyn.",,770.95,774.43,asr,85,770.95,774.43
+082124-s057,Speaker 3,ta shoh yn kingston yn raa nagh row eh ruggit er yn laa shoh ayns nuy cheead jeig kiare feed as jeih,Ta shoh yn Kingston yn raa nagh row eh ruggit er yn laa shoh ayns nuy cheead jeig kiare feed as jeih.,,775.32,779.97,asr,92,775.32,779.97
+082124-s058,Speaker 3,as hooar buddee holly ritchie as jee,"As hooar buddee Holly, Ritchie as Jee.",,780.60,782.94,asr,91,780.60,782.94
+082124-s059,Speaker 3,bee reddyn baase er y laa shoh ayns nuy cheead jeig nuy-jeig as daeed ayns yn etlan,"Bee reddyn baase er y laa shoh ayns nuy cheead jeig, nuy-jeig as daeed ayns yn etlan",,782.94,787.92,asr,87,782.94,787.92
+082124-s060,Speaker 3,laa ren done by clean genmys dy daeed ayns yn arrane echey american pie,laa ren done by clean genmys dy daeed ayns yn arrane echey American Pie.,,788.43,792.96,asr,90,788.43,792.96
+082124-s061,Speaker 3,ta thomas yn cheerey thomas yn jeihoo ayrn jeh daa currit gy baase er y laa shoh,Ta Thomas yn cheerey Thomas yn jeihoo ayrn jeh daa currit gy baase er y laa shoh,,794.32,799.93,asr,90,794.32,799.93
+082124-s062,Speaker 3,ayns queig cheead jeig shiaght-jeig as feed son irree-magh my grian yn hoghtoo henry jeh sostyn,"ayns queig cheead jeig shiaght-jeig as feed son irree-magh my grian, yn hoghtoo henry jeh Sostyn.",,800.17,805.39,asr,92,800.17,805.39
+082124-s063,Speaker 3,as er jerrey er y laa shoh ayns nuy cheead jeig tree feed as shey ren yn spoar soveidjagh lhunney nhee cheet er thalloo dy sauchey er yn eayst,"As er jerrey er y laa shoh, ayns nuy cheead jeig tree feed as shey ren yn Spoar Soveidjagh lhunney nhee cheet er thalloo dy sauchey er yn eayst.",,806.03,813.86,asr,93,806.03,813.86
+082124-s064,Speaker 3,yn chied saagh spoar shoh y yannoo,Yn chied saagh spoar shoh y yannoo.,,814.16,815.96,asr,97,814.16,815.96
+082124-s065,Speaker 4,kiare,Kiare.,,1022.11,1022.32,asr,28,1022.11,1022.32
+082124-s066,Speaker 4,hey nagor hey kambinda hey malé,"Hey Nagor, hey Kambinda, hey Malé,",,1032.73,1037.86,asr,,1032.73,1037.86
+082124-s067,Speaker 4,"make the land of the quilombo rise,","make the land of the quilombo rise,",en,1037.86,1043.83,asr,,1037.86,1043.83
+082124-s068,Speaker 4,"clap your hands, clap your feet, babaluiá, babaluié, babaluiá, babaluiá.","clap your hands, clap your feet, babaluiá, babaluié, babaluiá, babaluiá.",en,1043.83,1052.37,asr,,1043.83,1052.37
+082124-s069,Speaker 4,Bum babaloiê babaloiá bum babaloiá Olha aquele,Bum babaloiê babaloiá bum babaloiá Olha aquele,en,1053.10,1058.89,asr,,1053.10,1058.89
+082124-s070,Speaker 4,que era o rei Que fugiu do capitão,que era o rei Que fugiu do capitão,en,1058.89,1065.50,asr,,1058.89,1065.50
+082124-s071,Speaker 4,ny,Ny,,1068.65,1068.71,asr,32,1068.65,1068.71
+082124-s072,Speaker 4,aye.,aye.,en,1070.07,1070.19,asr,20,1070.07,1070.19
+082124-s073,Speaker 4,"Your song of freedom makes the white shudder Because black is on the line,","Your song of freedom makes the white shudder Because black is on the line,",en,1073.10,1082.28,asr,,1073.10,1082.28
+082124-s074,Speaker 4,either wants to kill or wants to die,either wants to kill or wants to die,en,1082.28,1087.52,asr,,1082.28,1087.52
+082124-s075,Speaker 4,barbar ooilley,Barbar Ooilley.,,1110.82,1111.75,asr,20,1110.82,1111.75
+082124-s076,Speaker 4,ta,Ta.,,1121.31,1121.55,asr,26,1121.31,1121.55
+082124-s077,Speaker 4,hey nago king kambinda king malé,"Hey, Nago, King Kambinda, King Malé,",mixed,1122.69,1127.45,asr,,1122.69,1127.45
+082124-s078,Speaker 4,"make the land of the quilombo rise,","make the land of the quilombo rise,",en,1127.45,1132.99,asr,,1127.45,1132.99
+082124-s079,Speaker 4,"clap your hands, clap with your feet, Babaloiá, Babaloié, Babaloiá, Babaloiá.","clap your hands, clap with your feet, Babaloiá, Babaloié, Babaloiá, Babaloiá.",en,1132.99,1141.71,asr,,1132.99,1141.71
+082124-s080,Speaker 4,Oh,Oh,en,1145.98,1146.16,asr,24,1145.98,1146.16
+082124-s081,Speaker 3,shen hoshiaght ayns shen agh as dooinney streuree liorish battle band lesh lurg shen va canto noble liorish lewis callister,"Shen, hoshiaght ayns shen, Agh as dooinney streuree liorish Battle Band lesh lurg shen va Canto Noble liorish Lewis Callister.",,1147.97,1155.29,asr,78,1147.97,1155.29
+082124-s082,Speaker 3,ta goll yn jerrey shiaghtin shoh ec share my fillym thie ny marrinagh as der yn nuyoo laa toshiaght arree,"Ta goll yn jerrey shiaghtin shoh ec share my fillym thie ny marrinagh, as der yn nuyoo laa toshiaght Arree.",,1162.76,1167.59,asr,81,1162.76,1167.59
+082124-s083,Speaker 3,bee dy simpsons ry akin fillym mychione yn mooinjerys eddyr shellooder hallooin the as yn daa inneen voirragh echey,"Bee dy Simpsons ry akin fillym mychione yn mooinjerys eddyr shellooder hallooin The, as yn daa inneen voirragh echey.",,1167.92,1174.58,asr,76,1167.92,1174.58
+082124-s084,Speaker 3,goaill shen toshiaght ec lieh oor lurg shiaght,Goaill shen toshiaght ec lieh oor lurg shiaght.,,1174.97,1177.46,asr,40,1174.97,1177.46
+082124-s085,Speaker 3,bee seshoonyn kiaullee noght ec eddin aspick ayns rhumsaa as ec yn tinvaal ayns balley keeill eoin,Bee seshoonyn kiaullee noght ec eddin aspick ayns Rhumsaa as ec yn Tinvaal ayns Balley Keeill Eoin.,,1177.97,1182.95,asr,93,1177.97,1182.95
+082124-s086,Speaker 3,as seshoon kiaullee cour toshiaghteyryn ec yn phurt cloaie ayns balley chashtal,As seshoon kiaullee cour toshiaghteyryn ec yn Phurt Cloaie ayns Balley Chashtal.,,1183.25,1186.97,asr,90,1183.25,1186.97
+082124-s087,Speaker 3,oie ny vairagh seshoon er cummal ec yn ablet ayns purt le moirrey,"Oie ny vairagh, Seshoon er cummal ec yn ablet ayns Purt le Moirrey",,1187.48,1191.08,asr,97,1187.48,1191.08
+082124-s088,Speaker 5,nagh reaghey oo,Nagh reaghey oo,,1207.72,1208.29,asr,35,1207.72,1208.29
+082124-s089,Speaker 5,caillish jeeanid,caillish jeeanid?,,1209.49,1210.27,asr,16,1209.49,1210.27
+082124-s090,Speaker 5,ta,Ta.,,1211.59,1211.68,asr,33,1211.59,1211.68
+082124-s091,Speaker 5,oh,Oh,,1217.31,1217.73,asr,55,1217.31,1217.73
+082124-s092,Speaker 5,hee'm ee lhuingys shenn coadeeilley,hee'm ee lhuingys shenn coadeeilley,,1275.69,1278.36,asr,24,1275.69,1278.36
+082124-s093,Speaker 5,cho hee ooilley vee,cho hee ooilley vee.,,1279.92,1283.79,asr,32,1279.92,1283.79
+082124-s094,Speaker 5,oh hooar oo hee,Oh hooar oo hee.,,1285.41,1286.07,asr,30,1285.41,1286.07
+082124-s095,Speaker 5,oh hooar oo hee,"Oh hooar oo, hee",,1286.07,1288.80,asr,28,1286.07,1288.80
+082124-s096,Speaker 5,goll as y coorse as yn thalloo,goll as y coorse as yn thalloo.,,1308.43,1310.83,asr,59,1308.43,1310.83
+082124-s097,Speaker 5,oie shoh cho,"Oie shoh, Cho",,1311.22,1313.14,asr,71,1311.22,1313.14
+082124-s098,Speaker 5,o,"o,",,1319.82,1319.85,asr,51,1319.82,1319.85
+082124-s099,Speaker 5,hee oo v'ee,"hee oo, v'ee",,1322.91,1323.30,asr,43,1322.91,1323.30
+082124-s100,Speaker 5,turrys hug oo agh,turrys hug oo agh,,1362.46,1363.03,asr,84,1362.46,1363.03
+082124-s101,Speaker 5,lhien keoie,lhien keoie.,,1364.08,1364.38,asr,28,1364.08,1364.38
+082124-s102,Speaker 5,oie chiarroo,Oie chiarroo.,,1376.74,1378.39,asr,46,1376.74,1378.39
+082124-s103,Speaker 5,lheim nagh oo mee tayrn ayns o yee ooilley,Lheim nagh oo mee tayrn ayns O Yee ooilley,,1379.05,1385.41,asr,76,1379.05,1385.41
+082124-s104,Speaker 5,"When I take a trance and cool this dawning,","When I take a trance and cool this dawning,",en,1393.79,1397.21,asr,,1393.79,1397.21
+082124-s105,Speaker 5,eh-ho he-roo-bee-oh ho-ro-hee-oh,"eh-ho, he-roo-bee-oh, ho-ro-hee-oh,",,1398.41,1402.37,asr,,1398.41,1402.37
+082124-s106,Speaker 5,ho-ro-hoo,ho-ro-hoo.,mixed,1403.48,1404.23,asr,,1403.48,1404.23
+082124-s107,Speaker 5,o hee oo v'ee,"O hee oo, v'ee,",,1406.27,1409.09,asr,40,1406.27,1409.09
+082124-s108,Speaker 5,yee,Yee.,,1431.63,1432.05,asr,89,1431.63,1432.05
+082124-s109,Speaker 5,row,Row?,,1434.29,1434.53,asr,24,1434.29,1434.53
+082124-s110,Speaker 1,oh,Oh,,1442.73,1442.82,asr,15,1442.73,1442.82
+082124-s111,Speaker 3,she criggyr lowry vees shen as she,"She, criggyr lowry vees shen, as she.",,1453.06,1454.89,asr,79,1453.06,1454.89
+082124-s112,Speaker 3,karishtina va ennym yn arrane,Karishtina va ennym yn arrane.,,1454.89,1456.45,asr,77,1454.89,1456.45
+082124-s113,Speaker 3,ta shoh raa dorraghey son t'eh red beg gollrish yn fer va'n kegeesh er dy henney,"Ta shoh raa dorraghey, son t'eh red beg gollrish yn fer va'n kegeesh er dy henney.",,1463.06,1467.14,asr,96,1463.06,1467.14
+082124-s114,Speaker 3,agh gyn yn marranys beg ren mee jeh yioin,"Agh, gyn yn marranys beg ren mee jeh yioin.",,1467.35,1469.48,asr,96,1467.35,1469.48
+082124-s115,Speaker 3,ta kuse dy gheiney as kuse dy chirree loghtyn ayns soalt ooilley cooidjagh,Ta kuse dy gheiney as kuse dy chirree loghtyn ayns soalt ooilley cooidjagh.,,1470.41,1474.64,asr,96,1470.41,1474.64
+082124-s116,Speaker 3,ta daa chione as feed as yn toalt as tree feed as daa-yeig,"Ta daa chione as feed, as, yn toalt as tree feed as daa-yeig.",,1474.76,1478.60,asr,93,1474.76,1478.60
+082124-s117,Speaker 3,cooid cree loghtyn t'ayn as deiney,"Cooid cree loghtyn t'ayn, as deiney,",,1479.11,1481.84,asr,97,1479.11,1481.84
+082124-s118,Speaker 3,as reeshtagh,as reeshtagh.,,1482.73,1483.45,asr,94,1482.73,1483.45
+082124-s119,Speaker 3,ta kuse dy gheiney as kuse dy chirree loghtyn ayns soalt,Ta kuse dy gheiney as kuse dy chirree loghtyn ayns soalt,,1483.96,1487.08,asr,97,1483.96,1487.08
+082124-s120,Speaker 3,ooilley cooidjagh ta daa chione as feed as yn toalt as tree feed as daa-yeig cooid cree loghtyn t'ayn as deiney,"ooilley cooidjagh, ta daa chione as feed, as yn toalt as tree feed as daa-yeig, Cooid cree loghtyn t'ayn as deiney.",,1487.77,1495.03,asr,95,1487.77,1495.03
+082124-s121,Speaker 3,ta credjal dy vel fys ayd cur postl da jamys jeheiney,Ta credjal dy vel fys ayd cur postl da Jamys Jeheiney.,,1496.26,1499.17,asr,90,1496.26,1499.17
+082124-s122,Speaker 3,she jamys jeheiney ec manx nethin er my saill screeu raa dorraghey ec toshiaght yn chaghteraght,"She Jamys Jeheiney ec Manx Nethin er my saill, screeu raa dorraghey ec toshiaght yn Chaghteraght",,1499.53,1504.39,asr,89,1499.53,1504.39
+082124-s123,Speaker 1,the keayn ayns dalby,The keayn ayns Dalby,,1519.02,1520.31,asr,36,1519.02,1520.31
+082124-s124,Speaker 1,radio vannin,Radio Vannin.,,1521.36,1522.83,asr,49,1521.36,1522.83
+082124-s125,Speaker 2,I apologize.,I apologize.,en,1524.36,1525.47,asr,,1524.36,1525.47
+082124-s126,Speaker 2,I seem to have arrived home with items in my bag from your house.,I seem to have arrived home with items in my bag from your house.,en,1525.68,1531.44,asr,,1525.68,1531.44
+082124-s127,Speaker 2,"There's cutlery, a tablecloth, some Hennessy, and a book on presidents deceased.","There's cutlery, a tablecloth, some Hennessy, and a book on presidents deceased.",en,1532.73,1539.27,asr,,1532.73,1539.27
+082124-s128,Speaker 2,I'll have them FedExed to you.,I'll have them FedExed to you.,en,1540.50,1542.36,asr,,1540.50,1542.36
+082124-s129,Speaker 2,It was a strange thing to do.,It was a strange thing to do.,en,1542.36,1544.25,asr,,1542.36,1544.25
+082124-s130,Speaker 2,I hope we can still be friends Odd,I hope we can still be friends Odd,en,1545.07,1547.95,asr,,1545.07,1547.95
+082124-s131,Speaker 2,"was not me, but someone else you see Twisting the steering reins","was not me, but someone else you see Twisting the steering reins",en,1549.12,1555.21,asr,,1549.12,1555.21
+082124-s132,Speaker 2,Put a penny in the slot and make an artificial light shine Leave go,Put a penny in the slot and make an artificial light shine Leave go,en,1557.23,1564.05,asr,,1557.23,1564.05
+082124-s133,Speaker 2,myr goll dy mie,myr goll dy mie.,,1566.00,1567.35,asr,46,1566.00,1567.35
+082124-s134,Speaker 2,"I don't give advice, but be wise and think twice before getting involved in a game.","I don't give advice, but be wise and think twice before getting involved in a game.",en,1571.14,1577.56,asr,,1571.14,1577.56
+082124-s135,Speaker 2,Where the minority face the majority Who are faceless and born without name,Where the minority face the majority Who are faceless and born without name,en,1578.96,1585.62,asr,,1578.96,1585.62
+082124-s136,Speaker 2,Was it Knox Inc when we came across three men They had church candles wrapped in newspaper,Was it Knox Inc when we came across three men They had church candles wrapped in newspaper,en,1587.06,1593.93,asr,,1587.06,1593.93
+082124-s137,Speaker 2,I bought two from them and I lit one for you I hope the message made its way down the world,I bought two from them and I lit one for you I hope the message made its way down the world,en,1595.52,1601.82,asr,,1595.52,1601.82
+082124-s138,Speaker 2,Put a penny in the slot and make an artificial,Put a penny in the slot and make an artificial,en,1603.71,1606.38,asr,,1603.71,1606.38
+082124-s139,Speaker 2,light shine Leave,light shine Leave,en,1607.58,1610.46,asr,,1607.58,1610.46
+082124-s140,Speaker 2,gone my golden eye,gone my golden eye,en,1612.71,1613.91,asr,,1612.71,1613.91
+082124-s141,Speaker 2,"The soul of a dog, he's alive and not gone to the farm like the others said","The soul of a dog, he's alive and not gone to the farm like the others said",en,1617.56,1623.71,asr,,1617.56,1623.71
+082124-s142,Speaker 2,A Rhodesian ridgeback off a beaten track In a furniture shop down on the quays,A Rhodesian ridgeback off a beaten track In a furniture shop down on the quays,en,1624.83,1631.79,asr,,1624.83,1631.79
+082124-s143,Speaker 2,"For the loneliness you foster, I suggest Paul Auster A book called traen.","For the loneliness you foster, I suggest Paul Auster A book called traen.",en,1633.29,1639.02,asr,5,1633.29,1639.02
+082124-s144,Speaker 2,2.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.,2.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.,en,1639.02,1640.34,asr,,1639.02,1640.34
+082124-s145,Speaker 2,Put a penny in the slot and watch the drunken sailor boy dance,Put a penny in the slot and watch the drunken sailor boy dance,en,1641.80,1646.14,asr,,1641.80,1646.14
+082124-s146,Speaker 2,She will not let you be,She will not let you be,en,1649.41,1651.72,asr,,1649.41,1651.72
+082124-s147,Speaker 2,She goll as all looking for,She goll as all looking for,en,1657.46,1659.62,asr,56,1657.46,1659.62
+082124-s148,Speaker 2,ny ta see,ny ta see,,1661.64,1664.13,asr,45,1661.64,1664.13
+082124-s149,Speaker 2,Her phone is ringing straight to message minder,Her phone is ringing straight to message minder,en,1665.73,1670.41,asr,,1665.73,1670.41
+082124-s150,Speaker 2,Send out a battalion,Send out a battalion,en,1673.71,1675.96,asr,,1673.71,1675.96
+082124-s151,Speaker 2,To find her,To find her,en,1677.51,1678.02,asr,,1677.51,1678.02
+082124-s152,Speaker 2,Put a penny in the slot and count the swans through a telescope I,Put a penny in the slot and count the swans through a telescope I,en,1682.47,1687.06,asr,,1682.47,1687.06
+082124-s153,Speaker 2,can't help from crying,can't help from crying,en,1688.41,1690.15,asr,,1688.41,1690.15
+082124-s154,Speaker 2,I wish you were mine,I wish you were mine,en,1691.50,1692.55,asr,,1691.50,1692.55
+082124-s155,Speaker 2,When I was seventeen I followed my dream up into,When I was seventeen I followed my dream up into,en,1696.20,1700.52,asr,,1696.20,1700.52
+082124-s156,Speaker 2,a high-rise block The adventures of Ogie March by Saul Bellow was all I had for company,a high-rise block The adventures of Ogie March by Saul Bellow was all I had for company,en,1701.78,1709.79,asr,,1701.78,1709.79
+082124-s157,Speaker 2,At night time I lie in Beckenham Park,At night time I lie in Beckenham Park,en,1711.45,1715.95,asr,,1711.45,1715.95
+082124-s158,Speaker 2,with tears like flashbulbs and recall my treasure searching days in the rock pools as a kid.,with tears like flashbulbs and recall my treasure searching days in the rock pools as a kid.,en,1717.87,1726.03,asr,,1717.87,1726.03
+082124-s159,Speaker 2,"To the remains of the Chero Plains, or around the bonfire in Naylor's Cove.","To the remains of the Chero Plains, or around the bonfire in Naylor's Cove.",en,1730.26,1736.53,asr,,1730.26,1736.53
+082124-s160,Speaker 2,Good company and grief Sit like a dark leaf Sits beside a stinging nettle,Good company and grief Sit like a dark leaf Sits beside a stinging nettle,en,1738.10,1744.31,asr,,1738.10,1744.31
+082124-s161,Speaker 2,Put a penny in the slot and make an artificial light shine Leave go,Put a penny in the slot and make an artificial light shine Leave go,en,1746.41,1753.04,asr,,1746.41,1753.04
+082124-s162,Speaker 2,myr goll dy mie,myr goll dy mie.,,1755.20,1756.28,asr,49,1755.20,1756.28
+082124-s163,Speaker 3,s'jerh shen she puttey penny-in-the-slot va shen liorish feeyn reeaghyn,"S'jerh shen, she puttey penny-in-the-slot va shen liorish feeyn reeaghyn.",,1759.56,1763.13,asr,84,1759.56,1763.13
+082124-s164,Speaker 3,nish quoi va'n manninagh,Nish quoi va'n Manninagh?,,1763.61,1765.53,asr,96,1763.61,1765.53
+082124-s165,Speaker 3,yn fouyr manninagh ruggit ayns sulby ayns hoght cheead jeig,Yn Fouyr Manninagh ruggit ayns Sulby ayns hoght cheead jeig.,,1774.43,1777.37,asr,91,1774.43,1777.37
+082124-s166,Speaker 3,kiare as feed,Kiare as feed.,,1777.37,1778.27,asr,97,1777.37,1778.27
+082124-s167,Speaker 3,ta ymmodee braaraghyn as shayraghyn echey agh she eshyn yn ynsaghyn fer ny mast'oc va'n yrjid ec yn neuchadjin,"Ta ymmodee braaraghyn as shayraghyn echey, agh she eshyn yn ynsaghyn fer ny mast'oc va'n yrjid ec yn neuchadjin.",,1778.84,1784.27,asr,93,1778.84,1784.27
+082124-s168,Speaker 3,dy jarroo v'eh toallee agglagh tra v'eh jees as feed v'eh shiaght traie shey oarlagh er yrjid,"Dy jarroo, v'eh toallee agglagh tra v'eh jees as feed, v'eh shiaght traie shey oarlagh er yrjid,",,1784.88,1790.40,asr,96,1784.88,1790.40
+082124-s169,Speaker 3,as un hoght as feed er trimmid as t'eh gra dy ren eh gaase ollagh ny jees ny yei shen,"as un hoght as feed er trimmid, as t'eh gra dy ren eh gaase ollagh ny jees ny yei shen",,1790.73,1795.92,asr,96,1790.73,1795.92
+082124-s170,Speaker 3,fud-y-ve echey,fud-y-ve echey.,,1796.54,1797.20,asr,58,1796.54,1797.20
+082124-s171,Speaker 3,t'eh licklee dy row eshyn son dooinney syrjey sy theihll,T'eh licklee dy row eshyn son dooinney syrjey sy theihll,,1797.26,1800.47,asr,93,1797.26,1800.47
+082124-s172,Speaker 3,ayns hoght cheead jeig daayeig,ayns hoght cheead jeig daayeig.,,1801.34,1802.54,asr,92,1801.34,1802.54
+082124-s173,Speaker 3,as hie eh dys lunnin myr ayrn jeh tashbynys as tammylt giare lurg shen obbyr ayns perree rish blein,"As hie eh dys Lunnin myr ayrn jeh tashbynys, as tammylt giare lurg shen obbyr ayns Perree rish blein.",,1802.54,1808.98,asr,96,1802.54,1808.98
+082124-s174,Speaker 3,readagh cosoyl hooar baase ayns shen as oanluckit ayns hoght cheead jeig three-jeig as daeed,"Readagh cosoyl hooar baase ayns shen, as oanluckit ayns hoght cheead jeig three-jeig as daeed.",,1809.75,1815.87,asr,90,1809.75,1815.87
+082124-s175,Speaker 3,ny-yeih urryssagh jeh daa housane punt er y ve echey as t'eh quaagh dy daink dooinney rish blein,"Ny-yeih urryssagh jeh daa housane punt er y ve echey, as t'eh quaagh dy daink dooinney rish blein.",,1816.72,1823.27,asr,90,1816.72,1823.27
+082124-s176,Speaker 3,ny jees ny lurg ayns new york va jeeaghyn gollrish yn,"Ny jees ny lurg ayns New York va jeeaghyn gollrish yn,",,1823.27,1826.44,asr,95,1823.27,1826.44
+082124-s177,Speaker 3,ta ymmodee sleih credjal dy re molteyrys urryssaght ta'n baase echey,ta ymmodee sleih credjal dy re molteyrys urryssaght ta'n baase echey.,,1827.20,1830.74,asr,93,1827.20,1830.74
+082124-s178,Speaker 3,as nagh row eshyn agh coyrt villey hie er oanluckey ayns perree,As nagh row eshyn agh coyrt villey hie er oanluckey ayns Perree.,,1831.01,1834.76,asr,94,1831.01,1834.76
+082124-s179,Speaker 3,s'mie shen ta cailleeyn mouth vanninagh nish,"S'mie shen, ta cailleeyn mouth Vanninagh nish.",,1842.04,1845.61,asr,87,1842.04,1845.61
+082124-s180,Speaker 3,kiaull veih shoh myr shoh v'eh,Kiaull veih shoh myr shoh v'eh.,,1845.61,1847.14,asr,85,1845.61,1847.14
+082124-s181,Speaker 1,The Manx is,The Manx is,en,1886.86,1887.58,asr,88,1886.86,1887.58
+082124-s182,Speaker 3,she jeig as meeteil dys jig,She jeig as meeteil dys jig.,,2064.05,2066.14,asr,85,2064.05,2066.14
+082124-s183,Speaker 3,v'ad shen liorish shoh myr shoh ve ayn,V'ad shen liorish shoh myr shoh ve ayn.,,2066.14,2067.82,asr,82,2066.14,2067.82
+082124-s184,Speaker 3,son shiaghtin ny jees ayns jamys jeheiney ta mee er ve lhaih magh skeeal enmyssit cha nee ynrican son y nollick,"Son shiaghtin ny jees ayns Jamys Jeheiney, ta mee er ve lhaih magh skeeal enmyssit Cha nee ynrican son y Nollick.",,2068.99,2074.30,asr,95,2068.99,2074.30
+082124-s185,Speaker 3,sy chied chabbal ren bannee mooar feedyn chellvane veih y fa nagh row mee er nakin rish ny shlee na feed blein,"Sy chied chabbal, ren bannee mooar feedyn chellvane veih y fa nagh row mee er nakin rish ny shlee na feed blein,",,2074.93,2081.32,asr,83,2074.93,2081.32
+082124-s186,Speaker 3,as ren ad reaghey dy fardail ayns thie-lhionney ny whaiyl er y varroose,as ren ad reaghey dy fardail ayns thie-lhionney ny whaiyl er y varroose.,,2081.71,2086.60,asr,96,2081.71,2086.60
+082124-s187,Speaker 3,cooinaghtyn er y traa v'ou aeg as yn sleih va enney oc orroo,"Cooinaghtyn er y traa v'ou aeg, as yn sleih va enney oc orroo.",,2086.63,2089.90,asr,93,2086.63,2089.90
+082124-s188,Speaker 3,shoh yn cooinaghtyn echey er dooinney enmyssit willie dooin,"Shoh yn cooinaghtyn echey er dooinney enmyssit Willie Dooin,",,2090.35,2093.26,asr,91,2090.35,2093.26
+082124-s189,Speaker 3,captal shey,"Captal shey,",,2094.87,2095.71,asr,30,2094.87,2095.71
+082124-s190,Speaker 3,bwilleen sluggit as daa pint dy vainney dooyrt billy goanrish yn inneen cooyl voayrd-coontee,"Bwilleen, Sluggit, as daa pint dy vainney, dooyrt Billy goanrish yn inneen cooyl voayrd-coontee.",,2096.72,2102.63,asr,89,2096.72,2102.63
+082124-s191,Speaker 3,va danny tree-jeig,Va Danny Tree-jeig,,2103.60,2104.65,asr,90,2103.60,2104.65
+082124-s192,Speaker 3,goaill arran phillie dooin jeh claare yn arran veih aalin,goaill arran Phillie dooin jeh claare yn arran veih aalin.,,2106.21,2109.84,asr,86,2106.21,2109.84
+082124-s193,Speaker 3,ta mee dy kinjagh goll dys yn traa son y voir ynsaghey son dy akin kay,"Ta mee dy kinjagh goll dys yn traa son y voir, ynsaghey son dy akin kay.",,2110.77,2115.03,asr,89,2110.77,2115.03
+082124-s194,Speaker 3,ta billie dooin dy kinjagh goll dys y traa son y voghrey as y neesht agh ta billy dooin dwoaie blein dy easho,"Ta Billie dooin dy kinjagh goll dys y traa son y voghrey as y neesht, agh ta Billy dooin dwoaie blein dy easho.",,2115.86,2121.84,asr,84,2115.86,2121.84
+082124-s195,Speaker 3,she as billy dooin,"She, as Billy dooin.",,2122.49,2123.97,asr,93,2122.49,2123.97
+082124-s196,Speaker 3,ren mee bunnys jarrood as peesh vie dy ailevuc,"Ren mee bunnys jarrood as peesh vie dy ailevuc,",,2124.26,2127.68,asr,86,2124.26,2127.68
+082124-s197,Speaker 3,as va shen eh hug danny yn ennym er as roish jerrey yn laa va illiam dhone mainshter,"as va shen eh, Hug Danny yn ennym er, as roish jerrey yn laa va Illiam Dhone, Mainshter.",,2128.41,2133.72,asr,89,2128.41,2133.72
+082124-s198,Speaker 3,peesh vie dy ailevuc kiart myr shen,"Peesh vie dy ailevuc, kiart myr shen,",,2133.78,2136.39,asr,88,2133.78,2136.39
+082124-s199,Speaker 3,as choud's v'eh bio v'eh mainshter peesh vie dy ailevuc,"as choud's v'eh bio, v'eh mainshter, Peesh vie dy ailevuc,",,2137.22,2140.66,asr,88,2137.22,2140.66
+082124-s200,Speaker 3,eer mooar as ayr,"eer mooar, as ayr.",,2141.48,2142.50,asr,90,2141.48,2142.50
+082124-s201,Speaker 3,danny gra mainshter peesh vie dy aile vuc rish eer yn aer,"Danny gra, Mainshter, Peesh vie dy aile vuc rish eer yn aer.",,2142.56,2146.16,asr,94,2142.56,2146.16
+082124-s202,Speaker 3,clarke saggyrt ny s'garey ghow eshyn toshiaght dy ghra mainshter,"Clarke saggyrt ny s'garey, ghow eshyn toshiaght dy ghra, Mainshter.",,2146.19,2149.52,asr,88,2146.19,2149.52
+082124-s203,Speaker 3,peesh vie dy aile vuc,Peesh vie dy aile vuc.,,2149.52,2150.75,asr,96,2149.52,2150.75
+082124-s204,Speaker 3,fy-yerrey,Fy-yerrey,,2150.75,2151.20,asr,94,2150.75,2151.20
+082124-s205,Speaker 3,ta billie dooin blein dy eash as foast cummal ec y thie marish e voir,"ta Billie dooin blein dy eash, as foast cummal ec y thie marish e voir.",,2152.15,2156.68,asr,94,2152.15,2156.68
+082124-s206,Speaker 3,lhisagh ee ceau eh magh va ayr dannee dy mennick gra lhisagh eh geddyn doodee daa cheayn,"Lhisagh ee ceau eh magh, va ayr, dannee dy mennick gra, Lhisagh eh geddyn doodee daa cheayn.",,2157.74,2163.11,asr,85,2157.74,2163.11
+082124-s207,Speaker 3,quoi ghoghe va e voir rieau gra,"Quoi ghoghe va e voir rieau gra,",,2163.88,2166.46,asr,73,2163.88,2166.46
+082124-s208,Speaker 3,agh eisht hooar mooar phillie dooin baase as roish my row ee marroo shiaghtin va doodee ec phillie dy jarroo as ren ee garraghey stiagh sy thie marish phillie dooin,"Agh eisht hooar mooar Phillie dooin baase, as roish my row ee marroo shiaghtin, va doodee ec Phillie dy jarroo, as ren ee garraghey stiagh sy thie marish Phillie dooin,",,2167.17,2176.41,asr,94,2167.17,2176.41
+082124-s209,Speaker 3,doardee as mooar bannee,"doardee as mooar, bannee.",,2177.21,2178.74,asr,79,2177.21,2178.74
+082124-s210,Speaker 3,tree feed ec y chooid sloo,"Tree feed ec y chooid sloo,",,2179.25,2180.90,asr,93,2179.25,2180.90
+082124-s211,Speaker 3,ren danny as jimmee soie er billie dooin,Ren Danny as Jimmee soie er Billie dooin.,,2181.53,2184.14,asr,90,2181.53,2184.14
+082124-s212,Speaker 3,v'ad feeu er billie dooin,V'ad feeu er Billie dooin.,,2184.59,2185.85,asr,79,2184.59,2185.85
+082124-s213,Speaker 3,balley fakin yn doodee echey,Balley fakin yn doodee echey.,,2186.41,2187.94,asr,81,2186.41,2187.94
+082124-s214,Speaker 3,ta billy dooin croo cheet thie ec yn traa cheddin,Ta Billy dooin croo cheet thie ec yn traa cheddin.,,2188.75,2191.75,asr,83,2188.75,2191.75
+082124-s215,Speaker 3,jeih minnid dys shey,Jeih minnid dys shey,,2192.30,2193.38,asr,87,2192.30,2193.38
+082124-s216,Speaker 3,v'eh geddyn as y varroose cheddin dagh laa,v'eh geddyn as y varroose cheddin dagh laa.,,2193.93,2195.94,asr,90,2193.93,2195.94
+082124-s217,Speaker 3,ta mummig gra dy vel eh tree feed as bannee,Ta Mummig gra dy vel eh tree feed as bannee.,,2197.21,2199.82,asr,94,2197.21,2199.82
+082124-s218,Speaker 3,ta jishag gra nagh vel eh veg smoo na queig-jeig as daeed,Ta Jishag gra nagh vel eh veg smoo na queig-jeig as daeed.,,2200.69,2203.84,asr,93,2200.69,2203.84
+082124-s219,Speaker 3,as jimmee,As Jimmee.,,2203.96,2204.47,asr,96,2203.96,2204.47
+082124-s220,Speaker 3,ta shen foast bleeantyn shinney na billy as bannee,Ta shen foast bleeantyn shinney na Billy as bannee.,,2205.15,2208.06,asr,93,2205.15,2208.06
+082124-s221,Speaker 3,queig-jeig as jimmee,"Queig-jeig, as Jimmee.",,2208.42,2209.74,asr,96,2208.42,2209.74
+082124-s222,Speaker 3,foddee feed as bannee,Foddee feed as bannee.,,2210.07,2211.60,asr,92,2210.07,2211.60
+082124-s223,Speaker 3,cha row kay veih'n chapp agh kiare bleeaney shinney na bannee,Cha row kay veih'n chapp agh kiare bleeaney shinney na bannee.,,2212.46,2215.55,asr,87,2212.46,2215.55
+082124-s224,Speaker 3,agh va fys ec bannee,Agh va fys ec bannee.,,2216.03,2217.14,asr,85,2216.03,2217.14
+082124-s225,Speaker 3,cha row treishteil echey,Cha row treishteil echey,,2217.70,2219.20,asr,84,2217.70,2219.20
+082124-s226,Speaker 3,veih goll magh marish ken buird,veih goll magh marish Ken Buird.,,2219.73,2221.62,asr,92,2219.73,2221.62
+082124-s227,Speaker 3,va kenburn feed blein dy eash as va daa wheeyl bree echey,"Va Kenburn feed blein dy eash, as va daa wheeyl bree echey",,2222.40,2226.54,asr,88,2222.40,2226.54
+082124-s228,Speaker 3,cre va feallagh phillie dooin,cre va feallagh Phillie dooin.,,2227.41,2229.03,asr,91,2227.41,2229.03
+082124-s229,Speaker 3,cha row wheesh dowill cadjin echey,Cha row wheesh dowill cadjin echey,,2229.48,2231.28,asr,91,2229.48,2231.28
+082124-s230,Speaker 3,cho ad nish as jimmee,"cho ad nish, as Jimmee.",,2232.16,2233.75,asr,94,2232.16,2233.75
+082124-s231,Speaker 3,hooar billy dunnys yn varroose hooar y doodee echey as ny yei,"Hooar Billy dunnys yn varroose hooar y doodee echey, as ny yei,",,2234.37,2238.00,asr,81,2234.37,2238.00
+082124-s232,Speaker 3,cha row ad kiart edyr as jimmee,"cha row ad kiart edyr, as Jimmee.",,2239.01,2241.08,asr,89,2239.01,2241.08
+082124-s233,Speaker 3,cha row as bannee,"Cha row, as bannee.",,2241.56,2243.03,asr,88,2241.56,2243.03
+082124-s234,Speaker 3,cha row ee shen edyr,Cha row ee shen edyr.,,2243.82,2244.86,asr,96,2243.82,2244.86
+082124-s235,Speaker 3,ec y chooid sloo cha row ee beg shinney na billy dooin,"Ec y chooid sloo, cha row ee beg shinney na Billy dooin.",,2245.69,2248.51,asr,93,2245.69,2248.51
+082124-s236,Speaker 3,cha row eh ny doodee agh cha row eh ny ny smoo veih ny ben,"Cha row eh ny doodee, agh cha row eh ny ny smoo veih ny ben",,2249.32,2253.91,asr,96,2249.32,2253.91
+082124-s237,Speaker 3,benyeirinagh,"benyeirinagh,",,2254.77,2255.64,asr,10,2254.77,2255.64
+082124-s238,Speaker 3,ben yernagh stoamey as veih cummal laue phillie dooin,ben Yernagh stoamey as veih cummal laue Phillie dooin.,,2256.36,2259.93,asr,85,2256.36,2259.93
+082124-s239,Speaker 3,ta'n jees oc garey as shooyl seose y raad,Ta'n jees oc garey as shooyl seose y raad.,,2260.46,2262.74,asr,89,2260.46,2262.74
+082124-s240,Speaker 3,ren danny as jimmee few,Ren Danny as Jimmee Few.,mixed,2263.34,2264.75,asr,90,2263.34,2264.75
+082124-s241,Speaker 3,va daa meill urree,va daa meill urree.,,2265.50,2266.61,asr,74,2265.50,2266.61
+082124-s242,Speaker 3,va bun yn attey eck,Va bun yn attey eck.,,2267.15,2268.50,asr,74,2267.15,2268.50
+082124-s243,Speaker 3,v'ad poagey laue lesh poagey laue,V'ad poagey laue lesh poagey laue,,2268.96,2271.30,asr,70,2268.96,2271.30
+082124-s244,Speaker 3,ren ee garey,ren ee garey.,,2271.81,2272.47,asr,64,2271.81,2272.47
+082124-s245,Speaker 3,bannee as jimmee,Bannee as Jimmee.,,2272.77,2273.58,asr,95,2272.77,2273.58
+082124-s246,Speaker 3,fastyr mie vainshter,"Fastyr mie, Vainshter.",,2274.82,2275.96,asr,96,2274.82,2275.96
+082124-s247,Speaker 3,peesh vie dy aile vuc,Peesh vie dy aile vuc.,,2275.96,2277.31,asr,93,2275.96,2277.31
+082124-s248,Speaker 3,as jimmee,As Jimmee.,,2277.46,2277.97,asr,96,2277.46,2277.97
+082124-s249,Speaker 3,fastyr mie vainshter,"Fastyr mie, Vainshter.",,2278.73,2279.84,asr,91,2278.73,2279.84
+082124-s250,Speaker 3,peesh vie dy eh yn vuc as bannee,"Peesh vie dy eh yn vuc, as bannee.",,2279.84,2282.03,asr,81,2279.84,2282.03
+082124-s251,Speaker 3,ren ad lheim jeh'n voalley as roie er chea,Ren ad lheim jeh'n voalley as roie er chea,,2282.61,2284.89,asr,93,2282.61,2284.89
+082124-s252,Speaker 3,cheayll ad billie dooin,cheayll ad Billie dooin.,,2285.61,2286.63,asr,86,2285.61,2286.63
+082124-s253,Speaker 3,tar shiu back ayns shoh cheayll ad doodee phillie dooin,"Tar shiu back ayns shoh, cheayll ad doodee Phillie dooin.",,2287.23,2290.38,asr,89,2287.23,2290.38
+082124-s254,Speaker 3,ny jean boirey mychione oc,Ny jean boirey mychione oc.,,2290.92,2292.15,asr,90,2290.92,2292.15
+082124-s255,Speaker 3,son william ren oo gyllagh,Son William ren oo gyllagh.,,2292.15,2293.65,asr,85,2292.15,2293.65
+082124-s256,Speaker 3,cha nel ad agh guillyn beggey,Cha nel ad agh guillyn beggey.,,2293.92,2295.60,asr,97,2293.92,2295.60
+082124-s257,Speaker 3,graih yee orroo,Graih Yee orroo.,,2295.93,2296.86,asr,97,2295.93,2296.86
+082124-s258,Speaker 3,ren bannee as jimmee roie as garaghtee,"Ren bannee, as Jimmee roie as garaghtee.",,2297.48,2299.52,asr,91,2297.48,2299.52
+082124-s259,Speaker 3,cheayll ad doodee phillie dooin reesht,Cheayll ad doodee Phillie dooin reesht.,,2300.03,2301.80,asr,95,2300.03,2301.80
+082124-s260,Speaker 3,guillyn beggey,Guillyn beggey.,,2302.52,2303.39,asr,94,2302.52,2303.39
+082124-s261,Speaker 3,roie er chea,Roie er chea.,,2303.54,2304.47,asr,95,2303.54,2304.47
+082124-s262,Speaker 3,cha nel ad feeu geiyrt,Cha nel ad feeu geiyrt.,,2304.80,2306.09,asr,96,2304.80,2306.09
+082124-s263,Speaker 3,s'mie shen neemayd clashtyn tooilley as yn skeeal shen yn chiaghtin shoh cheet nish,"S'mie shen, neemayd clashtyn tooilley as yn skeeal shen yn chiaghtin shoh cheet nish.",,2308.25,2312.51,asr,93,2308.25,2312.51
+082124-s264,Speaker 3,kiaull veih'n affrick,Kiaull veih'n Affrick.,,2312.51,2313.74,asr,96,2312.51,2313.74
+082124-s265,Speaker 3,Short story About,Short story About,en,2314.04,2314.94,asr,65,2314.04,2314.94
+082124-s266,Speaker 1,lhiam yn laa toiggal yn,"Lhiam yn laa toiggal yn,",,2385.28,2386.43,asr,39,2385.28,2386.43
+082124-s267,Speaker 1,t'ad gra noi ny,t'ad gra noi ny,,2387.45,2387.95,asr,47,2387.45,2387.95
+082124-s268,Speaker 1,noa ayns ooilley,noa ayns ooilley.,,2390.05,2394.01,asr,34,2390.05,2394.01
+082124-s269,Speaker 1,cha nel,Cha nel.,,2565.29,2565.50,asr,22,2565.29,2565.50
+082124-s270,Speaker 3,s'mie shen,S'mie shen.,,2577.70,2578.63,asr,97,2577.70,2578.63
+082124-s271,Speaker 3,she va shen,"She, va shen.",,2578.75,2580.28,asr,91,2578.75,2580.28
+082124-s272,Speaker 3,as va'n arrane enmyssit claare aggle nish,As va'n arrane enmyssit Claare aggle Nish.,,2580.34,2583.07,asr,94,2580.34,2583.07
+082124-s273,Speaker 3,hug mee shilley er adrian cain yn chiaghtin shoh dy gheddyn magh,Hug mee shilley er Adrian Cain yn chiaghtin shoh dy gheddyn magh.,,2583.13,2586.04,asr,97,2583.13,2586.04
+082124-s274,Speaker 3,vel eh geaishtagh rish jiass,Vel eh geaishtagh rish jiass?,,2586.10,2587.63,asr,94,2586.10,2587.63
+082124-s275,Speaker 3,fastyr mie ghooinney,Fastyr mie ghooinney.,,2589.04,2589.70,asr,74,2589.04,2589.70
+082124-s276,Speaker 3,fastyr mie as gys,"Fastyr mie, As gys",,2590.21,2590.93,asr,85,2590.21,2590.93
+082124-s277,Speaker 6,sta hene ta mee geddyn cha nel mee gaccan,"Sta hene ta mee geddyn, cha nel mee gaccan.",,2590.87,2594.44,asr,81,2590.87,2594.44
+082124-s278,Speaker 6,ansherbee,Ansherbee.,,2594.44,2594.83,asr,95,2594.44,2594.83
+082124-s279,Speaker 6,c'red t'ou er n'yannoo yn chiaghtin shoh,C'red t'ou er n'yannoo yn chiaghtin shoh?,,2595.37,2597.05,asr,96,2595.37,2597.05
+082124-s280,Speaker 6,well yn shiaghtin shoh ta mee er ve beggan tarroogh yn chiaghtin shoh shen eh,"Well, yn shiaghtin shoh ta mee er ve beggan tarroogh yn chiaghtin shoh, Shen eh.",,2597.35,2603.83,asr,93,2597.35,2603.83
+082124-s281,Speaker 6,ta mee er ve gynsaghey gaelg,Ta mee er ve gynsaghey Gaelg.,,2603.83,2605.06,asr,96,2603.83,2605.06
+082124-s282,Speaker 6,t'ou toiggal,T'ou toiggal.,,2605.12,2606.05,asr,96,2605.12,2606.05
+082124-s283,Speaker 6,ta mee er ve cur shilley er my vummig,Ta mee er ve cur shilley er my vummig.,,2606.17,2608.93,asr,85,2606.17,2608.93
+082124-s284,Speaker 6,ta mee er ve goll magh marish my vac,"Ta mee er ve goll magh marish my vac,",,2609.29,2611.78,asr,96,2609.29,2611.78
+082124-s285,Speaker 6,orry as yeah shen eh son y chooid smoo just gobbraghey as cur shilley er my lughtthie,"Orry, As yeah, shen eh, son y chooid smoo, just gobbraghey as cur shilley er my lughtthie.",,2611.97,2619.17,asr,88,2611.97,2619.17
+082124-s286,Speaker 6,myr shen,Myr shen.,,2619.68,2620.01,asr,52,2619.68,2620.01
+082124-s287,Speaker 6,quoi t'ou er loayrt rish yn chiaghtin shoh,Quoi t'ou er loayrt rish yn chiaghtin shoh?,,2620.43,2622.17,asr,95,2620.43,2622.17
+082124-s288,Speaker 6,ta mee loayrt rish my vummig ta mee loayrt rish my ven as ta mee loayrt rish orry my vac as ta mee er ve loayrt rhyt,"Ta mee loayrt rish my vummig, ta mee loayrt rish my ven, as ta mee loayrt rish Orry, my Vac, as ta mee er ve loayrt rhyt,",,2623.16,2632.97,asr,85,2623.16,2632.97
+082124-s289,Speaker 6,as vel orry er loayrt rhyts yn shiaghtin shoh,As vel Orry er loayrt rhyts Yn shiaghtin shoh?,,2633.48,2636.78,asr,80,2633.48,2636.78
+082124-s290,Speaker 6,ta er ve loayrt rhym gyn dooyt erbee as ta er ve loayrt rhym ayns gaelg as ayns baarle,"Ta er ve loayrt rhym gyn dooyt erbee, as ta er ve loayrt rhym ayns Gaelg as ayns Baarle,",,2637.50,2642.42,asr,92,2637.50,2642.42
+082124-s291,Speaker 6,as ta mee er ve loayrt rish ayns gaelg t'ou toiggal jus gaelg as ta mee er ve loayrt rhyt,"As ta mee er ve loayrt rish ayns Gaelg, T'ou toiggal jus Gaelg As ta mee er ve loayrt rhyt",,2642.45,2648.18,asr,94,2642.45,2648.18
+082124-s292,Speaker 6,ayns gaelg as ta mee er ve loayrt rish my ven ayns gaelg as baarle as my vummig,"ayns Gaelg, as ta mee er ve loayrt rish my ven ayns Gaelg as Baarle as my vummig.",,2648.36,2653.94,asr,96,2648.36,2653.94
+082124-s293,Speaker 6,well ta mee er ve loayrt ree ayns baarle son y chooid smoo as loayrt rish gobbag,"Well, ta mee er ve loayrt ree ayns Baarle son y chooid smoo, as loayrt rish gobbag",,2653.94,2659.19,asr,95,2653.94,2659.19
+082124-s294,Speaker 6,yn chiaghtin shoh,yn chiaghtin shoh.,,2659.05,2660.16,asr,90,2659.05,2660.16
+082124-s295,Speaker 6,bwooise da jee cha nel mee er ve loayrt rish gobbag erbee,"Bwooise da Jee, Cha nel mee er ve loayrt rish gobbag erbee.",,2660.37,2663.01,asr,93,2660.37,2663.01
+082124-s296,Speaker 6,cha nel as loayrt rish spainagh ram speinyn ghooinney giat as ta mee er ve loayrt roo,"Cha nel, as loayrt rish Spainagh, ram speinyn ghooinney giat, as ta mee er ve loayrt roo",,2663.28,2669.55,asr,88,2663.28,2669.55
+082124-s297,Speaker 6,yn chiaghtin shoh gyn dooyt erbee ayns y jiass ansherbee as loayrt rish butty ghoolish yn chiaghtin,"yn chiaghtin shoh gyn dooyt erbee ayns y jiass, Ansherbee, as loayrt rish butty Ghoolish yn chiaghtin.",,2670.48,2676.00,asr,91,2670.48,2676.00
+082124-s298,Speaker 6,nagh vel,Nagh vel?,,2676.18,2676.45,asr,59,2676.18,2676.45
+082124-s299,Speaker 6,ta mee er ve loayrt rish butty ny ghaa,Ta mee er ve loayrt rish butty ny ghaa.,,2678.34,2681.28,asr,94,2678.34,2681.28
+082124-s300,Speaker 6,ansherbee shen kiart,"Ansherbee, shen kiart.",,2681.28,2682.42,asr,96,2681.28,2682.42
+082124-s301,Speaker 6,as row monney symoil oc,As row monney symoil oc?,,2682.75,2684.49,asr,96,2682.75,2684.49
+082124-s302,Speaker 6,cha row cha nel monney ec ny ec ny boteilyn t'ou toiggal cha nel monney oc,"Cha row, Cha nel monney ec ny, ec ny boteilyn t'ou toiggal, cha nel monney oc.",,2684.94,2689.77,asr,92,2684.94,2689.77
+082124-s303,Speaker 3,t'ou er n'eaishtagh rish yn radio,T'ou er n'eaishtagh rish yn radio.,,2690.20,2691.52,asr,79,2690.20,2691.52
+082124-s304,Speaker 3,yn chiaghtin shoh,Yn chiaghtin shoh.,,2691.52,2692.21,asr,87,2691.52,2692.21
+082124-s305,Speaker 6,ta mee er ve geaishtagh rish yn radio ta mee er ve geaishtagh rish radio vannin gyn dooyt erbee,"Ta mee er ve geaishtagh rish yn radio, Ta mee er ve geaishtagh rish Radio Vannin gyn dooyt erbee.",,2692.52,2698.49,asr,95,2692.52,2698.49
+082124-s306,Speaker 6,ta mee er ve geaishtagh rhyt er radio vannin as rish bob carswell er radio vannin as ta mee er ve geaishtagh rish ram sleih radio vannin,"Ta mee er ve geaishtagh rhyt er Radio Vannin, as rish Bob Carswell er Radio Vannin, as ta mee er ve geaishtagh rish ram sleih Radio Vannin.",,2698.85,2707.94,asr,96,2698.85,2707.94
+082124-s307,Speaker 6,cre ny claareyn,Cre ny claareyn?,,2708.39,2709.47,asr,97,2708.39,2709.47
+082124-s308,Speaker 6,share lhiat radio,Share lhiat Radio?,,2709.59,2711.18,asr,97,2709.59,2711.18
+082124-s309,Speaker 6,well,"Well,",,2711.72,2712.14,asr,97,2711.72,2712.14
+082124-s310,Speaker 6,share lhiam ram stoo er yn radio radio vannin,"share lhiam ram stoo er yn radio, Radio Vannin.",,2712.49,2715.28,asr,91,2712.49,2715.28
+082124-s311,Speaker 6,well share lhiam gyn dooyt erbee,Well share lhiam gyn dooyt erbee.,,2715.46,2716.87,asr,84,2715.46,2716.87
+082124-s312,Speaker 6,jamys jeheiney,Jamys Jeheiney.,,2716.87,2717.68,asr,64,2716.87,2717.68
+082124-s313,Speaker 6,t'eh just red yindyssagh nagh vel yn traa dy liooar moghrey jedoonee,"T'eh just red yindyssagh nagh vel yn traa dy liooar, Moghrey Jedoonee.",,2717.80,2722.36,asr,84,2717.80,2722.36
+082124-s314,Speaker 6,as s'mie lhiam geaishtagh rish,As s'mie lhiam geaishtagh rish,,2722.42,2724.34,asr,92,2722.42,2724.34
+082124-s315,Speaker 6,er radio vannin as er radio kiare,er Radio Vannin as er Radio kiare.,,2726.44,2728.75,asr,36,2726.44,2728.75
+082124-s316,Speaker 6,s'mie lhiam geaishtagh rish yn naight dy radio,S'mie lhiam geaishtagh rish yn naight dy radio,,2728.75,2731.09,asr,29,2728.75,2731.09
+082124-s317,Speaker 6,kiare,kiare.,,2733.70,2733.88,asr,7,2733.70,2733.88
+082124-s318,Speaker 6,well,"Well,",,2734.81,2735.23,asr,93,2734.81,2735.23
+082124-s319,Speaker 6,ta mee er ve geaishtagh rish kiaull just er yn radio son yn chooid smoo,"ta mee er ve geaishtagh rish kiaull, just er yn radio son yn chooid smoo.",,2736.66,2740.80,asr,96,2736.66,2740.80
+082124-s320,Speaker 6,as ayns my gleashtan,As ayns my gleashtan.,,2740.83,2742.06,asr,96,2740.83,2742.06
+082124-s321,Speaker 6,shen eh,Shen eh.,,2742.06,2742.45,asr,97,2742.06,2742.45
+082124-s322,Speaker 6,ta mee er ve geaishtagh rish kiaull ayns my gleashtan,"Ta mee er ve geaishtagh rish kiaull, ayns my gleashtan.",,2742.45,2744.58,asr,96,2742.45,2744.58
+082124-s323,Speaker 6,ta mee er ve geaishtagh rish mie,Ta mee er ve geaishtagh rish mie,,2744.58,2747.97,asr,88,2744.58,2747.97
+082124-s324,Speaker 3,was,Was.,,2748.28,2748.43,asr,17,2748.28,2748.43
+082124-s325,Speaker 3,ayns dy jarroo,Ayns dy jarroo.,,2748.43,2749.99,asr,96,2748.43,2749.99
+082124-s326,Speaker 3,cha nel mee geaishtagh rish jiass,Cha nel mee geaishtagh rish jiass.,,2750.08,2751.43,asr,93,2750.08,2751.43
+082124-s327,Speaker 6,cha mie lhiam jiass monney agh s'mie lhiam s'mie lhiam myr t'eh yindyssagh,"Cha mie lhiam jiass monney, agh s'mie lhiam, S'mie lhiam, myr t'eh yindyssagh.",,2753.08,2758.54,asr,95,2753.08,2758.54
+082124-s328,Speaker 6,as cre mychione elley,As cre mychione elley?,,2759.20,2760.58,asr,86,2759.20,2760.58
+082124-s329,Speaker 6,phurt jerrey,Phurt Jerrey?,,2760.58,2761.12,asr,76,2760.58,2761.12
+082124-s330,Speaker 6,cha nel mee er ve geaishtagh ree rish tammylt nish,Cha nel mee er ve geaishtagh ree rish tammylt nish.,,2761.66,2764.93,asr,96,2761.66,2764.93
+082124-s331,Speaker 6,ghooinney,Ghooinney.,,2764.93,2765.20,asr,95,2764.93,2765.20
+082124-s332,Speaker 6,mie lhiat elley,Mie lhiat elley.,,2765.41,2766.10,asr,88,2765.41,2766.10
+082124-s333,Speaker 6,well s'mie lhiam elley vel oo er nakin yn fillym noa stiurit ec chooid sloo jeh echey,"Well, s'mie lhiam elley, Vel oo er nakin yn fillym noa stiurit ec chooid sloo jeh echey",,2766.73,2772.61,asr,84,2766.73,2772.61
+082124-s334,Speaker 6,jeh,jeh?,,2773.23,2773.53,asr,97,2773.23,2773.53
+082124-s335,Speaker 6,cha nel mee er nakin shen,Cha nel mee er nakin shen.,,2774.07,2775.36,asr,94,2774.07,2775.36
+082124-s336,Speaker 6,vel oo er nakin eh,Vel oo er nakin eh?,,2775.72,2776.65,asr,97,2775.72,2776.65
+082124-s337,Speaker 6,honnick mee shen yn chiaghtin shoh chaie,Honnick mee shen yn chiaghtin shoh chaie.,,2776.98,2779.29,asr,97,2776.98,2779.29
+082124-s338,Speaker 6,well by vie lhiam shen y yannoo gyn dooyt erbee,"Well by vie lhiam, shen y yannoo, gyn dooyt erbee.",,2779.74,2782.53,asr,92,2779.74,2782.53
+082124-s339,Speaker 6,s'mie lhiam jeeaghyn er fillymyn agh cha nel monney tra aym's son shen,"S'mie lhiam, jeeaghyn er fillymyn, agh cha nel monney tra aym's son shen.",,2782.86,2787.72,asr,96,2782.86,2787.72
+082124-s340,Speaker 6,nish t'ou toiggal ta mee toiggal,"Nish t'ou toiggal, ta mee toiggal.",,2787.72,2789.13,asr,97,2787.72,2789.13
+082124-s341,Speaker 3,tra va mee ayns molter honnick mee ayns y traid,Tra va mee ayns Molter honnick mee ayns y traid.,,2789.35,2792.26,asr,92,2789.35,2792.26
+082124-s342,Speaker 3,dooyrt eh rhym,Dooyrt eh rhym.,,2792.71,2793.34,asr,96,2792.71,2793.34
+082124-s343,Speaker 6,cha nel,Cha nel.,,2793.73,2793.94,asr,16,2793.73,2793.94
+082124-s344,Speaker 3,vel smookal sigaryn feer chooyl,Vel smookal sigaryn feer chooyl?,,2793.88,2795.71,asr,80,2793.88,2795.71
+082124-s345,Speaker 3,dooyrt eh shen,"Dooyrt eh, Shen.",,2797.03,2797.75,asr,64,2797.03,2797.75
+082124-s346,Speaker 6,foddym credjal shen ghooinney,Foddym credjal shen ghooinney.,,2798.25,2799.63,asr,92,2798.25,2799.63
+082124-s347,Speaker 6,vel oo cordail rish aym,Vel oo cordail rish aym?,,2799.81,2801.88,asr,90,2799.81,2801.88
+082124-s348,Speaker 6,cha nel mee cordail rhyt as cha nel mee cordail rish cliant eastwood noadyr,"Cha nel mee cordail rhyt, as cha nel mee cordail rish Cliant Eastwood noadyr.",,2802.03,2806.95,asr,95,2802.03,2806.95
+082124-s349,Speaker 6,ghooinney ayns y laa,Ghooinney ayns y laa.,,2807.01,2808.42,asr,68,2807.01,2808.42
+082124-s350,Speaker 6,c'red ta cooyl,C'red ta cooyl?,,2808.90,2809.65,asr,96,2808.90,2809.65
+082124-s351,Speaker 6,c'red ta cooyl,C'red ta cooyl?,,2810.25,2811.00,asr,92,2810.25,2811.00
+082124-s352,Speaker 6,well ta mish gyn dooyt erbee,"Well, ta mish gyn dooyt erbee.",,2811.12,2812.74,asr,86,2811.12,2812.74
+082124-s353,Speaker 6,as well ta'n gaelg cooyl gyn dooyt erbee,"As well, ta'n Gaelg cooyl gyn dooyt erbee.",,2813.22,2815.68,asr,91,2813.22,2815.68
+082124-s354,Speaker 6,as giu campari as giu drambuie,As giu campari as giu drambuie.,,2816.22,2819.64,asr,92,2816.22,2819.64
+082124-s355,Speaker 6,shen cooyl erskyn towse ghooinney,Shen cooyl erskyn towse ghooinney.,,2819.88,2822.52,asr,84,2819.88,2822.52
+082124-s356,Speaker 6,giu drambuie loayrt gaelg,"Giu drambuie, loayrt Gaelg.",,2822.94,2825.52,asr,86,2822.94,2825.52
+082124-s357,Speaker 6,geaishtagh rish miles davis goll dys yn albert lesh yn eh,"Geaishtagh rish Miles Davis, goll dys yn Albert lesh yn eh.",,2825.91,2831.16,asr,88,2825.91,2831.16
+082124-s358,Speaker 3,cre mychione daunsey,Cre mychione daunsey?,,2831.82,2833.56,asr,93,2831.82,2833.56
+082124-s359,Speaker 3,cha nel cha nel cha,"Cha nel, cha nel, Cha",,2833.89,2834.97,asr,84,2833.89,2834.97
+082124-s360,Speaker 6,well cha nel ayns yn aght ta mish jannoo eh,"Well, cha nel, ayns yn aght ta mish jannoo eh.",,2836.03,2838.16,asr,89,2836.03,2838.16
+082124-s361,Speaker 6,ansherbee gyn dooyt erbee shen gyn kiaull erbee,"Ansherbee, gyn dooyt erbee shen, gyn kiaull erbee.",,2838.16,2840.65,asr,93,2838.16,2840.65
+082124-s362,Speaker 6,but foddee ta mee er nakin sleih elley dansey as t'ou jeeaghyn agh mish,But foddee ta mee er nakin sleih elley dansey as t'ou jeeaghyn agh mish.,,2840.71,2845.27,asr,88,2840.71,2845.27
+082124-s363,Speaker 6,cha nel mee shooyl ayns my ghooinney,Cha nel mee shooyl ayns my ghooinney.,,2845.96,2847.64,asr,75,2845.96,2847.64
+082124-s364,Speaker 3,well gura mie ayd son loayr ayms oo ghooinney ny by veg,"Well, gura mie ayd, son loayr ayms oo ghooinney, ny by veg.",,2848.02,2850.78,asr,54,2848.02,2850.78
+082124-s365,Speaker 3,t'eh yindyssagh loayrt rhyt ghooinney,T'eh yindyssagh loayrt rhyt ghooinney.,,2850.78,2852.52,asr,90,2850.78,2852.52
+082124-s366,Speaker 3,s'mie shen shen yn glenneyder adrian cain nish kiaull liorish between samplash,"S'mie shen, shen yn glenneyder Adrian Cain, Nish, Kiaull liorish between Samplash",,2853.86,2859.56,asr,91,2853.86,2859.56
+082124-s367,Speaker 7,cha monney,Cha monney.,,2869.71,2870.52,asr,56,2869.71,2870.52
+082124-s368,Speaker 7,vaik ee bio,Vaik ee bio.,,2870.64,2870.94,asr,44,2870.64,2870.94
+082124-s369,Speaker 7,"And as my steps echo, echo","And as my steps echo, echo",en,2878.80,2881.86,asr,,2878.80,2881.86
+082124-s370,Speaker 7,louder than before,louder than before,en,2882.91,2884.26,asr,,2882.91,2884.26
+082124-s371,Speaker 7,Another day is done,Another day is done,en,2887.61,2889.29,asr,,2887.61,2889.29
+082124-s372,Speaker 7,Say goodbye to the setting sun,Say goodbye to the setting sun,en,2891.49,2893.98,asr,,2891.49,2893.98
+082124-s373,Speaker 7,See what I found Turn back to the ground,See what I found Turn back to the ground,en,2896.32,2899.47,asr,,2896.32,2899.47
+082124-s374,Speaker 7,Just like before,Just like before,en,2900.76,2901.84,asr,,2900.76,2901.84
+082124-s375,Speaker 7,happee dy phaababy,Happee dy phaababy.,,2911.65,2912.37,asr,30,2911.65,2912.37
+082124-s376,Speaker 7,window'n nah,Window'n nah,,2922.71,2923.10,asr,22,2922.71,2923.10
+082124-s377,Speaker 7,feer as myr shoh,"feer as myr shoh,",,2927.49,2930.34,asr,61,2927.49,2930.34
+082124-s378,Speaker 7,cur,cur,,2942.29,2942.50,asr,20,2942.29,2942.50
+082124-s379,Speaker 7,Twist and turn on a lonely road,Twist and turn on a lonely road,en,2944.26,2947.53,asr,,2944.26,2947.53
+082124-s380,Speaker 7,hyndaa tooilley,Hyndaa tooilley.,,2949.27,2949.69,asr,22,2949.27,2949.69
+082124-s381,Speaker 7,The day turns to night,The day turns to night,en,2950.71,2952.33,asr,,2950.71,2952.33
+082124-s382,Speaker 7,And I'm alone,And I'm alone,en,2953.69,2954.11,asr,,2953.69,2954.11
+082124-s383,Speaker 7,cha nod shoh ad myr teaysteyr,"Cha nod shoh ad myr teaysteyr,",,2961.88,2963.65,asr,48,2961.88,2963.65
+082124-s384,Speaker 7,folleyder with,folleyder with,en,2966.74,2967.49,asr,14,2966.74,2967.49
+082124-s385,Speaker 7,dy,dy,,2982.29,2982.35,asr,69,2982.29,2982.35
+082124-s386,Speaker 7,winter noa,winter noa,,2993.07,2993.99,asr,20,2993.07,2993.99
+082124-s387,Speaker 7,feer as myr shoh,"feer as myr shoh,",,2997.84,3000.21,asr,53,2997.84,3000.21
+082124-s388,Speaker 7,wheeyn va,wheeyn va,,3010.61,3011.03,asr,23,3010.61,3011.03
+082124-s389,Speaker 7,feer as myr shoh,"feer, as myr shoh,",,3016.27,3016.75,asr,43,3016.27,3016.75
+082124-s390,Speaker 7,When the night,When the night,en,3028.40,3030.23,asr,,3028.40,3030.23
+082124-s391,Speaker 7,feels my song,feels my song,en,3032.45,3033.35,asr,,3032.45,3033.35
+082124-s392,Speaker 7,"I'll be home, I'll be home","I'll be home, I'll be home",en,3041.03,3041.81,asr,,3041.03,3041.81
+082124-s393,Speaker 3,s'mie shen va ny nuy as mie son liorish between saualagh,S'mie shen va ny nuy as mie son liorish between saualagh.,,3045.73,3049.57,asr,68,3045.73,3049.57
+082124-s394,Speaker 3,ta shin bunnys ec y jerrey jeh rheynn elley jeh jamys jeheiney as by vie lhiam cur my wooise da dy chooilley pheiagh ren geaishtagh rish yn claare fastyr jiu as dynsee bush,"Ta shin bunnys ec y jerrey jeh rheynn elley jeh Jamys Jeheiney, as by vie lhiam cur my wooise da dy chooilley pheiagh ren geaishtagh rish yn claare fastyr jiu as dynsee bush.",,3050.54,3058.73,asr,91,3050.54,3058.73
+082124-s395,Speaker 3,hooar shin yn argid,Hooar shin yn argid,,3058.73,3059.63,asr,96,3058.73,3059.63
+082124-s396,Speaker 3,erjerrey shoh paart dy obbraghey liorish billy mccoolie,erjerrey shoh paart dy obbraghey liorish Billy Mccoolie.,,3060.34,3063.64,asr,78,3060.34,3063.64
+082124-s397,Speaker 1,cha nel,"Cha nel,",,3199.50,3200.43,asr,36,3199.50,3200.43
+082124-s398,Speaker 1,cha nel,Cha nel.,,3211.67,3211.91,asr,27,3211.67,3211.91

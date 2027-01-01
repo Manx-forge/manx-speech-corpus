@@ -9,8 +9,8 @@
     const LIVE = "https://corpus.gaelg.im"
     const REPO = "https://github.com/Manx-forge/manx-speech-corpus"
     const MAX_RECORDINGS = 100, LINES_SHOWN = 3
-    // a line's confidence: 0-100, or one of these (scripts/demo.py). Below 0, a person wrote or checked it
-    const HUMAN = -1, CHECKED = -2
+    // a line's confidence: 0-100, or one of these (scripts/demo.py): a person wrote or checked it, or it is the AI's without one
+    const HUMAN = -1, CHECKED = -2, NONE = -3
     const origin = (c) => (c == HUMAN ? "human" : "asr")
     // works.json columns
     const IDENT = 0, NAME = 1, PLATFORM = 2, ORIGIN = 3, SOURCE = 4, DEEP = 5, STATUS = 6, DATE = 7, ALT = 8, DURATION = 9
@@ -55,10 +55,10 @@
     /** SpeechService.ToHit: the link at `seconds` less a second, floored; the source itself if it cannot seek */
     const hit = (work, line, l, seconds, manxHighlights, englishHighlights) => {
         const time = Math.max(0, Math.floor(seconds - 1))
-        const [start, end, manx, english, confidence, speaker, , wordConfidences] = line
+        const [start, end, manx, english, confidence, speaker, , wordConfidences, language] = line
         return {
             lineNumber: l + 2, manx, english: english || undefined, speaker: speaker || undefined, start, end,
-            origin: origin(confidence), confidence: confidence < 0 ? undefined : confidence, wordConfidences,
+            origin: origin(confidence), confidence: confidence < 0 ? undefined : confidence, wordConfidences: wordConfidences ?? undefined, language,
             status: confidence == CHECKED ? "checked" : undefined,
             manxHighlights, englishHighlights, time,
             link: work[DEEP] ? work[DEEP].replace("{t}", time) : work[STATUS] == "ok" ? work[SOURCE] : undefined,
@@ -84,17 +84,17 @@
             const [w, l, p, c] = [first[i], first[i + 1], first[i + 2], first[i + 3]]
             if (!later.every((s, k) => s.has(`${w},${l},${p + k + 1}`))) continue
             if ((from && origin(c) != from) || (platform && all[w][PLATFORM] != platform)
-                || (minConfidence && c >= 0 && c < minConfidence)) continue
+                || (minConfidence && (c == NONE || (c >= 0 && c < minConfidence)))) continue
             matches++
             if (!found.has(w)) found.set(w, new Map())
             const lines = found.get(w)
             if (!lines.has(l)) lines.set(l, Object.assign([], { c }))
             lines.get(l).push(p)
         }
-        // as the server: the mean confidence of the matched lines first (a human or checked line 101), then the most matches
+        // as the server: the mean confidence of the matched lines first (a human or checked line 101, one without 0), then the most matches
         const ranked = [...found].map(([w, lines]) => ({
             w, lines, count: [...lines.values()].reduce((a, x) => a + x.length, 0),
-            confidence: [...lines.values()].reduce((a, x) => a + (x.c < 0 ? 101 : x.c), 0) / lines.size,
+            confidence: [...lines.values()].reduce((a, x) => a + (x.c == NONE ? 0 : x.c < 0 ? 101 : x.c), 0) / lines.size,
         })).sort((a, b) => b.confidence - a.confidence || b.count - a.count || all[a.w][NAME].localeCompare(all[b.w][NAME]))
             .slice(0, MAX_RECORDINGS)
         const files = await Promise.all(ranked.map((r) => getJSON(`lines/${r.w}.json`)))
@@ -107,9 +107,10 @@
                 seekable: work[DEEP] != null, count: r.count, matchedLines: r.lines.size,
                 hits: shown.map((l) => {
                     const line = lines[l], firsts = r.lines.get(l)
-                    const words = tokens(english ? line[3] : line[2])
+                    const translation = english && line[3] // spoken English is in the line itself
+                    const words = tokens(translation ? line[3] : line[2])
                     const ranges = firsts.map((p) => ({ start: words[p].start, end: words[p + terms.length - 1].end }))
-                    return english
+                    return translation
                         ? hit(work, line, l, line[0], undefined, ranges)
                         : hit(work, line, l, wordStart(line, firsts[0]), ranges, undefined)
                 }),

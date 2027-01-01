@@ -1,13 +1,26 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-086031-001,,by vie lhiat goll magh noght,By vie lhiat goll magh noght?,0.82,3.01,asr,94,0.61,3.32
-086031-002,,by vie lhiat goll magh noght by vie lhiam,"By vie lhiat goll magh noght? By vie lhiam,",7.12,11.32,asr,91,6.88,11.57
-086031-003,,agh ta mee tarroogh yes by,"agh ta mee tarroogh. Yes, by,",12.13,15.40,asr,86,11.92,15.59
-086031-004,,by vie lhiam agh ta mee,"by vie lhiam, agh ta mee,",17.44,19.90,asr,75,17.44,20.12
-086031-005,,by vie lhiam noo,"By vie lhiam, Noo.",22.90,24.94,asr,90,22.66,25.16
-086031-006,,by vie lhiam cha by vie lhiam,"By vie lhiam, Cha by vie lhiam.",26.41,30.34,asr,88,26.20,30.56
-086031-007,,ta mee skee now and,"Ta mee skee now, and",31.00,33.79,asr,96,30.79,34.07
-086031-008,,by vie lhiam ta mee skee,by vie lhiam. Ta mee skee.,35.74,38.08,asr,94,35.29,38.30
-086031-009,,by vie lhiam agh ta chingys king aym,"By vie lhiam, agh ta chingys king aym,",40.09,43.81,asr,92,39.88,43.82
-086031-010,,hed eh by vie lhiam agh ta chingys king,"Hed eh. By vie lhiam, agh ta chingys king.",46.39,51.10,asr,92,46.21,51.26
-086031-011,,by vie lhiam agh ta mee nee my olt,"By vie lhiam, agh ta mee, Nee my olt.",53.44,56.50,asr,94,53.23,56.72
-086031-012,,by vie lhiam agh ta mee nee my olt,"By vie lhiam, agh ta mee, Nee my olt.",60.22,63.19,asr,96,58.24,63.41
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+086031-s001,,by vie lhiat goll magh noght,By vie lhiat goll magh noght?,,0.82,3.01,asr,94,0.82,3.01
+086031-s002,,Would you like to go out tonight?,Would you like to go out tonight?,en,4.13,5.90,asr,,4.13,5.90
+086031-s003,,by vie lhiat goll magh noght,By vie lhiat goll magh noght.,,7.11,8.88,asr,91,7.11,8.88
+086031-s004,,by vie lhiam,"By vie lhiam,",,10.48,11.32,asr,94,10.48,11.32
+086031-s005,,agh ta mee tarroogh,agh ta mee tarroogh.,,12.13,13.36,asr,88,12.13,13.36
+086031-s006,,"Yes, but I am busy.","Yes, but I am busy.",en,14.55,16.26,asr,,14.55,16.26
+086031-s007,,by vie lhiam,"By vie lhiam,",,17.53,18.37,asr,92,17.53,18.37
+086031-s008,,agh ta mee tarroogh,agh ta mee tarroogh.,,19.16,20.39,asr,87,19.16,20.39
+086031-s009,,by vie lhiam,"By vie lhiam,",,22.88,23.57,asr,89,22.88,23.57
+086031-s010,,No.,No.,en,24.51,24.90,asr,,24.51,24.90
+086031-s011,,by vie lhiam,By vie lhiam.,,26.45,27.07,asr,93,26.45,27.07
+086031-s012,,cha by vie lhiam,Cha by vie lhiam.,,29.34,30.33,asr,60,29.34,30.33
+086031-s013,,ta mee skee,Ta mee skee.,,31.00,32.02,asr,71,31.00,32.02
+086031-s014,,"No, I'm tired.","No, I'm tired.",en,32.90,34.34,asr,,32.90,34.34
+086031-s015,,by vie lhiam,"By vie lhiam,",,35.76,36.38,asr,86,35.76,36.38
+086031-s016,,ta mee skee,Ta mee skee.,,37.22,38.06,asr,90,37.22,38.06
+086031-s017,,by vie lhiam,"By vie lhiam,",,40.12,41.02,asr,89,40.12,41.02
+086031-s018,,agh ta chingys king aym,"agh ta chingys king aym,",,41.64,43.92,asr,92,41.64,43.92
+086031-s019,,"I would, but I have a headache.","I would, but I have a headache.",en,45.02,46.76,asr,,45.02,46.76
+086031-s020,,by vie lhiam agh ta chingys king aym,"By vie lhiam, agh ta chingys king aym.",,48.07,51.34,asr,93,48.07,51.34
+086031-s021,,by vie lhiam,"By vie lhiam,",,53.46,54.30,asr,90,53.46,54.30
+086031-s022,,agh ta mee niee my olt,agh ta mee niee my olt.,,54.90,56.48,asr,80,54.90,56.48
+086031-s023,,"I would, but I'm washing my hair.","I would, but I'm washing my hair.",en,57.45,59.12,asr,,57.45,59.12
+086031-s024,,by vie lhiam,"By vie lhiam,",,60.24,61.08,asr,90,60.24,61.08
+086031-s025,,agh ta mee nee my olt,agh ta mee nee my olt.,,61.60,63.19,asr,73,61.60,63.19

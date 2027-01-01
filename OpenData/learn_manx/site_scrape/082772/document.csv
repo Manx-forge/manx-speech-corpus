@@ -1,14 +1,20 @@
 Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-082772-001,,dunveryssyn yn tooder folley nane-jeig,dunveryssyn yn tooder folley nane-jeig.,0.88,4.24,asr,83,0.64,4.43
-082772-002,,v'ee er chlashtyn nagh row feailley yn chamyr-lhionney ayns shen costal monney,V'ee er chlashtyn nagh row feailley yn chamyr-lhionney ayns shen costal monney.,5.32,9.94,asr,92,5.08,10.16
-082772-003,,as va reamys pairkal dy liooar ayn s'quaagh ny reddyn v'ayn,As va reamys pairkal dy liooar ayn. S'quaagh ny reddyn v'ayn.,11.11,15.37,asr,95,10.90,15.59
-082772-004,,lurg oor ny ghaa ayns stashoon ny meoiryn shee va benainshtyr quilleash cheet dy ve feer skee,"Lurg oor ny ghaa ayns stashoon ny meoiryn shee, va Benainshtyr Quilleash cheet dy ve feer skee",16.66,21.82,asr,80,16.45,22.04
-082772-005,,as reesht as reeshtagh ren mee slane shickyr nagh row enney eck er yn dooinney marroo,"as reesht as reeshtagh, ren mee slane shickyr nagh row enney eck er yn dooinney marroo.",23.68,29.17,asr,92,23.68,29.36
-082772-006,,as quoi va'n ven aeg va marish cha row ny meoiryn-shee jeant bwooiagh tra v'ee freggyrt benainshtyr jones car y traa,As quoi va'n ven aeg va marish? Cha row ny meoiryn-shee jeant bwooiagh tra v'ee freggyrt Benainshtyr Jones car y traa.,29.92,37.78,asr,94,29.71,37.97
-082772-007,,as c'raad va'n ven aeg nish cuin ren ee goll magh ass y thie-goaldee,As c'raad va'n ven aeg nish? Cuin ren ee goll magh ass y thie-goaldee?,38.92,43.33,asr,94,38.71,43.52
-082772-008,,mean oie jees er y chlag tree er y chlag,"Mean oie jees er y chlag, tree er y chlag.",44.05,47.02,asr,91,43.84,47.21
-082772-009,,cre hon nagh dod ny meoiryn-shee credjal dy dooyrt ee nagh row fys erbee eck,"Cre hon nagh dod ny meoiryn-shee credjal dy dooyrt ee, nagh row fys erbee eck,",48.04,52.36,asr,94,47.80,52.58
-082772-010,,as row sheeanyn erbee ry-chlashtyn veih shamyr ny goaldee gaueagh,as row sheeanyn erbee ry-chlashtyn veih shamyr ny Goaldee gaueagh.,53.38,56.80,asr,93,53.17,57.02
-082772-011,,cre'n sorch dy heaghyn vrie bnr quilleash,Cre'n sorch dy heaghyn? Vrie Bnr Quilleash,58.18,60.79,asr,88,57.94,61.01
-082772-012,,y cronneyder va feyshtey ee yeeagh eh urree as hie-jee eh dy surransagh dy row ee shirrey son fys,"y cronneyder va feyshtey ee, Yeeagh eh urree, as hie-jee eh dy surransagh dy row ee shirrey son fys",61.96,67.90,asr,82,61.75,67.91
-082772-013,,sheean erbee va cheet veih'n chamyr dreggyr bnr quilleash dy row ee ny cadley fud ny hoie as nagh row ee cliaghtey ve ny speeikear,"sheean erbee va cheet veih'n chamyr. Dreggyr Bnr Quilleash dy row ee ny cadley fud ny hoie, as nagh row ee cliaghtey ve ny speeikear.",68.29,77.71,asr,92,68.08,77.90
+082772-s001,,dunveryssyn yn tooder-folley,"dunveryssyn yn tooder-folley,",0.89,2.42,asr,78,0.89,2.42
+082772-s002,,ayrn nane-jeig,Ayrn nane-jeig.,3.19,4.24,asr,68,3.19,4.24
+082772-s003,,v'ee er chlashtyn nagh row feailley yn chamyr-lhionney ayns shen costal monney,"V'ee er chlashtyn nagh row feailley yn chamyr-lhionney ayns shen costal monney,",5.33,9.95,asr,92,5.33,9.95
+082772-s004,,as va reamys pairkal dy liooar ayn,as va reamys pairkal dy liooar ayn.,11.13,12.99,asr,85,11.13,12.99
+082772-s005,,s'quaagh ny reddyn v'ayn,S'quaagh ny reddyn v'ayn.,14.02,15.37,asr,83,14.02,15.37
+082772-s006,,lurg oor ny ghaa ayns stashoon ny meoiryn shee va benainshtyr quilleash cheet dy ve feer skee,"Lurg oor ny ghaa ayns stashoon ny meoiryn shee, va Benainshtyr Quilleash cheet dy ve feer skee.",16.65,21.84,asr,94,16.65,21.84
+082772-s007,,ny feyshtyn cheddin reesht as reeshtagh,Ny feyshtyn cheddin reesht as reeshtagh.,22.80,25.23,asr,96,22.80,25.23
+082772-s008,,row ee slane shickyr nagh row enney eck er yn dooinney marroo,Row ee slane shickyr nagh row enney eck er yn dooinney marroo?,26.07,29.16,asr,91,26.07,29.16
+082772-s009,,as quoi va'n ven aeg va marish,As quoi va'n ven aeg va marish?,29.91,31.77,asr,94,29.91,31.77
+082772-s010,,cha row ny meoiryn-shee jeant bwooiagh tra v'ee freggyrt benainshtyr jones car y traa,Cha row ny meoiryn-shee jeant bwooiagh tra v'ee freggyrt Benainshtyr Jones car y traa.,32.85,37.77,asr,95,32.85,37.77
+082772-s011,,as c'raad va'n ven aeg nish,As c'raad va'n ven aeg nish?,38.91,40.35,asr,95,38.91,40.35
+082772-s012,,cuin ren ee goll magh ass y thie-goaldee,Cuin ren ee goll magh ass y thie-goaldee?,41.17,43.30,asr,94,41.17,43.30
+082772-s013,,mean oie jees er y chlag tree er y chlag,"Mean oie jees er y chlag, tree er y chlag.",44.04,47.01,asr,92,44.04,47.01
+082772-s014,,cre hon nagh dod ny meoiryn-shee credjal dy dooyrt ee nagh row fys erbee eck,"Cre hon nagh dod ny meoiryn-shee credjal dy dooyrt ee, nagh row fys erbee eck,",48.04,52.36,asr,95,48.04,52.36
+082772-s015,,as row sheeanyn erbee ry-chlashtyn veih shamyr ny goaldee gaueagh,as row sheeanyn erbee ry-chlashtyn veih shamyr ny Goaldee gaueagh.,53.36,56.81,asr,94,53.36,56.81
+082772-s016,,cre'n sorch dy heaghyn,Cre'n sorch dy heaghyn?,58.18,59.38,asr,84,58.18,59.38
+082772-s017,,vrie bnr quilleash,"Vrie Bnr Quilleash,",59.47,60.79,asr,95,59.47,60.79
+082772-s018,,y cronneyder va feyshtey ee yeeagh eh urree as hie-jee eh dy surransagh dy row ee shirrey son fys er sheean erbee va cheet veih'n chamyr,"Y cronneyder va feyshtey ee, Yeeagh eh urree, as hie-jee eh dy surransagh dy row ee shirrey son fys er sheean erbee va cheet veih'n chamyr.",61.96,70.21,asr,85,61.96,70.21
+082772-s019,,dreggyr benainshtyr quilleash dy row ee ny cadley fud ny hoie as nagh row ee cliaghtey ve ny speeikear,"Dreggyr Benainshtyr Quilleash dy row ee ny cadley fud ny hoie, as nagh row ee cliaghtey ve ny speeikear.",71.53,77.71,asr,89,71.53,77.71

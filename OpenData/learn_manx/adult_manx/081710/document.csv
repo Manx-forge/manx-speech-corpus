@@ -1,12 +1,34 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-081710-001,,lessoon hoght coloayrtys,lessoon hoght coloayrtys,0.64,4.48,asr,93,0.40,4.64
-081710-002,,conversation satan kys t'ou,Conversation Satan. Kys t'ou?,5.71,10.78,asr,83,5.50,10.79
-081710-003,,ta mee goll as gaccan ghooinney t'ou gaccan reesht vel she s'laik lhiam gaccan,Ta mee goll as gaccan ghooinney. T'ou gaccan reesht. Vel? She. S'laik lhiam gaccan.,12.10,17.86,asr,95,11.86,18.08
-081710-004,,vel fys ayd quoi ta beaghey ayns jurby nish,Vel fys ayd quoi ta beaghey ayns Jurby nish?,18.73,21.04,asr,93,18.46,21.29
-081710-005,,cha nel fys aym quoi batman,Cha nel fys aym Quoi Batman.,21.67,24.46,asr,94,21.46,24.83
-081710-006,,ta batman beaghey ayns jurby nagh vel eh beaghey ayns,Ta Batman beaghey ayns Jurby. Nagh vel eh beaghey ayns?,26.11,31.24,asr,92,25.90,31.43
-081710-007,,cha nel s'laik lesh agh share lesh jurby,"Cha nel. S'laik lesh, agh share lesh Jurby.",32.59,36.58,asr,96,32.35,36.80
-081710-008,,s'mie shen s'laik lhiam batman ta cree mie echey,"S'mie shen. S'laik lhiam Batman. Ta cree mie echey,",37.39,42.34,asr,94,37.18,42.53
-081710-009,,as ta ram argid echey neesht oh ta,"as ta ram argid echey neesht. Oh ta,",43.42,46.48,asr,91,43.21,46.70
-081710-010,,ta ookalaailee echey vel eh cloie kiaull ta t'eh cloie yn ookalaailee dagh laa feer vie cre t'eh cloie,ta ookalaailee echey. Vel eh cloie Kiaull? Ta. T'eh cloie yn ookalaailee dagh laa. Feer vie. Cre t'eh cloie?,47.05,56.47,asr,84,46.81,56.69
-081710-011,,t'eh cloie jaagh er yn ushtey nagh vel eh cloie kiaull manninagh cha nel t'eh cloie jaagh er yn ushtey dagh laa,T'eh cloie jaagh er yn ushtey. Nagh vel eh cloie Kiaull Manninagh? Cha nel. T'eh cloie jaagh er yn ushtey dagh laa.,57.16,65.47,asr,94,56.95,65.66
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+081710-s001,,lessoon hoght lesson eight,"Lessoon hoght, Lesson eight,",mixed,0.66,2.94,asr,70,0.66,2.94
+081710-s002,,coloayrtys shiaght,Coloayrtys shiaght,,3.75,5.01,asr,90,3.75,5.01
+081710-s003,,Conversation seven,Conversation seven,en,5.70,7.08,asr,73,5.70,7.08
+081710-s004,,kys t'ou,Kys t'ou?,,10.21,10.60,asr,94,10.21,10.60
+081710-s005,,ta mee goll as gaccan ghooinney,"Ta mee goll as gaccan, ghooinney.",,12.11,13.73,asr,95,12.11,13.73
+081710-s006,,t'ou gaccan reesht,T'ou gaccan reesht.,,14.38,15.43,asr,91,14.38,15.43
+081710-s007,,vel,Vel?,,15.43,15.73,asr,95,15.43,15.73
+081710-s008,,ta,Ta.,,15.94,16.48,asr,62,15.94,16.48
+081710-s009,,s'laik lhiam gaccan,S'laik lhiam gaccan.,,16.87,17.86,asr,95,16.87,17.86
+081710-s010,,vel fys ayd quoi ta beaghey ayns jurby nish,Vel fys ayd quoi ta beaghey ayns Jurby nish?,,18.71,21.26,asr,92,18.71,21.26
+081710-s011,,cha nel fys aym,Cha nel fys aym,,21.68,22.61,asr,74,21.68,22.61
+081710-s012,,quoi batman,quoi Batman.,,23.28,24.48,asr,95,23.28,24.48
+081710-s013,,Uh-oh.,Uh-oh.,en,25.25,25.46,asr,,25.25,25.46
+081710-s014,,ta batman beaghey ayns jurby,Ta Batman beaghey ayns Jurby.,,26.12,28.04,asr,96,26.12,28.04
+081710-s015,,vel,Vel?,,28.07,28.37,asr,82,28.07,28.37
+081710-s016,,nagh vel eh beaghey ayns gotham,Nagh vel eh beaghey ayns Gotham?,,30.09,31.73,asr,81,30.09,31.73
+081710-s017,,cha nel,Cha nel.,,32.60,33.11,asr,97,32.60,33.11
+081710-s018,,s'laik lesh agh share lesh jurby,"S'laik lesh, agh share lesh Jurby.",,33.56,36.59,asr,96,33.56,36.59
+081710-s019,,s'mie shen,"S'mie shen,",,37.40,38.09,asr,97,37.40,38.09
+081710-s020,,s'laik lhiam batman,S'laik lhiam Batman.,,39.20,40.49,asr,94,39.20,40.49
+081710-s021,,ta cree mie echey,"Ta cree mie echey,",,41.03,42.35,asr,97,41.03,42.35
+081710-s022,,as ta ram argid echey neesht,as ta ram argid echey neesht.,,43.42,45.34,asr,95,43.42,45.34
+081710-s023,,oh ta,"Oh ta,",,45.70,46.48,asr,80,45.70,46.48
+081710-s024,,ta ookalaailee echey,ta ookalaailee echey.,,47.03,48.83,asr,75,47.03,48.83
+081710-s025,,vel eh cloie kiaull,Vel eh cloie Kiaull?,,49.91,50.90,asr,96,49.91,50.90
+081710-s026,,ta,Ta.,,51.23,51.65,asr,97,51.23,51.65
+081710-s027,,t'eh cloie yn ookalaailee dagh laa,T'eh cloie yn ookalaailee dagh laa.,,52.16,54.14,asr,88,52.16,54.14
+081710-s028,,feer vie,Feer vie?,,54.50,55.25,asr,96,54.50,55.25
+081710-s029,,cre t'eh cloie,Cre t'eh cloie?,,55.64,56.45,asr,96,55.64,56.45
+081710-s030,,t'eh cloie jaagh er yn ushtey,T'eh cloie jaagh er yn ushtey.,,57.18,59.55,asr,96,57.18,59.55
+081710-s031,,nagh vel eh cloie kiaull manninagh,Nagh vel eh cloie kiaull Manninagh?,,60.03,61.89,asr,96,60.03,61.89
+081710-s032,,cha nel,Cha nel.,,61.92,62.43,asr,80,61.92,62.43
+081710-s033,,t'eh cloie jaagh er yn ushtey dagh laa,T'eh cloie jaagh er yn ushtey dagh laa.,,63.03,65.46,asr,96,63.03,65.46

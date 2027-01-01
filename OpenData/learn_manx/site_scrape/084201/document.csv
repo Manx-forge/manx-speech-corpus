@@ -1,18 +1,40 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-084201-001,,lessoon daa-yeig as daeed ta fys aym,"lessoon daa-yeig as daeed. Ta fys aym,",0.43,5.47,asr,96,0.19,5.66
-084201-002,,ta mee sheiltyn cha nel mee sheiltyn,ta mee sheiltyn. Cha nel mee sheiltyn.,6.34,8.83,asr,94,6.10,9.05
-084201-003,,foddee dy vel nagh vel,"Foddee dy vel, Nagh vel",9.55,13.33,asr,96,9.34,13.52
-084201-004,,dy row nagh row foddee dy row ad ayns shoh,"dy row? Nagh row? Foddee dy row ad ayns shoh,",14.62,19.90,asr,96,14.38,20.12
-084201-005,,foddee dy row ad ayns shen foddee dy row ad sthie,"Foddee dy row ad ayns shen. Foddee dy row ad sthie,",20.71,23.92,asr,96,20.47,24.14
-084201-006,,foddee dy row ad cheu-mooie foddee dy row ad heose,"foddee dy row ad cheu-mooie, Foddee dy row ad heose.",24.70,27.94,asr,94,24.43,28.13
-084201-007,,foddee dy row eh sheese ta fys aym dy row shoh,Foddee dy row eh sheese. Ta fys aym dy row shoh.,28.60,33.58,asr,91,28.39,33.80
-084201-008,,ta fys aym nagh vel peiagh erbee ayn ta mee sheiltyn dy vel ny paitchyn cheet,Ta fys aym nagh vel peiagh erbee ayn. Ta mee sheiltyn dy vel ny paitchyn cheet.,34.84,39.67,asr,96,34.60,39.89
-084201-009,,cha nel mee sheiltyn dy row jishag sthie,Cha nel mee sheiltyn dy row jishag sthie.,40.48,42.52,asr,96,40.27,42.74
-084201-010,,foddee nagh vel eh ersooyl foast v'ee son goll,Foddee nagh vel eh ersooyl foast. V'ee son goll,44.14,48.37,asr,95,43.90,48.59
-084201-011,,riyr thieyn eirinagh,riyr. Thieyn eirinagh,49.48,53.29,asr,87,49.27,53.48
-084201-012,,ass balley daunse,ass Balley. Daunse.,54.01,56.23,asr,67,53.80,56.45
-084201-013,,craad gunney way,Craad? Gunney Way?,56.95,60.88,asr,77,56.95,61.10
-084201-014,,cha naik mee breeshey ec yn daunse riyr nagh row ish ayn,Cha naik mee breeshey ec yn daunse riyr. Nagh row ish ayn?,63.01,67.09,asr,86,62.80,67.31
-084201-015,,foddee dy row eh ching cha nel mee sheiltyn dy vel ta mee sheiltyn dy vel eh ass balley,Foddee dy row eh ching. Cha nel mee sheiltyn dy vel. Ta mee sheiltyn dy vel eh ass Balley.,67.72,73.30,asr,95,67.51,73.52
-084201-016,,c'raad ayns divlyn ayns thieyn ayd vel,C'raad ayns Divlyn ayns thieyn ayd? Vel?,73.99,77.53,asr,91,73.78,77.78
-084201-017,,ta v'ee son goll dys shen laa ennagh,Ta. V'ee son goll dys shen. Laa ennagh,78.31,80.71,asr,94,78.10,80.93
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+084201-s001,,lessoon daa-yeig as daeed,lessoon daa-yeig as daeed.,,0.42,2.04,asr,95,0.42,2.04
+084201-s002,,Lesson fifty too.,Lesson fifty too.,en,3.12,4.11,asr,85,3.12,4.11
+084201-s003,,ta fys aym,"Ta fys aym,",,4.83,5.46,asr,96,4.83,5.46
+084201-s004,,ta mee sheiltyn,ta mee sheiltyn.,,6.33,7.11,asr,97,6.33,7.11
+084201-s005,,cha nel mee sheiltyn,Cha nel mee sheiltyn.,,7.86,8.85,asr,95,7.86,8.85
+084201-s006,,foddee,Foddee,,9.57,9.96,asr,93,9.57,9.96
+084201-s007,,dy vel enn,dy vel enn,,11.18,11.90,asr,79,11.18,11.90
+084201-s008,,nagh vel enn,nagh vel enn,,12.91,13.78,asr,82,12.91,13.78
+084201-s009,,dy row,dy row?,,14.61,14.97,asr,94,14.61,14.97
+084201-s010,,n,N.,,15.33,15.36,asr,34,15.33,15.36
+084201-s011,,nagh row enn,Nagh row enn?,,16.08,16.92,asr,80,16.08,16.92
+084201-s012,,foddee dy row ad ayns shoh,"Foddee dy row ad ayns shoh,",,18.58,19.90,asr,95,18.58,19.90
+084201-s013,,foddee dy row ad ayns shen,"Foddee dy row ad ayns shen,",,20.70,21.96,asr,97,20.70,21.96
+084201-s014,,foddee dy row ad sthie,"Foddee dy row ad sthie,",,22.68,23.91,asr,96,22.68,23.91
+084201-s015,,foddee dy row eh cheu-mooie,"Foddee dy row eh cheu-mooie,",,24.68,25.98,asr,89,24.68,25.98
+084201-s016,,foddee dy row ad heose,"Foddee dy row ad heose,",,26.76,27.93,asr,96,26.76,27.93
+084201-s017,,foddee dy row ad heese,Foddee dy row ad heese.,,28.60,29.74,asr,87,28.60,29.74
+084201-s018,,ta fys aym dy row fer ayns shoh,Ta fys aym dy row fer ayns shoh.,,31.89,33.57,asr,79,31.89,33.57
+084201-s019,,ta fys aym nagh vel peiagh erbee ayn,Ta fys aym nagh vel peiagh erbee ayn.,,34.83,36.69,asr,96,34.83,36.69
+084201-s020,,ta mee sheiltyn dy vel ny paitchyn cheet,Ta mee sheiltyn dy vel ny paitchyn cheet.,,37.65,39.69,asr,95,37.65,39.69
+084201-s021,,cha nel mee sheiltyn dy row jishag sthie,Cha nel mee sheiltyn dy row jishag sthie.,,40.47,42.51,asr,95,40.47,42.51
+084201-s022,,foddee nagh vel eh ersooyl foast,Foddee nagh vel eh ersooyl foast.,,44.14,45.79,asr,92,44.14,45.79
+084201-s023,,v'ee son goll,V'ee son goll,,47.51,48.35,asr,94,47.51,48.35
+084201-s024,,riyr,riyr,,49.47,49.89,asr,79,49.47,49.89
+084201-s025,,thieyn aynt,"thieyn aynt,",,50.79,51.63,asr,56,50.79,51.63
+084201-s026,,eirinagh as balley,"eirinagh, as Balley",,52.69,54.76,asr,83,52.69,54.76
+084201-s027,,daunse,Daunse.,,55.70,56.24,asr,18,55.70,56.24
+084201-s028,,c'raad,C'raad,,57.17,57.77,asr,69,57.17,57.77
+084201-s029,,Gone away.,Gone away.,en,60.26,60.89,asr,,60.26,60.89
+084201-s030,,cha naik mee breeshey ec yn daunse riyr,Cha naik mee breeshey ec yn daunse riyr.,,63.01,64.96,asr,95,63.01,64.96
+084201-s031,,nagh row ish ayn,Nagh row ish ayn.,,66.18,67.08,asr,87,66.18,67.08
+084201-s032,,foddee dy row ee ching,Foddee dy row ee ching.,,67.73,68.78,asr,93,67.73,68.78
+084201-s033,,cha nel mee sheiltyn dy vel,Cha nel mee sheiltyn dy vel.,,69.81,71.07,asr,97,69.81,71.07
+084201-s034,,ta mee sheiltyn dy vel eh ass balley,Ta mee sheiltyn dy vel eh ass Balley,,71.58,73.32,asr,95,71.58,73.32
+084201-s035,,c'raad ayns divlyn ayns thieyn ayd,C'raad ayns Divlyn ayns thieyn ayd?,,74.01,76.95,asr,92,74.01,76.95
+084201-s036,,vel,Vel?,,77.28,77.55,asr,97,77.28,77.55
+084201-s037,,ta,Ta.,,78.31,78.67,asr,97,78.31,78.67
+084201-s038,,v'ee son goll dys shen,V'ee son goll dys shen.,,79.03,80.02,asr,95,79.03,80.02
+084201-s039,,laa ennagh,Laa ennagh,,80.02,80.71,asr,94,80.02,80.71

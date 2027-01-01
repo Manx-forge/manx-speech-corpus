@@ -1,21 +1,44 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-084065-001,,tree coloayrtys nane-jeig,tree coloayrtys nane-jeig,1.57,3.52,asr,85,1.33,3.74
-084065-002,,conversational eddin c'raad ta my speckleyryn aym yuan,conversational eddin. C'raad ta my speckleyryn aym? Yuan?,4.12,9.28,asr,83,3.91,9.47
-084065-003,,fod oo fakin ad cha nod shaner nagh nod uss,Fod oo fakin ad? Cha nod. Shaner. Nagh nod uss,10.30,14.74,asr,86,10.24,14.84
-084065-004,,ny bee daaney cre shen er y stoyl,ny bee daaney. Cre shen er y stoyl?,15.37,18.64,asr,75,15.16,18.83
-084065-005,,cre'n stoyr yn stoyl-drommey faggys da'n dorrys,Cre'n stoyr? Yn stoyl-drommey faggys da'n dorrys?,19.60,24.67,asr,91,19.36,24.89
-084065-006,,vel eddin shen cha nel shen yn clat obbee,"Vel eddin shen? Cha nel. Shen yn clat obbee,",25.33,29.08,asr,90,25.09,29.27
-084065-007,,shen yn clat obbee son cha vel ad er mullagh y,Shen yn clat obbee. Son cha vel ad er mullagh y,30.43,35.98,asr,94,30.43,36.20
-084065-008,,bea vees ta'n warree aym cur ad ayns shen nish as reesht,bea vees ta'n warree aym cur ad ayns shen. Nish as reesht.,36.43,40.21,asr,72,36.43,40.40
-084065-009,,cha nel shaner cha nel loghan greie clashtyn eh dys shoh,Cha nel. Shaner. Cha nel loghan greie clashtyn eh dys shoh.,41.02,44.95,asr,90,40.81,45.11
-084065-010,,gow my leshtal cre t'ou gra,Gow my leshtal. Cre t'ou gra?,45.52,47.89,asr,94,45.31,48.11
-084065-011,,cha nel ny speckleyryn ayd derrey veih,Cha nel ny speckleyryn ayd derrey veih,48.52,50.77,asr,94,48.31,50.87
-084065-012,,bea hionney agh ta'n greie clashtyn ayd ayns shoh chamoo,"bea hionney. Agh ta'n greie clashtyn ayd ayns shoh, chamoo",50.98,54.91,asr,75,50.98,54.98
-084065-013,,she ny speckleyryn aym ta mee laccal,she ny speckleyryn aym ta mee laccal.,56.35,58.36,asr,91,56.11,58.61
-084065-014,,cha nel mee femeyn greie clashtyn aym ec yn traa t'ayn gura mie ayd,Cha nel mee femeyn greie clashtyn aym ec yn traa t'ayn. Gura mie ayd.,59.11,63.40,asr,95,58.90,63.62
-084065-015,,vel ad er y voayl nish erlhiam dy row mee ceau ad tra va shin gee anjeeal,Vel ad er y voayl nish? Erlhiam dy row mee ceau ad tra va shin gee anjeeal.,65.20,70.24,asr,92,64.96,70.46
-084065-016,,cha nel agh ta ram arran as poanraghyn fuinnit er y voayrd myr shen t'eh licklee nagh row oo ceau ad tra v'ou gee yn anjeeal ayd sionney,"Cha nel, agh ta ram arran as poanraghyn fuinnit er y voayrd. Myr shen t'eh licklee Nagh row oo ceau ad tra v'ou gee yn anjeeal ayd sionney?",71.35,79.75,asr,94,71.14,79.94
-084065-017,,neddy daaney well cha nel fys ayms c'raad ta nish,"Neddy Daaney. Well, cha nel fys ayms c'raad ta nish.",80.38,84.76,asr,63,80.17,84.92
-084065-018,,cha nel eddin ta derrey chione ayd shaner,Cha nel eddin ta derrey chione ayd. Shaner.,85.81,88.99,asr,75,85.57,89.24
-084065-019,,cre shen t'ou gra ta ny speckleyryn ayd er mullagh yn chione aahionney,Cre shen t'ou gra? Ta ny speckleyryn ayd er mullagh yn chione aahionney.,89.98,94.99,asr,92,89.74,95.24
-084065-020,,gyllagh orrym myr shen cha nel mee bouyr,"Gyllagh orrym. Myr shen, cha nel mee bouyr.",96.43,99.64,asr,86,96.22,99.92
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+084065-s001,Speaker 1,keimtree coloayrtys nane-jeig,Keimtree Coloayrtys nane-jeig,,1.27,3.52,asr,74,1.27,3.52
+084065-s002,Speaker 1,conversational eddin,conversational eddin.,,4.12,5.08,asr,82,4.12,5.08
+084065-s003,Speaker 1,c'raad ta ny speckleyryn aym,C'raad ta ny speckleyryn aym?,,7.04,8.84,asr,95,7.04,8.84
+084065-s004,Speaker 1,yuan bhoy,Yuan Bhoy.,,8.90,9.56,asr,79,8.90,9.56
+084065-s005,Speaker 1,nod oo fakin it,Nod oo fakin it.,mixed,10.32,11.16,asr,89,10.32,11.16
+084065-s006,Speaker 1,cha nod nagh nod uss,Cha nod nagh nod uss,,12.35,14.72,asr,96,12.35,14.72
+084065-s007,Speaker 1,ny bee daaney,ny bee daaney.,,15.37,16.30,asr,93,15.37,16.30
+084065-s008,Speaker 1,cre shen er y stoyl,Cre shen er y stoyl?,,17.34,18.63,asr,94,17.34,18.63
+084065-s009,Speaker 1,cren stoyl hannah,Cren Stoyl hannah?,,19.61,20.80,asr,73,19.61,20.80
+084065-s010,Speaker 2,yn stoyl drommey,Yn stoyl drommey,,21.80,22.88,asr,78,21.80,22.88
+084065-s011,Speaker 2,haggys da'n dorrys,haggys da'n dorrys.,,23.34,24.69,asr,73,23.34,24.69
+084065-s012,Speaker 2,vel eddin shen,Vel eddin shen?,,25.33,26.20,asr,82,25.33,26.20
+084065-s013,Speaker 1,cha nel,Cha nel.,,26.97,27.51,asr,97,26.97,27.51
+084065-s014,Speaker 1,shen yn clat obbee cre,"Shen yn clat obbee, Cre",,27.93,29.88,asr,92,27.93,29.88
+084065-s015,Speaker 1,shen yn clat obbee son y vee,shen yn clat obbee son y vee?,,30.63,33.06,asr,90,30.63,33.06
+084065-s016,Speaker 1,oh,"Oh,",,33.57,34.38,asr,87,33.57,34.38
+084065-s017,Speaker 1,vel ad er mullagh y veih nish,vel ad er mullagh y veih nish?,,35.03,37.07,asr,85,35.03,37.07
+084065-s018,Speaker 1,ta'n warree ayd cur ad ayns shen nish as reesht,Ta'n warree ayd cur ad ayns shen nish as reesht.,,37.78,40.21,asr,65,37.78,40.21
+084065-s019,Speaker 1,cha nel,Cha nel.,,41.02,41.41,asr,96,41.02,41.41
+084065-s020,Speaker 1,shaner,Shaner.,,41.41,41.92,asr,58,41.41,41.92
+084065-s021,Speaker 1,cha nel agh yn greie clashtyn ayd,Cha nel agh yn greie clashtyn ayd.,,42.49,44.41,asr,78,42.49,44.41
+084065-s022,Speaker 1,gow my leshtal,Gow my leshtal.,,45.52,46.36,asr,96,45.52,46.36
+084065-s023,Speaker 1,cre t'ou gra,Cre t'ou gra?,,47.15,47.90,asr,93,47.15,47.90
+084065-s024,Speaker 1,cha nel ny speckleyryn ayd derrey veih croae hannah agh ta'n greie clashtyn ayd ayns shoh,"Cha nel ny speckleyryn ayd derrey veih croae hannah, agh ta'n greie clashtyn ayd ayns shoh.",,48.52,54.34,asr,93,48.52,54.34
+084065-s025,Speaker 1,cha nee cha nee she ny speckleyr,"Cha nee, cha nee, She ny speckleyr",,54.41,57.20,asr,74,54.41,57.20
+084065-s026,Speaker 2,ta mee laccal,Ta mee laccal.,,57.68,58.37,asr,97,57.68,58.37
+084065-s027,Speaker 2,cha nel mee femeyn greie clashtyn aym ec yn traa t'ayn,Cha nel mee femeyn greie clashtyn aym ec yn traa t'ayn.,,59.12,62.15,asr,95,59.12,62.15
+084065-s028,Speaker 2,gura mie ayd,Gura mie ayd.,,62.69,63.41,asr,94,62.69,63.41
+084065-s029,Speaker 2,vel ad er y voayrd,Vel ad er y voayrd?,,65.20,66.10,asr,70,65.20,66.10
+084065-s030,Speaker 2,eisht,Eisht.,,66.22,66.64,asr,56,66.22,66.64
+084065-s031,Speaker 1,erlhiam dy row mee ceau yn traa va shin gee anjeeal,Erlhiam dy row mee ceau yn traa va shin gee anjeeal.,,67.21,70.24,asr,81,67.21,70.24
+084065-s032,Speaker 1,cha nel agh ta ram arran as poanraghyn fuinnit er y voayrd,"Cha nel, agh ta ram arran as poanraghyn fuinnit er y voayrd.",,71.36,75.39,asr,97,71.36,75.39
+084065-s033,Speaker 1,myr shen t'eh licklee nagh row oo ceau ad tra v'ou gee yn anjeeal ayd,Myr shen t'eh licklee Nagh row oo ceau ad tra v'ou gee yn anjeeal ayd?,,75.86,79.34,asr,95,75.86,79.34
+084065-s034,Speaker 1,sionney,Sionney.,,79.34,79.77,asr,19,79.34,79.77
+084065-s035,Speaker 2,ny bee daaney,Ny bee daaney.,,80.39,81.29,asr,66,80.39,81.29
+084065-s036,Speaker 2,well cha,"Well, cha",,82.30,83.14,asr,71,82.30,83.14
+084065-s037,Speaker 1,cha nel fys ayms c'raad ta nish,Cha nel fys ayms c'raad ta nish.,,83.03,84.74,asr,60,83.03,84.74
+084065-s038,Speaker 1,cha nel ayd ayns ta derrey chione ayd hannah,Cha nel ayd ayns ta derrey chione ayd hannah.,,85.81,88.99,asr,63,85.81,88.99
+084065-s039,Speaker 1,cre shen t'ou gra,Cre shen t'ou gra?,,89.98,91.03,asr,82,89.98,91.03
+084065-s040,Speaker 1,ta ny speckleyryn ayd er mullagh yn chione ayd hannah,Ta ny speckleyryn ayd er mullagh yn chione ayd hannah.,,91.68,95.01,asr,86,91.68,95.01
+084065-s041,Speaker 2,ny jeh'n gallic orrym,Ny jeh'n Gallic orrym.,,95.93,97.16,asr,77,95.93,97.16
+084065-s042,Speaker 2,myr shen va,"Myr shen, va,",,97.16,98.03,asr,78,97.16,98.03
+084065-s043,Speaker 2,cha nel mee bouyr,Cha nel mee bouyr.,,98.62,99.64,asr,92,98.62,99.64

@@ -1,23 +1,45 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-083516-001,,lessoon kiare-jeig as daeed lesson fifty,lessoon kiare-jeig as daeed. Lesson fifty,0.85,4.45,asr,93,0.64,4.64
-083516-002,,dyn dyn eeym erbee,Dyn dyn eeym erbee.,6.37,8.59,asr,80,6.13,8.81
-083516-003,,dyn eeast erbee dyn feill erbee,Dyn eeast erbee. Dyn feill erbee.,9.43,12.10,asr,92,9.19,12.32
-083516-004,,erbee dyn oohyn erbee,Erbee. Dyn oohyn erbee.,13.42,16.00,asr,79,13.21,16.22
-083516-005,,dyn brishtaghyn erbee dyn oranjeyn erbee,Dyn brishtaghyn erbee. Dyn oranjeyn erbee.,16.63,20.14,asr,90,16.42,20.33
-083516-006,,tar ny tar,"Tar ny tar,",21.82,24.04,asr,73,21.82,24.23
-083516-007,,t'eh cheet v'eh cheet haink eh,"t'eh cheet. V'eh cheet. Haink eh,",24.82,28.18,asr,92,24.61,28.40
-083516-008,,cha daink eh nagh,Cha daink eh nagh,28.84,31.66,asr,85,28.63,31.85
-083516-009,,daink oo dy valley dyn eeym erbee daink oo dy valley dyn eeast erbee,daink oo dy valley dyn eeym erbee. Daink oo dy valley dyn eeast erbee.,34.90,39.55,asr,87,34.66,39.77
-083516-010,,daink oo dy valley dyn feill erbee daink oo dy valley dyn oohyn erbee,Daink oo dy valley dyn feill erbee. Daink oo dy valley dyn oohyn erbee.,40.66,45.10,asr,80,40.42,45.32
-083516-011,,haink oo dy valley dyn brishtaghyn erbee balley dyn oranjeyn erbee,Haink oo dy valley dyn brishtaghyn erbee. Balley dyn oranjeyn erbee.,46.09,50.92,asr,80,46.09,51.17
-083516-012,,my ta dy valley da'n pabyr haink yn moddey dy valley marish ny paitchyn,"My ta dy valley da'n pabyr, haink yn moddey dy valley marish ny paitchyn.",53.29,59.20,asr,78,53.08,59.42
-083516-013,,ta mee smooinaghtyn dy vel eh cheet dy valley,Ta mee smooinaghtyn dy vel eh cheet dy valley.,60.73,62.71,asr,94,60.52,62.93
-083516-014,,jagh eh dy valley t'ad cheet dy valley dys nherin,"Jagh eh dy valley, t'ad cheet dy valley dys Nherin.",63.79,67.45,asr,94,63.58,67.67
-083516-015,,hie ad ooilley dy valley er y traen va mee laccal,Hie ad ooilley dy valley er y traen va mee laccal.,69.10,74.08,asr,94,68.86,74.30
-083516-016,,dooar oo cooid,Dooar oo cooid,75.28,78.94,asr,91,75.04,79.16
-083516-017,,poagey dy chooid magh lhiat,poagey dy chooid magh lhiat?,80.05,82.81,asr,91,79.81,83.03
-083516-018,,soiag er y toieag,Soiag er y toieag,83.68,86.11,asr,85,83.47,86.30
-083516-019,,dy daag mee dooar oo ny reddyn shen va mee laccal,dy daag mee. Dooar oo ny reddyn shen va mee laccal?,87.25,96.22,asr,89,87.01,96.44
-083516-020,,hooar son shickyrys magh lhiat as fow ad ass y ghleashtan,Hooar son shickyrys magh lhiat as fow ad ass y ghleashtan.,97.09,100.51,asr,95,96.85,100.73
-083516-021,,cha nel red erbee sy ghleashtan orry nagh vel poagey dy chooid shen,"Cha nel red erbee sy ghleashtan orry, Nagh vel poagey dy chooid shen?",101.65,105.37,asr,92,101.44,105.53
-083516-022,,cha nel cha nel red erbee ayn ta mee smooinaghtyn dy daag mee ad sy chapp,"Cha nel, cha nel red erbee ayn. Ta mee smooinaghtyn dy daag mee ad sy chapp",106.54,111.19,asr,95,106.33,111.38
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+083516-s001,,lessoon kiare-jeig as daeed,lessoon kiare-jeig as daeed.,,0.84,2.46,asr,96,0.84,2.46
+083516-s002,,Lesson fifty for.,Lesson fifty for.,en,3.78,4.86,asr,60,3.78,4.86
+083516-s003,,dyn,Dyn,,6.36,6.69,asr,59,6.36,6.69
+083516-s004,,ta'n eeym erbee,Ta'n eeym erbee.,,7.59,8.58,asr,60,7.59,8.58
+083516-s005,,dyn eeast erbee,Dyn eeast erbee.,,9.43,10.30,asr,68,9.43,10.30
+083516-s006,,ta'n feill erbee,Ta'n feill erbee,,11.12,12.11,asr,61,11.12,12.11
+083516-s007,,erbee,erbee.,,13.41,13.95,asr,75,13.41,13.95
+083516-s008,,dyn oohyn erbee,Dyn oohyn erbee.,,15.08,16.01,asr,50,15.08,16.01
+083516-s009,,dyn brishtaghyn erbee,Dyn brishtaghyn erbee.,,16.64,17.71,asr,73,16.64,17.71
+083516-s010,,dyn oranjeyn erbee,Dyn oranjeyn erbee.,,19.05,20.12,asr,94,19.05,20.12
+083516-s011,,tar,"Tar,",,22.04,22.49,asr,61,22.04,22.49
+083516-s012,,my ta,my ta.,,23.34,24.02,asr,86,23.34,24.02
+083516-s013,,t'eh cheet,T'eh cheet.,,24.84,25.43,asr,97,24.84,25.43
+083516-s014,,v'eh cheet,V'eh cheet.,,26.09,26.79,asr,97,26.09,26.79
+083516-s015,,haink eh cha daink eh,"Haink eh, cha daink eh.",,27.70,29.50,asr,97,27.70,29.50
+083516-s016,,daink eh nagh daink eh,Daink eh nagh daink eh.,,30.44,32.12,asr,91,30.44,32.12
+083516-s017,,daink oo dy valley dyn eeym erbee,Daink oo dy valley dyn eeym erbee.,,34.92,36.60,asr,85,34.92,36.60
+083516-s018,,daink oo dy valley dyn eeast erbee,Daink oo dy valley dyn eeast erbee.,,37.91,39.53,asr,79,37.91,39.53
+083516-s019,,daink oo dy valley da'n phaile erbee,Daink oo dy valley da'n phaile erbee.,,40.65,42.27,asr,75,40.65,42.27
+083516-s020,,daink oo dy valley dyn oohyn erbee,Daink oo dy valley dyn oohyn erbee.,,43.44,45.09,asr,71,43.44,45.09
+083516-s021,,daink oo dy valley dyn brishtagyn erbee,Daink oo dy valley dyn brishtagyn erbee.,,46.06,47.80,asr,86,46.06,47.80
+083516-s022,,daink oo dy valley dyn oranjeyn erbee,Daink oo dy valley dyn oranjeyn erbee.,,49.15,50.92,asr,84,49.15,50.92
+083516-s023,,ny tar dy valley da'n pabyr,Ny tar dy valley da'n pabyr.,,53.30,54.90,asr,61,53.30,54.90
+083516-s024,,haink yn moddey dy valley marish ny paitchyn,Haink yn moddey dy valley marish ny paitchyn.,,57.02,59.18,asr,92,57.02,59.18
+083516-s025,,ta mee smooinaghtyn dy vel eh cheet dy valley,Ta mee smooinaghtyn dy vel eh cheet dy valley,,60.73,62.71,asr,95,60.73,62.71
+083516-s026,,jagh eh dy valley,Jagh eh dy valley.,,63.78,64.68,asr,91,63.78,64.68
+083516-s027,,t'ad cheet dy valley dys nerin,T'ad cheet dy valley dys Nerin.,,65.89,67.45,asr,89,65.89,67.45
+083516-s028,,hie ad ooilley dy valley er y traen,Hie ad ooilley dy valley er y traen,,69.10,70.93,asr,95,69.10,70.93
+083516-s029,,va mee laccal,va mee laccal.,,73.22,74.06,asr,97,73.22,74.06
+083516-s030,,dooar oo,Dooar oo,,75.28,75.73,asr,62,75.28,75.73
+083516-s031,,ass,ass,,76.89,77.31,asr,61,76.89,77.31
+083516-s032,,cooid,cooid,,78.49,78.97,asr,92,78.49,78.97
+083516-s033,,poagey dy chooid,poagey dy chooid,,80.04,81.00,asr,94,80.04,81.00
+083516-s034,,magh lhiat,magh lhiat?,,82.06,82.84,asr,82,82.06,82.84
+083516-s035,,soiag,Soiag,,83.70,84.18,asr,45,83.70,84.18
+083516-s036,,er y toieag,er y toieag,,85.37,86.12,asr,87,85.37,86.12
+083516-s037,,dy daag mee,dy daag mee,,87.24,87.96,asr,89,87.24,87.96
+083516-s038,,No shopping.,No shopping.,en,90.04,90.76,asr,,90.04,90.76
+083516-s039,,dooar oo ny reddyn shen va mee laccal,Dooar oo ny reddyn shen va mee laccal?,,94.28,96.23,asr,89,94.28,96.23
+083516-s040,,hooar son shickyrys magh lhiat as fow ad ass y ghleashtan,Hooar son shickyrys magh lhiat as fow ad ass y ghleashtan?,,97.09,100.52,asr,94,97.09,100.52
+083516-s041,,cha nel red erbee sy ghleashtan orry,Cha nel red erbee sy ghleashtan Orry.,,101.66,103.31,asr,93,101.66,103.31
+083516-s042,,nagh vel poagey dy chooid shen thie ayd,Nagh vel poagey dy chooid shen thie ayd?,,103.98,105.81,asr,94,103.98,105.81
+083516-s043,,cha nel cha nel red erbee ayn,"Cha nel, cha nel red erbee ayn.",,106.55,108.31,asr,96,106.55,108.31
+083516-s044,,ta mee smooinaghtyn dy daag mee ad sy chapp,Ta mee smooinaghtyn dy daag mee ad sy chapp,,108.99,111.18,asr,93,108.99,111.18

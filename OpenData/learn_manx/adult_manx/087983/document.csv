@@ -1,20 +1,35 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-087983-001,,lessoon kiare-jeig,lessoon kiare-jeig,3.10,5.02,asr,72,0.55,5.21
-087983-002,,coloayrtys three jeig teaym,Coloayrtys three jeig teaym.,5.92,10.93,asr,66,5.71,11.15
-087983-003,,quoid shamyr t'ayns nyn dhie noa eisht,"Quoid shamyr t'ayns nyn dhie noa? Eisht,",13.24,15.82,asr,92,12.97,16.01
-087983-004,,shiaght-jeig garey lhean hoght shamyryn lhiabbagh tree shamyryn oonlee daa chamyr-aarlee shaner ghoaldee share,"shiaght-jeig garey lhean, Hoght shamyryn lhiabbagh, tree shamyryn oonlee daa chamyr-aarlee. Shaner Ghoaldee. Share",18.01,28.33,asr,81,18.01,28.49
-087983-005,,berchiaullee share my ghamman as shamyr ghaunsin,"berchiaullee, share my ghamman, as shamyr ghaunsin.",28.36,32.38,asr,76,28.09,32.60
-087983-006,,boy feeyn share my ghowinyn cre shen edyr,Boy feeyn share my ghowinyn. Cre shen edyr?,33.37,36.82,asr,84,33.16,37.04
-087983-007,,shamyr vooar as aynjee raad ta mike jannoo,"Shamyr vooar, as aynjee raad ta Mike jannoo",38.35,41.71,asr,91,38.11,41.93
-087983-008,,symney cre shen edyr,"symney, cre shen edyr?",43.36,45.34,asr,88,43.15,45.56
-087983-009,,cha nel fys aym agh ta mike jannoo mooar jeh dagh moghrey marish ny caarjyn echey,Cha nel fys aym agh ta Mike jannoo mooar jeh dagh moghrey marish ny caarjyn echey.,46.48,52.03,asr,95,46.48,52.22
-087983-010,,nagh ren mee clashtyn dy vel jeh phoosee eu neesht,Nagh ren mee clashtyn dy vel jeh phoosee eu neesht.,53.47,56.44,asr,91,53.23,56.63
-087983-011,,jees daa-yeig-coosee graih veen kys t'ad,"Jees daa-yeig-coosee, graih veen. Kys t'ad?",57.52,62.32,asr,88,57.31,62.51
-087983-012,,t'ou jannoo thollaneagh jim agh s'laik lesh ny paitchyn ad,"T'ou jannoo thollaneagh Jim, agh s'laik lesh ny paitchyn ad.",64.78,68.86,asr,91,64.57,69.05
-087983-013,,as cre cha mooar as ta'n garey mysh kiare,As cre cha mooar as ta'n garey? Mysh kiare,69.76,73.75,asr,93,69.55,73.94
-087983-014,,feer vie bee oo abyl gaase lossreeyn dy liooar dy beaghey yn slane lught-thie,"feer vie. Bee oo abyl gaase lossreeyn dy liooar, dy beaghey yn slane lught-thie.",75.97,80.98,asr,94,74.14,81.20
-087983-015,,cha bee ta mike laccal cur loghan-snaue as magher crokay ayn,Cha bee. Ta Mike laccal cur loghan-snaue as magher Crokay ayn.,82.21,87.19,asr,89,82.00,87.41
-087983-016,,as ren eh gra rish ny paitchyn dy jinnagh shin troggal coorse golf,As ren eh gra rish ny paitchyn dy jinnagh shin troggal coorse golf,88.03,91.96,asr,95,87.85,92.18
-087983-017,,son neesht magher crokay,son neesht. Magher Crokay.,93.31,96.34,asr,89,92.77,96.56
-087983-018,,bannee mee ta'n ve eu er chaghlaa neayr's ren shiu cosney yn lottery,Bannee mee. Ta'n ve eu er chaghlaa neayr's ren shiu cosney yn Lottery.,96.94,101.95,asr,94,96.70,102.17
-087983-019,,ta thie er chaghlaa ram,Ta thie er chaghlaa ram,103.51,106.09,asr,95,103.27,106.28
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+087983-s001,,keim kiare,keim kiare,,0.78,2.07,asr,40,0.78,2.07
+087983-s002,,lessoon kiare jeig,"lessoon kiare jeig,",,3.12,5.01,asr,81,3.12,5.01
+087983-s003,,coloayrtys three-jeig,coloayrtys three-jeig,,5.92,7.81,asr,78,5.92,7.81
+087983-s004,,conversation Ten.,conversation Ten.,en,9.21,10.95,asr,48,9.21,10.95
+087983-s005,,quoid shamyr t'ayns nyn dhie noa,Quoid shamyr t'ayns nyn dhie noa?,,13.21,15.49,asr,96,13.21,15.49
+087983-s006,,eisht bwo,Eisht bwo,,15.55,15.94,asr,80,15.55,15.94
+087983-s007,,shiaghtjeig erlhien,shiaghtjeig erlhien.,,18.16,19.99,asr,70,18.16,19.99
+087983-s008,,hoght shamyryn lhiabbagh tree shamyryn oonlee daa chamyr-aarlee,"Hoght shamyryn lhiabbagh, tree shamyryn oonlee Daa chamyr-aarlee.",,20.74,25.84,asr,92,20.74,25.84
+087983-s009,,shamyr ghoaldee,Shamyr ghoaldee.,,26.26,27.40,asr,50,26.26,27.40
+087983-s010,,share my chiaullee share my ghamman,"Share my chiaullee, share my ghamman,",,27.82,30.58,asr,90,27.82,30.58
+087983-s011,,as shamyr ghaunsin,as shamyr ghaunsin.,,31.08,32.37,asr,85,31.08,32.37
+087983-s012,,boy feeyn share my choud's,Boy feeyn share my choud's,,33.36,35.31,asr,73,33.36,35.31
+087983-s013,,shen edyr,shen edyr.,,36.20,36.84,asr,88,36.20,36.84
+087983-s014,,shamyr vooar as piannoo aynjee raad ta mike jannoocember,Shamyr vooar as piannoo aynjee raad ta Mike jannoocember,,38.34,42.24,asr,70,38.34,42.24
+087983-s015,,symney,symney.,,43.35,43.89,asr,58,43.35,43.89
+087983-s016,,cre shen edyr,Cre shen edyr.,,44.49,45.36,asr,92,44.49,45.36
+087983-s017,,cha nel fys aym agh ta mike jannoo mooar jeh dagh moghrey marish ny caarjyn echey,"Cha nel fys aym, agh ta Mike jannoo mooar jeh dagh moghrey marish ny caarjyn echey.",,46.69,52.00,asr,96,46.69,52.00
+087983-s018,,nagh ren mee clashtyn dy vel jeh phoosee eu neesht,Nagh ren mee clashtyn dy vel jeh phoosee eu neesht.,,53.46,56.43,asr,83,53.46,56.43
+087983-s019,,jees daa-ye-coosee graih veen,"Jees, daa-ye-coosee, graih veen.",,57.53,61.40,asr,77,57.53,61.40
+087983-s020,,kys t'ad,Kys t'ad?,,61.70,62.33,asr,96,61.70,62.33
+087983-s021,,cha s'aym t'ou jannoo thollaneagh jim agh s'laik lesh ny paitchyn ad,"Cha s'aym t'ou jannoo thollaneagh Jim, agh s'laik lesh ny paitchyn ad.",,63.63,68.85,asr,87,63.63,68.85
+087983-s022,,as cre cho mooar as ta'n garey,As cre cho mooar as ta'n garey,,69.76,71.62,asr,91,69.76,71.62
+087983-s023,,mysh kiare aekeryn,Mysh kiare aekeryn.,,72.93,74.34,asr,71,72.93,74.34
+087983-s024,,erlhiam,Erlhiam,,74.34,74.88,asr,68,74.34,74.88
+087983-s025,,feer vie,feer vie.,,75.97,76.54,asr,90,75.97,76.54
+087983-s026,,bee oo abyl gaase lossreeyn dy liooar dy beaghey yn slane lught-thie,Bee oo abyl gaase lossreeyn dy liooar dy beaghey yn slane lught-thie?,,76.93,80.98,asr,94,76.93,80.98
+087983-s027,,cha bee,Cha bee.,,82.20,82.80,asr,97,82.20,82.80
+087983-s028,,ta mike laccal cur loghan snaue as magher crokay ayn,"Ta Mike laccal cur loghan snaue as magher crokay ayn,",,83.37,87.21,asr,81,83.37,87.21
+087983-s029,,as ren eh gra rish ny paitchyn dy jinnagh shin troggal coorse golf keoie ayns shen,as ren eh gra rish ny paitchyn dy jinnagh shin troggal coorse golf keoie ayns shen.,,88.05,92.76,asr,87,88.05,92.76
+087983-s030,,nane ayns son neesht,Nane ayns son neesht.,,92.82,94.11,asr,80,92.82,94.11
+087983-s031,,magher crokay,Magher Crokay.,,95.12,96.32,asr,52,95.12,96.32
+087983-s032,,bannee mee,Bannee mee.,,96.93,97.92,asr,77,96.93,97.92
+087983-s033,,ta'n ve eu er chaghlaa neayr's ren shiu cosney yn lottery bwo,Ta'n ve eu er chaghlaa neayr's ren shiu cosney yn lottery bwo.,,98.56,102.16,asr,92,98.56,102.16
+087983-s034,,ta thie er chaghlaa ram bwo,Ta thie er chaghlaa ram bwo.,,103.49,106.25,asr,89,103.49,106.25

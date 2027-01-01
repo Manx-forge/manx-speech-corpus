@@ -1,37 +1,91 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-08585-001,,cur gaelg er ny raaghyn shoh ta mee er n'ee jiu,"cur Gaelg er ny raaghyn shoh. Ta mee er n'ee jiu,",2.38,13.51,asr,93,2.17,13.73
-08585-002,,jees tree,Jees tree,14.71,24.37,asr,90,14.50,24.62
-08585-003,,bentyn da jurby before cha,bentyn da Jurby Before. Cha,25.93,33.31,asr,43,25.72,33.53
-08585-004,,t'eh ayns jurby roie as,"t'eh ayns Jurby roie, as",33.73,38.62,asr,86,33.73,38.78
-08585-005,,nagh vel eh er nakin yn fillym shen,"nagh vel eh er nakin yn fillym shen,",45.49,47.11,asr,94,39.52,47.30
-08585-006,,with jus mee dy bonnag ta shin kiart er n'yannoo yn bonnag,with jus mee dy bonnag. Ta shin kiart er n'yannoo yn bonnag.,51.70,59.14,asr,67,51.67,59.33
-08585-007,,cha vel oo rieau er ve ching,Cha vel oo rieau er ve ching,62.26,68.71,asr,91,62.05,68.93
-08585-008,,have been t'eh er ve ayns skylley maayl,"Have been, T'eh er ve ayns Skylley Maayl,",73.24,82.36,asr,84,73.03,82.55
-08585-009,,hot mannin ballabeg rieau er nakin yn dooinney shoh ayns balley beg,"Hot Mannin, Ballabeg. Rieau er nakin yn dooinney shoh ayns Balley Beg.",86.86,97.06,asr,82,86.74,97.25
-08585-010,,fastyr maghal cha nel mee rieau er nimman dy tappee ayns,Fastyr Maghal. Cha nel mee rieau er nimman dy tappee ayns,102.37,111.31,asr,88,102.16,111.50
-08585-011,,jea in douglas but,"Jea in Douglas, but",114.07,117.73,asr,60,113.86,117.95
-08585-012,,dooys roie nane-jeig,"dooys roie, Nane-jeig.",125.95,129.88,asr,91,125.08,130.10
-08585-013,,balley rieau er ve ayns ronague daa-yeig,"Balley rieau er ve ayns Ronague daa-yeig,",139.54,143.08,asr,83,139.54,143.27
-08585-014,,as ta mee er chloie shen roie,as ta mee er chloie shen. Roie.,144.28,151.39,asr,96,144.10,151.58
-08585-015,,tree-jeig she put as sideyn,Tree-jeig. She Put as sideyn,152.86,156.91,asr,63,152.65,157.16
-08585-016,,t'ee er chur shilley hannah kiare-jeig,"t'ee er chur shilley hannah. Kiare-jeig,",163.09,167.08,asr,91,162.88,167.27
-08585-017,,queig-jeig,queig-jeig,180.61,181.21,asr,88,180.37,183.59
-08585-018,,feayr ta mee er ve ny smoo feayr,feayr. Ta mee er ve ny smoo feayr.,191.11,194.26,asr,94,190.90,194.45
-08585-019,,shey-jeig fastyr,Shey-jeig. Fastyr,195.79,200.80,asr,94,195.55,200.99
-08585-020,,dy tappee ta mee er nimman ny smoo tappee,dy tappee. Ta mee er nimman ny smoo tappee.,205.06,208.99,asr,96,204.67,209.21
-08585-021,,shiaght-jeig erlhiam dy vel eh er ve ching,Shiaght-jeig. Erlhiam dy vel eh er ve ching.,211.06,220.42,asr,90,210.85,220.61
-08585-022,,hoght-jeig sheean,"Hoght-jeig, sheean",221.77,223.81,asr,64,221.56,224.03
-08585-023,,bea ching it's like,bea ching. It's like,229.36,233.74,asr,62,229.36,233.93
-08585-024,,s'liklee dy row eh er ve ayns y thie-lhionney,s'liklee dy row eh er ve ayns y thie-lhionney.,239.11,241.27,asr,94,238.90,241.49
-08585-025,,v'ad er nakin hannah,V'ad er nakin hannah.,253.84,255.10,asr,86,244.81,255.32
-08585-026,,nane as feed t'eh kiart er n'gheddyn baase,"Nane as feed, T'eh kiart er n'gheddyn baase.",256.78,265.60,asr,95,256.57,265.79
-08585-027,,jees as feed ta mee er chlashtyn shen roie,"Jees as feed, Ta mee er chlashtyn shen roie.",266.89,275.65,asr,96,266.68,275.87
-08585-028,,tree as feed t'eh,"Tree as feed. T'eh,",277.72,279.73,asr,89,277.48,279.92
-08585-029,,vel oo er choyrt shilley kiare as feed,Vel oo er choyrt shilley? Kiare as feed,285.76,289.78,asr,75,285.73,289.97
-08585-030,,va er jeet my vlaa queig as feed,"va er jeet my vlaa. Queig as feed,",297.40,301.99,asr,88,297.25,302.18
-08585-031,,howse t'eh ny smoo na,Howse. T'eh ny smoo na,303.58,309.49,asr,80,303.37,309.71
-08585-032,,shey as feed sheese,shey as feed sheese.,311.56,313.93,asr,82,311.35,314.09
-08585-033,,t'ee ny share na mish shiaght as feed,T'ee ny share na mish. Shiaght as feed,318.58,321.94,asr,94,318.37,322.16
-08585-034,,my house ta mish,my house. Ta mish,322.81,328.42,asr,69,322.81,328.61
-08585-035,,ayns y thie hoght as feed,"ayns y thie, hoght as feed.",328.81,331.66,asr,81,328.81,331.85
-08585-036,,ish carto big phil the ghleashtan ro vooar,Ish Carto Big Phil The Ghleashtan ro vooar.,332.65,340.39,asr,70,332.47,340.61
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+08585-s001,,cur gaelg er ny raaghyn shoh,cur Gaelg er ny raaghyn shoh.,,2.40,4.11,asr,92,2.40,4.11
+08585-s002,,nane,Nane,,5.87,6.29,asr,57,5.87,6.29
+08585-s003,,I've eaten today.,I've eaten today.,en,7.34,8.24,asr,,7.34,8.24
+08585-s004,,ta mee need you,Ta mee need you.,mixed,12.40,13.51,asr,74,12.40,13.51
+08585-s005,,jees,jees.,,14.71,15.19,asr,69,14.71,15.19
+08585-s006,,Have you drunk it?,Have you drunk it?,en,16.74,17.37,asr,,16.74,17.37
+08585-s007,,vel oo er n'iu eh,Vel oo er n'iu eh?,,21.76,22.48,asr,49,21.76,22.48
+08585-s008,,tree,Tree?,,23.99,24.35,asr,92,23.99,24.35
+08585-s009,,He hasn't been to Jerby before.,He hasn't been to Jerby before.,en,25.53,27.12,asr,,25.53,27.12
+08585-s010,,cha nel eh er ve ayns jurby roie,Cha nel eh er ve ayns Jurby roie.,,33.18,34.86,asr,70,33.18,34.86
+08585-s011,,kiare,Kiare.,,36.45,36.78,asr,57,36.45,36.78
+08585-s012,,Hasn't she seen that film already?,Hasn't she seen that film already?,en,38.45,39.98,asr,,38.45,39.98
+08585-s013,,nagh vel eh er nakin yn fillym shen,Nagh vel eh er nakin yn fillym shen?,,45.49,47.11,asr,95,45.49,47.11
+08585-s014,,hannah,Hannah?,,47.14,47.41,asr,84,47.14,47.41
+08585-s015,,queig,Queig.,,49.88,50.30,asr,59,49.88,50.30
+08585-s016,,We've just made the bonnock.,We've just made the bonnock.,en,51.69,52.91,asr,,51.69,52.91
+08585-s017,,ta shin kiart er n'yannoo yn bonnag,Ta shin kiart er n'yannoo yn bonnag,,57.53,59.15,asr,82,57.53,59.15
+08585-s018,,shey,shey.,,60.53,60.86,asr,57,60.53,60.86
+08585-s019,,Has she ever been sick?,Has she ever been sick?,en,62.25,63.45,asr,,62.25,63.45
+08585-s020,,vel oo rieau er ve ching,Vel oo rieau er ve ching?,,67.50,68.73,asr,87,67.50,68.73
+08585-s021,,shiaght,Shiaght?,,71.34,71.76,asr,49,71.34,71.76
+08585-s022,,Have you ever been to Kirk Michael?,Have you ever been to Kirk Michael?,en,73.24,74.62,asr,,73.24,74.62
+08585-s023,,vel oo rieau er ve ayns skylley maayl,Vel oo rieau er ve ayns Skylley Maayl?,,80.69,82.34,asr,90,80.69,82.34
+08585-s024,,hoght,Hoght?,,84.21,84.54,asr,55,84.21,84.54
+08585-s025,,Have you ever seen this man in Bala Beg?,Have you ever seen this man in Bala Beg?,en,86.86,88.63,asr,,86.86,88.63
+08585-s026,,vel oo rieau er nakin yn dooinney shoh ayns balley beg,Vel oo rieau er nakin yn dooinney shoh ayns Balley Beg?,,94.60,97.06,asr,96,94.60,97.06
+08585-s027,,nuy,Nuy?,,99.49,99.79,asr,31,99.49,99.79
+08585-s028,,I've never driven fast and Maghal.,I've never driven fast and Maghal.,en,101.67,103.19,asr,96,101.67,103.19
+08585-s029,,cha nel mee rieau er nimman dy tappee ayns maghal,Cha nel mee rieau er nimman dy tappee ayns Maghal.,,109.33,111.70,asr,86,109.33,111.70
+08585-s030,,jeih,Jeih,,114.07,114.46,asr,91,114.07,114.46
+08585-s031,,We've sang in Douglas before.,We've sang in Douglas before.,en,116.75,118.07,asr,,116.75,118.07
+08585-s032,,ta shin er nghoaill arrane ayns dooys roie,Ta shin er nghoaill arrane ayns dooys roie.,,124.57,126.64,asr,82,124.57,126.64
+08585-s033,,nane-jeig,Nane-jeig.,,129.31,129.88,asr,84,129.31,129.88
+08585-s034,,Haven't they ever been in Rannoch?,Haven't they ever been in Rannoch?,en,131.93,133.22,asr,,131.93,133.22
+08585-s035,,nagh vel ad rieau er ve ayns ronague,Nagh vel ad rieau er ve ayns Ronague?,,139.25,140.87,asr,91,139.25,140.87
+08585-s036,,daa-yeig,Daa-yeig.,,142.54,143.08,asr,89,142.54,143.08
+08585-s037,,I've played that before.,I've played that before.,en,144.34,145.45,asr,,144.34,145.45
+08585-s038,,ta mee er chloie shen roie,Ta mee er chloie shen roie.,,150.05,151.37,asr,89,150.05,151.37
+08585-s039,,tree-jeig,Tree-jeig.,,152.85,153.45,asr,91,152.85,153.45
+08585-s040,,She's put a sight on him already.,She's put a sight on him already.,en,156.06,157.50,asr,,156.06,157.50
+08585-s041,,t'ee er chur shilley hannah,T'ee er chur shilley hannah,,163.11,164.55,asr,94,163.11,164.55
+08585-s042,,kiare-jeig,kiare-jeig.,,166.44,167.06,asr,87,166.44,167.06
+08585-s043,,I have walked a hundred miles.,I have walked a hundred miles.,en,168.53,170.09,asr,,168.53,170.09
+08585-s044,,ta mee er shooyl keead milley,Ta mee er shooyl keead milley,,176.78,178.25,asr,70,176.78,178.25
+08585-s045,,queig-jeig,queig-jeig.,,180.59,181.19,asr,78,180.59,181.19
+08585-s046,,Are you cold?,Are you cold?,en,182.78,183.47,asr,,182.78,183.47
+08585-s047,,I've been colder.,I've been colder.,en,184.34,185.16,asr,,184.34,185.16
+08585-s048,,vel oo feayr,Vel oo feayr?,,190.86,191.55,asr,88,190.86,191.55
+08585-s049,,ta mee er ve ny smoo feayr,Ta mee er ve ny smoo feayr.,,192.80,194.27,asr,96,192.80,194.27
+08585-s050,,shey-jeig,Shey-jeig.,,195.77,196.43,asr,82,195.77,196.43
+08585-s051,,Will you driveyn fast?,Will you driveyn fast?,en,197.71,198.88,asr,53,197.71,198.88
+08585-s052,,I've driven faster.,I've driven faster.,en,199.86,200.79,asr,,199.86,200.79
+08585-s053,,row gimman dy tappee,Row gimman dy tappee?,,204.90,206.10,asr,70,204.90,206.10
+08585-s054,,ta mee er nimman ny smoo tappee,Ta mee er nimman ny smoo tappee.,,207.46,208.99,asr,91,207.46,208.99
+08585-s055,,shiaght-jeig,Shiaght-jeig.,,211.07,211.79,asr,90,211.07,211.79
+08585-s056,,I think that he's been sick.,I think that he's been sick.,en,212.88,214.38,asr,,212.88,214.38
+08585-s057,,er lhiam dy vel eh er ve ching,Er lhiam dy vel eh er ve ching.,,218.78,220.40,asr,86,218.78,220.40
+08585-s058,,hoght-jeig,Hoght-jeig.,,221.77,222.49,asr,93,221.77,222.49
+08585-s059,,She had been sick.,She had been sick.,en,223.46,224.59,asr,,223.46,224.59
+08585-s060,,v'ee er ve ching,V'ee er ve ching.,,229.02,229.98,asr,71,229.02,229.98
+08585-s061,,nuy-jeig,Nuy-jeig.,,231.50,232.10,asr,65,231.50,232.10
+08585-s062,,It's likely that he'd been in the pub.,It's likely that he'd been in the pub.,en,233.31,235.05,asr,,233.31,235.05
+08585-s063,,s'liklee dy row eh er ve ayns y thie-lhionney,S'liklee dy row eh er ve ayns y thie-lhionney,,239.10,241.29,asr,94,239.10,241.29
+08585-s064,,feed,feed.,,242.81,243.35,asr,90,242.81,243.35
+08585-s065,,They'd seen it before.,They'd seen it before.,en,244.34,245.42,asr,,244.34,245.42
+08585-s066,,foddey nakin hannah,"Foddey nakin, hannah.",,253.82,255.08,asr,53,253.82,255.08
+08585-s067,,nane as feed,Nane as feed.,,256.77,257.52,asr,86,256.77,257.52
+08585-s068,,He's just died,He's just died,en,258.54,259.50,asr,,258.54,259.50
+08585-s069,,t'eh kiart er n'gheddyn baase,T'eh kiart er n'gheddyn baase.,,263.88,265.58,asr,90,263.88,265.58
+08585-s070,,jees as feed,Jees as feed.,,266.89,267.70,asr,96,266.89,267.70
+08585-s071,,I've heard that before.,I've heard that before.,en,268.80,269.90,asr,,268.80,269.90
+08585-s072,,ta mee er chlashtyn shen roie,Ta mee er chlashtyn shen roie.,,274.27,275.65,asr,95,274.27,275.65
+08585-s073,,three years feed,Three years feed.,mixed,277.69,278.50,asr,,277.69,278.50
+08585-s074,,Have you visited him?,Have you visited him?,en,279.48,280.32,asr,,279.48,280.32
+08585-s075,,vel oo er choyrt shilley er,Vel oo er choyrt shilley er?,,285.72,286.98,asr,86,285.72,286.98
+08585-s076,,kiare as feed,Kiare as feed?,,288.93,289.77,asr,78,288.93,289.77
+08585-s077,,Hasn't it blossomed?,Hasn't it blossomed?,en,291.46,292.39,asr,,291.46,292.39
+08585-s078,,nagh vel eh cheet my vlaa,Nagh vel eh cheet my vlaa?,,296.93,298.40,asr,76,296.93,298.40
+08585-s079,,queig as feed,Queig as feed.,,301.18,301.99,asr,97,301.18,301.99
+08585-s080,,He's bigger than a house.,He's bigger than a house.,en,302.95,304.09,asr,,302.95,304.09
+08585-s081,,t'eh ny smoo na thie,T'eh ny smoo na thie.,,308.73,310.02,asr,85,308.73,310.02
+08585-s082,,shey as feed,Shey as feed.,,311.55,312.48,asr,93,311.55,312.48
+08585-s083,,She's better than me.,She's better than me.,en,313.65,314.58,asr,,313.65,314.58
+08585-s084,,t'ee ny share na mish,T'ee ny share na mish.,,318.58,319.84,asr,64,318.58,319.84
+08585-s085,,shiaght as feed,Shiaght as feed.,,321.01,321.97,asr,95,321.01,321.97
+08585-s086,,My phone is in the house.,My phone is in the house.,en,322.85,324.14,asr,,322.85,324.14
+08585-s087,,ta mish ayns y thie,Ta mish ayns y thie.,,328.13,329.69,asr,80,328.13,329.69
+08585-s088,,hoght as feed,Hoght as feed.,,330.82,331.66,asr,95,330.82,331.66
+08585-s089,,ish cartoobig,Ish Cartoobig,,332.65,333.76,asr,36,332.65,333.76
+08585-s090,,gleashtan ro vooar,gleashtan ro vooar.,,339.25,340.42,asr,70,339.25,340.42

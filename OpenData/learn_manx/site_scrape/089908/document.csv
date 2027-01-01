@@ -1,11 +1,24 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-089908-001,,cre mychione mairagh,Cre mychione mairagh?,0.67,2.08,asr,96,0.46,3.59
-089908-002,,cre mychione mairagh by vie lhiam,"Cre mychione mairagh? By vie lhiam,",5.71,10.24,asr,86,5.71,10.46
-089908-003,,agh cha noddym like,"agh cha noddym. Like,",11.08,14.02,asr,74,10.87,14.06
-089908-004,,by vie lhiam agh cha noddym,"By vie lhiam, agh cha noddym.",16.78,19.48,asr,96,16.54,19.70
-089908-005,,cre'n fa nagh cre'n fa nagh,Cre'n fa? Nagh? Cre'n fa nagh?,20.98,25.75,asr,92,20.77,25.97
-089908-006,,cha nel cha nel,"Cha nel, Cha nel,",27.73,33.01,asr,96,27.52,33.23
-089908-007,,cha nel argid aym agh ta mee foast goll magh,"Cha nel argid aym, agh ta mee foast goll magh.",35.98,39.88,asr,96,35.74,40.16
-089908-008,,cha nel argid aym,"Cha nel argid aym,",45.40,46.66,asr,93,41.77,46.91
-089908-009,,agh ta mee foast goll magh,agh ta mee foast goll magh,47.35,49.33,asr,77,47.14,49.55
-089908-010,,son y sorch all the best,son y sorch. All the best.,51.10,53.26,asr,47,50.89,53.45
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+089908-s001,,cre mychione mairagh,Cre mychione mairagh?,,0.69,2.16,asr,91,0.69,2.16
+089908-s002,,What about tomorrow?,What about tomorrow?,en,3.12,4.50,asr,,3.12,4.50
+089908-s003,,cre mychione mairagh,Cre mychione mairagh?,,5.57,7.31,asr,90,5.57,7.31
+089908-s004,,by vie lhiam,"By vie lhiam,",,9.38,10.21,asr,91,9.38,10.21
+089908-s005,,agh cha noddym,agh cha noddym.,,11.10,12.24,asr,81,11.10,12.24
+089908-s006,,"I would like to, but I can't.","I would like to, but I can't.",en,13.35,15.47,asr,,13.35,15.47
+089908-s007,,by vie lhiam,"By vie lhiam,",,16.78,17.62,asr,95,16.78,17.62
+089908-s008,,agh cha noddym,agh cha noddym.,,18.35,19.46,asr,94,18.35,19.46
+089908-s009,,cre'n fa,Cre'n fa?,,20.97,21.57,asr,90,20.97,21.57
+089908-s010,,nagh,Nagh?,,21.57,22.02,asr,86,21.57,22.02
+089908-s011,,Why not?,Why not?,en,23.13,23.73,asr,,23.13,23.73
+089908-s012,,cre'n fa,Cre'n fa?,,24.82,25.39,asr,86,24.82,25.39
+089908-s013,,nagh,Nagh?,,25.39,25.75,asr,69,25.39,25.75
+089908-s014,,cha nel argid aym,Cha nel argid aym.,,27.74,29.36,asr,88,27.74,29.36
+089908-s015,,I have no money.,I have no money.,en,30.39,31.25,asr,,30.39,31.25
+089908-s016,,cha nel argid aym,Cha nel argid aym.,,32.53,33.70,asr,78,32.53,33.70
+089908-s017,,cha nel argid aym agh ta mee foast goll magh,"Cha nel argid aym, agh ta mee foast goll magh.",,35.97,39.90,asr,96,35.97,39.90
+089908-s018,,"I don't have any money, but I'm still going out.","I don't have any money, but I'm still going out.",en,41.15,44.18,asr,,41.15,44.18
+089908-s019,,cha nel argid aym,"Cha nel argid aym,",,45.39,46.65,asr,96,45.39,46.65
+089908-s020,,agh ta mee fo scoill magh,agh ta mee fo scoill magh.,,47.34,49.35,asr,87,47.34,49.35
+089908-s021,,son us ort,Son us ort.,,51.11,51.83,asr,58,51.11,51.83
+089908-s022,,All the best!,All the best!,en,52.59,53.25,asr,,52.59,53.25
+089908-s023,,sonnys ort,Sonnys ort.,,54.38,55.28,asr,64,54.38,55.28

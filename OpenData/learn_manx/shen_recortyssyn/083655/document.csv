@@ -1,27 +1,58 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-083655-001,,she broddag vraew accryssagh veshyn,She broddag vraew accryssagh veshyn,2.14,4.15,asr,77,1.93,4.37
-083655-002,,feyshtyn er yn skeeal nane,feyshtyn er yn skeeal nane.,5.92,9.16,asr,93,5.71,9.38
-083655-003,,c'raad va'n oo beg ny lhie beg,C'raad va'n oo beg ny lhie? Beg,10.54,21.43,asr,74,10.30,21.62
-083655-004,,beg ny lhie er duillag jees,beg ny lhie er. Duillag jees.,21.22,29.11,asr,88,21.22,29.33
-083655-005,,cre gollrish va'n phraddag tra haink eh magh ass yn,Cre gollrish va'n Phraddag tra haink eh magh ass yn,31.18,33.70,asr,96,30.97,33.89
-083655-006,,the caterpillar when va'n phraddag feer veg as feer accryssagh,the Caterpillar? When va'n Phraddag feer veg as feer accryssagh?,36.73,46.54,asr,85,36.73,46.73
-083655-007,,the caterpillar as very small and very hungry,"The Caterpillar, as very small, and very hungry",48.73,51.34,asr,81,48.49,51.53
-083655-008,,tree cre jee eh,tree. Cre jee eh,53.17,55.39,asr,72,52.96,55.61
-083655-009,,cut orrin jeh'n jeheiney orrin as,Cut orrin jeh'n Jeheiney orrin as,71.86,77.35,asr,80,71.62,77.63
-083655-010,,queig orrin jeheiney friday,queig orrin Jeheiney Friday.,83.02,87.91,asr,94,82.78,88.10
-083655-011,,cre'n sorch dy verreen what sort of cake,Cre'n sorch dy verreen? What sort of cake?,91.21,97.99,asr,77,90.97,98.09
-083655-012,,gabberan shocklaid jesarn saturday,Gabberan Shocklaid Jesarn Saturday?,103.69,110.20,asr,79,103.66,110.39
-083655-013,,she c'red va jannoo urree jesarn,She. C'red va jannoo urree? Jesarn,111.82,115.81,asr,93,111.61,116.00
-083655-014,,was up with him ayns chingys ghailley jannoo er,was up with him ayns chingys Ghailley jannoo er,118.96,127.36,asr,78,118.84,127.55
-083655-015,,shiaght,shiaght.,133.66,134.29,asr,86,130.60,134.54
-083655-016,,cre'n aght v'eh gennaght lurg da gee yn dooinney ghlass,Cre'n aght v'eh gennaght lurg da gee yn dooinney ghlass?,136.09,139.48,asr,84,135.85,139.70
-083655-017,,how was ee feeling after the greenleaf,How was ee feeling after the Greenleaf?,141.88,144.43,asr,62,141.64,144.62
-083655-018,,v'eh gennaghtyn ny share yn baatey,V'eh gennaghtyn ny share yn baatey.,149.68,154.39,asr,86,149.44,154.58
-083655-019,,hoght cren ennym ver yn thie beg echey,Hoght. Cren ennym ver yn thie beg echey?,156.25,160.72,asr,83,156.01,160.91
-083655-020,,she va'n ennym er y thie beg echey,"She, va'n ennym er y thie beg echey.",170.20,172.57,asr,96,169.96,172.76
-083655-021,,the house was nuy,The house was nuy,174.94,179.02,asr,63,174.73,179.24
-083655-022,,but dy hraa cha nee eh ayns y cocoon cha,"but dy hraa. Cha nee eh ayns y cocoon, cha",180.55,191.77,asr,69,180.55,191.96
-083655-023,,cha nee eh ayns y choon rish ny smoo na daa hiaghtin,cha nee eh ayns y choon rish ny smoo na daa hiaghtin.,191.56,194.83,asr,89,191.56,195.05
-083655-024,,the cocoonee va moddey jeih,The cocoonee va moddey jeih.,198.04,202.48,asr,50,197.80,202.70
-083655-025,,cre gleck magh ass y chaboon she,"Cre gleck magh ass y chaboon? She,",203.89,215.44,asr,62,203.68,215.63
-083655-026,,t'eh feoillagh er ny chloie magh ass y cairys trummeyder coon,T'eh feoillagh er ny chloie magh ass y cairys. Trummeyder coon,215.23,221.11,asr,64,215.23,221.33
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+083655-s001,,she praddag crouw accryssagh veshyn,She praddag crouw accryssagh veshyn,mixed,2.13,4.17,asr,82,2.13,4.17
+083655-s002,,feyshtyn er yn skeeal,feyshtyn er yn skeeal,,5.92,7.03,asr,92,5.92,7.03
+083655-s003,,nane,nane.,,8.76,9.18,asr,88,8.76,9.18
+083655-s004,,c'raad ta'n oo beg ny lhie,C'raad ta'n oo beg ny lhie?,,10.53,12.18,asr,88,10.53,12.18
+083655-s005,,Where was the little egg lying?,Where was the little egg lying?,en,14.58,16.14,asr,,14.58,16.14
+083655-s006,,ny lhie er,Ny lhie er?,,21.45,21.99,asr,95,21.45,21.99
+083655-s007,,duillag,Duillag.,,22.08,22.56,asr,95,22.08,22.56
+083655-s008,,The little egg was lying on a leaf.,The little egg was lying on a leaf.,en,25.43,26.84,asr,,25.43,26.84
+083655-s009,,jees,Jees.,,28.58,29.06,asr,69,28.58,29.06
+083655-s010,,cre gollrish va'n phraddag tra haink eh magh ass yn oo,Cre gollrish va'n Phraddag tra haink eh magh ass yn oo?,,31.18,33.91,asr,96,31.18,33.91
+083655-s011,,What was the caterpillar like when he came out of the egg?,What was the caterpillar like when he came out of the egg?,en,36.55,39.37,asr,,36.55,39.37
+083655-s012,,va'n phraddag feer veg as feer accryssagh,Va'n phraddag feer veg as feer accryssagh.,,43.97,46.55,asr,95,43.97,46.55
+083655-s013,,The caterpillar was very small and very hungry.,The caterpillar was very small and very hungry.,en,48.72,51.35,asr,,48.72,51.35
+083655-s014,,crejee er jelhein,Crejee er Jelhein.,,54.73,56.02,asr,56,54.73,56.02
+083655-s015,,What did he eat on Monday?,What did he eat on Monday?,en,57.69,58.89,asr,,57.69,58.89
+083655-s016,,jeh'n jelhein,Jeh'n Jelhein?,,63.08,64.34,asr,32,63.08,64.34
+083655-s017,,He ate an apple on Monday.,He ate an apple on Monday.,en,66.54,67.86,asr,,66.54,67.86
+083655-s018,,kiare,Kiare,,69.75,70.17,asr,65,69.75,70.17
+083655-s019,,quirt orrin jeheiney,Quirt Orrin Jeheiney.,,71.87,73.64,asr,67,71.87,73.64
+083655-s020,,How many oranges did he eat on Friday?,How many oranges did he eat on Friday?,en,76.54,78.52,asr,,76.54,78.52
+083655-s021,,queig orrin jeheiney,Queig orrin Jeheiney.,,83.01,84.48,asr,95,83.01,84.48
+083655-s022,,He ate five oranges on Friday.,He ate five oranges on Friday.,en,86.14,87.91,asr,,86.14,87.91
+083655-s023,,Quake.,Quake.,en,89.41,89.80,asr,,89.41,89.80
+083655-s024,,cre'n sorch dy verreen,Cre'n sorch dy verreen?,,91.21,92.62,asr,97,91.21,92.62
+083655-s025,,jesarn,Jesarn?,,93.04,93.76,asr,97,93.04,93.76
+083655-s026,,What sort of cake did he eat on Saturday?,What sort of cake did he eat on Saturday?,en,96.94,99.04,asr,,96.94,99.04
+083655-s027,,jee,Jee?,,103.51,103.72,asr,71,103.51,103.72
+083655-s028,,abberreen shocklaid jesarn,"Abberreen, Shocklaid Jesarn.",,103.72,105.46,asr,68,103.72,105.46
+083655-s029,,He ate a chocolate cake on Saturday.,He ate a chocolate cake on Saturday.,en,108.50,110.18,asr,,108.50,110.18
+083655-s030,,shey,Shey.,,111.84,112.29,asr,67,111.84,112.29
+083655-s031,,c'red va jannoo urree,C'red va jannoo urree?,,114.04,115.21,asr,92,114.04,115.21
+083655-s032,,jesarn,Jesarn.,,115.21,115.81,asr,95,115.21,115.81
+083655-s033,,What was up with him on Saturday night?,What was up with him on Saturday night?,en,118.81,120.55,asr,,118.81,120.55
+083655-s034,,va chingys ghailley jannoo er,Va chingys Ghailley jannoo er,,125.75,127.34,asr,86,125.75,127.34
+083655-s035,,Stomach sickness was doing on him.,Stomach sickness was doing on him.,en,130.33,131.95,asr,,130.33,131.95
+083655-s036,,shiaght,Shiaght,,133.68,134.19,asr,51,133.68,134.19
+083655-s037,,creneash v'eh gennagh lurg da gee yn dooinney ghlass,Creneash v'eh gennagh lurg da gee yn dooinney ghlass.,,136.08,139.47,asr,75,136.08,139.47
+083655-s038,,How was he feeling after he had eaten the green leaf?,How was he feeling after he had eaten the green leaf?,en,141.85,144.58,asr,,141.85,144.58
+083655-s039,,v'eh gennaghtyn ny share,V'eh gennaghtyn ny share,,149.68,151.00,asr,88,149.68,151.00
+083655-s040,,He was feeling better.,He was feeling better.,en,153.41,154.40,asr,,153.41,154.40
+083655-s041,,hoght,Hoght.,,156.62,156.77,asr,55,156.62,156.77
+083655-s042,,cre'n ennym v'er yn thie beg echey,Cre'n ennym v'er yn thie beg echey?,,158.95,160.72,asr,81,158.95,160.72
+083655-s043,,What name was on the little house at him?,What name was on the little house at him?,en,163.38,165.27,asr,,163.38,165.27
+083655-s044,,she,She.,,170.19,170.46,asr,83,170.19,170.46
+083655-s045,,c'red va'n ennym er y thie beg echey,C'red va'n ennym er y thie beg echey?,,170.46,172.56,asr,94,170.46,172.56
+083655-s046,,The name of his little house was Cocoon.,The name of his little house was Cocoon.,en,174.94,176.95,asr,,174.94,176.95
+083655-s047,,nuy,Nuy.,,178.68,179.01,asr,89,178.68,179.01
+083655-s048,,quoid dy hraa,Quoid dy hraa?,,180.51,181.20,asr,79,180.51,181.20
+083655-s049,,hannee eh ayns y chagoon,Hannee eh ayns y chagoon.,,181.32,182.46,asr,70,181.32,182.46
+083655-s050,,How long did he stay in the cocoon?,How long did he stay in the cocoon?,en,185.01,186.78,asr,,185.01,186.78
+083655-s051,,hannah coon rish ny smoo na daa hiaghtin,"Hannah coon rish ny smoo na daa hiaghtin,",,191.64,194.85,asr,78,191.64,194.85
+083655-s052,,He stayed in the cocoon for more than two weeks.,He stayed in the cocoon for more than two weeks.,en,197.50,200.44,asr,,197.50,200.44
+083655-s053,,jeih,Jeih,,202.11,202.50,asr,92,202.11,202.50
+083655-s054,,cre glack magh ass y chaghoon,cre glack magh ass y chaghoon?,,203.90,205.58,asr,67,203.90,205.58
+083655-s055,,What struggled out of the cocoon?,What struggled out of the cocoon?,en,208.64,210.23,asr,,208.64,210.23
+083655-s056,,she feoillagh er ny choyrt magh ass y chooish,She feoillagh er ny choyrt magh ass y chooish.,,215.13,217.05,asr,63,215.13,217.05
+083655-s057,,A butterfly struggled out of the cocoon.,A butterfly struggled out of the cocoon.,en,219.13,221.12,asr,,219.13,221.12

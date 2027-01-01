@@ -12,10 +12,11 @@ from it as OUT/browse/ (the collections) and OUT/browse/<collection>/ (each one'
 
 OUT/data/works.json        [[ident, name, platform, origin, source, deep_link, link_status, date, alt_urls, duration]]
 OUT/data/lines/<w>.json    {meta: {...}, lines: [[start, end, manx, english, confidence, speaker, [word start cs],
-                           [word confidence]]]}, the last on AI lines only
+                           [word confidence], language]]}, the last two on AI lines only, if they have them: a word of the English
+                           recogniser has confidence -1, and the language is en or mixed
 OUT/data/<gv|en>/<k>.json  {term: [work, line, position, confidence, ...]}: the postings of every term whose first two
                            characters are k (confidence -1 for human lines, -2 for AI lines a person has
-                           checked), so a query fetches a few small files
+                           checked, -3 for AI lines without one), so a query fetches a few small files. Spoken English is under en too
 Terms are normalised as speech-api.js normalises queries: lowercase, accents off, apostrophes kept inside a word.
 """
 import collections
@@ -99,18 +100,18 @@ def main(out, client, base, data, server=None):
         starts, sure = collections.defaultdict(list), collections.defaultdict(list)
         for x in csv.DictReader(open(m.parent / "words.csv", encoding="utf-8")):
             starts[int(x["line"])].append(round(float(x["start"]) * 100) if x["start"] else -1)
-            if x.get("confidence"):
-                sure[int(x["line"])].append(int(x["confidence"]))
+            sure[int(x["line"])].append(int(x["confidence"] or -1))
         w = len(works)
         works.append([meta["ident"], meta["name"], meta["platform"], meta["origin"], meta.get("source"),
                       meta.get("deep_link"), meta["link_status"], meta.get("createdCircaStart"), meta.get("alt_urls", []),
                       meta.get("duration")])
         lines = []
         for li, row in enumerate(doc):
-            conf = int(row["Confidence"]) if row["Confidence"] else -1 if row["Origin"] == "human" else -2
+            conf = int(row["Confidence"]) if row["Confidence"] else -1 if row["Origin"] == "human" else -2 if row.get("Status") == "checked" else -3
+            own, lang = sure[li] if max(sure[li], default=-1) >= 0 else None, row.get("ManxColumnLanguage")
             lines.append([float(row["SubStart"]), float(row["SubEnd"]), row["Manx"], row.get("English") or "", conf,
-                          row["Speaker"], starts[li]] + ([sure[li]] if sure[li] else []))
-            for lang, text in (("gv", row["Manx"]), ("en", row.get("English") or "")):
+                          row["Speaker"], starts[li]] + ([own, lang] if lang else [own] if own else []))
+            for lang, text in (("gv", row["Manx"]), ("en", row.get("English") or (row["Manx"] if lang else ""))):
                 for pos, word in enumerate(text.split()):
                     if term := norm(word):
                         index[lang][term] += [w, li, pos, conf]

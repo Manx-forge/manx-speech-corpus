@@ -1,9 +1,19 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-084612-001,,ta mee corree angry,Ta mee corree. Angry,1.06,4.30,asr,93,0.85,4.49
-084612-002,,ta mee cha nel shen kiart,ta mee. Cha nel shen kiart.,5.47,10.09,asr,94,5.23,10.31
-084612-003,,ta mee jiarg chorree not right,"Ta mee jiarg chorree. Not right,",10.93,14.56,asr,66,10.69,14.75
-084612-004,,really really cha nel shen kiart,"really, really, Cha nel shen kiart.",15.07,20.14,asr,92,15.07,20.36
-084612-005,,ta mee jiu ta mee corrym rish,Ta mee jiu. Ta mee corrym rish.,20.80,26.02,asr,86,20.59,26.24
-084612-006,,angry with him ta mee corrym rish,Angry with him. Ta mee corrym rish.,27.97,31.81,asr,74,27.58,32.03
-084612-007,,cre'n fa she,Cre'n fa? She,37.21,39.88,asr,88,37.00,40.10
-084612-008,,eshyn hepher,eshyn. Hepher,40.78,43.00,asr,64,40.57,43.16
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+084612-s001,,ta mee corree,Ta mee corree.,,1.08,2.19,asr,94,1.08,2.19
+084612-s002,,I'm angry.,I'm angry.,en,3.39,4.29,asr,,3.39,4.29
+084612-s003,,ta mee corree,Ta mee corree.,,5.48,6.44,asr,94,5.48,6.44
+084612-s004,,cha nel shen kiart,Cha nel shen kiart.,,8.46,10.11,asr,96,8.46,10.11
+084612-s005,,ta mee jiarg chorree,Ta mee jiarg chorree.,,10.91,12.38,asr,68,10.91,12.38
+084612-s006,,That's not right.,That's not right.,en,13.68,14.55,asr,,13.68,14.55
+084612-s007,,"I'm really, really angry.","I'm really, really angry.",en,14.91,17.31,asr,,14.91,17.31
+084612-s008,,cha nel shen kiart,Cha nel shen kiart.,,18.54,20.16,asr,96,18.54,20.16
+084612-s009,,ta mee jough horree,Ta mee jough horree.,,20.80,22.18,asr,61,20.80,22.18
+084612-s010,,ta mee corree rish,Ta mee corree rish.,,24.30,25.98,asr,88,24.30,25.98
+084612-s011,,I am angry with him.,I am angry with him.,en,27.58,28.99,asr,,27.58,28.99
+084612-s012,,ta mee corree rish,Ta mee corree rish.,,30.48,31.83,asr,94,30.48,31.83
+084612-s013,,cre'n fa,Cre'n fa?,,33.71,34.37,asr,62,33.71,34.37
+084612-s014,,Why?,Why?,en,35.90,36.08,asr,,35.90,36.08
+084612-s015,,cre'n fa,Cre'n fa?,,37.22,38.03,asr,95,37.22,38.03
+084612-s016,,she bleb eshyn,She bleb eshyn.,,39.50,41.18,asr,86,39.50,41.18
+084612-s017,,He's a fool.,He's a fool.,en,42.67,43.54,asr,,42.67,43.54
+084612-s018,,she bleb eshyn,She bleb eshyn.,,44.61,46.17,asr,87,44.61,46.17

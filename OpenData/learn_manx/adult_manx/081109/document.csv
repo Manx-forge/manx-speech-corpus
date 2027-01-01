@@ -1,12 +1,25 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-081109-001,,keim jees coloayrtys three,"keim jees, Coloayrtys Three",0.97,3.64,asr,80,0.76,3.86
-081109-002,,conversation free fastyr mie ghooinney kys t'ou,Conversation free Fastyr mie ghooinney. Kys t'ou?,4.45,9.73,asr,88,4.21,9.92
-081109-003,,ta mee accryssagh nagh ren oo gee peetsey cholloo keayney oor er dy henney,Ta mee accryssagh? Nagh ren oo gee peetsey cholloo keayney oor er dy henney.,10.60,16.06,asr,92,10.36,16.28
-081109-004,,rheynn agh cha row eh feer vooar as ta mee accryssagh reesht,"Rheynn, agh cha row eh feer vooar as ta mee accryssagh reesht.",17.20,21.34,asr,91,16.99,21.53
-081109-005,,erlhiam dy vel pasta ayns y chubbyrt as possan re sy freayt,Erlhiam dy vel pasta ayns y chubbyrt as possan re sy freayt.,23.11,27.01,asr,82,22.90,27.23
-081109-006,,cha nel ren mee gee yn pasta moghrey jiu as ren mish as yn carrey aym gee yn red fastyr jesarn tra va shin cloie patttyn,"Cha nel. Ren mee gee yn pasta moghrey jiu. As ren mish as yn carrey aym gee yn red. Fastyr Jesarn tra va shin cloie patttyn,",27.94,36.67,asr,91,27.73,36.89
-081109-007,,t'ou dty ghlutterey va mish laccal gee shen noght,t'ou dty ghlutterey. Va mish laccal gee shen noght.,37.96,42.13,asr,94,37.72,42.32
-081109-008,,cre t'ou laccal ansherbee erlhiam dy vel mee laccal curree noght,"Cre t'ou laccal? Ansherbee, Erlhiam dy vel mee laccal curree noght.",43.09,48.97,asr,88,42.88,49.16
-081109-009,,s'mie shen cha nel monney argid aym,S'mie shen. Cha nel monney argid aym,49.90,53.08,asr,96,49.69,53.30
-081109-010,,towse spotcheraght shoh jeh punt,towse spotcheraght. Shoh jeh punt.,54.19,57.04,asr,87,53.95,57.23
-081109-011,,bee shen dy liooar cha nel mee shickyr ta mee laccal popped only neesht,Bee shen dy liooar. Cha nel mee shickyr. Ta mee laccal popped only neesht.,57.61,63.16,asr,94,57.37,63.38
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+081109-s001,,keim jees coloayrtys three,"keim jees, Coloayrtys Three",,0.99,3.66,asr,76,0.99,3.66
+081109-s002,,Conversation free,Conversation free,en,4.43,5.70,asr,83,4.43,5.70
+081109-s003,,fastyr mie ghooinney,Fastyr mie ghooinney.,,7.52,8.60,asr,89,7.52,8.60
+081109-s004,,kys t'ou,Kys t'ou?,,9.08,9.71,asr,95,9.08,9.71
+081109-s005,,ta mee accryssagh bwo,"Ta mee accryssagh bwo,",,10.59,11.67,asr,75,10.59,11.67
+081109-s006,,nagh ren oo gee peetsey cholloo pianyn oor er dy henney,Nagh ren oo gee peetsey cholloo pianyn oor er dy henney.,,12.99,16.08,asr,83,12.99,16.08
+081109-s007,,rain agh cha row eh feer vooar as ta mee accryssagh reesht,"Rain, agh cha row eh feer vooar as ta mee accryssagh reesht.",,17.21,21.35,asr,91,17.21,21.35
+081109-s008,,well erlhiam dy vel pasta ayns y chubbyrt as possan re sy freilt,"Well, erlhiam dy vel pasta ayns y chubbyrt as possan re sy freilt.",,22.37,27.02,asr,88,22.37,27.02
+081109-s009,,cha nel,Cha nel.,,27.93,28.41,asr,96,27.93,28.41
+081109-s010,,ren mee gee yn pasta moghrey jiu,Ren mee gee yn pasta moghrey jiu.,,29.22,31.05,asr,94,29.22,31.05
+081109-s011,,as ren mish as yn carrey aym gee yn red,As ren mish as yn carrey aym gee yn red.,,31.44,33.96,asr,86,31.44,33.96
+081109-s012,,fastyr jesarn tra va shin cloie patttyn,Fastyr Jesarn tra va shin cloie patttyn.,,34.08,36.69,asr,91,34.08,36.69
+081109-s013,,t'ou dagh lhotteyrey bwa,T'ou dagh lhotteyrey bwa.,,37.97,39.38,asr,36,37.97,39.38
+081109-s014,,va mish laccal gee shen noght,Va mish laccal gee shen noght.,,40.34,42.14,asr,91,40.34,42.14
+081109-s015,,cre t'ou laccal,Cre t'ou laccal?,,43.09,43.81,asr,92,43.09,43.81
+081109-s016,,ansherbee,Ansherbee.,,43.81,44.45,asr,85,43.81,44.45
+081109-s017,,cha nel mee laccal curree,Cha nel mee laccal curree.,,46.85,48.50,asr,72,46.85,48.50
+081109-s018,,nagh,Nagh,,48.50,48.98,asr,40,48.50,48.98
+081109-s019,,s'mie shen,s'mie shen.,,49.91,50.72,asr,97,49.91,50.72
+081109-s020,,cha nel monney argid aym,Cha nel monney argid aym.,,51.66,53.10,asr,96,51.66,53.10
+081109-s021,,t'ou spotcheraght shoh jeh punt,T'ou spotcheraght shoh jeh punt.,,54.20,57.02,asr,92,54.20,57.02
+081109-s022,,bee shen dy liooar,Bee shen dy liooar.,,57.59,58.43,asr,92,57.59,58.43
+081109-s023,,cha nel mee shickyr,Cha nel mee shickyr.,,60.32,61.55,asr,97,60.32,61.55
+081109-s024,,ta mee laccal popped only neesht,Ta mee laccal popped only neesht.,,61.55,63.17,asr,82,61.55,63.17

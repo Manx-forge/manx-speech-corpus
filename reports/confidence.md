@@ -3,6 +3,14 @@
 Decisions D118–D133. Every AI word has a confidence: the probability that it is right, fitted on human transcripts. A segment
 shows the mean of its words. Before this, a segment showed how closely the two recognisers agreed.
 
+**Refitted on 2027-01-01** for the new AI transcripts of Step 4 (`scripts/confidence.py fit`), with the same test material and method; the
+tables below are the first fit's. Words of the English recogniser have no confidence. Held out:
+
+| | AI words scored | Right | Mean confidence | ECE | AUC |
+|---|---|---|---|---|---|
+| Loayr-v2 test sets | 9,543 | 87.2% | 86.1% | 0.013 | 0.859 |
+| Folklore interviews | 18,978 | 61.5% | 64.6% | 0.041 | 0.748 |
+
 ## Test material
 | Set | Recordings | ASR words scored | Right |
 |---|---|---|---|

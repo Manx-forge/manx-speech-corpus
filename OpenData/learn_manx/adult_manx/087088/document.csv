@@ -1,9 +1,23 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-087088-001,,lessoon jeh lesson ten coloayrtys nhee conversation ain,lessoon jeh. Lesson ten coloayrtys nhee conversation ain.,0.64,6.28,asr,86,0.43,6.50
-087088-002,,kys t'ou cha nel mee feer vie ghooinney oh nagh vel cre'n oyr ta mee trimshagh,Kys t'ou? Cha nel mee feer vie ghooinney. Oh nagh vel? Cre'n oyr ta mee trimshagh?,7.42,13.99,asr,95,7.18,14.21
-087088-003,,cre'n oyr ta mee trimshagh son ta moddey aym ching s'treih shen laa,Cre'n oyr ta mee trimshagh? Son ta moddey aym ching. S'treih shen laa.,15.16,20.65,asr,94,14.95,20.84
-087088-004,,cre'n oyr ta'n moddey ching t'eh ching son ren eh gee arkan-sonney jea chouch moddey boght as arkan-sonney,Cre'n oyr ta'n moddey ching? T'eh ching. Son ren eh gee arkan-sonney jea. Chouch moddey boght as arkan-sonney.,21.43,31.57,asr,94,21.19,31.76
-087088-005,,quoi shoh shiaull jonee,Quoi shoh shiaull Jonee?,32.92,35.86,asr,89,32.68,36.05
-087088-006,,s'mie shen kys t'ee cha nel eh feer vie edyr cre'n oyr thie trimshagh,S'mie shen. Kys t'ee? Cha nel eh feer vie edyr. Cre'n oyr thie trimshagh?,36.55,42.67,asr,92,36.34,42.89
-087088-007,,cre'n oyr t'ee trimshagh thie trimshagh son ren yn moddey gee yn arkan-sonney eck jeh,Cre'n oyr t'ee trimshagh? Thie trimshagh. Son ren yn moddey gee yn arkan-sonney eck jeh.,43.21,49.24,asr,93,43.00,49.49
-087088-008,,ta mee toiggal ben voght,Ta mee toiggal ben voght.,50.80,53.11,asr,93,50.59,53.30
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+087088-s001,,lessoon jea,lessoon jea.,,0.66,1.74,asr,66,0.66,1.74
+087088-s002,,lesson ten coloayrtys nhee conversation ain,Lesson ten coloayrtys nhee conversation ain.,mixed,2.25,6.29,asr,90,2.25,6.29
+087088-s003,,kys t'ou,Kys t'ou?,,7.41,7.74,asr,97,7.41,7.74
+087088-s004,,wa cha nel mee feer vie ghooinney,"Wa, Cha nel mee feer vie ghooinney.",,7.76,10.26,asr,89,7.76,10.26
+087088-s005,,oh nagh vel,Oh nagh vel?,,10.59,11.46,asr,96,10.59,11.46
+087088-s006,,cre'n oyr ta mee trimshagh,Cre'n oyr ta mee trimshagh?,,11.85,13.97,asr,96,11.85,13.97
+087088-s007,,oh vel,Oh vel?,,14.21,14.79,asr,88,14.21,14.79
+087088-s008,,cre'n oyr,Cre'n oyr,,15.18,15.74,asr,96,15.18,15.74
+087088-s009,,ta mee trimshagh,ta mee trimshagh?,,16.50,17.43,asr,97,16.50,17.43
+087088-s010,,son ta moddey aym ching,Son ta moddey aym ching.,,17.52,19.11,asr,91,17.52,19.11
+087088-s011,,s'treih shen laa,S'treih shen laa.,,19.44,20.64,asr,89,19.44,20.64
+087088-s012,,cre'n oyr ta'n moddey ching,Cre'n oyr ta'n moddey ching?,,21.43,22.99,asr,96,21.43,22.99
+087088-s013,,wahll t'eh ching son ren eh gee arkan-sonney jea,"Wahll, t'eh ching, son ren eh gee arkan-sonney jea.",,23.82,27.72,asr,93,23.82,27.72
+087088-s014,,chouch moddey boght as arkan-sonney boght,"Chouch moddey boght, as arkan-sonney boght.",,28.11,32.04,asr,88,28.11,32.04
+087088-s015,,quoi shoh shoh yn carrey aym jonee,Quoi shoh shoh yn carrey aym Jonee?,,32.90,35.87,asr,84,32.90,35.87
+087088-s016,,s'mie shen,S'mie shen.,,36.55,37.24,asr,88,36.55,37.24
+087088-s017,,kys t'ee,Kys t'ee?,,37.69,38.23,asr,84,37.69,38.23
+087088-s018,,cha nel eh feer vie edyr,Cha nel eh feer vie edyr.,,39.02,40.45,asr,97,39.02,40.45
+087088-s019,,cre'n oyr thie-trimshagh,Cre'n oyr thie-trimshagh?,,40.76,42.65,asr,74,40.76,42.65
+087088-s020,,cre'n oyr t'ee trimshagh,Cre'n oyr t'ee trimshagh?,,43.22,44.59,asr,96,43.22,44.59
+087088-s021,,thie-trimshagh son ren yn moddey aym gee yn arkan-sonney eck jeh,"Thie-trimshagh, Son ren yn moddey aym gee yn arkan-sonney eck jeh.",,44.92,49.24,asr,85,44.92,49.24
+087088-s022,,ta mee toiggal ben voght,Ta mee toiggal ben voght.,,50.82,53.13,asr,95,50.82,53.13

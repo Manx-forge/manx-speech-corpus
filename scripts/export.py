@@ -1,20 +1,22 @@
 """P5 export: one OpenData work per recording (D24) from the P4 alignments, human over ASR (D17).
 
-  python scripts/export.py          writes OpenData/<source>/<collection>/<id>/{manifest.json.txt,document.csv,words.csv}
+  python scripts/export.py          writes OpenData/<source>/<collection>/<id>/{manifest.json.txt,document.csv,words.csv}:
+                                    AI text from turns.py's segments and confidence.py's words
   python scripts/export.py check [REF]   data CI: schema, times monotonic and inside their line, manifest fields, and no
                                     segment of the published version (the commit REF, default HEAD) lost or recut (D61),
                                     and nothing left of a removed recording (D66)
 
-registers/wrong_audio.tsv lists recordings whose AI segments, up to last_segment, are of another recording (D112). Those are
-never used. Segments made since from the right audio are numbered on from there; until then the recording has no lines.
+registers/wrong_audio.tsv lists recordings whose AI segments, up to last_segment, were of another recording (D112).
 
-document.csv: Segment, Speaker, Manx, [Punctuated], [English], SubStart, SubEnd, Origin, Confidence, CutStart, CutEnd (English only
-where a ground-truth source has it, D7; Confidence on ASR lines only; the cut is the segment's original one, D76;
-Punctuated is added after the export, by punctuate.py).
+document.csv: Segment, Speaker, Manx, [Punctuated], [English], [ManxColumnLanguage], SubStart, SubEnd, Origin, Confidence, CutStart,
+CutEnd (English only where a ground-truth source has it, D7: it is a translation; Confidence on ASR lines only; the cut is the
+segment's original one, D76). The language of a line is en or mixed, or empty for Manx (D136): the column Manx holds what was said.
+Punctuated comes from turns.py for ASR text, and from punctuate.py, after the export, for normalised human text.
 words.csv: line, idx, word, start, end, status (times empty if unaligned), confidence (0-100, ASR words only: the calibrated
-probability that the word is right, D126). A line's Confidence is the mean of its words' (D119); it says nothing of missing words.
-Normalised human text and ASR text are lowercased (D6). Lines are the transcript's own lines, Loayr utterances where the
-recording has Loayr English, the segments for ASR, and pause-split chunks of any human line longer than MAXW words.
+probability that the word is right, D126; none for a word of the English recogniser, D149). A line's Confidence is the mean of
+its words' (D119); it says nothing of missing words.
+Normalised human text and Manx and mixed ASR text are lowercased (D6). Lines are the transcript's own lines, Loayr utterances where
+the recording has Loayr English, the segments for ASR (numbered -s001 on, D134), and pause-split chunks of any human line longer than MAXW words.
 """
 import csv
 import collections
@@ -33,10 +35,10 @@ from remove import PODCAST, removed, table, traces
 
 REPO = Path(__file__).resolve().parents[1]
 OUT = REPO / "OpenData"
-ASR = Path("/store/store3/data/Manx_Resources/manx_speech_corpus/asr/asr_segments.tsv")
-WORD_CONFIDENCE = ASR.with_name("word_confidence.tsv")  # confidence.py words
+TURNS = Path("/store/store3/data/Manx_Resources/manx_speech_corpus/turns")  # segments/: turns.py cut, confidence/: confidence.py words
+PUNCTUATION = TURNS.with_name("models") / "punctuation/punctuator.json"
 ENGLISH = REPO / "loayr/full_eng_translations.tsv"
-ASR_MODEL = "Whisper large-v3 fine-tuned (unfreeze_top12), n-best rescored with TDNN + KenLM (P3b)"
+ASR_MODEL = "Whisper large-v3 fine-tuned (unfreeze_top12), n-best rescored with TDNN + KenLM; spoken English by Whisper large-v3; speakers by pyannote"
 MAXW = 20
 YT = "https://www.youtube.com/watch?v={video_id}&t={t}s"
 
@@ -48,7 +50,26 @@ def wrong_audio():
 
 def is_wrong(segment, wrong):
     rid, _, k = segment.rpartition("-")
-    return rid in wrong and int(k) <= wrong[rid]
+    return rid in wrong and k.isdigit() and int(k) <= wrong[rid]
+
+
+def spoken(rid):
+    """An AI recording's segments in turns.py's form, each of its words with a confidence ("" if it has none), and the version of the fit"""
+    def rows(stage):
+        return [json.loads(l) for l in open(TURNS / stage / f"{rid}.jsonl", encoding="utf-8")]
+    (version, conf), used, out = json.loads((TURNS / "confidence" / f"{rid}.json").read_text()), collections.Counter(), []
+    for s in rows("segments"):  # a turn's segments are in order
+        k = used[s["turn"]]
+        used[s["turn"]] += len(s["words"])
+        out.append({**s, "confs": conf[s["turn"]][k:used[s["turn"]]]})
+        assert len(out[-1]["confs"]) == len(s["words"]), f"{s['turn']}: its words and confidences differ in number"
+    assert all(len(conf[t]) == n for t, n in used.items()), f"{rid}: words without a segment"
+    return sorted(out, key=lambda s: s["start"]), version
+
+
+def unmarked(punctuated):
+    """An AI line's words without capitals and marks; a token of nothing but marks stays, so that the words still match"""
+    return " ".join(re.sub("[.,?]", "", w) or w for w in punctuated.lower().split())
 
 
 def norm(w):
@@ -172,74 +193,63 @@ def export():
                 if r["status"] != "fixed"]
     issues = {r["id"]: r["issue"] for r in register}
     archived = {r["id"]: r["archive_url"] for r in register if r["archive_url"]}  # D12: check_links.py
-    segs, wrong = collections.defaultdict(list), wrong_audio()
-    for s in csv.DictReader(open(ASR, encoding="utf-8"), delimiter="\t"):
-        if not is_wrong(s["segment"], wrong):
-            segs[s["recording"]].append(s)
-    conf_of, conf_model = word_confidence()
+    marks = "manx-punctuation " + json.loads(PUNCTUATION.read_text())["version"]
     eng = english({r["id"] for r in recs.values()})
     n = collections.Counter()
     for rid, r in recs.items():
         if (ALIGN / "human" / rid / f"{rid}_words.csv").exists():
             origin, words = "human", read_words(ALIGN / "human" / rid / f"{rid}_words.csv")
             confs = [""] * len(words)
-            lines = [(spk, en, idx, "human", "") for spk, en, idx in human_lines(r, transcript(r), words, eng.get(rid))]
+            lines = [(spk, en, idx, "human", "", "", "") for spk, en, idx in human_lines(r, transcript(r), words, eng.get(rid))]
             lo, hi = 0.0, float(r["duration_s"] or 0) or max((w["end"] or 0) for w in words)
-            spans = fill([span(idx, words) for *_, idx, _, _ in lines], lo, hi)
+            spans = fill([span(idx, words) for _, _, idx, *_ in lines], lo, hi)
             cuts = [(f"{rid}-{k:03d}", a, b) for k, (a, b) in enumerate(spans, 1)]
-        elif rid in wrong and rid not in segs:
-            origin, words, confs, lines, spans, cuts = "asr", [], [], [], [], []
-        elif rid in segs:
-            origin, words = "asr", read_words(ALIGN / ("asr_again" if rid in wrong else "asr") / rid / f"{rid}_words.csv")
-            confs, lines, spans, cuts, i = [], [], [], [], 0
-            for s in sorted(segs[rid], key=lambda s: float(s["start"])):
-                k = len(s["text"].split())
-                idx = list(range(i, i + k))
-                i += k
-                own = conf_of[s["segment"], s["text"]] if k else []
-                assert len(own) == k, f"{s['segment']}: {k} words, {len(own)} confidences"
-                confs += own
-                if re.search(r"\w", s["text"]):
-                    a, b = span(idx, words)
-                    lines.append(("", "", idx, "asr", mean(own)))
-                    spans.append((a, b) if a is not None else (float(s["start"]), float(s["end"])))
-                    cuts.append((s["segment"], float(s["start"]), float(s["end"])))
-            assert i == len(words), f"{rid}: {i} segment tokens, {len(words)} aligned words"
+        elif (TURNS / "segments" / f"{rid}.jsonl").exists():
+            origin, (segs, conf_model) = "asr", spoken(rid)
+            words, confs, lines, spans, cuts, several = [], [], [], [], [], len({s["speaker"] for s in segs}) > 1
+            for k, s in enumerate(segs, 1):
+                said = s["text"] if s["lang"] == "en" else unmarked(s["text"])
+                lines.append((f"Speaker {s['speaker']}" if several else "", "", list(range(len(words), len(words) + len(s["words"]))), "asr",
+                              mean(s["confs"]), s["text"], "" if s["lang"] == "gv" else s["lang"]))
+                words += [dict(word=w, start=a, end=b) for w, (_, a, b) in zip(said.split(), s["words"], strict=True)]
+                confs += s["confs"]
+                spans.append((s["start"], s["end"]))
+                cuts.append((f"{rid}-s{k:03d}", s["start"], s["end"]))
         else:
             continue
-        if not lines and rid not in wrong:  # an empty transcript
+        if not lines:  # an empty transcript
             continue
-        lower = origin == "asr" or r["transcript_form"] == "normalised"
-        has_en = any(en for _, en, *_ in lines)
+        lower = origin == "human" and r["transcript_form"] == "normalised"
+        has_en, has_marks, has_lang = any(en for _, en, *_ in lines), origin == "asr", any(lang for *_, lang in lines) or origin == "asr" and "" in confs
         d = OUT / r["source"] / collection(r) / rid
         d.mkdir(parents=True, exist_ok=True)
         with open(d / "document.csv", "w", encoding="utf-8", newline="") as f:
             w = csv.writer(f, lineterminator="\n")
-            w.writerow(["Segment", "Speaker", "Manx"] + ["English"] * has_en + ["SubStart", "SubEnd", "Origin", "Confidence", "CutStart", "CutEnd"])
-            for (spk, en, idx, org, conf), (a, b), (seg, cut_a, cut_b) in zip(lines, spans, cuts):
+            w.writerow(["Segment", "Speaker", "Manx"] + ["Punctuated"] * has_marks + ["English"] * has_en + ["ManxColumnLanguage"] * has_lang
+                       + ["SubStart", "SubEnd", "Origin", "Confidence", "CutStart", "CutEnd"])
+            for (spk, en, idx, org, conf, marked, lang), (a, b), (seg, cut_a, cut_b) in zip(lines, spans, cuts):
                 manx = " ".join(words[i]["word"] for i in idx)
-                w.writerow([seg, spk, manx.lower() if lower else manx] + [" ".join(en.lower().split() if en.isupper() else en.split())] * has_en
+                w.writerow([seg, spk, manx.lower() if lower else manx] + [marked] * has_marks + [" ".join(en.lower().split() if en.isupper() else en.split())] * has_en + [lang] * has_lang
                            + [f"{a:.2f}", f"{b:.2f}", org, conf, f"{cut_a:.2f}", f"{cut_b:.2f}"])
         with open(d / "words.csv", "w", encoding="utf-8", newline="") as f:
             w = csv.writer(f, lineterminator="\n")
             w.writerow(["line", "idx", "word", "start", "end", "status", "confidence"])
-            for li, (*_, idx, _, _) in enumerate(lines):
+            for li, (_, _, idx, *_) in enumerate(lines):
                 for k, i in enumerate(idx):
                     x = words[i]
                     al = x["start"] is not None
                     w.writerow([li, k, x["word"].lower() if lower else x["word"], f"{x['start']:.2f}" if al else "",
                                 f"{x['end']:.2f}" if al else "", "aligned" if al else "unaligned", confs[i]])
         cw = corpus_manifests().get(r["corpus_work"], {})
-        opening = " ".join(" ".join(words[i]["word"] for i in (lines[0][2] if lines else [])).split()[:6])  # untitled: its first words
+        opening = " ".join(" ".join(words[i]["word"] for i in lines[0][2]).split()[:6])  # untitled: its first words
         m = {"ident": f"speech-{rid}", "name": cw.get("name") or unquote(r["title"]).strip()
              or f"“{opening}…” ({'Learn Manx app' if r['source'] == 'learn_manx' else r['source']})",
              **{k: cw[k] for k in ("createdCircaStart", "createdCircaEnd", "author", "notes", "translated") if k in cw},
-             **({"notes": "This recording had the AI transcript of another recording by mistake. It was taken off."} if not lines else {}),
              **({"createdCircaStart": r["date"], "createdCircaEnd": r["date"]} if len(r["date"]) > 4  # a day
                 else {"createdCircaStart": f"{r['date']}-01-01", "createdCircaEnd": f"{r['date']}-12-31"} if r["date"] else {}),
              "source": r["url"] if r["link_class"] in ("youtube_video", "web_page") else None,
              "platform": r["source"], **{k: r[k] for k in ("domain", "style") if r[k]}, "resource_id": rid, "origin": origin,
-             **({"asr_model": ASR_MODEL, "confidence_model": conf_model} if origin == "asr" else {"transcript_form": r["transcript_form"]}),
+             **({"asr_model": ASR_MODEL, "confidence_model": conf_model, "punctuation_model": marks} if origin == "asr" else {"transcript_form": r["transcript_form"]}),
              "aligner": "timestamper", "duration": float(r["duration_s"] or 0) or None,
              "deep_link": deep_link(r) if rid not in issues else None, "alt_urls": alt.get(rid, []),
              "link_status": issues.get(rid, "ok"), **({"archive_url": archived[rid]} if rid in archived else {}),
@@ -252,15 +262,9 @@ def export():
 
 
 def mean(confidences):
-    """A line's confidence from its words' (D119)"""
-    return round(sum(confidences) / len(confidences))
-
-
-def word_confidence():
-    """{(segment, text): [the confidence of each word]}, the version of the fit"""
-    rows = table(WORD_CONFIDENCE)
-    version, = {r["version"] for r in rows}
-    return {(r["segment"], r["text"]): [int(c) for c in r["confidence"].split()] for r in rows}, version
+    """A line's confidence from its words' (D119), of those that have one"""
+    own = [c for c in confidences if c != ""]
+    return round(sum(own) / len(own)) if own else ""
 
 
 def published(ref):
@@ -311,13 +315,14 @@ def check(ref="HEAD"):
                     bad(f"{l['Segment']}: punctuation changed the words")
         if doc and (m["origin"] == "asr" or m.get("transcript_form") == "normalised"):
             (punctuated if "Punctuated" in cols else bare).append(d)
-        if [c for c in cols if c not in ("English", "Punctuated")] != ["Segment", "Speaker", "Manx", "SubStart", "SubEnd", "Origin", "Confidence", "CutStart", "CutEnd"]:
+        if [c for c in cols if c not in ("English", "Punctuated", "ManxColumnLanguage")] != ["Segment", "Speaker", "Manx", "SubStart", "SubEnd", "Origin", "Confidence", "CutStart", "CutEnd"]:
             bad(f"document.csv columns {cols}")
             continue
         for i, l in enumerate(doc):
             a, b = float(l["SubStart"]), float(l["SubEnd"])
             if not 0 <= a <= b or not l["Manx"] or l["Origin"] not in ("human", "asr") \
-                    or (l["Confidence"] != "" if l["Origin"] == "human" else not 0 <= int(l["Confidence"]) <= 100):
+                    or (l["Confidence"] != "" if l["Origin"] == "human" else not 0 <= int(l["Confidence"] or 0) <= 100) \
+                    or l.get("ManxColumnLanguage", "") not in ("", "en", "mixed"):
                 bad(f"line {i}: {l}")
             if not l["Segment"] or l["Segment"] in segments:
                 bad(f"line {i}: missing or repeated segment ID {l['Segment']!r}")
@@ -326,6 +331,8 @@ def check(ref="HEAD"):
         ids = {s for s, *_ in old}
         now = [(l["Segment"], l["CutStart"], l["CutEnd"]) for l in doc if l["Segment"] in ids]
         old = [o for o in old if m["origin"] != "asr" or not is_wrong(o[0], wrong)]
+        if m["origin"] == "asr" and doc and all(re.search(r"-s\d+$", l["Segment"]) for l in doc):  # the one time AI text was cut anew (D134)
+            old = [o for o in old if re.search(r"-s\d+$", o[0])]
         if now != old:
             changed = [o[0] for o in old if o not in now]
             bad(f"published segments lost or recut: {', '.join(changed[:5])}" if changed else "published segments reordered")
@@ -335,10 +342,10 @@ def check(ref="HEAD"):
         for x in csv.DictReader(open(d / "words.csv", encoding="utf-8")):
             li = int(x["line"])
             conf = x.get("confidence")
-            if conf != "" if m["origin"] == "human" else not (re.fullmatch(r"\d+", conf or "") and int(conf) <= 100):
+            if conf != "" if m["origin"] == "human" else not (conf == "" or re.fullmatch(r"\d+", conf or "") and int(conf) <= 100):
                 bad(f"word confidence {x}")
-            elif conf:
-                own[li].append(int(conf))
+            elif m["origin"] == "asr":
+                own[li].append(int(conf) if conf else "")
             if not 0 <= li < len(doc) or (x["status"] == "aligned") != (x["start"] != ""):
                 bad(f"word {x}")
             elif x["start"]:
@@ -349,6 +356,8 @@ def check(ref="HEAD"):
                     bad(f"word times go backwards: {x}")
                 prev = s
         for li, confs in own.items():
+            if "" in confs and "ManxColumnLanguage" not in cols:  # only the English recogniser's words have none
+                bad(f"line {li}: a word has no confidence")
             if li < len(doc) and doc[li]["Confidence"] != str(mean(confs)):
                 bad(f"{doc[li]['Segment']}: its confidence is not the mean of its words'")
         if len(errs) >= 20:

@@ -1,13 +1,29 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-087352-001,,lessoon nane-jeig t'eh jeeaghyn orrym,"lessoon nane-jeig. T'eh jeeaghyn orrym,",2.53,6.31,asr,89,2.29,6.53
-087352-002,,t'eh jeeaghyn ort t'eh jeeaghyn,"t'eh jeeaghyn ort, T'eh jeeaghyn",8.26,12.25,asr,86,8.26,12.50
-087352-003,,te jeeaghyn urree t'eh jeeaghyn orrin,"te jeeaghyn urree. T'eh jeeaghyn orrin,",15.55,20.41,asr,83,15.34,20.63
-087352-004,,t'eh jeeaghyn erriu t'eh jeeaghyn orroo,"t'eh jeeaghyn erriu. T'eh jeeaghyn orroo,",23.14,27.79,asr,91,22.93,27.98
-087352-005,,t'eh jeeaghyn er moirrey t'eh orrym,T'eh jeeaghyn er Moirrey. T'eh orrym,30.28,35.62,asr,90,30.07,35.81
-087352-006,,gobbragh cha row urree roie reesht,gobbragh. Cha row urree roie reesht.,39.34,44.59,asr,91,39.13,44.81
-087352-007,,t'ee cur shilley orrym shilley orrin,"T'ee cur shilley orrym, shilley orrin.",47.59,53.29,asr,95,47.35,53.51
-087352-008,,ren shin cur shilley orroo ta accyrys orrym,Ren shin cur shilley orroo. Ta accyrys orrym.,56.65,63.19,asr,96,56.41,63.41
-087352-009,,row corree erriu nagh vel dreeys urree,Row corree erriu? Nagh vel dreeys urree?,70.24,75.46,asr,94,70.03,75.68
-087352-010,,ken driss tort ta'n vuc orroo,"Ken driss tort, ta'n vuc orroo?",78.49,87.52,asr,66,78.25,87.71
-087352-011,,ta enney aym urree cha nel enney echey orrym,Ta enney aym urree. Cha nel enney echey orrym.,91.27,96.16,asr,96,91.06,96.38
-087352-012,,my my erriu ooilley,My my erriu. Ooilley,98.38,102.10,asr,94,98.17,102.32
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+087352-s001,,lessoon nane-jeig,lessoon nane-jeig.,,2.53,3.55,asr,70,2.53,3.55
+087352-s002,,t'eh jeeaghyn orrym,"T'eh jeeaghyn orrym,",,5.40,6.30,asr,93,5.40,6.30
+087352-s003,,t'eh jeeaghyn ort,"T'eh jeeaghyn ort,",,8.27,9.46,asr,85,8.27,9.46
+087352-s004,,t'eh jeeaghyn er,"t'eh jeeaghyn er,",,11.61,12.84,asr,94,11.61,12.84
+087352-s005,,t'eh jeeaghyn urree,"T'eh jeeaghyn urree,",,15.57,16.59,asr,94,15.57,16.59
+087352-s006,,t'eh jeeaghyn orrin,"T'eh jeeaghyn orrin,",,19.36,20.41,asr,92,19.36,20.41
+087352-s007,,t'eh jeeaghyn erriu,T'eh jeeaghyn erriu.,,23.17,24.22,asr,90,23.17,24.22
+087352-s008,,t'eh jeeaghyn orroo,"T'eh jeeaghyn orroo,",,26.81,27.77,asr,95,26.81,27.77
+087352-s009,,t'eh jeeaghyn er,T'eh jeeaghyn er.,,30.30,31.11,asr,92,30.30,31.11
+087352-s010,,moirrey,Moirrey.,,31.11,31.50,asr,75,31.11,31.50
+087352-s011,,t'eh orrym gee eh,T'eh orrym gee eh.,,35.10,36.09,asr,64,35.10,36.09
+087352-s012,,vel ort gobbragh,Vel ort gobbragh?,,38.70,39.93,asr,54,38.70,39.93
+087352-s013,,cha row eh urree roie reesht,Cha row eh urree roie reesht.,,42.96,44.58,asr,88,42.96,44.58
+087352-s014,,t'ee cur shilley orrym,"T'ee cur shilley orrym,",,47.60,48.77,asr,92,47.60,48.77
+087352-s015,,cur shilley orrin,Cur shilley orrin.,,52.27,53.26,asr,97,52.27,53.26
+087352-s016,,ren shin cur shilley orroo,Ren shin cur shilley orroo.,,56.65,57.91,asr,96,56.65,57.91
+087352-s017,,ta accyrys orrym,Ta accyrys orrym.,,62.20,63.19,asr,92,62.20,63.19
+087352-s018,,vel paays ardghiah,Vel paays ardghiah?,,65.28,66.42,asr,69,65.28,66.42
+087352-s019,,row corree erriu,Row corree erriu?,,70.25,71.18,asr,94,70.25,71.18
+087352-s020,,nagh vel dreeys urree,Nagh vel dreeys urree?,,74.27,75.44,asr,96,74.27,75.44
+087352-s021,,cre'n driss tort,Cre'n driss tort,,78.47,79.49,asr,85,78.47,79.49
+087352-s022,,son murran er,son murran er?,,82.28,83.27,asr,86,82.28,83.27
+087352-s023,,ta'n vuc ghoo orroo,Ta'n vuc ghoo orroo.,,86.41,87.49,asr,58,86.41,87.49
+087352-s024,,ta enney aym urree,Ta enney aym urree.,,91.28,92.36,asr,77,91.28,92.36
+087352-s025,,cha nel enney echey orrym,Cha nel enney echey orrym,,94.96,96.19,asr,95,94.96,96.19
+087352-s026,,mychechart.,mychechart.,en,98.36,99.29,asr,7,98.36,99.29
+087352-s027,,my erriu,My erriu.,,100.92,101.73,asr,92,100.92,101.73
+087352-s028,,ooilley,Ooilley,,101.79,102.09,asr,95,101.79,102.09

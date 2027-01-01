@@ -1,33 +1,67 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-083974-001,,lessoon shiaght as feed daa,lessoon shiaght as feed daa.,1.54,4.66,asr,88,1.33,4.88
-083974-002,,shegin dou shegin dhyt,"Shegin dou, shegin dhyt,",5.92,8.56,asr,76,5.68,8.78
-083974-003,,shegin da cha nhegin jee,"Shegin da. Cha nhegin Jee,",9.61,12.61,asr,93,9.40,12.83
-083974-004,,cha nhegin dooin jiu,cha nhegin dooin jiu.,13.45,16.72,asr,85,13.24,16.94
-083974-005,,nhegin daue te faggys dou,Nhegin daue. Te faggys dou.,17.83,22.06,asr,90,17.62,22.28
-083974-006,,ta shin faggys daue ta mee faggys da'n dorrys,Ta shin faggys daue. Ta mee faggys da'n dorrys.,22.87,26.50,asr,95,22.66,26.72
-083974-007,,cre ren eh ginsh dhyt skeeal,Cre ren eh ginsh dhyt? Skeeal?,29.74,33.79,asr,96,29.50,34.01
-083974-008,,nee'm ginsh jee cur dou yn bainney,Nee'm ginsh Jee Cur dou yn bainney.,34.96,38.92,asr,88,34.75,39.11
-083974-009,,ren mee cur daue yn boayrd yinnagh ee cur shen dooin,Ren mee cur daue yn boayrd. Yinnagh ee cur shen dooin.,42.28,47.50,asr,96,42.07,47.72
-083974-010,,dobbyr da geddyn baase dobbyr dou tuittym,Dobbyr da geddyn baase. Dobbyr dou tuittym.,50.20,54.31,asr,91,49.96,54.50
-083974-011,,dobbyr dou cur gaelg er ny raaghyn shoh,Dobbyr dou. Cur Gaelg er ny raaghyn shoh.,55.48,60.61,asr,95,55.27,60.80
-083974-012,,nane hie dy costal towse,Nane hie dy costal towse.,61.39,64.42,asr,87,61.18,64.64
-083974-013,,shegin dou goll dys thie costal jees,Shegin dou goll dys thie costal jees.,70.00,73.15,asr,87,69.79,73.40
-083974-014,,t'eh faggys dhyt nish three,T'eh faggys dhyt nish. Three,79.60,82.48,asr,89,79.36,82.73
-083974-015,,te ginsh da,te ginsh da,87.34,88.39,asr,83,83.20,88.58
-083974-016,,kiare hug mee yn corran-bwee daue,kiare. Hug mee yn corran-bwee daue.,89.29,98.89,asr,87,89.08,99.11
-083974-017,,queig peetsey,Queig peetsey.,100.24,103.27,asr,94,100.00,103.49
-083974-018,,dobbree dooin jee yn peetsey echey eer,Dobbree dooin Jee yn peetsey echey. Eer,108.19,115.00,asr,83,107.95,115.19
-083974-019,,fillym shen myr shoh shiaght,fillym shen myr shoh shiaght.,121.33,124.18,asr,80,121.30,124.49
-083974-020,,vel ad faggys dooin,Vel ad faggys dooin,129.37,130.57,asr,81,125.83,130.76
-083974-021,,hoght insh dou quoi honnick oo,hoght? Insh dou quoi honnick oo?,131.56,138.88,asr,94,131.32,139.10
-083974-022,,nuy olkys dy dob y,Nuy? Olkys dy dob y,141.10,143.14,asr,57,140.89,143.36
-083974-023,,neeym cur craaue jeih,neeym cur craaue jeih,148.27,151.66,asr,78,148.00,151.85
-083974-024,,his cat nilly drank echey giu yn,"his cat, Nilly drank echey. Giu yn",152.29,161.68,asr,80,152.08,161.87
-083974-025,,nane-jeig oo,nane-jeig oo.,163.81,168.61,asr,76,163.60,168.83
-083974-026,,cha nhegin dou mannagh vel mee geearree,Cha nhegin dou mannagh vel mee geearree,174.31,176.53,asr,95,174.10,176.72
-083974-027,,daa-yeig as v'eh,"daa-yeig, as v'eh",179.11,182.44,asr,94,178.90,182.66
-083974-028,,ro agh as da ny hooirey tree-jeig,"ro agh as da ny hooirey. Tree-jeig,",187.09,191.44,asr,64,186.88,191.63
-083974-029,,jinnagh oo ginsh dou dy beagh ee briaght,Jinnagh oo ginsh dou dy beagh ee briaght.,198.70,200.98,asr,93,198.49,201.20
-083974-030,,kiare-jeig kiare-jeig,"Kiare-jeig, kiare-jeig,",203.89,207.46,asr,60,203.65,207.65
-083974-031,,nagh jinnagh oo dhyt queig-jeig,nagh jinnagh oo dhyt. Queig-jeig.,212.95,216.76,asr,94,212.74,216.95
-083974-032,,dobbyr j'ee geddyn baase,Dobbyr j'ee geddyn baase.,222.16,223.78,asr,89,217.66,223.97
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+083974-s001,,lessoon shiaght as feed,lessoon shiaght as feed,,1.55,3.02,asr,85,1.55,3.02
+083974-s002,,daa,daa.,,4.19,4.67,asr,74,4.19,4.67
+083974-s003,,shegin dou shegin dhyt shegin da,"Shegin dou, shegin dhyt, Shegin da,",,5.90,10.70,asr,90,5.90,10.70
+083974-s004,,cha nhegin jee,"Cha nhegin Jee,",,11.49,12.60,asr,89,11.49,12.60
+083974-s005,,cha nhegin dooin,"cha nhegin dooin,",,13.45,14.56,asr,87,13.45,14.56
+083974-s006,,nhegin diu,nhegin diu.,,15.93,16.71,asr,42,15.93,16.71
+083974-s007,,Night and out.,Night and out.,en,17.82,18.36,asr,,17.82,18.36
+083974-s008,,t'eh faggys dou,"T'eh faggys dou,",,20.94,22.08,asr,85,20.94,22.08
+083974-s009,,ta shin faggys daue,ta shin faggys daue.,,22.89,24.24,asr,94,22.89,24.24
+083974-s010,,ta mee faggys da'n dorrys,Ta mee faggys da'n dorrys.,,24.95,26.48,asr,95,24.95,26.48
+083974-s011,,cre ren eh ginsh dhyt,Cre ren eh ginsh dhyt?,,29.73,30.96,asr,96,29.73,30.96
+083974-s012,,insh da yn skeeal,Insh da yn skeeal?,,32.63,33.80,asr,53,32.63,33.80
+083974-s013,,neeym ginsh jee,Neeym ginsh Jee,,34.97,35.92,asr,91,34.97,35.92
+083974-s014,,cur dou yn bainney,Cur dou yn bainney.,,37.73,38.93,asr,92,37.73,38.93
+083974-s015,,ren mee cur daue yn boayrd,Ren mee cur daue yn boayrd.,,42.28,44.15,asr,94,42.28,44.15
+083974-s016,,yinnagh ee shen dooin,Yinnagh ee shen dooin.,,45.98,47.51,asr,96,45.98,47.51
+083974-s017,,dobbree da geddyn baase,Dobbree da geddyn baase.,,50.20,51.85,asr,84,50.20,51.85
+083974-s018,,dobbyr dou tuittym,"Dobbyr dou tuittym,",,53.25,54.30,asr,68,53.25,54.30
+083974-s019,,dobbyr dou booa,Dobbyr dou booa.,,55.50,56.43,asr,56,55.50,56.43
+083974-s020,,cur gaelg er ny raaghyn shoh,Cur Gaelg er ny raaghyn shoh.,,58.74,60.60,asr,88,58.74,60.60
+083974-s021,,nane,Nane,,61.40,61.88,asr,88,61.40,61.88
+083974-s022,,I have to go to Custell's house.,I have to go to Custell's house.,en,62.63,64.40,asr,,62.63,64.40
+083974-s023,,side,Side.,,69.98,70.31,asr,91,69.98,70.31
+083974-s024,,goll dys thie costal jees,Goll dys thie costal jees.,,70.61,73.14,asr,87,70.61,73.14
+083974-s025,,It's near to you now.,It's near to you now.,en,74.72,75.83,asr,,74.72,75.83
+083974-s026,,t'eh faggys dhyt nish,T'eh faggys dhyt nish,,79.58,80.99,asr,90,79.58,80.99
+083974-s027,,tree,tree.,,82.04,82.49,asr,91,82.04,82.49
+083974-s028,,She's telling him.,She's telling him.,en,83.42,84.29,asr,,83.42,84.29
+083974-s029,,t'ee ginsh da,T'ee ginsh da,,87.36,88.38,asr,82,87.36,88.38
+083974-s030,,kiare,kiare.,,89.30,89.93,asr,94,89.30,89.93
+083974-s031,,I gave them the banana.,I gave them the banana.,en,90.76,92.17,asr,,90.76,92.17
+083974-s032,,hug mee yn corran-bwee daue,Hug mee yn corran-bwee daue,,97.33,98.89,asr,91,97.33,98.89
+083974-s033,,queig,queig.,,100.22,100.67,asr,93,100.22,100.67
+083974-s034,,We nearly ate his pizza.,We nearly ate his pizza.,en,101.79,103.20,asr,,101.79,103.20
+083974-s035,,dobbree dooin jee yn peetsey echey,Dobbree dooin jee yn peetsey echey.,,108.20,109.91,asr,76,108.20,109.91
+083974-s036,,shey,Shey.,,110.80,111.34,asr,59,110.80,111.34
+083974-s037,,Do you have to watch that film in here?,Do you have to watch that film in here?,en,113.55,114.99,asr,,113.55,114.99
+083974-s038,,lhaih jiu jeeaghyn er yn illym shen ayns shoh,Lhaih jiu jeeaghyn er yn illym shen ayns shoh.,,120.14,122.36,asr,80,120.14,122.36
+083974-s039,,shiaght,Shiaght,,123.59,124.19,asr,89,123.59,124.19
+083974-s040,,Are they near to us?,Are they near to us?,en,125.31,126.33,asr,,125.31,126.33
+083974-s041,,vel ad faggys dooin,Vel ad faggys dooin?,,129.37,130.57,asr,88,129.37,130.57
+083974-s042,,hoght,Hoght?,,131.57,132.02,asr,61,131.57,132.02
+083974-s043,,Tell me who you saw.,Tell me who you saw.,en,133.20,133.95,asr,,133.20,133.95
+083974-s044,,insh dou quoi honnick oo,Insh dou quoi honnick oo,,137.34,138.87,asr,94,137.34,138.87
+083974-s045,,nuy,nuy?,,141.12,141.51,asr,89,141.12,141.51
+083974-s046,,I'll give the dog a bone.,I'll give the dog a bone.,en,142.21,143.65,asr,,142.21,143.65
+083974-s047,,neeym cur craue da'n voddey,Neeym cur craue da'n voddey,,148.27,150.19,asr,56,148.27,150.19
+083974-s048,,jeih,jeih.,,151.21,151.66,asr,88,151.21,151.66
+083974-s049,,His cat nearly drank the Mornay sauce.,His cat nearly drank the Mornay sauce.,en,152.29,154.48,asr,,152.29,154.48
+083974-s050,,foddey da'n chayt echey,Foddey da'n chayt echey.,,159.96,161.22,asr,83,159.96,161.22
+083974-s051,,giu yn awin monney,Giu yn awin monney.,,161.34,162.72,asr,77,161.34,162.72
+083974-s052,,nane-jeig,Nane-jeig.,,163.78,164.47,asr,82,163.78,164.47
+083974-s053,,I don't have to eat it if I don't want to.,I don't have to eat it if I don't want to.,en,166.74,168.60,asr,,166.74,168.60
+083974-s054,,cha nhegin dou mannagh vel mee geearree,Cha nhegin dou mannagh vel mee geearree,,174.32,176.51,asr,74,174.32,176.51
+083974-s055,,daa-yeig,daa-yeig.,,179.11,179.71,asr,89,179.11,179.71
+083974-s056,,We're too near to the Earth's atmosphere.,We're too near to the Earth's atmosphere.,en,180.49,182.47,asr,,180.49,182.47
+083974-s057,,ta shin ro aggys da eiraght ny hooirey,Ta shin ro aggys da eiraght ny hooirey.,,186.77,189.02,asr,89,186.77,189.02
+083974-s058,,tree-jeig,Tree-jeig.,,190.85,191.42,asr,86,190.85,191.42
+083974-s059,,Would you tell them if she asked?,Would you tell them if she asked?,en,192.88,194.47,asr,,192.88,194.47
+083974-s060,,jinnagh oo ginsh dou dy beagh ee briaght,Jinnagh oo ginsh dou dy beagh ee briaght,,198.70,200.98,asr,92,198.70,200.98
+083974-s061,,kiare-jeig,kiare-jeig.,,203.90,204.56,asr,83,203.90,204.56
+083974-s062,,Won't he give you the egg?,Won't he give you the egg?,en,206.34,207.42,asr,,206.34,207.42
+083974-s063,,nagh jinnagh oo dhyt,Nagh jinnagh oo dhyt,,212.96,214.49,asr,94,212.96,214.49
+083974-s064,,Queg-Jeg.,Queg-Jeg.,en,216.10,216.76,asr,,216.10,216.76
+083974-s065,,She nearly died.,She nearly died.,en,217.27,218.38,asr,,217.27,218.38
+083974-s066,,dobbyr j'ee geddyn baase,Dobbyr j'ee geddyn baase.,,222.16,223.75,asr,74,222.16,223.75

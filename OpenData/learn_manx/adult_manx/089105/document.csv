@@ -1,22 +1,42 @@
 Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-089105-001,,coloayrtys queig lessoon shey,coloayrtys queig lessoon shey.,2.29,4.81,asr,90,2.08,5.03
-089105-002,,cre'n eash t'ou nish yuan bhoy,Cre'n eash t'ou nish? Yuan bhoy.,7.30,9.43,asr,92,7.06,9.68
-089105-003,,ta mee bunnys three feed nish ghooinney ta mee gaase shen,Ta mee bunnys three feed nish. Ghooinney. Ta mee gaase shen.,10.54,13.93,asr,89,10.33,14.15
-089105-004,,ta agh cha nel oo er shen,Ta. Agh cha nel oo er shen.,14.77,17.08,asr,95,14.56,17.27
-089105-005,,cha nel foast ghooinney cha nel foast,"Cha nel foast ghooinney, cha nel foast.",18.91,21.25,asr,89,18.70,21.47
-089105-006,,cre'n eash t'ou uss nish eisht ta mee bunnys kiare feed as queig jeig nish,"Cre'n eash t'ou uss nish? Eisht, ta mee bunnys kiare feed as queig jeig nish.",22.54,28.12,asr,92,22.30,28.31
-089105-007,,dy jarroo cha jinnin gra dy row jeeaghyn laa shinney na kiare feed as jeh,Dy jarroo. Cha jinnin gra dy row jeeaghyn laa shinney na kiare feed as jeh.,29.20,34.87,asr,92,28.96,35.06
-089105-008,,well va mee goaill kiarail jeem pene tra va mee my ghooinney aeg t'ou toiggal,"Well, va mee goaill kiarail jeem pene tra va mee my ghooinney aeg, t'ou toiggal.",36.19,41.23,asr,95,35.95,41.45
-089105-009,,oh row v'ou gee queig peeshyn dy vessyn as lossreeyn dagh laa row,"Oh row? V'ou gee queig peeshyn dy vessyn as lossreeyn dagh laa row,",41.86,46.81,asr,94,41.65,47.12
-089105-010,,va mee gee poddash hollanagh as praaseyn ghooinney,va mee gee poddash hollanagh as praaseyn ghooinney.,47.59,51.49,asr,91,47.35,51.68
-089105-011,,cha row argid dy liooar aym son red erbee elley,Cha row argid dy liooar aym son red erbee elley.,52.33,54.88,asr,96,52.12,55.10
-089105-012,,cha row argid dy liooar ayd son tombaghey as jough lajer shen yn oyr t'ou foast er y theihll ghooinney,Cha row argid dy liooar ayd son tombaghey as jough lajer. Shen yn oyr t'ou foast er y theihll ghooinney.,56.23,62.26,asr,95,55.99,62.45
-089105-013,,argid dy liooar aym son shen va mee smookal mysh,Argid dy liooar aym son shen. Va mee smookal mysh,63.67,67.51,asr,96,63.31,67.67
-089105-014,,vollee dagh laa tra va mee gobbragh er ny baatyn eeastee,"vollee dagh laa tra va mee gobbragh er ny baatyn eeastee,",68.02,71.62,asr,89,67.78,71.84
-089105-015,,v'ou ceau ny smoo dy hraa rollal na geeastagh ghooinney shen yn oyr nagh row argid dy liooar ayd dy ee,v'ou ceau ny smoo dy hraa rollal na geeastagh ghooinney. Shen yn oyr nagh row argid dy liooar ayd dy ee.,72.61,78.82,asr,95,72.37,79.07
-089105-016,,t'eh licklee dy vel oo kiart yuan bhoy,"T'eh licklee dy vel oo kiart Yuan bhoy,",79.84,82.03,asr,90,79.60,82.28
-089105-017,,agh va palchey dy eeastyn goll son dy chooilley pheiagh ayns ny laghyn shen,agh va palchey dy eeastyn goll son dy chooilley pheiagh ayns ny laghyn shen.,83.02,87.13,asr,95,82.81,87.35
-089105-018,,va ram baatyn eeastee ayn row,Va ram baatyn eeastee ayn. Row?,88.36,90.37,asr,94,88.12,90.65
-089105-019,,oh va mysh queig baatyn jeig as feed geeastagh as purt le moirrey tra va mish aeg,"Oh va, mysh queig baatyn jeig as feed geeastagh as Purt le Moirrey tra va mish aeg,",91.09,96.88,asr,87,90.88,97.22
-089105-020,,erlhiam nagh vel nane ayns shen nish s'treih shen ghooinney,Erlhiam nagh vel nane ayns shen nish. S'treih shen ghooinney.,97.69,101.47,asr,91,97.51,101.69
-089105-021,,cha nee son ny eeastyn cha nee son ny eeastyn,Cha nee son ny eeastyn. Cha nee son ny eeastyn.,102.73,106.24,asr,92,102.52,106.46
+089105-s001,Speaker 1,keim kiare coloayrtys queig,keim kiare coloayrtys queig,1.06,3.43,asr,90,1.06,3.43
+089105-s002,Speaker 1,lessoon shey,lessoon shey.,4.03,4.81,asr,92,4.03,4.81
+089105-s003,Speaker 1,cre'n eash t'ou nish,Cre'n eash t'ou nish?,7.29,8.73,asr,82,7.29,8.73
+089105-s004,Speaker 1,yuan bhoy,Yuan Bhoy.,8.73,9.42,asr,90,8.73,9.42
+089105-s005,Speaker 1,ta mee bunnys three feed nish,Ta mee bunnys three feed nish.,10.56,12.15,asr,84,10.56,12.15
+089105-s006,Speaker 1,ghooinney,Ghooinney.,12.15,12.60,asr,89,12.15,12.60
+089105-s007,Speaker 1,ta mee gaase shen,Ta mee gaase shen.,12.96,13.92,asr,96,12.96,13.92
+089105-s008,Speaker 1,ta,Ta.,14.77,15.31,asr,86,14.77,15.31
+089105-s009,Speaker 1,agh cha nel oo cha shenn rhyms voish,Agh cha nel oo cha shenn rhyms voish.,15.94,18.13,asr,77,15.94,18.13
+089105-s010,Speaker 1,cha nel foast whooinney cha nel foast,"Cha nel foast whooinney, cha nel foast.",18.92,21.23,asr,88,18.92,21.23
+089105-s011,Speaker 1,cre'n eash t'ou uss nish,Cre'n eash t'ou uss nish?,22.54,23.62,asr,94,22.54,23.62
+089105-s012,Speaker 1,eisht,"Eisht,",23.62,24.04,asr,79,23.62,24.04
+089105-s013,Speaker 1,ta mee bunnys kiare feed as queig jeig nish,ta mee bunnys kiare feed as queig jeig nish.,24.93,28.11,asr,93,24.93,28.11
+089105-s014,Speaker 1,dy jarroo,Dy jarroo.,29.17,29.80,asr,96,29.17,29.80
+089105-s015,Speaker 1,cha jinnin gra dy row jeeaghyn laa shinney na kiare feed as jeh,Cha jinnin gra dy row jeeaghyn laa shinney na kiare feed as jeh.,30.31,34.87,asr,92,30.31,34.87
+089105-s016,Speaker 1,va,Va.,35.08,35.17,asr,44,35.08,35.17
+089105-s017,Speaker 2,well va mee goaill kiarail jeem pene tra va mee my ghooinney,"Well, va mee goaill kiarail jeem pene tra va mee my ghooinney.",36.18,40.26,asr,94,36.18,40.26
+089105-s018,Speaker 1,kys t'ou toiggal,Kys t'ou toiggal?,40.47,41.24,asr,75,40.47,41.24
+089105-s019,Speaker 1,oh row,Oh row?,41.86,42.73,asr,74,41.86,42.73
+089105-s020,Speaker 1,v'ou gee queig peeshyn dy vessyn as lossreeyn,V'ou gee queig peeshyn dy vessyn as lossreeyn.,43.33,45.88,asr,96,43.33,45.88
+089105-s021,Speaker 1,dagh laa row,Dagh laa Row?,45.88,46.81,asr,88,45.88,46.81
+089105-s022,Speaker 1,va mee gee poddash,Va mee gee poddash,47.58,49.08,asr,80,47.58,49.08
+089105-s023,Speaker 2,pishyragh as praaseyn ghooinney,Pishyragh as praaseyn ghooinney.,49.23,51.48,asr,82,49.23,51.48
+089105-s024,Speaker 2,cha row argid dy liooar aym son red erbee elley,Cha row argid dy liooar aym son red erbee elley.,52.33,54.88,asr,96,52.33,54.88
+089105-s025,Speaker 1,cha row argid dy liooar ayd son tombaghey as jough lajer,"Cha row argid dy liooar ayd son tombaghey, as jough lajer.",56.21,59.90,asr,96,56.21,59.90
+089105-s026,Speaker 1,shen yn oyr t'ou foast er y theihll ghooinney,Shen yn oyr t'ou foast er y theihll ghooinney.,60.14,62.27,asr,96,60.14,62.27
+089105-s027,Speaker 2,va argid dy liooar aym son shen,Va argid dy liooar aym son shen.,63.51,65.37,asr,96,63.51,65.37
+089105-s028,Speaker 2,va,"Va,",65.37,65.73,asr,37,65.37,65.73
+089105-s029,Speaker 2,va mee smookal mysh daeed rollee dagh laa tra va mee gobbragh er ny baatyn,va mee smookal mysh daeed rollee dagh laa tra va mee gobbragh er ny baatyn,66.47,71.06,asr,93,66.47,71.06
+089105-s030,Speaker 1,yn eeastee,"Yn eeastee,",70.95,71.61,asr,84,70.95,71.61
+089105-s031,Speaker 1,v'ou ceau ny smoo dy hraa rollal na geeastagh ghooinney,v'ou ceau ny smoo dy hraa rollal na geeastagh ghooinney.,72.63,75.75,asr,94,72.63,75.75
+089105-s032,Speaker 1,shen yn oyr nagh row argid dy liooar ayd dy ee,Shen yn oyr nagh row argid dy liooar ayd dy ee.,76.23,78.84,asr,96,76.23,78.84
+089105-s033,Speaker 1,t'eh licklee dy vel oo kiart,T'eh licklee dy vel oo kiart.,79.85,81.20,asr,83,79.85,81.20
+089105-s034,Speaker 2,kiart yuan bhoy,"Kiart, Yuan bhoy,",80.86,82.03,asr,84,80.86,82.03
+089105-s035,Speaker 2,agh va palchey dy eeastyn goll son dy chooilley pheiagh ayns ny laghyn shen,agh va palchey dy eeastyn goll son dy chooilley pheiagh ayns ny laghyn shen.,83.00,87.11,asr,96,83.00,87.11
+089105-s036,Speaker 2,va ram baatyn eeastee ayn,Va ram baatyn eeastee ayn.,88.35,89.97,asr,90,88.35,89.97
+089105-s037,Speaker 2,row,Row?,89.97,90.36,asr,91,89.97,90.36
+089105-s038,Speaker 2,oh va mysh queig baatyn jeig as feed geeastagh as paart dy moghrey tra va mish aeg,"Oh va, mysh queig baatyn jeig as feed geeastagh, as paart dy moghrey tra va mish aeg,",91.09,96.88,asr,94,91.09,96.88
+089105-s039,Speaker 2,erlhiam nagh vel nane ayns shen nish,erlhiam nagh vel nane ayns shen nish.,97.70,99.77,asr,92,97.70,99.77
+089105-s040,Speaker 2,s'treih shen ghooinney,S'treih shen ghooinney.,100.19,101.48,asr,90,100.19,101.48
+089105-s041,Speaker 2,cha nee son ny eeastyn cha nee son ny eeastyn,"Cha nee son ny eeastyn, Cha nee son ny eeastyn.",102.73,106.24,asr,92,102.73,106.24

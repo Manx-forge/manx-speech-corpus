@@ -1,15 +1,14 @@
 Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-082283-001,,no comparison between gaase operations,no comparison between gaase operations.,0.43,3.37,asr,66,0.22,3.38
-082283-002,,dyn cosoylagh eddyr colughtyn gaase,Dyn cosoylagh eddyr colughtyn gaase,3.97,6.49,asr,91,3.73,6.68
-082283-003,,prowal dy chosoylaghey priosyn gass vannin roosyn echey cholught bree,prowal dy chosoylaghey priosyn gass Vannin roosyn echey Cholught bree.,7.45,12.67,asr,88,7.21,12.86
-082283-004,,t'eh dy bollagh neuphersoonagh reirey stiureyder as reireyder-jeshaghtys dan cholught manninagh,"T'eh dy bollagh neuphersoonagh, reirey stiureyder as reireyder-jeshaghtys dan cholught Manninagh",13.81,20.92,asr,86,13.63,21.11
-082283-005,,robert ec jerrey yn chiaghtin shoh chaie dooyrt lughtee,"Robert. Ec jerrey yn chiaghtin shoh chaie, dooyrt Lughtee",21.49,26.50,asr,95,21.28,26.69
-082283-006,,dy beagh ad giarrey coontys gass cliaghtagh son custom-marym thieoil sy reeriaght unnaneysit liorish queig sy cheead,dy beagh ad giarrey coontys gass cliaghtagh son custom-marym thieoil sy Reeriaght Unnaneysit liorish queig sy cheead,27.22,35.68,asr,90,26.98,35.87
-082283-007,,veih'n chiaghtoo laa toshiaght arree ny lurg tuittym mooar ayns priosyn gass slane eck kyndagh rish yn emshyr vlaa,"veih'n chiaghtoo laa Toshiaght Arree, ny lurg tuittym mooar ayns priosyn gass slane eck kyndagh rish yn emshyr vlaa",36.37,44.53,asr,92,36.13,44.69
-082283-008,,ta loayrt gass vannin gra nagh vod ad giarrey ny priosyn oc ec y traa t'ayn,"ta loayrt gass Vannin gra nagh vod ad giarrey ny priosyn oc ec y traa t'ayn,",45.67,50.62,asr,93,45.43,50.81
-082283-009,,er-yn-oyr dy vel ad kionnaghey gass laccal son y gheurey,"er-yn-oyr dy vel ad kionnaghey gass laccal son y gheurey,",51.28,54.55,asr,92,51.07,54.77
-082283-010,,dy phrowal stiurey bishaghey'n preis as shickyraghey costyssyn son ymmydeyryn-gass,"dy phrowal stiurey bishaghey'n preis, as shickyraghey costyssyn son ymmydeyryn-gass.",55.24,61.33,asr,90,55.03,61.55
-082283-011,,ta mainshter gra dy hrog gass vannin y treisht jeh gass na dooragh liorish jees queig sy cheead,"Ta mainshter gra dy hrog gass Vannin y treisht jeh gass na dooragh liorish jees queig sy cheead,",62.56,70.54,asr,90,62.35,70.73
-082283-012,,as y treisht-jee gass ushlagh liorish hoght cheead mee luanistyn shoh chaie,"as y treisht-jee gass ushlagh liorish hoght cheead Mee Luanistyn shoh chaie,",71.23,76.99,asr,87,71.05,77.21
-082283-013,,tra hie priosyn meanagh seose liorish queig jeig sy cheead sy reeriaght unnaneysit,tra hie priosyn meanagh seose liorish queig jeig sy cheead sy Reeriaght Unnaneysit.,77.74,83.23,asr,88,77.50,83.42
-082283-014,,as t'ee gra nagh vel eh resoonagh dy chosoylaghey price son y daa cholught cheu ry heu,As t'ee gra nagh vel eh resoonagh dy chosoylaghey price son y daa cholught cheu ry heu.,84.01,90.70,asr,94,83.80,90.95
+082283-s001,,no comparison between gaase operations dyn cosoylagh eddyr colughtyn gaase,no comparison between gaase operations dyn cosoylagh eddyr colughtyn gaase,0.42,6.48,asr,70,0.42,6.48
+082283-s002,,prowal dy chosoylaghey priosyn gass vannin roosyn ec y cholught-bree edf,prowal dy chosoylaghey priosyn gass Vannin roosyn ec y Cholught-bree Edf.,7.44,13.47,asr,80,7.44,13.47
+082283-s003,,t'eh dy bollagh neu-resoonagh reirey studeyreyder as reireyder-jeshaghtys jeh'n cholught manninagh,"T'eh dy bollagh neu-resoonagh, reirey, studeyreyder as reireyder-jeshaghtys jeh'n Cholught Manninagh.",13.83,20.94,asr,73,13.83,20.94
+082283-s004,,robert gardner,Robert Gardner.,21.51,22.47,asr,77,21.51,22.47
+082283-s005,,ec jerrey yn chiaghtin shoh chaie dooyrt lughteader dy beagh ad giarrey coontys gass cliaghtagh,"Ec jerrey yn chiaghtin shoh chaie, dooyrt Lughteader dy beagh ad giarrey coontys gass cliaghtagh",23.37,29.76,asr,93,23.37,29.76
+082283-s006,,son customeyryn thieoil sy reeriaght unnaneysit liorish queig sy cheead veih'n chiaghtoo laa toshiaght arree,"son customeyryn thieoil sy Reeriaght Unnaneysit liorish queig sy cheead veih'n chiaghtoo laa Toshiaght Arree,",30.09,38.31,asr,95,30.09,38.31
+082283-s007,,ny lurg tuittym mooar ayns priosyn gass slane eck kyndagh rish yn emshyr vlaa,ny lurg tuittym mooar ayns priosyn gass slane eck kyndagh rish yn emshyr vlaa,39.08,44.53,asr,91,39.08,44.53
+082283-s008,,ta loayrt gass vannin gra nagh vod ad giarrey ny priosyn oc ec y traa t'ayn er yn oyr dy vel ad kionnaghey gass laccal son y geurey,"ta loayrt gass Vannin gra nagh vod ad giarrey ny priosyn oc ec y traa t'ayn, er yn oyr dy vel ad kionnaghey gass laccal son y geurey.",45.64,54.55,asr,96,45.64,54.55
+082283-s009,,dy phrowal stiurey bishaghey'n prios as shickyraghey costyssyn son ymmydeyryn-gass,Dy phrowal stiurey bishaghey'n prios as shickyraghey costyssyn son ymmydeyryn-gass.,55.24,61.33,asr,90,55.24,61.33
+082283-s010,,ta mainshter gra dy hrog gass vannin y prios jeh gass nedooragh liorish jees queig sy cheead,"Ta mainshter gra dy hrog gass Vannin y prios jeh gass Nedooragh liorish jees queig sy cheead,",62.57,70.55,asr,90,62.57,70.55
+082283-s011,,as y prios jeh gass ushlagh liorish hoght sy cheead mee luanistyn shoh chaie,"as y prios jeh gass ushlagh liorish hoght sy cheead Mee Luanistyn shoh chaie,",71.24,77.00,asr,93,71.24,77.00
+082283-s012,,tra hie priosyn meanagh seose liorish queig-jeig sy cheead sy reeriaght unnaneysit,tra hie priosyn meanagh seose liorish queig-jeig sy cheead sy Reeriaght Unnaneysit.,77.72,83.24,asr,91,77.72,83.24
+082283-s013,,as t'ee gra nagh vel eh resoonagh dy chosoylaghey price son y daa cholught cheu ry heu,As t'ee gra nagh vel eh resoonagh dy chosoylaghey price son y daa cholught cheu ry heu.,84.02,90.71,asr,96,84.02,90.71

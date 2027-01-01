@@ -1,20 +1,33 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-084488-001,,keim jees lessoon hoght,keim jees lessoon hoght,1.93,5.56,asr,88,1.72,5.90
-084488-002,,lhaih reading fo,lhaih reading fo,6.73,10.90,asr,88,6.52,11.15
-084488-003,,mannanan beg as ayrn jees,mannanan beg as ayrn jees.,12.46,17.14,asr,90,12.25,17.36
-084488-004,,myr shen ren mannanan beg roie dys shamyr vainshtyr tushtagh,"Myr shen ren mannanan beg roie dys shamyr, Vainshtyr Tushtagh.",19.66,24.67,asr,94,19.45,24.89
-084488-005,,moghrey mie vainshter ren yn guilley gyllagh,"Moghrey mie, Vainshter. Ren yn guilley gyllagh.",25.66,28.90,asr,94,25.42,29.09
-084488-006,,moghrey mie vannin kys t'ou jiu ren yn fer-ynsee freggyrt,Moghrey mie Vannin. Kys t'ou jiu? Ren yn fer-ynsee freggyrt?,29.92,34.87,asr,95,29.68,35.06
-084488-007,,ta mee red beg trimshagh vainshter,"Ta mee red beg trimshagh, vainshter,",35.98,38.56,asr,91,35.74,38.78
-084488-008,,son cha noddym feddyn yn cabbyl,son cha noddym feddyn yn cabbyl,39.25,41.35,asr,94,39.04,41.48
-084488-009,,yn magher vel fys ayd c'raad te,yn magher. Vel fys ayd c'raad te?,41.80,44.71,asr,91,41.59,44.96
-084488-010,,gow my leshtal cha nel fys aym,Gow my leshtal? Cha nel fys aym,46.06,48.85,asr,96,45.82,49.10
-084488-011,,nagh row markiagh er enn magher jeh,nagh row markiagh er enn magher jeh.,49.66,52.51,asr,90,49.45,52.73
-084488-012,,ren mainshter tushtagh briaght va,Ren Mainshter Tushtagh briaght. Va.,53.29,56.95,asr,87,53.08,56.99
-084488-013,,ren shin goll dys y cholloo as v'eh ayns y stabyl echey riyr,"Ren shin goll dys y cholloo as v'eh ayns y stabyl echey riyr,",57.58,62.14,asr,96,57.34,62.33
-084488-014,,agh cha nel eh ayns shen nish,agh cha nel eh ayns shen nish.,62.89,64.90,asr,83,62.68,65.12
-084488-015,,cha nel fys aym cre te cha nel shen feer vie,"Cha nel fys aym cre te, Cha nel shen feer vie.",65.53,70.36,asr,94,65.32,70.55
-084488-016,,agh foddee dy vel fys ec yn eirinagh mainshter soccaragh,"Agh foddee dy vel fys ec yn eirinagh Mainshter Soccaragh,",71.29,75.94,asr,92,71.08,76.13
-084488-017,,son ta cooney lesh ayns ny magheryn echey nish as reesht,son ta cooney lesh ayns ny magheryn echey Nish as reesht.,76.57,80.59,asr,96,76.36,80.78
-084488-018,,gura mie ayd vainshter nee'm loayrt rish mainshter soccaragh,"Gura mie ayd, Vainshter, Nee'm loayrt rish Mainshter Soccaragh.",81.43,85.00,asr,94,81.19,85.19
-084488-019,,hee'm oo ny sanmee slane ny smoo ry heet,Hee'm oo ny sanmee slane ny smoo ry heet.,85.54,90.43,asr,82,85.54,90.62
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+084488-s001,,keim jees,keim jees,,1.94,3.29,asr,58,1.94,3.29
+084488-s002,,lessoon hoght,lessoon hoght,,4.10,5.54,asr,64,4.10,5.54
+084488-s003,,lhaih kiare,lhaih kiare,,6.75,8.28,asr,35,6.75,8.28
+084488-s004,,reading fo,reading fo,mixed,9.67,10.87,asr,74,9.67,10.87
+084488-s005,,mannanan beg as aym vagher,mannanan beg as aym Vagher.,,12.47,14.84,asr,69,12.47,14.84
+084488-s006,,ayrn jees,Ayrn jees.,,15.81,17.13,asr,61,15.81,17.13
+084488-s007,,myr shen ren mannanan beg roie dys shamyr vainshtyr tushtagh,"Myr shen ren mannanan beg roie dys shamyr, Vainshtyr Tushtagh.",,19.66,24.67,asr,94,19.66,24.67
+084488-s008,,moghrey mie vainshter,"Moghrey mie, Vainshter.",,25.63,26.80,asr,95,25.63,26.80
+084488-s009,,ren yn guilley gyllagh,Ren yn guilley gyllagh.,,27.51,28.89,asr,96,27.51,28.89
+084488-s010,,moghrey mie,Moghrey mie.,,29.90,30.50,asr,95,29.90,30.50
+084488-s011,,vannanan,Vannanan.,,30.50,31.04,asr,41,30.50,31.04
+084488-s012,,kys t'ou jiu,Kys t'ou jiu?,,31.62,32.82,asr,96,31.62,32.82
+084488-s013,,ren yn ferynsee freggyrt,Ren yn Ferynsee freggyrt?,,33.33,34.86,asr,83,33.33,34.86
+084488-s014,,ta mee red beg trimshagh vainshter,"Ta mee red beg trimshagh, vainshter,",,35.96,38.57,asr,89,35.96,38.57
+084488-s015,,son cha noddym feddyn yn cabbyl aym enn bar,son cha noddym feddyn yn cabbyl aym enn bar.,,39.26,42.56,asr,88,39.26,42.56
+084488-s016,,vel fys ayd c'raad te,Vel fys ayd c'raad te?,,43.37,44.72,asr,88,43.37,44.72
+084488-s017,,gow my leshtal,Gow my leshtal?,,46.06,47.09,asr,97,46.06,47.09
+084488-s018,,cha nel fys aym,Cha nel fys aym,,47.92,48.88,asr,96,47.92,48.88
+084488-s019,,nagh row markiagh er enn magher jeh,nagh row markiagh er enn magher jeh.,,49.68,52.50,asr,93,49.68,52.50
+084488-s020,,ren mainshter tushtagh briaght,Ren Mainshter Tushtagh briaght.,,53.30,55.22,asr,91,53.30,55.22
+084488-s021,,va,Va.,,56.35,56.69,asr,59,56.35,56.69
+084488-s022,,ren shin goll dys y cholloo,Ren shin goll dys y cholloo,,57.55,59.17,asr,96,57.55,59.17
+084488-s023,,as v'eh ayns y stabyl echey riyr,as v'eh ayns y stabyl echey riyr.,,59.97,62.13,asr,95,59.97,62.13
+084488-s024,,agh cha nel and chen nish,Agh cha nel and Chen Nish.,mixed,62.89,64.90,asr,96,62.89,64.90
+084488-s025,,cha nel fys aym cre te,Cha nel fys aym cre te.,,65.54,67.16,asr,86,65.54,67.16
+084488-s026,,cha nel shen feer vie bwo,Cha nel shen feer vie bwo.,,68.62,70.57,asr,88,68.62,70.57
+084488-s027,,agh foddee dy vel fys ec yn eirinagh mainshter soccaragh,"Agh foddee dy vel fys ec yn eirinagh Mainshter soccaragh,",,71.29,75.94,asr,94,71.29,75.94
+084488-s028,,son ta cooney lesh ayns ny magheryn echey nish as reesht,"son ta cooney lesh ayns ny magheryn echey Nish, as reesht.",,76.58,80.59,asr,97,76.58,80.59
+084488-s029,,gura mie ayd vainshter nee'm loayrt rish mainshter soccaragh,"Gura mie ayd, Vainshter, Nee'm loayrt rish Mainshter soccaragh.",,81.45,84.99,asr,96,81.45,84.99
+084488-s030,,hee'm oo ny s'anmey,"Hee'm oo ny s'anmey,",,85.50,86.34,asr,79,85.50,86.34
+084488-s031,,slane lhiat bwo,"slane lhiat bwo,",,86.97,87.78,asr,87,86.97,87.78
+084488-s032,,ny smoo ryheet,ny smoo ryheet.,,88.98,90.42,asr,75,88.98,90.42

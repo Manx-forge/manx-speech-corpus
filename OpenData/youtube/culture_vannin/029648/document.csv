@@ -1,16 +1,25 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-029648-001,,va troggit eisht ayns balley curree,va troggit eisht ayns Balley Curree,0.64,4.06,asr,94,0.34,4.25
-029648-002,,ruggit as troggit as,"ruggit as troggit, as",5.95,13.21,asr,93,5.95,13.37
-029648-003,,cha row shin geddyn magh ass y thie feer vennick,"cha row shin geddyn magh ass y thie feer vennick,",14.59,18.46,asr,95,14.35,18.62
-029648-004,,er yn oyr nagh row gleashtanyn ayn,er yn oyr nagh row gleashtanyn ayn,19.42,22.36,asr,91,18.94,22.52
-029648-005,,monney as tra va cheet dy chur shilley orrin,"monney. As tra va cheet dy chur shilley orrin,",23.20,29.38,asr,93,22.93,29.54
-029648-006,,v'ad er y dorrys,"v'ad er y dorrys,",33.22,35.62,asr,91,32.95,35.78
-029648-007,,as cur fys ec sleih va ec y dorrys,as cur fys ec sleih va ec y dorrys,36.22,41.11,asr,94,36.01,41.27
-029648-008,,mannagh row sleih ry akin,mannagh row sleih ry akin,43.39,46.06,asr,94,43.09,46.25
-029648-009,,dy loayrt rish goll stiagh,dy loayrt rish goll stiagh,46.84,49.60,asr,94,46.66,49.73
-029648-010,,jannoo cappan dy hey as slissag jeh ny red ennagh,jannoo cappan dy hey as slissag jeh ny red ennagh,50.17,55.57,asr,89,49.96,55.73
-029648-011,,lhisagh ad gra gura mie mooar eu as hee'm shiu ny sanmee as tra vees ayn shiuish,"lhisagh ad gra, Gura mie mooar eu, as hee'm shiu ny sanmee, as tra vees ayn shiuish",57.34,64.24,asr,65,57.07,64.34
-029648-012,,ec y traa shen v'ad jannoo myr jus jannoo shen t'ad just shooyl,"ec y traa shen v'ad jannoo Myr jus jannoo shen, t'ad just shooyl.",64.84,69.19,asr,63,64.60,69.35
-029648-013,,vel red erbee goll stiagh ayns thie'n sleih as geddyn greim dy vee,Vel red erbee goll stiagh ayns thie'n sleih as geddyn greim dy vee?,70.09,79.45,asr,91,70.00,79.61
-029648-014,,foddee foddee dy jinnagh kuse jeu,"Foddee, foddee dy jinnagh kuse jeu,",83.02,85.42,asr,83,82.75,85.61
-029648-015,,gyn ourys agh va jus gra te agh cha row ad ayns yn ushtey-vea red ennagh elley,"gyn ourys, agh va jus gra te, agh cha row ad ayns yn ushtey-vea red ennagh elley.",86.53,92.92,asr,86,86.26,93.11
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+029648-s001,Speaker 1,v'ou troggit eisht,"v'ou troggit eisht,",,0.64,1.90,asr,88,0.64,1.90
+029648-s002,Speaker 1,ayns balley curree,ayns Balley Curree.,,2.85,4.01,asr,94,2.85,4.01
+029648-s003,Speaker 2,ruggit as troggit,Ruggit as troggit,,6.19,7.48,asr,95,6.19,7.48
+029648-s004,Speaker 1,shen shen,"Shen, shen.",,7.29,8.01,asr,56,7.29,8.01
+029648-s005,Speaker 2,as ta,As ta.,,9.52,10.24,asr,39,9.52,10.24
+029648-s006,Speaker 2,cha row shin geddyn magh ass y thie feer vennick,"Cha row shin geddyn magh ass y thie feer vennick,",,14.55,18.42,asr,96,14.55,18.42
+029648-s007,Speaker 2,er yn oyr nagh row gleashtanyn ayn,er yn oyr nagh row gleashtanyn ayn,,19.40,22.31,asr,94,19.40,22.31
+029648-s008,Speaker 2,monney,monney.,,23.16,23.64,asr,86,23.16,23.64
+029648-s009,Speaker 2,as va,"As va,",,24.36,24.69,asr,62,24.36,24.69
+029648-s010,Speaker 2,tra va cheet dy chur shilley orrin,"tra va cheet dy chur shilley orrin,",,27.03,29.31,asr,94,27.03,29.31
+029648-s011,Speaker 2,v'ad er y dorrys as cur,v'ad er y dorrys as cur,,33.14,37.04,asr,89,33.14,37.04
+029648-s012,Speaker 2,fys ec sleih va ec y dorrys as,"fys ec sleih va ec y dorrys, as",,39.00,42.09,asr,95,39.00,42.09
+029648-s013,Speaker 2,mannagh row sleih ry akin ny dy loayrt rish goll stiagh va jannoo cappan dy hey,"mannagh row sleih ry akin ny, dy loayrt rish, goll stiagh va jannoo cappan dy hey",,43.32,51.69,asr,95,43.32,51.69
+029648-s014,Speaker 2,as slissag jeh ny red ennagh,as slissag jeh ny red ennagh.,,52.38,55.53,asr,80,52.38,55.53
+029648-s015,Speaker 1,Yeah.,Yeah.,en,55.58,55.82,asr,,55.58,55.82
+029648-s016,Speaker 2,as yinnagh ad gra gura mie mooar eu as hee'm shiu ny sanmee as tra vees ayn shiuish ec y traa shen,"As yinnagh ad gra, Gura mie mooar eu, as hee'm shiu ny sanmee, as tra vees ayn shiuish ec y traa shen",,56.62,65.72,asr,65,56.62,65.72
+029648-s017,Speaker 2,v'ad jannoo myr,v'ad jannoo myr,,66.11,67.02,asr,38,66.11,67.02
+029648-s018,Speaker 1,v'ad just jannoo shen er,V'ad just jannoo shen er.,,66.90,68.07,asr,61,66.90,68.07
+029648-s019,Speaker 2,t'ad just shiu cha row red erbee glessit,"T'ad just shiu, cha row red erbee glessit.",,68.41,72.07,asr,71,68.41,72.07
+029648-s020,Speaker 1,Yeah.,Yeah.,en,72.19,72.52,asr,,72.19,72.52
+029648-s021,Speaker 1,Yeah.,Yeah.,en,73.60,73.84,asr,,73.60,73.84
+029648-s022,Speaker 1,dys goll stiagh ayns thie'n sleih as geddyn greim dy vee,Dys goll stiagh ayns thie'n sleih as geddyn greim dy vee.,,74.78,79.42,asr,91,74.78,79.42
+029648-s023,Speaker 1,cha,Cha,,80.42,80.50,asr,80,80.42,80.50
+029648-s024,Speaker 2,foddee foddee dy jinnagh kuse jeu myr shen gyn ourys agh va jus gra te agh cha row ad ayns yn ushtey-vea ny red ennagh elley,"Foddee, foddee dy jinnagh kuse jeu myr shen, gyn ourys, agh va jus gra te, agh cha row ad ayns yn ushtey-vea ny red ennagh elley.",,82.98,92.91,asr,93,82.98,92.91

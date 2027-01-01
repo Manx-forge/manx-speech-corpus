@@ -1,16 +1,37 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-089536-001,,lessoon shiaght lesson,lessoon shiaght lesson?,1.21,3.22,asr,86,0.97,3.44
-089536-002,,cha nel eh,Cha nel eh.,8.95,9.55,asr,94,4.51,9.74
-089536-003,,ta sy thie,Ta sy thie.,11.11,14.05,asr,77,10.87,14.27
-089536-004,,sy lhiabbee sy chamyr,Sy lhiabbee. Sy chamyr,15.13,17.77,asr,94,14.92,17.99
-089536-005,,sy scoill sy chamyr-aarlee,sy scoill. Sy chamyr-aarlee,18.88,22.03,asr,91,18.67,22.25
-089536-006,,sy thie sy lhiabbee,Sy thie. Sy lhiabbee.,25.48,28.99,asr,96,25.24,29.21
-089536-007,,sy chamyr-aarlee sy chamyr,"Sy chamyr-aarlee, Sy chamyr",31.09,34.93,asr,94,30.85,35.12
-089536-008,,sy scoill vel jishag sy thie,sy scoill. Vel jishag sy thie?,37.09,41.68,asr,89,36.85,41.87
-089536-009,,cha nel yn inneen sy chamyr-aarlee nish,Cha nel yn inneen sy chamyr-aarlee nish.,44.11,46.93,asr,93,43.93,47.12
-089536-010,,ta'n guilley mooar sy scoill ta mummig sy lhiabbee,Ta'n guilley mooar sy scoill. Ta mummig sy lhiabbee.,48.91,53.74,asr,86,48.67,53.96
-089536-011,,vel yn dooinney roauyr sy thie cha nel yn ven sy chamyr beg,Vel yn dooinney roauyr sy thie? Cha nel yn ven sy chamyr beg,55.96,61.36,asr,93,55.72,61.58
-089536-012,,ayn olk dy liooar,ayn. Olk dy liooar.,63.22,66.10,asr,90,62.98,66.26
-089536-013,,mie dy liooar slane lhiat,Mie dy liooar. Slane lhiat.,67.51,70.51,asr,94,67.30,70.73
-089536-014,,vel jishag sy thie cha nel t'eh mooie,"Vel jishag sy thie? Cha nel, t'eh mooie.",74.47,77.53,asr,95,74.26,77.78
-089536-015,,cha nel mummig dy mie dy liooar slane lhiat slane lhiat,Cha nel mummig dy mie dy liooar. Slane lhiat. Slane lhiat.,79.99,86.38,asr,96,79.78,86.60
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+089536-s001,Speaker 1,lessoon shiaght,Lessoon shiaght,,1.21,2.32,asr,84,1.21,2.32
+089536-s002,Speaker 1,Lesson seven,Lesson seven,en,2.87,3.71,asr,56,2.87,3.71
+089536-s003,Speaker 1,sy,Sy,,4.71,5.12,asr,36,4.71,5.12
+089536-s004,Speaker 1,vel eh,Vel eh?,,7.04,7.46,asr,90,7.04,7.46
+089536-s005,Speaker 1,cha nel eh,Cha nel eh.,,8.96,9.56,asr,79,8.96,9.56
+089536-s006,Speaker 1,t'eh,T'eh,,11.11,11.50,asr,24,11.11,11.50
+089536-s007,Speaker 1,sy thie,sy thie,,13.18,14.05,asr,96,13.18,14.05
+089536-s008,Speaker 1,sy lhiabbee,sy lhiabbee.,,15.13,15.95,asr,96,15.13,15.95
+089536-s009,Speaker 1,sy chamyr sy scoill,Sy chamyr sy scoill.,,17.05,19.79,asr,95,17.05,19.79
+089536-s010,Speaker 1,sy chamyr-aarlee,Sy chamyr-aarlee.,,21.02,22.04,asr,93,21.02,22.04
+089536-s011,Speaker 1,t'eh sy thie,"T'eh sy thie,",,25.13,26.27,asr,75,25.13,26.27
+089536-s012,Speaker 1,t'eh sy lhiabbee,T'eh sy lhiabbee.,,27.99,28.98,asr,85,27.99,28.98
+089536-s013,Speaker 1,t'eh sy chamyr-aarlee,T'eh sy chamyr-aarlee.,,30.84,32.10,asr,87,30.84,32.10
+089536-s014,Speaker 1,t'eh sy chamyr,T'eh sy chamyr,,34.02,34.92,asr,86,34.02,34.92
+089536-s015,Speaker 1,sy scoill,sy scoill.,,37.09,37.84,asr,80,37.09,37.84
+089536-s016,Speaker 1,vel jishag sy thie,Vel jishag sy thie?,,40.16,41.69,asr,97,40.16,41.69
+089536-s017,Speaker 1,cha nel yn inneen sy chamyr-aarlee nish,Cha nel yn inneen sy chamyr-aarlee nish.,,44.12,46.94,asr,90,44.12,46.94
+089536-s018,Speaker 1,ta'n guilley mooar sy scoill,Ta'n guilley mooar sy scoill.,,48.90,50.55,asr,93,48.90,50.55
+089536-s019,Speaker 1,ta mummig sy lhiabbee,Ta mummig sy lhiabbee.,,52.56,53.73,asr,87,52.56,53.73
+089536-s020,Speaker 1,vel yn dooinney roauyr sy thie,Vel yn dooinney roauyr sy thie?,,55.94,57.56,asr,86,55.94,57.56
+089536-s021,Speaker 1,cha nel yn ven sy chamyr beg,Cha nel yn ven sy chamyr beg,,59.50,61.36,asr,95,59.50,61.36
+089536-s022,Speaker 1,ayn,ayn.,,63.22,63.67,asr,59,63.22,63.67
+089536-s023,Speaker 1,olk dy liooar,Olk dy liooar.,,65.17,66.07,asr,84,65.17,66.07
+089536-s024,Speaker 1,mie dy,Mie dy,,67.50,68.04,asr,70,67.50,68.04
+089536-s025,Speaker 2,liooar,Liooar.,,67.78,68.29,asr,37,67.78,68.29
+089536-s026,Speaker 2,slane lhiat,Slane lhiat.,,69.69,70.50,asr,97,69.69,70.50
+089536-s027,Speaker 2,laghyn mie,Laghyn mie.,,72.90,73.41,asr,38,72.90,73.41
+089536-s028,Speaker 2,yuan,Yuan.,,73.41,73.86,asr,51,73.41,73.86
+089536-s029,Speaker 2,vel jishag sy thie,Vel jishag sy thie?,,74.48,75.65,asr,95,74.48,75.65
+089536-s030,Speaker 2,cha nel t'eh mooie,"Cha nel, t'eh mooie.",,76.25,77.54,asr,94,76.25,77.54
+089536-s031,Speaker 2,vel mummig sthie,Vel mummig sthie?,,78.48,79.59,asr,43,78.48,79.59
+089536-s032,Speaker 2,cha nel mummig dy mie,Cha nel mummig dy mie.,,80.01,81.45,asr,96,80.01,81.45
+089536-s033,Speaker 2,t'ee sy lhiabbee,T'ee sy lhiabbee,,81.75,82.77,asr,94,81.75,82.77
+089536-s034,Speaker 2,dy liooar,dy liooar.,,83.88,84.42,asr,96,83.88,84.42
+089536-s035,Speaker 2,slane lhiat,Slane lhiat.,,84.78,85.50,asr,97,84.78,85.50
+089536-s036,Speaker 2,slane lhiat,Slane lhiat.,,85.56,86.37,asr,97,85.56,86.37

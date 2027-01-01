@@ -2,7 +2,7 @@
 
   python scripts/punctuate.py [MODEL]    adds the column Punctuated to document.csv, beside Manx, which stays as it is
 
-For AI recordings, and human ones whose transcript was normalised. MODEL holds the model and the code that runs it (from the
+For human recordings whose transcript was normalised; AI text gets its punctuation in turns.py, before it is cut into segments. MODEL holds the model and the code that runs it (from the
 private repo Manx-forge/manx-punctuation). A checked segment is read as context, in its corrected words, and gets no marks
 (D93). The manifest's punctuation_model names the model. Results are kept in CACHE, so only what has changed is done again.
 """
@@ -25,7 +25,7 @@ WORKERS, THREADS = 3, 4
 
 
 def eligible(m):
-    return m["origin"] == "asr" or m.get("transcript_form") == "normalised"
+    return m.get("transcript_form") == "normalised"
 
 
 def start():

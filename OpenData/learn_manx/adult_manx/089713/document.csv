@@ -1,266 +1,443 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-089713-001,,kys t'ou vision seshoon,Kys t'ou vision seshoon?,1.48,4.21,asr,85,1.24,4.43
-089713-002,,lessoon shiaght shop,Lessoon shiaght Shop?,5.53,10.99,asr,73,5.35,11.09
-089713-003,,ta mee shappal ta mee shappal,Ta mee shappal. Ta mee shappal.,17.17,19.84,asr,89,16.96,20.06
-089713-004,,shopping in douglas ta,Shopping in Douglas. Ta.,22.78,33.34,asr,53,22.39,33.53
-089713-005,,ta mee shappal ayns doolish ta mee shappal ayns doolish,Ta mee shappal ayns Doolish. Ta mee shappal ayns Doolish.,33.16,36.88,asr,93,33.16,37.07
-089713-006,,ta mee shappal ayns doolish ta mee shappal ayns doolish,Ta mee shappal ayns Doolish. Ta mee shappal ayns Doolish.,48.70,52.12,asr,95,48.46,52.31
-089713-007,,hie shop in douglas every day,Hie shop in Douglas every day.,54.70,57.04,asr,84,54.46,57.26
-089713-008,,ta mee shappal ayns doolish dagh laa,Ta mee shappal ayns Doolish dagh laa.,63.73,66.34,asr,94,63.49,66.56
-089713-009,,ta mee shappal ayns doolish dagh laa hie shop in douglas every day,Ta mee shappal ayns Doolish dagh laa. Hie shop in Douglas every day.,67.45,74.62,asr,96,67.18,74.84
-089713-010,,ta mee shappal ayns doolish dagh laa agh cha nel mee kionnaghey,"Ta mee shappal ayns Doolish dagh laa, agh cha nel mee kionnaghey.",88.96,93.04,asr,94,88.69,93.17
-089713-011,,ta mee shappal ayns doolish dagh laa cha nel mee kionnaghey,Ta mee shappal ayns Doolish dagh laa. Cha nel mee kionnaghey,95.08,97.60,asr,92,94.84,97.73
-089713-012,,howl just say shop in douglas every day,"Howl just say, shop in Douglas every day.",99.76,103.36,asr,79,99.52,103.58
-089713-013,,bee bee,"Bee, bee.",104.92,105.25,asr,42,104.92,119.75
-089713-014,,ta mee shappal ayns doolish dagh laa agh cha nel mee kionnaghey,"Ta mee shappal ayns Doolish dagh laa, agh cha nel mee kionnaghey,",119.35,123.13,asr,93,119.35,123.29
-089713-015,,son cha laik lhiam eeast ta mee shappal ayns doolish dagh laa agh cha nel mee kionnaghey soilshee son cha laik lhiam eeast,"son cha laik lhiam eeast. Ta mee shappal ayns Doolish dagh laa, agh cha nel mee kionnaghey soilshee, son cha laik lhiam eeast.",123.91,130.48,asr,92,123.67,130.70
-089713-016,,shop in ramsey vel oo shappal ayns,"Shop in Ramsey. Vel oo shappal ayns,",134.80,144.64,asr,94,134.38,144.80
-089713-017,,ayns rhumsaa vel oo shappal ayns rhumsaa,ayns Rhumsaa? Vel oo shappal ayns Rhumsaa,144.40,147.64,asr,85,144.40,147.83
-089713-018,,in ramsey on saturday vel,in Ramsey on Saturday? Vel,151.90,162.61,asr,60,151.87,162.74
-089713-019,,vel oo shappal ayns rhumsaa jesarn,vel oo shappal ayns Rhumsaa Jesarn?,162.40,164.86,asr,89,162.34,165.08
-089713-020,,vel oo shappal ayns rhumsaa jesarn chouds,Vel oo shappal ayns Rhumsaa? Jesarn? Chouds?,166.15,169.33,asr,91,165.91,169.55
-089713-021,,ta ta,"Ta. Ta,",175.18,177.55,asr,93,174.94,177.77
-089713-022,,houses shop in shakti mann,Houses shop in Shakti Mann.,178.78,181.63,asr,73,178.54,181.85
-089713-023,,ta mee shappal ayns shakti mann,Ta mee shappal ayns Shakti Mann.,190.90,193.30,asr,92,190.66,193.52
-089713-024,,ta ta mee shappal ayns shakti mann yiass,"Ta, Ta mee shappal ayns Shakti Mann Yiass.",194.17,198.76,asr,93,193.93,198.98
-089713-025,,ta,Ta.,211.63,212.11,asr,83,199.48,212.30
-089713-026,,ta mee shappal ayns shakti mann dagh jesarn,Ta mee shappal ayns Shakti Mann dagh Jesarn.,212.47,215.50,asr,92,212.47,215.69
-089713-027,,ta mee shappal ayns shakti mann dagh jesarn,Ta mee shappal ayns Shakti Mann dagh Jesarn,217.27,219.43,asr,92,216.73,219.68
-089713-028,,yiass shop in shakti mann er,Yiass. Shop in Shakti Mann er,222.19,224.47,asr,68,221.98,224.66
-089713-029,,ollick ronsee ta,"Ollick Ronsee? Ta,",225.58,238.18,asr,44,225.34,238.52
-089713-030,,ta mee shappal ayns shakti mann dagh jesarn s'laik lhiam rhumsaa,Ta mee shappal ayns Shakti Mann dagh Jesarn. S'laik lhiam Rhumsaa.,238.69,243.04,asr,95,238.45,243.23
-089713-031,,ta ta mee shappal shakti mann dagh jesarn s'laik lhiam rhumsaa,Ta. Ta mee shappal Shakti Mann dagh Jesarn. S'laik lhiam Rhumsaa.,244.06,247.69,asr,94,243.82,247.91
-089713-032,,bee oo goll and not laik,Bee oo goll and not. Laik.,251.62,263.98,asr,54,251.62,264.17
-089713-033,,laik lhiat goll magh goll magh,"Laik lhiat goll magh, Goll magh",263.80,267.07,asr,80,263.77,267.32
-089713-034,,ass do you like going out in douglas,ass. Do you like going out in Douglas?,269.11,272.02,asr,82,268.87,272.24
-089713-035,,laik lhiat goll mairagh ayns doolish,Laik lhiat goll mairagh ayns Doolish.,278.38,280.81,asr,89,278.17,281.00
-089713-036,,goll magh ayns doolish son,Goll magh ayns Doolish. Son,281.80,287.95,asr,85,281.59,288.89
-089713-037,,laik lhiat goll magh ayns doolish jesarn,"Laik lhiat, goll magh ayns Doolish Jesarn.",299.50,302.86,asr,94,299.23,303.08
-089713-038,,laik lhiat goll magh ayns doolish jesarn,"Laik lhiat, goll magh ayns Doolish Jesarn.",304.12,306.10,asr,93,303.88,306.32
-089713-039,,cha laik cha laik cha laik,Cha laik. Cha laik. Cha laik.,313.15,328.63,asr,71,312.91,328.82
-089713-040,,share lhiam gee cha laik share lhiam,Share lhiam gee. Cha laik. Share lhiam,329.05,332.86,asr,96,328.84,332.87
-089713-041,,properly sleeping,properly sleeping.,337.18,339.61,asr,78,335.29,339.80
-089713-042,,cha laik share lhiam gee ny,Cha laik. Share lhiam gee ny,350.38,352.60,asr,90,350.17,352.79
-089713-043,,as cadley cha laik share lhiam,as cadley. Cha laik. Share lhiam,353.23,355.81,asr,89,353.23,355.94
-089713-044,,gys cadley were ooilley,gys cadley. Were ooilley.,356.41,361.09,asr,71,356.38,361.34
-089713-045,,c'raad t'ou c'raad ta'n,C'raad t'ou? C'raad ta'n,367.81,369.85,asr,74,367.57,370.07
-089713-046,,ooilley shopping c'raad t'ou shappal c'raad t'ou shappal,ooilley shopping? C'raad t'ou shappal? C'raad t'ou shappal,374.17,383.80,asr,87,373.93,384.02
-089713-047,,diu shoh,diu shoh?,386.50,387.10,asr,60,384.85,387.38
-089713-048,,c'raad t'ou shappal c'raad t'ou shappal,C'raad t'ou shappal? C'raad t'ou shappal?,393.46,395.98,asr,90,393.22,396.17
-089713-049,,oh c'raad,"Oh, C'raad",399.43,411.64,asr,32,397.69,411.83
-089713-050,,tou shappal jesarn c'raad t'ou shappal jesarn,tou shappal Jesarn? C'raad t'ou shappal Jesarn?,411.73,416.71,asr,85,411.52,416.90
-089713-051,,cha nel mee shappal jesarn cha nel mee shappal jesarn,Cha nel mee shappal Jesarn. Cha nel mee shappal Jesarn,431.92,435.70,asr,94,431.68,436.01
-089713-052,,yn,Yn.,440.98,441.04,asr,9,440.47,454.43
-089713-053,,cha nel mee shappal jesarn share lhiam,Cha nel mee shappal Jesarn. Share lhiam.,454.03,457.36,asr,88,454.03,457.55
-089713-054,,cha nel mee shappal jesarn,Cha nel mee shappal Jesarn.,459.73,460.99,asr,95,457.90,461.24
-089713-055,,share lhiam gee niau shop on saturday,Share lhiam gee niau. Shop on Saturday.,461.59,467.86,asr,76,461.38,468.05
-089713-056,,cha nel mee shappal jesarn share lhiam gee,Cha nel mee shappal Jesarn. Share lhiam gee.,484.63,488.41,asr,93,484.42,488.42
-089713-057,,as jeeaghyn er eu jiu cha nel mee shappal jesarn share lhiam pene yoke as jeeaghyn er eu jiu,As jeeaghyn er eu jiu. Cha nel mee shappal Jesarn. Share lhiam pene yoke As jeeaghyn er eu jiu.,489.10,495.73,asr,92,488.89,495.95
-089713-058,,bee oo slie c'raad t'ou cadley,Bee oo slie. C'raad t'ou cadley?,501.64,509.44,asr,74,501.64,509.63
-089713-059,,c'raad t'ou cadley sleep,C'raad t'ou cadley Sleep?,510.07,515.26,asr,89,509.83,515.54
-089713-060,,c'raad t'ou cadley jesarn c'raad t'ou cadley jesarn,C'raad t'ou cadley Jesarn? C'raad t'ou cadley Jesarn?,524.38,528.37,asr,85,524.14,528.59
-089713-061,,in ramsey ta,In Ramsey? Ta.,531.64,542.56,asr,51,531.58,542.78
-089713-062,,ta mee cadley ayns rhumsaa ayns rhumsaa,Ta mee cadley ayns Rhumsaa. Ayns Rhumsaa.,542.41,546.61,asr,88,542.41,546.83
-089713-063,,te c'raad te,Te. C'raad te,556.18,557.83,asr,90,555.49,558.08
-089713-064,,ass where is ee plaiynt music,ass? Where is ee plaiynt? Music?,559.93,562.66,asr,61,559.69,562.91
-089713-065,,c'raad t'eh cloie kiaull c'red t'eh cloie kiaull,C'raad t'eh cloie? Kiaull? C'red t'eh cloie? Kiaull?,571.45,575.20,asr,90,571.24,575.42
-089713-066,,as c'raad t'eh cloie kiaull,As c'raad t'eh cloie? Kiaull?,577.69,588.01,asr,88,577.48,588.23
-089713-067,,c'raad t'eh cloie kiaull music,C'raad t'eh cloie? Kiaull Music.,588.70,593.56,asr,85,588.49,593.72
-089713-068,,c'raad t'eh cloie kiaull jesarn,C'raad t'eh cloie? Kiaull Jesarn?,607.36,609.34,asr,91,607.12,609.56
-089713-069,,c'red t'eh cloie kiaull jesarn,C'red t'eh cloie? Kiaull Jesarn?,610.42,611.95,asr,89,610.18,614.15
-089713-070,,cha nel fys aym now,"Cha nel fys aym now,",620.56,626.65,asr,94,620.35,626.87
-089713-071,,play as music on saturday cha,play as music on Saturday. Cha,627.40,638.11,asr,22,627.40,638.33
-089713-072,,cha nel fys aym c'raad t'eh cloie kiaull jesarn,cha nel fys aym C'raad t'eh cloie? Kiaull Jesarn.,637.93,641.62,asr,92,637.93,641.84
-089713-073,,cha nel fys aym c'raad t'eh goaill jesarn,Cha nel fys aym c'raad t'eh goaill Jesarn,642.88,645.07,asr,96,642.67,645.29
-089713-074,,choud's eh play as music,choud's eh. Play as music.,646.57,649.36,asr,55,646.36,649.37
-089713-075,,bunstyr cloieyn ballo cha,Bunstyr cloieyn Ballo. Cha,651.13,666.58,asr,39,651.13,666.77
-089713-076,,cha nel fys aym c'raad t'eh cloie kiaull jesarn,"cha nel fys aym c'raad t'eh cloie Kiaull Jesarn,",666.37,669.76,asr,92,666.37,669.98
-089713-077,,agh t'eh laccal cloie ayns goll,agh t'eh laccal cloie ayns goll.,670.39,672.67,asr,94,670.18,672.89
-089713-078,,cha nel fys aym c'raad t'eh goll jesarn agh t'eh cloie ayns,"Cha nel fys aym c'raad t'eh goll Jesarn, agh t'eh cloie ayns",674.02,677.08,asr,91,673.78,677.27
-089713-079,,cree thie-cloie,cree. Thie-cloie.,688.48,689.86,asr,58,681.91,690.08
-089713-080,,cre t'ou cloie sheese plaiynt,Cre t'ou cloie Sheese plaiynt?,690.91,694.69,asr,92,690.70,694.88
-089713-081,,thie-cloie hockey hockee,Thie-cloie Hockey Hockee.,702.52,705.79,asr,79,702.28,705.98
-089713-082,,fow-jee play thie-cloie hockee,"Fow-jee Play, Thie-cloie hockee.",707.59,716.50,asr,73,707.38,716.72
-089713-083,,piece hockey shee players hockey in douglas,Piece Hockey. Shee Players Hockey in Douglas.,717.37,722.44,asr,77,717.13,722.66
-089713-084,,thie-cloie hockee ayns doolish quoi hug ayns doolish,Thie-cloie Hockee ayns Doolish. Quoi hug ayns Doolish?,731.77,736.15,asr,86,731.53,736.37
-089713-085,,she players hockey in douglas and play as badminton yn,She players Hockey in Douglas and play as Badminton. Yn,738.52,742.84,asr,67,738.31,743.03
-089713-086,,thie-cloie hockee ayns doolish as cloie badminton ayns balley chashtal,thie-cloie Hockee ayns Doolish. As cloie Badminton ayns Balley Chashtal.,753.70,758.95,asr,94,753.46,759.14
-089713-087,,quoi hug mee ayns doolish as cloie badminton ayns balley chashtal,Quoi hug mee ayns Doolish? As cloie Badminton ayns Balley Chashtal?,760.27,763.63,asr,86,760.03,763.85
-089713-088,,county down vel,County Down. Vel?,768.82,779.14,asr,54,768.61,779.36
-089713-089,,vel eh jeeaghyn er ceaut dowin,Vel eh jeeaghyn er ceaut dowin?,779.02,780.97,asr,72,778.96,783.65
-089713-090,,ta,Ta.,788.62,789.10,asr,86,784.81,789.29
-089713-091,,ta choud's eh yes watch as count,"Ta. Choud's eh. Yes, Watch as Count.",790.00,793.48,asr,84,789.79,793.67
-089713-092,,ta teh jeeaghyn er gow down,Ta. Teh jeeaghyn er. Gow Down.,801.43,803.89,asr,86,801.19,804.14
-089713-093,,ta teh jeeaghyn er eh,"Ta, teh jeeaghyn er eh.",804.67,807.94,asr,89,804.43,808.16
-089713-094,,watch as every day ta jeeaghyn,"Watch, as every day ta jeeaghyn",808.54,819.94,asr,76,808.48,820.16
-089713-095,,cour dagh laa t'eh jeeaghyn er,cour dagh laa. T'eh jeeaghyn er,820.18,823.21,asr,79,819.76,823.40
-089713-096,,son dagh laa as,son dagh laa as,823.51,826.87,asr,81,823.51,827.06
-089713-097,,ooilley cre t'ou kionnagh,ooilley. Cre t'ou kionnagh?,828.76,837.76,asr,78,828.52,837.98
-089713-098,,cre t'ou kionnagh ass,Cre t'ou kionnagh ass?,839.05,842.44,asr,69,838.81,842.63
-089713-099,,feer vie cre t'ou kionnagh,Feer vie? Cre t'ou kionnagh?,843.16,850.48,asr,81,843.13,850.67
-089713-100,,cre t'ou kionnagh shoprite,Cre t'ou kionnagh Shoprite?,851.23,856.51,asr,90,850.99,856.70
-089713-101,,cre t'ou kionnagh ayns shoprite,Cre t'ou kionnagh ayns Shoprite?,863.41,865.66,asr,95,863.23,865.85
-089713-102,,the t'ou kionnagh ayns shoprite buy bread,The t'ou kionnagh ayns Shoprite? Buy bread?,867.01,871.99,asr,64,867.01,872.21
-089713-103,,ta mee kionnagh arran ta mee kionnagh arran,Ta mee kionnagh arran. Ta mee kionnagh arran,877.81,881.02,asr,94,877.60,881.24
-089713-104,,choud's eh oie vie brown braid ayns grian tee,choud's eh. Oie vie. Brown Braid ayns grian Tee.,882.28,887.20,asr,88,882.07,887.42
-089713-105,,ta mee kionnagh arran doyn as tey glass,Ta mee kionnagh arran doyn as tey glass.,896.59,900.34,asr,90,896.35,900.53
-089713-106,,ta mee kionnagh arran dooin as glass,Ta mee kionnagh arran dooin as glass.,901.45,903.70,asr,93,901.21,903.95
-089713-107,,brown braid yn grian broig,Brown braid yn grian broig.,907.63,910.90,asr,69,907.48,911.09
-089713-108,,ta mee kionnagh arran doyn as tey glass agh share lhiam,Ta mee kionnagh arran doyn as tey glass. Agh share lhiam.,925.93,930.79,asr,93,925.69,930.98
-089713-109,,ta mee kionnagh arran doyn as agh share lhiam aym's ass,"Ta mee kionnagh arran doyn, as agh share lhiam aym's ass,",933.19,937.15,asr,82,932.95,937.37
-089713-110,,but dys ee doo jannoo,but dys ee doo. Jannoo,940.63,949.72,asr,76,940.63,949.97
-089713-111,,with jannoo doo ayns,with jannoo doo ayns,951.07,956.29,asr,86,951.04,956.42
-089713-112,,t'eh jannoo jesarn c'red t'eh jannoo jesarn,t'eh jannoo Jesarn. C'red t'eh jannoo Jesarn?,965.02,968.89,asr,87,965.02,969.11
-089713-113,,drink,Drink,973.66,974.05,asr,15,973.45,983.48
-089713-114,,giu puinsh choud's eh cheet,Giu puinsh choud's eh cheet.,984.40,987.79,asr,51,984.37,988.01
-089713-115,,punt and watch as count dou,Punt and watch as count dou.,988.36,990.85,asr,84,988.15,991.10
-089713-116,,bee giu puinsh as jeeaghyn er ceaut eu,Bee giu puinsh as jeeaghyn er ceaut eu.,998.32,1001.74,asr,82,998.32,1001.99
-089713-117,,giu puinsh as jeeaghyn er ceaut down,"Giu puinsh, as jeeaghyn er ceaut down.",1003.03,1005.04,asr,83,1002.82,1005.26
-089713-118,,he drinks punt watch as ceaut eu every saturday,"He drinks punt, watch as ceaut eu every Saturday.",1006.78,1010.89,asr,91,1006.57,1011.11
-089713-119,,t'eh giu puint as jeeaghyn er ceaut dagh jesarn,T'eh giu puint as jeeaghyn er ceaut dagh Jesarn.,1020.52,1025.05,asr,93,1018.30,1025.30
-089713-120,,giu puinsh as jeeaghyn er ceaut ayns dagh jesarn,"Giu puinsh, as jeeaghyn er ceaut ayns dagh Jesarn.",1026.25,1028.98,asr,86,1026.22,1029.20
-089713-121,,cha laik,Cha laik,1031.17,1033.00,asr,40,1030.96,1041.86
-089713-122,,back lesh goll magh goll mairagh,"back lesh goll magh, goll mairagh",1041.46,1044.67,asr,88,1041.46,1044.89
-089713-123,,choud's eh s'laik lesh goll magh,"choud's eh. S'laik lesh goll magh,",1047.46,1055.77,asr,80,1047.25,1055.99
-089713-124,,s'laik lesh goll magh choud's eh,"S'laik lesh goll magh choud's eh,",1056.55,1059.49,asr,87,1056.34,1059.53
-089713-125,,like going out but we prefer as plaiynt,"Like going out, but we prefer as plaiynt",1060.12,1063.30,asr,76,1059.94,1063.52
-089713-126,,and eating s'laik,and eating. S'laik,1064.44,1082.11,asr,43,1064.23,1082.30
-089713-127,,back-lesh goll magh agh share lesh cloie park man as,"back-lesh goll magh, agh share lesh cloie park Man, As",1081.90,1086.52,asr,88,1081.90,1086.74
-089713-128,,s'laik lhiat goll magh agh share lesh cloie park mannin as,"s'laik lhiat goll magh, agh share lesh cloie park Mannin as",1088.80,1091.74,asr,79,1088.59,1091.90
-089713-129,,dys sheeloge shopping laik lhee shappal,dys sheeloge Shopping Laik. Lhee shappal,1096.51,1106.56,asr,72,1096.27,1106.78
-089713-130,,gee shappal dys,gee shappal dys,1107.58,1111.75,asr,62,1107.52,1111.91
-089713-131,,oh,"Oh,",1112.26,1112.47,asr,15,1112.26,1123.94
-089713-132,,lhee shappal ayns ms lhee shappal ayns ms,Lhee shappal ayns Ms. Lhee shappal ayns Ms.,1123.72,1128.10,asr,83,1123.54,1128.32
-089713-133,,buitchit adsyn now cha laik,"Buitchit. Adsyn now, Cha laik",1129.72,1133.80,asr,63,1129.72,1134.02
-089713-134,,hallagh gow-jee say now cheet dys yn like shopping yn er,"Hallagh. Gow-jee say now, cheet dys yn, like shopping yn er,",1134.82,1140.58,asr,76,1134.58,1140.74
-089713-135,,eer shappal ayns ms cha laik lhiat shappal ayns ms,eer shappal ayns Ms. Cha laik lhiat shappal ayns Ms,1150.81,1155.25,asr,89,1150.57,1155.47
-089713-136,,sea shee dys y shop in,Sea. Shee dys y shop in.,1157.17,1159.39,asr,80,1157.17,1159.64
-089713-137,,bee coshee dys y like douglas cha,Bee coshee dys y Like Douglas. Cha,1160.53,1177.42,asr,51,1160.29,1177.43
-089713-138,,cha laik cha laik lhee shappal ayns ms son cha laik lhee doolish,cha Laik. Cha laik lhee shappal ayns Ms. Son cha laik lhee Doolish.,1177.03,1182.61,asr,89,1177.03,1182.86
-089713-139,,foddee shappal ayns aym's son cha laik lhee doolish,"Foddee shappal ayns aym's, son cha laik lhee Doolish.",1183.99,1186.57,asr,90,1183.90,1186.76
-089713-140,,poosee dys y shop in in manx is bee coshee dys y mie doolish she prefers shopping yn piyl,Poosee dys y shop in in Manx is. Bee coshee dys y mie Doolish. She prefers shopping yn piyl.,1189.63,1195.51,asr,82,1189.54,1195.76
-089713-141,,cha laik cha laik lhee shappal ayns ms son cha laik lhee doolish share lhee shappal ayns purt ny hinshey,Cha laik. Cha laik lhee shappal ayns Ms. Son cha laik lhee Doolish. Share lhee shappal ayns Purt ny Hinshey.,1215.64,1223.44,asr,96,1215.43,1223.66
-089713-142,,cha laik lhee shappal ayns aym's er son cha laik lhee doolish share lhee shappal ayns purt ny hinshey,"Cha laik lhee shappal ayns aym's er, son cha laik lhee Doolish, share lhee shappal ayns Purt ny Hinshey",1224.97,1229.68,asr,94,1224.40,1229.90
-089713-143,,but dys sheeloge cre s'laik lhee,but dys sheeloge. Cre s'laik lhee?,1234.42,1244.56,asr,59,1234.42,1244.78
-089713-144,,cre s'laik lhee doing,Cre s'laik lhee doing?,1245.40,1250.41,asr,86,1245.16,1250.63
-089713-145,,cre s'laik lhee jannoo cre s'laik lhee jannoo,Cre s'laik lhee jannoo? Cre s'laik lhee jannoo?,1260.79,1264.99,asr,95,1260.55,1265.21
-089713-146,,but the she like doing ayns cre s'laik,But the she like doing Ayns Cre s'laik,1267.21,1277.86,asr,58,1267.21,1278.08
-089713-147,,yee jannoo jesarn kys s'laik lhee jannoo jesarn,Yee jannoo Jesarn? Kys s'laik lhee jannoo Jesarn,1277.95,1282.15,asr,78,1277.74,1282.40
-089713-148,,veeiteil shee like bread,"veeiteil? Shee like bread,",1283.86,1286.50,asr,54,1283.83,1286.69
-089713-149,,s'laik lhee jannoo s'laik lhee jannoo arran,S'laik lhee jannoo. S'laik lhee jannoo arran,1293.19,1297.15,asr,92,1292.98,1297.37
-089713-150,,sheeloge making bread she makes bread er,"Sheeloge Making bread, She makes bread er.",1299.64,1302.70,asr,65,1299.43,1302.89
-089713-151,,s'laik lhee jannoo arran veih jannoo arran dagh jesarn,S'laik lhee jannoo arran veih Jannoo arran dagh Jesarn.,1312.63,1317.01,asr,95,1312.63,1317.26
-089713-152,,s'laik lhee jannoo arran t'ou jannoo arran dagh jesarn,S'laik lhee jannoo. Arran t'ou jannoo arran dagh Jesarn.,1318.27,1320.97,asr,90,1318.06,1321.22
-089713-153,,ow the sea like making bread,Ow the sea like making bread,1322.95,1325.80,asr,65,1322.95,1326.02
-089713-154,,broad every saturday its very good,broad every saturday? Its very good.,1326.88,1329.16,asr,84,1326.52,1329.35
-089713-155,,s'laik yee t'ou jannoo arran dagh jesarn,"S'laik Yee, T'ou jannoo arran dagh Jesarn.",1341.25,1345.60,asr,90,1341.01,1345.82
-089713-156,,t'eh feer vie jannoo arran t'eh jannoo arran dagh jesarn t'eh feer vie,"T'eh feer vie. Jannoo arran, t'eh jannoo arran dagh Jesarn. T'eh feer vie.",1346.38,1352.41,asr,91,1346.17,1352.63
-089713-157,,vel thie ayd ta my house,Vel thie ayd? Ta my house.,1360.57,1366.54,asr,92,1360.33,1366.76
-089713-158,,cha nel thie aym cha nel,"Cha nel thie aym. Cha nel,",1371.67,1373.71,asr,91,1371.46,1373.90
-089713-159,,bee eh house but we want to buy a carrey van,"Bee eh house, but we want to buy a carrey van.",1376.14,1379.89,asr,67,1376.14,1380.11
-089713-160,,cha nel thie aym agh ta mee laccal kionnagh carnival,"Cha nel thie aym, agh ta mee laccal kionnagh Carnival.",1389.46,1393.00,asr,84,1389.25,1393.25
-089713-161,,cha nel thie aym agh ta mee laccal kionnagh carnival,"Cha nel thie aym, agh ta mee laccal kionnagh Carnival",1394.14,1396.42,asr,79,1393.90,1396.67
-089713-162,,carrey,carrey.,1403.50,1403.83,asr,38,1402.63,1415.87
-089713-163,,cha nel thie aym agh ta mee laccal kionnagh carrey va ayns rhumsaa,"Cha nel thie aym, agh ta mee laccal kionnagh carrey va ayns Rhumsaa.",1415.47,1420.24,asr,90,1415.47,1420.46
-089713-164,,cha nel logh ta mee laccal kionnagh carrey va ayns rhumsaa,Cha nel logh. Ta mee laccal kionnagh carrey va ayns Rhumsaa.,1421.59,1424.80,asr,84,1421.38,1424.99
-089713-165,,hie dooin howse but we want to buy a carrey va'n in ramsey ayns,"Hie dooin howse, but we want to buy a carrey va'n in ramsey ayns",1427.08,1430.44,asr,66,1427.02,1430.60
-089713-166,,thieyn agh ta mee laccal kionnagh carrey ayns rhumsaa jesarn,"thieyn, agh ta mee laccal kionnagh carrey ayns Rhumsaa Jesarn.",1443.19,1448.17,asr,94,1442.98,1448.39
-089713-167,,boghtey mee laccal kionnagh carrey va'n ayns rhumsaa jesarn,Boghtey mee laccal kionnagh carrey va'n ayns Rhumsaa Jesarn.,1450.06,1452.73,asr,83,1450.06,1452.98
-089713-168,,vel moddey ayd,Vel moddey ayd?,1461.34,1462.42,asr,93,1454.26,1462.64
-089713-169,,vel moddey ayd choud's,Vel moddey ayd choud's,1463.11,1465.84,asr,57,1462.87,1466.03
-089713-170,,dob nagh vel moddey ayd,dob? Nagh vel moddey ayd?,1467.25,1475.23,asr,83,1466.44,1475.42
-089713-171,,nagh vel moddey ayd ta,"Nagh vel moddey ayd? Ta,",1475.95,1487.59,asr,87,1475.71,1487.81
-089713-172,,ta moddey aym ta ta moddey,"ta moddey aym, Ta, ta moddey",1488.01,1490.26,asr,82,1487.80,1490.45
-089713-173,,dob now,dob. Now.,1494.67,1496.80,asr,62,1494.46,1497.02
-089713-174,,ta ta moddey aym agh cha nel fys aym cre t'ee jannoo,"Ta. Ta moddey aym, agh cha nel fys aym cre t'ee jannoo?",1511.77,1516.90,asr,92,1511.53,1517.12
-089713-175,,ta ta moddey aym agh cha nel fys aym c'red ta jannoo,"Ta, ta moddey aym, agh cha nel fys aym c'red ta jannoo",1518.34,1520.71,asr,93,1518.10,1520.93
-089713-176,,ass hoo hoo as,"ass. Hoo, Hoo, as",1523.98,1533.22,asr,18,1523.74,1534.28
-089713-177,,angry corree,Angry Corree.,1534.24,1543.75,asr,82,1533.88,1543.94
-089713-178,,quoi ta corree ta,Quoi ta corree? Ta,1544.38,1556.59,asr,84,1544.14,1556.78
-089713-179,,bob corree corree,Bob corree. Corree.,1556.62,1559.29,asr,94,1556.38,1559.51
-089713-180,,angry bee coshee curree,Angry. Bee coshee curree.,1562.56,1565.47,asr,78,1562.38,1565.66
-089713-181,,ta bob corree son t'eh laccal gee curree,"Ta bob corree, Son t'eh laccal gee curree.",1577.23,1580.56,asr,94,1576.99,1580.78
-089713-182,,ta bob corree son t'eh laccal gee curree curree,"Ta bob corree, son t'eh laccal gee curree. Curree.",1581.76,1588.63,asr,73,1581.76,1588.85
-089713-183,,ta,Ta,1603.84,1603.99,asr,50,1589.23,1604.15
-089713-184,,bob corree son t'eh laccal gee curree,"bob corree, son t'eh laccal gee curree.",1603.99,1606.75,asr,93,1603.75,1606.97
-089713-185,,agh un ta bog corree son t'eh laccal gee curree agh cha nel,"Agh un. Ta bog corree, son t'eh laccal gee curree. Agh cha nel.",1607.32,1612.60,asr,89,1607.11,1612.76
-089713-186,,now vel fys ayd vel fys ayd,"Now, Vel fys ayd? Vel fys ayd?",1617.16,1624.45,asr,91,1616.95,1624.64
-089713-187,,vel fys ayd quoi quoi,Vel fys ayd? Quoi quoi,1632.88,1635.85,asr,95,1632.64,1636.10
-089713-188,,foddey ass doo yannoo hoo as,foddey ass doo yannoo? Hoo? As,1637.35,1639.96,asr,55,1637.32,1640.15
-089713-189,,vel fys ayd quoi ta ayns laksey,vel fys ayd Quoi ta ayns Laksey?,1650.70,1653.16,asr,95,1650.43,1653.38
-089713-190,,vel fys ayd quoi t'ayns laksaa ta,"Vel fys ayd? Quoi t'ayns Laksaa? Ta,",1654.87,1668.67,asr,62,1654.63,1668.71
-089713-191,,ta fys aym ta fys aym,"ta fys aym, ta fys aym,",1668.55,1670.80,asr,94,1668.31,1671.02
-089713-192,,now juan's in laksey ta,"Now Juan's in Laksey. Ta,",1673.29,1685.29,asr,60,1673.29,1685.51
-089713-193,,ta fys aym ta juan ayns laksey,"ta fys aym, Ta Juan ayns Laksey.",1685.11,1687.30,asr,93,1685.11,1687.52
-089713-194,,ta ta fys aym ta juan as laksey juan syn,"Ta, ta fys aym, ta Juan as Laksey. Juan syn",1688.26,1693.36,asr,87,1688.02,1693.61
-089713-195,,eating in mona lisa ayns saturday,Eating in Mona Lisa ayns Saturday.,1694.95,1697.23,asr,42,1694.74,1697.45
-089713-196,,ta ta fys aym ta juan ayns laksey,"Ta, ta fys aym, Ta Juan ayns Laksey.",1713.43,1716.07,asr,93,1713.19,1716.26
-089713-197,,s'laik lesh gee ayns monney lesser jesarn,S'laik lesh gee ayns monney lesser Jesarn?,1716.61,1719.37,asr,84,1716.37,1719.59
-089713-198,,ta ta fys aym ta juan ayns laksaa s'laik lesh gee ayns moddey lheeider jesarn,"Ta, ta fys aym, Ta Juan ayns Laksaa. S'laik lesh gee ayns moddey lheeider Jesarn.",1720.75,1724.44,asr,90,1720.51,1724.66
-089713-199,,quoi,Quoi,1731.01,1731.40,asr,71,1726.39,1731.62
-089713-200,,quoi ta,"quoi ta,",1732.09,1734.07,asr,78,1731.85,1747.67
-089713-201,,ta goll magh quoi ta goll magh,ta goll magh? Quoi ta goll magh?,1747.27,1750.15,asr,91,1747.27,1750.37
-089713-202,,quoi ta goll magh quoi ta goll magh,Quoi ta goll magh? Quoi ta goll magh?,1758.64,1761.55,asr,94,1752.01,1761.74
-089713-203,,quoi ta goll magh ayns goll magh ayns laxey,"Quoi ta goll magh ayns, Goll magh ayns Laxey?",1774.27,1778.77,asr,88,1774.06,1778.96
-089713-204,,now hooar oo vel,Now hooar oo. Vel?,1782.94,1793.95,asr,55,1782.85,1794.17
-089713-205,,vel fys ayd quoi ta goll magh ayns laksey,Vel fys ayd Quoi ta goll magh ayns Laksey?,1793.80,1797.04,asr,91,1793.77,1797.26
-089713-206,,vel fys ayd quoi ta goll magh ayns laksaa cha,Vel fys ayd quoi ta goll magh ayns Laksaa? Cha,1798.24,1801.42,asr,86,1798.00,1808.78
-089713-207,,cha nel fys aym choud's eh,cha nel fys aym choud's eh,1808.38,1812.04,asr,95,1808.38,1812.29
-089713-208,,now but bob drinks tee yn boayl,"now, but Bob Drinks, tee yn boayl",1812.85,1815.79,asr,92,1812.64,1815.98
-089713-209,,every saturday cha,every Saturday. Cha,1816.33,1830.55,asr,49,1816.09,1830.74
-089713-210,,cha nel fys aym agh ta bob giu tey ayns,"cha nel fys aym, agh ta Bob giu tey ayns",1830.34,1834.30,asr,94,1830.34,1834.49
-089713-211,,goll dagh jesarn cha nel fys aym agh ta,goll dagh Jesarn. Cha nel fys aym agh ta,1835.05,1838.38,asr,91,1835.02,1838.60
-089713-212,,dagh jesarn eu,dagh Jesarn eu,1840.00,1845.91,asr,91,1839.79,1846.13
-089713-213,,bread vel,bread. Vel?,1847.20,1858.45,asr,38,1846.99,1858.67
-089713-214,,vel fys ayd quoi ta kionnagh arran,Vel fys ayd Quoi ta kionnagh arran,1858.30,1860.73,asr,78,1858.27,1860.98
-089713-215,,t'ad quoi ta kionnagh arran chouds,t'ad? Quoi ta kionnagh arran? Chouds,1862.08,1866.40,asr,66,1862.08,1866.62
-089713-216,,ta fys aym ta fys aym now,"ta fys aym, Ta fys aym Now,",1871.53,1876.09,asr,97,1871.29,1876.31
-089713-217,,bob buy as white braid ta,"Bob, Buy as White Braid. Ta,",1877.02,1887.52,asr,53,1876.81,1887.71
-089713-218,,ta fys eu ta bob kionnagh arran bane,"ta fys eu, Ta Bob kionnagh arran bane.",1887.31,1890.55,asr,87,1887.31,1890.80
-089713-219,,buy as white braid in the,Buy as White Braid in the,1895.77,1911.43,asr,43,1895.77,1911.62
-089713-220,,ta fys aym ta bob kionnagh arran bane ayns ms,"Ta fys aym, Ta Bob kionnagh arran bane ayns Ms.",1911.22,1915.18,asr,93,1911.22,1915.40
-089713-221,,ta fys aym ta bob kionnagh arran bayrn as aym's ass,"Ta fys aym, Ta Bob kionnagh arran bayrn as aym's ass.",1916.29,1918.96,asr,75,1916.05,1919.24
-089713-222,,yes braid in every saturday,"Yes, Braid in every Saturday.",1924.36,1927.63,asr,75,1924.18,1927.85
-089713-223,,ta fys eu ta bob kionnagh arran,"Ta fys eu, Ta Bob kionnagh arran",1939.48,1942.24,asr,93,1939.24,1942.43
-089713-224,,dagh jesarn ta fys aym ta bob kionnagh arran bane as aym's as dagh jesarn,"dagh Jesarn. Ta fys aym, Ta Bob kionnagh arran bane as aym's, as dagh Jesarn.",1943.71,1949.05,asr,86,1943.50,1949.30
-089713-225,,bob buy as white braid yn enmyn,"Bob, buy as White Braid yn enmyn",1952.44,1954.45,asr,72,1952.20,1954.61
-089713-226,,every saturday bread,every Saturday. Bread,1954.93,1957.03,asr,84,1954.75,1957.25
-089713-227,,ta fys eu ta bob kionnagh arran bane ayns,"ta fys eu, Ta Bob kionnagh arran bane ayns",1969.69,1972.93,asr,92,1969.45,1973.09
-089713-228,,as dagh jesarn s'laik lesh arran,as dagh Jesarn s'laik lesh arran.,1973.38,1975.63,asr,86,1973.38,1975.85
-089713-229,,ta fys aym ta bonkanagh arran bane as ayms as dagh jesarn s'laik lesh arran,"Ta fys aym ta bonkanagh arran bane as ayms, as dagh Jesarn s'laik lesh arran",1976.86,1980.85,asr,89,1976.62,1981.07
-089713-230,,shee players,Shee Players.,1987.15,1988.32,asr,68,1985.08,1988.54
-089713-231,,vel fys ayd cre thie-cloie,Vel fys ayd cre thie-cloie?,1998.04,2000.68,asr,93,1997.77,2000.93
-089713-232,,vel fys ayd cre t'ou cloie saturday,Vel fys ayd cre t'ou cloie Saturday?,2001.61,2008.21,asr,77,2001.34,2008.43
-089713-233,,vel fys ayd cre thie-cloie jesarn,Vel fys ayd cre thie-cloie Jesarn?,2015.50,2018.38,asr,94,2015.26,2018.60
-089713-234,,vel fys ayd cre veih cloie jesarn cha,Vel fys ayd cre veih cloie Jesarn? Cha,2019.40,2032.66,asr,83,2019.16,2032.82
-089713-235,,cha nel fys aym cha nel fys aym oddys eh,"cha nel fys aym, Cha nel fys aym oddys eh",2032.42,2036.14,asr,94,2032.42,2036.36
-089713-236,,dys yn she shop in keeill ayns aghterbee,"dys yn, She Shop in Keeill ayns Aghterbee,",2038.03,2040.19,asr,88,2037.82,2040.41
-089713-237,,cha nel fys aym nagh vel oo shappal ayns purt ny hinshey jesarn,cha nel fys aym nagh vel oo shappal ayns Purt ny Hinshey Jesarn?,2051.95,2056.33,asr,94,2051.71,2056.58
-089713-238,,cha nel fys aym nagh vel oo shappal ayns purt ny hinshey jesarn,Cha nel fys aym nagh vel oo shappal ayns Purt ny Hinshey Jesarn,2057.38,2060.14,asr,92,2057.17,2060.39
-089713-239,,dys sheeloge watching count dou,dys Sheeloge Watching Count dou.,2063.44,2065.42,asr,84,2063.20,2065.67
-089713-240,,bee jeeaghyn er ceaut eu jeeaghyn er gow down,"Bee jeeaghyn er ceaut eu, jeeaghyn er. Gow down.",2076.64,2080.90,asr,78,2076.64,2081.12
-089713-241,,kys s'laik,Kys s'laik?,2083.72,2088.22,asr,50,2082.88,2088.44
-089713-242,,s'laik yes but she prefers annym eh,"S'laik Yes, but she prefers annym eh.",2088.82,2093.41,asr,91,2088.61,2093.63
-089713-243,,s'laik agh share s'laik agh share lhee annym eh,S'laik agh share s'laik. Agh share lhee annym eh.,2101.60,2106.97,asr,95,2101.36,2107.19
-089713-244,,quoi ta gynsagh,Quoi ta gynsagh,2121.01,2122.39,asr,49,2109.70,2122.61
-089713-245,,agh gaelg gynsagh gaelg,agh Gaelg gynsagh Gaelg?,2122.21,2125.27,asr,73,2122.21,2125.46
-089713-246,,ta,"Ta,",2142.19,2142.31,asr,61,2127.88,2142.50
-089713-247,,ta jonee gynsagh gaelg ta jonee gynsagh gaelg,Ta Jonee gynsagh Gaelg. Ta Jonee gynsagh Gaelg,2142.10,2146.45,asr,90,2142.10,2146.64
-089713-248,,johnny as learning,Johnny as Learning.,2149.72,2150.92,asr,49,2148.01,2150.96
-089713-249,,ta jonee gynsagh gaelg ayns doolish,Ta Jonee gynsagh Gaelg ayns Doolish.,2159.41,2162.14,asr,95,2151.34,2162.33
-089713-250,,ta jonee gynsagh gaelg ayns doolish,Ta Jonee gynsagh Gaelg ayns Doolish.,2163.61,2165.59,asr,89,2163.37,2165.81
-089713-251,,johnny as learning,"Johnny as Learning,",2169.04,2170.06,asr,75,2167.60,2170.25
-089713-252,,din douglas cheet dys y like douglas but like,"din Douglas. Cheet dys y like Douglas, but like.",2170.48,2173.99,asr,79,2170.42,2174.12
-089713-253,,ta jonee gynsagh gaelg ayns doolish,Ta Jonee gynsagh Gaelg ayns Doolish.,2187.22,2190.01,asr,92,2186.98,2190.20
-089713-254,,cha laik lhee doolish agh s'laik lhee gaelg,"Cha laik lhee Doolish, agh s'laik lhee Gaelg",2190.73,2193.82,asr,95,2190.49,2194.04
-089713-255,,gynsagh gaelg ayns doolish doolish agh s'laik lhee gaelg,"gynsagh Gaelg ayns Doolish. Doolish, agh s'laik lhee Gaelg.",2195.62,2199.43,asr,94,2195.47,2199.65
-089713-256,,cre t'ou jannoo,Cre t'ou jannoo?,2204.74,2214.04,asr,69,2204.74,2214.23
-089713-257,,cre t'ou jannoo cre,Cre t'ou jannoo? Cre,2215.00,2229.52,asr,91,2214.79,2229.83
-089713-258,,bee t'ou jannoo jesarn jannoo jesarn,bee t'ou jannoo Jesarn? Jannoo Jesarn?,2229.43,2233.39,asr,90,2229.43,2233.64
-089713-259,,hie ta mee gee yokey ta mee gee yokey oo,"Hie, Ta mee gee Yokey, ta mee gee yokey. Oo",2237.02,2249.32,asr,59,2236.78,2249.51
-089713-260,,just say hie ee yn watch count dou,just say. Hie ee yn Watch Count dou,2249.32,2252.56,asr,79,2249.11,2252.81
-089713-261,,as jeeaghyn er kione ta mee gee oie as jeeaghyn er kione dou,"as jeeaghyn er kione, ta mee gee oie as jeeaghyn er kione dou.",2264.71,2270.35,asr,89,2264.50,2270.60
-089713-262,,hie ee and watch count dou,Hie ee and Watch Count dou,2273.35,2275.99,asr,87,2273.11,2276.27
-089713-263,,stoo ayns aghterbee ta mee,"stoo ayns. Aghterbee, ta mee,",2277.67,2290.36,asr,51,2277.67,2290.55
-089713-264,,as jeeaghyn er kione dou cre t'ou hene jannoo jesarn,as jeeaghyn er kione dou. Cre t'ou hene jannoo Jesarn,2291.68,2296.30,asr,93,2291.47,2296.55
-089713-265,,gee as jeeaghyn er kione dou cre t'ou jannoo jesarn,gee? As jeeaghyn er kione dou. Cre t'ou jannoo Jesarn?,2298.55,2301.91,asr,90,2298.49,2302.13
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+089713-s001,,kys t'ou,Kys t'ou?,,1.49,2.12,asr,96,1.49,2.12
+089713-s002,,this is the revision session va keim nane luzun shach lesson 7,"This is the revision session Va keim nane Luzun Shach, Lesson 7.",mixed,2.90,6.58,asr,96,2.90,6.58
+089713-s003,,"How would you say, I'm shopping?","How would you say, I'm shopping?",en,9.28,11.20,asr,,9.28,11.20
+089713-s004,,ta mee shappal,"Ta mee shappal,",,17.20,18.01,asr,88,17.20,18.01
+089713-s005,,ta mee shappal,ta mee shappal.,,19.05,19.83,asr,90,19.05,19.83
+089713-s006,,How would you say...,How would you say...,en,21.14,21.83,asr,,21.14,21.83
+089713-s007,,I'm shopping in Douglas.,I'm shopping in Douglas.,en,22.61,23.98,asr,,22.61,23.98
+089713-s008,,ta mee shappal ayns doolish,Ta mee shappal ayns Doolish.,,33.21,34.80,asr,92,33.21,34.80
+089713-s009,,ta mee shappal ayns doolish,Ta mee shappal ayns Doolish.,,35.46,36.87,asr,95,35.46,36.87
+089713-s010,,"How would you say, I shop in Douglas?","How would you say, I shop in Douglas?",en,40.62,42.99,asr,,40.62,42.99
+089713-s011,,ta mee shappal ayns doolish,Ta mee shappal ayns Doolish.,,48.69,50.19,asr,93,48.69,50.19
+089713-s012,,ta mee shappal ayns doolish,Ta mee shappal ayns Doolish.,,50.81,52.13,asr,93,50.81,52.13
+089713-s013,,How would you say,How would you say,en,53.19,53.97,asr,,53.19,53.97
+089713-s014,,I shop in Douglas every day.,I shop in Douglas every day.,en,54.73,57.05,asr,,54.73,57.05
+089713-s015,,ta mee shappal ayns doolish dagh laa,Ta mee shappal ayns Doolish dagh laa.,,63.72,66.36,asr,90,63.72,66.36
+089713-s016,,ta mee shappal ayns doolish dagh laa,Ta mee shappal ayns Doolish dagh laa.,,67.43,69.29,asr,91,67.43,69.29
+089713-s017,,"How would you say, I shop in Douglas every day, but I don't buy seose?","How would you say, I shop in Douglas every day, but I don't buy seose?",en,70.86,76.35,asr,70,70.86,76.35
+089713-s018,,ta mee shappal ayns doolish dagh laa agh cha nel mee kionnagh seose,"Ta mee shappal ayns Doolish dagh laa, agh cha nel mee kionnagh seose.",,88.95,93.27,asr,91,88.95,93.27
+089713-s019,,ta mee shappal ayns doolish dagh laa,Ta mee shappal ayns Doolish dagh laa.,,95.07,96.72,asr,91,95.07,96.72
+089713-s020,,cha nel mee kionnaghey soilshee,Cha nel mee kionnaghey soilshee.,,96.78,97.95,asr,77,96.78,97.95
+089713-s021,,How would you say...,How would you say...,en,99.77,100.55,asr,,99.77,100.55
+089713-s022,,"I shop in Douglas every day, but I don't buy sushi because I don't like fish.","I shop in Douglas every day, but I don't buy sushi because I don't like fish.",en,101.21,106.49,asr,,101.21,106.49
+089713-s023,,ta mee shappal ayns doolish dagh laa agh cha nel mee kionnaghey rooshee son cha laik lhiam eeast,"Ta mee shappal ayns Doolish dagh laa, agh cha nel mee kionnaghey Rooshee, son cha laik lhiam eeast.",,119.44,125.20,asr,93,119.44,125.20
+089713-s024,,ta mee shappal ayns doolish dagh laa agh cha nel mee kionnaghey soilshee son cha laik lhiam eeast,"Ta mee shappal ayns Doolish dagh laa, agh cha nel mee kionnaghey soilshee, son cha laik lhiam Eeast.",,126.22,130.48,asr,92,126.22,130.48
+089713-s025,,"How would you ask, do you shop in Ramsey?","How would you ask, do you shop in Ramsey?",en,132.77,136.46,asr,,132.77,136.46
+089713-s026,,vel oo shappal ayns rhumsaa,Vel oo shappal ayns Rhumsaa?,,143.18,145.25,asr,95,143.18,145.25
+089713-s027,,vel oo shappal ayns rhumsaa,Vel oo shappal ayns Rhumsaa?,,146.39,147.65,asr,92,146.39,147.65
+089713-s028,,"How would you ask, do you shop in Ramsey on Saturday?","How would you ask, do you shop in Ramsey on Saturday?",en,149.78,153.65,asr,,149.78,153.65
+089713-s029,,vel oo shappal ayns rhumsaa jesarn,Vel oo shappal ayns Rhumsaa Jesarn?,,162.38,164.88,asr,95,162.38,164.88
+089713-s030,,vel oo shappal ayns rhumsaa jesarn,Vel oo shappal ayns Rhumsaa Jesarn?,,166.13,167.87,asr,95,166.13,167.87
+089713-s031,,How would you answer yes?,How would you answer yes?,en,169.02,170.82,asr,,169.02,170.82
+089713-s032,,ta,Ta.,,175.17,175.71,asr,71,175.17,175.71
+089713-s033,,ta,Ta.,,176.97,177.54,asr,62,176.97,177.54
+089713-s034,,"How would you say, yes, I shop in Shaktiman?","How would you say, yes, I shop in Shaktiman?",en,178.78,181.63,asr,,178.78,181.63
+089713-s035,,ta mee shappal ayns shakti mann,Ta mee shappal ayns Shakti Mann.,,190.87,193.30,asr,86,190.87,193.30
+089713-s036,,ta mee shappal ayns shakti mann,Ta mee shappal ayns Shakti Mann.,,194.40,195.60,asr,93,194.40,195.60
+089713-s037,,"How would you say, yes, I shop in Shaktiman every Saturday.","How would you say, yes, I shop in Shaktiman every Saturday.",en,197.24,201.53,asr,,197.24,201.53
+089713-s038,,ta mee shappal ayns shakti mann dagh jesarn,Ta mee shappal ayns Shakti Mann dagh Jesarn.,,211.63,215.47,asr,95,211.63,215.47
+089713-s039,,ta mee shappal ayns shakti mann dagh jesarn,Ta mee shappal ayns Shakti Mann dagh Jesarn.,,217.28,219.44,asr,94,217.28,219.44
+089713-s040,,How would you say,How would you say,en,220.86,221.52,asr,,220.86,221.52
+089713-s041,,"Yes, I shop in Shaktiman every Saturday.","Yes, I shop in Shaktiman every Saturday.",en,222.20,225.20,asr,,222.20,225.20
+089713-s042,,I like Ramsay.,I like Ramsay.,en,225.56,226.25,asr,,225.56,226.25
+089713-s043,,ta mee shappal ayns shakti mann dagh jesarn,Ta mee shappal ayns Shakti Mann dagh Jesarn.,,237.89,241.31,asr,96,237.89,241.31
+089713-s044,,s'laik lhiam rhumsaa,"S'laik lhiam, Rhumsaa.",,241.82,243.02,asr,96,241.82,243.02
+089713-s045,,ta ta mee shappal shakti mann dagh jesarn,"Ta, Ta mee shappal Shakti Mann dagh Jesarn.",,244.06,246.34,asr,94,244.06,246.34
+089713-s046,,s'laik lhiam rhumsaa,"S'laik lhiam, Rhumsaa.",,246.73,247.69,asr,97,246.73,247.69
+089713-s047,,"How would you ask, do you like going out?","How would you ask, do you like going out?",en,250.21,253.27,asr,,250.21,253.27
+089713-s048,,laik lhiat goll magh,"Laik lhiat, goll magh.",,263.58,265.20,asr,94,263.58,265.20
+089713-s049,,laik lhiat goll magh,"Laik lhiat, goll magh.",,266.01,266.85,asr,51,266.01,266.85
+089713-s050,,"How would you ask, do you like going out in Douglas?","How would you ask, do you like going out in Douglas?",en,268.65,272.04,asr,,268.65,272.04
+089713-s051,,laik lhiat goll mairagh ayns doolish,"Laik lhiat, goll mairagh ayns Doolish.",,278.40,280.80,asr,90,278.40,280.80
+089713-s052,,laik lhiat goll magh ayns doolish,"Laik lhiat, goll magh, ayns Doolish.",,281.42,282.98,asr,82,281.42,282.98
+089713-s053,,"How would you ask, do you like going out in Douglas on Saturday?","How would you ask, do you like going out in Douglas on Saturday?",en,285.48,289.25,asr,,285.48,289.25
+089713-s054,,laik lhiat goll magh ayns doolish jesarn,"Laik lhiat, goll magh ayns Doolish Jesarn.",,299.51,302.84,asr,95,299.51,302.84
+089713-s055,,laik lhiat goll magh ayns doolish jesarn,"Laik lhiat, goll magh, ayns Doolish Jesarn.",,304.13,306.11,asr,95,304.13,306.11
+089713-s056,,How would you answer no?,How would you answer no?,en,307.45,308.71,asr,,307.45,308.71
+089713-s057,,cha laik,Cha laik.,,313.13,313.67,asr,76,313.13,313.67
+089713-s058,,cha laik,Cha laik.,,314.33,314.93,asr,77,314.33,314.93
+089713-s059,,"I would just say, no, I prefer eating gnocchi.","I would just say, no, I prefer eating gnocchi.",en,316.03,319.30,asr,,316.03,319.30
+089713-s060,,cha laik,Cha laik.,,328.07,328.64,asr,92,328.07,328.64
+089713-s061,,share lhiam gee ee,"Share lhiam, gee ee.",,329.06,330.68,asr,91,329.06,330.68
+089713-s062,,cha laik,Cha laik.,,331.68,332.06,asr,88,331.68,332.06
+089713-s063,,share lhiam gee ee,Share lhiam gee ee.,,332.06,333.44,asr,80,332.06,333.44
+089713-s064,,"I would just say, no, I prefer eating gnocchi and sleeping.","I would just say, no, I prefer eating gnocchi and sleeping.",en,335.30,339.59,asr,,335.30,339.59
+089713-s065,,cha laik,Cha laik.,,350.40,351.00,asr,92,350.40,351.00
+089713-s066,,share lhiam gee ee as cadley,Share lhiam gee ee as Cadley.,,351.39,354.00,asr,92,351.39,354.00
+089713-s067,,cha laik share lhiam gee as cadley,"Cha laik, share lhiam gee as Cadley.",,354.83,357.08,asr,91,354.83,357.08
+089713-s068,,"How would you ask, where are you?","How would you ask, where are you?",en,359.03,361.07,asr,,359.03,361.07
+089713-s069,,c'raad t'ou,C'raad t'ou?,,367.82,368.60,asr,78,367.82,368.60
+089713-s070,,c'raad t'ou,C'raad t'ou?,,369.27,370.14,asr,92,369.27,370.14
+089713-s071,,"How would you ask, where are you shopping?","How would you ask, where are you shopping?",en,372.42,375.30,asr,,372.42,375.30
+089713-s072,,c'raad t'ou shappal,"C'raad t'ou shappal,",,381.14,382.37,asr,95,381.14,382.37
+089713-s073,,c'raad t'ou shappal,C'raad t'ou shappal?,,382.91,383.81,asr,94,382.91,383.81
+089713-s074,,"How would you ask, where do you shop?","How would you ask, where do you shop?",en,385.08,387.09,asr,,385.08,387.09
+089713-s075,,c'raad t'ou shappal,C'raad t'ou shappal?,,393.46,394.42,asr,96,393.46,394.42
+089713-s076,,c'raad t'ou shappal,C'raad t'ou shappal?,,395.20,395.98,asr,95,395.20,395.98
+089713-s077,,How would you ask,How would you ask,en,397.44,398.37,asr,,397.44,398.37
+089713-s078,,Where do you shop on Saturday boy?,Where do you shop on Saturday boy?,en,399.09,400.80,asr,,399.09,400.80
+089713-s079,,c'raad t'ou shappal,C'raad t'ou shappal?,,411.36,412.56,asr,94,411.36,412.56
+089713-s080,,jesarn,Jesarn?,,412.56,413.31,asr,96,412.56,413.31
+089713-s081,,bwo,Bwo?,,413.31,413.49,asr,28,413.31,413.49
+089713-s082,,c'raad t'ou shappal,C'raad t'ou shappal?,,415.56,416.19,asr,73,415.56,416.19
+089713-s083,,jesarn,Jesarn?,,416.19,416.70,asr,92,416.19,416.70
+089713-s084,,bwo,Bwo?,,416.70,416.82,asr,42,416.70,416.82
+089713-s085,,"How would you answer, I don't shop on Saturday?","How would you answer, I don't shop on Saturday?",en,418.68,421.20,asr,,418.68,421.20
+089713-s086,,cha nel mee shappal jesarn,Cha nel mee shappal Jesarn.,,431.93,433.58,asr,96,431.93,433.58
+089713-s087,,cha nel mee shappal jesarn,Cha nel mee shappal Jesarn.,,434.53,435.70,asr,94,434.53,435.70
+089713-s088,,"How would you say, I don't shop on Saturday.","How would you say, I don't shop on Saturday.",en,437.28,440.22,asr,,437.28,440.22
+089713-s089,,I prefer eating gnocchi.,I prefer eating gnocchi.,en,440.73,442.02,asr,,440.73,442.02
+089713-s090,,cha nel mee shappal jesarn,Cha nel mee shappal Jesarn.,,454.09,455.89,asr,96,454.09,455.89
+089713-s091,,share gee ee,Share gee ee.,,456.67,458.26,asr,79,456.67,458.26
+089713-s092,,cha nel mee shappal jesarn,Cha nel mee shappal Jesarn.,,459.74,461.00,asr,96,459.74,461.00
+089713-s093,,share lhiam gee ee,Share lhiam gee ee.,,461.61,462.87,asr,90,461.61,462.87
+089713-s094,,How would you say,How would you say,en,464.87,465.65,asr,,464.87,465.65
+089713-s095,,I don't shop on Saturday.,I don't shop on Saturday.,en,466.47,467.85,asr,,466.47,467.85
+089713-s096,,I prefer eating gnocchi and looking at YouTube.,I prefer eating gnocchi and looking at YouTube.,en,468.30,471.39,asr,,468.30,471.39
+089713-s097,,cha nel mee shappal jesarn,Cha nel mee shappal Jesarn.,,484.64,486.38,asr,95,484.64,486.38
+089713-s098,,share lhiam gee as jeeaghyn er eu jiu,"Share lhiam gee, as jeeaghyn er eu jiu.",,487.14,490.59,asr,88,487.14,490.59
+089713-s099,,cha nel mee shappal jesarn,Cha nel mee shappal Jesarn.,,491.64,492.93,asr,97,491.64,492.93
+089713-s100,,share lhiam pene yokey as jeeaghyn er diu jiu,"Share lhiam pene, yokey as jeeaghyn er diu jiu.",,493.29,495.75,asr,89,493.29,495.75
+089713-s101,,How would you ask?,How would you ask?,en,499.33,500.41,asr,,499.33,500.41
+089713-s102,,Where do you sleep?,Where do you sleep?,en,501.10,502.21,asr,,501.10,502.21
+089713-s103,,c'raad t'ou cadley,C'raad t'ou cadley?,,507.96,509.40,asr,91,507.96,509.40
+089713-s104,,c'raad t'ou cadley,C'raad t'ou cadley?,,510.08,511.04,asr,85,510.08,511.04
+089713-s105,,How would you ask,How would you ask,en,513.03,513.81,asr,,513.03,513.81
+089713-s106,,Where do you sleep on Saturday?,Where do you sleep on Saturday?,en,514.53,516.00,asr,,514.53,516.00
+089713-s107,,c'raad t'ou cadley,C'raad t'ou cadley?,,524.39,525.41,asr,85,524.39,525.41
+089713-s108,,jesarn,Jesarn?,,525.41,526.04,asr,96,525.41,526.04
+089713-s109,,cre t'ou cadley jesarn,Cre t'ou cadley Jesarn?,,527.07,528.39,asr,81,527.07,528.39
+089713-s110,,"How would you answer, I sleep in Ramsay?","How would you answer, I sleep in Ramsay?",en,530.02,532.30,asr,,530.02,532.30
+089713-s111,,ta mee cadley ayns rhumsaa,Ta mee cadley ayns Rhumsaa.,,542.45,544.40,asr,79,542.45,544.40
+089713-s112,,ta mee cadley ayns rhumsaa,Ta mee cadley ayns Rhumsaa.,,545.26,546.61,asr,72,545.26,546.61
+089713-s113,,"How would you ask, where is he?","How would you ask, where is he?",en,549.31,551.53,asr,,549.31,551.53
+089713-s114,,c'raad te c'raad te,"C'raad te, c'raad te?",,555.70,557.83,asr,75,555.70,557.83
+089713-s115,,"How would you ask, where is he playing music?","How would you ask, where is he playing music?",en,559.46,562.67,asr,,559.46,562.67
+089713-s116,,c'raad t'eh cloie,C'raad t'eh cloie?,,571.46,572.48,asr,81,571.46,572.48
+089713-s117,,kiaull,Kiaull?,,572.48,573.01,asr,95,572.48,573.01
+089713-s118,,c'red t'eh cloie,C'red t'eh cloie?,,574.12,574.75,asr,70,574.12,574.75
+089713-s119,,kiaull,Kiaull?,,574.75,575.20,asr,95,574.75,575.20
+089713-s120,,"How would you ask, where does he play music?","How would you ask, where does he play music?",en,577.19,579.65,asr,,577.19,579.65
+089713-s121,,c'raad t'eh cloie,C'raad t'eh cloie?,,586.38,587.46,asr,77,586.38,587.46
+089713-s122,,kiaull,Kiaull.,,587.46,588.00,asr,95,587.46,588.00
+089713-s123,,c'raad t'eh cloie,C'raad t'eh cloie?,,588.71,589.34,asr,74,588.71,589.34
+089713-s124,,kiaull,Kiaull.,,589.34,589.79,asr,95,589.34,589.79
+089713-s125,,"How would you ask, where does he play music on Saturday?","How would you ask, where does he play music on Saturday?",en,591.28,594.25,asr,,591.28,594.25
+089713-s126,,c'raad t'eh cloie,C'raad t'eh cloie?,,607.37,608.21,asr,84,607.37,608.21
+089713-s127,,kiaull jesarn,Kiaull Jesarn.,,608.21,609.32,asr,94,608.21,609.32
+089713-s128,,t'eh cloie,T'eh cloie.,,610.58,610.97,asr,92,610.58,610.97
+089713-s129,,kiaull jesarn,Kiaull Jesarn.,,610.97,611.93,asr,91,610.97,611.93
+089713-s130,,"How would you answer ""I don't know""?","How would you answer ""I don't know""?",en,613.08,614.70,asr,,613.08,614.70
+089713-s131,,An elf is M.,An elf is M.,en,620.60,621.35,asr,,620.60,621.35
+089713-s132,,An elf is M.,An elf is M.,en,622.27,622.88,asr,,622.27,622.88
+089713-s133,,"How would you say, I don't know where he plays music on Saturday?","How would you say, I don't know where he plays music on Saturday?",en,624.49,628.90,asr,,624.49,628.90
+089713-s134,,cha nel fys aym c'raad t'eh cloie,Cha nel fys aym c'raad t'eh cloie?,,637.98,640.44,asr,94,637.98,640.44
+089713-s135,,kiaull jesarn,Kiaull Jesarn.,,640.44,641.61,asr,96,640.44,641.61
+089713-s136,,cha nel fys aym c'raad t'eh goaill jesarn,Cha nel fys aym C'raad t'eh goaill Jesarn.,,642.89,645.05,asr,93,642.89,645.05
+089713-s137,,"How would you say, I don't know where he plays music on Saturday, but he wants to play in Bar Logo.","How would you say, I don't know where he plays music on Saturday, but he wants to play in Bar Logo.",en,646.58,652.58,asr,,646.58,652.58
+089713-s138,,cha nel fys aym c'raad t'eh cloie kiaull jesarn agh t'eh laccal cloie ayns goll,"Cha nel fys aym C'raad t'eh cloie, Kiaull Jesarn, agh t'eh laccal cloie ayns goll.",,666.46,672.67,asr,96,666.46,672.67
+089713-s139,,cha nel fys aym c'raad t'eh cloie joh jesarn agh t'eh cloie ayns balley goll,"Cha nel fys aym C'raad t'eh cloie Joh Jesarn, agh t'eh cloie ayns Balley Goll.",,674.00,677.73,asr,75,674.00,677.73
+089713-s140,,"How would you ask, what is she playing?","How would you ask, what is she playing?",en,680.28,683.19,asr,,680.28,683.19
+089713-s141,,cre thie-cloie,Cre thie-cloie?,,688.50,689.85,asr,83,688.50,689.85
+089713-s142,,cre t'ou cloie,Cre t'ou cloie?,,690.91,691.63,asr,87,690.91,691.63
+089713-s143,,"How would you answer, she's playing hockey?","How would you answer, she's playing hockey?",en,692.92,695.11,asr,,692.92,695.11
+089713-s144,,thie cloie hockey,Thie cloie Hockey.,,702.52,703.78,asr,75,702.52,703.78
+089713-s145,,quoi hug ee,Quoi hug ee?,,705.10,705.76,asr,46,705.10,705.76
+089713-s146,,How would you say she plays hockey?,How would you say she plays hockey?,en,707.59,709.39,asr,,707.59,709.39
+089713-s147,,thie-cloie hockee,Thie-cloie Hockee?,,715.40,716.48,asr,67,715.40,716.48
+089713-s148,,quoi hug ee,Quoi hug ee?,,717.57,718.23,asr,41,717.57,718.23
+089713-s149,,How would you say she plays hockey in Douglas?,How would you say she plays hockey in Douglas?,en,719.58,722.43,asr,,719.58,722.43
+089713-s150,,thie-cloie hockee ayns doolish,Thie-cloie Hockee ayns Doolish.,,731.75,733.73,asr,90,731.75,733.73
+089713-s151,,quoi hug ayns doolish,Quoi hug ayns Doolish?,,734.88,736.17,asr,84,734.88,736.17
+089713-s152,,How would you say she plays hockey in Douglas and she plays badminton in Castletown?,How would you say she plays hockey in Douglas and she plays badminton in Castletown?,en,737.42,743.33,asr,,737.42,743.33
+089713-s153,,thie-cloie hockee ayns doolish as thie cloie badminton ayns balley chashtal,"Thie-cloie hockee ayns Doolish, as thie cloie Badminton ayns Balley Chashtal.",,753.71,758.96,asr,89,753.71,758.96
+089713-s154,,quoi hug mee ayns doolish,Quoi hug mee ayns Doolish?,,760.25,761.45,asr,80,760.25,761.45
+089713-s155,,as cloie badminton ayns balley chashtal,As cloie badminton ayns Balley Chashtal.,,761.45,763.61,asr,96,761.45,763.61
+089713-s156,,How would you ask?,How would you ask?,en,766.21,767.23,asr,,766.21,767.23
+089713-s157,,Does he watch Countdown?,Does he watch Countdown?,en,767.87,769.55,asr,,767.87,769.55
+089713-s158,,vel eh jeeaghyn er kione dou,Vel eh jeeaghyn er Kione dou?,,778.90,780.91,asr,62,778.90,780.91
+089713-s159,,vel eh jeeaghyn er dou,Vel eh jeeaghyn er dou?,,782.02,783.40,asr,65,782.02,783.40
+089713-s160,,How would you answer yes?,How would you answer yes?,en,784.62,785.91,asr,,784.62,785.91
+089713-s161,,ta,Ta.,,788.62,789.07,asr,92,788.62,789.07
+089713-s162,,"How would you say, yes, he watches Countdown?","How would you say, yes, he watches Countdown?",en,791.15,793.76,asr,,791.15,793.76
+089713-s163,,ta jeeaghyn er gow down,"Ta jeeaghyn er, Gow down.",,801.43,803.89,asr,87,801.43,803.89
+089713-s164,,ta jeeaghyn er ceaut eu,Ta jeeaghyn er ceaut eu.,,804.95,806.15,asr,68,804.95,806.15
+089713-s165,,"How would you say, yes, he watches Countdown every day?","How would you say, yes, he watches Countdown every day?",en,807.33,809.88,asr,,807.33,809.88
+089713-s166,,ta teh jeeaghyn er ceaut ayn dagh laa,Ta teh jeeaghyn er ceaut ayn dagh laa.,,819.04,821.33,asr,76,819.04,821.33
+089713-s167,,ta jeeaghyn er ceaut ayn dagh laa,Ta jeeaghyn er ceaut ayn dagh laa.,,822.57,824.34,asr,79,822.57,824.34
+089713-s168,,How would you ask,How would you ask,en,826.01,826.85,asr,,826.01,826.85
+089713-s169,,What are you buying?,What are you buying?,en,828.00,829.71,asr,,828.00,829.71
+089713-s170,,cre t'ou kionnagh,Cre t'ou kionnagh?,,836.34,837.78,asr,81,836.34,837.78
+089713-s171,,c'red t'ou kionnagh,C'red t'ou kionnagh?,,839.02,839.89,asr,72,839.02,839.89
+089713-s172,,How would you ask what do you buy?,How would you ask what do you buy?,en,841.57,843.79,asr,,841.57,843.79
+089713-s173,,cre t'ou kionnagh,Cre t'ou kionnagh?,,849.20,850.46,asr,94,849.20,850.46
+089713-s174,,cre t'ou kionnagh,Cre t'ou kionnagh?,,851.24,852.01,asr,79,851.24,852.01
+089713-s175,,"How would you ask, what do you buy and shop right?","How would you ask, what do you buy and shop right?",en,853.69,856.51,asr,,853.69,856.51
+089713-s176,,cre t'ou kionnagh ayns shoprite,Cre t'ou kionnagh ayns Shoprite?,,863.29,865.66,asr,94,863.29,865.66
+089713-s177,,dou,Dou?,,867.10,867.22,asr,27,867.10,867.22
+089713-s178,,kionnaghey shoprite,Kionnaghey Shoprite.,,867.22,868.33,asr,92,867.22,868.33
+089713-s179,,"How would you answer ""I buy bread""?","How would you answer ""I buy bread""?",en,870.01,871.99,asr,,870.01,871.99
+089713-s180,,ta mee kionnagh arran,"Ta mee kionnagh arran,",,877.82,878.96,asr,91,877.82,878.96
+089713-s181,,ta mee kionnagh arran,Ta mee kionnagh arran.,,880.20,881.04,asr,88,880.20,881.04
+089713-s182,,"How would you say, ""I buy brown bread and green tea""?","How would you say, ""I buy brown bread and green tea""?",en,882.29,887.18,asr,,882.29,887.18
+089713-s183,,ta mee kionnagh arran doyn as tey glass,Ta mee kionnagh arran doyn as tey glass.,,896.59,900.34,asr,90,896.59,900.34
+089713-s184,,ta mee kionnagh arran dooin as glass,Ta mee kionnagh arran dooin as glass,,901.44,903.69,asr,90,901.44,903.69
+089713-s185,,choud's eh,choud's eh.,,905.23,905.98,asr,60,905.23,905.98
+089713-s186,,"I buy brown bread and green tea, but I prefer M&S.","I buy brown bread and green tea, but I prefer M&S.",en,907.18,912.04,asr,,907.18,912.04
+089713-s187,,ta mee kionnagh arran doyn as tey glass agh share lhiam ms,"Ta mee kionnagh arran doyn as tey glass, Agh share lhiam Ms.",,925.93,931.69,asr,91,925.93,931.69
+089713-s188,,ta mee kionnagh arran doarn as tey glass agh share lhiam aym's ass,"Ta mee kionnagh arran doarn as tey glass, agh share lhiam aym's ass.",,933.19,937.15,asr,74,933.19,937.15
+089713-s189,,"How would you ask, what does he do?","How would you ask, what does he do?",en,939.36,941.28,asr,,939.36,941.28
+089713-s190,,cre te jannoo,Cre te jannoo?,,948.45,949.71,asr,67,948.45,949.71
+089713-s191,,cre ta jannoo,Cre ta jannoo?,,950.99,951.62,asr,85,950.99,951.62
+089713-s192,,"How would you ask, what does he do on Saturday?","How would you ask, what does he do on Saturday?",en,953.35,956.80,asr,,953.35,956.80
+089713-s193,,cre te jannoo jesarn,Cre te jannoo Jesarn?,,964.34,966.56,asr,80,964.34,966.56
+089713-s194,,t'eh jannoo jesarn,T'eh jannoo Jesarn.,,967.69,968.89,asr,80,967.69,968.89
+089713-s195,,How would you answer...,How would you answer...,en,971.46,972.45,asr,,971.46,972.45
+089713-s196,,He drinks punch.,He drinks punch.,en,973.35,974.94,asr,,973.35,974.94
+089713-s197,,t'eh giu puinsh,T'eh giu puinsh.,,982.05,983.25,asr,45,982.05,983.25
+089713-s198,,"Thank you, Punch.","Thank you, Punch.",en,984.26,985.13,asr,,984.26,985.13
+089713-s199,,"How would you say, he drinks punch and watches Countdown?","How would you say, he drinks punch and watches Countdown?",en,986.51,990.83,asr,,986.51,990.83
+089713-s200,,t'eh giu puinsh as jeeaghyn er ceaut eu,T'eh giu puinsh as jeeaghyn er ceaut eu.,,998.29,1001.74,asr,81,998.29,1001.74
+089713-s201,,giu puinsh as jeeaghyn er,"Giu puinsh, as jeeaghyn er.",,1003.03,1004.38,asr,95,1003.03,1004.38
+089713-s202,,gow down,Gow down.,,1004.44,1005.04,asr,66,1004.44,1005.04
+089713-s203,,He drinks punch and watches Countdown every Saturday.,He drinks punch and watches Countdown every Saturday.,en,1006.78,1010.89,asr,,1006.78,1010.89
+089713-s204,,giu puint as jeeaghyn er ceaut dagh jesarn,"Giu puint, as jeeaghyn er ceaut dagh Jesarn.",,1020.79,1025.05,asr,95,1020.79,1025.05
+089713-s205,,t'eh giu puinsh as jeeaghyn er dagh jesarn,T'eh giu puinsh as jeeaghyn er dagh Jesarn.,,1026.07,1028.98,asr,88,1026.07,1028.98
+089713-s206,,"How would you ask, does he like going out?","How would you ask, does he like going out?",en,1031.18,1033.97,asr,,1031.18,1033.97
+089713-s207,,laik lesh goll magh,"Laik lesh goll magh,",,1041.32,1043.00,asr,94,1041.32,1043.00
+089713-s208,,lesh goll mairagh,lesh goll mairagh.,,1043.59,1044.67,asr,90,1043.59,1044.67
+089713-s209,,How would you say he likes going out?,How would you say he likes going out?,en,1047.46,1049.47,asr,,1047.46,1049.47
+089713-s210,,s'laik lesh goll magh s'laik lesh goll magh,"S'laik lesh goll magh, S'laik lesh goll magh.",,1054.36,1057.69,asr,92,1054.36,1057.69
+089713-s211,,"I would just say he likes going out, but he prefers playing Pac-Man and eating gnocchi.","I would just say he likes going out, but he prefers playing Pac-Man and eating gnocchi.",en,1058.94,1065.57,asr,,1058.94,1065.57
+089713-s212,,s'laik lesh goll magh,"S'laik lesh goll magh,",,1081.67,1083.29,asr,78,1081.67,1083.29
+089713-s213,,agh share lesh cloie as gee ee,"agh share, lesh cloie as gee ee.",,1083.92,1087.40,asr,80,1083.92,1087.40
+089713-s214,,slattish goll magh agh share lesh cloie as gee ee,"Slattish goll magh, agh share lesh cloie as gee ee.",,1088.81,1092.46,asr,78,1088.81,1092.46
+089713-s215,,"How would you ask, does she like shopping?","How would you ask, does she like shopping?",en,1095.05,1097.96,asr,,1095.05,1097.96
+089713-s216,,laik lhee shappal,Laik lhee shappal.,,1105.17,1106.55,asr,92,1105.17,1106.55
+089713-s217,,laik lhee shappal,Laik lhee shappal.,,1107.32,1108.22,asr,68,1107.32,1108.22
+089713-s218,,"How would you ask, does she like shopping in M&S?","How would you ask, does she like shopping in M&S?",en,1110.30,1113.21,asr,,1110.30,1113.21
+089713-s219,,laik lhee shappal ayns ms,Laik lhee shappal ayns Ms.,,1123.34,1125.77,asr,94,1123.34,1125.77
+089713-s220,,laik lhee shappal ayns ms,Laik lhee shappal ayns Ms.,,1126.61,1128.08,asr,85,1126.61,1128.08
+089713-s221,,How would you answer no?,How would you answer no?,en,1129.58,1130.63,asr,,1129.58,1130.63
+089713-s222,,halley,Halley,,1133.17,1133.56,asr,28,1133.17,1133.56
+089713-s223,,Hallah.,Hallah.,en,1134.82,1135.21,asr,18,1134.82,1135.21
+089713-s224,,"How would you say, no, she doesn't like shopping in M&S?","How would you say, no, she doesn't like shopping in M&S?",en,1136.75,1141.13,asr,,1136.75,1141.13
+089713-s225,,Hallah.,Hallah.,en,1148.84,1149.32,asr,19,1148.84,1149.32
+089713-s226,,cha laik lhee shappal ayns ms,Cha laik lhee shappal ayns Ms.,,1150.18,1152.52,asr,92,1150.18,1152.52
+089713-s227,,cha laik lhee shappal ayns ms,Cha laik lhee shappal ayns Ms.,,1153.60,1155.25,asr,93,1153.60,1155.25
+089713-s228,,"I would just say, no, she doesn't like shopping in M&S, because she doesn't like Douglas.","I would just say, no, she doesn't like shopping in M&S, because she doesn't like Douglas.",en,1156.84,1162.03,asr,,1156.84,1162.03
+089713-s229,,cha laik lhee shappal ayns ms son cha laik lhee doolish,"Cha laik lhee shappal ayns Ms, son cha laik lhee Doolish.",,1178.17,1182.62,asr,95,1178.17,1182.62
+089713-s230,,cha laik lhee shappal ayns aym's er son cha laik lhee doolish,"Cha laik lhee shappal ayns aym's er, son cha laik lhee Doolish.",,1183.72,1186.58,asr,91,1183.72,1186.58
+089713-s231,,"I would just say, no, she doesn't like shopping in M&S because she doesn't like Doolish.","I would just say, no, she doesn't like shopping in M&S because she doesn't like Doolish.",en,1188.42,1193.49,asr,,1188.42,1193.49
+089713-s232,,She prefers shopping in Peel.,She prefers shopping in Peel.,en,1193.94,1195.50,asr,,1193.94,1195.50
+089713-s233,,cha laik lhee shappal ayns ms,Cha laik lhee shappal ayns Ms.,,1216.77,1218.96,asr,96,1216.77,1218.96
+089713-s234,,son cha laik lhee doolish,Son cha laik lhee Doolish.,,1219.26,1220.94,asr,97,1219.26,1220.94
+089713-s235,,share lhee shappal ayns purt ny hinshey,Share lhee shappal ayns Purt ny Hinshey.,,1221.33,1223.43,asr,97,1221.33,1223.43
+089713-s236,,cha laik lhee shappal ayns aym's son cha laik lhee doolish,"Cha laik lhee shappal ayns aym's, Son cha laik lhee Doolish.",,1224.97,1227.73,asr,95,1224.97,1227.73
+089713-s237,,share lhee shappal ayns purt ny hinshey,Share lhee shappal ayns Purt ny Hinshey.,,1228.04,1229.68,asr,96,1228.04,1229.68
+089713-s238,,How would you ask?,How would you ask?,en,1232.79,1233.69,asr,,1232.79,1233.69
+089713-s239,,What does she like?,What does she like?,en,1234.32,1235.39,asr,,1234.32,1235.39
+089713-s240,,cre s'laik lhee,Cre s'laik lhee?,,1243.13,1244.55,asr,91,1243.13,1244.55
+089713-s241,,cre s'laik lhee,Cre s'laik lhee?,,1245.39,1246.20,asr,94,1245.39,1246.20
+089713-s242,,"How would you ask, what does she like doing?","How would you ask, what does she like doing?",en,1247.62,1250.41,asr,,1247.62,1250.41
+089713-s243,,cre s'laik lhee jannoo,Cre s'laik lhee jannoo?,,1260.79,1262.44,asr,95,1260.79,1262.44
+089713-s244,,cre s'laik lhee jannoo,Cre s'laik lhee jannoo?,,1263.89,1264.97,asr,94,1263.89,1264.97
+089713-s245,,How would you ask what does she like doing on Saturday?,How would you ask what does she like doing on Saturday?,en,1266.16,1269.19,asr,,1266.16,1269.19
+089713-s246,,cre s'laik yee jannoo jesarn,Cre s'laik Yee jannoo Jesarn?,,1276.86,1279.40,asr,86,1276.86,1279.40
+089713-s247,,kys s'laik lhee jannoo,Kys s'laik lhee jannoo?,,1280.69,1281.47,asr,88,1280.69,1281.47
+089713-s248,,jesarn,Jesarn?,,1281.47,1282.16,asr,96,1281.47,1282.16
+089713-s249,,"How would you answer, she likes making bread?","How would you answer, she likes making bread?",en,1283.68,1286.50,asr,,1283.68,1286.50
+089713-s250,,s'laik yee jannoo arran,S'laik Yee jannoo arran.,,1293.18,1295.01,asr,64,1293.18,1295.01
+089713-s251,,s'laik lhee jannoo arran,S'laik lhee jannoo arran.,,1296.01,1297.12,asr,92,1296.01,1297.12
+089713-s252,,"How do you say, she likes making bread?","How do you say, she likes making bread?",en,1298.75,1301.30,asr,,1298.75,1301.30
+089713-s253,,She makes bread every Saturday.,She makes bread every Saturday.,en,1301.78,1303.43,asr,,1301.78,1303.43
+089713-s254,,s'laik lhee jannoo arran,"S'laik lhee jannoo arran,",,1312.83,1314.41,asr,85,1312.83,1314.41
+089713-s255,,veih jannoo arran dagh jesarn,Veih Jannoo arran dagh Jesarn.,,1315.23,1316.94,asr,91,1315.23,1316.94
+089713-s256,,slattee jannoo arran jannoo arran dagh jesarn,"Slattee jannoo arran, Jannoo arran dagh Jesarn.",,1318.26,1320.96,asr,81,1318.26,1320.96
+089713-s257,,"I would just say,","I would just say,",en,1322.89,1323.62,asr,,1322.89,1323.62
+089713-s258,,She likes making bread.,She likes making bread.,en,1324.42,1325.80,asr,,1324.42,1325.80
+089713-s259,,She makes bread every Saturday.,She makes bread every Saturday.,en,1326.34,1328.11,asr,,1326.34,1328.11
+089713-s260,,It's very good.,It's very good.,en,1328.44,1329.16,asr,,1328.44,1329.16
+089713-s261,,s'laik lhee jannoo arran,"S'laik lhee jannoo arran,",,1341.24,1342.95,asr,86,1341.24,1342.95
+089713-s262,,t'ou jannoo arran dagh jesarn,T'ou jannoo arran dagh Jesarn.,,1343.79,1345.59,asr,87,1343.79,1345.59
+089713-s263,,t'eh feer vie,T'eh feer vie.,,1346.40,1347.24,asr,88,1346.40,1347.24
+089713-s264,,s'laik lhee jannoo arran t'eh jannoo arran dagh jesarn,"S'laik lhee jannoo arran, T'eh jannoo arran dagh Jesarn.",,1348.46,1351.32,asr,87,1348.46,1351.32
+089713-s265,,t'eh feer vie,T'eh feer vie.,,1351.67,1352.39,asr,93,1351.67,1352.39
+089713-s266,,"How would you ask, do you have a house?","How would you ask, do you have a house?",en,1354.45,1356.55,asr,,1354.45,1356.55
+089713-s267,,vel thie ayd,Vel thie ayd?,,1360.56,1361.58,asr,93,1360.56,1361.58
+089713-s268,,vel ayd,Vel ayd?,,1362.09,1362.72,asr,78,1362.09,1362.72
+089713-s269,,"How would you answer ""I don't have a house""?","How would you answer ""I don't have a house""?",en,1364.41,1366.54,asr,,1364.41,1366.54
+089713-s270,,cha nel thie aym,"Cha nel thie aym,",,1371.68,1372.53,asr,92,1371.68,1372.53
+089713-s271,,cha nel thieyn,Cha nel thieyn.,,1373.40,1374.15,asr,78,1373.40,1374.15
+089713-s272,,"How would you say, I don't have a house, but I want to buy a caravan?","How would you say, I don't have a house, but I want to buy a caravan?",en,1375.46,1379.90,asr,,1375.46,1379.90
+089713-s273,,cha nel thieyn agh ta mee laccal kionnagh caravaan,"Cha nel thieyn, agh ta mee laccal kionnagh caravaan.",,1389.47,1393.01,asr,83,1389.47,1393.01
+089713-s274,,cha nel thie aym agh ta mee laccal kionnagh carnival,"Cha nel thie aym, agh ta mee laccal kionnagh carnival.",,1394.12,1396.43,asr,77,1394.12,1396.43
+089713-s275,,"How would you say, I don't have a house, but I want to buy a caravan in Ramsey?","How would you say, I don't have a house, but I want to buy a caravan in Ramsey?",en,1399.36,1404.70,asr,,1399.36,1404.70
+089713-s276,,cha nel thie,Cha nel thie.,,1415.53,1416.28,asr,92,1415.53,1416.28
+089713-s277,,agh ta mee laccal kionnagh carrey va'n ayns rhumsaa,agh ta mee laccal kionnagh carrey va'n ayns Rhumsaa.,,1417.21,1420.24,asr,87,1417.21,1420.24
+089713-s278,,cha nel logh ta mee laccal kionnagh carrey va'n ayns rhumsaa,"Cha nel logh, Ta mee laccal kionnagh carrey va'n ayns Rhumsaa.",,1421.60,1424.78,asr,73,1421.60,1424.78
+089713-s279,,"How would you say, I don't have a house, but I want to buy a caravan in Ramsey on Saturday?","How would you say, I don't have a house, but I want to buy a caravan in Ramsey on Saturday?",en,1426.24,1430.89,asr,,1426.24,1430.89
+089713-s280,,cha nel thie,Cha nel thie.,,1442.68,1443.52,asr,71,1442.68,1443.52
+089713-s281,,agh ta mee laccal kionnagh carrey ayns rhumsaa jesarn,agh ta mee laccal kionnagh carrey ayns Rhumsaa Jesarn.,,1444.26,1448.16,asr,95,1444.26,1448.16
+089713-s282,,cha nel thie aym agh ta mee laccal kionnagh caravaan ayns rhumsaa jesarn,"Cha nel thie aym, agh ta mee laccal kionnagh caravaan ayns Rhumsaa Jesarn.",,1449.43,1452.73,asr,77,1449.43,1452.73
+089713-s283,,"How would you ask, do you have a dog?","How would you ask, do you have a dog?",en,1454.12,1456.15,asr,,1454.12,1456.15
+089713-s284,,vel moddey ayd,Vel moddey ayd?,,1461.34,1462.42,asr,84,1461.34,1462.42
+089713-s285,,va moddey ayd,Va moddey ayd.,,1463.11,1463.95,asr,63,1463.11,1463.95
+089713-s286,,"How would you ask, ""Don't you have a dog?""","How would you ask, ""Don't you have a dog?""",en,1465.56,1467.57,asr,,1465.56,1467.57
+089713-s287,,nagh vel moddey ayd,nagh vel moddey ayd?,,1473.78,1475.24,asr,97,1473.78,1475.24
+089713-s288,,nagh vel moddey ayd,Nagh vel moddey ayd?,,1475.96,1477.02,asr,88,1475.96,1477.02
+089713-s289,,"How would you answer, ""Yes, I have a dog""?","How would you answer, ""Yes, I have a dog""?",en,1478.50,1480.48,asr,,1478.50,1480.48
+089713-s290,,ta ta moddey aym,"Ta, ta moddey aym,",,1487.13,1488.93,asr,78,1487.13,1488.93
+089713-s291,,ta ta moddey aym,"Ta, ta moddey aym.",,1489.63,1490.50,asr,89,1489.63,1490.50
+089713-s292,,"How would you say, yes, I have a dog, but I don't know what he's doing?","How would you say, yes, I have a dog, but I don't know what he's doing?",en,1492.42,1498.21,asr,,1492.42,1498.21
+089713-s293,,ta ta moddey aym agh cha nel fys aym cre t'ee jannoo,"Ta, ta moddey aym, agh cha nel fys aym cre t'ee jannoo?",,1511.76,1516.89,asr,92,1511.76,1516.89
+089713-s294,,ta ta moddey aym agh cha nel fys aym c'red ta jannoo,"Ta, ta moddey aym, agh cha nel fys aym c'red ta jannoo.",,1518.33,1520.70,asr,93,1518.33,1520.70
+089713-s295,,How would you ask,How would you ask,en,1523.39,1524.44,asr,,1523.39,1524.44
+089713-s296,,quoi,Quoi?,,1528.86,1529.19,asr,87,1528.86,1529.19
+089713-s297,,quoi,Quoi?,,1530.05,1530.44,asr,94,1530.05,1530.44
+089713-s298,,"How would you ask, ""Who is angry?""","How would you ask, ""Who is angry?""",en,1532.25,1534.68,asr,,1532.25,1534.68
+089713-s299,,quoi ta corree,Quoi ta corree?,,1542.39,1543.74,asr,78,1542.39,1543.74
+089713-s300,,quoi ta corree,Quoi ta corree?,,1544.36,1545.23,asr,91,1544.36,1545.23
+089713-s301,,How would you answer Bob's angry?,How would you answer Bob's angry?,en,1546.83,1548.81,asr,,1546.83,1548.81
+089713-s302,,ta bob corree,Ta bob corree.,,1556.45,1557.41,asr,92,1556.45,1557.41
+089713-s303,,ta bob corree,Ta bob corree.,,1558.55,1559.30,asr,91,1558.55,1559.30
+089713-s304,,How would you say Bob's angry because he wants to eat curry?,How would you say Bob's angry because he wants to eat curry?,en,1560.66,1565.46,asr,,1560.66,1565.46
+089713-s305,,ta bob corree son t'eh laccal gee curree,"Ta bob corree, son t'eh laccal gee curree.",,1577.22,1580.55,asr,95,1577.22,1580.55
+089713-s306,,ta bob corree son t'eh laccal gee curree,"Ta bob corree, son t'eh laccal gee curree.",,1581.83,1583.78,asr,89,1581.83,1583.78
+089713-s307,,How would you say Bob's angry because he wants to eat curry but I don't have rice?,How would you say Bob's angry because he wants to eat curry but I don't have rice?,en,1585.36,1590.46,asr,,1585.36,1590.46
+089713-s308,,ta bob corree son t'eh laccal gee curree,"Ta Bob corree, son t'eh laccal gee curree.",,1603.85,1606.76,asr,92,1603.85,1606.76
+089713-s309,,agh cha nel red son,Agh cha nel red son,,1607.33,1608.20,asr,77,1607.33,1608.20
+089713-s310,,ta bob corree son t'eh laccal gee curree,"ta Bob corree, son t'eh laccal gee curree.",,1610.11,1612.12,asr,94,1610.11,1612.12
+089713-s311,,agh cha nel red shen,Agh cha nel red shen.,,1612.12,1613.17,asr,82,1612.12,1613.17
+089713-s312,,"How would you ask, do you know?","How would you ask, do you know?",en,1615.74,1617.60,asr,,1615.74,1617.60
+089713-s313,,vel fys ayd vel fys ayd,"Vel fys ayd, vel fys ayd?",,1622.49,1624.44,asr,96,1622.49,1624.44
+089713-s314,,"How would you ask, do you know who?","How would you ask, do you know who?",en,1625.84,1627.96,asr,,1625.84,1627.96
+089713-s315,,vel fys ayd quoi,Vel fys ayd Quoi?,,1632.88,1634.29,asr,96,1632.88,1634.29
+089713-s316,,quoi,Quoi?,,1635.54,1635.87,asr,75,1635.54,1635.87
+089713-s317,,"How would you ask, do you know who is in Laxey?","How would you ask, do you know who is in Laxey?",en,1637.18,1641.05,asr,,1637.18,1641.05
+089713-s318,,vel fys ayd quoi ta ayns laksey,Vel fys ayd Quoi ta ayns Laksey?,,1650.71,1653.17,asr,94,1650.71,1653.17
+089713-s319,,vel fys ayd quoi t'ayns laksey,Vel fys ayd Quoi t'ayns Laksey?,,1654.88,1656.08,asr,77,1654.88,1656.08
+089713-s320,,"How would you answer, yes, I know?","How would you answer, yes, I know?",en,1657.83,1659.54,asr,,1657.83,1659.54
+089713-s321,,ta ta fys aym,"Ta, ta fys aym,",,1668.28,1669.09,asr,91,1668.28,1669.09
+089713-s322,,ta ta fys aym,"Ta, ta fys aym,",,1670.05,1670.80,asr,90,1670.05,1670.80
+089713-s323,,"Ow Just say yes, or no.","Ow Just say yes, or no.",en,1672.01,1673.44,asr,68,1672.01,1673.44
+089713-s324,,juan syn laksey,Juan syn Laksey?,,1673.44,1674.40,asr,89,1673.44,1674.40
+089713-s325,,ta ta fys aym ta juan ayns laksey,"Ta, ta fys aym, ta Juan ayns Laksey.",,1684.87,1687.30,asr,92,1684.87,1687.30
+089713-s326,,fer ta fys aym ta juan as laksey,"Fer ta fys aym, Ta Juan as Laksey.",,1688.27,1689.71,asr,89,1688.27,1689.71
+089713-s327,,"How do you say, yes I know, Dewan's in Laxey.","How do you say, yes I know, Dewan's in Laxey.",en,1691.06,1693.88,asr,,1691.06,1693.88
+089713-s328,,He likes eating in Mona Lisa on Saturday.,He likes eating in Mona Lisa on Saturday.,en,1694.33,1697.24,asr,,1694.33,1697.24
+089713-s329,,ta fys aym ta juan ayns laksey,"Ta fys aym, Ta Juan ayns Laksey.",,1713.75,1716.06,asr,96,1713.75,1716.06
+089713-s330,,s'laik lesh gee ayns moaney,S'laik lesh gee ayns moaney.,,1716.60,1718.37,asr,93,1716.60,1718.37
+089713-s331,,lesser jesarn,Lesser Jesarn.,,1718.37,1719.36,asr,96,1718.37,1719.36
+089713-s332,,ta ta fys aym ta juan ayns laksaa,"Ta, ta fys aym, Ta Juan ayns Laksaa.",,1720.74,1722.48,asr,94,1720.74,1722.48
+089713-s333,,s'laik lesh gee ayns moddey lheeider jesarn,S'laik lesh gee ayns moddey Lheeider Jesarn.,,1722.48,1724.43,asr,91,1722.48,1724.43
+089713-s334,,How would you ask who?,How would you ask who?,en,1726.62,1728.33,asr,,1726.62,1728.33
+089713-s335,,cloie,Cloie?,,1731.00,1731.39,asr,72,1731.00,1731.39
+089713-s336,,quoi,Quoi?,,1732.08,1732.47,asr,84,1732.08,1732.47
+089713-s337,,"How would you ask, ""Who's going out?""","How would you ask, ""Who's going out?""",en,1733.70,1736.19,asr,,1733.70,1736.19
+089713-s338,,quoi ta goll magh,Quoi ta goll magh?,,1746.90,1748.46,asr,94,1746.90,1748.46
+089713-s339,,quoi ta goll magh,Quoi ta goll magh?,,1749.03,1750.14,asr,95,1749.03,1750.14
+089713-s340,,How would you ask who goes out?,How would you ask who goes out?,en,1751.81,1753.73,asr,,1751.81,1753.73
+089713-s341,,quoi ta goll magh,Quoi ta goll magh?,,1758.66,1760.16,asr,96,1758.66,1760.16
+089713-s342,,quoi ta goll magh,Quoi ta goll magh?,,1760.52,1761.48,asr,86,1760.52,1761.48
+089713-s343,,How would you ask who goes out in Laxey?,How would you ask who goes out in Laxey?,en,1763.81,1765.91,asr,,1763.81,1765.91
+089713-s344,,quoi ta goll magh ayns laksey,Quoi ta goll magh ayns Laksey?,,1774.28,1776.19,asr,94,1774.28,1776.19
+089713-s345,,goll magh ayns laksey,Goll magh ayns Laksey?,,1777.77,1778.76,asr,80,1777.77,1778.76
+089713-s346,,How would you ask?,How would you ask?,en,1780.79,1781.68,asr,,1780.79,1781.68
+089713-s347,,Do you know who goes out in Laxey?,Do you know who goes out in Laxey?,en,1782.46,1785.46,asr,,1782.46,1785.46
+089713-s348,,vel fys ayd quoi ta goll magh ayns laksaa,Vel fys ayd quoi ta goll magh ayns Laksaa?,,1793.71,1797.04,asr,92,1793.71,1797.04
+089713-s349,,vel fys ayd quoi ta goll magh ayns laksey,Vel fys ayd quoi ta goll magh ayns Laksey?,,1798.25,1799.93,asr,91,1798.25,1799.93
+089713-s350,,"I would just say, I don't know.","I would just say, I don't know.",en,1801.30,1802.59,asr,,1801.30,1802.59
+089713-s351,,cha nel fys aym,Cha nel fys aym.,,1808.48,1809.23,asr,97,1808.48,1809.23
+089713-s352,,"Tee yn, would you say, I don't know, but Bob drinks tea in Bar Logo every Saturday.","Tee yn, would you say, I don't know, but Bob drinks tea in Bar Logo every Saturday.",en,1810.32,1817.10,asr,14,1810.32,1817.10
+089713-s353,,cha nel fys aym,"Cha nel fys aym,",,1830.40,1831.36,asr,95,1830.40,1831.36
+089713-s354,,bob giu tey ayns bayrn goll dagh jesarn,Bob giu tey ayns bayrn goll dagh Jesarn.,,1832.63,1836.14,asr,85,1832.63,1836.14
+089713-s355,,cha nel fys aym agh ta giu tey ayns barlo dagh jesarn,Cha nel fys aym agh ta giu tey ayns barlo dagh Jesarn.,,1837.32,1840.80,asr,87,1837.32,1840.80
+089713-s356,,"How would you ask, do you know who buys bread?","How would you ask, do you know who buys bread?",en,1843.64,1847.69,asr,,1843.64,1847.69
+089713-s357,,vel fys ayd,Vel fys ayd?,,1858.24,1859.11,asr,94,1858.24,1859.11
+089713-s358,,quoi ta kionnagh arran,Quoi ta kionnagh arran?,,1859.41,1860.73,asr,90,1859.41,1860.73
+089713-s359,,vel fys ayd,Vel fys ayd?,,1862.00,1862.39,asr,63,1862.00,1862.39
+089713-s360,,quoi ta kionnagh arran,Quoi ta kionnagh arran?,,1862.42,1863.44,asr,94,1862.42,1863.44
+089713-s361,,"How would you answer, I know?","How would you answer, I know?",en,1866.09,1867.71,asr,,1866.09,1867.71
+089713-s362,,ta fys aym ta fys aym,"Ta fys aym, ta fys aym.",,1871.54,1873.39,asr,91,1871.54,1873.39
+089713-s363,,"How would you say, I know?","How would you say, I know?",en,1874.58,1876.08,asr,,1874.58,1876.08
+089713-s364,,Bob buys white bread.,Bob buys white bread.,en,1877.01,1878.66,asr,,1877.01,1878.66
+089713-s365,,ta fys aym ta bob kionnagh arran bane,"Ta fys aym, Ta Bob kionnagh arran bane.",,1887.41,1890.57,asr,93,1887.41,1890.57
+089713-s366,,"How would you say, I know, Bob buys white bread in M&S?","How would you say, I know, Bob buys white bread in M&S?",en,1893.36,1898.22,asr,,1893.36,1898.22
+089713-s367,,ta fys aym ta bob kionnagh arran bane ayns aym's ass,"Ta fys aym, Ta Bob kionnagh arran bane ayns aym's ass.",,1911.31,1915.21,asr,87,1911.31,1915.21
+089713-s368,,ta fys aym ta bob kionnagh arran bayrn ayns ms,"Ta fys aym, Ta Bob kionnagh arran bayrn ayns Ms.",,1916.31,1918.95,asr,64,1916.31,1918.95
+089713-s369,,"How would you say, I know, Bob buys white bread in M&S every Saturday.","How would you say, I know, Bob buys white bread in M&S every Saturday.",en,1921.35,1927.62,asr,,1921.35,1927.62
+089713-s370,,ta fys aym ta bob kionnagh arran bane ayns ms,"Ta fys aym, Ta Bob kionnagh arran bane ayns Ms.",,1939.49,1943.61,asr,91,1939.49,1943.61
+089713-s371,,dagh jesarn,Dagh Jesarn.,,1943.69,1944.68,asr,96,1943.69,1944.68
+089713-s372,,ta fys aym ta bob kionnagh arran bane as dagh jesarn,"Ta fys aym, ta Bob kionnagh arran bane as dagh Jesarn.",,1945.70,1949.06,asr,81,1945.70,1949.06
+089713-s373,,"I would just say, I know.","I would just say, I know.",en,1950.43,1951.75,asr,,1950.43,1951.75
+089713-s374,,Bob buys white bread in M&S every Saturday.,Bob buys white bread in M&S every Saturday.,en,1952.43,1955.88,asr,,1952.43,1955.88
+089713-s375,,He likes bread.,He likes bread.,en,1956.33,1957.05,asr,,1956.33,1957.05
+089713-s376,,ta fys aym ta bob kionnagh arran bane ayns dagh jesarn s'laik lesh arran,"Ta fys aym, Ta Bob kionnagh arran bane ayns dagh Jesarn s'laik lesh arran.",,1969.68,1975.62,asr,92,1969.68,1975.62
+089713-s377,,ta fys aym ta bob kionnagh arran bane as ayms as dagh jesarn s'laik lesh arran,"Ta fys aym, ta Bob kionnagh arran bane as ayms, as dagh Jesarn s'laik lesh arran.",,1976.87,1980.86,asr,89,1976.87,1980.86
+089713-s378,,"How would you ask, do you know","How would you ask, do you know",en,1983.35,1985.63,asr,,1983.35,1985.63
+089713-s379,,What she plays.,What she plays.,en,1986.62,1987.85,asr,,1986.62,1987.85
+089713-s380,,vel fys ayd cre thie-cloie,Vel fys ayd cre thie-cloie?,,1998.02,2000.69,asr,93,1998.02,2000.69
+089713-s381,,vel fys ayd cre t'ou cloie,Vel fys ayd cre t'ou cloie?,,2001.62,2002.94,asr,89,2001.62,2002.94
+089713-s382,,How would you ask?,How would you ask?,en,2004.60,2005.47,asr,,2004.60,2005.47
+089713-s383,,Do you know what she plays on Saturday?,Do you know what she plays on Saturday?,en,2006.11,2008.21,asr,,2006.11,2008.21
+089713-s384,,vel fys ayd cre thie-cloie jesarn,Vel fys ayd cre thie-cloie Jesarn?,,2015.51,2018.36,asr,93,2015.51,2018.36
+089713-s385,,vel fys ayd cloie jesarn,Vel fys ayd cloie Jesarn?,,2019.39,2021.13,asr,79,2019.39,2021.13
+089713-s386,,"How would you answer, I don't know?","How would you answer, I don't know?",en,2022.50,2024.36,asr,,2022.50,2024.36
+089713-s387,,cha nel fys aym,"Cha nel fys aym,",,2032.56,2033.31,asr,96,2032.56,2033.31
+089713-s388,,cha nel fys aym oddys eh,Cha nel fys aym oddys eh.,,2034.40,2036.14,asr,91,2034.40,2036.14
+089713-s389,,"Now,","Now,",en,2037.01,2037.22,asr,54,2037.01,2037.22
+089713-s390,,Doesn't she shop in Peel on Saturday?,Doesn't she shop in Peel on Saturday?,en,2038.05,2040.18,asr,,2038.05,2040.18
+089713-s391,,cha nel fys aym,Cha nel fys aym,,2051.94,2052.84,asr,96,2051.94,2052.84
+089713-s392,,nagh vel oo shappal ayns purt ny hinshey jesarn,nagh vel oo shappal ayns Purt ny Hinshey Jesarn?,,2053.65,2056.32,asr,90,2053.65,2056.32
+089713-s393,,cha nel fys aym nagh vel oo shappal ayns purt ny hinshey jesarn,Cha nel fys aym nagh vel oo shappal ayns Purt ny Hinshey Jesarn?,,2057.38,2060.14,asr,93,2057.38,2060.14
+089713-s394,,"How would you ask, does she like watching Countdown?","How would you ask, does she like watching Countdown?",en,2062.02,2065.44,asr,,2062.02,2065.44
+089713-s395,,laik lhee jeeaghyn er kione dou,Laik lhee jeeaghyn er Kione dou.,,2075.96,2078.30,asr,82,2075.96,2078.30
+089713-s396,,laik lhee jeeaghyn er kione dou,Laik lhee jeeaghyn er Kione dou.,,2079.33,2080.89,asr,77,2079.33,2080.89
+089713-s397,,How would you answer yes?,How would you answer yes?,en,2082.59,2084.09,asr,,2082.59,2084.09
+089713-s398,,Slack.,Slack.,en,2087.72,2088.24,asr,,2087.72,2088.24
+089713-s399,,s'laik,S'laik.,,2088.82,2089.33,asr,87,2088.82,2089.33
+089713-s400,,"How would you say, yes, but she prefers anime?","How would you say, yes, but she prefers anime?",en,2090.24,2093.24,asr,,2090.24,2093.24
+089713-s401,,Slack.,Slack.,en,2101.60,2102.14,asr,,2101.60,2102.14
+089713-s402,,agh share yee annym eh,Agh share Yee annym eh.,,2102.86,2104.42,asr,79,2102.86,2104.42
+089713-s403,,s'laik agh share lhee annym eh,S'laik agh share lhee annym eh.,,2105.17,2106.97,asr,94,2105.17,2106.97
+089713-s404,,"How would you ask, who is learning Manx?","How would you ask, who is learning Manx?",en,2108.55,2110.92,asr,,2108.55,2110.92
+089713-s405,,quoi ta gynsagh gaelg,Quoi ta gynsagh Gaelg?,,2121.01,2122.87,asr,79,2121.01,2122.87
+089713-s406,,quoi ta gynsagh gaelg,Quoi ta gynsagh Gaelg?,,2124.17,2125.25,asr,87,2124.17,2125.25
+089713-s407,,How would you say Joanie's learning Manx?,How would you say Joanie's learning Manx?,en,2127.77,2129.78,asr,,2127.77,2129.78
+089713-s408,,ta jonee gynsagh gaelg,Ta Jonee gynsagh Gaelg?,,2142.21,2143.89,asr,90,2142.21,2143.89
+089713-s409,,ta jonee gynsagh gaelg,Ta Jonee gynsagh Gaelg.,,2145.00,2146.47,asr,86,2145.00,2146.47
+089713-s410,,Just say,Just say,en,2148.19,2148.79,asr,90,2148.19,2148.79
+089713-s411,,Joanie's Learning Banks in Douglas,Joanie's Learning Banks in Douglas,en,2149.73,2152.19,asr,,2149.73,2152.19
+089713-s412,,ta jonee gynsagh gaelg ayns doolish,Ta Jonee gynsagh Gaelg ayns Doolish.,,2159.41,2162.14,asr,92,2159.41,2162.14
+089713-s413,,ta jonee gynsagh gaelg ayns doolish,Ta Jonee gynsagh Gaelg ayns Doolish.,,2163.62,2165.61,asr,86,2163.62,2165.61
+089713-s414,,How would you say...,How would you say...,en,2167.56,2168.34,asr,,2167.56,2168.34
+089713-s415,,Joanie's learning Manx in Douglas.,Joanie's learning Manx in Douglas.,en,2169.05,2171.24,asr,,2169.05,2171.24
+089713-s416,,"She doesn't like Douglas, but she likes Manx.","She doesn't like Douglas, but she likes Manx.",en,2171.76,2174.30,asr,,2171.76,2174.30
+089713-s417,,ta jonee gynsagh gaelg ayns doolish,Ta Jonee gynsagh Gaelg ayns Doolish.,,2187.20,2190.02,asr,90,2187.20,2190.02
+089713-s418,,cha laik lhee doolish agh s'laik lhee gaelg,"Cha laik lhee Doolish, agh s'laik lhee Gaelg.",,2190.71,2193.83,asr,95,2190.71,2193.83
+089713-s419,,ta jonee gynsagh gaelg ayns doolish,Ta Jonee gynsagh Gaelg ayns Doolish.,,2195.33,2197.37,asr,89,2195.33,2197.37
+089713-s420,,cha laik lhee doolish agh s'laik lhee gaelg,"Cha laik lhee Doolish, agh s'laik lhee Gaelg.",,2197.40,2199.41,asr,96,2197.40,2199.41
+089713-s421,,How would you ask,How would you ask,en,2202.51,2203.47,asr,,2202.51,2203.47
+089713-s422,,What do you do?,What do you do?,en,2204.26,2205.07,asr,,2204.26,2205.07
+089713-s423,,cre t'ou jannoo,Cre t'ou jannoo?,,2212.84,2214.01,asr,80,2212.84,2214.01
+089713-s424,,cre t'ou jannoo,Cre t'ou jannoo?,,2215.00,2215.69,asr,94,2215.00,2215.69
+089713-s425,,"How would you ask, what do you do on Saturday?","How would you ask, what do you do on Saturday?",en,2218.45,2221.00,asr,,2218.45,2221.00
+089713-s426,,cre t'ou jannoo jesarn,Cre t'ou jannoo Jesarn,,2229.26,2231.12,asr,95,2229.26,2231.12
+089713-s427,,tou,tou?,,2232.36,2232.48,asr,39,2232.36,2232.48
+089713-s428,,jannoo jesarn,Jannoo Jesarn?,,2232.48,2233.41,asr,96,2232.48,2233.41
+089713-s429,,How would you answer...,How would you answer...,en,2235.26,2236.25,asr,,2235.26,2236.25
+089713-s430,,I eat gnocchi.,I eat gnocchi.,en,2237.03,2238.20,asr,,2237.03,2238.20
+089713-s431,,ta mee gee,"Ta mee gee,",,2245.17,2245.86,asr,77,2245.17,2245.86
+089713-s432,,ta mee gee noght,ta mee gee noght.,,2246.91,2247.60,asr,48,2246.91,2247.60
+089713-s433,,"How would you say, I eat gnocchi and watch Countdown?","How would you say, I eat gnocchi and watch Countdown?",en,2249.12,2252.57,asr,,2249.12,2252.57
+089713-s434,,ta mee gee as jeeaghyn er ceaut eu,Ta mee gee as jeeaghyn er ceaut eu.,,2263.04,2266.40,asr,82,2263.04,2266.40
+089713-s435,,ta mee gee as jeeaghyn er kione dou,Ta mee gee as jeeaghyn er kione dou.,,2267.84,2270.36,asr,84,2267.84,2270.36
+089713-s436,,eh,Eh.,,2272.23,2272.35,asr,53,2272.23,2272.35
+089713-s437,,I eat gnocchi and watch Countdown.,I eat gnocchi and watch Countdown.,en,2273.36,2276.00,asr,,2273.36,2276.00
+089713-s438,,What do you yourself do on Saturday?,What do you yourself do on Saturday?,en,2276.90,2278.49,asr,,2276.90,2278.49
+089713-s439,,ta mee gee as jeeaghyn er ceaut dou,"Ta mee gee, as jeeaghyn er ceaut dou.",,2290.02,2293.41,asr,82,2290.02,2293.41
+089713-s440,,cre t'ou hene jannoo jesarn,Cre t'ou hene jannoo Jesarn?,,2294.44,2296.30,asr,95,2294.44,2296.30
+089713-s441,,geayney oc ee as jeeaghyn er chount dou,"Geayney oc ee, as jeeaghyn er chount dou.",,2297.98,2299.99,asr,59,2297.98,2299.99
+089713-s442,,cre t'ou hene jannoo jesarn,Cre t'ou hene jannoo Jesarn?,,2300.53,2301.91,asr,84,2300.53,2301.91

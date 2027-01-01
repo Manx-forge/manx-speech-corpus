@@ -1,26 +1,43 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-010755046-001,,yeesey cooinee orrym,Yeesey. Cooinee orrym,2.02,4.84,asr,75,1.81,5.03
-010755046-002,,tra hig oo gys dty reeriaght,tra hig oo gys dty reeriaght,6.16,9.13,asr,75,5.95,9.35
-010755046-003,,yeesey cooinee orrym,"Yeesey, cooinee orrym",11.08,13.72,asr,83,10.87,13.88
-010755046-004,,tra hig oo gys dty reeriaght,tra hig oo gys dty reeriaght.,14.86,17.71,asr,90,14.62,17.93
-010755046-005,,yeesey coonee,Yeesey. Coonee,20.95,24.22,asr,36,20.74,24.41
-010755046-006,,tra hig oo gys yee,"tra hig oo gys Yee,",26.05,32.26,asr,63,25.84,32.81
-010755046-007,,tra hig oo gys veraaree agh yee,"tra hig oo gys veraaree. Agh Yee,",37.63,44.44,asr,60,37.42,44.45
-010755046-008,,cooinee orrym tra,"cooinee orrym, tra",46.51,49.81,asr,52,46.30,49.94
-010755046-009,,yeesey,Yeesey.,54.91,55.90,asr,46,54.70,57.32
-010755046-010,,sunny orrym tra hig,Sunny orrym tra hig.,58.00,61.42,asr,56,57.70,61.46
-010755046-011,,bannee yn chiarn my annym,"Bannee yn Chiarn, my annym",70.69,73.78,asr,89,63.04,74.06
-010755046-012,,as ennym casherick yee,as ennym casherick Yee.,75.01,78.07,asr,82,74.83,78.26
-010755046-013,,bannee yn chiarn my annym,"Bannee yn Chiarn, my annym",80.05,83.02,asr,95,79.81,83.21
-010755046-014,,ta leeideil mee gys y fea,ta leeideil mee gys y fea.,84.16,87.19,asr,82,83.95,87.38
-010755046-015,,bannee yn chiarn my annym as annym casheric yee bannee,"Bannee yn Chiarn, my annym as annym Casheric Yee. Bannee",90.19,103.24,asr,53,89.95,103.25
-010755046-016,,ta leeideil mee ga sy vea bannee yn chiarn,ta leeideil mee. Ga sy vea. Bannee yn Chiarn.,108.37,117.61,asr,51,108.16,117.86
-010755046-017,,as ta,As ta.,121.87,123.31,asr,78,121.87,134.69
-010755046-018,,ta mee gaase er ve,Ta mee gaase er ve.,135.55,138.31,asr,63,135.55,140.15
-010755046-019,,gowjee arraneyn-moyllee,"Gowjee arraneyn-moyllee,",145.12,147.76,asr,60,144.88,147.98
-010755046-020,,arraneyn gys y chiarn,arraneyn gys y Chiarn.,148.66,150.70,asr,87,148.48,150.95
-010755046-021,,arraneyn moddee arraneyn gys y chiarn,"Arraneyn moddee, arraneyn gys y Chiarn.",153.34,157.63,asr,90,153.13,157.82
-010755046-022,,bee arraneyn moyllee,Bee arraneyn moyllee,162.34,164.14,asr,41,162.16,165.56
-010755046-023,,er y chiarn gow-jee,er y Chiarn. Gow-jee,168.43,171.82,asr,54,168.43,171.95
-010755046-024,,chiarn gow-jee,"Chiarn, Gow-jee",178.54,181.66,asr,34,178.36,182.57
-010755046-025,,foddee arraneyn gys y chiarn gow-jee,foddee arraneyn gys y Chiarn. Gow-jee,184.36,191.47,asr,54,184.30,192.32
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+010755046-s001,Speaker 1,yeesey,Yeesey.,,2.05,2.83,asr,28,2.05,2.83
+010755046-s002,Speaker 1,cooinee orrym,Cooinee orrym,,3.70,4.84,asr,84,3.70,4.84
+010755046-s003,Speaker 1,tra hig oo gys dty reeriaght,tra hig oo gys dty reeriaght,,6.16,9.13,asr,72,6.16,9.13
+010755046-s004,Speaker 1,yeesey,Yeesey.,,11.11,11.80,asr,63,11.11,11.80
+010755046-s005,Speaker 1,cooinee orrym,Cooinee orrym,,12.71,13.70,asr,87,12.71,13.70
+010755046-s006,Speaker 1,tra hig oo gys dty reeriaght,tra hig oo gys dty reeriaght,,14.86,17.71,asr,85,14.86,17.71
+010755046-s007,Speaker 2,yeesey,Yeesey.,,20.95,21.89,asr,53,20.95,21.89
+010755046-s008,Speaker 2,cooinee orrym tra hig oo gys y ree,Cooinee orrym Tra hig oo gys y Ree.,,23.32,28.82,asr,58,23.32,28.82
+010755046-s009,Speaker 2,yeesey,Yeesey.,,31.91,32.92,asr,21,31.91,32.92
+010755046-s010,Speaker 2,cooinee orrym tra hig oo gys ferrariah,Cooinee orrym tra hig oo gys ferrariah,,34.99,40.48,asr,56,34.99,40.48
+010755046-s011,Speaker 2,yeesey,Yeesey.,,43.87,44.80,asr,53,43.87,44.80
+010755046-s012,Speaker 2,cooinee orrym tra hig oo gys y ree,Cooinee orrym tra hig oo gys y Ree.,,46.54,51.88,asr,56,46.54,51.88
+010755046-s013,Speaker 2,agh yeasey cooinee orrym,"Agh Yeasey, cooinee orrym",,53.83,59.08,asr,40,53.83,59.08
+010755046-s014,Speaker 2,tra hig oo gys,tra hig oo gys,,60.34,62.05,asr,68,60.34,62.05
+010755046-s015,Speaker 2,y ree,y Ree.,,63.25,63.58,asr,60,63.25,63.58
+010755046-s016,Speaker 2,agh,Agh,,64.21,64.30,asr,55,64.21,64.30
+010755046-s017,Speaker 1,bannee yn chiarn my annym,Bannee yn Chiarn my annym,,70.69,73.78,asr,84,70.69,73.78
+010755046-s018,Speaker 1,as ennym casherick,as ennym casherick.,,75.01,77.26,asr,78,75.01,77.26
+010755046-s019,Speaker 1,yee,"Yee,",,77.47,78.07,asr,96,77.47,78.07
+010755046-s020,Speaker 1,bannee yn chiarn my annym,Bannee yn Chiarn my annym,,80.05,82.99,asr,95,80.05,82.99
+010755046-s021,Speaker 1,ta leeideil mee gys fea,ta leeideil mee gys fea.,,84.16,87.19,asr,91,84.16,87.19
+010755046-s022,Speaker 2,bannee yn chiarn my anney,Bannee yn Chiarn my anney,,90.19,93.85,asr,58,90.19,93.85
+010755046-s023,Speaker 2,as ennym casherick,as ennym casherick.,,96.22,99.37,asr,33,96.22,99.37
+010755046-s024,Speaker 2,bannee yn chiarn my annym,Bannee yn Chiarn my annym,,102.72,106.53,asr,55,102.72,106.53
+010755046-s025,Speaker 2,ta leeideil mee,ta leeideil mee.,,108.38,110.36,asr,57,108.38,110.36
+010755046-s026,Speaker 2,ga sy vea,Ga sy vea.,,110.54,112.22,asr,34,110.54,112.22
+010755046-s027,Speaker 2,bannee yn chiarn my annym,Bannee yn Chiarn my annym,,115.67,119.36,asr,55,115.67,119.36
+010755046-s028,Speaker 2,as ennym casherick,as ennym casherick.,,121.97,124.58,asr,53,121.97,124.58
+010755046-s029,Speaker 2,yee,"Yee,",,125.59,126.77,asr,38,125.59,126.77
+010755046-s030,Speaker 2,bannee yn chiarn my annym,"Bannee yn Chiarn, my annym.",,128.50,132.19,asr,72,128.50,132.19
+010755046-s031,Speaker 2,ta leeideil mee gaase er ve,Ta leeideil mee gaase er ve.,,134.18,138.35,asr,55,134.18,138.35
+010755046-s032,Speaker 1,Gowjeearraneynmoddee,Gowjeearraneynmoddee,en,145.12,147.76,asr,15,145.12,147.76
+010755046-s033,Speaker 1,arraneyn gys y chiarn,arraneyn gys y Chiarn.,,148.65,150.72,asr,87,148.65,150.72
+010755046-s034,Speaker 1,gowjee arraneynmoddee,"Gowjee arraneynmoddee,",,152.23,154.81,asr,30,152.23,154.81
+010755046-s035,Speaker 1,arraneyn gys y chiarn,arraneyn gys y Chiarn.,,155.70,157.62,asr,94,155.70,157.62
+010755046-s036,Speaker 2,gowjee arraneyn moyllee,"Gowjee arraneyn, moyllee",,160.74,164.84,asr,34,160.74,164.84
+010755046-s037,Speaker 2,arraneyn gys y chiarn,arraneyn gys y Chiarn.,,167.28,169.07,asr,28,167.28,169.07
+010755046-s038,Speaker 2,gowjee arraneyn moyllee,"Gowjee arraneyn, moyllee",,170.75,174.06,asr,9,170.75,174.06
+010755046-s039,Speaker 2,arraneyn gys y chiarn,arraneyn gys y Chiarn.,,177.15,179.00,asr,45,177.15,179.00
+010755046-s040,Speaker 2,Goji Arenanmoli Arenangasachan,Goji Arenanmoli Arenangasachan,en,180.77,188.90,asr,,180.77,188.90
+010755046-s041,Speaker 2,Goji Arenanmoli,Goji Arenanmoli,en,190.52,193.40,asr,,190.52,193.40
+010755046-s042,Speaker 2,Arenangasachan,Arenangasachan,en,197.09,198.77,asr,,197.09,198.77

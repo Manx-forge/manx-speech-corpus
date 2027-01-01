@@ -1,23 +1,43 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-081717-001,,lessoon daa-yeig lesson quaiyl,lessoon daa-yeig. Lesson quaiyl,2.59,5.41,asr,88,2.35,5.63
-081717-002,,er yn boayrd,er yn Boayrd,6.43,9.37,asr,81,6.19,9.62
-081717-003,,er yn voayrd yn arran,er yn voayrd. Yn arran,10.78,13.72,asr,91,10.57,13.91
-081717-004,,yn bainney yn eeym,yn bainney yn eeym.,15.22,17.89,asr,90,14.98,18.11
-081717-005,,yn teh yn ushtey,Yn teh yn ushtey.,19.00,21.64,asr,88,18.79,21.86
-081717-006,,yn shugyr ta'n arran er yn voayrd,Yn shugyr. Ta'n arran er yn voayrd.,22.63,27.28,asr,87,22.39,27.47
-081717-007,,ta'n eeym er yn boayrd ta'n ushtey er yn boayrd,Ta'n eeym er yn boayrd. Ta'n ushtey er yn boayrd.,28.81,33.85,asr,78,28.60,34.04
-081717-008,,ta'n bainney er yn boayrd ta'n tey er yn boayrd,Ta'n bainney er yn boayrd. Ta'n tey er yn boayrd.,35.20,40.18,asr,75,34.99,40.37
-081717-009,,ta'n shugyr er yn boayrd vel yn bainney er yn boayrd foast,Ta'n shugyr er yn boayrd. Vel yn bainney er yn Boayrd foast?,41.50,47.56,asr,90,41.29,47.75
-081717-010,,cha nel arran er yn voayrd nish,Cha nel arran er yn voayrd nish.,49.39,51.67,asr,96,49.18,51.86
-081717-011,,t'ad er yn voayrd jeeagh ta'n raad sollagh shen er yn chishtey jeeagh,T'ad er yn voayrd. Jeeagh Ta'n raad sollagh shen er yn chishtey. Jeeagh,53.77,60.73,asr,95,53.53,60.95
-081717-012,,cha nel peiagh erbee er yn barroose,Cha nel peiagh erbee er yn barroose.,62.14,64.21,asr,91,61.90,64.43
-081717-013,,quoi ta ny greeishyn nish dy chooilley,Quoi ta ny greeishyn nish? Dy chooilley,66.22,70.24,asr,89,66.01,70.46
-081717-014,,dy chooilley red podjal,dy chooilley red podjal.,73.72,76.66,asr,91,73.48,76.88
-081717-015,,son shickyrys sy vodjal,Son shickyrys. Sy vodjal.,78.10,81.07,asr,85,77.89,81.29
-081717-016,,claare er yn chlaare,Claare er yn chlaare.,82.63,85.69,asr,92,82.42,85.91
-081717-017,,vel dagh ooilley red aalin nish,Vel dagh ooilley red aalin nish?,89.11,92.05,asr,96,88.87,92.24
-081717-018,,cha nel fys aym vel bainney as ta fer jeu,"Cha nel fys aym, Vel bainney as ta fer jeu?",94.27,97.96,asr,89,94.06,98.18
-081717-019,,ta as ta arran er yn claare,"Ta, As ta arran er yn claare",99.10,101.71,asr,74,98.86,101.90
-081717-020,,er yn eeym mie ta son shickyrys,"er yn eeym mie. Ta, Son shickyrys.",102.88,106.45,asr,63,102.67,106.67
-081717-021,,claare feer vie,Claare feer vie.,107.41,110.29,asr,84,107.23,110.51
-081717-022,,ta ta dagh ooilley red aalin boayrd nish,Ta. Ta dagh ooilley red aalin boayrd nish.,110.89,114.82,asr,86,110.68,115.04
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+081717-s001,Speaker 1,lessoon daa-yeig,lessoon daa-yeig.,,2.60,3.79,asr,92,2.60,3.79
+081717-s002,Speaker 1,lesson quaiyl,Lesson quaiyl.,mixed,4.52,5.42,asr,51,4.52,5.42
+081717-s003,Speaker 1,yn boayrd,Yn Boayrd,,8.59,9.37,asr,79,8.59,9.37
+081717-s004,Speaker 1,er yn voayrd,er yn voayrd.,,10.78,11.62,asr,56,10.78,11.62
+081717-s005,Speaker 1,yn arran,Yn arran,,13.09,13.72,asr,86,13.09,13.72
+081717-s006,Speaker 1,yn bainney,yn bainney,,15.22,16.00,asr,87,15.22,16.00
+081717-s007,Speaker 1,yn eeym,yn eeym.,,17.26,17.89,asr,58,17.26,17.89
+081717-s008,Speaker 1,yn ta,"Yn, ta",,19.02,19.68,asr,54,19.02,19.68
+081717-s009,Speaker 1,yn ushtey,yn ushtey,,20.92,21.64,asr,97,20.92,21.64
+081717-s010,Speaker 1,yn shugyr,yn shugyr.,,22.61,23.27,asr,82,22.61,23.27
+081717-s011,Speaker 1,ta'n arran er yn voayrd,Ta'n arran er yn voayrd.,,25.46,27.27,asr,94,25.46,27.27
+081717-s012,Speaker 1,ta'n eeym er yn voayrd,Ta'n eeym er yn voayrd.,,28.81,30.73,asr,82,28.81,30.73
+081717-s013,Speaker 1,ta'n ushtey er yn voayrd,Ta'n ushtey er yn voayrd.,,32.11,33.85,asr,69,32.11,33.85
+081717-s014,Speaker 1,ta'n bainney er yn boayrd,Ta'n bainney er yn boayrd.,,35.22,36.98,asr,79,35.22,36.98
+081717-s015,Speaker 1,ta'n ta er yn boayrd,"Ta'n ta, er yn boayrd.",,38.57,40.16,asr,80,38.57,40.16
+081717-s016,Speaker 1,ta'n shugyr er yn boayrd,Ta'n shugyr er yn boayrd.,,41.51,43.16,asr,79,41.51,43.16
+081717-s017,Speaker 1,vel yn bainney er yn boayrd foast,Vel yn bainney er yn boayrd foast?,,45.55,47.56,asr,92,45.55,47.56
+081717-s018,Speaker 1,cha nel arran er yn voayrd nish,Cha nel arran er yn voayrd nish.,,49.39,51.67,asr,97,49.39,51.67
+081717-s019,Speaker 1,t'ad er yn voayrd,T'ad er yn voayrd.,,53.76,54.72,asr,90,53.76,54.72
+081717-s020,Speaker 1,jeeagh,Jeeagh,,54.93,55.26,asr,91,54.93,55.26
+081717-s021,Speaker 1,ta'n raad sollagh shen er yn chishtey,Ta'n raad sollagh shen er yn chishtey.,,57.46,59.98,asr,93,57.46,59.98
+081717-s022,Speaker 1,jeeagh,Jeeagh.,,60.37,60.76,asr,86,60.37,60.76
+081717-s023,Speaker 1,cha nel peiagh erbee er yn barroose,Cha nel peiagh erbee er yn barroose.,,62.13,64.20,asr,82,62.13,64.20
+081717-s024,Speaker 1,quoi ta ny greeishyn nish,Quoi ta ny greeishyn nish?,,66.25,67.72,asr,94,66.25,67.72
+081717-s025,Speaker 1,dy chooilley,Dy chooilley,,69.61,70.24,asr,87,69.61,70.24
+081717-s026,Speaker 2,vummig,Vummig.,,71.70,72.27,asr,92,71.70,72.27
+081717-s027,Speaker 2,dy chooilley red,Dy chooilley red,,73.71,74.58,asr,97,73.71,74.58
+081717-s028,Speaker 2,podjal,podjal.,,76.17,76.65,asr,20,76.17,76.65
+081717-s029,Speaker 2,son shickyrys,Son shickyrys.,,78.13,79.12,asr,94,78.13,79.12
+081717-s030,Speaker 2,sy vodjal,Sy vodjal.,,80.34,81.06,asr,44,80.34,81.06
+081717-s031,Speaker 2,claare,Claare,,82.64,83.27,asr,80,82.64,83.27
+081717-s032,Speaker 2,er yn chlaare,er yn chlaare.,,84.74,85.70,asr,95,84.74,85.70
+081717-s033,Speaker 3,vel dagh ooilley red aalin buird nish,Vel dagh ooilley red aalin buird nish?,,89.11,92.05,asr,81,89.11,92.05
+081717-s034,Speaker 3,vummig,Vummig.,,92.26,92.62,asr,80,92.26,92.62
+081717-s035,Speaker 3,cha nel fys aym,Cha nel fys aym,,94.26,95.43,asr,92,94.26,95.43
+081717-s036,Speaker 3,vel bainney as ta fer jeu,Vel bainney as ta fer jeu?,,96.30,97.95,asr,75,96.30,97.95
+081717-s037,Speaker 3,ta as ta arran er yn claare,"Ta, As ta arran er yn claare.",,99.10,101.71,asr,90,99.10,101.71
+081717-s038,Speaker 3,vel yn eeym ain,Vel yn eeym ain?,,102.85,103.99,asr,17,102.85,103.99
+081717-s039,Speaker 3,ta son shickyrys t'eh er yn claare,"Ta, son shickyrys, t'eh er yn claare.",,105.08,107.99,asr,93,105.08,107.99
+081717-s040,Speaker 3,t'eh feer vie,T'eh feer vie.,,109.11,110.31,asr,76,109.11,110.31
+081717-s041,Speaker 3,ta,Ta.,,110.89,111.28,asr,97,110.89,111.28
+081717-s042,Speaker 3,ta dagh ooilley red aalin boayrd nish,Ta dagh ooilley red aalin boayrd nish.,,111.79,114.82,asr,84,111.79,114.82

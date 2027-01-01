@@ -1,26 +1,69 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-082111-001,,va see yn vooar,va see yn vooar,4.30,6.61,asr,71,4.09,6.83
-082111-002,,the sea wave tan,The Sea Wave tan,7.27,13.00,asr,57,7.06,13.19
-082111-003,,with trie shoh trie shoh,with trie shoh. Trie shoh.,13.78,20.05,asr,64,13.54,20.27
-082111-004,,carrick rock carrick,Carrick. Rock. Carrick.,22.24,25.21,asr,66,22.00,25.43
-082111-005,,rock shillee,Rock. Shillee,25.90,29.17,asr,74,25.69,29.36
-082111-006,,shingoil shillee singal,shingoil. Shillee singal.,29.98,32.89,asr,77,29.77,33.14
-082111-007,,geinnagh sand geinnagh sand,Geinnagh Sand geinnagh. Sand,35.08,39.52,asr,89,34.84,39.71
-082111-008,,geinnagh gharroo brebbal geinnagh gharroo brebbal,geinnagh gharroo. Brebbal geinnagh gharroo. Brebbal,42.43,47.71,asr,86,42.19,47.93
-082111-009,,famlagh famlaghey served,Famlagh. Famlaghey served.,49.87,53.92,asr,73,49.66,54.14
-082111-010,,shlig shoh shlig,"Shlig shoh, shlig",55.84,58.69,asr,78,55.60,58.88
-082111-011,,shenn mooitchooragh,shenn Mooitchooragh.,59.47,62.62,asr,59,59.26,62.63
-082111-012,,mooirchooraghyn this wood,Mooirchooraghyn. This wood.,65.38,67.63,asr,72,65.17,67.82
-082111-013,,ushtey water ushtey,"Ushtey water, Ushtey",68.35,71.41,asr,95,68.11,71.63
-082111-014,,water water eeast,water water. Eeast.,72.13,74.65,asr,37,71.89,74.84
-082111-015,,fish eeast fish,Fish eeast. Fish.,75.55,78.16,asr,80,75.28,78.38
-082111-016,,baatey boat baatey,Baatey boat. Baatey,80.11,82.90,asr,68,79.90,83.09
-082111-017,,boat long ship lhong ship,"boat long ship Lhong ship,",83.68,88.87,asr,79,83.47,89.18
-082111-018,,lhong vree staying ship lhong vree,lhong vree. Staying ship lhong vree.,89.71,93.61,asr,85,89.50,93.83
-082111-019,,steem ship ad,Steem Ship ad,94.21,97.15,asr,47,94.00,97.58
-082111-020,,cost department art cost department,Cost Department. Art cost Department,98.59,104.65,asr,73,98.38,104.87
-082111-021,,oor cruinney horrison,Oor cruinney. Horrison,107.56,110.38,asr,56,107.32,110.60
-082111-022,,cruinnag harrison eeasteyr fisherman,Cruinnag Harrison. Eeasteyr Fisherman.,111.22,116.32,asr,76,111.01,116.54
-082111-023,,eeasteyragh fisherman shiaulteyr sealal shiaulteyr seyrey skeddan,Eeasteyragh Fisherman. Shiaulteyr sealal. Shiaulteyr seyrey Skeddan.,117.10,125.02,asr,72,116.89,125.09
-082111-024,,herring skeddan herring ro,Herring skeddan. Herring ro.,125.65,128.98,asr,92,125.41,129.17
-082111-025,,scallop roagan scallop,Scallop. Roagan. Scallop,130.69,134.05,asr,68,130.48,134.27
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+082111-s001,Speaker 1,yn voir,yn voir.,,2.82,3.81,asr,40,2.82,3.81
+082111-s002,Speaker 1,The see,The see,en,4.35,5.13,asr,60,4.35,5.13
+082111-s003,Speaker 2,un vooar dy see,Un vooar dy see,,5.89,7.87,asr,65,5.89,7.87
+082111-s004,Speaker 1,tayrn wave,Tayrn Wave.,mixed,9.72,11.82,asr,56,9.72,11.82
+082111-s005,Speaker 2,Tonn Wave.,Tonn Wave.,en,12.55,14.29,asr,80,12.55,14.29
+082111-s006,Speaker 1,traie,Traie.,,16.03,16.81,asr,59,16.03,16.81
+082111-s007,Speaker 1,shoh,Shoh,,17.38,18.04,asr,70,17.38,18.04
+082111-s008,Speaker 2,straih,Straih.,,18.48,19.17,asr,47,18.48,19.17
+082111-s009,Speaker 2,shoh,Shoh,,19.44,20.04,asr,96,19.44,20.04
+082111-s010,Speaker 1,carrad,Carrad.,,22.21,22.63,asr,10,22.21,22.63
+082111-s011,Speaker 1,rock,Rock.,,23.64,24.15,asr,63,23.64,24.15
+082111-s012,Speaker 2,carrick,Carrick.,,24.65,25.22,asr,49,24.65,25.22
+082111-s013,Speaker 1,rock,Rock.,,25.90,26.29,asr,68,25.90,26.29
+082111-s014,Speaker 1,shillee,Shillee,,28.40,29.15,asr,33,28.40,29.15
+082111-s015,Speaker 1,shingoil.,shingoil.,en,29.99,30.80,asr,39,29.99,30.80
+082111-s016,Speaker 2,Shillee Singyl.,Shillee Singyl.,en,31.08,32.88,asr,70,31.08,32.88
+082111-s017,Speaker 1,geinnagh,Geinnagh.,,35.11,36.04,asr,57,35.11,36.04
+082111-s018,Speaker 1,sand,Sand,,36.64,37.06,asr,64,36.64,37.06
+082111-s019,Speaker 2,geinnagh,Geinnagh.,,37.81,38.47,asr,87,37.81,38.47
+082111-s020,Speaker 2,sand,Sand,,38.95,39.49,asr,96,38.95,39.49
+082111-s021,Speaker 1,geinnagh,Geinnagh.,,42.43,43.12,asr,95,42.43,43.12
+082111-s022,Speaker 1,cherroo,Cherroo.,,43.24,43.87,asr,62,43.24,43.87
+082111-s023,Speaker 1,Bravo.,Bravo.,en,44.71,45.31,asr,74,44.71,45.31
+082111-s024,Speaker 2,geinnagh harroo,Geinnagh harroo.,,45.85,46.96,asr,69,45.85,46.96
+082111-s025,Speaker 2,grobbal,Grobbal.,,47.29,47.74,asr,63,47.29,47.74
+082111-s026,Speaker 1,famlagh seaweed,Famlagh Seaweed.,,49.90,51.85,asr,52,49.90,51.85
+082111-s027,Speaker 2,famlagh seaweed,Famlagh Seaweed,mixed,52.15,53.92,asr,91,52.15,53.92
+082111-s028,Speaker 1,shlig,Shlig,,55.84,56.50,asr,30,55.84,56.50
+082111-s029,Speaker 1,shayll,shayll.,mixed,57.27,57.87,asr,33,57.27,57.87
+082111-s030,Speaker 2,shlig,Shlig,,58.17,58.68,asr,80,58.17,58.68
+082111-s031,Speaker 2,shen,shen.,,59.48,59.81,asr,57,59.48,59.81
+082111-s032,Speaker 1,mooirchooraghyn,Mooirchooraghyn,,61.67,62.76,asr,80,61.67,62.76
+082111-s033,Speaker 1,Driftwood.,Driftwood.,en,64.11,64.83,asr,23,64.11,64.83
+082111-s034,Speaker 2,mooirchooraghyndriftwood,Mooirchooraghyndriftwood,,65.37,67.62,asr,40,65.37,67.62
+082111-s035,Speaker 1,ushtey water,Ushtey Water.,,68.34,70.41,asr,93,68.34,70.41
+082111-s036,Speaker 2,ushtey,Ushtey,,70.80,71.40,asr,86,70.80,71.40
+082111-s037,Speaker 2,Water.,Water.,en,72.12,72.54,asr,,72.12,72.54
+082111-s038,Speaker 1,eeast,Eeast.,,74.04,74.64,asr,59,74.04,74.64
+082111-s039,Speaker 1,Fish,Fish,en,75.64,76.21,asr,57,75.64,76.21
+082111-s040,Speaker 2,Yeast.,Yeast.,en,76.59,77.16,asr,,76.59,77.16
+082111-s041,Speaker 2,Fish.,Fish.,en,77.70,78.15,asr,,77.70,78.15
+082111-s042,Speaker 1,baatey boat,Baatey boat.,,80.14,81.79,asr,50,80.14,81.79
+082111-s043,Speaker 2,baatey boat,Baatey boat.,,82.36,84.04,asr,86,82.36,84.04
+082111-s044,Speaker 1,lhong ship,Lhong ship.,mixed,85.42,87.19,asr,93,85.42,87.19
+082111-s045,Speaker 2,lhong ship,Lhong ship.,mixed,87.54,88.89,asr,86,87.54,88.89
+082111-s046,Speaker 1,lhong vree,Lhong vree.,,89.72,90.83,asr,78,89.72,90.83
+082111-s047,Speaker 1,Staying,Staying,en,91.43,92.12,asr,86,91.43,92.12
+082111-s048,Speaker 2,lhong vree,Lhong vree.,,92.78,93.61,asr,72,92.78,93.61
+082111-s049,Speaker 2,Steamship.,Steamship.,en,94.23,94.95,asr,,94.23,94.95
+082111-s050,Speaker 1,Coast District,Coast District,en,98.59,100.18,asr,,98.59,100.18
+082111-s051,Speaker 1,oridan,Oridan.,,100.71,101.40,asr,10,100.71,101.40
+082111-s052,Speaker 2,Art.,Art.,en,102.14,102.62,asr,,102.14,102.62
+082111-s053,Speaker 2,Coast District Region,Coast District Region,en,103.32,105.63,asr,,103.32,105.63
+082111-s054,Speaker 1,oor cruinney,Oor cruinney.,,107.56,108.82,asr,14,107.56,108.82
+082111-s055,Speaker 1,Horrison,Horrison,en,109.52,110.39,asr,20,109.52,110.39
+082111-s056,Speaker 2,Oirchruinney Horizyn.,Oirchruinney Horizyn.,en,110.63,113.00,asr,26,110.63,113.00
+082111-s057,Speaker 1,eeasteyr fisherman,Eeasteyr Fisherman.,,114.36,116.31,asr,80,114.36,116.31
+082111-s058,Speaker 2,Eeasteyragh Fisherman.,Eeasteyragh Fisherman.,en,117.11,118.91,asr,64,117.11,118.91
+082111-s059,Speaker 1,shiaulteyr sealal,Shiaulteyr Sealal.,mixed,119.51,121.64,asr,82,119.51,121.64
+082111-s060,Speaker 2,Shiaulteyr Sailor,Shiaulteyr Sailor,en,122.05,123.97,asr,50,122.05,123.97
+082111-s061,Speaker 1,skeddan,Skeddan.,,124.32,125.01,asr,59,124.32,125.01
+082111-s062,Speaker 1,herring,Herring,,125.64,126.18,asr,77,125.64,126.18
+082111-s063,Speaker 2,skeddan,Skeddan.,,126.32,126.95,asr,93,126.32,126.95
+082111-s064,Speaker 2,herring,Herring,,127.79,128.21,asr,81,127.79,128.21
+082111-s065,Speaker 1,roagan,Roagan.,,128.58,129.39,asr,55,128.58,129.39
+082111-s066,Speaker 1,Scallop.,Scallop.,en,130.69,131.29,asr,63,130.69,131.29
+082111-s067,Speaker 2,roagan,Roagan.,,132.30,132.99,asr,79,132.30,132.99
+082111-s068,Speaker 2,Scallop.,Scallop.,en,133.50,134.07,asr,24,133.50,134.07

@@ -1,21 +1,74 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-083142-001,,by vie lhiat bainney cha by vie nagh by vie lhiat,"By vie lhiat bainney? Cha by vie, nagh by vie lhiat?",0.64,3.97,asr,95,0.40,4.16
-083142-002,,cha by vie bare lhiam soo mess,Cha by vie. Bare lhiam soo mess.,4.30,6.55,asr,90,4.30,6.77
-083142-003,,balley ny bainney bare lhiam as uss hene,Balley ny Bainney. Bare lhiam as uss hene.,7.48,10.45,asr,95,7.27,10.67
-083142-004,,bare lhiam bainney cre'n fa cha mie lhiam soo-mess,Bare lhiam bainney. Cre'n fa Cha mie lhiam soo-mess?,10.99,14.80,asr,91,10.78,14.99
-083142-005,,by vie lhiat juan goll by vie,By vie lhiat Juan Goll. By vie,16.36,18.46,asr,89,16.12,18.68
-083142-006,,cloie goll by vie lhiam lhiat cloie golf ny criggad bare lhiam cloie criggad as juan,cloie goll. By vie lhiam lhiat. Cloie golf ny Criggad? Bare lhiam. Cloie Criggad. As Juan.,19.27,24.91,asr,95,18.85,25.13
-083142-007,,baillish cloie golf as nish mie lhiat purt le moirrey s'mie,Baillish. Cloie golf. As nish. Mie lhiat. Purt le Moirrey. S'mie,25.48,30.49,asr,91,25.27,30.74
-083142-008,,cummal ayns colby c'ren fa well share lhiam colby,cummal ayns Colby. C'ren fa? Well share lhiam Colby.,31.84,35.74,asr,95,31.39,35.96
-083142-009,,cha nhare lhiam colby bare lhiat cummal ayns purt le moirrey bare lhiam,Cha nhare lhiam Colby. Bare lhiat cummal ayns Purt le Moirrey. Bare lhiam.,36.34,40.27,asr,94,36.13,40.49
-083142-010,,by vie lhiat yn dooinney caffee bare lesh t'eh feer vie as uss hene bare lhiam caffee my saillt lesh shugyr shen eh bare lhiam caffee lesh shugyr as yn dooinney bare lesh,"By vie lhiat Yn dooinney. Caffee? Bare lesh, t'eh feer vie as uss hene. Bare lhiam caffee my saillt. Lesh shugyr. Shen eh. Bare lhiam caffee lesh shugyr, as yn dooinney. Bare lesh",43.63,54.22,asr,90,43.63,54.44
-083142-011,,lesh shugyr by vie lhiat cummal ayns colby cha by vie as voghree by vie lhee cummal ayns colby,lesh shugyr. By vie lhiat cummal ayns Colby. Cha by vie as voghree. By vie lhee cummal ayns Colby.,54.07,61.93,asr,91,54.04,62.15
-083142-012,,by vie agh bare lhee ballabeg cha mie lhiam colby ny valley-beg mish noadyr,"By vie, agh bare lhee ballabeg. Cha mie lhiam Colby ny valley-beg. Mish noadyr.",62.65,67.96,asr,94,62.41,68.18
-083142-013,,bare lhiam cummal ayns doolish as mish,Bare lhiam cummal ayns Doolish as mish.,68.80,71.05,asr,95,68.56,71.24
-083142-014,,cre bare lhiat jannoo mairagh bare lhiam cloie golf,"Cre bare lhiat jannoo mairagh? Bare lhiam, cloie golf.",73.12,76.33,asr,91,72.88,76.61
-083142-015,,cre bare lhiat jannoo jedoonee bare lhiam shooyl,Cre bare lhiat jannoo Jedoonee? Bare lhiam shooyl,77.35,80.17,asr,95,77.11,80.42
-083142-016,,nagh bare lhiat cloie golf jedoonee as uss hene s'mie lhiam shooyl jedoonee feer vie s'mie lhiam shooyl agh bare lhiam cloie golf jedoonee,"Nagh bare lhiat? Cloie golf Jedoonee as uss hene? S'mie lhiam shooyl Jedoonee Feer vie. S'mie lhiam shooyl, agh bare lhiam cloie golf Jedoonee.",80.74,89.89,asr,96,80.53,90.11
-083142-017,,lhiat goll dys rhumsaa mairagh c'raad,Lhiat goll dys Rhumsaa mairagh? C'raad,91.96,95.29,asr,84,91.93,95.51
-083142-018,,bare lhiam goll dys doolish c'ren fa cha mie lhiam rhumsaa nagh mie,bare lhiam goll dys Doolish? C'ren fa? Cha mie lhiam Rhumsaa nagh mie?,96.46,100.63,asr,93,96.22,100.88
-083142-019,,by vie lhiat yuan cloie bluckan-coshey by vie lesh as uss hene bare lhiam shappal,By vie lhiat? Yuan? Cloie bluckan-coshey? By vie lesh as uss hene. Bare lhiam shappal,104.14,109.00,asr,94,103.93,109.19
-083142-020,,lhiat shappal ny cloie bluckan-coshey share lhiam shappal agh share lhiat yuan bluckan-coshey,"lhiat. Shappal ny cloie Bluckan-coshey. Share lhiam shappal, agh share lhiat. Yuan Bluckan-coshey.",109.87,114.94,asr,94,109.66,115.16
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+083142-s001,,by vie lhiat,By vie lhiat?,,0.64,1.12,asr,96,0.64,1.12
+083142-s002,,bainney,Bainney?,,1.12,1.66,asr,96,1.12,1.66
+083142-s003,,cha by vie nagh by vie lhiat,"Cha by vie, nagh by vie lhiat.",,1.96,3.94,asr,97,1.96,3.94
+083142-s004,,cha by vie,Cha by vie.,,4.36,5.02,asr,94,4.36,5.02
+083142-s005,,bare lhiam soo mess,Bare lhiam Soo mess.,,5.32,6.55,asr,89,5.32,6.55
+083142-s006,,balley,Balley.,,7.47,7.77,asr,97,7.47,7.77
+083142-s007,,soo-mess ny bainney,Soo-mess ny bainney.,,7.77,8.94,asr,93,7.77,8.94
+083142-s008,,bare lhiam as uss hene,Bare lhiam as uss hene.,,9.27,10.50,asr,97,9.27,10.50
+083142-s009,,bare lhiam bainney,Bare lhiam bainney.,,11.01,11.97,asr,96,11.01,11.97
+083142-s010,,c'ren fa,C'ren fa?,,12.33,13.08,asr,77,12.33,13.08
+083142-s011,,cha mie lhiam soo-mess,"Cha mie lhiam, soo-mess?",,13.47,14.79,asr,93,13.47,14.79
+083142-s012,,by vie lhiat,By vie lhiat?,,16.36,16.82,asr,64,16.36,16.82
+083142-s013,,juan,Juan.,,16.82,17.09,asr,96,16.82,17.09
+083142-s014,,cloie golf,Cloie golf.,,17.09,17.66,asr,90,17.09,17.66
+083142-s015,,by vie,By vie.,,17.95,18.46,asr,90,17.95,18.46
+083142-s016,,by vie lhiat,By vie lhiat.,,18.82,19.27,asr,85,18.82,19.27
+083142-s017,,cloie golf,Cloie golf.,,19.27,19.79,asr,92,19.27,19.79
+083142-s018,,by vie lhiam,By vie lhiam,,20.11,20.71,asr,95,20.11,20.71
+083142-s019,,ooilley,ooilley.,,21.42,21.72,asr,45,21.42,21.72
+083142-s020,,cloie golf ny criggad,Cloie golf ny Criggad.,,21.72,22.77,asr,96,21.72,22.77
+083142-s021,,bare lhiam,Bare lhiam.,,23.07,23.43,asr,94,23.07,23.43
+083142-s022,,cloie criggad,Cloie Criggad.,,23.43,24.15,asr,96,23.43,24.15
+083142-s023,,as juan,As Juan.,,24.42,24.93,asr,97,24.42,24.93
+083142-s024,,Ballish.,Ballish.,en,25.50,25.82,asr,61,25.50,25.82
+083142-s025,,cloie golf,Cloie golf.,,25.86,26.45,asr,96,25.86,26.45
+083142-s026,,as nish,As nish.,,26.73,27.23,asr,88,26.73,27.23
+083142-s027,,mie lhiat,Mie lhiat.,,28.64,28.97,asr,80,28.64,28.97
+083142-s028,,purt le moirrey,Purt le Moirrey.,,28.97,29.66,asr,95,28.97,29.66
+083142-s029,,s'mie,S'mie,,29.84,30.47,asr,87,29.84,30.47
+083142-s030,,cummal ayns colby,cummal ayns Colby.,,31.84,32.69,asr,96,31.84,32.69
+083142-s031,,c'ren fa,C'ren fa?,,33.91,34.45,asr,92,33.91,34.45
+083142-s032,,well share lhiam colby,Well share lhiam Colby.,,34.66,35.74,asr,96,34.66,35.74
+083142-s033,,cha nhare lhiam colby,Cha nhare lhiam Colby.,,36.33,37.47,asr,94,36.33,37.47
+083142-s034,,bare lhiat cummal ayns purt le moirrey,Bare lhiat cummal ayns Purt le Moirrey.,,38.01,39.45,asr,95,38.01,39.45
+083142-s035,,bare lhiam,Bare lhiam.,,39.78,40.29,asr,94,39.78,40.29
+083142-s036,,by vie lhiat yn dooinney,By vie lhiat yn dooinney?,,43.59,44.45,asr,86,43.59,44.45
+083142-s037,,caffee,Caffee?,,44.45,44.91,asr,96,44.45,44.91
+083142-s038,,bare lesh tey feer vie as uss hene,"Bare lesh tey, feer vie as uss hene.",,45.33,47.52,asr,92,45.33,47.52
+083142-s039,,bare lhiam caffee my saillt,Bare lhiam caffee my saillt.,,47.88,49.20,asr,96,47.88,49.20
+083142-s040,,lesh shugyr shen eh,"Lesh shugyr, Shen eh.",,49.59,50.81,asr,97,49.59,50.81
+083142-s041,,bare lhiam caffee lesh shugyr as yn dooinney,"Bare lhiam caffee lesh shugyr, as yn dooinney.",,50.97,53.45,asr,96,50.97,53.45
+083142-s042,,bare lesh tey gyn shugyr,Bare lesh tey gyn shugyr.,,53.76,55.38,asr,80,53.76,55.38
+083142-s043,,by vie lhiat cummal ayns colby,By vie lhiat cummal ayns Colby.,,57.09,58.34,asr,93,57.09,58.34
+083142-s044,,cha by vie as voghree,Cha by vie as voghree.,,58.73,60.45,asr,88,58.73,60.45
+083142-s045,,by vie lhee cummal ayns colby,By vie lhee cummal ayns Colby.,,60.62,61.95,asr,97,60.62,61.95
+083142-s046,,by vie agh bare lhee ballabeg,"By vie, agh bare lhee ballabeg.",,62.64,64.71,asr,94,62.64,64.71
+083142-s047,,cha mie lhiam colby ny valley-beg,Cha mie lhiam Colby ny valley-beg.,,65.22,67.08,asr,88,65.22,67.08
+083142-s048,,mish noadyr,Mish noadyr.,,67.23,67.95,asr,96,67.23,67.95
+083142-s049,,illiam cummal ayns doolish as mish,Illiam cummal ayns Doolish as mish.,,68.93,71.06,asr,86,68.93,71.06
+083142-s050,,cre bare lhiat jannoo mairagh,Cre bare lhiat jannoo mairagh?,,73.11,74.49,asr,93,73.11,74.49
+083142-s051,,bare lhiam cloie golf,"Bare lhiam, cloie golf.",,75.38,76.34,asr,94,75.38,76.34
+083142-s052,,cre bare lhiat jannoo jedoonee,Cre bare lhiat jannoo Jedoonee?,,77.36,78.77,asr,96,77.36,78.77
+083142-s053,,bare lhiam shooyl,"Bare lhiam shooyl,",,79.19,80.17,asr,93,79.19,80.17
+083142-s054,,nagh bare lhiat,Nagh bare lhiat?,,80.74,81.40,asr,95,80.74,81.40
+083142-s055,,cloie golf jedoonee,Cloie golf Jedoonee,,81.43,82.57,asr,96,81.43,82.57
+083142-s056,,as uss hene,as uss hene.,,83.62,84.28,asr,97,83.62,84.28
+083142-s057,,s'mie lhiam shooyl jedoonee,"S'mie lhiam, shooyl Jedoonee.",,84.61,85.99,asr,97,84.61,85.99
+083142-s058,,feer vie,Feer vie.,,86.23,86.77,asr,96,86.23,86.77
+083142-s059,,s'mie lhiam shooyl agh bare lhiam cloie golf jedoonee,"S'mie lhiam shooyl, agh bare lhiam, cloie golf Jedoonee.",,87.22,89.89,asr,97,87.22,89.89
+083142-s060,,bare lhiat goll dys rhumsaa mairagh,Bare lhiat goll dys Rhumsaa mairagh?,,91.78,93.49,asr,79,91.78,93.49
+083142-s061,,cha baare,Cha baare.,,93.79,94.24,asr,52,93.79,94.24
+083142-s062,,c'raad buird lhiat goll,C'raad buird lhiat goll?,,95.09,96.08,asr,66,95.09,96.08
+083142-s063,,bare lhiam goll dys doolish,Bare lhiam goll dys Doolish.,,96.44,97.82,asr,93,96.44,97.82
+083142-s064,,c'ren fa,C'ren fa?,,97.91,98.45,asr,72,97.91,98.45
+083142-s065,,cha mie lhiam rhumsaa nagh mie,"Cha mie lhiam, Rhumsaa Nagh mie?",,98.81,100.64,asr,96,98.81,100.64
+083142-s066,,by vie lhiat,By vie lhiat?,,104.14,104.68,asr,83,104.14,104.68
+083142-s067,,yuan,Yuan?,,104.74,105.04,asr,96,104.74,105.04
+083142-s068,,cloie bluckancoshey,Cloie Bluckancoshey?,,105.04,106.15,asr,68,105.04,106.15
+083142-s069,,by vie lesh as uss hene,By vie lesh as uss hene.,,106.30,107.86,asr,95,106.30,107.86
+083142-s070,,bare lhiam shappal,Bare lhiam shappal.,,108.13,109.00,asr,95,108.13,109.00
+083142-s071,,nhare lhiat shappal ny cloie bluckancoshey,"Nhare lhiat, Shappal ny cloie Bluckancoshey.",,109.67,111.62,asr,88,109.67,111.62
+083142-s072,,share lhiam shappal agh share lhiat,"Share lhiam shappal, agh share lhiat.",,111.77,113.63,asr,96,111.77,113.63
+083142-s073,,yuan bluckancoshey,Yuan Bluckancoshey.,,113.75,114.95,asr,71,113.75,114.95

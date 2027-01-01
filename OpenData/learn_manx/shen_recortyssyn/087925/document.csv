@@ -1,18 +1,39 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-087925-001,,cheayll mee yn naight riyr cheayll mee yn naight riyr,Cheayll mee yn naight riyr. Cheayll mee yn naight riyr.,9.67,14.02,asr,95,9.46,14.27
-087925-002,,yesterday yesterday geayll oo yn naight jea,"Yesterday, yesterday. Geayll oo yn naight jea?",16.24,25.51,asr,93,16.03,25.73
-087925-003,,geayll oo yn naight jea rooghys in douglas,Geayll oo yn naight jea? Rooghys in Douglas,26.11,31.51,asr,84,25.87,31.70
-087925-004,,james dyn hear the roaghys in douglas,James. Dyn hear the roaghys in Douglas.,35.68,38.41,asr,55,35.47,38.63
-087925-005,,cha geayll james yn ronneeaght ayns doolish,Cha geayll James yn ronneeaght ayns Doolish.,38.98,41.80,asr,92,38.77,41.99
-087925-006,,cha geayll james yn ronneeaght ayns doolish,Cha geayll James yn ronneeaght ayns Doolish,42.31,45.07,asr,89,42.10,45.29
-087925-007,,gys john john,gys John John.,45.79,52.42,asr,36,45.55,52.64
-087925-008,,nagh geayll oo john nagh geayll oo john,Nagh geayll oo John? Nagh geayll oo John?,52.99,56.08,asr,88,52.78,56.30
-087925-009,,cha daink john ny valley riyr cha daink john ny valley riyr,Cha daink John ny valley riyr. Cha daink John ny valley riyr.,59.59,63.40,asr,93,59.38,63.62
-087925-010,,bunnys daink oo dy valley ayns taksee,Bunnys. Daink oo dy valley ayns taksee.,65.02,75.55,asr,88,65.02,75.77
-087925-011,,daink oo dy valley ayns taksee ginsh,Daink oo dy valley ayns taksee ginsh,76.15,79.21,asr,85,75.91,79.40
-087925-012,,drank drunk nagh daink oo dy valley scooyrit,drank drunk? Nagh daink oo dy valley scooyrit?,79.78,88.48,asr,92,79.60,88.67
-087925-013,,nagh daink oo dy valley scooyrit come back,Nagh daink oo dy valley scooyrit? Come back.,89.08,93.28,asr,93,88.87,93.50
-087925-014,,cum back cre'n traa haink oo erash,Cum back. Cre'n traa haink oo erash?,98.71,101.98,asr,86,98.50,102.17
-087925-015,,cre'n traa haink oo erash day,Cre'n traa haink oo erash? Day,102.49,106.48,asr,80,102.49,106.64
-087925-016,,monney bout come on about,monney bout? Come on about?,106.93,113.53,asr,71,106.87,113.75
-087925-017,,cre'n laa haink oo er y vaatey cre'n laa haink oo er y vaatey,Cre'n laa haink oo er y vaatey? Cre'n laa haink oo er y vaatey?,114.10,118.36,asr,95,113.86,118.55
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+087925-s001,,I heard the news last night.,I heard the news last night.,en,1.47,3.33,asr,,1.47,3.33
+087925-s002,,I heard the news last night.,I heard the news last night.,en,7.07,9.14,asr,61,7.07,9.14
+087925-s003,,cheayll mee yn naight riyr,Cheayll mee yn naight riyr.,,9.68,11.51,asr,96,9.68,11.51
+087925-s004,,cheayll mee yn naight riyr,Cheayll mee yn naight riyr.,,12.05,14.03,asr,96,12.05,14.03
+087925-s005,,Did you hear the news yesterday?,Did you hear the news yesterday?,en,15.08,16.94,asr,,15.08,16.94
+087925-s006,,dy diu,Dy diu?,,21.46,21.88,asr,54,21.46,21.88
+087925-s007,,Here the news yesterday.,Here the news yesterday.,en,21.88,23.41,asr,52,21.88,23.41
+087925-s008,,geayll oo yn naight jea,Geayll oo yn naight jea.,,23.92,25.51,asr,93,23.92,25.51
+087925-s009,,geayll oo yn naight jea,Geayll oo yn naight jea.,,26.11,27.77,asr,94,26.11,27.77
+087925-s010,,James didn't hear the raucous in Douglas.,James didn't hear the raucous in Douglas.,en,28.98,31.50,asr,,28.98,31.50
+087925-s011,,James didn't hear the raucous in Douglas.,James didn't hear the raucous in Douglas.,en,35.67,38.40,asr,,35.67,38.40
+087925-s012,,cha geayll james yn ronnyacht ayns doolish,Cha geayll James yn Ronnyacht ayns Doolish.,,38.97,41.79,asr,96,38.97,41.79
+087925-s013,,cha geayll james yn ronneeaght ayns doolish,Cha geayll James yn ronneeaght ayns Doolish.,,42.30,45.06,asr,93,42.30,45.06
+087925-s014,,Didn't you hear John?,Didn't you hear John?,en,45.81,46.92,asr,,45.81,46.92
+087925-s015,,Didn't you hear John?,Didn't you hear John?,en,51.13,52.39,asr,,51.13,52.39
+087925-s016,,nagh geayll oo john,Nagh geayll oo John?,,52.98,54.24,asr,91,52.98,54.24
+087925-s017,,nagh geayll oo,Nagh geayll oo?,,54.75,55.59,asr,95,54.75,55.59
+087925-s018,,john,John?,,55.59,56.07,asr,78,55.59,56.07
+087925-s019,,John didn't come home last night.,John didn't come home last night.,en,57.25,59.20,asr,,57.25,59.20
+087925-s020,,cha daink john the valyria,Cha daink John the Valyria.,mixed,59.59,61.27,asr,96,59.59,61.27
+087925-s021,,cha daink john the valyria,Cha daink John the Valyria.,mixed,61.57,63.37,asr,96,61.57,63.37
+087925-s022,,Did you come home in a taxi?,Did you come home in a taxi?,en,64.32,65.64,asr,,64.32,65.64
+087925-s023,,Did you come home in a taxi?,Did you come home in a taxi?,en,71.92,73.27,asr,,71.92,73.27
+087925-s024,,"Thank you, the Valerian's taxi.","Thank you, the Valerian's taxi.",en,73.93,75.28,asr,,73.93,75.28
+087925-s025,,daink oo dy valley ayns taksee,Daink oo dy valley ayns taksee?,,76.15,77.80,asr,90,76.15,77.80
+087925-s026,,Didn't you come home drunk?,Didn't you come home drunk?,en,78.92,80.30,asr,,78.92,80.30
+087925-s027,,dene oo come home,Dene oo come home?,mixed,84.88,85.87,asr,28,84.88,85.87
+087925-s028,,drunk,Drunk?,,85.87,86.38,asr,88,85.87,86.38
+087925-s029,,nagh daink oo dy valley scooyrit,Nagh daink oo dy valley scooyrit?,,86.80,88.48,asr,96,86.80,88.48
+087925-s030,,nagh daink oo dy valley scooyrit,Nagh daink oo dy valley scooyrit?,,89.07,90.72,asr,94,89.07,90.72
+087925-s031,,What time did you come back?,What time did you come back?,en,91.90,93.28,asr,,91.90,93.28
+087925-s032,,What time did you come back?,What time did you come back?,en,97.97,99.50,asr,,97.97,99.50
+087925-s033,,cre'n traa haink oo erash,Cre'n traa haink oo erash?,,100.18,101.98,asr,89,100.18,101.98
+087925-s034,,cre'n traa haink oo erash,Cre'n traa haink oo erash?,,102.40,104.26,asr,89,102.40,104.26
+087925-s035,,What day did you come on the boat?,What day did you come on the boat?,en,105.89,107.75,asr,,105.89,107.75
+087925-s036,,What day did you come on the boat?,What day did you come on the boat?,en,111.73,113.56,asr,,111.73,113.56
+087925-s037,,cre'n laa haink oo er y,Cre'n laa haink oo er y.,,114.10,115.39,asr,97,114.10,115.39
+087925-s038,,cre'n laa haink oo er y vaatey,Cre'n laa haink oo er y vaatey.,,116.38,118.36,asr,96,116.38,118.36

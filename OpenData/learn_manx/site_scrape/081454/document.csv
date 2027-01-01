@@ -1,21 +1,36 @@
 Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-081454-001,,lessoon nuy lessoon ain,lessoon nuy lessoon ain,1.66,4.00,asr,92,1.45,4.22
-081454-002,,beg ec yn dorrys,"beg ec yn dorrys,",4.99,8.08,asr,88,4.78,8.27
-081454-003,,ec yn chapp ec yn aile,"ec yn chapp, ec yn aile,",9.52,12.52,asr,88,9.31,12.74
-081454-004,,ec scoill ec yn thie,"ec scoill, ec yn thie",14.11,17.41,asr,94,13.90,17.63
-081454-005,,ec yn cheeill yn meoir-shee,ec yn cheeill. Yn meoir-shee,18.67,22.30,asr,80,18.46,22.52
-081454-006,,yn fer-ynsee ta'n meoir-shee ec yn dorrys,"yn fer-ynsee, Ta'n meoir-shee ec yn dorrys.",24.01,29.11,asr,90,23.77,29.30
-081454-007,,ta'n meoir-shee ec yn aile ta'n meoir-shee thie,"Ta'n meoir-shee ec yn aile. Ta'n meoir-shee thie,",31.15,36.46,asr,95,30.91,36.71
-081454-008,,ta'n meoir-shee ec yn chapp ta'n meoir-shee eddin scoill,"ta'n meoir-shee ec yn chapp. Ta'n meoir-shee eddin scoill,",38.14,43.21,asr,94,37.93,43.46
-081454-009,,ta'n meoir-shee ec yn cheeill ta'n guilley ching ec yn aile,Ta'n meoir-shee ec yn cheeill. Ta'n guilley ching ec yn aile.,44.77,51.28,asr,94,44.53,51.53
-081454-010,,vel inneen shenn ec yn chapp,Vel inneen shenn ec yn chapp?,52.93,55.24,asr,89,52.69,55.43
-081454-011,,cha nel yn fer-ynsee ec yn scoill,Cha nel yn fer-ynsee ec yn scoill.,57.01,59.29,asr,91,56.77,59.51
-081454-012,,cha nel peiagh erbee ec yn dorrys,Cha nel peiagh erbee ec yn dorrys.,60.85,62.86,asr,95,60.64,63.08
-081454-013,,yn red shen ec y thie ta'n ven shen shen ec yn cheeill,Yn red shen ec y thie. Ta'n ven shen shen ec yn cheeill,64.87,70.48,asr,95,64.63,70.70
-081454-014,,hene eisht,"hene. Eisht,",72.07,74.29,asr,70,71.83,74.57
-081454-015,,agh elley,"agh elley,",75.52,77.65,asr,82,75.31,77.90
-081454-016,,hoght laa mie yuan,hoght laa mie Yuan.,78.82,84.16,asr,86,78.61,84.35
-081454-017,,c'raad ta mummig t'ee bunnys ec yn cheeill,C'raad ta Mummig? T'ee bunnys ec yn cheeill?,85.09,88.45,asr,90,85.09,88.67
-081454-018,,as c'red ta moghrey t'ee mooie neesht t'ee heese ec yn chapp,As c'red ta moghrey? T'ee mooie neesht. T'ee heese ec yn chapp.,89.56,94.18,asr,80,89.35,94.40
-081454-019,,cha nel peiagh erbee sy thie agh,"Cha nel peiagh erbee sy thie, agh",95.80,98.35,asr,96,95.80,98.51
-081454-020,,cha nel peiagh erbee elley ayn,cha nel peiagh erbee elley ayn.,99.13,101.08,asr,95,98.92,101.30
+081454-s001,Speaker 1,lessoon nuy lessoon ain,lessoon nuy lessoon ain,1.67,4.01,asr,93,1.67,4.01
+081454-s002,Speaker 1,eck,eck,4.99,5.32,asr,43,4.99,5.32
+081454-s003,Speaker 1,ec yn dorrys,ec yn dorrys.,7.08,8.04,asr,97,7.08,8.04
+081454-s004,Speaker 1,ec yn chapp,"Ec yn chapp,",9.54,10.17,asr,92,9.54,10.17
+081454-s005,Speaker 1,ec yn aile,"ec yn aile,",11.77,12.52,asr,95,11.77,12.52
+081454-s006,Speaker 1,ec yn scoill,"ec yn scoill,",14.09,15.02,asr,89,14.09,15.02
+081454-s007,Speaker 1,ec yn thie,ec yn thie,16.61,17.43,asr,91,16.61,17.43
+081454-s008,Speaker 1,ec yn cheeill,ec yn cheeill.,18.69,19.38,asr,62,18.69,19.38
+081454-s009,Speaker 1,yn meoir-shee,Yn meoir-shee,21.28,22.30,asr,92,21.28,22.30
+081454-s010,Speaker 1,yn ferynsee,yn ferynsee.,23.99,24.95,asr,63,23.99,24.95
+081454-s011,Speaker 1,ta'n meoir-shee ec yn dorrys,Ta'n meoir-shee ec yn dorrys.,27.27,29.10,asr,94,27.27,29.10
+081454-s012,Speaker 1,ta'n meoir-shee ec yn aile,Ta'n meoir-shee ec yn aile.,31.15,32.95,asr,93,31.15,32.95
+081454-s013,Speaker 1,ta'n meoir-shee ec yn thie,"Ta'n meoir-shee ec yn thie,",34.59,36.45,asr,92,34.59,36.45
+081454-s014,Speaker 1,ta'n meoir-shee ec yn cheu,"Ta'n meoir-shee ec yn cheu,",38.15,39.74,asr,83,38.15,39.74
+081454-s015,Speaker 1,ta'n meoir-shee ec yn scoill,Ta'n meoir-shee ec yn scoill.,41.37,43.20,asr,82,41.37,43.20
+081454-s016,Speaker 1,ta'n meoir-shee ec yn cheeill,Ta'n meoir-shee ec yn cheeill.,44.75,46.43,asr,93,44.75,46.43
+081454-s017,Speaker 1,ta'n guilley ching ec yn aile,Ta'n guilley ching ec yn aile.,49.34,51.20,asr,96,49.34,51.20
+081454-s018,Speaker 1,vel inneen shenn ec yn chapp,Vel inneen shenn ec yn chapp?,52.95,55.23,asr,85,52.95,55.23
+081454-s019,Speaker 1,cha nel yn fer-ynsee ec yn scoill,Cha nel yn fer-ynsee ec yn scoill.,56.99,59.30,asr,89,56.99,59.30
+081454-s020,Speaker 1,cha nel peiagh erbee ec yn dorrys,Cha nel peiagh erbee ec yn dorrys.,60.88,62.86,asr,96,60.88,62.86
+081454-s021,Speaker 1,va yn red shen ec y thie,Va yn red shen ec y thie.,64.71,66.18,asr,87,64.71,66.18
+081454-s022,Speaker 1,ta'n ven shen shen ec yn cheeill,Ta'n ven shen shen ec yn cheeill,67.92,70.47,asr,91,67.92,70.47
+081454-s023,Speaker 1,hene,"hene,",72.06,72.45,asr,77,72.06,72.45
+081454-s024,Speaker 1,eisht,eisht.,73.75,74.23,asr,55,73.75,74.23
+081454-s025,Speaker 2,agh,Agh,75.52,76.15,asr,52,75.52,76.15
+081454-s026,Speaker 2,elley,"elley,",77.23,77.65,asr,61,77.23,77.65
+081454-s027,Speaker 2,agh oo hene,agh oo hene.,78.82,79.63,asr,88,78.82,79.63
+081454-s028,Speaker 2,laa mie yuan,Laa mie Yuan.,83.25,84.15,asr,91,83.25,84.15
+081454-s029,Speaker 2,c'raad ta mummig,C'raad ta Mummig?,85.31,86.14,asr,92,85.31,86.14
+081454-s030,Speaker 2,t'ee bunnys ec yn cheeill,T'ee bunnys ec yn cheeill.,86.96,88.46,asr,90,86.96,88.46
+081454-s031,Speaker 2,as c'red ta moirrey,As c'red ta Moirrey?,89.57,90.65,asr,78,89.57,90.65
+081454-s032,Speaker 2,t'ee mooie neesht,T'ee mooie neesht.,91.27,92.44,asr,95,91.27,92.44
+081454-s033,Speaker 2,t'ee heese ec yn chapp,T'ee heese ec yn chapp.,92.71,94.18,asr,92,92.71,94.18
+081454-s034,Speaker 2,cha nel peiagh erbee sy thie agh oo hene,Cha nel peiagh erbee sy thie agh oo hene.,96.03,98.76,asr,84,96.03,98.76
+081454-s035,Speaker 2,cha nel peiagh erbee elley ayn,Cha nel peiagh erbee elley ayn.,99.12,101.07,asr,96,99.12,101.07

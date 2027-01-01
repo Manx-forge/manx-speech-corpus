@@ -1,11 +1,24 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-081431-001,,vel oo ching ghooinney vel oo ching whooinney,Vel oo ching ghooinney? Vel oo ching whooinney?,0.67,6.79,asr,88,0.43,7.01
-081431-002,,ta mee ching agglagh ghooinney really bad yeesey,Ta mee ching agglagh ghooinney. Really bad Yeesey,8.62,14.32,asr,74,8.62,14.57
-081431-003,,ta mee cheh agglagh ghooinney,ta mee cheh agglagh ghooinney.,15.19,17.71,asr,85,14.95,17.96
-081431-004,,cre'n fa hie,Cre'n fa hie?,19.36,21.94,asr,85,19.12,22.16
-081431-005,,bannee er y jough riyr,Bannee er y jough riyr?,25.54,27.61,asr,71,25.54,27.95
-081431-006,,hie with bee y last night va mee er y jough riyr,"Hie, With bee y last night va mee er y jough riyr.",28.99,34.36,asr,66,28.75,34.61
-081431-007,,craad c'raad,Craad? C'raad?,35.80,39.31,asr,58,35.59,39.53
-081431-008,,ayns purt ny hinshey yn keeill,Ayns Purt ny Hinshey? Yn Keeill?,40.84,43.93,asr,88,40.63,44.12
-081431-009,,ayns purt ny hinshey well t'ou foast bio,"Ayns Purt ny Hinshey? Well t'ou foast bio,",45.19,50.56,asr,94,44.98,50.78
-081431-010,,well t'ou foast bio whooinney bwooise da jee,Well t'ou foast bio whooinney. Bwooise da Jee,55.39,59.74,asr,77,55.15,59.96
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+081431-s001,,vel oo ching whooinney,Vel oo ching whooinney?,,0.66,2.19,asr,88,0.66,2.19
+081431-s002,,hie oo lhiattey,Hie oo lhiattey?,,3.19,4.21,asr,24,3.19,4.21
+081431-s003,,vel oo ching whooinney,Vel oo ching whooinney?,,5.35,6.79,asr,65,5.35,6.79
+081431-s004,,ta mee ching agglagh ghooinney,Ta mee ching agglagh ghooinney.,,8.64,11.40,asr,88,8.64,11.40
+081431-s005,,"I'm really bad, Yessa.","I'm really bad, Yessa.",en,12.57,14.25,asr,,12.57,14.25
+081431-s006,,ta mee cheh agglagh ghooinney,Ta mee cheh agglagh ghooinney.,,15.18,17.70,asr,87,15.18,17.70
+081431-s007,,cre'n fa,Cre'n fa,,19.34,19.97,asr,97,19.34,19.97
+081431-s008,,vie,vie?,,21.46,21.94,asr,18,21.46,21.94
+081431-s009,,cre'n fa,Cre'n fa?,,22.87,23.53,asr,56,22.87,23.53
+081431-s010,,va mee er y jough riyr,Va mee er y jough riyr?,,25.46,27.59,asr,87,25.46,27.59
+081431-s011,,I was on the beer last night.,I was on the beer last night.,en,29.02,31.00,asr,,29.02,31.00
+081431-s012,,va mee er my jough riyr,Va mee er my jough riyr.,,32.31,34.35,asr,68,32.31,34.35
+081431-s013,,c'raad,C'raad?,,35.79,36.30,asr,88,35.79,36.30
+081431-s014,,well c'raad,"Well, c'raad?",,37.59,39.30,asr,49,37.59,39.30
+081431-s015,,ayns purt ny hinshey,Ayns Purt ny Hinshey?,,40.85,42.44,asr,96,40.85,42.44
+081431-s016,,And peel.,And peel.,en,43.41,43.92,asr,,43.41,43.92
+081431-s017,,ayns purt ny hinshey,Ayns Purt ny Hinshey?,,45.18,46.62,asr,96,45.18,46.62
+081431-s018,,well t'ou foast bio ghooinney,Well t'ou foast bio ghooinney.,,48.26,51.13,asr,73,48.26,51.13
+081431-s019,,"Well, you're still alive, yes sir.","Well, you're still alive, yes sir.",en,52.39,54.22,asr,,52.39,54.22
+081431-s020,,well t'ou foast bio whooinney,Well t'ou foast bio whooinney.,,55.39,57.19,asr,84,55.39,57.19
+081431-s021,,bwooise da jee,Bwooise da Jee.,,58.59,59.73,asr,59,58.59,59.73
+081431-s022,,Thank God,Thank God,en,60.91,61.54,asr,,60.91,61.54
+081431-s023,,bwooise da jee,bwooise da Jee,,62.65,63.61,asr,61,62.65,63.61

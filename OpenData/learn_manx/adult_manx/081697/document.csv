@@ -1,11 +1,24 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-081697-001,,lessoon jees lesson too,"Lessoon jees. Lesson too,",1.57,4.18,asr,90,1.33,4.46
-081697-002,,coloayrtys jees conversation,Coloayrtys jees conversation.,5.02,7.54,asr,76,4.81,7.73
-081697-003,,moghrey mie kys t'ou ta mee mie dy liooar,Moghrey mie. Kys t'ou? Ta mee mie dy liooar.,9.85,12.94,asr,92,9.61,13.13
-081697-004,,ta mee red beg skee kys t'ou,Ta mee red beg skee. Kys t'ou?,13.90,16.36,asr,94,13.69,16.55
-081697-005,,ta mee feer ching as feer skee,Ta mee feer ching as feer skee.,17.26,19.27,asr,91,17.05,19.55
-081697-006,,vel oo beaghey ayns purt chiarn cha nel ta mee beaghey ayns balley chashtal,Vel oo beaghey ayns Purt Chiarn? Cha nel. Ta mee beaghey ayns Balley Chashtal.,20.38,25.48,asr,94,20.14,25.70
-081697-007,,laik lhiat beaghey ayns balley chashtal,Laik lhiat. Beaghey ayns Balley Chashtal.,26.14,28.15,asr,92,25.93,28.34
-081697-008,,cha laik lhiam beaghey ayns balley chashtal son cha laik lhiam cashtallyn ta mee laccal beaghey ayns laksey,Cha laik lhiam beaghey ayns Balley Chashtal. Son cha laik lhiam cashtallyn. Ta mee laccal beaghey ayns Laksey.,30.28,35.71,asr,96,30.07,35.96
-081697-009,,ta mee toiggal s'laik lhiam laksaa,Ta mee toiggal. S'laik lhiam Laksaa.,37.09,39.58,asr,87,36.88,39.80
-081697-010,,mie shen slane lhiat hee'm oo,"Mie, shen. Slane lhiat. Hee'm oo",40.24,42.40,asr,85,40.24,42.77
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+081697-s001,,lessoon jees,Lessoon jees.,,1.57,2.80,asr,80,1.57,2.80
+081697-s002,,lesson too,Lesson too.,,3.31,4.18,asr,82,3.31,4.18
+081697-s003,,coloayrtys jees,Coloayrtys jees,,5.03,6.23,asr,82,5.03,6.23
+081697-s004,,conversation too.,conversation too.,en,6.87,7.89,asr,46,6.87,7.89
+081697-s005,,moghrey mie,Moghrey mie.,,9.84,10.40,asr,96,9.84,10.40
+081697-s006,,kys t'ou,Kys t'ou?,,10.40,11.06,asr,95,10.40,11.06
+081697-s007,,ta mee mie dy liooar bwo,Ta mee mie dy liooar bwo.,,12.15,13.11,asr,84,12.15,13.11
+081697-s008,,ta mee red beg skee,Ta mee red beg skee.,,13.89,15.15,asr,97,13.89,15.15
+081697-s009,,kys t'ou hene,Kys t'ou hene?,,16.05,16.68,asr,92,16.05,16.68
+081697-s010,,ta mee feer ching as feer skee,Ta mee feer ching as feer skee.,,17.27,19.29,asr,85,17.27,19.29
+081697-s011,,vel oo beaghey ayns purt chiarn,Vel oo beaghey ayns Purt Chiarn?,,20.38,22.24,asr,96,20.38,22.24
+081697-s012,,cha nel,Cha nel.,,22.80,23.37,asr,92,22.80,23.37
+081697-s013,,ta mee beaghey ayns balley chashtal,Ta mee beaghey ayns Balley Chashtal.,,23.64,25.50,asr,95,23.64,25.50
+081697-s014,,laik lhiat,Laik lhiat.,,26.15,26.75,asr,97,26.15,26.75
+081697-s015,,beaghey ayns balley chashtal,Beaghey ayns Balley Chashtal.,,26.75,28.16,asr,96,26.75,28.16
+081697-s016,,cha laik dou,Cha laik dou.,,28.40,29.51,asr,83,28.40,29.51
+081697-s017,,cha laik lhiam beaghey ayns balley chashtal,Cha laik lhiam beaghey ayns Balley Chashtal.,,30.27,32.16,asr,96,30.27,32.16
+081697-s018,,son cha laik lhiam cashtallyn,Son cha laik lhiam cashtallyn.,,32.46,33.87,asr,95,32.46,33.87
+081697-s019,,ta mee laccal beaghey ayns laksey,Ta mee laccal beaghey ayns Laksey.,,34.29,35.70,asr,96,34.29,35.70
+081697-s020,,ta mee toiggal,Ta mee toiggal.,,37.09,37.78,asr,97,37.09,37.78
+081697-s021,,s'laik lhiam laksaa,S'laik lhiam Laksaa.,,38.52,39.60,asr,86,38.52,39.60
+081697-s022,,s'mie shen slane lhiat,"S'mie shen, slane lhiat.",,40.05,41.70,asr,92,40.05,41.70
+081697-s023,,hee'm oo,Hee'm oo,,42.00,42.42,asr,95,42.00,42.42

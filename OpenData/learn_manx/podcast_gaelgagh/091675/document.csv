@@ -1,87 +1,192 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-091675-001,,howl jiass have you have you,howl jiass. Have you have you?,0.82,3.25,asr,62,0.34,3.47
-091675-002,,kys t'ou goord kys t'ou,Kys t'ou goord? Kys t'ou,4.15,6.43,asr,89,3.94,6.62
-091675-003,,teesyn cur ass how is the dog,teesyn cur ass? How is the dog?,7.99,11.05,asr,70,7.99,11.24
-091675-004,,kys ta'n moddey feer vie kys tayrn magher da,Kys ta'n moddey feer vie? Kys tayrn magher da?,13.72,18.37,asr,93,13.48,18.56
-091675-005,,so kys t'ou have you kys ta mee houney mie kys ta juan choud's juan,"So, kys t'ou have you? Kys ta mee Houney mie? Kys ta Juan choud's Juan?",19.09,25.90,asr,95,18.88,26.09
-091675-006,,kys ta yn moddey kys ta'n moddey choud's dy dog,Kys ta yn moddey? Kys ta'n moddey? Choud's dy dog?,26.47,31.66,asr,92,26.23,31.85
-091675-007,,t'eh gra fo choud as,T'eh gra fo. Choud as,33.82,36.88,asr,78,33.58,37.07
-091675-008,,choud's dy doghanistan moddey,choud's dy Doghanistan. Moddey,38.20,43.30,asr,58,37.96,43.49
-091675-009,,bio ayd dooyrt choud as dy dob oo cho veeoad oc kys tayrn moddey ayd,bio ayd? Dooyrt choud as dy dob oo cho veeoad oc. Kys tayrn moddey ayd?,43.84,49.87,asr,88,43.84,50.06
-091675-010,,kys ta'n moddey ayd house,Kys ta'n moddey ayd? House.,50.77,52.99,asr,85,50.47,55.34
-091675-011,,t'eh beggan ching agh,"T'eh beggan ching, agh",57.91,61.00,asr,92,57.67,61.19
-091675-012,,t'eh mie dy,t'eh mie dy,61.51,64.12,asr,50,61.30,64.25
-091675-013,,shen eh ta beggan ching agh t'eh mie dy liooar,"shen eh. Ta beggan ching, agh t'eh mie dy liooar.",64.63,68.17,asr,94,64.42,68.36
-091675-014,,hie yn ask how is hee choud as hee,Hie yn ask How is hee choud as hee?,69.28,72.31,asr,83,69.04,72.50
-091675-015,,kys dooyrt kys t'eh,Kys dooyrt? Kys t'eh?,75.34,79.90,asr,84,75.10,80.12
-091675-016,,hie yn ask how is the,Hie yn ask How is the?,81.01,83.17,asr,58,80.77,83.18
-091675-017,,kys ta'n cabbyl gourd kys ta'n cabbyl,Kys ta'n cabbyl gourd? Kys ta'n cabbyl,85.66,88.69,asr,94,85.42,88.88
-091675-018,,choud's kys ta'n cabbyl echey gard kys ta'n cabbyl echey,choud's? Kys ta'n cabbyl echey? Gard? Kys ta'n cabbyl echey?,91.21,99.67,asr,81,91.21,99.86
-091675-019,,vel as kys ta yn cabbyl echey kys ta'n cabbyl echey,Vel? As kys ta yn cabbyl echey? Kys ta'n cabbyl echey?,100.21,105.37,asr,93,100.21,105.56
-091675-020,,its fine it lives in,Its fine. It lives in,107.35,109.42,asr,61,107.14,109.64
-091675-021,,in cregneash now so,"in Cregneash now, so",110.14,112.33,asr,75,110.11,112.52
-091675-022,,t'eh braew good it's living and working in cregneash na,"t'eh braew good. It's living and working in Cregneash na,",114.91,119.98,asr,89,114.67,120.17
-091675-023,,dooyrt boggey and working,"dooyrt boggey, and working",122.44,124.90,asr,86,122.20,125.12
-091675-024,,as gobbragh in cregneash ayns cregneash now nish feer vie,"as gobbragh in Cregneash. Ayns Cregneash now Nish. Feer vie,",126.07,132.37,asr,94,125.86,132.62
-091675-025,,t'eh braew t'eh beaghey as gobbragh ayns creneash nish,"t'eh braew, t'eh beaghey as gobbragh ayns Creneash Nish.",133.12,137.17,asr,95,132.88,137.36
-091675-026,,were you were,"Were you were,",140.59,142.72,asr,78,140.32,142.91
-091675-027,,you were you,you were you?,148.27,152.62,asr,46,148.06,152.84
-091675-028,,craad t'ou ass,Craad t'ou ass,155.71,158.32,asr,69,155.47,158.51
-091675-029,,er the rheynn where is the,er? The Rheynn? Where is the?,158.89,161.41,asr,55,158.89,161.45
-091675-030,,c'raad ta'n gourd craad tayrn briwnal,C'raad ta'n gourd? Craad tayrn briwnal?,163.33,167.29,asr,81,163.09,167.51
-091675-031,,c'raad ta'n da'n rheynn,C'raad ta'n da'n rheynn?,167.98,170.68,asr,66,167.74,170.81
-091675-032,,the is the is,"The, is the is",171.85,175.99,asr,59,171.25,176.18
-091675-033,,rheynn where is rheynn,Rheynn? Where is rheynn?,176.83,179.02,asr,59,176.62,179.21
-091675-034,,c'raad va'n ayd,C'raad va'n ayd?,180.13,183.67,asr,55,179.89,183.89
-091675-035,,as rheynn c'raad tayrn,As rheynn? C'raad tayrn?,185.80,188.59,asr,68,185.56,188.81
-091675-036,,vel ayd dooyrt c'raad tayrn,Vel ayd? Dooyrt C'raad tayrn,189.58,191.83,asr,85,189.55,192.02
-091675-037,,ayd feer vie as dy,ayd? Feer vie as dy,192.76,195.10,asr,87,192.55,195.29
-091675-038,,atchim its drinking coffee in keayney,atchim. Its drinking coffee in keayney.,195.64,200.26,asr,91,195.43,200.45
-091675-039,,goo caffee ayns kennip feer vie,Goo caffee ayns kennip. Feer vie,202.57,206.14,asr,89,202.33,206.33
-091675-040,,at the house is in the house,at the house is in the house.,208.51,210.64,asr,84,208.30,210.83
-091675-041,,nagh vel eh ec yn thie shen eh nagh vel eh ec yn thie,Nagh vel eh ec yn thie? Shen eh nagh vel eh ec yn thie?,211.51,216.37,asr,96,211.30,216.59
-091675-042,,is she is she c'raad t'eh dooyrt cre,"Is she, is she. C'raad t'eh? Dooyrt Cre,",220.39,225.01,asr,66,220.18,225.20
-091675-043,,as dy lhien as dy lhien,as dy lhien as dy lhien?,227.50,229.54,asr,68,227.29,229.76
-091675-044,,c'raad ta'n yindyssagh,C'raad ta'n yindyssagh?,230.68,232.90,asr,95,230.44,233.09
-091675-045,,but as is c'raad ta'n lhien,"But as is, C'raad ta'n lhien",233.74,239.32,asr,80,233.74,239.54
-091675-046,,eck gourd c'raad ta'n lion eck,eck gourd? C'raad ta'n lion eck?,240.07,242.77,asr,83,239.86,242.96
-091675-047,,eating in her house,Eating in her house,245.98,248.56,asr,59,245.98,248.81
-091675-048,,so we find that,so we find that.,250.27,252.43,asr,64,250.06,252.62
-091675-049,,erlhiam gard if haink,"Erlhiam gard, If haink,",253.36,256.21,asr,64,253.18,256.37
-091675-050,,erlhiam da queshtion vel bit,erlhiam da queshtion. Vel bit,256.75,260.47,asr,71,256.54,260.69
-091675-051,,eating giu divlyn,eating? Giu Divlyn?,262.66,265.78,asr,60,262.66,265.94
-091675-052,,y cabbyl in her house,Y cabbyl in her house.,269.77,272.14,asr,87,269.56,272.33
-091675-053,,soie eck gourd,Soie eck gourd.,275.05,278.02,asr,61,275.05,278.24
-091675-054,,erlhiam dy vel eh gee cabbyl ayns y thie eck,Erlhiam dy vel eh gee cabbyl ayns y thie eck.,279.46,283.60,asr,92,279.25,283.79
-091675-055,,watch giu drinking,"Watch giu, Drinking.",285.76,287.86,asr,73,285.55,288.05
-091675-056,,c'red t'ou geearree c'red t'ou geearree,C'red t'ou geearree? C'red t'ou geearree?,290.20,293.62,asr,84,289.99,293.81
-091675-057,,c'red t'ou giu eh,C'red t'ou giu? Eh?,294.25,297.31,asr,93,294.04,297.92
-091675-058,,waters drinking yn cabbyl,Waters? Drinking yn cabbyl,298.69,305.92,asr,87,298.09,306.14
-091675-059,,goo was lot,"goo, was lot.",306.67,309.58,asr,91,306.43,309.77
-091675-060,,drinking water is drinking,Drinking water is drinking.,310.42,312.79,asr,86,310.21,313.04
-091675-061,,c'red ta'n cabbyl,C'red ta'n cabbyl?,314.20,316.21,asr,74,313.96,316.43
-091675-062,,dooyrt cherruid tayrn cabbyl giu,"Dooyrt Cherruid, Tayrn cabbyl, giu,",317.41,320.05,asr,86,317.17,320.27
-091675-063,,ass as mie drinking,ass as mie. Drinking.,321.34,323.47,asr,86,321.13,323.69
-091675-064,,watch as dy mee drinking,Watch as dy mee drinking,324.34,326.83,asr,70,324.13,327.05
-091675-065,,goo very close just left son,"goo. Very close, just left son",331.18,333.85,asr,72,330.94,333.95
-091675-066,,fastyr cum dty cabbyl aym goo basset c'red tayrn cabbyl aym giu,"fastyr cum dty, cabbyl aym, goo. Basset. C'red? Tayrn cabbyl aym, Giu",334.72,341.44,asr,85,334.60,341.66
-091675-067,,choud's eh it's probably drinking water,choud's eh? It's probably drinking water,342.43,345.01,asr,91,342.22,345.20
-091675-068,,so it's like it is drinking water in the house agh,so it's like it is drinking water in the house. Agh,347.11,351.16,asr,81,346.90,351.35
-091675-069,,s'liklee dy vel eh giu,s'liklee dy vel eh giu,353.77,356.83,asr,83,353.56,357.05
-091675-070,,ushtey ayns yn thie,ushtey ayns yn thie.,357.94,360.64,asr,91,357.70,360.86
-091675-071,,so s'liklee dy vel eh giu ushtey ayns y thie ayd,So s'liklee dy vel eh giu ushtey ayns y thie ayd.,363.25,368.56,asr,97,361.30,368.75
-091675-072,,its liklee its drinking water in the house jiu,Its liklee its drinking water in the house jiu.,369.28,373.30,asr,78,369.04,373.52
-091675-073,,quoi oddys drinking water in your house,Quoi oddys drinking water in your house?,374.32,376.81,asr,83,374.11,376.97
-091675-074,,the money is the money,The money is the money?,379.84,382.78,asr,54,379.84,382.91
-091675-075,,c'raad ta'n argid echey eck dooyrt c'raad ta'n argid eck,C'raad ta'n argid echey eck? Dooyrt C'raad ta'n argid eck?,384.49,390.19,asr,94,384.25,390.38
-091675-076,,as dy mie attey choud's eh bee its,"As dy mie attey choud's eh? Bee, its",390.73,394.12,asr,80,390.52,394.31
-091675-077,,that foddee ta queshtan vummig,that. Foddee ta queshtan vummig.,398.47,402.85,asr,56,398.23,403.07
-091675-078,,vel oo dy vel eh gard,Vel oo dy vel eh gard,403.66,407.08,asr,84,403.42,407.27
-091675-079,,dy howse attey ayns,dy howse attey ayns,409.18,412.03,asr,91,408.67,412.25
-091675-080,,perfect foddee dy vel eh ayns y thie eck foddee dy vel eh ayns y thie eck,"perfect? Foddee dy vel eh ayns y thie eck, foddee dy vel eh ayns y thie eck.",413.65,419.02,asr,97,412.81,419.21
-091675-081,,eas water in the house,Eas water in the house,421.30,423.61,asr,82,421.09,423.80
-091675-082,,gys the water in the vel un ushtey,gys the water in the. Vel un ushtey,424.18,430.12,asr,80,423.97,430.31
-091675-083,,ayns eck good vel yn ushtey ayns y thie eck,ayns eck Good? Vel yn ushtey ayns y thie eck,432.37,437.59,asr,93,432.16,437.78
-091675-084,,hie currit erlhiam dy vel eh,hie currit? Erlhiam dy vel eh,440.47,445.15,asr,80,440.26,445.64
-091675-085,,ayns yn thie eck gard,"ayns yn thie eck gard,",446.41,449.05,asr,88,446.20,449.24
-091675-086,,erlhiam dy vel eh ayns y thie,Erlhiam dy vel eh ayns y thie,449.56,451.96,asr,92,449.38,452.15
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+091675-s001,Speaker 1,"Okay, how would you ask, how are you?","Okay, how would you ask, how are you?",en,0.42,2.37,asr,,0.42,2.37
+091675-s002,Speaker 1,How are you?,How are you?,en,2.70,3.24,asr,,2.70,3.24
+091675-s003,Speaker 2,Kissed out.,Kissed out.,en,4.16,4.75,asr,,4.16,4.75
+091675-s004,Speaker 1,Good.,Good.,en,4.99,5.35,asr,,4.99,5.35
+091675-s005,Speaker 1,Kiss Tao.,Kiss Tao.,en,5.53,6.43,asr,,5.53,6.43
+091675-s006,Speaker 1,"How do you think you would ask, how is the dog?","How do you think you would ask, how is the dog?",en,7.48,11.05,asr,,7.48,11.05
+091675-s007,Speaker 3,kys ta'n moddey,Kys ta'n moddey?,,13.70,15.05,asr,96,13.70,15.05
+091675-s008,Speaker 1,feer vie,Feer vie?,,15.26,16.13,asr,96,15.26,16.13
+091675-s009,Speaker 1,kys tayrn moddey,Kys tayrn moddey.,,16.34,18.35,asr,81,16.34,18.35
+091675-s010,Speaker 1,so,So,,19.07,19.46,asr,97,19.07,19.46
+091675-s011,Speaker 1,Kiss Tao.,Kiss Tao.,en,20.16,20.88,asr,,20.16,20.88
+091675-s012,Speaker 1,How are you?,How are you?,en,21.15,21.69,asr,,21.15,21.69
+091675-s013,Speaker 1,Kiss Tammy.,Kiss Tammy.,en,21.78,22.47,asr,,21.78,22.47
+091675-s014,Speaker 1,How am I?,How am I?,en,22.71,23.31,asr,,22.71,23.31
+091675-s015,Speaker 1,Kiss Tajuan.,Kiss Tajuan.,en,23.76,24.66,asr,,23.76,24.66
+091675-s016,Speaker 1,How is Juan?,How is Juan?,en,25.11,25.89,asr,,25.11,25.89
+091675-s017,Speaker 1,kiss ta yn moddey,Kiss ta yn moddey.,mixed,26.47,28.78,asr,96,26.47,28.78
+091675-s018,Speaker 1,Kiss ta'n mother.,Kiss ta'n mother.,en,29.17,30.46,asr,,29.17,30.46
+091675-s019,Speaker 1,How is the dog?,How is the dog?,en,30.79,31.66,asr,,30.79,31.66
+091675-s020,Speaker 1,"How do you think, therefore, you're going to ask, how is your dog?","How do you think, therefore, you're going to ask, how is your dog?",en,33.45,37.65,asr,,33.45,37.65
+091675-s021,Speaker 1,How is the dog at you?,How is the dog at you?,en,38.19,39.09,asr,,38.19,39.09
+091675-s022,Speaker 2,kistan moddey,Kistan moddey.,mixed,41.70,43.29,asr,62,41.70,43.29
+091675-s023,Speaker 1,Good.,Good.,en,43.80,44.01,asr,,43.80,44.01
+091675-s024,Speaker 1,Good.,Good.,en,44.61,44.88,asr,,44.61,44.88
+091675-s025,Speaker 1,How is the dog at you?,How is the dog at you?,en,45.12,46.29,asr,,45.12,46.29
+091675-s026,Speaker 1,How is your dog?,How is your dog?,en,46.29,47.07,asr,,46.29,47.07
+091675-s027,Speaker 1,kiss tan mother ed,"Kiss tan mother, Ed.",mixed,47.22,49.86,asr,,47.22,49.86
+091675-s028,Speaker 1,"OK, kiss tan mother, Ed.","OK, kiss tan mother, Ed.",en,50.64,51.90,asr,,50.64,51.90
+091675-s029,Speaker 1,How would you apply he's a bit ill but he's okay?,How would you apply he's a bit ill but he's okay?,en,52.59,55.44,asr,,52.59,55.44
+091675-s030,Speaker 3,tae beggan ching,"Tae beggan ching,",mixed,57.91,59.38,asr,85,57.91,59.38
+091675-s031,Speaker 3,agh ta,agh ta,,60.43,62.11,asr,66,60.43,62.11
+091675-s032,Speaker 1,Good enough?,Good enough?,en,63.18,63.63,asr,,63.18,63.63
+091675-s033,Speaker 3,maralaa,Maralaa.,,63.84,64.31,asr,23,63.84,64.31
+091675-s034,Speaker 1,shen eh,Shen eh.,,64.63,65.02,asr,92,64.63,65.02
+091675-s035,Speaker 1,ta beggan ching agh t'eh mie dy liooar,"Ta beggan ching, agh t'eh mie dy liooar.",,65.68,68.17,asr,95,65.68,68.17
+091675-s036,Speaker 1,"How are you going to ask, how is he, how is he?","How are you going to ask, how is he, how is he?",en,69.25,72.28,asr,,69.25,72.28
+091675-s037,Speaker 1,kys,Kys,,75.33,75.99,asr,59,75.33,75.99
+091675-s038,Speaker 3,t'eh,T'eh?,,78.03,78.36,asr,47,78.03,78.36
+091675-s039,Speaker 1,Good.,Good.,en,78.54,78.90,asr,,78.54,78.90
+091675-s040,Speaker 1,Kiss Tay.,Kiss Tay.,en,79.20,79.89,asr,,79.20,79.89
+091675-s041,Speaker 1,"How are you going to ask, how is the horse?","How are you going to ask, how is the horse?",en,81.00,83.76,asr,,81.00,83.76
+091675-s042,Speaker 2,kys ta'n cabbyl,Kys ta'n cabbyl,,85.66,86.77,asr,95,85.66,86.77
+091675-s043,Speaker 1,Goord?,Goord?,en,86.98,87.37,asr,36,86.98,87.37
+091675-s044,Speaker 1,kys ta'n cabbyl,Kys ta'n cabbyl?,,87.52,88.66,asr,97,87.52,88.66
+091675-s045,Speaker 1,hie yn ask,Hie yn ask.,,90.36,91.17,asr,66,90.36,91.17
+091675-s046,Speaker 1,How is his host?,How is his host?,en,91.32,92.19,asr,57,91.32,92.19
+091675-s047,Speaker 3,kys ta'n cabbyl echey,Kys ta'n cabbyl echey?,,94.53,97.20,asr,80,94.53,97.20
+091675-s048,Speaker 1,Good.,Good.,en,97.43,97.85,asr,,97.43,97.85
+091675-s049,Speaker 1,kys ta'n cabbyl echey,Kys ta'n cabbyl echey.,,98.15,99.68,asr,96,98.15,99.68
+091675-s050,Speaker 1,How is the horse at him?,How is the horse at him?,en,100.01,101.51,asr,,100.01,101.51
+091675-s051,Speaker 1,kys ta'n cabbyl echey,Kys ta'n cabbyl echey?,,101.84,104.18,asr,72,101.84,104.18
+091675-s052,Speaker 1,kys ta'n cabbyl echey,Kys ta'n cabbyl echey.,,104.24,105.35,asr,90,104.24,105.35
+091675-s053,Speaker 1,How are you going to reply?,How are you going to reply?,en,106.16,107.03,asr,,106.16,107.03
+091675-s054,Speaker 1,It's fine.,It's fine.,en,107.36,108.20,asr,,107.36,108.20
+091675-s055,Speaker 1,It lives and works in Kregnish now.,It lives and works in Kregnish now.,en,108.59,111.23,asr,,108.59,111.23
+091675-s056,Speaker 1,So it's fine.,So it's fine.,en,112.17,112.89,asr,,112.17,112.89
+091675-s057,Speaker 1,t'eh braew good,"T'eh braew good,",,114.89,115.97,asr,76,114.89,115.97
+091675-s058,Speaker 1,It is living and working in Craigneish now.,It is living and working in Craigneish now.,en,116.82,120.00,asr,,116.82,120.00
+091675-s059,Speaker 2,t'eh,T'eh,,121.61,122.03,asr,63,121.61,122.03
+091675-s060,Speaker 1,hooar,Hooar,,122.44,122.65,asr,19,122.44,122.65
+091675-s061,Speaker 2,boggey,Boggey,,123.05,123.53,asr,29,123.05,123.53
+091675-s062,Speaker 1,Good.,Good.,en,123.69,123.90,asr,,123.69,123.90
+091675-s063,Speaker 1,And working.,And working.,en,124.14,124.89,asr,,124.14,124.89
+091675-s064,Speaker 2,as gobbragh,As gobbragh,,126.07,127.06,asr,91,126.07,127.06
+091675-s065,Speaker 1,in cregneash,In Cregneash.,,128.03,128.90,asr,84,128.03,128.90
+091675-s066,Speaker 2,ayns cregneash,Ayns Cregneash,,129.38,130.31,asr,92,129.38,130.31
+091675-s067,Speaker 1,Now.,Now.,en,130.54,130.84,asr,,130.54,130.84
+091675-s068,Speaker 1,Nish.,Nish.,en,131.20,131.56,asr,,131.20,131.56
+091675-s069,Speaker 1,Fee-fi.,Fee-fi.,en,131.77,132.22,asr,,131.77,132.22
+091675-s070,Speaker 1,t'eh braew t'eh beaghey as gobbragh ayns creneash nish,"t'eh braew, t'eh beaghey as gobbragh ayns Creneash nish.",,133.12,137.17,asr,95,133.12,137.17
+091675-s071,Speaker 1,"Okay, how would you ask, where are you?","Okay, how would you ask, where are you?",en,138.18,141.99,asr,,138.18,141.99
+091675-s072,Speaker 1,Where are you?,Where are you?,en,142.32,143.25,asr,,142.32,143.25
+091675-s073,Speaker 2,c'raad oo,C'raad oo?,,145.69,146.29,asr,72,145.69,146.29
+091675-s074,Speaker 1,"How would you ask, how are you?","How would you ask, how are you?",en,147.14,148.46,asr,,147.14,148.46
+091675-s075,Speaker 1,Kissed her.,Kissed her.,en,149.80,150.22,asr,,149.80,150.22
+091675-s076,Speaker 1,"So how are you going to ask, where are you?","So how are you going to ask, where are you?",en,150.82,152.62,asr,,150.82,152.62
+091675-s077,Speaker 2,c'raad t'ou,C'raad t'ou?,,154.17,154.89,asr,54,154.17,154.89
+091675-s078,Speaker 1,that's it craad t'ou,"That's it, Craad t'ou.",mixed,155.02,156.70,asr,74,155.02,156.70
+091675-s079,Speaker 1,"How would you ask, where is the rhino?","How would you ask, where is the rhino?",en,157.47,160.29,asr,,157.47,160.29
+091675-s080,Speaker 1,Where is the rhino?,Where is the rhino?,en,160.68,161.94,asr,,160.68,161.94
+091675-s081,Speaker 3,c'raad ta'n rheynn,C'raad ta'n rheynn,,163.30,164.35,asr,61,163.30,164.35
+091675-s082,Speaker 1,gard,Gard?,mixed,164.73,165.09,asr,69,164.73,165.09
+091675-s083,Speaker 1,craad tayrn,Craad tayrn?,,165.33,166.47,asr,82,165.33,166.47
+091675-s084,Speaker 1,rheynn,Rheynn?,,166.68,167.10,asr,61,166.68,167.10
+091675-s085,Speaker 1,c'raad ta'n,C'raad ta'n?,,167.96,170.66,asr,68,167.96,170.66
+091675-s086,Speaker 1,Where is the Rheynn?,Where is the Rheynn?,en,170.99,172.28,asr,71,170.99,172.28
+091675-s087,Speaker 1,"How would you ask, where is your rhino?","How would you ask, where is your rhino?",en,173.36,177.35,asr,,173.36,177.35
+091675-s088,Speaker 1,Where is your rhino?,Where is your rhino?,en,177.68,179.21,asr,,177.68,179.21
+091675-s089,Speaker 2,c'raad,C'raad,,180.12,180.69,asr,55,180.12,180.69
+091675-s090,Speaker 2,Rhino,Rhino,en,181.55,182.21,asr,,181.55,182.21
+091675-s091,Speaker 1,"Okay, so how would you ask where is the rhino?","Okay, so how would you ask where is the rhino?",en,184.17,186.81,asr,,184.17,186.81
+091675-s092,Speaker 2,c'raad tayrn,C'raad tayrn?,,187.65,188.61,asr,64,187.65,188.61
+091675-s093,Speaker 2,ennal ayd,Ennal ayd?,,189.39,190.02,asr,62,189.39,190.02
+091675-s094,Speaker 1,Good.,Good.,en,190.23,190.56,asr,,190.23,190.56
+091675-s095,Speaker 1,c'raad tan rhino ed,"C'raad tan rhino, Ed.",mixed,190.89,193.08,asr,75,190.89,193.08
+091675-s096,Speaker 1,"Vivi, where is the rhino at you?","Vivi, where is the rhino at you?",en,193.47,196.08,asr,,193.47,196.08
+091675-s097,Speaker 1,"Howard replied, it's drinking coffee in Kenya.","Howard replied, it's drinking coffee in Kenya.",en,197.06,200.21,asr,,197.06,200.21
+091675-s098,Speaker 3,ta goo caffee,Ta goo caffee,,201.66,203.63,asr,63,201.66,203.63
+091675-s099,Speaker 3,ayns kennip,ayns kennip,,204.31,205.09,asr,68,204.31,205.09
+091675-s100,Speaker 1,feer vie,Feer vie.,,205.38,206.13,asr,94,205.38,206.13
+091675-s101,Speaker 1,House.,House.,en,208.89,209.40,asr,94,208.89,209.40
+091675-s102,Speaker 2,nagh vel eh ec yn thie,Nagh vel eh ec yn thie?,,211.51,213.61,asr,93,211.51,213.61
+091675-s103,Speaker 1,shen eh nagh vel eh ec yn thie,"Shen eh, nagh vel eh ec yn thie.",,213.72,216.39,asr,96,213.72,216.39
+091675-s104,Speaker 1,How would you ask?,How would you ask?,en,217.60,218.95,asr,,217.60,218.95
+091675-s105,Speaker 1,Where is she?,Where is she?,en,220.08,220.77,asr,,220.08,220.77
+091675-s106,Speaker 1,Where is she?,Where is she?,en,221.34,222.15,asr,,221.34,222.15
+091675-s107,Speaker 3,c'raad t'ee,C'raad t'ee?,,223.29,224.01,asr,88,223.29,224.01
+091675-s108,Speaker 1,good c'raad t'ee,"Good, C'raad t'ee?",,224.19,225.38,asr,55,224.19,225.38
+091675-s109,Speaker 1,How would you ask where is the lion?,How would you ask where is the lion?,en,226.14,228.30,asr,,226.14,228.30
+091675-s110,Speaker 1,Where is the lion?,Where is the lion?,en,228.57,229.53,asr,,228.57,229.53
+091675-s111,Speaker 2,c'raad ta'n lion,C'raad ta'n lion,,230.68,231.91,asr,70,230.68,231.91
+091675-s112,Speaker 1,yindyssagh,Yindyssagh?,,232.23,232.89,asr,93,232.23,232.89
+091675-s113,Speaker 1,"How would you ask, where is her lion?","How would you ask, where is her lion?",en,233.54,235.64,asr,,233.54,235.64
+091675-s114,Speaker 3,c'raad ta'n lion,C'raad ta'n Lion,mixed,237.89,239.33,asr,96,237.89,239.33
+091675-s115,Speaker 1,gard,Gard?,,240.60,240.99,asr,45,240.60,240.99
+091675-s116,Speaker 1,c'raad ta'n lion eck,C'raad ta'n lion eck?,,241.20,242.76,asr,93,241.20,242.76
+091675-s117,Speaker 1,"How would you say, I think that it's eating a horse in her house?","How would you say, I think that it's eating a horse in her house?",en,243.43,248.56,asr,,243.43,248.56
+091675-s118,Speaker 1,"So, I think that...","So, I think that...",en,250.28,252.41,asr,,250.28,252.41
+091675-s119,Speaker 1,erlhiam gard,Erlhiam gard.,,253.38,254.57,asr,58,253.38,254.57
+091675-s120,Speaker 1,haink eh er,Haink eh er.,,255.77,256.91,asr,57,255.77,256.91
+091675-s121,Speaker 2,erlhiam dy,Erlhiam dy,,256.72,257.50,asr,42,256.72,257.50
+091675-s122,Speaker 1,queshtan voym,Queshtan voym.,,258.05,258.71,asr,40,258.05,258.71
+091675-s123,Speaker 2,vel,Vel,,259.31,259.73,asr,94,259.31,259.73
+091675-s124,Speaker 1,it,It.,,260.22,260.34,asr,57,260.22,260.34
+091675-s125,Speaker 2,vel eh,Vel eh,,261.22,261.73,asr,92,261.22,261.73
+091675-s126,Speaker 2,eating,eating,en,262.71,263.10,asr,36,262.71,263.10
+091675-s127,Speaker 1,goo gee,"Goo gee,",,264.56,266.18,asr,58,264.56,266.18
+091675-s128,Speaker 1,uss,uss.,,267.29,267.53,asr,34,267.29,267.53
+091675-s129,Speaker 2,cabbyl,Cabbyl,,269.79,270.30,asr,78,269.79,270.30
+091675-s130,Speaker 1,In her house?,In her house?,en,271.33,272.14,asr,,271.33,272.14
+091675-s131,Speaker 2,ayns y thie,"Ayns y thie,",,272.60,273.35,asr,80,272.60,273.35
+091675-s132,Speaker 2,ayns y traie,ayns y traie,,274.39,275.77,asr,82,274.39,275.77
+091675-s133,Speaker 1,eck,Eck.,,276.97,277.39,asr,81,276.97,277.39
+091675-s134,Speaker 1,erlhiam dy vel eh gee cabbyl ayns y thie,Erlhiam dy vel eh gee cabbyl ayns y thie.,,279.46,283.36,asr,96,279.46,283.36
+091675-s135,Speaker 1,How would you ask what are you drinking?,How would you ask what are you drinking?,en,284.48,287.87,asr,,284.48,287.87
+091675-s136,Speaker 1,c'red t'ou gee drinking,C'red t'ou gee drinking?,,290.20,292.03,asr,91,290.20,292.03
+091675-s137,Speaker 1,c'red t'ou geiyrt,C'red t'ou geiyrt?,,292.90,294.07,asr,28,292.90,294.07
+091675-s138,Speaker 1,c'red t'ou giu,C'red t'ou giu?,,294.25,295.57,asr,94,294.25,295.57
+091675-s139,Speaker 1,"How would you say, how would you ask, what is the horse drinking?","How would you say, how would you ask, what is the horse drinking?",en,296.76,300.00,asr,,296.76,300.00
+091675-s140,Speaker 3,kied yn cabbyl goo,Kied yn cabbyl goo.,,304.07,306.92,asr,65,304.07,306.92
+091675-s141,Speaker 1,"What you said was, what the horse drinking?","What you said was, what the horse drinking?",en,307.73,310.91,asr,,307.73,310.91
+091675-s142,Speaker 1,What is the horse drinking?,What is the horse drinking?,en,311.12,312.77,asr,,311.12,312.77
+091675-s143,Speaker 3,c'red ta'n goo,C'red ta'n goo?,,314.19,317.19,asr,80,314.19,317.19
+091675-s144,Speaker 1,Good.,Good.,en,317.40,317.73,asr,,317.40,317.73
+091675-s145,Speaker 1,c'red ta'n cabbyl giu,C'red ta'n cabbyl giu?,,317.97,320.04,asr,73,317.97,320.04
+091675-s146,Speaker 1,"How would you ask, what is my horse drinking?","How would you ask, what is my horse drinking?",en,320.82,323.49,asr,,320.82,323.49
+091675-s147,Speaker 1,What is the horse at me drinking?,What is the horse at me drinking?,en,324.34,326.83,asr,,324.34,326.83
+091675-s148,Speaker 2,currit ta cabbyl aym giu,"Currit, ta cabbyl aym, giu.",,328.37,331.49,asr,76,328.37,331.49
+091675-s149,Speaker 1,You're very close.,You're very close.,en,332.15,332.81,asr,,332.15,332.81
+091675-s150,Speaker 1,You've just left something out.,You've just left something out.,en,332.81,334.01,asr,,332.81,334.01
+091675-s151,Speaker 1,What always has to come before...,What always has to come before...,en,334.04,335.93,asr,,334.04,335.93
+091675-s152,Speaker 2,the cabbyl goo,The cabbyl goo.,,335.68,338.11,asr,72,335.68,338.11
+091675-s153,Speaker 1,That's it.,That's it.,en,338.29,338.71,asr,,338.29,338.71
+091675-s154,Speaker 1,currid tan carvel em gew,"Currid, tan, carvel, em, gew.",mixed,338.98,341.44,asr,,338.98,341.44
+091675-s155,Speaker 1,"How do you say, it's probably drinking water in your house.","How do you say, it's probably drinking water in your house.",en,342.45,346.17,asr,,342.45,346.17
+091675-s156,Speaker 1,So it's likely that it is drinking water in the house at you.,So it's likely that it is drinking water in the house at you.,en,347.12,351.35,asr,,347.12,351.35
+091675-s157,Speaker 3,s'liklee dy vel eh goo,S'liklee dy vel eh goo.,mixed,353.80,356.83,asr,97,353.80,356.83
+091675-s158,Speaker 3,ushtey ayns yn thie raad,Ushtey ayns yn thie raad.,,357.93,361.92,asr,84,357.93,361.92
+091675-s159,Speaker 1,That's it.,That's it.,en,362.46,362.76,asr,,362.46,362.76
+091675-s160,Speaker 1,so slickly dy vel eh giu ushtey ayns y thie ed,"So, slickly dy vel eh giu ushtey ayns y thie ed.",mixed,363.24,368.55,asr,97,363.24,368.55
+091675-s161,Speaker 1,It's likely that it's drinking water in the house at you.,It's likely that it's drinking water in the house at you.,en,369.27,373.29,asr,,369.27,373.29
+091675-s162,Speaker 1,It's likely that it's drinking water in your house.,It's likely that it's drinking water in your house.,en,373.98,376.80,asr,,373.98,376.80
+091675-s163,Speaker 1,"How would you ask, where is her money?","How would you ask, where is her money?",en,378.19,381.40,asr,,378.19,381.40
+091675-s164,Speaker 1,Where is the money at her?,Where is the money at her?,en,381.80,383.00,asr,,381.80,383.00
+091675-s165,Speaker 3,c'raad ta'n argid echey er,C'raad ta'n argid echey er,,384.48,387.60,asr,86,384.48,387.60
+091675-s166,Speaker 1,gooid,Gooid?,,388.00,388.30,asr,36,388.00,388.30
+091675-s167,Speaker 1,c'raad ta'n argid eck as the water,C'raad ta'n argid eck as the water?,,388.63,391.54,asr,84,388.63,391.54
+091675-s168,Speaker 1,How do you say maybe it's in her house?,How do you say maybe it's in her house?,en,392.17,395.41,asr,,392.17,395.41
+091675-s169,Speaker 2,foddee,Foddee?,,396.84,397.23,asr,70,396.84,397.23
+091675-s170,Speaker 1,"Yeah, maybe that.","Yeah, maybe that.",en,397.38,398.85,asr,,397.38,398.85
+091675-s171,Speaker 2,foddee,Foddee.,,399.69,400.29,asr,87,399.69,400.29
+091675-s172,Speaker 1,Question form of the verb.,Question form of the verb.,en,402.27,403.14,asr,,402.27,403.14
+091675-s173,Speaker 2,vel,Vel?,,403.66,404.02,asr,80,403.66,404.02
+091675-s174,Speaker 2,foddee dy vel eh,Foddee dy vel eh,,404.65,406.45,asr,92,404.65,406.45
+091675-s175,Speaker 1,Good.,Good.,en,406.81,407.06,asr,16,406.81,407.06
+091675-s176,Speaker 2,foddey dy vel eh,Foddey dy vel eh,,407.13,408.27,asr,93,407.13,408.27
+091675-s177,Speaker 1,dy howse attey,Dy howse attey,,409.19,409.97,asr,91,409.19,409.97
+091675-s178,Speaker 2,ayns y thie eck,Ayns y thie eck.,,411.58,413.35,asr,64,411.58,413.35
+091675-s179,Speaker 1,perfect,Perfect?,,413.67,414.27,asr,88,413.67,414.27
+091675-s180,Speaker 1,foddee dy vel eh ayns yn thie eck,Foddee dy vel eh ayns yn thie eck.,,414.63,417.12,asr,91,414.63,417.12
+091675-s181,Speaker 1,foddee dy vel eh ayns y thie eck,Foddee dy vel eh ayns y thie eck.,,417.54,419.01,asr,97,417.54,419.01
+091675-s182,Speaker 1,"How would you ask, is the water in her house?","How would you ask, is the water in her house?",en,420.00,423.63,asr,,420.00,423.63
+091675-s183,Speaker 1,Is the water in the house at her?,Is the water in the house at her?,en,424.20,426.72,asr,,424.20,426.72
+091675-s184,Speaker 1,vel yn ushtey in her house in the house at her,"Vel yn ushtey In her house, in the house at her.",mixed,428.71,432.25,asr,96,428.71,432.25
+091675-s185,Speaker 1,eck,eck?,,433.96,434.32,asr,95,433.96,434.32
+091675-s186,Speaker 1,good,Good?,,434.42,434.77,asr,87,434.42,434.77
+091675-s187,Speaker 1,vel yn ushtey ayns y thie eck,Vel yn ushtey ayns y thie eck.,,435.07,437.56,asr,96,435.07,437.56
+091675-s188,Speaker 1,How would you say I think that it's in her house?,How would you say I think that it's in her house?,en,439.24,441.85,asr,,439.24,441.85
+091675-s189,Speaker 3,erlhiam dy vel eh,Erlhiam dy vel eh,,443.28,445.14,asr,94,443.28,445.14
+091675-s190,Speaker 3,ayns yn thie eck,ayns yn thie eck.,,446.43,448.53,asr,95,446.43,448.53
+091675-s191,Speaker 1,good erlhiam dy vel eh ayns y thie,"Good, Erlhiam dy vel eh ayns y thie",,448.68,451.95,asr,94,448.68,451.95

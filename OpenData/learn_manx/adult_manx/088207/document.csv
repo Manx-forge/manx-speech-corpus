@@ -1,204 +1,366 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-088207-001,,kys t'ou vision seshoon,Kys t'ou vision seshoon,0.88,3.43,asr,76,0.64,3.65
-088207-002,,tree lessoon jees choud's,tree lessoon jees? Choud's,4.36,8.71,asr,81,4.15,8.90
-088207-003,,ta mee fakin yn dooinney ta mee fakin yn dooinney,ta mee fakin yn dooinney? Ta mee fakin yn dooinney.,17.92,21.91,asr,96,17.71,22.13
-088207-004,,hie seen ny mann ta mee,Hie seen ny Mann? Ta mee,25.21,35.20,asr,56,24.97,35.42
-088207-005,,bee er nakin yn dooinney ta mee er nakin yn dooinney,"bee er nakin yn dooinney. Ta mee er nakin yn dooinney,",35.02,39.04,asr,87,35.02,39.26
-088207-006,,hie have seen er mayrn lives in douglas,hie have seen er mayrn lives in Douglas.,41.68,44.71,asr,70,41.44,44.72
-088207-007,,ta mee er nakin yn dooinney ta beaghey ayns doolish,Ta mee er nakin yn dooinney ta beaghey ayns Doolish.,54.34,58.87,asr,92,54.34,59.06
-088207-008,,ta mee er nakin yn dooinney ta beaghey ayns doolish,Ta mee er nakin yn dooinney ta beaghey ayns Doolish.,59.89,62.44,asr,96,59.65,62.63
-088207-009,,aye ta mee er vaarey,"Aye, ta mee er vaarey,",66.19,74.17,asr,77,65.29,74.39
-088207-010,,ta mee er vaarey how just say,ta mee er vaarey. How just say?,75.01,77.74,asr,72,74.77,77.96
-088207-011,,hie shee of the mann ta,Hie Shee of the Mann. Ta.,78.55,88.81,asr,54,78.31,89.06
-088207-012,,ta mee er vaarey yn dooinney ta mee er vaarey yn dooinney,Ta mee er vaarey yn dooinney. Ta mee er vaarey yn dooinney.,88.66,93.01,asr,78,88.66,93.23
-088207-013,,bunnys eh hie shee er-mayrn hood as nod she,Bunnys eh. Hie shee er-mayrn hood. As nod. She,94.54,98.08,asr,75,94.54,98.30
-088207-014,,yn dooinney nagh vel baarey,yn dooinney nagh vel baarey?,109.09,111.40,asr,92,108.88,111.62
-088207-015,,ta mee er vaarey yn dooinney nagh vel baarey,Ta mee er vaarey yn dooinney nagh vel baarey?,112.60,114.79,asr,94,112.36,115.04
-088207-016,,laik lhiat yn ven,Laik lhiat yn ven?,124.66,126.04,asr,91,119.29,126.26
-088207-017,,ta'n ven woman,Ta'n ven Woman.,127.69,132.64,asr,58,127.69,132.83
-088207-018,,laik lhiat yn ven gobbragh ayns shen,Laik lhiat yn ven gobbragh ayns shen.,142.96,145.78,asr,94,142.75,146.00
-088207-019,,ben ta gobbragh ayns shen s'laik,Ben ta gobbragh ayns shen. S'laik,147.61,154.78,asr,75,147.61,155.24
-088207-020,,s'laik choud's eh,s'laik choud's eh.,155.83,157.90,asr,61,155.59,158.15
-088207-021,,bee coshee makes bonnag s'laik son jannoo,"Bee coshee makes bonnag, s'laik son jannoo",159.22,170.20,asr,55,159.22,170.42
-088207-022,,yn bonnagyn s'laik son t'ou jannoo bonnagyn,yn bonnagyn s'laik son t'ou jannoo bonnagyn.,170.14,173.56,asr,83,170.02,173.78
-088207-023,,bee coshee makes bonnag s'laik,"Bee coshee makes bonnag, s'laik",177.10,188.23,asr,54,177.10,188.45
-088207-024,,son jannoo bonnagyn son aym,"son jannoo bonnagyn son aym,",188.89,191.38,asr,96,188.68,191.60
-088207-025,,s'laik son jannoo bonnagyn son aym,S'laik son jannoo bonnagyn son aym.,192.31,194.32,asr,96,192.10,194.54
-088207-026,,laik lesh yn dooinney yn dooinney,"Laik lesh yn dooinney, Yn dooinney,",207.88,210.91,asr,89,207.64,211.10
-088207-027,,yn dooinney,Yn dooinney,216.52,227.89,asr,93,216.10,228.08
-088207-028,,nagh vel lord laik lesh yn dooinney nagh vel lord,"nagh vel lord laik lesh yn dooinney, nagh vel lord",227.92,231.88,asr,88,227.68,232.10
-088207-029,,dys yn dooinney,dys yn dooinney?,236.83,248.89,asr,95,235.24,249.11
-088207-030,,nagh vel loayrt rish yn dooinney nagh vel loayrt rish,Nagh vel loayrt rish? Yn dooinney nagh vel loayrt rish?,249.01,254.02,asr,93,248.71,254.21
-088207-031,,ren ee fakin,Ren ee fakin.,263.35,264.34,asr,95,256.39,264.56
-088207-032,,ren ee fakin dy,Ren ee fakin dy,265.15,269.47,asr,68,265.15,269.66
-088207-033,,ren ee fakin yn moddey ren ee fakin yn moddey,ren ee fakin yn moddey. Ren ee fakin yn moddey.,277.63,281.29,asr,95,277.39,281.51
-088207-034,,the dog was on the bee ren,The dog was on the bee. Ren,285.82,296.68,asr,63,285.82,296.93
-088207-035,,ren ee fakin yn moddey er y traie,ren ee fakin yn moddey er y traie.,296.53,299.89,asr,91,296.53,300.11
-088207-036,,ren ee fakin yn moddey ver y traie son ny,Ren ee fakin yn moddey ver y traie son ny,301.24,308.29,asr,81,301.24,308.48
-088207-037,,day morning ren,day morning. Ren,309.13,320.98,asr,42,309.07,321.23
-088207-038,,ren ee fakin yn moddey er y traie moghrey jea,ren ee fakin yn moddey er y traie. Moghrey jea.,320.83,324.67,asr,94,320.83,324.89
-088207-039,,ren ee fakin yn moddey er y traie moghrey jea,Ren ee fakin yn moddey er y traie? Moghrey jea.,325.72,328.06,asr,92,325.48,328.28
-088207-040,,choud's sea is not so,Choud's sea is not so?,329.44,331.39,asr,68,329.23,331.64
-088207-041,,erlhiam nagh ren eh,Erlhiam nagh ren eh.,341.02,344.23,asr,82,340.81,344.45
-088207-042,,well,"Well,",346.33,346.54,asr,10,345.52,359.36
-088207-043,,ferlheim nagh ren son veih gobbragh,"ferlheim nagh ren, son veih gobbragh.",359.05,362.14,asr,85,359.05,362.36
-088207-044,,er lhiam nagh ren son veih gobbragh,Er lhiam nagh ren son veih gobbragh.,362.83,364.96,asr,87,362.62,365.18
-088207-045,,share,Share.,381.46,382.00,asr,50,367.63,382.22
-088207-046,,erlhiam yn daa wheeyl share lhiam yn daa wheeyl,Erlhiam yn daa wheeyl. Share lhiam yn daa wheeyl.,381.82,385.36,asr,87,381.82,385.58
-088207-047,,just say share,Just say share.,387.04,399.49,asr,87,386.83,399.71
-088207-048,,bare lhiam yn daa nagh row bwee,Bare lhiam yn daa nagh row bwee?,399.31,401.86,asr,90,399.31,402.08
-088207-049,,share lhiam daa-wheeyl nagh row bwee hoo as,Share lhiam. Daa-wheeyl nagh row bwee? Hoo? As,402.82,410.11,asr,84,402.61,410.30
-088207-050,,ta mee cooie ta mee,ta mee cooie. Ta mee,416.86,419.53,asr,74,416.65,419.75
-088207-051,,peetsey quoi t'er n'ee yn peetsey,peetsey. Quoi t'er n'ee yn peetsey?,422.47,430.93,asr,62,422.08,431.12
-088207-052,,peetsey peetsey spoyrt,Peetsey. Peetsey Spoyrt.,432.22,437.29,asr,79,432.13,437.48
-088207-053,,quoi t'er n'ee yn peetsey ren ee kionnagh,Quoi t'er n'ee yn peetsey? Ren ee kionnagh?,448.69,451.72,asr,81,448.48,451.94
-088207-054,,ren ee kionnagh juan,Ren ee kionnagh. Juan.,453.49,458.26,asr,95,453.28,458.45
-088207-055,,er lhiam dy ren juan gee eh,Er lhiam dy ren Juan gee eh.,465.46,468.07,asr,89,465.22,468.29
-088207-056,,erlhiam dy ren juan geay in my,Erlhiam dy ren Juan geay in. My,468.88,477.07,asr,85,468.67,477.23
-088207-057,,quoi ta beaghey ayns y thie,Quoi ta beaghey ayns y thie?,484.57,489.49,asr,95,484.33,489.71
-088207-058,,quoi ta beaghey ayns y thie shen,Quoi ta beaghey ayns y thie shen?,499.99,501.97,asr,92,493.09,502.16
-088207-059,,quoi ta beaghey ayns y thie shen howse,Quoi ta beaghey ayns y thie shen? Howse?,502.78,509.32,asr,96,502.54,509.51
-088207-060,,quoi ta beaghey ayns y thie shen ren ad troggal,Quoi ta beaghey ayns y thie shen ren ad troggal.,520.09,523.51,asr,95,519.88,523.76
-088207-061,,quoi ta beaghey ayns y thie shen ren ad troggal,Quoi ta beaghey ayns y thie shen ren ad troggal?,524.74,526.69,asr,96,524.50,526.91
-088207-062,,cha nel fys aym cha s'aym,"Cha nel fys aym, Cha s'aym.",533.65,536.20,asr,74,533.44,536.42
-088207-063,,now,"Now,",539.86,540.34,asr,78,538.30,549.68
-088207-064,,cha nel fys aym cha row fys aym,"cha nel fys aym, Cha row fys aym,",549.28,552.25,asr,96,549.28,552.47
-088207-065,,cha s'aym cha row fys aym choud's eh,cha s'aym. Cha row fys aym choud's eh.,553.69,557.41,asr,77,553.51,557.63
-088207-066,,hie now hie now dy bea at bill dy howse,"Hie, now, hie, now dy bea at Bill dy howse.",558.13,562.18,asr,82,557.92,562.37
-088207-067,,cha nel fys aym cha row fys aym dy row ad er hroggal thie,"Cha nel fys aym, Cha row fys aym dy row ad er hroggal thie.",574.45,579.88,asr,95,574.24,580.10
-088207-068,,cha row fys aym dy row ad er hroggal thie,Cha row fys aym dy row ad er hroggal thie.,582.04,583.93,asr,95,581.26,584.15
-088207-069,,cre t'ou er nakin,Cre t'ou er nakin?,594.52,596.17,asr,78,586.24,596.33
-088207-070,,kys t'ou er nakin cree,Kys t'ou er nakin? Cree?,597.43,608.29,asr,88,597.22,608.48
-088207-071,,bee t'ou er nakin jiu t'ou er nakin jiu,Bee? T'ou er nakin jiu? T'ou er nakin jiu.,608.14,612.01,asr,92,608.14,612.23
-088207-072,,as ren mee fakin dooinney,"As ren mee fakin dooinney,",616.27,623.59,asr,80,615.64,623.78
-088207-073,,ren mee fakin dooinney with,Ren mee fakin dooinney with.,624.85,631.39,asr,88,624.61,631.58
-088207-074,,ren mee fakin dooinney nagh ren cordail rhym,Ren mee fakin dooinney nagh ren cordail rhym?,640.12,644.41,asr,94,639.88,644.63
-088207-075,,ren mee fakin dooinney nagh ren coardail rhym,Ren mee fakin dooinney nagh ren coardail rhym.,645.55,648.01,asr,91,645.34,648.23
-088207-076,,hoilshee spoghyn loayrt,Hoilshee spoghyn loayrt,652.18,661.18,asr,57,651.94,661.37
-088207-077,,lord cha,lord cha,663.22,666.49,asr,72,663.01,666.71
-088207-078,,loayrt rish yn dooinney loayrt rish yn dooinney,loayrt rish yn dooinney. Loayrt rish yn dooinney,675.70,678.79,asr,90,675.49,679.01
-088207-079,,hie she spoke to the mann the,hie. She spoke to the Mann the,683.14,685.24,asr,43,682.93,685.43
-088207-080,,loayrt rish yn dooinney ren gee ny pronnagyn,"loayrt rish yn dooinney, Ren gee ny pronnagyn",696.55,698.98,asr,94,696.37,699.20
-088207-081,,dy loayrt rish yn dooinney ren gee ny pronnagyn,dy loayrt rish yn dooinney Ren gee ny pronnagyn.,700.00,702.16,asr,93,699.76,702.41
-088207-082,,kys y mayrn hooar ee er loayrt,Kys y mayrn hooar ee er loayrt,705.55,716.26,asr,46,705.34,716.45
-088207-083,,boght rish yn dooinney ren gee ny pronnagyn eck,boght rish yn dooinney? Ren gee ny pronnagyn eck,716.05,718.48,asr,92,716.05,718.67
-088207-084,,dy loayrt rish yn dooinney ren gee ny pronnagyn eck,Dy loayrt rish yn dooinney ren gee ny pronnagyn eck,719.47,721.93,asr,94,719.23,722.12
-088207-085,,biojey ass has she spoke,"biojey ass. Has, She spoke",724.12,726.52,asr,52,724.12,726.68
-088207-086,,roish,roish,739.51,739.72,asr,9,728.08,739.73
-088207-087,,rish yn dooinney ren gee ny pronnagyn eck foast,rish yn dooinney ren gee ny pronnagyn eck foast.,739.57,742.30,asr,94,739.33,742.52
-088207-088,,loayrt rish yn dooinney ren gee ny pronnagyn eck foast,Loayrt rish yn dooinney ren gee ny pronnagyn eck foast.,743.65,745.87,asr,95,743.44,746.09
-088207-089,,cha vel oo er chlashtyn,Cha vel oo er chlashtyn?,749.41,757.84,asr,91,749.20,758.03
-088207-090,,vel oo er chlashtyn as,Vel oo er chlashtyn? As,758.83,762.13,asr,88,758.59,762.32
-088207-091,,cha vel,"cha, vel",762.79,773.92,asr,82,762.58,774.11
-088207-092,,vel oo er chlashtyn yn arrane vel oo er chlashtyn yn arrane,vel oo er chlashtyn yn arrane? Vel oo er chlashtyn yn arrane?,773.77,778.30,asr,94,773.71,778.55
-088207-093,,paart dy vel,"Paart dy, vel,",782.65,794.26,asr,59,781.66,794.45
-088207-094,,vel oo er chlashtyn yn arrane ta mee goll dy ghoaill,Vel oo er chlashtyn yn arrane? Ta mee goll dy ghoaill.,794.11,798.07,asr,93,794.05,798.29
-088207-095,,vel oo er chlashtyn yn arrane ta mee goll dy ghoaill,Vel oo er chlashtyn yn arrane? Ta mee goll dy ghoaill.,799.69,802.06,asr,94,799.45,802.28
-088207-096,,cha nel cha nel cha,"Cha nel, Cha nel, Cha",806.98,820.18,asr,93,806.77,820.40
-088207-097,,cha nel cha nel mee er chlashtyn eh,"cha nel, Cha nel mee er chlashtyn eh.",820.00,822.94,asr,94,820.00,823.16
-088207-098,,cha nel cha nel mee er chlashtyn eh cheet,"Cha nel, cha nel mee er chlashtyn eh cheet.",823.81,828.88,asr,94,823.60,829.07
-088207-099,,cha nel cha nel mee er chlashtyn eh foast,"Cha nel, cha nel mee er chlashtyn eh foast.",836.17,839.71,asr,96,835.96,839.93
-088207-100,,cha nel cha nel mee er chlashtyn y property lhigginagh,"Cha nel, cha nel mee er chlashtyn y property. Lhigginagh?",840.70,848.59,asr,95,840.49,848.78
-088207-101,,bare lhiat beaghey ayns thie,Bare lhiat beaghey ayns thie.,857.41,859.48,asr,88,857.20,859.70
-088207-102,,bare lhiat beaghey ayns thie house,Bare lhiat beaghey ayns thie house.,860.35,863.68,asr,88,860.14,864.26
-088207-103,,he prefers live in a house that is not roie,He prefers live in a house that is not roie.,865.09,867.76,asr,57,864.97,867.98
-088207-104,,bare lhiat beaghey ayns thie nagh vel chirrym,Bare lhiat beaghey ayns thie. Nagh vel chirrym,877.60,880.54,asr,94,877.39,880.73
-088207-105,,beaghey ayns thie nagh vel chirrym ayns,beaghey ayns thie? Nagh vel chirrym ayns,881.95,885.49,asr,95,881.74,885.65
-088207-106,,charbaa cha baare stroie,charbaa? Cha baare stroie.,890.11,895.63,asr,68,889.90,895.82
-088207-107,,cha beagh eh agh chirrym agglagh,Cha beagh eh agh chirrym agglagh.,903.28,906.49,asr,75,903.04,906.68
-088207-108,,cha bee eh chirrym agglagh,Cha bee eh chirrym agglagh.,907.54,910.03,asr,85,907.33,910.25
-088207-109,,hie spoke to the mann ren mee loayrt rish yn dooinney,"Hie spoke to the Mann? Ren mee loayrt rish yn dooinney,",913.57,921.61,asr,85,913.33,921.80
-088207-110,,ren mee loayrt rish yn dooinney ooilley,Ren mee loayrt rish yn dooinney ooilley?,922.45,928.27,asr,91,922.27,928.28
-088207-111,,ren mee loayrt rish yn dooinney s'laik lhiat,"Ren mee loayrt rish yn dooinney, S'laik lhiat?",937.93,941.17,asr,90,937.66,941.36
-088207-112,,ren mee loayrt rish yn dooinney s'laik lhiat like,"Ren mee loayrt rish yn dooinney, S'laik lhiat? Like?",942.16,950.08,asr,96,941.92,950.15
-088207-113,,ren yn dooinney s'laik lhiat loayrt rhym,Ren yn dooinney s'laik lhiat loayrt rhym?,960.49,963.46,asr,94,960.28,963.68
-088207-114,,ren yn dooinney s'laik lhiat loayrt rhym kys,Ren yn dooinney s'laik lhiat loayrt rhym? Kys,964.33,973.21,asr,91,964.12,973.91
-088207-115,,ta'n dooinney nagh laik lhiat baarey,ta'n dooinney nagh laik lhiat Baarey?,984.25,987.28,asr,91,984.01,987.47
-088207-116,,ta'n dooinney nagh laik lhiat baarey eh,Ta'n dooinney nagh laik lhiat baarey. Eh,988.18,991.63,asr,94,987.97,991.85
-088207-117,,warning dooinney,Warning. Dooinney,994.60,1004.11,asr,48,993.01,1004.33
-088207-118,,ghooinney nagh laik lhiat beaghey er dagh moghrey,ghooinney nagh laik lhiat? Beaghey er dagh moghrey.,1003.99,1006.42,asr,62,1003.93,1006.64
-088207-119,,ta dooinney nagh laik lhiat dagh moghrey,Ta dooinney nagh laik lhiat dagh moghrey,1007.59,1009.69,asr,87,1007.35,1009.91
-088207-120,,as drinking punt giu puint,as drinking punt. Giu puint.,1014.85,1023.19,asr,72,1014.85,1023.41
-088207-121,,ta'n giu punsh gow-jee sea,Ta'n giu punsh. Gow-jee sea,1023.91,1027.15,asr,83,1023.73,1027.40
-088207-122,,drink punt giu puint,drink punt. Giu puint.,1028.62,1036.18,asr,79,1028.41,1036.37
-088207-123,,ta'n giu punsh dy,Ta'n giu punsh dy,1036.90,1040.71,asr,80,1036.69,1040.90
-088207-124,,drinks punt ayns moghrey,drinks Punt ayns moghrey.,1041.25,1043.53,asr,87,1041.01,1043.75
-088207-125,,ta'n kayt giu puinsh moghrey jesarn,Ta'n Kayt giu. Puinsh Moghrey Jesarn.,1050.61,1054.00,asr,88,1050.40,1054.22
-088207-126,,ta'n kayt giu punsh moghrey jesarn,Ta'n kayt giu punsh. Moghrey Jesarn.,1054.93,1056.88,asr,79,1054.69,1057.10
-088207-127,,the drinks punt,The drinks punt.,1061.59,1063.78,asr,79,1061.38,1063.97
-088207-128,,shee yn kayt ta giu punt,Shee yn kayt ta giu punt.,1070.71,1073.35,asr,85,1070.50,1073.36
-088207-129,,the drinks chionn saturday morning,The drinks Chionn Saturday Morning.,1076.68,1079.77,asr,88,1076.44,1079.96
-088207-130,,sheeyn giu puinsh moghrey jesarn,Sheeyn giu Puinsh Moghrey Jesarn.,1087.39,1090.93,asr,89,1087.15,1091.15
-088207-131,,bee'n giu ayns moghrey jesarn t'eh,Bee'n giu ayns moghrey Jesarn. T'eh,1092.07,1097.29,asr,79,1092.07,1097.51
-088207-132,,strug punt chionn saturday morning,strug punt. Chionn Saturday morning.,1097.80,1100.11,asr,88,1097.80,1100.33
-088207-133,,sheeyn giu puinsh moghrey jesarn,"Sheeyn giu, Puinsh. Moghrey Jesarn.",1110.31,1113.91,asr,88,1110.07,1114.10
-088207-134,,cha nee yn moddey giu punsh moghrey jesarn yn moddey,Cha nee yn moddey giu. Punsh. Moghrey Jesarn. Yn moddey.,1114.66,1120.06,asr,96,1114.45,1120.28
-088207-135,,drink punt shey,Drink punt. Shey,1125.31,1135.87,asr,53,1125.10,1136.09
-088207-136,,punt ta'n kayt giu she punt ta'n kayt giu,punt ta'n Kayt giu. She punt ta'n Kayt giu.,1136.08,1140.25,asr,91,1135.84,1140.47
-088207-137,,drinks punt chionn saturday morning,Drinks punt. Chionn Saturday morning.,1144.06,1146.49,asr,85,1143.82,1146.71
-088207-138,,shey puinsh ta'n kayt giu moghrey jesarn,"Shey puinsh. Ta'n Kayt giu, Moghrey Jesarn.",1154.71,1157.44,asr,85,1154.47,1157.63
-088207-139,,she giu moghrey jesarn drink un chione saturday morning,She giu Moghrey Jesarn. Drink un chione Saturday morning.,1158.52,1165.15,asr,86,1158.31,1165.37
-088207-140,,tonic shey,Tonic. Shey,1165.96,1176.34,asr,48,1165.75,1176.62
-088207-141,,the point giu moghrey jesarn,the point giu. Moghrey Jesarn.,1176.31,1179.34,asr,84,1176.31,1179.56
-088207-142,,cha nee tonic she punt ta'n giu moghrey jesarn,"Cha nee Tonic. She Punt ta'n giu, moghrey Jesarn.",1180.15,1184.65,asr,93,1179.94,1184.87
-088207-143,,tonic drink punt chionn saturday morning,Tonic. Drink punt Chionn Saturday morning.,1185.31,1192.75,asr,84,1185.10,1192.94
-088207-144,,she moghrey jesarn ta'n kayt giu punt,"She, Moghrey Jesarn ta'n kayt giu punt.",1201.06,1204.00,asr,90,1200.85,1204.01
-088207-145,,she moghrey jesarn ta'n giu puint,"She, Moghrey Jesarn ta'n giu puint",1205.83,1208.26,asr,86,1205.62,1208.51
-088207-146,,choud's eh kiart drinks punt,choud's eh. Kiart drinks punt,1209.91,1212.55,asr,71,1209.70,1212.56
-088207-147,,morning sunday afternoon,Morning. Sunday afternoon.,1213.21,1216.06,asr,89,1213.03,1216.25
-088207-148,,she moghrey jesarn giu puinsh,She Moghrey Jesarn giu puinsh.,1226.38,1229.23,asr,88,1226.17,1229.42
-088207-149,,cha nee fastyr jedoonee she moghrey jesarn giu puinsh fastyr jedoonee,"Cha nee. Fastyr Jedoonee. She, Moghrey Jesarn giu puinsh. Fastyr Jedoonee",1229.95,1235.56,asr,89,1229.74,1235.78
-088207-150,,dys dty mann clay dooinney cloie,dys dty Mann. Clay. Dooinney cloie?,1239.85,1247.92,asr,92,1239.61,1248.14
-088207-151,,vel yn dooinney cloie dys the,Vel yn dooinney cloie dys the?,1248.64,1252.42,asr,86,1248.40,1252.61
-088207-152,,vel yn dooinney cloie thom vel yn dooinney cloie,Vel yn dooinney cloie? Thom? Vel yn dooinney cloie,1258.06,1261.06,asr,93,1257.82,1261.28
-088207-153,,dys the manx play ping ping every day,dys the Manx? Play ping ping every day?,1265.71,1267.99,asr,76,1265.47,1268.21
-088207-154,,un dooinney quoi ping dagh laa,Un dooinney quoi ping dagh laa?,1274.32,1276.69,asr,87,1274.29,1276.91
-088207-155,,vel yn dooinney cloie ping dagh laa,Vel yn dooinney cloie ping dagh laa?,1277.38,1279.51,asr,95,1277.14,1279.73
-088207-156,,just say is it the mann hoo play as ping thom,Just say is it The Mann Hoo play as ping Thom?,1288.27,1293.16,asr,69,1288.09,1293.35
-088207-157,,mie yn dooinney ta cloie nee yn dooinney ta cloie,Mie yn dooinney ta cloie. Nee yn dooinney ta cloie?,1299.88,1304.29,asr,94,1299.67,1304.48
-088207-158,,yn dooinney ta cloie,Yn dooinney ta cloie,1319.23,1320.25,asr,96,1309.84,1320.44
-088207-159,,veih ping ping dagh laa nee yn dooinney ta cloie ping ping dagh laa,veih ping ping dagh laa. Nee yn dooinney ta cloie ping ping dagh laa.,1320.10,1324.24,asr,86,1320.04,1324.46
-088207-160,,every day nee,Every day? Nee,1329.01,1339.90,asr,56,1328.80,1340.15
-088207-161,,yn dooinney ta cloie fondagh laa,yn dooinney ta cloie fondagh laa,1339.99,1342.21,asr,92,1339.75,1342.43
-088207-162,,ny'n ven nee yn dooinney ta cloie fondagh laa my ven,ny'n ven? Nee yn dooinney ta cloie fondagh laa? My ven,1343.08,1347.46,asr,92,1342.87,1347.71
-088207-163,,is it ping ping,is it? Ping? Ping.,1351.36,1364.95,asr,53,1350.19,1365.14
-088207-164,,yn dooinney cloie dagh laa nee,Yn dooinney cloie dagh laa. Nee,1365.43,1368.01,asr,83,1365.16,1368.20
-088207-165,,bun da'n dooinney cloie dagh laa as y ping,"bun da'n dooinney cloie dagh laa, as y ping",1368.31,1372.24,asr,85,1368.31,1372.40
-088207-166,,ping da'n dooinney cloie dagh laa ny smoo,ping da'n dooinney cloie dagh laa Ny smoo.,1385.05,1388.47,asr,84,1384.84,1388.66
-088207-167,,ta'n dooinney cloie dagh laa ny,Ta'n dooinney cloie dagh laa. Ny,1390.60,1392.10,asr,92,1389.73,1392.32
-088207-168,,the manx is every day that the manx is ping thom,the Manx is every day that the Manx is ping Thom.,1395.79,1399.18,asr,73,1395.79,1399.40
-088207-169,,nee dagh laa ta'n dooinney nee dagh laa ta'n dooinney cloie,Nee dagh laa ta'n dooinney? Nee dagh laa ta'n dooinney cloie.,1413.04,1417.96,asr,95,1412.83,1418.15
-088207-170,,as every day that man play as ping thom red,As every day that man play as ping Thom. Red.,1421.23,1424.11,asr,58,1420.27,1424.21
-088207-171,,nee dagh laa ta'n dooinney cloie ny dagh oie,Nee dagh laa ta'n dooinney cloie ny dagh oie?,1433.23,1436.80,asr,96,1433.02,1437.02
-088207-172,,nee dagh laa ta'n dooinney cloie ping ny dagh oie,Nee dagh laa ta'n dooinney cloie Ping ny dagh oie.,1437.94,1440.64,asr,90,1437.73,1440.89
-088207-173,,shey dagh laa t'eh cloie,Shey dagh laa t'eh cloie.,1450.96,1452.94,asr,73,1444.51,1453.16
-088207-174,,she dagh laa t'eh cloie eh,She dagh laa t'eh cloie. Eh,1453.57,1456.96,asr,96,1453.36,1457.18
-088207-175,,feed as yn lhied plaiynt agh ta shey,feed as yn lhied plaiynt. Agh ta shey,1459.48,1473.34,asr,42,1459.42,1473.53
-088207-176,,jeh dagh laa t'eh cloie cha laik lesh cleigh queig er y chlag,jeh dagh laa t'eh cloie. Cha laik lesh cleigh queig er y chlag.,1473.22,1477.81,asr,92,1473.13,1478.00
-088207-177,,she dagh laa t'eh cloie lesh cloie lurg queig er y chlag,"She dagh laa t'eh cloie, lesh cloie lurg queig er y chlag.",1479.04,1482.70,asr,96,1478.80,1482.89
-088207-178,,now vel oo laccal gee nish vel oo laccal gee nish,Now. Vel oo laccal gee nish? Vel oo laccal gee nish?,1487.05,1495.12,asr,81,1486.87,1495.31
-088207-179,,now hiviteyn already,"Now, Hiviteyn already.",1498.24,1500.22,asr,86,1497.91,1500.41
-088207-180,,cha nel mee er n'ee hannah,Cha nel mee er n'ee hannah.,1506.55,1509.34,asr,88,1506.34,1509.56
-088207-181,,cha nel mee er n'ee hannah already,"Cha nel mee er n'ee hannah, already.",1510.30,1515.85,asr,93,1510.09,1516.07
-088207-182,,cha nel mee er n'ee hannah,Cha nel mee er n'ee hannah.,1526.38,1528.99,asr,91,1526.17,1529.21
-088207-183,,nagh vel uss er n'ee foast cha nel mee er n'ee hannah nagh vel uss er,Nagh vel uss er n'ee foast? Cha nel mee er n'ee hannah. Nagh vel uss er?,1529.77,1534.69,asr,90,1529.56,1534.88
-088207-184,,vel oo beaghey ayns y thie shen,Vel oo beaghey ayns y thie shen?,1549.48,1551.31,asr,93,1541.26,1551.53
-088207-185,,vel oo beaghey ayns y thie shen y,Vel oo beaghey ayns y thie shen? Y.,1552.54,1557.64,asr,89,1552.30,1557.95
-088207-186,,vel oo beaghey ayns y thie shen nish,Vel oo beaghey ayns y thie shen nish?,1568.65,1570.84,asr,93,1568.44,1571.03
-088207-187,,vel oo beaghey ayns y thie shen nish now,Vel oo beaghey ayns y thie shen nish? Now,1571.41,1578.34,asr,75,1571.35,1578.59
-088207-188,,mee ayns y thie shen t'ou beaghey nish,mee ayns y thie shen. T'ou beaghey nish.,1588.00,1590.67,asr,94,1587.79,1590.86
-088207-189,,gys y thie shen ta beaghey nish yiass,Gys y thie shen ta beaghey nish. Yiass.,1591.78,1596.61,asr,80,1591.75,1596.80
-088207-190,,she she yiass,"She, she. Yiass.",1599.64,1604.32,asr,94,1599.40,1604.60
-088207-191,,prefer juan built,Prefer. Juan Built,1605.82,1608.64,asr,65,1605.76,1608.86
-088207-192,,shee agh share lhiam yn thie ren juan troggal,Shee. Agh share lhiam yn thie ren Juan troggal,1618.84,1622.98,asr,94,1618.63,1623.20
-088207-193,,shee agh share lhiam yn thie ren juan troggal,"Shee, agh share lhiam yn thie ren Juan troggal.",1623.94,1626.58,asr,95,1623.73,1626.80
-088207-194,,agh ta mee peetsey skee yn peetsey,Agh ta mee peetsey. Skee yn peetsey.,1631.50,1640.77,asr,60,1631.50,1640.96
-088207-195,,bee'n peetsey dy,Bee'n peetsey dy,1641.70,1645.87,asr,70,1641.70,1646.06
-088207-196,,row ort gee yn peetsey ren mee kionnagh,row ort gee. Yn peetsey ren mee kionnagh.,1655.95,1658.83,asr,84,1655.71,1659.05
-088207-197,,ren mee kionnagh ayns y,Ren mee kionnagh ayns y,1660.78,1663.51,asr,90,1660.57,1663.70
-088207-198,,baa va choud's eh yiass,"baa, va, choud's eh. Yiass.",1666.72,1670.86,asr,71,1666.51,1671.08
-088207-199,,was very angry da son va mee feer accryssagh,"Was very angry da, Son va mee feer accryssagh,",1671.58,1680.70,asr,94,1671.34,1680.89
-088207-200,,son va mee feer accryssagh chouds eh neesht,son va mee feer accryssagh chouds eh neesht.,1681.81,1685.68,asr,94,1681.60,1685.87
-088207-201,,was very angry sorry va son,"Was very angry. Sorry, Va, son,",1686.61,1696.81,asr,67,1686.40,1696.97
-088207-202,,son va mee feer accryssagh gow my leshtal,son va mee feer accryssagh. Gow my leshtal,1696.57,1699.63,asr,91,1696.57,1699.82
-088207-203,,da son ta mee feer accryssagh gow my leshtal,"da, son ta mee feer accryssagh. Gow my leshtal.",1700.56,1703.14,asr,93,1700.32,1703.36
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+088207-s001,,kys t'ou er vrishey ayns eshyn va keim three lessoon jees,Kys t'ou er vrishey ayns eshyn Va keim three lessoon jees.,,0.86,6.23,asr,72,0.86,6.23
+088207-s002,,How would you say?,How would you say?,en,8.35,9.10,asr,,8.35,9.10
+088207-s003,,I see the man.,I see the man.,en,10.43,11.71,asr,,10.43,11.71
+088207-s004,,ta mee fakin yn dooinney,"Ta mee fakin yn dooinney,",,17.92,19.75,asr,93,17.92,19.75
+088207-s005,,ta mee fakin yn dooinney,ta mee fakin yn dooinney.,,20.75,21.89,asr,93,20.75,21.89
+088207-s006,,"How would you say, I have seen the man?","How would you say, I have seen the man?",en,23.79,26.82,asr,,23.79,26.82
+088207-s007,,ta mee er nakin yn dooinney,"Ta mee er nakin yn dooinney,",,34.78,36.79,asr,91,34.78,36.79
+088207-s008,,ta mee er nakin yn dooinney,ta mee er nakin yn dooinney.,,37.66,39.04,asr,95,37.66,39.04
+088207-s009,,"How would you say, I have seen the man who lives in Douglas?","How would you say, I have seen the man who lives in Douglas?",en,40.60,44.95,asr,,40.60,44.95
+088207-s010,,ta mee er nakin yn dooinney ta beaghey ayns doolish,Ta mee er nakin yn dooinney ta beaghey ayns Doolish.,,54.35,58.85,asr,94,54.35,58.85
+088207-s011,,ta mee er nakin yn dooinney ta beaghey ayns doolish,Ta mee er nakin yn dooinney ta beaghey ayns Doolish.,,59.90,62.42,asr,95,59.90,62.42
+088207-s012,,How would you say...,How would you say...,en,64.66,65.50,asr,,64.66,65.50
+088207-s013,,I have shaved.,I have shaved.,en,66.21,67.65,asr,,66.21,67.65
+088207-s014,,ta mee er vaarey,"Ta mee er vaarey,",,72.92,74.15,asr,56,72.92,74.15
+088207-s015,,ta mee er vaarey,ta mee er vaarey.,,75.00,75.87,asr,92,75.00,75.87
+088207-s016,,How would you say...,How would you say...,en,76.93,77.74,asr,,76.93,77.74
+088207-s017,,I've shaved the man.,I've shaved the man.,en,78.56,79.76,asr,,78.56,79.76
+088207-s018,,ta mee er vaarey yn dooinney,Ta mee er vaarey yn dooinney.,,88.69,90.70,asr,58,88.69,90.70
+088207-s019,,ta mee er vaarey yn dooinney,Ta mee er vaarey yn dooinney.,,91.73,93.02,asr,94,91.73,93.02
+088207-s020,,"How would you say, I've shaved the man who does not shave?","How would you say, I've shaved the man who does not shave?",en,94.46,98.06,asr,,94.46,98.06
+088207-s021,,kelly er vaarey yn dooinney,Kelly er vaarey yn dooinney.,,107.73,109.83,asr,52,107.73,109.83
+088207-s022,,nagh vel baarey,Nagh vel Baarey?,,110.13,111.42,asr,93,110.13,111.42
+088207-s023,,ta mee er vaarey yn dooinney nagh vel baarey,"Ta mee er vaarey yn dooinney, Nagh vel baarey?",,112.59,114.81,asr,90,112.59,114.81
+088207-s024,,How would you ask?,How would you ask?,en,117.15,118.23,asr,,117.15,118.23
+088207-s025,,Do you like the woman?,Do you like the woman?,en,118.89,119.85,asr,,118.89,119.85
+088207-s026,,laik lhiat yn ven,Laik lhiat yn ven?,,124.65,126.03,asr,93,124.65,126.03
+088207-s027,,laik lhiat yn ven,Laik lhiat yn ven?,,127.28,128.25,asr,71,127.28,128.25
+088207-s028,,How would you ask?,How would you ask?,en,129.87,130.74,asr,,129.87,130.74
+088207-s029,,Do you like the woman who works there?,Do you like the woman who works there?,en,131.58,133.83,asr,,131.58,133.83
+088207-s030,,laik lhiat yn ven gobbragh ayns shen,Laik lhiat yn ven gobbragh ayns shen.,,142.95,145.80,asr,94,142.95,145.80
+088207-s031,,laik lhiat yn ven ta gobbragh aynshen,Laik lhiat yn ven ta gobbragh aynshen.,,147.03,148.71,asr,86,147.03,148.71
+088207-s032,,How would you answer yes?,How would you answer yes?,en,149.99,151.37,asr,,149.99,151.37
+088207-s033,,Slack.,Slack.,en,154.32,154.80,asr,,154.32,154.80
+088207-s034,,Slack.,Slack.,en,155.82,156.15,asr,,155.82,156.15
+088207-s035,,"How would you say, yes, because she makes bollocks?","How would you say, yes, because she makes bollocks?",en,157.08,160.86,asr,,157.08,160.86
+088207-s036,,s'laik son jannoo bonnagyn,"S'laik son jannoo bonnagyn,",,167.69,170.81,asr,92,167.69,170.81
+088207-s037,,s'laik son jannoo bonnagyn,s'laik son jannoo bonnagyn.,,171.70,173.56,asr,95,171.70,173.56
+088207-s038,,"How would you say, yes, because she makes bonnocks for me.","How would you say, yes, because she makes bonnocks for me.",en,175.01,179.18,asr,,175.01,179.18
+088207-s039,,s'laik son jannoo bonnagyn son aym,S'laik son jannoo bonnagyn son aym.,,187.77,191.40,asr,90,187.77,191.40
+088207-s040,,s'laik son jannoo bonnagyn son aym,S'laik son jannoo bonnagyn son aym.,,192.30,194.28,asr,96,192.30,194.28
+088207-s041,,How would you ask,How would you ask,en,196.41,197.34,asr,,196.41,197.34
+088207-s042,,Does he like the man?,Does he like the man?,en,198.04,199.51,asr,,198.04,199.51
+088207-s043,,laik lesh yn dooinney yn dooinney,Laik lesh yn dooinney yn dooinney?,,207.88,210.91,asr,92,207.88,210.91
+088207-s044,,How would you ask,How would you ask,en,213.03,213.90,asr,,213.03,213.90
+088207-s045,,Does he like the man who doesn't talk?,Does he like the man who doesn't talk?,en,214.83,217.26,asr,,214.83,217.26
+088207-s046,,laik lesh yn dooinney nagh vel lord,Laik lesh yn dooinney nagh vel lord,,226.38,229.28,asr,87,226.38,229.28
+088207-s047,,laik lesh yn dooinney nagh vel lord,Laik lesh yn dooinney nagh vel lord?,,230.26,231.88,asr,73,230.26,231.88
+088207-s048,,How would you ask?,How would you ask?,en,233.82,234.54,asr,,233.82,234.54
+088207-s049,,Does he like the man who doesn't talk to him?,Does he like the man who doesn't talk to him?,en,235.47,237.69,asr,,235.47,237.69
+088207-s050,,laik lesh yn dooinney nagh vel loayrt rish,Laik lesh yn dooinney nagh vel loayrt rish?,,247.44,250.59,asr,87,247.44,250.59
+088207-s051,,blaik,Blaik.,,251.91,252.15,asr,54,251.91,252.15
+088207-s052,,lhisin dooinney nagh vel loayrt rish,Lhisin dooinney nagh vel loayrt rish.,,252.15,254.01,asr,94,252.15,254.01
+088207-s053,,How would you ask?,How would you ask?,en,256.13,257.00,asr,,256.13,257.00
+088207-s054,,Did she see?,Did she see?,en,257.70,258.39,asr,,257.70,258.39
+088207-s055,,ren ee fakin,"Ren ee fakin,",,263.35,264.34,asr,96,263.35,264.34
+088207-s056,,ren ee fakin,ren ee fakin.,,265.19,265.97,asr,93,265.19,265.97
+088207-s057,,How would you ask?,How would you ask?,en,267.96,268.86,asr,,267.96,268.86
+088207-s058,,Did she see the dog?,Did she see the dog?,en,269.37,270.48,asr,,269.37,270.48
+088207-s059,,ren ee fakin yn moddey,Ren ee fakin yn moddey.,,277.61,279.05,asr,94,277.61,279.05
+088207-s060,,ren ee fakin yn moddey,Ren ee fakin yn moddey.,,280.11,281.27,asr,94,280.11,281.27
+088207-s061,,How would you ask,How would you ask,en,283.33,284.32,asr,,283.33,284.32
+088207-s062,,Did she see the dog that was on the beach?,Did she see the dog that was on the beach?,en,285.16,287.74,asr,,285.16,287.74
+088207-s063,,ren ee fakin yn moddey er y traie,Ren ee fakin yn moddey er y traie.,,296.48,299.90,asr,96,296.48,299.90
+088207-s064,,ren ee fakin yn moddey er y traie,Ren ee fakin yn moddey er y traie.,,301.20,303.15,asr,94,301.20,303.15
+088207-s065,,"How would you ask, did she see the dog that was on the beach yesterday morning?","How would you ask, did she see the dog that was on the beach yesterday morning?",en,305.08,309.67,asr,,305.08,309.67
+088207-s066,,ren ee fakin yn moddey er y traie,Ren ee fakin yn moddey er y traie.,,320.79,323.88,asr,96,320.79,323.88
+088207-s067,,moghrey jea,Moghrey jea.,,323.88,324.66,asr,94,323.88,324.66
+088207-s068,,ren ee fakin yn moddey er y traie,Ren ee fakin yn moddey er y traie?,,325.72,327.43,asr,93,325.72,327.43
+088207-s069,,moghrey jea,Moghrey jea.,,327.43,328.06,asr,96,327.43,328.06
+088207-s070,,"How would you say, I don't think so?","How would you say, I don't think so?",en,329.46,331.38,asr,,329.46,331.38
+088207-s071,,er lhiam nagh ren erlhiam nagh ren,"Er lhiam nagh ren, Erlhiam nagh ren.",,338.88,342.09,asr,73,338.88,342.09
+088207-s072,,How would you say?,How would you say?,en,343.48,344.23,asr,,343.48,344.23
+088207-s073,,"I don't think so, because she was working.","I don't think so, because she was working.",en,344.35,346.81,asr,,344.35,346.81
+088207-s074,,er lhiam nagh ren son veih gobbragh,"Er lhiam nagh ren, Son veih gobbragh.",,358.96,362.14,asr,92,358.96,362.14
+088207-s075,,erlhiam nagh ren son veih gobbragh,"Erlhiam nagh ren, Son veih gobbragh.",,362.83,364.96,asr,94,362.83,364.96
+088207-s076,,"How would you say, I prefer the bike?","How would you say, I prefer the bike?",en,366.45,369.21,asr,,366.45,369.21
+088207-s077,,share lhiam yn daa-wheeyl,Share lhiam yn daa-wheeyl.,,381.46,383.41,asr,79,381.46,383.41
+088207-s078,,share lhiam yn daa-wheeyl,Share lhiam yn daa-wheeyl.,,384.09,385.38,asr,86,384.09,385.38
+088207-s079,,"Just say,","Just say,",en,387.01,387.58,asr,82,387.01,387.58
+088207-s080,,I prefer the bike that wasn't yellow.,I prefer the bike that wasn't yellow.,en,388.32,390.75,asr,,388.32,390.75
+088207-s081,,share lhiam yn daa nagh row bwee,Share lhiam yn daa nagh row bwee?,,399.04,401.86,asr,96,399.04,401.86
+088207-s082,,share lhiam yn daawheeyl nagh row bwee,Share lhiam yn daawheeyl nagh row bwee.,,402.81,404.79,asr,90,402.81,404.79
+088207-s083,,"How would you ask, who has eaten?","How would you ask, who has eaten?",en,407.92,410.71,asr,,407.92,410.71
+088207-s084,,quoi ta er yn oie,Quoi ta er yn oie?,,416.19,417.93,asr,47,416.19,417.93
+088207-s085,,quoi t'er n'ee,Quoi t'er n'ee?,,418.69,419.54,asr,71,418.69,419.54
+088207-s086,,"How would you ask, who's eaten the pizza?","How would you ask, who's eaten the pizza?",en,420.75,422.88,asr,,420.75,422.88
+088207-s087,,quoi t'er n'ee,Quoi t'er n'ee?,,429.10,430.18,asr,57,429.10,430.18
+088207-s088,,yn peetsey,Yn peetsey?,,430.18,430.90,asr,78,430.18,430.90
+088207-s089,,quoi ta mee yn peetsey,Quoi ta mee yn peetsey?,,431.66,432.80,asr,71,431.66,432.80
+088207-s090,,"How would you ask, who's eaten the pizza that she bought?","How would you ask, who's eaten the pizza that she bought?",en,433.82,437.27,asr,,433.82,437.27
+088207-s091,,quoi ta mee yn peetsey,Quoi ta mee yn peetsey?,,448.69,450.64,asr,77,448.69,450.64
+088207-s092,,ren ee kionnagh,Ren ee kionnagh?,,450.64,451.72,asr,96,450.64,451.72
+088207-s093,,quoi ta mee yn peetsey,Quoi ta mee yn peetsey?,,452.50,453.49,asr,77,452.50,453.49
+088207-s094,,ren ee kionnagh,Ren ee kionnagh?,,453.49,454.30,asr,97,453.49,454.30
+088207-s095,,How would you answer?,How would you answer?,en,455.82,456.72,asr,,455.82,456.72
+088207-s096,,I think June ate it.,I think June ate it.,en,457.50,458.43,asr,,457.50,458.43
+088207-s097,,er lhiam dy ren juan gee,"Er lhiam dy ren Juan gee,",,465.46,468.07,asr,90,465.46,468.07
+088207-s098,,erlhiam dy ren,Erlhiam dy ren.,,468.88,469.75,asr,82,468.88,469.75
+088207-s099,,juan geay,Juan geay.,,469.75,470.47,asr,67,469.75,470.47
+088207-s100,,How would you ask?,How would you ask?,en,473.98,474.70,asr,,473.98,474.70
+088207-s101,,Who lives in the house?,Who lives in the house?,en,475.62,477.69,asr,,475.62,477.69
+088207-s102,,quoi ta beaghey ayns y thie,Quoi ta beaghey ayns y thie?,,484.54,487.24,asr,87,484.54,487.24
+088207-s103,,quoi ta beaghey ayns y thie,Quoi ta beaghey ayns y thie?,,488.25,489.51,asr,94,488.25,489.51
+088207-s104,,"How would you ask, who lives in that house?","How would you ask, who lives in that house?",en,491.18,493.82,asr,,491.18,493.82
+088207-s105,,quoi ta beaghey ayns y thie shen,Quoi ta beaghey ayns y thie shen?,,499.99,501.94,asr,95,499.99,501.94
+088207-s106,,quoi ta beaghey ayns y thie shen,Quoi ta beaghey ayns y thie shen?,,502.76,504.17,asr,92,502.76,504.17
+088207-s107,,How would you ask,How would you ask,en,506.50,507.25,asr,,506.50,507.25
+088207-s108,,Who lives in that house that they built?,Who lives in that house that they built?,en,508.11,510.12,asr,,508.11,510.12
+088207-s109,,quoi ta beaghey ayns y thie shen,Quoi ta beaghey ayns y thie shen?,,520.09,522.52,asr,96,520.09,522.52
+088207-s110,,ren ad troggal,Ren ad troggal.,,522.61,523.51,asr,96,522.61,523.51
+088207-s111,,quoi ta beaghey ayns y thie shen,Quoi ta beaghey ayns y thie shen?,,524.73,525.99,asr,89,524.73,525.99
+088207-s112,,ren ad troggal,Ren ad troggal.,,525.99,526.68,asr,95,525.99,526.68
+088207-s113,,"How would you answer, I don't know?","How would you answer, I don't know?",en,528.47,530.57,asr,,528.47,530.57
+088207-s114,,cha nel fys aym er,"Cha nel fys aym, er.",,533.40,535.86,asr,91,533.40,535.86
+088207-s115,,"How would you say, I don't know?","How would you say, I don't know?",en,538.23,540.33,asr,,538.23,540.33
+088207-s116,,I didn't know.,I didn't know.,en,541.34,542.21,asr,,541.34,542.21
+088207-s117,,cha nel fys aym,"Cha nel fys aym,",,549.33,550.50,asr,97,549.33,550.50
+088207-s118,,cha row fys aym,"Cha row fys aym,",,551.32,552.25,asr,96,551.32,552.25
+088207-s119,,cha s'aym cha row fys aym,"Cha s'aym, cha row fys aym.",,553.70,555.11,asr,75,553.70,555.11
+088207-s120,,How would you say?,How would you say?,en,556.62,557.40,asr,,556.62,557.40
+088207-s121,,I don't know.,I don't know.,en,558.13,559.06,asr,,558.13,559.06
+088207-s122,,I didn't know that they had built a house.,I didn't know that they had built a house.,en,559.67,562.16,asr,,559.67,562.16
+088207-s123,,cha nel fys aym,"Cha nel fys aym,",,574.45,575.68,asr,97,574.45,575.68
+088207-s124,,cha row fys aym dy row ad er hroggal thie,Cha row fys aym dy row ad er hroggal thie.,,576.46,579.88,asr,94,576.46,579.88
+088207-s125,,cha row fys aym dy row ad er hroggal thie,Cha row fys aym dy row ad er hroggal thie.,,582.04,583.93,asr,93,582.04,583.93
+088207-s126,,"How would you ask, what have you seen?","How would you ask, what have you seen?",en,586.47,588.57,asr,,586.47,588.57
+088207-s127,,cre t'ou er nakin,Cre t'ou er nakin?,,594.52,596.17,asr,87,594.52,596.17
+088207-s128,,kys t'ou er nakin,Kys t'ou er nakin?,,597.44,598.46,asr,84,597.44,598.46
+088207-s129,,"How would you ask, what have you seen today?","How would you ask, what have you seen today?",en,601.64,603.77,asr,,601.64,603.77
+088207-s130,,cre t'ou er nakin,Cre t'ou er nakin?,,607.80,609.51,asr,90,607.80,609.51
+088207-s131,,jiu,Jiu?,,609.51,609.90,asr,97,609.51,609.90
+088207-s132,,kys t'ou er nakin,Kys t'ou er nakin?,,610.78,611.68,asr,89,610.78,611.68
+088207-s133,,jiu,Jiu?,,611.68,612.01,asr,97,611.68,612.01
+088207-s134,,"How would you answer, I saw a man?","How would you answer, I saw a man?",en,614.14,616.30,asr,,614.14,616.30
+088207-s135,,ren mee fakin dooinney,"Ren mee fakin dooinney,",,621.77,623.57,asr,96,621.77,623.57
+088207-s136,,ren mee fakin dooinney,Ren mee fakin dooinney?,,624.84,626.07,asr,96,624.84,626.07
+088207-s137,,"Just say,","Just say,",en,627.97,628.51,asr,34,627.97,628.51
+088207-s138,,I saw a man who didn't agree with me.,I saw a man who didn't agree with me.,en,629.29,631.63,asr,,629.29,631.63
+088207-s139,,ren mee fakin dooinney nagh ren cordail rhym,Ren mee fakin dooinney nagh ren cordail rhym?,,640.12,644.41,asr,94,640.12,644.41
+088207-s140,,ren mee fakin dooinney nagh ren coardail rhym,Ren mee fakin dooinney nagh ren coardail rhym.,,645.56,647.99,asr,94,645.56,647.99
+088207-s141,,"How would you ask, has she spoken?","How would you ask, has she spoken?",en,650.80,653.38,asr,,650.80,653.38
+088207-s142,,vel ee er loayrt,Vel ee er loayrt?,,659.58,661.17,asr,67,659.58,661.17
+088207-s143,,vel ee er loayrt,Vel ee er loayrt?,,662.78,663.77,asr,52,662.78,663.77
+088207-s144,,How would you ask,How would you ask,en,664.72,665.50,asr,,664.72,665.50
+088207-s145,,Has she spoken to the man?,Has she spoken to the man?,en,666.36,667.80,asr,,666.36,667.80
+088207-s146,,vel ee er loayrt rish yn dooinney,Vel ee er loayrt rish yn dooinney?,,675.06,676.98,asr,87,675.06,676.98
+088207-s147,,vel eh er loayrt rish yn dooinney,Vel eh er loayrt rish yn dooinney?,,677.56,678.79,asr,81,677.56,678.79
+088207-s148,,How would you ask?,How would you ask?,en,680.99,681.92,asr,,680.99,681.92
+088207-s149,,Has she spoken to the man who ate the sausages?,Has she spoken to the man who ate the sausages?,en,683.13,685.92,asr,,683.13,685.92
+088207-s150,,dy loayrt rish yn dooinney ren gee ny pronnagyn,"Dy loayrt rish yn dooinney, Ren gee ny pronnagyn",,696.16,698.98,asr,88,696.16,698.98
+088207-s151,,dy loayrt rish yn dooinney ren gee ny pronnagyn,dy loayrt rish yn dooinney ren gee ny pronnagyn.,,699.99,702.18,asr,91,699.99,702.18
+088207-s152,,"How would you ask, has she spoken to the man who ate her sausages?","How would you ask, has she spoken to the man who ate her sausages?",en,703.74,707.46,asr,,703.74,707.46
+088207-s153,,dy loayrt rish yn dooinney ren gee ny pronnagyn eck,"Dy loayrt rish yn dooinney, ren gee ny pronnagyn eck",,715.45,718.48,asr,90,715.45,718.48
+088207-s154,,dy loayrt rish yn dooinney ren gee ny pronnagyn eck,dy loayrt rish yn dooinney ren gee ny pronnagyn eck.,,719.48,721.90,asr,94,719.48,721.90
+088207-s155,,How would you ask,How would you ask,en,723.96,724.74,asr,,723.96,724.74
+088207-s156,,Has she spoken to the man who ate her sausages yet?,Has she spoken to the man who ate her sausages yet?,en,725.77,728.50,asr,,725.77,728.50
+088207-s157,,dy loayrt rish yn dooinney ren gee ny pronnagyn eck foast,"Dy loayrt rish yn dooinney, ren gee ny pronnagyn eck foast",,738.84,742.32,asr,89,738.84,742.32
+088207-s158,,eh loayrt rish yn dooinney ren gee ny pronnagyn eck foast,eh loayrt rish yn dooinney ren gee ny pronnagyn eck foast.,,743.51,745.88,asr,92,743.51,745.88
+088207-s159,,"How would you ask, have you heard?","How would you ask, have you heard?",en,747.99,750.57,asr,,747.99,750.57
+088207-s160,,vel oo er chlashtyn,Vel oo er chlashtyn?,,756.17,757.82,asr,91,756.17,757.82
+088207-s161,,vel oo er chlashtyn,Vel oo er chlashtyn?,,758.82,759.81,asr,96,758.82,759.81
+088207-s162,,How would you ask?,How would you ask?,en,761.33,762.13,asr,,761.33,762.13
+088207-s163,,Have you heard the song?,Have you heard the song?,en,762.78,764.25,asr,,762.78,764.25
+088207-s164,,vel oo er chlashtyn yn arrane,Vel oo er chlashtyn yn arrane?,,773.77,775.48,asr,94,773.77,775.48
+088207-s165,,vel oo er chlashtyn yn arrane,Vel oo er chlashtyn yn arrane?,,776.70,778.32,asr,95,776.70,778.32
+088207-s166,,"How would you ask, have you heard the song I'm going to sing?","How would you ask, have you heard the song I'm going to sing?",en,779.88,783.84,asr,,779.88,783.84
+088207-s167,,vel oo er chlashtyn yn arrane,Vel oo er chlashtyn yn arrane?,,793.97,796.37,asr,96,793.97,796.37
+088207-s168,,ta mee goll dy ghoaill,Ta mee goll dy ghoaill.,,796.64,798.08,asr,95,796.64,798.08
+088207-s169,,vel oo er chlashtyn yn arrane,Vel oo er chlashtyn yn arrane?,,799.70,801.02,asr,94,799.70,801.02
+088207-s170,,ta mee goll dy ghoaill,Ta mee goll dy ghoaill?,,801.02,802.04,asr,93,801.02,802.04
+088207-s171,,How would you answer no?,How would you answer no?,en,803.62,804.76,asr,,803.62,804.76
+088207-s172,,I know.,I know.,en,807.13,807.49,asr,,807.13,807.49
+088207-s173,,I know.,I know.,en,808.27,808.54,asr,,808.27,808.54
+088207-s174,,"How would you say, no, I haven't heard it.","How would you say, no, I haven't heard it.",en,809.68,812.53,asr,,809.68,812.53
+088207-s175,,cha nel cha nel mee er chlashtyn eh,"Cha nel, Cha nel mee er chlashtyn eh.",,820.03,822.94,asr,95,820.03,822.94
+088207-s176,,cha nel cha nel mee er chlashtyn eh,"Cha nel, cha nel mee er chlashtyn eh.",,823.83,825.36,asr,94,823.83,825.36
+088207-s177,,"How would you say, no, I haven't heard it yet?","How would you say, no, I haven't heard it yet?",en,826.52,828.89,asr,,826.52,828.89
+088207-s178,,cha nel cha nel mee er chlashtyn eh foast,"Cha nel, Cha nel mee er chlashtyn eh foast.",,836.16,839.70,asr,96,836.16,839.70
+088207-s179,,cha nel cha nel mee er chlashtyn eh foast,"Cha nel, cha nel mee er chlashtyn eh foast.",,840.71,842.65,asr,91,840.71,842.65
+088207-s180,,How would you ask?,How would you ask?,en,845.84,846.65,asr,,845.84,846.65
+088207-s181,,Would you prefer to live in a house?,Would you prefer to live in a house?,en,847.40,849.17,asr,,847.40,849.17
+088207-s182,,bare lhiat beaghey ayns thie,Bare lhiat beaghey ayns thie?,,857.41,859.49,asr,78,857.41,859.49
+088207-s183,,bare lhiat beaghey ayns thie,Bare lhiat beaghey ayns thie?,,860.35,861.67,asr,82,860.35,861.67
+088207-s184,,How would you ask?,How would you ask?,en,863.41,864.07,asr,,863.41,864.07
+088207-s185,,Would you prefer to live in a house that isn't dry?,Would you prefer to live in a house that isn't dry?,en,864.89,867.77,asr,,864.89,867.77
+088207-s186,,bare lhiat beaghey ayns thie nagh vel chirrym,"Bare lhiat beaghey ayns thie, nagh vel chirrym.",,877.62,880.52,asr,90,877.62,880.52
+088207-s187,,bare lhiat beaghey ayns thie nagh vel chirrym,Bare lhiat beaghey ayns thie nagh vel chirrym.,,881.58,883.62,asr,78,881.58,883.62
+088207-s188,,How would you answer no?,How would you answer no?,en,884.77,885.88,asr,,884.77,885.88
+088207-s189,,Haber.,Haber.,en,890.13,890.88,asr,,890.13,890.88
+088207-s190,,Haber.,Haber.,en,891.27,891.66,asr,,891.27,891.66
+088207-s191,,How would you say?,How would you say?,en,892.47,893.22,asr,,892.47,893.22
+088207-s192,,"No, but it's dry awful.","No, but it's dry awful.",en,894.06,896.04,asr,,894.06,896.04
+088207-s193,,cha baare agh chirrym agglagh,Cha baare agh chirrym agglagh.,,903.29,906.47,asr,91,903.29,906.47
+088207-s194,,cha bee eh chirrym agglagh,Cha bee eh chirrym agglagh.,,907.55,910.04,asr,76,907.55,910.04
+088207-s195,,"How would you say, I spoke to the man?","How would you say, I spoke to the man?",en,912.29,914.93,asr,,912.29,914.93
+088207-s196,,ren mee loayrt rishyn dooinney,"Ren mee loayrt rishyn dooinney,",,919.60,921.61,asr,86,919.60,921.61
+088207-s197,,ren mee loayrt rish yn dooinney,ren mee loayrt rish yn dooinney.,,922.47,923.78,asr,96,922.47,923.78
+088207-s198,,"How would you say, I spoke to the man who you like.","How would you say, I spoke to the man who you like.",en,925.00,928.66,asr,,925.00,928.66
+088207-s199,,ren mee loayrt rish yn dooinney s'laik lhiat,"Ren mee loayrt rish yn dooinney, S'laik lhiat.",,937.91,941.15,asr,91,937.91,941.15
+088207-s200,,ren mee loayrt rish yn dooinney s'laik lhiat,"Ren mee loayrt rish yn dooinney, S'laik lhiat.",,942.16,944.02,asr,95,942.16,944.02
+088207-s201,,How would you say...,How would you say...,en,946.71,947.54,asr,,946.71,947.54
+088207-s202,,The man you like spoke to me.,The man you like spoke to me.,en,948.87,950.52,asr,,948.87,950.52
+088207-s203,,ren yn dooinney s'laik lhiat loayrt rhym,Ren yn dooinney s'laik lhiat loayrt rhym.,,960.49,963.46,asr,95,960.49,963.46
+088207-s204,,ren yn dooinney s'laik lhiat loayrt rhym,Ren yn dooinney s'laik lhiat loayrt rhym.,,964.35,966.00,asr,96,964.35,966.00
+088207-s205,,"I would just say,","I would just say,",en,969.60,970.38,asr,,969.60,970.38
+088207-s206,,The man who you don't like is shaving.,The man who you don't like is shaving.,en,971.61,974.31,asr,,971.61,974.31
+088207-s207,,ta'n dooinney nagh laik lhiat baarey,Ta'n dooinney nagh laik lhiat baarey.,,984.25,987.28,asr,94,984.25,987.28
+088207-s208,,ta'n dooinney nagh laik lhiat baarey,Ta'n dooinney nagh laik lhiat baarey.,,988.18,989.80,asr,90,988.18,989.80
+088207-s209,,eh,Eh.,,991.48,991.63,asr,87,991.48,991.63
+088207-s210,,The man who you don't like shaves every morning.,The man who you don't like shaves every morning.,en,992.38,995.05,asr,,992.38,995.05
+088207-s211,,ta'n dooinney nagh laik lhiat beaghey er dagh moghrey,Ta'n dooinney nagh laik lhiat beaghey er dagh moghrey.,,1003.44,1006.41,asr,74,1003.44,1006.41
+088207-s212,,ta dooinney nagh laik lhiat dagh moghrey,Ta dooinney nagh laik lhiat dagh moghrey.,,1007.58,1009.68,asr,92,1007.58,1009.68
+088207-s213,,How would you say...,How would you say...,en,1012.04,1012.91,asr,,1012.04,1012.91
+088207-s214,,The cat is drinking punch.,The cat is drinking punch.,en,1013.71,1016.32,asr,,1013.71,1016.32
+088207-s215,,ta'n kayt,Ta'n kayt.,,1021.44,1022.16,asr,96,1021.44,1022.16
+088207-s216,,kayt giu punch,Kayt giu punch.,mixed,1022.22,1025.16,asr,67,1022.22,1025.16
+088207-s217,,How would you say the cat drinks punch?,How would you say the cat drinks punch?,en,1026.30,1029.69,asr,,1026.30,1029.69
+088207-s218,,ta'n kayt giu puint,Ta'n Kayt giu puint.,,1034.37,1036.17,asr,80,1034.37,1036.17
+088207-s219,,ta'n giu punsh,Ta'n giu punsh.,,1036.91,1038.20,asr,72,1036.91,1038.20
+088207-s220,,"How would you say, the cat drinks punch on Saturday morning?","How would you say, the cat drinks punch on Saturday morning?",en,1039.35,1043.55,asr,,1039.35,1043.55
+088207-s221,,ta'n kayt giu puinsh,Ta'n Kayt giu Puinsh.,,1050.63,1052.52,asr,78,1050.63,1052.52
+088207-s222,,moghrey jesarn,Moghrey Jesarn.,,1052.85,1054.02,asr,95,1052.85,1054.02
+088207-s223,,ta'n kayt giu punsh,Ta'n Kayt giu punsh.,,1054.93,1055.98,asr,76,1054.93,1055.98
+088207-s224,,moghrey jesarn,Moghrey Jesarn.,,1055.98,1056.85,asr,96,1055.98,1056.85
+088207-s225,,How would you say...,How would you say...,en,1059.34,1060.27,asr,,1059.34,1060.27
+088207-s226,,The cat drinks punch.,The cat drinks punch.,en,1061.59,1063.81,asr,,1061.59,1063.81
+088207-s227,,sheeyn giu puinsh,Sheeyn Giu puinsh.,,1070.71,1073.74,asr,61,1070.71,1073.74
+088207-s228,,"How would you say, the cat drinks punch on Saturday morning?","How would you say, the cat drinks punch on Saturday morning?",en,1075.02,1079.76,asr,,1075.02,1079.76
+088207-s229,,sheeyn giu puinsh,Sheeyn Giu puinsh.,,1087.39,1089.88,asr,85,1087.39,1089.88
+088207-s230,,moghrey jesarn,Moghrey Jesarn.,,1089.88,1090.93,asr,96,1089.88,1090.93
+088207-s231,,yn kayt ta giu punsh,Yn kayt ta giu punsh.,,1092.16,1093.18,asr,70,1092.16,1093.18
+088207-s232,,moghrey jesarn,Moghrey Jesarn.,,1093.18,1094.02,asr,96,1093.18,1094.02
+088207-s233,,owenys eh,Owenys eh.,,1095.51,1096.26,asr,54,1095.51,1096.26
+088207-s234,,"The cat drinks punch on Saturday morning, not the dog.","The cat drinks punch on Saturday morning, not the dog.",en,1097.17,1101.46,asr,,1097.17,1101.46
+088207-s235,,sheeyn,Sheeyn.,mixed,1110.31,1111.03,asr,68,1110.31,1111.03
+088207-s236,,giu puinsh,Giu puinsh.,,1111.87,1112.83,asr,84,1111.87,1112.83
+088207-s237,,moghrey jesarn,Moghrey Jesarn.,,1112.83,1113.91,asr,96,1112.83,1113.91
+088207-s238,,cha nee yn moddey,Cha nee yn moddey,,1114.68,1115.94,asr,97,1114.68,1115.94
+088207-s239,,shin giu punsh,shin giu punsh.,,1117.09,1118.26,asr,74,1117.09,1118.26
+088207-s240,,moghrey jesarn,Moghrey Jesarn.,,1118.26,1119.04,asr,96,1118.26,1119.04
+088207-s241,,yn moddey,Yn moddey.,,1119.31,1120.06,asr,96,1119.31,1120.06
+088207-s242,,Just say,Just say,en,1123.12,1123.69,asr,80,1123.12,1123.69
+088207-s243,,The cat drinks punch.,The cat drinks punch.,en,1124.56,1126.81,asr,,1124.56,1126.81
+088207-s244,,shey puint ta'n kayt giu,"Shey puint, ta'n Kayt giu.",,1135.29,1137.93,asr,83,1135.29,1137.93
+088207-s245,,she punt ta'n kayt giu,She punt ta'n Kayt giu.,,1138.80,1140.24,asr,94,1138.80,1140.24
+088207-s246,,"How would you say, the cat drinks punch on Saturday morning?","How would you say, the cat drinks punch on Saturday morning?",en,1141.93,1146.49,asr,,1141.93,1146.49
+088207-s247,,she punt ta'n kayt giu moghrey jesarn,"She punt ta'n Kayt giu, Moghrey Jesarn.",,1154.71,1157.44,asr,80,1154.71,1157.44
+088207-s248,,she punt ta'n kayt giu moghrey jesarn,"She punt ta'n Kayt giu, Moghrey Jesarn.",,1158.53,1160.42,asr,70,1158.53,1160.42
+088207-s249,,"How would you say, the cat drinks punch on Saturday morning, not tonic.","How would you say, the cat drinks punch on Saturday morning, not tonic.",en,1161.38,1166.45,asr,,1161.38,1166.45
+088207-s250,,shey punt giu moghrey jesarn,"Shey punt giu, Moghrey Jesarn.",,1175.95,1179.35,asr,95,1175.95,1179.35
+088207-s251,,cha nee tonic,Cha nee tonic.,,1180.14,1181.34,asr,87,1180.14,1181.34
+088207-s252,,she punt ta'n kayt giu moghrey jesarn,"She punt ta'n Kayt giu, Moghrey Jesarn.",,1182.65,1184.66,asr,87,1182.65,1184.66
+088207-s253,,cha nee tonic,Cha nee tonic.,,1185.02,1185.74,asr,49,1185.02,1185.74
+088207-s254,,How would you say,How would you say,en,1188.06,1188.93,asr,,1188.06,1188.93
+088207-s255,,The cat drinks punch on Saturday morning.,The cat drinks punch on Saturday morning.,en,1189.82,1192.76,asr,,1189.82,1192.76
+088207-s256,,she moghrey jesarn ta'n kayt giu puint,"She, Moghrey Jesarn ta'n Kayt giu puint.",,1201.08,1204.14,asr,87,1201.08,1204.14
+088207-s257,,she moghrey jesarn giu puint,"She, Moghrey Jesarn giu puint.",,1205.84,1208.27,asr,88,1205.84,1208.27
+088207-s258,,How would you say,How would you say,en,1209.90,1210.71,asr,,1209.90,1210.71
+088207-s259,,The cat drinks punch on Saturday morning.,The cat drinks punch on Saturday morning.,en,1211.30,1213.82,asr,,1211.30,1213.82
+088207-s260,,Not Sunday afternoon.,Not Sunday afternoon.,en,1214.88,1216.05,asr,,1214.88,1216.05
+088207-s261,,she moghrey jesarn giu puinsh,She Moghrey Jesarn giu puinsh.,,1226.39,1229.24,asr,84,1226.39,1229.24
+088207-s262,,cha nee fastyr jedoonee,Cha nee fastyr Jedoonee.,,1229.93,1231.59,asr,91,1229.93,1231.59
+088207-s263,,she moghrey jesarn ta'n kayt giu punt,"She, Moghrey Jesarn ta'n kayt giu punt.",,1232.41,1234.24,asr,73,1232.41,1234.24
+088207-s264,,cha nee fastyr jedoonee,Cha nee fastyr Jedoonee.,,1234.24,1235.56,asr,67,1234.24,1235.56
+088207-s265,,How would you ask?,How would you ask?,en,1238.32,1239.25,asr,,1238.32,1239.25
+088207-s266,,Does the man play?,Does the man play?,en,1239.86,1241.09,asr,,1239.86,1241.09
+088207-s267,,vel yn dooinney cloie,Vel yn dooinney cloie?,,1246.72,1247.89,asr,88,1246.72,1247.89
+088207-s268,,vel yn dooinney cloie,Vel yn dooinney cloie?,,1248.64,1249.63,asr,84,1248.64,1249.63
+088207-s269,,"How would you ask, does the man play ping-pong?","How would you ask, does the man play ping-pong?",en,1250.91,1253.64,asr,,1250.91,1253.64
+088207-s270,,vel yn dooinney cloie thom,Vel yn dooinney cloie Thom?,,1258.06,1259.71,asr,81,1258.06,1259.71
+088207-s271,,vel yn dooinney cloie thom,Vel yn dooinney cloie Thom?,,1260.19,1261.75,asr,89,1260.19,1261.75
+088207-s272,,How would you ask,How would you ask,en,1263.82,1264.60,asr,,1263.82,1264.60
+088207-s273,,Does the man play ping-pong every day?,Does the man play ping-pong every day?,en,1265.70,1267.98,asr,,1265.70,1267.98
+088207-s274,,fillym dooinney quoi ping dagh laa,Fillym dooinney Quoi ping dagh laa?,,1274.10,1276.71,asr,80,1274.10,1276.71
+088207-s275,,vel yn dooinney cloie ping dagh laa,Vel yn dooinney cloie ping dagh laa?,,1277.39,1279.52,asr,95,1277.39,1279.52
+088207-s276,,How would you say...,How would you say...,en,1287.98,1288.94,asr,,1287.98,1288.94
+088207-s277,,Is it the man who plays ping pong?,Is it the man who plays ping pong?,en,1291.17,1293.18,asr,,1291.17,1293.18
+088207-s278,,nee yn dooinney ta cloie ping,Nee yn dooinney ta cloie ping?,,1299.88,1301.80,asr,94,1299.88,1301.80
+088207-s279,,thom,Thom?,mixed,1301.83,1302.13,asr,72,1301.83,1302.13
+088207-s280,,nee yn dooinney ta cloie ping,Nee yn dooinney ta cloie ping.,,1303.13,1304.61,asr,95,1303.13,1304.61
+088207-s281,,thom,Thom.,,1304.61,1304.90,asr,71,1304.61,1304.90
+088207-s282,,How would you ask?,How would you ask?,en,1307.69,1308.47,asr,,1307.69,1308.47
+088207-s283,,Is it the man who plays ping pong every day?,Is it the man who plays ping pong every day?,en,1309.29,1311.36,asr,,1309.29,1311.36
+088207-s284,,yn dooinney ta cloie fondagh laa,Yn dooinney ta cloie fondagh laa?,,1319.20,1321.60,asr,92,1319.20,1321.60
+088207-s285,,nee yn dooinney ta cloie fondagh laa,Nee yn dooinney ta cloie fondagh laa?,,1322.31,1324.22,asr,94,1322.31,1324.22
+088207-s286,,How would you ask?,How would you ask?,en,1325.60,1326.38,asr,,1325.60,1326.38
+088207-s287,,"Is it the man who plays ping pong every day, or the woman?","Is it the man who plays ping pong every day, or the woman?",en,1327.24,1330.55,asr,,1327.24,1330.55
+088207-s288,,nee yn dooinney ta cloie ping dagh laa yn ven,Nee yn dooinney ta cloie ping dagh laa yn ven?,,1339.70,1343.69,asr,65,1339.70,1343.69
+088207-s289,,yn dooinney ta cloie fondagh laa yn ven,Yn dooinney ta cloie fondagh laa yn ven?,,1344.88,1347.46,asr,89,1344.88,1347.46
+088207-s290,,"How would you ask, is it ping pong that the man plays every day?","How would you ask, is it ping pong that the man plays every day?",en,1349.98,1354.03,asr,,1349.98,1354.03
+088207-s291,,nee ping da'n dooinney cloie dagh laa,Nee ping da'n dooinney cloie dagh laa,,1364.17,1366.87,asr,93,1364.17,1366.87
+088207-s292,,ny pointyn,ny pointyn?,,1367.88,1368.66,asr,32,1367.88,1368.66
+088207-s293,,dooinney cloie dagh laa,Dooinney cloie dagh laa?,,1368.66,1369.80,asr,96,1368.66,1369.80
+088207-s294,,"How would you say, is it ping pong the man plays every day or snooker?","How would you say, is it ping pong the man plays every day or snooker?",en,1370.97,1374.24,asr,,1370.97,1374.24
+088207-s295,,ny ping da'n dooinney cloie dagh laa ny yoga,"Ny ping da'n dooinney cloie dagh laa ny yoga,",,1384.69,1388.71,asr,75,1384.69,1388.71
+088207-s296,,ny ta'n dooinney cloie dagh laa ny yoga,Ny ta'n dooinney cloie dagh laa ny yoga.,,1389.96,1392.51,asr,87,1389.96,1392.51
+088207-s297,,"How would you ask, is it every day that the man plays ping pong?","How would you ask, is it every day that the man plays ping pong?",en,1395.54,1399.17,asr,,1395.54,1399.17
+088207-s298,,nee dagh laa ta'n dooinney cloie ping thom,Nee dagh laa ta'n dooinney cloie ping Thom.,,1413.05,1415.60,asr,89,1413.05,1415.60
+088207-s299,,nee dagh laa ta'n dooinney cloie ping thom,Nee dagh laa ta'n dooinney cloie ping Thom.,,1416.60,1418.43,asr,84,1416.60,1418.43
+088207-s300,,"I would ask, is it every day that the man plays ping pong, or every night?","I would ask, is it every day that the man plays ping pong, or every night?",en,1420.17,1424.52,asr,,1420.17,1424.52
+088207-s301,,nee dagh laa ta'n dooinney cloie,Nee dagh laa ta'n dooinney cloie,,1433.21,1435.07,asr,90,1433.21,1435.07
+088207-s302,,ny dagh oie,ny dagh oie?,,1436.12,1436.81,asr,96,1436.12,1436.81
+088207-s303,,nee dagh laa ta'n dooinney cloie ping ny dagh oie,Nee dagh laa ta'n dooinney cloie ping ny dagh oie.,,1437.95,1440.65,asr,85,1437.95,1440.65
+088207-s304,,How would you answer?,How would you answer?,en,1442.25,1443.12,asr,,1442.25,1443.12
+088207-s305,,It's every day that he plays.,It's every day that he plays.,en,1443.87,1445.46,asr,,1443.87,1445.46
+088207-s306,,shey dagh laa t'eh cloie,Shey dagh laa t'eh cloie.,,1450.94,1452.95,asr,93,1450.94,1452.95
+088207-s307,,she dagh laa t'eh cloie,She dagh laa t'eh cloie.,,1453.58,1454.81,asr,97,1453.58,1454.81
+088207-s308,,"How would you say, it's every day that he plays.","How would you say, it's every day that he plays.",en,1456.33,1459.03,asr,,1456.33,1459.03
+088207-s309,,He doesn't like playing after five o'clock.,He doesn't like playing after five o'clock.,en,1459.48,1461.58,asr,,1459.48,1461.58
+088207-s310,,shey dagh laa t'eh cloie,Shey dagh laa t'eh cloie.,,1472.99,1474.67,asr,91,1472.99,1474.67
+088207-s311,,cha laik lesh cleigh queig er y chlag,Cha laik lesh cleigh queig er y chlag.,,1475.41,1477.81,asr,93,1475.41,1477.81
+088207-s312,,she dagh laa t'eh cloie,"She, dagh laa t'eh cloie.",,1479.02,1480.31,asr,95,1479.02,1480.31
+088207-s313,,lesh cloie lurg queig er y chlag,Lesh cloie lurg queig er y chlag.,,1480.76,1482.71,asr,97,1480.76,1482.71
+088207-s314,,"How would you ask, do you want to eat now?","How would you ask, do you want to eat now?",en,1485.22,1487.35,asr,,1485.22,1487.35
+088207-s315,,vel oo laccal gee nish,Vel oo laccal gee nish?,,1492.15,1493.62,asr,96,1492.15,1493.62
+088207-s316,,gee nish,Gee nish?,,1494.37,1495.09,asr,90,1494.37,1495.09
+088207-s317,,"How would you answer ""No, I've eaten already""?","How would you answer ""No, I've eaten already""?",en,1496.80,1500.22,asr,,1496.80,1500.22
+088207-s318,,cha nel mee er n'ee hannah,Cha nel mee er n'ee hannah.,,1506.55,1509.34,asr,90,1506.55,1509.34
+088207-s319,,cha nel mee er n'ee hannah,Cha nel mee er n'ee hannah.,,1510.30,1511.71,asr,91,1510.30,1511.71
+088207-s320,,"How would you answer, 'No, I've eaten already'?","How would you answer, 'No, I've eaten already'?",en,1512.62,1515.83,asr,,1512.62,1515.83
+088207-s321,,Haven't you eaten yet?,Haven't you eaten yet?,en,1516.67,1517.87,asr,,1516.67,1517.87
+088207-s322,,cha nel mee er n'ee hannah,"Cha nel mee er n'ee, hannah.",,1526.38,1528.99,asr,94,1526.38,1528.99
+088207-s323,,nagh vel uss er n'ee foast,Nagh vel uss er n'ee foast?,,1529.78,1531.58,asr,85,1529.78,1531.58
+088207-s324,,cha nel mee er n'ee hannah nagh vel as er n'ee foast,"Cha nel mee er n'ee hannah, Nagh vel, as er n'ee foast.",,1532.64,1535.43,asr,94,1532.64,1535.43
+088207-s325,,How would you ask?,How would you ask?,en,1539.07,1540.00,asr,,1539.07,1540.00
+088207-s326,,Do you live in that house?,Do you live in that house?,en,1540.90,1542.40,asr,,1540.90,1542.40
+088207-s327,,vel oo beaghey ayns y thie shen,Vel oo beaghey ayns y thie shen?,,1549.48,1551.31,asr,95,1549.48,1551.31
+088207-s328,,vel oo beaghey ayns y thie shen,Vel oo beaghey ayns y thie shen?,,1552.53,1553.76,asr,92,1552.53,1553.76
+088207-s329,,How would you ask?,How would you ask?,en,1555.90,1556.62,asr,,1555.90,1556.62
+088207-s330,,Do you live in that house now?,Do you live in that house now?,en,1557.32,1558.34,asr,,1557.32,1558.34
+088207-s331,,vel oo beaghey ayns y thie shen nish,Vel oo beaghey ayns y thie shen nish?,,1568.65,1570.84,asr,90,1568.65,1570.84
+088207-s332,,vel oo beaghey ayns y thie shen nish,Vel oo beaghey ayns y thie shen nish?,,1571.40,1572.93,asr,83,1571.40,1572.93
+088207-s333,,How would you ask?,How would you ask?,en,1574.28,1574.97,asr,,1574.28,1574.97
+088207-s334,,Is it in that house you live now?,Is it in that house you live now?,en,1576.21,1578.34,asr,,1576.21,1578.34
+088207-s335,,nuy ayns y thie shen,Nuy ayns y thie shen?,,1587.99,1589.52,asr,91,1587.99,1589.52
+088207-s336,,t'ou beaghey nish,T'ou beaghey nish.,,1589.52,1590.66,asr,96,1589.52,1590.66
+088207-s337,,sy thie shen ta beaghey nish,Sy thie shen ta beaghey nish.,,1591.83,1593.33,asr,87,1591.83,1593.33
+088207-s338,,How would you answer yes?,How would you answer yes?,en,1595.19,1596.60,asr,,1595.19,1596.60
+088207-s339,,she she,"She, she.",mixed,1599.62,1601.42,asr,56,1599.62,1601.42
+088207-s340,,"I would just say, yes.","I would just say, yes.",en,1602.56,1604.30,asr,,1602.56,1604.30
+088207-s341,,But I prefer the house that Dewan built.,But I prefer the house that Dewan built.,en,1605.37,1608.64,asr,,1605.37,1608.64
+088207-s342,,shee agh share lhiam yn thie,"Shee, agh share lhiam yn thie.",,1618.84,1621.75,asr,94,1618.84,1621.75
+088207-s343,,ren juan troggal,Ren Juan troggal,,1621.78,1622.98,asr,97,1621.78,1622.98
+088207-s344,,shee agh share lhiam yn thie ren juan troggal,"Shee, agh share lhiam yn thie, ren Juan troggal",,1623.96,1626.57,asr,96,1623.96,1626.57
+088207-s345,,choud's,choud's,,1629.01,1629.37,asr,24,1629.01,1629.37
+088207-s346,,Did you have to eat the pizza?,Did you have to eat the pizza?,en,1631.15,1632.56,asr,,1631.15,1632.56
+088207-s347,,row ard gee yn peetsey,Row ard gee yn peetsey?,,1639.07,1640.75,asr,56,1639.07,1640.75
+088207-s348,,peetsey,Peetsey?,,1641.92,1642.34,asr,93,1641.92,1642.34
+088207-s349,,"How would you ask, did you have to eat the pizza that I bought?","How would you ask, did you have to eat the pizza that I bought?",en,1643.76,1647.15,asr,,1643.76,1647.15
+088207-s350,,row ort gee yn peetsey,Row ort gee yn peetsey?,,1655.94,1657.80,asr,81,1655.94,1657.80
+088207-s351,,ren mee kionnagh,Ren mee kionnagh?,,1657.80,1658.85,asr,96,1657.80,1658.85
+088207-s352,,gee peetsey ren mee kionnagh,Gee peetsey ren mee kionnagh.,,1660.11,1661.64,asr,90,1660.11,1661.64
+088207-s353,,How would you answer yes?,How would you answer yes?,en,1662.78,1664.07,asr,,1662.78,1664.07
+088207-s354,,baa va,"Baa, va.",,1666.71,1668.33,asr,48,1666.71,1668.33
+088207-s355,,How would you say yes?,How would you say yes?,en,1669.41,1670.85,asr,,1669.41,1670.85
+088207-s356,,Because I was very hungry.,Because I was very hungry.,en,1671.18,1672.38,asr,,1671.18,1672.38
+088207-s357,,da son va mee feer accryssagh,"Da, Son va mee feer accryssagh,",,1678.13,1680.68,asr,93,1678.13,1680.68
+088207-s358,,son va mee feer accryssagh,son va mee feer accryssagh.,,1681.82,1683.29,asr,97,1681.82,1683.29
+088207-s359,,How would you say yes?,How would you say yes?,en,1684.41,1685.67,asr,,1684.41,1685.67
+088207-s360,,Because I was very hungry.,Because I was very hungry.,en,1686.18,1687.56,asr,,1686.18,1687.56
+088207-s361,,Sorry.,Sorry.,en,1687.77,1688.10,asr,,1687.77,1688.10
+088207-s362,,va son va mee feer accryssagh,"Va, son va mee feer accryssagh.",,1695.65,1698.32,asr,93,1695.65,1698.32
+088207-s363,,gow my leshtal,Gow my leshtal,,1698.80,1699.64,asr,97,1698.80,1699.64
+088207-s364,,daa son ta mee feer accryssagh,"daa, son ta mee feer accryssagh.",,1700.54,1702.46,asr,82,1700.54,1702.46
+088207-s365,,gow my leshtal,Gow my leshtal.,,1702.49,1703.15,asr,97,1702.49,1703.15

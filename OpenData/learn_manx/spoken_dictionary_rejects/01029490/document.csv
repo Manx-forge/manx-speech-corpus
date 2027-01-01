@@ -1,4 +1,7 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-01029490-001,,o yee son wheesh as dt'egooish nagh vel shin abyl dy dty wooiys,O Yee son wheesh as dt'egooish nagh vel shin abyl dy dty wooiys.,0.12,5.28,asr,91,0.00,5.48
-01029490-002,,dy myghinagh giall dy vod dty spyrryd casherick ayns dy chooilley nhee nyn greeaghyn y leeideil as y reill,Dy myghinagh giall dy vod dty spyrryd casherick. Ayns dy chooilley nhee. Nyn greeaghyn y leeideil as y reill,5.89,13.51,asr,95,5.68,13.73
-01029490-003,,trooid yeesey creest nyn jiarn amen,Trooid Yeesey Creest nyn Jiarn. Amen.,14.47,17.32,asr,93,14.23,17.54
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+01029490-s001,,o yee son wheesh as dt'egooish nagh vel shin abyl dy wooiys,O Yee son wheesh as dt'egooish nagh vel shin abyl dy wooiys.,,0.12,5.28,asr,95,0.12,5.28
+01029490-s002,,dy-myghinagh giall dy vod dty spyrryd casherick,Dy-myghinagh giall dy vod dty spyrryd casherick.,,5.91,9.42,asr,96,5.91,9.42
+01029490-s003,,ayns dy chooilley nhee,Ayns dy chooilley nhee.,,9.42,10.71,asr,97,9.42,10.71
+01029490-s004,,nyn greeaghyn y leeideil as y reill,Nyn greeaghyn y leeideil as y reill,,11.16,13.53,asr,97,11.16,13.53
+01029490-s005,,trooid yeesey creest nyn jiarn,trooid Yeesey Creest nyn Jiarn.,,14.47,16.18,asr,96,14.47,16.18
+01029490-s006,,Amen.,Amen.,en,16.81,17.32,asr,,16.81,17.32

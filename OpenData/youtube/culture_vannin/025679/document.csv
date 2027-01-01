@@ -1,24 +1,77 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-025679-001,,well jeeaghyn gollrish symoil nagh vel,"well, jeeaghyn gollrish symoil nagh vel",2.56,5.44,asr,96,2.29,5.66
-025679-002,,the county of eu settys voish mannin gra,The County of eu settys voish Mannin gra?,6.67,9.61,asr,65,6.67,9.80
-025679-003,,lhig shoh ayns cleveland,Lhig shoh ayns Cleveland,15.55,20.74,asr,64,15.49,20.90
-025679-004,,stoo my hiarn you know my like,"stoo my hiarn, you know my like",30.97,33.64,asr,54,30.76,33.83
-025679-005,,oc ta ram stoo ayrn mychione mooinjerey elley yeah yeah t'eh symoil ayns jalloo shoh,"oc. Ta ram stoo ayrn mychione mooinjerey elley. Yeah, yeah, t'eh symoil ayns jalloo shoh.",36.52,44.83,asr,66,36.28,45.02
-025679-006,,well ta kuse jeu jeeaghyn maynrey yn dooinney,"Well, ta kuse jeu jeeaghyn maynrey yn dooinney",49.21,55.24,asr,89,49.12,55.40
-025679-007,,shen cha nel eh mie dy liooar,shen. Cha nel eh mie dy liooar,57.97,60.04,asr,76,57.76,60.23
-025679-008,,yn dooinney shen,yn dooinney shen.,62.47,63.31,asr,95,60.70,63.50
-025679-009,,my vooinjer va ruggit,"My vooinjer va ruggit,",68.29,71.35,asr,62,68.08,71.42
-025679-010,,v'eh ruggit ayns y vlein,v'eh ruggit ayns y vlein,72.22,78.34,asr,84,71.86,78.53
-025679-011,,nuy keead jeig as roie poosit,nuy keead jeig as roie poosit.,83.83,89.02,asr,78,83.59,89.27
-025679-012,,v'eh poosit rish feddyn boayl,V'eh poosit rish feddyn boayl,92.38,101.50,asr,71,92.14,101.78
-025679-013,,just jeeaghyn er ooilley ny,just jeeaghyn er ooilley ny,106.03,109.30,asr,91,105.58,109.49
-025679-014,,ber manninagh as well,"ber Manninagh. As well,",110.74,115.21,asr,65,110.74,115.43
-025679-015,,ennym manninagh ayns y lughtthie aym's,ennym Manninagh ayns y lughtthie aym's.,116.17,120.34,asr,80,115.96,120.47
-025679-016,,well er lhiam dy vel,"Well, er lhiam dy vel",120.88,122.95,asr,74,120.64,123.14
-025679-017,,shen v'ee poosit rish,"shen, v'ee poosit rish.",127.24,131.62,asr,95,127.00,131.81
-025679-018,,cha row oo toiggal,Cha row oo toiggal.,153.01,153.85,asr,82,151.18,154.04
-025679-019,,ta mee toiggal dy row,Ta mee toiggal dy row,158.92,161.89,asr,88,158.71,162.11
-025679-020,,ceau tar marish sleih elley manninagh,ceau tar marish sleih elley Manninagh,164.59,170.65,asr,70,164.35,170.84
-025679-021,,gyn dooyt erbee as t'eh,"gyn dooyt erbee, as t'eh",173.62,177.28,asr,90,173.38,177.47
-025679-022,,just feddyn magh va ny manninee cummal,just feddyn magh va ny Manninee cummal,178.18,181.57,asr,90,177.97,181.73
-025679-023,,goll dys gollrish cleveland's again,goll dys gollrish Cleveland's again,183.31,186.34,asr,54,183.28,187.76
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+025679-s001,Speaker 1,well jeeaghyn gollrish symoil nagh vel,"well, jeeaghyn gollrish symoil nagh vel",,2.53,5.41,asr,95,2.53,5.41
+025679-s002,Speaker 2,The Early Link,The Early Link,en,5.92,6.64,asr,31,5.92,6.64
+025679-s003,Speaker 1,county setters voish mannin gra,County Setters voish Mannin gra.,,6.65,9.59,asr,60,6.65,9.59
+025679-s004,Speaker 2,shen kiart,Shen kiart.,,9.73,10.12,asr,78,9.73,10.12
+025679-s005,Speaker 1,yeah c'raad ren oo geddyn eh,"Yeah, C'raad ren oo geddyn eh?",,10.24,12.13,asr,54,10.24,12.13
+025679-s006,Speaker 2,hooar mee yn,Hooar mee yn,,12.60,14.61,asr,63,12.60,14.61
+025679-s007,Speaker 2,duillag shoh er,duillag shoh er,,15.38,17.18,asr,46,15.38,17.18
+025679-s008,Speaker 2,lioarlane ayns cleveland ayns shenn aym,lioarlane ayns Cleveland ayns shenn aym.,,18.83,21.50,asr,48,18.83,21.50
+025679-s009,Speaker 1,- Local history.,- Local history.,en,24.52,25.51,asr,,24.52,25.51
+025679-s010,Speaker 1,"- Yes, yes.","- Yes, yes.",en,25.51,26.98,asr,,25.51,26.98
+025679-s011,Speaker 2,va mish shirrey stoo mychione,Va mish shirrey stoo mychione,,29.34,32.16,asr,74,29.34,32.16
+025679-s012,Speaker 2,ny american ayms oc,ny American ayms oc.,,34.08,36.84,asr,60,34.08,36.84
+025679-s013,Speaker 2,ta ram stoo mychione,Ta ram stoo mychione,,37.50,39.51,asr,87,37.50,39.51
+025679-s014,Speaker 2,mooinjer yn elley,mooinjer yn elley.,,40.48,41.26,asr,44,40.48,41.26
+025679-s015,Speaker 1,t'eh feer symoil ayns jalloo shoh enmyssit yn oyr niau manx society,"T'eh feer symoil ayns jalloo shoh enmyssit Yn oyr Niau, Manx Society.",,42.54,47.10,asr,57,42.54,47.10
+025679-s016,Speaker 2,livrey,Livrey,,47.40,47.67,asr,21,47.40,47.67
+025679-s017,Speaker 1,yn,Yn.,,47.88,48.00,asr,31,47.88,48.00
+025679-s018,Speaker 1,cha nel eh,Cha nel eh.,,48.52,48.88,asr,79,48.52,48.88
+025679-s019,Speaker 1,well ta kuse jeu jeeaghyn maynrey dy liooar,"Well, ta kuse jeu jeeaghyn maynrey dy liooar.",,49.22,51.55,asr,92,49.22,51.55
+025679-s020,Speaker 1,ansherbee,Ansherbee.,,51.62,51.98,asr,86,51.62,51.98
+025679-s021,Speaker 2,v'eh ny,V'eh ny,,51.84,52.47,asr,48,51.84,52.47
+025679-s022,Speaker 1,vel,Vel,,52.33,52.51,asr,24,52.33,52.51
+025679-s023,Speaker 1,yn dooinney shoh alan cur mow,yn dooinney shoh Alan cur mow,,54.79,56.35,asr,61,54.79,56.35
+025679-s024,Speaker 2,shen myr shen,"Shen, myr shen.",,57.03,58.47,asr,86,57.03,58.47
+025679-s025,Speaker 2,cha nel,Cha nel.,,58.59,58.92,asr,51,58.59,58.92
+025679-s026,Speaker 1,yeah mie dy liooar,"Yeah, mie dy liooar.",,59.12,60.02,asr,72,59.12,60.02
+025679-s027,Speaker 2,feer vie,Feer vie.,,59.84,60.41,asr,40,59.84,60.41
+025679-s028,Speaker 1,prowalys,Prowalys?,,60.27,60.60,asr,18,60.27,60.60
+025679-s029,Speaker 2,she yn dooinney shen,"She yn dooinney shen,",,60.92,63.30,asr,91,60.92,63.30
+025679-s030,Speaker 2,yn dooinney s'jerree,yn dooinney s'jerree.,,65.36,66.86,asr,81,65.36,66.86
+025679-s031,Speaker 2,ayns my vooinjer,Ayns my vooinjer.,,67.89,68.88,asr,82,67.89,68.88
+025679-s032,Speaker 2,ta,Ta.,,69.78,70.11,asr,44,69.78,70.11
+025679-s033,Speaker 2,va ruggit ayns mannin,Va ruggit ayns Mannin.,,70.41,71.84,asr,70,70.41,71.84
+025679-s034,Speaker 1,v'eh ruggit ayns yn injig,V'eh ruggit ayns yn Injig,,72.23,74.00,asr,81,72.23,74.00
+025679-s035,Speaker 2,that,That,,74.69,74.91,asr,13,74.69,74.91
+025679-s036,Speaker 1,lhiabbeey as cre'n vlein haink eh dys america,Lhiabbeey As cre'n vlein haink eh dys America?,,75.20,80.12,asr,70,75.20,80.12
+025679-s037,Speaker 1,ta fys ayd,Ta fys ayd.,,80.12,80.84,asr,59,80.12,80.84
+025679-s038,Speaker 2,bunnys nuy cheead jeig,Bunnys nuy cheead jeig.,,82.53,85.26,asr,83,82.53,85.26
+025679-s039,Speaker 1,yeah as roie poosit,"Yeah, As roie poosit.",mixed,85.60,89.02,asr,71,85.60,89.02
+025679-s040,Speaker 1,row shoh,Row shoh,,89.97,90.75,asr,82,89.97,90.75
+025679-s041,Speaker 2,noa,Noa?,,90.99,91.23,asr,20,90.99,91.23
+025679-s042,Speaker 2,v'eh poosit rish bane americaanagh,V'eh poosit rish bane Americaanagh,,91.62,95.10,asr,67,91.62,95.10
+025679-s043,Speaker 1,gallic,Gallic,,95.47,95.74,asr,24,95.47,95.74
+025679-s044,Speaker 2,tra v'eh,Tra v'eh,,98.08,99.08,asr,72,98.08,99.08
+025679-s045,Speaker 2,feddyn boayl da,feddyn boayl da.,,100.50,101.61,asr,56,100.50,101.61
+025679-s046,Speaker 1,"- Yeah, yeah.","- Yeah, yeah.",en,101.72,102.83,asr,,101.72,102.83
+025679-s047,Speaker 2,shen,Shen.,,103.57,103.75,asr,53,103.57,103.75
+025679-s048,Speaker 1,so t'eh feer vie just jeeaghyn er ooilley ny,"So t'eh feer vie, just jeeaghyn er ooilley ny,",,104.33,107.24,asr,87,104.33,107.24
+025679-s049,Speaker 1,ny enmyn yannoo manninagh,ny enmyn yannoo Manninagh.,,109.15,111.43,asr,74,109.15,111.43
+025679-s050,Speaker 2,goaill goaill,Goaill goaill,,111.42,112.08,asr,16,111.42,112.08
+025679-s051,Speaker 1,or,Or,,111.43,111.52,asr,24,111.43,111.52
+025679-s052,Speaker 1,palloo tasnit as crellin as yn lhied,"Palloo, tasnit as Crellin as yn lhied.",,112.25,114.11,asr,54,112.25,114.11
+025679-s053,Speaker 1,as vel ennym,As vel ennym,,114.36,116.67,asr,80,114.36,116.67
+025679-s054,Speaker 1,manninagh elley ayns y lught-thie ayd,Manninagh elley ayns y lught-thie ayd?,,117.57,120.27,asr,78,117.57,120.27
+025679-s055,Speaker 2,well yeah erlhiam dy vel,"Well yeah, erlhiam dy vel.",,120.86,122.94,asr,80,120.86,122.94
+025679-s056,Speaker 2,"So,","So,",en,123.14,123.62,asr,64,123.14,123.62
+025679-s057,Speaker 2,ta ta,"ta, ta",,125.04,125.37,asr,56,125.04,125.37
+025679-s058,Speaker 2,shen v'ee poosit rish deiney enmyssit theay,"shen, v'ee poosit rish deiney enmyssit Theay",,127.23,133.56,asr,87,127.23,133.56
+025679-s059,Speaker 1,balley,Balley.,,133.75,134.17,asr,13,133.75,134.17
+025679-s060,Speaker 2,as va my hennayr poosit reesht lurg bass my warree,As va my hennayr poosit reesht lurg bass my warree,,134.76,142.44,asr,68,134.76,142.44
+025679-s061,Speaker 2,lesh bane as yn sliennoo urree,lesh bane as yn sliennoo urree.,,143.50,148.24,asr,60,143.50,148.24
+025679-s062,Speaker 2,va shen quirk,"Va shen, Quirk.",,149.34,150.81,asr,69,149.34,150.81
+025679-s063,Speaker 1,quirk,Quirk.,,150.89,151.16,asr,52,150.89,151.16
+025679-s064,Speaker 1,but cha row oo toiggal dy row ny enmyn shen cheet voish mannin derrey just,But cha row oo toiggal dy row ny enmyn shen cheet voish Mannin derrey just,,152.90,156.74,asr,86,152.90,156.74
+025679-s065,Speaker 2,monney nish ta mee toiggal,Monney nish ta mee toiggal.,,158.16,159.57,asr,64,158.16,159.57
+025679-s066,Speaker 2,"Yeah,","Yeah,",en,159.57,159.69,asr,64,159.57,159.69
+025679-s067,Speaker 2,dy row ooilley my vooinjer ceau tar marish sleih elley ny,"dy row ooilley my vooinjer, ceau tar marish sleih elley, ny",,160.71,169.89,asr,76,160.71,169.89
+025679-s068,Speaker 1,Yeah.,Yeah.,en,169.77,170.10,asr,,169.77,170.10
+025679-s069,Speaker 2,manninagh,Manninagh.,,170.25,170.64,asr,93,170.25,170.64
+025679-s070,Speaker 1,gura mie mooar ayd symoil gyn dooyt erbee,"Gura mie mooar ayd, symoil gyn dooyt erbee,",,171.50,174.29,asr,74,171.50,174.29
+025679-s071,Speaker 1,as t'eh feer symoil just feddyn magh va ny manninee cummal ayns america son cooid,"as t'eh feer symoil, just feddyn magh va ny Manninee cummal ayns America son cooid",,175.49,182.93,asr,86,175.49,182.93
+025679-s072,Speaker 1,bio as gollrish cleveland,"bio, as gollrish Cleveland.",,183.26,184.85,asr,42,183.26,184.85
+025679-s073,Speaker 2,"Yeah, yeah.","Yeah, yeah.",en,185.01,185.70,asr,,185.01,185.70
+025679-s074,Speaker 1,"Yes,","Yes,",en,187.08,187.32,asr,36,187.08,187.32
+025679-s075,Speaker 1,gura mie ayd reesht,gura mie ayd reesht.,,189.22,189.82,asr,51,189.22,189.82
+025679-s076,Speaker 2,dy jarroo,Dy jarroo.,,190.31,190.70,asr,16,190.31,190.70

@@ -1,22 +1,40 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-08579-001,,lessoon kiare-jeig baatey,lessoon kiare-jeig. Baatey,1.33,5.29,asr,80,1.12,5.48
-08579-002,,my vaatey carrey,"my vaatey, carrey",6.04,13.87,asr,70,5.83,14.06
-08579-003,,my charrey chelvane,my charrey chelvane.,14.71,18.61,asr,75,14.50,18.83
-08579-004,,mychione yn dorrys,"Mychione yn dorrys,",19.48,23.44,asr,87,19.27,23.69
-08579-005,,my ghorrys garey,my ghorrys. Garey,24.07,32.08,asr,95,23.83,32.30
-08579-006,,my gharey giat,"my gharey, Giat,",32.68,36.01,asr,79,32.47,36.26
-08579-007,,my yiat jouyl,my yiat. Jouyl,36.91,40.15,asr,68,36.70,40.37
-08579-008,,kayt my chayt moddey,"Kayt, my chayt moddey,",43.66,48.34,asr,63,43.45,48.53
-08579-009,,my voddey my warree,"my voddey, my warree.",48.97,53.65,asr,88,48.76,53.87
-08579-010,,pairkyn myr queeyl,Pairkyn myr queeyl.,55.96,61.00,asr,85,55.75,61.22
-08579-011,,wheeyl sooill,Wheeyl Sooill,61.60,65.29,asr,49,61.54,65.51
-08579-012,,my huyr shuyr,"my huyr. Shuyr,",65.95,69.43,asr,73,65.74,69.65
-08579-013,,my huyr thie,"my huyr, thie,",70.00,73.21,asr,71,69.76,73.43
-08579-014,,my hie my hie,"my hie, my hie",73.75,79.57,asr,70,73.54,79.79
-08579-015,,dy cheau y ghorrys,Dy cheau y ghorrys.,81.10,84.61,asr,90,80.89,84.86
-08579-016,,daa huyr yn nah gharey,Daa huyr yn nah gharey.,86.35,89.56,asr,94,86.11,89.78
-08579-017,,kys t'ou from free yn,Kys t'ou from free? Yn,92.35,95.17,asr,64,92.11,95.39
-08579-018,,c'red t'ou jannoo tommy ayns thie yuan,C'red t'ou jannoo Tommy ayns thie Yuan?,96.91,103.42,asr,96,96.67,103.64
-08579-019,,v'ee ayns gleashtan hom t'eh ro vooar,"V'ee ayns gleashtan Hom. T'eh ro vooar,",105.61,110.77,asr,94,105.40,110.99
-08579-020,,ta mee ro hing t'eh ro ghoo,"ta mee ro hing, t'eh ro ghoo.",112.81,116.56,asr,92,112.57,116.78
-08579-021,,ta mee cheet dy yeeaghyn fuirraghtyn dy akin ee,Ta mee cheet dy yeeaghyn fuirraghtyn dy akin ee,119.89,125.50,asr,95,119.68,125.72
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+08579-s001,,lessoon kiare-jeig,lessoon kiare-jeig.,,1.33,2.47,asr,86,1.33,2.47
+08579-s002,,baatey my vaatey,"Baatey my vaatey,",,4.81,6.70,asr,85,4.81,6.70
+08579-s003,,but,but,,9.09,9.36,asr,57,9.09,9.36
+08579-s004,,my ward,my ward,mixed,10.43,10.88,asr,36,10.43,10.88
+08579-s005,,carrey my charrey,carrey my charrey,,13.42,15.34,asr,91,13.42,15.34
+08579-s006,,chellvane,chellvane.,,17.77,18.61,asr,57,17.77,18.61
+08579-s007,,mychione v'er,Mychione v'er,,19.50,20.16,asr,24,19.50,20.16
+08579-s008,,dorrys,dorrys.,,22.80,23.43,asr,71,22.80,23.43
+08579-s009,,my ghorrys,My ghorrys.,,24.05,24.86,asr,78,24.05,24.86
+08579-s010,,folt malt,"Folt malt,",,27.50,29.02,asr,59,27.50,29.02
+08579-s011,,garey my gharey,"garey, my gharey.",,31.57,33.25,asr,90,31.57,33.25
+08579-s012,,giat my yiat,"Giat, my yiat.",,35.67,37.32,asr,71,35.67,37.32
+08579-s013,,jalloo my yalloo,"Jalloo, my yalloo.",,39.77,41.45,asr,81,39.77,41.45
+08579-s014,,kayt my chayt,"Kayt, my chayt.",,43.67,45.23,asr,94,43.67,45.23
+08579-s015,,moddey,Moddey.,,47.80,48.31,asr,90,47.80,48.31
+08579-s016,,my voddey,My voddey.,,48.97,49.57,asr,83,48.97,49.57
+08579-s017,,warree my warree,"Warree, my warree.",,51.78,53.64,asr,91,51.78,53.64
+08579-s018,,pairkyn my phairkyn,Pairkyn my phairkyn.,mixed,55.98,57.84,asr,44,55.98,57.84
+08579-s019,,queeyl my wheeyl,"Queeyl, my wheeyl,",,60.51,62.16,asr,86,60.51,62.16
+08579-s020,,sooill my hwoaie,Sooill my hwoaie.,,64.73,66.50,asr,69,64.73,66.50
+08579-s021,,shuyr my huyr,"Shuyr, my huyr,",,68.95,70.48,asr,97,68.95,70.48
+08579-s022,,thie my hie,"Thie, my hie,",,72.68,74.39,asr,85,72.68,74.39
+08579-s023,,my hie,my hie,,78.94,79.57,asr,66,78.94,79.57
+08579-s024,,dy hellvane,dy hellvane,,81.13,82.09,asr,42,81.13,82.09
+08579-s025,,y ghorrys,y ghorrys.,,83.74,84.55,asr,60,83.74,84.55
+08579-s026,,daa huyr,"Daa huyr,",,86.35,87.10,asr,95,86.35,87.10
+08579-s027,,yn nah gharey,yn nah gharey.,,88.60,89.56,asr,64,88.60,89.56
+08579-s028,,kys t'ou hom,Kys t'ou Hom?,,92.34,93.15,asr,83,92.34,93.15
+08579-s029,,Frian?,Frian?,en,94.63,95.20,asr,32,94.63,95.20
+08579-s030,,c'red t'ou jannoo goan,C'red t'ou jannoo goan?,,96.89,98.09,asr,79,96.89,98.09
+08579-s031,,ta mee ayns thie yuan,Ta mee ayns thie Yuan.,,102.16,103.42,asr,93,102.16,103.42
+08579-s032,,v'ee ayns gleashtan hom,V'ee ayns gleashtan Hom.,,105.63,106.98,asr,95,105.63,106.98
+08579-s033,,t'eh ro vooar,"T'eh ro vooar,",,109.85,110.78,asr,91,109.85,110.78
+08579-s034,,ta mee ro hing,Ta mee ro hing.,,112.81,113.71,asr,80,112.81,113.71
+08579-s035,,va,"Va,",,113.71,113.95,asr,48,113.71,113.95
+08579-s036,,t'eh ro ghoo,"T'eh ro ghoo,",,115.63,116.59,asr,66,115.63,116.59
+08579-s037,,ta mee cheet dy yeeaghyn,Ta mee cheet dy yeeaghyn.,,119.88,121.05,asr,94,119.88,121.05
+08579-s038,,t'eh fuirraghtyn dy akin ee,T'eh fuirraghtyn dy akin ee.,,123.98,125.48,asr,94,123.98,125.48
+08579-s039,,t'eh ro skee dy hooyl,T'eh ro skee dy hooyl.,,128.72,130.13,asr,80,128.72,130.13

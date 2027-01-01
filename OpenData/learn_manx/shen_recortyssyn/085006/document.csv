@@ -1,24 +1,49 @@
 Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-085006-001,,lessoon tree c'raad,lessoon tree. C'raad,3.49,8.11,asr,78,3.22,8.21
-085006-002,,tra ta jonee gobbragh cooie ta geearree caffee,tra ta Jonee gobbragh cooie ta geearree caffee?,10.69,15.67,asr,93,10.48,15.86
-085006-003,,quoi ta geearree cloie bluckan coshey,Quoi ta geearree cloie? Bluckan coshey?,18.22,20.20,asr,73,17.95,20.39
-085006-004,,c'red t'ou jannoo c'red t'eh jannoo,C'red t'ou jannoo? C'red t'eh jannoo?,22.36,27.01,asr,84,22.15,27.23
-085006-005,,t'ee giu c'red t'ou cloie,T'ee giu. C'red t'ou cloie?,29.23,32.77,asr,79,29.23,32.99
-085006-006,,ta moddey doo aym t'ad c'raad,"Ta moddey doo aym, t'ad. C'raad",36.58,40.60,asr,85,36.37,40.85
-085006-007,,ta thie gorrym echey ta gleashtan greiney eck,ta thie gorrym echey? Ta gleashtan greiney eck.,43.30,47.59,asr,88,43.09,47.78
-085006-008,,ta gaelg ain ta ram argid eu,Ta Gaelg ain. Ta ram argid eu.,49.36,53.80,asr,95,49.12,54.02
-085006-009,,ta folt oc ta dooinney beg ec moirrey,"Ta folt oc. Ta dooinney beg ec Moirrey,",55.63,60.25,asr,94,55.42,60.47
-085006-010,,ta ben vooar ec y dooinney cha nel shiu dy row,Ta ben vooar ec y dooinney. Cha nel shiu dy row.,62.02,66.97,asr,91,62.02,67.19
-085006-011,,cha nel caffee echey fo fys eck,Cha nel caffee echey fo fys eck.,68.56,72.76,asr,76,68.35,72.95
-085006-012,,vel fys ayd c'raad ta juan nagh vel fys echey c'red t'eh jannoo,Vel fys ayd C'raad ta Juan? Nagh vel fys echey c'red t'eh jannoo?,74.29,80.56,asr,94,74.05,80.78
-085006-013,,nagh vel fys ayd quoi ta gobbragh argid,Nagh vel fys ayd quoi ta gobbragh argid?,82.81,89.14,asr,94,82.57,89.36
-085006-014,,ta'n argid aym ta gleashtan tappee echey,Ta'n argid aym ta gleashtan tappee echey.,91.42,96.04,asr,94,91.21,96.23
-085006-015,,ta'n gleashtan echey cha nel moddey eck,Ta'n gleashtan echey. Cha nel moddey eck.,97.72,102.55,asr,95,97.51,102.77
-085006-016,,cha nel yn moddey eck fo moddey mooar ayd,Cha nel yn moddey eck fo moddey mooar ayd.,103.63,107.62,asr,91,103.42,107.81
-085006-017,,vel yn moddey mooar ayd nagh vel,Vel yn moddey mooar ayd? Nagh vel?,110.89,114.61,asr,87,110.65,114.80
-085006-018,,nagh vel yn thie oc yn thie,Nagh vel yn thie oc? Yn thie,116.68,120.43,asr,92,116.44,120.59
-085006-019,,yn moddey ayd yn argid echey,yn moddey ayd? Yn argid echey.,122.20,125.95,asr,71,121.99,126.17
-085006-020,,ta'n dooinney gee ta'n ven aym ayns doolish,Ta'n dooinney gee. Ta'n ven aym ayns Doolish.,128.35,132.52,asr,95,128.11,132.71
-085006-021,,ta'n moddey echey cloie ta,Ta'n moddey echey cloie. Ta.,133.90,138.04,asr,88,133.69,138.23
-085006-022,,ta moddey doo aym ta'n moddey gee,"Ta moddey doo aym, ta'n moddey gee.",140.92,145.24,asr,87,140.92,145.43
-085006-023,,c'raad ta'n moddey echey c'red ta'n moddey gee,C'raad ta'n moddey echey? C'red ta'n moddey gee?,147.64,152.14,asr,91,147.43,152.36
+085006-s001,,lessoon tree,lessoon tree.,3.44,4.34,asr,68,3.44,4.34
+085006-s002,,c'raad ta dowin,C'raad ta dowin?,7.76,8.60,asr,59,7.76,8.60
+085006-s003,,traa ta jonee gobbragh,Traa ta Jonee gobbragh.,10.68,12.21,asr,85,10.68,12.21
+085006-s004,,quoi ta geearree caffee,Quoi ta geearree caffee?,14.41,15.64,asr,94,14.41,15.64
+085006-s005,,quoi ta geearree cloie,Quoi ta geearree cloie?,18.21,19.32,asr,92,18.21,19.32
+085006-s006,,bluckan coshey,Bluckan coshey.,19.32,20.22,asr,48,19.32,20.22
+085006-s007,,c'red t'ou jannoo,C'red t'ou jannoo?,22.37,23.12,asr,72,22.37,23.12
+085006-s008,,c'red t'eh jannoo,C'red t'eh jannoo?,26.29,27.01,asr,82,26.29,27.01
+085006-s009,,c'red t'ee giu,C'red t'ee giu?,29.02,29.83,asr,63,29.02,29.83
+085006-s010,,c'red t'ou cloie,C'red t'ou cloie?,31.92,32.76,asr,93,31.92,32.76
+085006-s011,,ta moddey doo aym,"Ta moddey doo aym,",36.59,37.81,asr,91,36.59,37.81
+085006-s012,,ta kayt bane ayd,Ta kayt bane ayd.,40.18,41.35,asr,63,40.18,41.35
+085006-s013,,ta thie gorrym echey,Ta thie gorrym echey,43.30,44.50,asr,88,43.30,44.50
+085006-s014,,ta gleashtan gheiney eck,ta gleashtan gheiney eck.,46.20,47.58,asr,84,46.20,47.58
+085006-s015,,ta gaelg ain,Ta Gaelg ain.,49.37,50.21,asr,91,49.37,50.21
+085006-s016,,ta ram argid eu,Ta ram argid eu.,52.53,53.79,asr,87,52.53,53.79
+085006-s017,,ta folt jiarg oc,Ta folt jiarg oc.,55.65,56.85,asr,74,55.65,56.85
+085006-s018,,ta dooinney beg ec moirrey,"Ta dooinney beg ec Moirrey,",58.87,60.28,asr,88,58.87,60.28
+085006-s019,,ta ben vooar ec y dooinney,Ta ben vooar ec y dooinney.,62.06,63.53,asr,86,62.06,63.53
+085006-s020,,cha nel shugyr aym,Cha nel shugyr aym.,65.98,67.00,asr,94,65.98,67.00
+085006-s021,,cha nel caffee echey,Cha nel caffee echey.,68.56,69.67,asr,95,68.56,69.67
+085006-s022,,vel fys eck,Vel fys eck?,71.97,72.78,asr,88,71.97,72.78
+085006-s023,,vel fys ayd,Vel fys ayd?,74.28,74.91,asr,91,74.28,74.91
+085006-s024,,c'raad ta juan,C'raad ta Juan?,74.91,75.72,asr,96,74.91,75.72
+085006-s025,,nagh vel fys echey c'red t'eh jannoo,Nagh vel fys echey c'red t'eh jannoo?,78.70,80.56,asr,95,78.70,80.56
+085006-s026,,nagh vel fys ayd quoi ta gobbragh,Nagh vel fys ayd quoi ta gobbragh?,82.80,84.69,asr,91,82.80,84.69
+085006-s027,,ta argid aym,Ta argid aym.,88.56,89.49,asr,88,88.56,89.49
+085006-s028,,ta'n argid aym,Ta'n argid aym,91.43,92.27,asr,88,91.43,92.27
+085006-s029,,ta gleashtan tappee echey,Ta gleashtan tappee echey.,94.67,96.05,asr,92,94.67,96.05
+085006-s030,,ta'n gleashtan echey,"Ta'n gleashtan echey,",97.72,98.89,asr,94,97.72,98.89
+085006-s031,,cha nel moddey eck,cha nel moddey eck.,101.37,102.57,asr,85,101.37,102.57
+085006-s032,,cha nel yn moddey eck,Cha nel yn moddey eck.,103.63,104.80,asr,90,103.63,104.80
+085006-s033,,vel moddey mooar ayd,Vel moddey mooar ayd?,106.48,107.62,asr,70,106.48,107.62
+085006-s034,,vel yn moddey mooar ayd,Vel yn moddey mooar ayd?,110.89,112.00,asr,87,110.89,112.00
+085006-s035,,nagh vel theayagh,Nagh vel theayagh?,114.11,115.19,asr,67,114.11,115.19
+085006-s036,,nagh vel yn tee oc,Nagh vel yn tee oc?,116.67,117.90,asr,83,116.67,117.90
+085006-s037,,yn thie aym,Yn thie aym.,119.79,120.66,asr,94,119.79,120.66
+085006-s038,,yn moddey ayd,Yn moddey ayd.,122.22,123.21,asr,70,122.22,123.21
+085006-s039,,yn argid echey,Yn argid echey.,125.04,125.97,asr,94,125.04,125.97
+085006-s040,,ta'n dooinney eh gee,Ta'n dooinney eh gee.,128.35,129.79,asr,74,128.35,129.79
+085006-s041,,ta'n ven aym ayns doolish,Ta'n ven aym ayns Doolish.,130.91,132.50,asr,92,130.91,132.50
+085006-s042,,ta'n moddey echey cloie,"Ta'n moddey echey cloie,",133.90,135.34,asr,94,133.90,135.34
+085006-s043,,ta moddey doo aym,"ta moddey doo aym,",137.92,138.97,asr,92,137.92,138.97
+085006-s044,,ta moddey doo aym,"Ta moddey doo aym,",140.94,142.02,asr,82,140.94,142.02
+085006-s045,,ta'n moddey gee,Ta'n moddey gee.,143.81,145.19,asr,66,143.81,145.19
+085006-s046,,c'raad ta'n moddey echey,C'raad ta'n moddey echey?,147.65,148.82,asr,96,147.65,148.82
+085006-s047,,c'red ta'n moddey gee,C'red ta'n moddey gee?,150.62,152.15,asr,94,150.62,152.15
+085006-s048,,ny clane ayd,Ny clane ayd?,153.88,154.69,asr,74,153.88,154.69

@@ -1,12 +1,15 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-087524-001,,dunveryssyn yn tooder folley kiare-jeig,dunveryssyn yn tooder folley kiare-jeig.,0.34,3.37,asr,84,0.10,3.56
-087524-002,,dooinney mooar v'ayn va graihagh er gearey pooar argid as mraane,Dooinney mooar v'ayn va graihagh er gearey pooar argid as mraane.,4.72,9.07,asr,91,4.48,9.29
-087524-003,,va noidyn dy liooar echey ayns thie mooar stoamey er y cheer,Va noidyn dy liooar echey ayns thie mooar stoamey er y cheer,10.39,15.22,asr,94,10.15,15.44
-087524-004,,jeh'n gindys nagh row eh dooinney cheet dy valley,jeh'n gindys nagh row eh dooinney cheet dy valley.,15.58,18.52,asr,82,15.58,18.71
-087524-005,,cha row yindys mooar urree er y fa dy row e sheshey cliaghtey tannaghtyn mooie mennick dy liooar,"Cha row yindys mooar urree er y fa dy row e sheshey cliaghtey tannaghtyn mooie. Mennick dy liooar,",19.81,24.85,asr,94,19.60,25.07
-087524-006,,mennick dy liooar cha row eh ayns thie kyndagh rish politickaght ny dellal ny jough ny mraane,"Mennick dy liooar, cha row eh ayns thie kyndagh rish politickaght ny dellal ny jough ny mraane.",26.11,31.33,asr,96,25.90,31.52
-087524-007,,ooilley ny reddyn shen ec yn un cheayrt,Ooilley ny reddyn shen ec yn un cheayrt,31.96,34.00,asr,94,31.75,34.19
-087524-008,,gra dy row eh ben askell mylvoirrey,gra dy row eh ben askell Mylvoirrey,36.04,38.56,asr,95,35.83,38.78
-087524-009,,boirit agh son shickyrys va'n dooinney eck er ve assairagh rish traa foddey y cheayrt shoh,"boirit. Agh son shickyrys va'n dooinney eck er ve assairagh rish traa foddey y cheayrt shoh,",39.19,44.95,asr,93,38.95,45.17
-087524-010,,eer carbyd imman wheeylagh cheet neose veih ny sleityn,eer carbyd imman wheeylagh cheet neose veih ny sleityn.,46.51,50.14,asr,90,46.30,50.39
-087524-011,,eshyn hene v'ayn cha nee dy goll shiar,"Eshyn hene v'ayn, cha nee dy goll shiar",51.31,54.52,asr,81,51.10,54.74
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+087524-s001,,dunveryssyn yn tooder-folley kiare-jeig,"dunveryssyn yn tooder-folley, kiare-jeig.",,0.32,3.38,asr,84,0.32,3.38
+087524-s002,,dooinney mooar v'ayn va graihagh er gearey pooar argid as mraane,Dooinney mooar v'ayn va graihagh er gearey pooar argid as mraane.,,4.69,9.07,asr,93,4.69,9.07
+087524-s003,,va noidyn dy liooar echey,Va noidyn dy liooar echey,,10.36,11.62,asr,90,10.36,11.62
+087524-s004,,ayns thie mooar stoamey er y cheer,ayns thie mooar stoamey er y cheer.,,13.30,15.22,asr,96,13.30,15.22
+087524-s005,,va ben gyindys nagh row y dooinney eck er cheet dy valley,Va ben gyindys nagh row y dooinney eck er cheet dy valley.,,15.40,18.52,asr,82,15.40,18.52
+087524-s006,,cha row yindys mooar urree er y fa dy row e sheshey cliaghtey tannaghtyn mooie,Cha row yindys mooar urree er y fa dy row e sheshey cliaghtey tannaghtyn mooie.,,19.81,23.95,asr,95,19.81,23.95
+087524-s007,,mennick dy liooar,"Mennick dy liooar,",,24.04,24.85,asr,96,24.04,24.85
+087524-s008,,mennick dy liooar cha row eh ayns thie kyndagh rish politickaght ny dellal ny jough ny mraane,"mennick dy liooar, cha row eh ayns thie kyndagh rish politickaght ny dellal ny jough ny mraane.",,26.13,31.32,asr,96,26.13,31.32
+087524-s009,,ooilley ny reddyn shen ec yn un cheayrt,"Ooilley ny reddyn shen ec yn un cheayrt,",,31.97,33.98,asr,94,31.97,33.98
+087524-s010,,cha nod oo gra dy row amy ben askell mylvoirrey,Cha nod oo gra dy row Amy Ben Askell Mylvoirrey,,35.59,38.59,asr,86,35.59,38.59
+087524-s011,,boirit agh son shickyrys va'n dooinney eck er ve assairagh rish traa foddey y cheayrt shoh,"boirit, agh son shickyrys va'n dooinney eck er ve assairagh rish traa foddey y cheayrt shoh.",,39.18,44.94,asr,95,39.18,44.94
+087524-s012,,yeeagh ee er carbyd imman kiare-wheeylagh cheet neose veih ny sleityn,Yeeagh ee er carbyd imman kiare-wheeylagh cheet neose veih ny sleityn.,,46.30,50.17,asr,82,46.30,50.17
+087524-s013,,eshyn hene v'ayn,"Eshyn hene v'ayn,",,51.33,52.26,asr,76,51.33,52.26
+087524-s014,,and ye dy goll share,"And ye, dy goll share.",mixed,53.12,54.53,asr,92,53.12,54.53

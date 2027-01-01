@@ -1,25 +1,35 @@
 Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-023209-001,,va dooinney beaghey,va dooinney beaghey,0.79,2.98,asr,60,0.49,3.14
-023209-002,,coayl ayns shen as hooar eh baase,"coayl ayns shen, as hooar eh baase,",8.83,11.80,asr,81,8.83,11.96
-023209-003,,as honnick mee er yn dooinney,as honnick mee er yn dooinney,12.97,16.84,asr,94,12.73,17.03
-023209-004,,kionnee yn thie woish as vrie mee jeh,"kionnee yn thie woish, as vrie mee jeh,",18.01,22.45,asr,92,17.74,22.61
-023209-005,,oddagh oo cur kied diuish dy yeeaghyn er kuse jeh ny shenn lioaryn ayns dty hie,"Oddagh oo cur kied diuish dy yeeaghyn er kuse jeh ny shenn lioaryn ayns dty hie,",24.91,30.94,asr,94,24.64,31.07
-023209-006,,er yn oyr veagh gyn ourys erbee kuse jeu,"er yn oyr veagh, gyn ourys erbee kuse jeu,",31.57,36.91,asr,87,31.57,37.10
-023209-007,,as dreggyr eh bee kiart dy liooar agh t'ad ooilley ayns y gharey,"as dreggyr eh, Bee kiart dy liooar, agh t'ad ooilley ayns y gharey,",39.28,45.16,asr,96,39.04,45.29
-023209-008,,as ta mee coayl fastyr jiu,"as ta mee coayl fastyr jiu,",45.85,48.82,asr,94,45.61,49.04
-023209-009,,foddee ghooinney as as hie mee,"foddee ghooinney. As, as hie mee",51.49,55.54,asr,76,51.46,55.70
-023209-010,,ec y traa shen as hooar mee kuse jeu as t'ad ayns yn oie,"ec y traa shen, as hooar mee kuse jeu as t'ad ayns yn oie.",56.11,60.88,asr,93,55.87,61.01
-023209-011,,but shen v'eh goll dy as,"But shen v'eh goll dy, as",63.10,68.05,asr,80,63.10,68.21
-023209-012,,va mee cur fys eu oash ard-scoill ayns oc,"va mee cur fys eu oash ard-scoill ayns oc,",70.39,76.81,asr,80,70.12,76.94
-023209-013,,as dooyrt eh shoh feer scanshoil,"as dooyrt eh, Shoh feer scanshoil.",78.70,83.26,asr,94,78.55,83.42
-023209-014,,by vie lhiat cur ny lioaryn shoh,By vie lhiat cur ny lioaryn shoh,83.98,86.89,asr,93,83.71,87.02
-023209-015,,eeck ain as,eeck ain. As,88.09,90.52,asr,77,87.82,90.71
-023209-016,,dreggyr mee well ec y traa t'ayn cha by vie er-yn-oyr dy vel,"dreggyr mee, Well, ec y traa t'ayn, cha by vie er-yn-oyr dy vel",92.50,97.48,asr,95,92.23,97.61
-023209-017,,enney aym's er,enney aym's er,99.76,101.92,asr,77,99.49,102.11
-023209-018,,ram sleih jeeaghyn er as dy row ad currit,ram sleih jeeaghyn er as dy row ad currit,103.66,108.22,asr,94,103.39,108.38
-023209-019,,yn ollooscoill ta shiu smooinaghtyn,yn ollooscoill. Ta shiu smooinaghtyn.,109.30,112.15,asr,87,109.06,112.34
-023209-020,,foddee nagh bee ad rieau ry-akin reesht,Foddee nagh bee ad rieau ry-akin reesht.,113.17,116.02,asr,92,112.90,116.15
-023209-021,,foddey share ayns mannin nagh vel oo dy jarroo,Foddey share ayns Mannin. Nagh vel oo dy jarroo,118.06,121.03,asr,95,117.73,121.19
-023209-022,,ersooyl dy bollagh er ny chooilleeney nish as reesht,"ersooyl dy bollagh er ny chooilleeney nish, as reesht",125.08,130.24,asr,93,125.08,130.40
-023209-023,,sleih cheet dy chur shinney nyn drooid yeah,"sleih cheet dy chur shinney nyn drooid. Yeah,",130.90,134.29,asr,77,130.54,134.45
-023209-024,,agh foddee dy beagh ad ny share ayns divlyn ayns nerin,"Agh foddee dy beagh ad ny share ayns Divlyn, ayns Nerin",134.83,139.45,asr,94,134.59,139.61
+023209-s001,,va dooinney beaghey,va dooinney beaghey,0.72,2.94,asr,90,0.72,2.94
+023209-s002,,er y raad er-gerrey dooin,"er y raad er-gerrey dooin,",6.53,8.36,asr,89,6.53,8.36
+023209-s003,,as hooar eh baase as ta,"as hooar eh baase, as ta",10.52,13.82,asr,90,10.52,13.82
+023209-s004,,honnick mee er yn dooinney,honnick mee er yn dooinney,15.05,16.79,asr,93,15.05,16.79
+023209-s005,,kionnee yn thie woish,"kionnee yn thie woish,",17.97,19.65,asr,89,17.97,19.65
+023209-s006,,as vrie mee jeh,"as vrie mee jeh,",20.76,22.41,asr,97,20.76,22.41
+023209-s007,,oddagh oo cur kied diuish dy yeeaghyn er kuse jeh ny shenn lioaryn ayns dty hie er yn oyr dy veagh,"Oddagh oo cur kied diuish dy yeeaghyn er kuse jeh ny shenn lioaryn ayns dty hie, er yn oyr dy veagh.",24.87,33.69,asr,95,24.87,33.69
+023209-s008,,gyn ourys erbee kuse jeu as gaelg ayndauesyn as dreggyr eh bee kiart dy liooar,"Gyn ourys erbee kuse jeu as Gaelg ayndauesyn, As dreggyr eh, Bee kiart dy liooar,",34.62,42.54,asr,92,34.62,42.54
+023209-s009,,agh t'ad ooilley ayns y gharey as ta mee coayl,"agh t'ad ooilley ayns y gharey, as ta mee coayl",43.20,46.86,asr,95,43.20,46.86
+023209-s010,,fastyr jiu,fastyr jiu.,47.88,48.81,asr,92,47.88,48.81
+023209-s011,,so jean dy tappee ghooinney,So jean dy tappee ghooinney.,49.56,52.08,asr,64,49.56,52.08
+023209-s012,,as as hie mee ec y traa shen as hooar mee kuse jeu as t'ad ayns yn oik aym's,"As, as hie mee ec y traa shen, as hooar mee kuse jeu as t'ad ayns yn oik aym's",53.10,61.29,asr,56,53.10,61.29
+023209-s013,,shen v'eh goll dy lostey ad,shen v'eh goll dy lostey ad.,63.33,65.43,asr,51,63.33,65.43
+023209-s014,,as ta,As ta.,67.68,68.52,asr,34,67.68,68.52
+023209-s015,,va mee cur fys,Va mee cur fys,70.34,72.14,asr,79,70.34,72.14
+023209-s016,,eu oash ard-scoill ayns oc v'ad,eu oash ard-scoill ayns oc v'ad.,73.85,77.09,asr,85,73.85,77.09
+023209-s017,,as dooyrt eh,"As dooyrt eh,",78.65,80.03,asr,66,78.65,80.03
+023209-s018,,ta shoh feer scanshoil,Ta shoh feer scanshoil.,81.20,83.21,asr,58,81.20,83.21
+023209-s019,,by vie lhiat cur ny lioaryn shoh da'n oik ainyn as er,"By vie lhiat cur ny lioaryn shoh da'n oik ainyn, As er,",83.93,91.01,asr,52,83.93,91.01
+023209-s020,,dreggyr mee,dreggyr mee.,92.45,93.08,asr,94,92.45,93.08
+023209-s021,,well ec y traa t'ayn cha by vie er-yn-oyr dy vel,"Well, ec y traa t'ayn, cha by vie er-yn-oyr dy vel",93.08,97.44,asr,96,93.08,97.44
+023209-s022,,enney aym's,enney aym's,99.70,100.64,asr,72,99.70,100.64
+023209-s023,,ram sleih jeeaghyn er y lheid as dy row ad currit er yn un scoill,ram sleih jeeaghyn er y lheid as dy row ad currit er yn un scoill.,103.64,110.17,asr,75,103.64,110.17
+023209-s024,,ta shiu smooinaghtyn er,Ta shiu smooinaghtyn er.,111.17,112.55,asr,85,111.17,112.55
+023209-s025,,foddee nagh bee ad rieau ry-akin reesht,Foddee nagh bee ad rieau ry-akin reesht.,113.14,115.97,asr,96,113.14,115.97
+023209-s026,,well shen eh,Well shen eh.,116.08,116.89,asr,83,116.08,116.89
+023209-s027,,foddey share ayns mannin,Foddey share ayns Mannin.,117.97,119.17,asr,96,117.97,119.17
+023209-s028,,nagh vel oo,Nagh vel oo?,119.17,120.34,asr,97,119.17,120.34
+023209-s029,,dy jarroo,Dy jarroo?,120.34,121.06,asr,96,120.34,121.06
+023209-s030,,yeah,"Yeah,",121.06,121.31,asr,77,121.06,121.31
+023209-s031,,agh veagh ad ersooyl dy bollagh as,Agh veagh ad ersooyl dy bollagh as,122.51,126.41,asr,92,122.51,126.41
+023209-s032,,ny whailt,ny whailt.,128.03,128.51,asr,54,128.03,128.51
+023209-s033,,foddee nish as reesht sleih cheet dy chur shinney nyn drooid,Foddee nish as reesht sleih cheet dy chur shinney nyn drooid.,128.51,133.79,asr,92,128.51,133.79
+023209-s034,,agh foddee dy beagh ad ny share ayns divlyn ayns nerin foddee,"Agh foddee dy beagh ad ny share ayns Divlyn ayns Nerin, foddee",134.78,140.33,asr,75,134.78,140.33

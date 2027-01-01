@@ -1,9 +1,24 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-082685-001,,vel gaelg ayd ta,"Vel Gaelg ayd? Ta,",0.40,7.72,asr,78,0.16,7.91
-082685-002,,ta gaelg aym vel gaelg aym,ta Gaelg aym. Vel Gaelg aym,11.47,14.62,asr,64,11.23,14.63
-082685-003,,yn gaelg,yn Gaelg?,18.04,18.55,asr,56,16.09,18.74
-082685-004,,ta gaelg eck yes,"Ta Gaelg eck. Yes,",20.23,22.45,asr,69,20.23,22.67
-082685-005,,ta gaelg eck vel gaelg echey dys he speak manx,ta Gaelg eck. Vel Gaelg echey dys he speak Manx?,23.95,30.01,asr,66,23.95,30.17
-082685-006,,vel gaelg eddin ta gaelg echey,Vel Gaelg eddin? Ta Gaelg echey?,30.94,34.81,asr,81,30.91,35.00
-082685-007,,ta gaelg echey dys,Ta Gaelg echey dys,37.06,42.64,asr,82,37.06,42.86
-082685-008,,ta gaelg ec mary mary does,ta Gaelg ec Mary Mary Does,45.34,49.09,asr,92,45.13,49.31
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+082685-s001,,vel gaelg ayd,Vel Gaelg ayd?,,0.39,1.68,asr,66,0.39,1.68
+082685-s002,,Do you speak Manx?,Do you speak Manx?,en,3.19,4.15,asr,,3.19,4.15
+082685-s003,,vel gaelg ayd,Vel Gaelg ayd?,,5.24,6.17,asr,88,5.24,6.17
+082685-s004,,ta gaelg aym,Ta Gaelg aym?,,7.59,8.58,asr,63,7.59,8.58
+082685-s005,,"Yes, I do.","Yes, I do.",en,9.77,10.34,asr,,9.77,10.34
+082685-s006,,ta gaelg aym,Ta Gaelg aym.,,11.47,12.37,asr,74,11.47,12.37
+082685-s007,,vel gaelg eck,Vel Gaelg eck?,,13.95,14.82,asr,80,13.95,14.82
+082685-s008,,Does she speak Manx?,Does she speak Manx?,en,15.62,16.64,asr,,15.62,16.64
+082685-s009,,vel gaelg eck,Vel Gaelg eck?,,17.95,18.91,asr,66,17.95,18.91
+082685-s010,,gaelg eck,Gaelg eck?,,20.45,21.20,asr,70,20.45,21.20
+082685-s011,,yes cheet uss,"Yes, cheet uss.",,22.11,23.13,asr,45,22.11,23.13
+082685-s012,,ta gaelg eck,Ta Gaelg eck.,,23.99,24.89,asr,66,23.99,24.89
+082685-s013,,vel gaelg echey,Vel Gaelg echey?,,26.23,27.19,asr,88,26.23,27.19
+082685-s014,,Does he speak Manx?,Does he speak Manx?,en,28.97,29.99,asr,,28.97,29.99
+082685-s015,,vel gaelg echey,Vel Gaelg echey?,,30.92,31.91,asr,79,30.92,31.91
+082685-s016,,ta gaelg echey,Ta Gaelg echey.,,33.63,34.80,asr,89,33.63,34.80
+082685-s017,,yes he does ta gaelg echey,"Yes he does, ta Gaelg echey.",mixed,35.65,38.08,asr,68,35.65,38.08
+082685-s018,,vel gaelg ec mary,Vel Gaelg ec Mary,,39.85,41.32,asr,88,39.85,41.32
+082685-s019,,dys mary,dys Mary?,mixed,42.52,43.15,asr,75,42.52,43.15
+082685-s020,,Speak Manx?,Speak Manx?,en,43.15,43.81,asr,74,43.15,43.81
+082685-s021,,ta gaelg ec mary,Ta Gaelg ec Mary.,,45.34,47.17,asr,94,45.34,47.17
+082685-s022,,mary dys ta,Mary dys ta.,,48.28,49.84,asr,71,48.28,49.84
+082685-s023,,gaelg ec mary,Gaelg ec Mary.,,49.84,50.98,asr,95,49.84,50.98

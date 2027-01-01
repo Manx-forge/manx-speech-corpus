@@ -1,16 +1,73 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-02615-001,,v'ad gra rishyn berchagh ayns ooill aye shen kiart ta ta,"v'ad gra rishyn berchagh ayns ooill. Aye, shen kiart. Ta. Ta",7.75,28.03,asr,66,7.54,30.11
-02615-002,,yn creggey nagh vel akin,yn Creggey nagh vel akin,50.80,55.81,asr,48,50.74,56.00
-02615-003,,ayn mychione ny rooshee cre'n fa well va creck brick varrey da'n rooshee agh nish sorch arganey scoilley cha nel shin goaill tooilley brick varrey derrey ta ny cooishyn,"ayn mychione ny Rooshee. Cre'n fa? Well, va creck brick varrey da'n Rooshee, agh nish sorch arganey scoilley. Cha nel shin goaill tooilley brick varrey derrey ta ny cooishyn",57.61,75.04,asr,58,57.37,75.17
-02615-004,,wheesh ooilley reaghit t'eh jannoo arganhys marish puttin erlhiam as cre mychione astyr nyn gheiney vel oo tartan adsyn monney aw ta ram jeu,"wheesh ooilley reaghit. T'eh jannoo arganhys marish puttin. Erlhiam. As cre mychione astyr nyn gheiney? Vel oo tartan adsyn monney? Aw, ta ram jeu",74.77,93.40,asr,61,74.77,93.41
-02615-005,,jeu millioonyn jeu ooilley,"jeu, millioonyn jeu, ooilley",93.22,103.51,asr,78,93.01,103.70
-02615-006,,yn ushtey as ooilley ny feallaghyn puirragh dy gheddyn greim orroo she va ram jeu,"yn ushtey, as ooilley ny feallaghyn puirragh dy gheddyn greim orroo. She. Va ram jeu,",105.22,112.42,asr,72,105.01,112.64
-02615-007,,va'n callig as boddagh ghooinney son bite son ny neesht jeu,"va'n callig as Boddagh ghooinney son bite, son ny neesht jeu",118.36,121.21,asr,57,118.36,121.43
-02615-008,,foast bio as t'ad sneeu as,foast bio. As t'ad sneeu as,129.64,133.06,asr,75,129.40,133.28
-02615-009,,ghooinney,ghooinney.,138.73,139.03,asr,71,138.52,144.95
-02615-010,,daa vlein,Daa vlein,152.92,153.46,asr,94,149.35,153.65
-02615-011,,ersooyl paart jeh'n vlein ta sorch dy,Ersooyl paart jeh'n vlein. Ta sorch dy,163.84,167.17,asr,58,163.84,167.36
-02615-012,,cadley rhym shen as t'ad goll turryssagh,"cadley rhym shen, as t'ad goll turryssagh",170.17,172.48,asr,78,169.96,172.49
-02615-013,,ooilley,ooilley,172.81,173.08,asr,86,172.60,181.94
-02615-014,,lenish shen ta mee kiart son fillym ny s'lenney na va mish roie as c'red ta,"lenish shen ta mee kiart son fillym ny s'lenney na va mish roie. As c'red ta,",186.49,194.95,asr,66,186.43,195.08
-02615-015,,t'ou goll erash gys dty hie geddyn shiu glennit ghooinney roish t'ou laccal ny heet stiagh sy thie,"t'ou goll erash gys dty hie? Geddyn shiu glennit ghooinney, roish t'ou laccal ny heet stiagh sy thie.",196.39,205.09,asr,58,196.18,205.10
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+02615-s001,Speaker 1,ta'n gra rish,ta'n gra rish,,7.75,9.01,asr,58,7.75,9.01
+02615-s002,Speaker 1,berchagh ayns ooill,berchagh ayns ooill.,,11.86,12.97,asr,74,11.86,12.97
+02615-s003,Speaker 1,aye shen kiart,"Aye, shen kiart.",,13.33,14.38,asr,89,13.33,14.38
+02615-s004,Speaker 1,ta,Ta,,14.65,15.04,asr,18,14.65,15.04
+02615-s005,Speaker 2,the eeasteyryn jannoo ad son nyn ooill ny lomarcan,The eeasteyryn jannoo ad son nyn ooill ny lomarcan.,,21.40,25.03,asr,53,21.40,25.03
+02615-s006,Speaker 2,cha nel ad ro sessal,Cha nel ad ro sessal.,,25.03,26.74,asr,44,25.03,26.74
+02615-s007,Speaker 2,cha nel cheddin,Cha nel cheddin,,27.43,28.09,asr,44,27.43,28.09
+02615-s008,Speaker 1,jannoo son son gee as,Jannoo son son gee as,,27.84,29.34,asr,68,27.84,29.34
+02615-s009,Speaker 1,gee,gee.,,30.42,30.75,asr,66,30.42,30.75
+02615-s010,Speaker 1,shen dy liooar,Shen dy liooar.,,30.84,31.32,asr,33,30.84,31.32
+02615-s011,Speaker 1,cha nel mee er chlashtyn ad yn chiarn ooilley as t'ou,"Cha nel mee er chlashtyn ad yn Chiarn ooilley As t'ou,",,32.62,36.77,asr,70,32.62,36.77
+02615-s012,Speaker 1,foddee t'ou tayrn ooilley as stoo tra t'ad nagh ad kiart son gee,Foddee t'ou tayrn ooilley as stoo tra t'ad nagh ad kiart son gee.,,43.26,47.31,asr,69,43.26,47.31
+02615-s013,Speaker 1,shen t'ad creck ad,Shen t'ad creck ad.,,50.10,51.45,asr,72,50.10,51.45
+02615-s014,Speaker 1,nagh vel arganeys goll er ec y traa t'ayn,Nagh vel arganeys goll er ec y traa t'ayn?,,55.02,57.81,asr,65,55.02,57.81
+02615-s015,Speaker 1,mychione ny rooshee,Mychione ny Rooshee?,,57.81,59.55,asr,79,57.81,59.55
+02615-s016,Speaker 1,cre'n fa creck brick varrey da'n rooshee nish,Cre'n fa creck brick varrey da'n Rooshee nish?,,61.30,65.95,asr,66,61.30,65.95
+02615-s017,Speaker 1,sorch arganey scoill laa,Sorch arganey scoill laa.,,66.07,67.54,asr,62,66.07,67.54
+02615-s018,Speaker 1,as cha nel shin,As cha nel shin,,68.02,69.67,asr,66,68.02,69.67
+02615-s019,Speaker 1,goaill tooilley brick-varrey derrey ny cooish ooilley reaghit,goaill tooilley brick-varrey derrey ny cooish ooilley reaghit,,70.72,75.73,asr,63,70.72,75.73
+02615-s020,Speaker 1,da,da.,,77.05,77.14,asr,67,77.05,77.14
+02615-s021,Speaker 1,t'eh jannoo arganys marish putin erlhiam,"T'eh jannoo arganys marish Putin, erlhiam.",,80.18,83.54,asr,56,80.18,83.54
+02615-s022,Speaker 2,as cre mychione astyr nyn gheiney,As cre mychione astyr nyn gheiney?,,87.22,89.14,asr,49,87.22,89.14
+02615-s023,Speaker 2,vel oo tartan adsyn monney,Vel oo tartan adsyn monney?,,90.25,91.66,asr,55,90.25,91.66
+02615-s024,Speaker 2,cha,Cha,,92.11,92.20,asr,50,92.11,92.20
+02615-s025,Speaker 1,aw ta ram jeu ta,"Aw, ta ram jeu, ta.",,92.12,93.95,asr,76,92.12,93.95
+02615-s026,Speaker 2,ta ta,"Ta, ta",,93.98,94.10,asr,31,93.98,94.10
+02615-s027,Speaker 2,dy liooar liauyr,dy liooar liauyr.,,96.26,97.07,asr,17,96.26,97.07
+02615-s028,Speaker 1,longstack gra dy vel,Longstack gra dy vel,,96.85,98.02,asr,55,96.85,98.02
+02615-s029,Speaker 1,ny fer beggey,ny fer beggey.,,99.04,99.85,asr,64,99.04,99.85
+02615-s030,Speaker 1,she millioonyn jeu ooilley yn aaghter,"She millioonyn jeu, ooilley yn aaghter,",,100.33,104.08,asr,89,100.33,104.08
+02615-s031,Speaker 1,yn ushtey ersooyl ny feallaghyn buirraghtyn,"yn ushtey, ersooyl ny feallaghyn buirraghtyn.",,105.22,108.40,asr,64,105.22,108.40
+02615-s032,Speaker 1,greim er,Greim er,,108.94,109.30,asr,80,108.94,109.30
+02615-s033,Speaker 2,jeh jeh,Jeh jeh.,,109.61,110.33,asr,54,109.61,110.33
+02615-s034,Speaker 2,va ram jeu cooyl runnysvie,Va ram jeu cooyl runnysvie.,,111.73,113.80,asr,68,111.73,113.80
+02615-s035,Speaker 2,va shin geddyn ad son tayrn ad son biteyn,"Va shin geddyn ad son tayrn ad son biteyn,",,114.10,116.65,asr,54,114.10,116.65
+02615-s036,Speaker 2,mie son callig as boddagh ghooinney son bite son y neesht jeu,"mie son callig, as boddagh ghooinney son bite, son y neesht jeu.",,118.05,121.19,asr,65,118.05,121.19
+02615-s037,Speaker 2,oh,Oh,,121.41,121.58,asr,49,121.41,121.58
+02615-s038,Speaker 1,ny feer vooar ta feer liauyr she,"Ny feer vooar, ta feer liauyr, She",,122.88,125.07,asr,51,122.88,125.07
+02615-s039,Speaker 2,correy er y crockane foast bio foast,"Correy er y crockane, foast bio, foast",,127.35,131.13,asr,63,127.35,131.13
+02615-s040,Speaker 2,the as t'ad niau as as v'ad,"the, as t'ad niau, as, as v'ad",,131.29,133.45,asr,71,131.29,133.45
+02615-s041,Speaker 2,ooilley'n ghooinney,ooilley'n ghooinney.,,138.25,139.03,asr,66,138.25,139.03
+02615-s042,Speaker 2,oh v'eh,Oh v'eh,,139.15,139.96,asr,68,139.15,139.96
+02615-s043,Speaker 2,aynshen,"aynshen,",,144.13,144.43,asr,16,144.13,144.43
+02615-s044,Speaker 2,well,well,,148.09,148.21,asr,36,148.09,148.21
+02615-s045,Speaker 1,shen echey as c'red v'ou kiaull ny charrey nagh vel,"Shen echey, As c'red v'ou kiaull ny charrey nagh vel?",,154.56,158.07,asr,80,154.56,158.07
+02615-s046,Speaker 2,Oh,Oh,en,160.71,160.83,asr,19,160.71,160.83
+02615-s047,Speaker 2,nish t'eh ny haaue as t'eh ersooyl paart jeh'n vlein,"nish t'eh ny haaue, as t'eh ersooyl paart jeh'n vlein.",,161.93,165.31,asr,60,161.93,165.31
+02615-s048,Speaker 2,ta sorch dy vanna mooar echey,Ta sorch dy vanna mooar echey.,,166.28,168.22,asr,63,166.28,168.22
+02615-s049,Speaker 1,adsyn,Adsyn.,,168.38,168.59,asr,26,168.38,168.59
+02615-s050,Speaker 2,eshyn as cha beg cadley aynshen as goll tooaryssagh ooilley mughane europey thie,"Eshyn as cha beg cadley aynshen, as goll tooaryssagh ooilley mughane Europey thie",,169.16,174.75,asr,66,169.16,174.75
+02615-s051,Speaker 1,t'ee er whilleen,T'ee er whilleen.,,174.85,175.54,asr,36,174.85,175.54
+02615-s052,Speaker 1,oh,Oh,,175.54,175.60,asr,47,175.54,175.60
+02615-s053,Speaker 2,shen eh shen eh,"Shen eh, Shen eh.",,176.21,177.17,asr,66,176.21,177.17
+02615-s054,Speaker 2,shen,Shen.,,179.60,179.72,asr,28,179.60,179.72
+02615-s055,Speaker 1,cha nel traa echey,Cha nel traa echey.,,180.24,181.23,asr,61,180.24,181.23
+02615-s056,Speaker 1,well ta mee glen nish,Well ta mee glen nish.,,181.23,185.43,asr,79,181.23,185.43
+02615-s057,Speaker 1,glen nish,Glen nish.,,186.45,186.96,asr,60,186.45,186.96
+02615-s058,Speaker 1,ta mee kiart son fillym nish,Ta mee kiart son fillym nish.,,187.29,188.64,asr,73,187.29,188.64
+02615-s059,Speaker 1,glen,Glen,,189.90,190.05,asr,23,189.90,190.05
+02615-s060,Speaker 1,lane,lane,,190.84,191.05,asr,28,190.84,191.05
+02615-s061,Speaker 2,lenney,Lenney.,,190.84,191.11,asr,57,190.84,191.11
+02615-s062,Speaker 2,nagh vel mee shickyr,Nagh vel mee shickyr?,,191.17,191.92,asr,34,191.17,191.92
+02615-s063,Speaker 2,as c'red ta ny ben gra,As c'red ta ny ben gra?,,194.35,195.67,asr,73,194.35,195.67
+02615-s064,Speaker 2,ta'n goll erash gys dty hie,Ta'n goll erash gys dty hie?,,195.67,197.98,asr,62,195.67,197.98
+02615-s065,Speaker 2,t'ee gra,T'ee gra.,,198.07,198.43,asr,65,198.07,198.43
+02615-s066,Speaker 2,t'eh geddyn shiu glennit ghooinney,T'eh geddyn shiu glennit ghooinney.,,199.49,201.97,asr,81,199.49,201.97
+02615-s067,Speaker 2,roish t'ou laccal ny heet stiagh sy thie,Roish t'ou laccal ny heet stiagh sy thie.,,202.54,205.16,asr,73,202.54,205.16
+02615-s068,Speaker 2,aye,Aye.,,205.16,205.37,asr,73,205.16,205.37
+02615-s069,Speaker 2,aye,Aye.,,205.37,205.63,asr,80,205.37,205.63
+02615-s070,Speaker 2,t'ou shenn laglagh t'ou smoghrey nish,"T'ou shenn laglagh, T'ou smoghrey nish.",,206.60,209.12,asr,34,206.60,209.12
+02615-s071,Speaker 2,ta ny smoghrey nish,Ta ny smoghrey nish.,,209.33,211.13,asr,42,209.33,211.13
+02615-s072,Speaker 2,well,"Well,",,214.01,214.16,asr,46,214.01,214.16

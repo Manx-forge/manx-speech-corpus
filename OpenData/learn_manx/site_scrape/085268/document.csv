@@ -1,19 +1,24 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-085268-001,,ayns nuy cheead jeig three-jeig as three-feed hie mee seose gys,"ayns nuy cheead jeig, three-jeig as three-feed, hie mee seose gys",0.22,4.87,asr,85,0.01,5.06
-085268-002,,glionchiass son meeteil rish ned maddrell,Glionchiass son meeteil rish Ned Maddrell.,5.44,8.92,asr,87,5.23,9.17
-085268-003,,va mish ben echey,"Va mish ben echey,",10.06,13.99,asr,90,9.85,14.15
-085268-004,,as va ish haink ish dy ve my huyr,"as va ish, haink ish dy ve my huyr",14.71,18.58,asr,79,14.50,18.80
-085268-005,,yn sleih as lewis crellin ayn as hie shin lesh shilley er yn dooinney hene,"yn sleih as Lewis Crellin ayn, as hie shin lesh shilley er yn dooinney hene,",19.21,26.35,asr,93,18.97,26.54
-085268-006,,as v'ee beaghey ayns thie ayns shen,as v'ee beaghey ayns thie ayns shen,26.89,30.07,asr,80,26.68,30.26
-085268-007,,marish,marish,32.20,32.56,asr,92,30.52,33.05
-085268-008,,cummal thie er y hon,"cummal thie er y hon,",36.91,38.41,asr,90,34.27,38.60
-085268-009,,as va shin prowal loayrt rishyn as,as va shin prowal loayrt rishyn as,39.07,41.86,asr,91,38.83,42.02
-085268-010,,goaill gaelg veihsyn as va,"goaill Gaelg veihsyn. As va,",42.97,46.03,asr,71,42.73,46.07
-085268-011,,va mish my hie er yn aasag as va,"va mish my hie er yn aasag, as va",46.99,49.54,asr,78,46.75,49.64
-085268-012,,my hie eddyr mish as ned,"my hie eddyr mish as Ned,",50.44,53.17,asr,93,50.23,53.39
-085268-013,,as cha row monney gaelg ec nigel as v'eh gra red ennagh ny gra she son va'n,"as cha row monney Gaelg ec Nigel as v'eh gra, red ennagh ny gra, She, son va'n,",53.92,60.16,asr,90,53.71,60.35
-085268-014,,cha noddym gra veg,"cha noddym gra veg,",62.08,63.10,asr,82,60.76,63.29
-085268-015,,as va mee loayrt rish ned ayn agh atreih,"as va mee loayrt rish Ned ayn, agh atreih.",63.79,68.05,asr,93,63.61,68.27
-085268-016,,cre yiarragh oo son far chleaysh echey aghterbee as cha row yn chleaysh echey gobbraghey dy liooar gobbraghey dy,"Cre yiarragh oo son far chleaysh echey? Aghterbee, as cha row yn chleaysh echey gobbraghey dy liooar, gobbraghey dy,",70.15,78.82,asr,84,69.91,79.04
-085268-017,,cha row mee gobbraghey er chor erbee as va shin ooilley jus nyn soie mygeayrt,cha row mee gobbraghey er chor erbee. As va shin ooilley jus nyn soie mygeayrt,79.18,83.71,asr,91,79.18,83.90
-085268-018,,stoo gollrish shen agh ny-yeih shen as ooilliu my hatnys mooar orrym meeteil rish yn dooinney,stoo gollrish shen. Agh ny-yeih shen as ooilliu. My hatnys mooar orrym meeteil rish yn dooinney,86.38,92.77,asr,92,86.14,92.99
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+085268-s001,,ayns nuy cheead jeig three-jeig as three-feed hie mee seose gys glionchiass son dy meeteil rish ned maddrell,"ayns nuy cheead jeig, three-jeig as three-feed, hie mee seose gys Glionchiass son dy meeteil rish Ned Maddrell.",,0.21,8.94,asr,90,0.21,8.94
+085268-s002,,va mish,Va mish,,10.05,10.83,asr,96,10.05,10.83
+085268-s003,,ben echey as va ish well haink ish dy ve my huyr ayns sleih myr yiarragh oo,"ben echey, as va ish, well haink ish dy ve my huyr ayns sleih myr yiarragh oo,",,13.23,20.58,asr,87,13.23,20.58
+085268-s004,,as lewis crellin,as Lewis Crellin.,mixed,21.40,22.51,asr,97,21.40,22.51
+085268-s005,,as hie shin lesh shilley er yn dooinney hene as v'eh baghey,"As hie shin lesh shilley er yn dooinney hene, as v'eh baghey",,23.65,27.67,asr,92,23.65,27.67
+085268-s006,,ayns thie ayns shen ec glion chiass marish,ayns thie ayns shen ec Glion Chiass marish,,28.76,32.90,asr,87,28.76,32.90
+085268-s007,,mooinjer jehsyn as mish cummal thie er y hon,"mooinjer jehsyn, as mish cummal thie er y hon,",,34.46,38.39,asr,92,34.46,38.39
+085268-s008,,as va shin prowal loayrt rishyn as,as va shin prowal loayrt rishyn as,,39.06,41.85,asr,94,39.06,41.85
+085268-s009,,goaill gaelg veihsyn,goaill Gaelg veihsyn.,,42.97,45.49,asr,74,42.97,45.49
+085268-s010,,as va,"As va,",,45.70,46.03,asr,69,45.70,46.03
+085268-s011,,va mish my hie er yn aasag,"va mish my hie er yn aasag,",,46.99,48.49,asr,73,46.99,48.49
+085268-s012,,as va my hie eddyr mish as ned,"as va, my hie eddyr mish as Ned,",,49.21,53.20,asr,95,49.21,53.20
+085268-s013,,as cha row monney gaelg ec nigel as v'eh gra,"as cha row monney Gaelg ec Nigel as v'eh gra,",,53.92,56.74,asr,83,53.92,56.74
+085268-s014,,abbyr red ennagh ny gra,"Abbyr red ennagh ny gra,",,57.34,59.32,asr,90,57.34,59.32
+085268-s015,,ghooinney,ghooinney.,,60.97,61.39,asr,95,60.97,61.39
+085268-s016,,cha noddym gra veg,"Cha noddym gra veg,",,62.08,63.10,asr,96,62.08,63.10
+085268-s017,,as va mee loayrt rish ned,as va mee loayrt rish Ned,,63.80,65.33,asr,89,63.80,65.33
+085268-s018,,ayn agh atreih va sorch dy,"ayn, Agh atreih, va sorch dy",,66.65,69.14,asr,84,66.65,69.14
+085268-s019,,cre yiarragh oo son hearing eh gliggar farchlesh echey,cre yiarragh oo son hearing eh gliggar farchlesh echey.,,70.13,74.42,asr,82,70.13,74.42
+085268-s020,,aghterbee as cha row yn farchlesh echey gobbraghey dy liooar gobbraghey dy kiart,"Aghterbee, as cha row yn farchlesh echey gobbraghey dy liooar, gobbraghey dy kiart.",,74.42,79.31,asr,90,74.42,79.31
+085268-s021,,cha row mee gobbraghey er chor erbee as va shin ooilley jus nyn soie mygeayrt gra,"Cha row mee gobbraghey er chor erbee, as va shin ooilley jus nyn soie mygeayrt gra",,79.31,83.87,asr,94,79.31,83.87
+085268-s022,,as stoo gollrish shen,as stoo gollrish shen.,,86.33,87.41,asr,92,86.33,87.41
+085268-s023,,agh ny-yeih shen as ooilliu my hatnys mooar orrym meeteil rish yn dooinney,"Agh ny-yeih shen as ooilliu, my hatnys mooar orrym meeteil rish yn dooinney",,87.53,92.75,asr,89,87.53,92.75

@@ -1,18 +1,22 @@
 Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-084052-001,,vel bee fys ec paart dy leih mee kionn yn,"Vel? Bee fys ec paart dy leih mee kionn yn,",0.64,2.80,asr,89,0.40,2.99
-084052-002,,va mish as my caarjyn va shen,va mish as my caarjyn va shen,3.88,6.40,asr,93,3.67,6.62
-084052-003,,as e vraar pablo as illiam y kelly ayns thie oast,"as e vraar, Pablo as Illiam y Kelly ayns thie oast",8.80,14.35,asr,90,8.62,14.51
-084052-004,,yn thie bane ayns purt ny hinshey shen ymmodee bleeantyn er dy henney nish,"yn Thie Bane ayns Purt ny Hinshey, shen ymmodee bleeantyn er dy henney nish,",15.07,19.24,asr,96,14.89,19.43
-084052-005,,as va'n fer yn thie yn oasteyr cha row eh coontey monney jeh shinyn,as va'n fer yn thie yn oasteyr. Cha row eh coontey monney jeh shinyn,20.38,26.59,asr,94,20.17,26.81
-084052-006,,loayrt ass gaelg as dooyrt eh,"loayrt ass Gaelg, as dooyrt eh,",27.37,29.65,asr,84,27.13,30.05
-084052-007,,ersooyl magh ass shoh as vrie shin,"ersooyl magh ass shoh, as vrie shin,",31.27,35.68,asr,95,31.06,35.84
-084052-008,,cre'n fa as dooyrt eh,cre'n fa? As dooyrt eh,36.49,39.10,asr,94,36.28,39.26
-084052-009,,loayrt ass yn chengey shen as cha row fys aym eer nish my va fys echey dy row shin loayrt ass gaelg ny as,"loayrt ass yn chengey shen, as cha row fys aym eer nish, my va fys echey dy row shin loayrt ass Gaelg ny as",39.76,48.16,asr,95,39.55,48.32
-084052-010,,germaanish ny chengey elley,Germaanish ny chengey elley.,48.70,51.28,asr,81,48.49,51.50
-084052-011,,ansherbee hie shin magh ass dyn boirey,"Ansherbee, hie shin magh ass dyn boirey",52.06,54.88,asr,94,51.85,55.10
-084052-012,,oc screeu shinyn dys ny,oc. Screeu shinyn dys ny,55.84,58.21,asr,93,55.63,58.61
-084052-013,,pabyryn naight mychione yn slane cooish,pabyryn naight mychione yn slane cooish,59.20,62.08,asr,92,58.99,62.27
-084052-014,,as v'eh feer aitt,"as v'eh feer aitt,",62.59,64.81,asr,64,62.38,65.00
-084052-015,,er lhiam dy row eh ayns yn pabyrnaight sostnagh va shen yn telegraph ny'n lheid myr shen mychione yn,"Er lhiam dy row eh ayns yn pabyrnaight Sostnagh. Va shen yn telegraph ny'n lheid myr shen mychione yn,",65.71,73.45,asr,87,65.47,73.46
-084052-016,,yn traa va shin ceauit magh ass thie oast son loayrt ass y ghaelg,"yn traa va shin ceauit magh ass thie oast son loayrt ass y Ghaelg,",73.90,77.89,asr,95,73.66,78.08
-084052-017,,agh booise da jee cha nod oo ve ceaut magh ny laghyn shoh son yn un red,Agh booise da Jee cha nod oo ve ceaut magh ny laghyn shoh son yn un red,78.58,83.41,asr,95,78.34,83.63
+084052-s001,,vel,Vel?,0.62,0.80,asr,72,0.62,0.80
+084052-s002,,bee fys ec paart dy leih mee kione yn traa va mish as my caarjyn va shen,Bee fys ec paart dy leih mee Kione yn traa va mish as my caarjyn va shen.,0.80,6.41,asr,91,0.80,6.41
+084052-s003,,maayl bolton as e vraar paayl,"Maayl Bolton as e vraar, Paayl",7.55,10.01,asr,58,7.55,10.01
+084052-s004,,as illiam y kelly ayns thie-oast yn thie bane ayns purt ny hinshey shen ymmodee bleeantyn er dy henney nish,"as Illiam y Kelly ayns thie-oast yn Thie Bane ayns Purt ny Hinshey, shen ymmodee bleeantyn er dy henney nish,",10.85,19.21,asr,94,10.85,19.21
+084052-s005,,as va'n,as va'n,20.39,21.77,asr,93,20.39,21.77
+084052-s006,,fer yn thie yn oasteyr,fer yn thie yn oasteyr.,23.07,24.75,asr,93,23.07,24.75
+084052-s007,,cha row eh coontey monney jeh shinyn,Cha row eh coontey monney jeh shinyn,24.78,26.55,asr,95,24.78,26.55
+084052-s008,,loayrt ass gaelg as dooyrt eh,"loayrt ass Gaelg, as dooyrt eh",27.37,29.65,asr,73,27.37,29.65
+084052-s009,,ersooyl magh ass shoh,"ersooyl magh ass shoh,",31.25,32.96,asr,93,31.25,32.96
+084052-s010,,as vrie shin cre'n fa,"as vrie shin, cre'n fa?",34.19,37.10,asr,90,34.19,37.10
+084052-s011,,as dooyrt eh loayrt ass yn chengey shen as cha row fys aym eer nish,"As dooyrt eh loayrt ass yn chengey shen, as cha row fys aym eer nish,",38.35,44.68,asr,96,38.35,44.68
+084052-s012,,my va fys echey dy row shin loayrt ass gaelg ny as germaanish ny chengey elley,my va fys echey dy row shin loayrt ass Gaelg ny as Germaanish ny chengey elley.,44.74,51.28,asr,95,44.74,51.28
+084052-s013,,ansherbee hie shin magh ass dyn boirey,"Ansherbee, hie shin magh ass dyn boirey",52.06,54.88,asr,95,52.06,54.88
+084052-s014,,oc,oc.,55.83,56.19,asr,86,55.83,56.19
+084052-s015,,screeu shinyn dys ny,Screeu shinyn dys ny,56.19,58.20,asr,96,56.19,58.20
+084052-s016,,pabyryn naight mychione yn slane cooish as v'eh eer,pabyryn naight mychione yn slane cooish as v'eh eer,59.22,63.51,asr,96,59.22,63.51
+084052-s017,,art ayns er lhiam dy row eh ayns yn,art ayns er lhiam dy row eh ayns yn,64.34,66.98,asr,83,64.34,66.98
+084052-s018,,pabyrnaight sostnagh,pabyrnaight Sostnagh.,69.07,70.48,asr,92,69.07,70.48
+084052-s019,,va shen yn chellegraf ny'n lheid myr shen mychione yn traa va shin ceauit magh ass thie oast son loayrt ass y ghaelg,Va shen yn chellegraf ny'n lheid myr shen mychione yn traa va shin ceauit magh ass thie oast son loayrt ass y Ghaelg.,70.48,77.89,asr,96,70.48,77.89
+084052-s020,,agh,Agh,78.58,78.85,asr,95,78.58,78.85
+084052-s021,,bwooise da jee cha nod oo ve ceaut magh ny laghyn shoh son yn un red,bwooise da Jee cha nod oo ve ceaut magh ny laghyn shoh son yn un red,79.61,83.42,asr,94,79.61,83.42

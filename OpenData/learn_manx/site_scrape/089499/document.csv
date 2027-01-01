@@ -1,14 +1,20 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-089499-001,,dunveryssyn yn tooder folley queig as feed,"dunveryssyn yn tooder folley, Queig as feed.",0.25,3.52,asr,95,0.01,3.71
-089499-002,,haink victoria dy ve ny h-inneen aalin as stoamey,Haink Victoria dy ve ny h-inneen aalin as stoamey,4.63,7.75,asr,93,4.39,7.97
-089499-003,,lesh folt fynn as sooillyn gorrym,lesh folt fynn as sooillyn gorrym.,8.29,10.39,asr,78,8.08,10.58
-089499-004,,dy jeeragh gollrish y voir eck veagh sleih gra,"Dy jeeragh gollrish y voir eck, veagh sleih gra.",11.89,14.71,asr,89,11.68,14.90
-089499-005,,she leighder nish va gobbragh ayns straid athol ayns doolish,She leighder nish va gobbragh ayns Straid Athol ayns Doolish.,15.58,19.69,asr,90,15.37,19.91
-089499-006,,mennick dy liooar va amy briaght jee nagh bare lhiat ve gobbraghey hoal ayns lunnin,"Mennick dy liooar, va Amy briaght jee nagh bare lhiat ve gobbraghey hoal ayns Lunnin.",20.92,25.75,asr,95,20.71,26.00
-089499-007,,inneen laccal shen cha dod mee toiggal eh,"Inneen laccal shen, cha dod mee toiggal eh.",27.79,30.73,asr,90,27.58,30.95
-089499-008,,v'eh taitnyssagh dy liooar ceau paart dy hraa ayns mannin agh she ellan beg v'ayn,"V'eh taitnyssagh dy liooar ceau paart dy hraa ayns Mannin, agh she Ellan beg v'ayn",31.57,36.58,asr,94,31.33,36.77
-089499-009,,lesh cummaltee va coon dy liooar ayns ny aignaghyn oc kuse jeu,"lesh cummaltee. Va coon dy liooar ayns ny aignaghyn oc, kuse jeu,",37.12,41.56,asr,96,36.91,41.78
-089499-010,,but scapail mennick dy liooar va amy smooinaghtyn,"but scapail. Mennick dy liooar, va Amy smooinaghtyn",43.09,45.85,asr,88,43.09,46.07
-089499-011,,dy obbraghey as cummal ayns lunnin v'eh erskyn credjal dy jarroo,dy obbraghey as cummal ayns Lunnin. V'eh erskyn credjal dy jarroo.,47.89,51.73,asr,94,47.71,51.95
-089499-012,,dy dooghyssagh va askell jeant bwooiagh dy row victoria lhiantyn rish mannin,"Dy dooghyssagh, va askell jeant bwooiagh dy row Victoria lhiantyn rish Mannin.",53.08,57.13,asr,92,52.84,57.35
-089499-013,,t'ee dree agglagh ayns lunnin veagh eh gra,T'ee dree agglagh ayns Lunnin. Veagh eh gra,57.88,60.19,asr,86,57.64,60.44
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+089499-s001,,dunveryssyn yn tooder folley,dunveryssyn yn tooder folley,,0.27,1.77,asr,87,0.27,1.77
+089499-s002,,and queig as feed,And queig as feed.,mixed,2.38,3.52,asr,96,2.38,3.52
+089499-s003,,haink victoria dy ve ny h-inneen aalin as stoamey lesh folt fynn as sooillyn gorrym,Haink Victoria dy ve ny h-inneen aalin as stoamey lesh folt fynn as sooillyn gorrym.,,4.64,10.40,asr,91,4.64,10.40
+089499-s004,,dy jeeragh gollrish y voir eck veagh sleih gra,"Dy jeeragh gollrish y voir eck, veagh sleih gra.",,11.89,14.71,asr,90,11.89,14.71
+089499-s005,,she leighder nish va gobbragh ayns straid athol ayns doolish,She leighder nish va gobbragh ayns Straid Athol ayns Doolish.,,15.59,19.70,asr,93,15.59,19.70
+089499-s006,,mennick dy liooar,Mennick dy liooar.,,20.92,21.64,asr,94,20.92,21.64
+089499-s007,,va amy briaght jee nagh bare lhiat ve gobbraghey hoal ayns lunnin,"Va Amy briaght jee nagh bare lhiat ve gobbraghey hoal ayns Lunnin,",,21.64,25.75,asr,96,21.64,25.75
+089499-s008,,agh cha row yn inneen laccal shen,agh cha row yn inneen laccal shen.,,27.15,28.86,asr,87,27.15,28.86
+089499-s009,,cha dod amy toiggal eh,Cha dod Amy toiggal eh.,,29.48,30.74,asr,92,29.48,30.74
+089499-s010,,v'eh taitnyssagh dy liooar ceau paart dy hraa ayns mannin agh she ellan beg v'ayn lesh cummaltee,"V'eh taitnyssagh dy liooar ceau paart dy hraa ayns Mannin, agh she Ellan beg v'ayn lesh cummaltee.",,31.58,37.85,asr,96,31.58,37.85
+089499-s011,,va coon dy liooar ayns ny aignaghyn oc,Va coon dy liooar ayns ny aignaghyn oc.,,37.85,40.52,asr,97,37.85,40.52
+089499-s012,,kuse jeu,"Kuse jeu,",,40.94,41.57,asr,97,40.94,41.57
+089499-s013,,v'eh ort scapail mennick dy liooar,v'eh ort scapail mennick dy liooar.,,42.91,44.59,asr,92,42.91,44.59
+089499-s014,,va amy smooinaghtyn,Va Amy smooinaghtyn,,44.74,45.85,asr,88,44.74,45.85
+089499-s015,,as shenn caa dy obbraghey as cummal ayns lunnin,as shenn caa dy obbraghey as cummal ayns Lunnin.,,46.80,49.47,asr,88,46.80,49.47
+089499-s016,,v'ee erskyn credjal dy jarroo,"V'ee erskyn credjal, Dy jarroo,",,50.01,51.74,asr,92,50.01,51.74
+089499-s017,,ta dooghyssagh va askell jeant bwooiagh dy row victoria lhiantyn rish mannin,"ta dooghyssagh, va askell jeant bwooiagh dy row Victoria lhiantyn rish Mannin.",,53.05,57.13,asr,94,53.05,57.13
+089499-s018,,t'ee dree agglagh ayns lunnin,T'ee dree agglagh ayns Lunnin.,,57.88,59.32,asr,93,57.88,59.32
+089499-s019,,veagh eh gra,Veagh eh gra,,59.47,60.19,asr,89,59.47,60.19

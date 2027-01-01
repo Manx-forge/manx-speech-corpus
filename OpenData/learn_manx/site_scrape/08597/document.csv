@@ -1,25 +1,45 @@
-Segment,Speaker,Manx,Punctuated,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-08597-001,,lessoon hoght-jeig as daeed mee,lessoon hoght-jeig as daeed mee.,0.28,6.31,asr,96,0.07,6.53
-08597-002,,ooh eh ee,"Ooh, eh, ee",7.51,10.84,asr,82,7.27,11.09
-08597-003,,shin shiu,shin shiu,12.16,14.38,asr,82,11.95,14.60
-08597-004,,ad nane,"ad. Nane,",15.52,17.80,asr,84,15.31,18.02
-08597-005,,ta mee fakin cha nel mee fakin,"ta mee fakin, Cha nel mee fakin.",19.45,21.94,asr,96,19.24,22.16
-08597-006,,honnick mee nagh oo,Honnick mee. Nagh oo,22.75,24.85,asr,92,22.54,25.04
-08597-007,,my chlagh oo cha naik mee,my chlagh oo? Cha naik mee.,25.75,28.03,asr,88,25.54,28.25
-08597-008,,nagh vaik oo shin ayns shoh nagh vaik oo shin ayns shen,Nagh vaik oo shin ayns shoh? Nagh vaik oo shin ayns shen?,30.55,34.06,asr,90,30.31,34.28
-08597-009,,nagh vaik oo shin mooie ny cooishyn sthie,Nagh vaik oo shin mooie ny cooishyn sthie?,35.17,38.50,asr,82,34.93,38.75
-08597-010,,nagh vaik oo shin heose nagh vaik oo shin,Nagh vaik oo shin heose? Nagh vaik oo shin?,39.43,42.34,asr,89,39.19,42.56
-08597-011,,ta mee fakin ad ayns shoh nish cha nel mee fakin oo ro vennick nish,Ta mee fakin ad ayns shoh nish. Cha nel mee fakin oo ro vennick nish.,45.52,50.47,asr,95,45.28,50.69
-08597-012,,honnick ny paitchyn oo ayns shen jea,Honnick ny paitchyn oo ayns shen jea.,52.12,54.10,asr,94,51.91,54.32
-08597-013,,nagh row ish ayns shoh cha naik mee shiu,"Nagh row ish ayns shoh? Cha naik mee shiu,",55.99,59.17,asr,93,55.78,59.39
-08597-014,,honnick shiu ad foddey er dy henney treisht,Honnick shiu ad foddey er dy henney. Treisht.,61.09,65.23,asr,89,60.85,65.45
-08597-015,,ta treisht aym dty vac,"Ta treisht aym dty vac,",66.28,68.80,asr,92,66.07,68.99
-08597-016,,nagh vaik paitchyn beggey,nagh vaik paitchyn beggey,70.33,73.30,asr,92,70.12,73.52
-08597-017,,yn billey er yn villey,yn billey er yn villey,74.44,76.66,asr,95,74.23,76.88
-08597-018,,edyr nagh insh da,edyr. Nagh insh da,77.65,79.75,asr,86,77.44,79.97
-08597-019,,three glim nagh oo hene as juan heose er yn villey sy gharey vummig,three glim nagh oo hene as Juan heose er yn villey sy gharey vummig.,82.99,88.72,asr,91,82.78,88.91
-08597-020,,honnick mee shiu dy jarroo ta treisht aym nagh vaik jishag jiu,"Honnick mee shiu, dy jarroo, Ta treisht aym nagh vaik jishag jiu.",89.92,93.46,asr,93,89.71,93.71
-08597-021,,cre'n fa vummig er y fa nagh mie lesh paitchyn baatey goll seose er yn villey shen,Cre'n fa Vummig? Er y fa nagh mie lesh paitchyn baatey goll seose er yn villey shen.,94.09,99.94,asr,96,93.85,100.16
-08597-022,,cha nel mee smooinaghtyn dy nagh eh shen ansherbee,"Cha nel mee smooinaghtyn dy nagh eh shen. Ansherbee,",101.98,104.44,asr,92,101.77,104.66
-08597-023,,s'mie shen agh cha mie lhiam shiu goll seose er yn villey edyr,"s'mie shen, agh cha mie lhiam shiu goll seose er yn villey edyr.",105.43,109.09,asr,92,105.22,109.31
-08597-024,,ta jishag cheet nish nagh insh da,Ta jishag cheet nish. Nagh insh da,110.14,112.30,asr,94,109.90,112.49
+Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+08597-s001,,lessoon hoght-jeig as daeed,lessoon hoght-jeig as daeed.,,0.30,1.86,asr,96,0.30,1.86
+08597-s002,,Lesson fifty years,Lesson fifty years,en,3.17,4.22,asr,34,3.17,4.22
+08597-s003,,mee,mee,,5.85,6.27,asr,80,5.85,6.27
+08597-s004,,oo,oo.,,7.52,7.85,asr,34,7.52,7.85
+08597-s005,,oie,Oie,,10.51,10.81,asr,73,10.51,10.81
+08597-s006,,shin,shin,,12.18,12.66,asr,59,12.18,12.66
+08597-s007,,shiu,shiu,,13.94,14.36,asr,92,13.94,14.36
+08597-s008,,ad,ad.,,15.52,15.82,asr,93,15.52,15.82
+08597-s009,,nane,Nane,,17.18,17.80,asr,93,17.18,17.80
+08597-s010,,ta mee fakin cha nel mee fakin,"ta mee fakin, Cha nel mee fakin.",,19.44,21.93,asr,97,19.44,21.93
+08597-s011,,honnick mee,Honnick mee.,,22.77,23.30,asr,96,22.77,23.30
+08597-s012,,nagh oo,"Nagh oo,",,24.40,24.85,asr,83,24.40,24.85
+08597-s013,,nagh vaik oo,nagh vaik oo?,,25.77,26.34,asr,52,25.77,26.34
+08597-s014,,cha naik mee,Cha naik mee.,,27.46,28.03,asr,57,27.46,28.03
+08597-s015,,nagh vaik oo shin ayns shoh,Nagh vaik oo shin ayns shoh?,,30.52,31.75,asr,94,30.52,31.75
+08597-s016,,nagh vaik oo shin ayns shen,Nagh vaik oo shin ayns shen?,,32.87,34.07,asr,95,32.87,34.07
+08597-s017,,nagh vaik oo shin mooie,Nagh vaik oo shin mooie?,,35.15,36.26,asr,94,35.15,36.26
+08597-s018,,nagh vaik oo shin sthie,Nagh vaik oo shin sthie?,,37.29,38.52,asr,90,37.29,38.52
+08597-s019,,nagh vaik oo shin heose,Nagh vaik oo shin heose?,,39.43,40.69,asr,64,39.43,40.69
+08597-s020,,nagh vaik oo shin sheese,Nagh vaik oo shin sheese?,,41.59,42.79,asr,51,41.59,42.79
+08597-s021,,ta mee fakin ad ayns shoh nish,Ta mee fakin ad ayns shoh nish.,,45.51,47.19,asr,96,45.51,47.19
+08597-s022,,cha nel mee fakin oo ro vennick nish,Cha nel mee fakin oo ro vennick nish.,,48.52,50.50,asr,95,48.52,50.50
+08597-s023,,honnick ny paitchyn oo ayns shen jea,Honnick ny paitchyn oo ayns shen jea.,,52.13,54.08,asr,93,52.13,54.08
+08597-s024,,nagh row ish ayns shoh,Nagh row ish ayns shoh?,,55.99,57.07,asr,94,55.99,57.07
+08597-s025,,cha naik mee shiu,"Cha naik mee shiu,",,58.39,59.17,asr,82,58.39,59.17
+08597-s026,,honnick shiu ad foddey er dy henney,Honnick shiu ad foddey er dy henney.,,61.09,62.59,asr,93,61.09,62.59
+08597-s027,,treisht,Treisht,,64.63,65.23,asr,46,64.63,65.23
+08597-s028,,ta treisht aym,ta treisht aym,,66.28,67.33,asr,95,66.28,67.33
+08597-s029,,dty vac aym,dty vac aym,,68.40,69.30,asr,65,68.40,69.30
+08597-s030,,nagh vaik yn,nagh vaik yn,,70.35,71.31,asr,79,70.35,71.31
+08597-s031,,paitchyn beggey,paitchyn beggey,,72.34,73.30,asr,62,72.34,73.30
+08597-s032,,yn billey,yn billey,,74.45,75.11,asr,88,74.45,75.11
+08597-s033,,er yn villey,er yn villey,,75.98,76.67,asr,90,75.98,76.67
+08597-s034,,edyr,edyr.,,77.66,77.92,asr,45,77.66,77.92
+08597-s035,,nagh insh da,Nagh insh da,,78.97,79.75,asr,96,78.97,79.75
+08597-s036,,Tree Climbing,Tree Climbing,en,82.97,83.81,asr,,82.97,83.81
+08597-s037,,nagh oo hene as juan heose er yn villey sy ghareyvummig,nagh oo hene as Juan heose er yn villey sy ghareyvummig.,,85.60,88.72,asr,85,85.60,88.72
+08597-s038,,honnick mee shiu dy jarroo ta treisht aym nagh vaik jishag jiu,"Honnick mee shiu, dy jarroo, Ta treisht aym nagh vaik jishag jiu.",,89.93,93.47,asr,94,89.93,93.47
+08597-s039,,cre'n fa vummig,Cre'n fa vummig?,,94.06,95.02,asr,96,94.06,95.02
+08597-s040,,er y fa nagh mie lesh paitchyn baatey goll seose er yn villey shen,Er y fa nagh mie lesh paitchyn baatey goll seose er yn villey shen.,,96.03,99.93,asr,96,96.03,99.93
+08597-s041,,cha nel mee smooinaghtyn dy nagh eh shen,Cha nel mee smooinaghtyn dy nagh eh shen.,,101.99,103.88,asr,92,101.99,103.88
+08597-s042,,ansherbee,"Ansherbee,",,103.88,104.42,asr,96,103.88,104.42
+08597-s043,,s'mie shen agh cha mie lhiam shiu er gholl seose er yn villey edyr,"s'mie shen, agh cha mie lhiam shiu er gholl seose er yn villey edyr.",,105.44,109.09,asr,93,105.44,109.09
+08597-s044,,ta jishag cheet nish nagh insh da,Ta jishag cheet nish nagh insh da,,110.12,112.28,asr,93,110.12,112.28
