@@ -1,0 +1,19 @@
+{
+  "ident": "speech-09370",
+  "name": "Abbyr Shen Reesht - Say That Again 11ed Jerrey Fouyir - 2026 - October 11th",
+  "createdCircaStart": "2026-10-11",
+  "createdCircaEnd": "2026-10-11",
+  "source": "https://www.manxradio.com/podcasts/abbyr-shen-reesht-say-that-again1/episode/abbyr-shen-reesht-say-that-again-11ed-jerrey-fouyir-2026-october-11th/",
+  "platform": "manx_radio",
+  "domain": "podcast",
+  "resource_id": "09370",
+  "origin": "asr",
+  "asr_model": "Whisper large-v3 fine-tuned (unfreeze_top12), n-best rescored with TDNN + KenLM (P3b)",
+  "confidence_model": "2026-12-30 Loayr+interviews",
+  "aligner": "timestamper",
+  "duration": 2032.0,
+  "deep_link": "https://episodes.captivate.fm/episode/6b3ed6ac-8d23-4421-a5a3-128a10de5784.mp3#t={t}",
+  "alt_urls": [],
+  "link_status": "ok",
+  "punctuation_model": "manx-punctuation 2026-12-30"
+}

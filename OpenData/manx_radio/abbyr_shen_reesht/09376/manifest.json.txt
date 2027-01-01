@@ -1,0 +1,19 @@
+{
+  "ident": "speech-09376",
+  "name": "Abbyr Shen Reesht - Say That Again 22ah Mee Houney - 2026 - November 22nd",
+  "createdCircaStart": "2026-11-22",
+  "createdCircaEnd": "2026-11-22",
+  "source": "https://www.manxradio.com/podcasts/abbyr-shen-reesht-say-that-again1/episode/abbyr-shen-reesht-say-that-again-22ah-mee-houney-2026-november-22nd/",
+  "platform": "manx_radio",
+  "domain": "podcast",
+  "resource_id": "09376",
+  "origin": "asr",
+  "asr_model": "Whisper large-v3 fine-tuned (unfreeze_top12), n-best rescored with TDNN + KenLM (P3b)",
+  "confidence_model": "2026-12-30 Loayr+interviews",
+  "aligner": "timestamper",
+  "duration": 2032.0,
+  "deep_link": "https://episodes.captivate.fm/episode/a1dad1d8-e22d-4e71-8708-e1cddd8228fb.mp3#t={t}",
+  "alt_urls": [],
+  "link_status": "ok",
+  "punctuation_model": "manx-punctuation 2026-12-30"
+}

@@ -1,0 +1,19 @@
+{
+  "ident": "speech-09378",
+  "name": "Abbyr Shen Reesht - Say That Again 6oo Mee ny Nollick - 2026 - December 6th",
+  "createdCircaStart": "2026-12-06",
+  "createdCircaEnd": "2026-12-06",
+  "source": "https://www.manxradio.com/podcasts/abbyr-shen-reesht-say-that-again1/episode/abbyr-shen-reesht-say-that-again-6oo-mee-ny-nollick-2026-december-6th/",
+  "platform": "manx_radio",
+  "domain": "podcast",
+  "resource_id": "09378",
+  "origin": "asr",
+  "asr_model": "Whisper large-v3 fine-tuned (unfreeze_top12), n-best rescored with TDNN + KenLM (P3b)",
+  "confidence_model": "2026-12-30 Loayr+interviews",
+  "aligner": "timestamper",
+  "duration": 1732.0,
+  "deep_link": "https://episodes.captivate.fm/episode/49f86d24-9656-4c52-8470-ca59f92c32a0.mp3#t={t}",
+  "alt_urls": [],
+  "link_status": "ok",
+  "punctuation_model": "manx-punctuation 2026-12-30"
+}
