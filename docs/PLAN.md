@@ -8,8 +8,8 @@ Step 2 (punctuation) was accepted and merged on 2026-12-30 (D116, D117).
 Step 3 (confidence) was accepted and merged on 2026-12-30 (D118–D133): results in `reports/confidence.md`. Still open: the Manx text
 of the site's note on confidence (`confidenceText.ts` in the fork), and whether pairs such as *cabbyl*/*cabbil* are spelling variants.
 **Now:** Step 4, better transcripts (D134–D159). The AI transcripts of all 1,541 recordings were accepted and published on 2027-01-01 (Chris),
-with the site and the monthly job, which now uses `turns.py`. Left in Step 4: the human transcripts with more than one line (D148), and
-whether to run the Claude pass (D144). `turns/` in the data folder holds every stage; don't change `turns/segments/`, whose lines have published IDs.
+with the site and the monthly job, which now uses `turns.py`. The 280 human transcripts of several lines without English beside them were cut again the same day (D160). Left in Step 4: whether to run the
+Claude pass (D144). `turns/` in the data folder holds every stage; don't change `turns/segments/` or `turns/human/`, whose lines have published IDs.
 The correction tool is Step 5.
 `scripts/punctuate.py` must run after every export (for human text); the monthly job does it. The model is in `models/punctuation/` in the data folder.
 **Waiting on the licence:** PR #3's converted corrections are in `work/step1/corrections/` in the data folder. They stay out of
@@ -287,6 +287,8 @@ phrase). The site hosts no audio, because of storage and licensing.
 | D157 | The standard Whisper's repeats (2027-01-01) | A clip where it repeats itself is decoded again, stopping at the first finished texts (`turns.py steady`), so a correct English sentence is not lost to its own loop. Error rates are unchanged (interviews 58.0%, Loayr 17.2%). |
 | D158 | Step 4 in the files (2027-01-01) | AI segments are numbered `-s001` on, and the check lets AI text be cut anew only when it moves to these. `ManxColumnLanguage` is `en` or `mixed`, or empty for Manx: the text corpus's own column. English words have no confidence, and count in no mean. AI text is punctuated before it is cut, so `punctuate.py` is for human text only. |
 | D159 | Spoken English in search (2027-01-01; carries out D136 and D149) | An English search reads the English and mixed lines of AI transcripts as well as translations. A minimum confidence hides lines that have none, and they rank last. |
+| D160 | Human transcripts of several lines (Chris, 2027-01-01, without sample pages; carries out D148) | `turns.py human` cuts them by speaker and sentence, and no word changes. No speaker labels in recordings under 30 s, in plays whose text names the speakers, or where the lesser of two voices has under a tenth of the words (a reader playing a part). |
+| D161 | AI text not to publish (Chris, 2027-01-01) | `registers/no_transcript.tsv` lists recordings whose AI text is too wrong; the export skips them. |
 
 ## Design
 

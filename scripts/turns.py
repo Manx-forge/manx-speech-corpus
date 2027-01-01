@@ -9,6 +9,8 @@
   turns.py text ID...            rescoring, language, noise -> text/<id>.jsonl
   turns.py align NAME ID...      word times (align.py) -> words/<id>/
   turns.py cut ID...             punctuation, then segments -> segments/<id>.jsonl
+  turns.py human ID...           a human transcript of several lines cut again by speaker and sentence (D148), after `segment`; no word
+                                 changes, and a normalised one gets punctuation -> human/<id>.jsonl
 ID may be @file, a list of them (first column, header "id"), or `new`: every recording that has no transcript and no segments yet. Each stage skips the recordings it has done; delete a file to redo it.
 Everything is under WORK. `segment` needs the whisperx env, the others speechbrain's. The method, the rescoring weights and the
 thresholds are those of the Triskelion transcripts; nothing of that job's audio or text is used (D39).
@@ -834,6 +836,89 @@ def cut(ids):
         print(f"  {rid}: {len(out)} segments from {len(turns)} turns", flush=True)
 
 
+# Human transcripts
+
+def voices(words, turns, least=5):
+    """The speaker of each timed word of a human transcript, from who speaks when. Someone with next to nothing to say, or a lone word inside
+    another's speech, is a mistake, and the lesser of two voices with under a tenth of the words is a reader playing a part; a change of speaker moves up to two words to the end of a sentence or a pause"""
+    def at(a, b):
+        m = (a + b) / 2
+        return min(turns, key=lambda t: max(t["start"] - m, m - t["end"], 0))["speaker"]
+    who = [at(a, b) for _, a, b in words]
+    count = collections.Counter(who)
+    main = count.most_common(1)[0][0]
+    if len(count) == 2 and min(count.values()) < 0.1 * len(who):
+        return [main] * len(who)
+    who = [w if count[w] >= max(least, 0.02 * len(who)) else None for w in who]
+    for i, w in enumerate(who):
+        who[i] = w if w is not None else who[i - 1] if i else next((x for x in who if x is not None), main)
+    for i in range(1, len(who) - 1):
+        if who[i - 1] == who[i + 1] != who[i]:
+            who[i] = who[i - 1]
+    for i in [i for i in range(1, len(who)) if who[i] != who[i - 1]]:
+        def fit(k):
+            return bool(SENT_END.search(words[k - 1][0])) + min(1.0, max(0.0, words[k][1] - words[k - 1][2])) - 0.15 * abs(k - i)
+        k = max((k for k in range(max(1, i - 2), min(len(who), i + 3)) if all(who[j] in (who[i], who[i - 1]) for j in range(min(i, k), max(i, k)))), key=fit)
+        who[min(i, k):max(i, k)] = [who[i - 1] if k > i else who[i]] * abs(k - i)
+    return who
+
+
+def human(ids):
+    left = todo("human", ids)
+    if not left:
+        return
+    os.environ["CUDA_VISIBLE_DEVICES"] = ""
+    sys.path.insert(0, str(DATA / "models/punctuation"))
+    from manx_punctuation import Punctuator
+    from align import ALIGN, recordings, transcript
+    from export import pause_split, read_words
+    model, reg = Punctuator.load(DATA / "models/punctuation"), {}
+    for r in recordings():
+        reg.setdefault(r["id"], r)  # as export.py
+    for rid in left:
+        r, got = reg[rid], read_words(ALIGN / "human" / rid / f"{rid}_words.csv")
+        text, normalised = transcript(r), r["transcript_form"] == "normalised"
+        toks = text.lower().split() if normalised else text.split()
+        assert [w["word"] for w in got] == text.split(), f"{rid}: the aligned words are not the transcript's"
+        words = [tuple(w) for w in timed([(t, w["start"], w["end"]) for t, w in zip(toks, got)], 0.0, float(r["duration_s"] or 0))]
+        named, i = [], 0  # where a play's "Juan: " starts a line
+        for line in text.split("\n"):
+            if re.match(r"\s*[A-Z][\w'’]+( [A-Z][\w'’]+)?:(\s|$)", line):
+                named.append(i)
+            i += len(line.split())
+        turns = [t for t in rows(WORK / "turns" / f"{rid}.jsonl") if t["kind"] == "turn"]
+        named = named if len(named) >= 3 else []
+        who = [1] * len(words) if named or not turns or float(r["duration_s"] or 0) < 30 else voices(words, turns)  # too short to tell voices apart
+        starts = sorted({0, *named, *(i for i in range(1, len(who)) if who[i] != who[i - 1])})
+        blocks = [list(range(a, b)) for a, b in zip(starts, starts[1:] + [len(words)])]
+        if normalised:
+            parts = [p for b in blocks for p in pause_split(b, got)]
+            marked = model.punctuate([" ".join(toks[i] for i in p) for p in parts],
+                                     [[(got[i]["start"], got[i]["end"]) if got[i]["start"] is not None else None for i in p] for p in parts], [])
+            toks = " ".join(marked).split()
+            assert len(toks) == len(words), rid
+            for b, after in zip(blocks, blocks[1:]):  # a new speaker starts a new sentence
+                toks[b[-1]], toks[after[0]] = re.sub(r",$", ".", toks[b[-1]]), toks[after[0]][0].upper() + toks[after[0]][1:]
+
+        def shape(i):
+            """A word as cut_words should see it: dots that trail off or shorten a name do not end a sentence, a mark on its own belongs to its word"""
+            w = toks[i]
+            if re.search(r"(\.\s?){2,}$|…$", w) or not re.search(r"\w", w) and "." in w and "." in (toks[i - 1] if i else "")[-1:] + (toks[i + 1] if i + 1 < len(toks) else "")[:1]:
+                return "x,"
+            if re.fullmatch(r"\W*(\w|Mr|Mrs|Dr|St|Nr)\.", w) or i + 1 < len(toks) and not re.search(r"\w", toks[i + 1]):
+                return "x"
+            return w
+        names = {s: k for k, s in enumerate(dict.fromkeys(who), 1)}
+        out = []
+        for b in blocks:
+            for l in cut_words([(shape(i), *words[i][1:], i) for i in b]):
+                for idx in pause_split([w[3] for w in l], got) if len(l) > 40 else [[w[3] for w in l]]:
+                    out.append({"speaker": names[who[idx[0]]], "start": round(min(words[i][1] for i in idx), 2), "end": round(max(words[i][2] for i in idx), 2),
+                                "words": len(idx), "text": " ".join(toks[i] for i in idx)})
+        save(WORK / "human" / f"{rid}.jsonl", out)
+        print(f"  {rid}: {len(out)} segments, {len(names)} speakers", flush=True)
+
+
 def new():
     return sorted(r["id"] for r in register().values() if r["audio"] and not r["transcript"] and not (WORK / "segments" / f"{r['id']}.jsonl").exists())
 
@@ -851,4 +936,4 @@ if __name__ == "__main__":
     elif stage in ("tdnn", "align"):
         {"tdnn": tdnn, "align": align}[stage](args[0], listed(args[1:]))
     else:
-        {"segment": segment, "decode": decode, "steady": steady, "lid": lid, "text": text, "cut": cut}[stage](listed(args))
+        {"segment": segment, "decode": decode, "steady": steady, "lid": lid, "text": text, "cut": cut, "human": human}[stage](listed(args))

@@ -11,12 +11,12 @@ registers/wrong_audio.tsv lists recordings whose AI segments, up to last_segment
 document.csv: Segment, Speaker, Manx, [Punctuated], [English], [ManxColumnLanguage], SubStart, SubEnd, Origin, Confidence, CutStart,
 CutEnd (English only where a ground-truth source has it, D7: it is a translation; Confidence on ASR lines only; the cut is the
 segment's original one, D76). The language of a line is en or mixed, or empty for Manx (D136): the column Manx holds what was said.
-Punctuated comes from turns.py for ASR text, and from punctuate.py, after the export, for normalised human text.
+Punctuated comes from turns.py for the text it cuts, and from punctuate.py, after the export, for other normalised human text.
 words.csv: line, idx, word, start, end, status (times empty if unaligned), confidence (0-100, ASR words only: the calibrated
 probability that the word is right, D126; none for a word of an English line or of the English recogniser, D149). A line's Confidence is the mean of
 its words' (D119); it says nothing of missing words.
 Normalised human text and Manx and mixed ASR text are lowercased (D6). Lines are the transcript's own lines, Loayr utterances where
-the recording has Loayr English, the segments for ASR (numbered -s001 on, D134), and pause-split chunks of any human line longer than MAXW words.
+the recording has Loayr English, the segments for ASR and for human text that turns.py cut again (numbered -s001 on, D134, D148), and pause-split chunks of any human line longer than MAXW words.
 """
 import csv
 import collections
@@ -196,6 +196,7 @@ def export():
     archived = {r["id"]: r["archive_url"] for r in register if r["archive_url"]}  # D12: check_links.py
     marks = "manx-punctuation " + json.loads(PUNCTUATION.read_text())["version"]
     eng = english({r["id"] for r in recs.values()})
+    unfit = {r["id"] for r in table(REPO / "registers/no_transcript.tsv")}  # the AI text is too wrong to publish
     n = collections.Counter()
     for rid, r in recs.items():
         if (ALIGN / "human" / rid / f"{rid}_words.csv").exists():
@@ -205,7 +206,15 @@ def export():
             lo, hi = 0.0, float(r["duration_s"] or 0) or max((w["end"] or 0) for w in words)
             spans = fill([span(idx, words) for _, _, idx, *_ in lines], lo, hi)
             cuts = [(f"{rid}-{k:03d}", a, b) for k, (a, b) in enumerate(spans, 1)]
-        elif (TURNS / "segments" / f"{rid}.jsonl").exists():
+            if (again := TURNS / "human" / f"{rid}.jsonl").exists():  # cut again by speaker and sentence (D148)
+                segs, lines, spans, cuts, i = [json.loads(l) for l in open(again, encoding="utf-8")], [], [], [], 0
+                for k, s in enumerate(segs, 1):
+                    lines.append((f"Speaker {s['speaker']}" if len({s["speaker"] for s in segs}) > 1 else "", "", list(range(i, i + s["words"])), "human", "", s["text"], ""))
+                    spans.append((s["start"], s["end"]))
+                    cuts.append((f"{rid}-s{k:03d}", s["start"], s["end"]))
+                    i += s["words"]
+                assert i == len(words), f"{rid}: {len(words)} words, {i} in its segments"
+        elif (TURNS / "segments" / f"{rid}.jsonl").exists() and rid not in unfit:
             origin, (segs, conf_model) = "asr", spoken(rid)
             words, confs, lines, spans, cuts, several = [], [], [], [], [], len({s["speaker"] for s in segs}) > 1
             for k, s in enumerate(segs, 1):
@@ -221,7 +230,7 @@ def export():
         if not lines:  # an empty transcript
             continue
         lower = origin == "human" and r["transcript_form"] == "normalised"
-        has_en, has_marks, has_lang = any(en for _, en, *_ in lines), origin == "asr", any(lang for *_, lang in lines) or origin == "asr" and "" in confs
+        has_en, has_marks, has_lang = any(en for _, en, *_ in lines), origin == "asr" or lower and any(marked for *_, marked, _ in lines), any(lang for *_, lang in lines) or origin == "asr" and "" in confs
         d = OUT / r["source"] / collection(r) / rid
         d.mkdir(parents=True, exist_ok=True)
         with open(d / "document.csv", "w", encoding="utf-8", newline="") as f:
@@ -250,7 +259,7 @@ def export():
                 else {"createdCircaStart": f"{r['date']}-01-01", "createdCircaEnd": f"{r['date']}-12-31"} if r["date"] else {}),
              "source": r["url"] if r["link_class"] in ("youtube_video", "web_page") else None,
              "platform": r["source"], **{k: r[k] for k in ("domain", "style") if r[k]}, "resource_id": rid, "origin": origin,
-             **({"asr_model": ASR_MODEL, "confidence_model": conf_model, "punctuation_model": marks} if origin == "asr" else {"transcript_form": r["transcript_form"]}),
+             **({"asr_model": ASR_MODEL, "confidence_model": conf_model, "punctuation_model": marks} if origin == "asr" else {"transcript_form": r["transcript_form"], **({"punctuation_model": marks} if has_marks else {})}),
              "aligner": "timestamper", "duration": float(r["duration_s"] or 0) or None,
              "deep_link": deep_link(r) if rid not in issues else None, "alt_urls": alt.get(rid, []),
              "link_status": issues.get(rid, "ok"), **({"archive_url": archived[rid]} if rid in archived else {}),
@@ -332,7 +341,7 @@ def check(ref="HEAD"):
         ids = {s for s, *_ in old}
         now = [(l["Segment"], l["CutStart"], l["CutEnd"]) for l in doc if l["Segment"] in ids]
         old = [o for o in old if m["origin"] != "asr" or not is_wrong(o[0], wrong)]
-        if m["origin"] == "asr" and doc and all(re.search(r"-s\d+$", l["Segment"]) for l in doc):  # the one time AI text was cut anew (D134)
+        if doc and all(re.search(r"-s\d+$", l["Segment"]) for l in doc):  # the one time a recording was cut anew (D134, D148)
             old = [o for o in old if re.search(r"-s\d+$", o[0])]
         if now != old:
             changed = [o[0] for o in old if o not in now]

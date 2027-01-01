@@ -10,10 +10,10 @@
   "resource_id": "0333",
   "origin": "human",
   "transcript_form": "normalised",
+  "punctuation_model": "manx-punctuation 2026-12-30",
   "aligner": "timestamper",
   "duration": 46.67,
   "deep_link": "https://www.youtube.com/watch?v=teZUv30_QAQ&t={t}s",
   "alt_urls": [],
-  "link_status": "ok",
-  "punctuation_model": "manx-punctuation 2026-12-30"
+  "link_status": "ok"
 }

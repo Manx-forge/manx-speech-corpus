@@ -2,7 +2,7 @@
 
   python scripts/punctuate.py [MODEL]    adds the column Punctuated to document.csv, beside Manx, which stays as it is
 
-For human recordings whose transcript was normalised; AI text gets its punctuation in turns.py, before it is cut into segments. MODEL holds the model and the code that runs it (from the
+For human recordings whose transcript was normalised; text that turns.py cuts into segments gets its punctuation there, first. MODEL holds the model and the code that runs it (from the
 private repo Manx-forge/manx-punctuation). A checked segment is read as context, in its corrected words, and gets no marks
 (D93). The manifest's punctuation_model names the model. Results are kept in CACHE, so only what has changed is done again.
 """
@@ -11,6 +11,7 @@ import csv
 import hashlib
 import json
 import os
+import re
 import sys
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
@@ -24,8 +25,8 @@ CACHE = Path(os.environ.get("PUNCTUATION_CACHE", HOME / "punctuated"))
 WORKERS, THREADS = 3, 4
 
 
-def eligible(m):
-    return m.get("transcript_form") == "normalised"
+def eligible(m, doc):
+    return m.get("transcript_form") == "normalised" and not ("punctuation_model" in m and re.search(r"-s\d+$", doc[0]["Segment"]))
 
 
 def start():
@@ -53,7 +54,7 @@ def main():
     for mf in sorted(DATA.rglob("manifest.json.txt")):
         m = json.loads(mf.read_text(encoding="utf-8"))
         doc = read(mf.parent / "document.csv")
-        if not eligible(m) or not doc:
+        if not doc or not eligible(m, doc):
             continue
         done = corrected.get(mf.parent.relative_to(DATA), {})
         times = collections.defaultdict(list)
