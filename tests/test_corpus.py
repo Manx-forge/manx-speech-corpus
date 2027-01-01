@@ -392,6 +392,126 @@ class Punctuation(CorrectionCase):
         self.assertRefused(self.run_script("export", "check"), "0001-001", "changed the words")
 
 
+class Translation(CorrectionCase):
+    """Machine English (D162-D171), with a made-up model that writes each line in capitals and keeps a list of what it was given."""
+
+    def setUp(self):
+        super().setUp()
+        self.model = self.root / "model"
+        self.model.mkdir()
+        (self.model / "nllb_infer.py").write_text("""from pathlib import Path
+class Translator:
+    device = "cpu"
+    def translate(self, text, direction):
+        with open(Path(__file__).with_name("given.txt"), "a") as f:
+            f.write(text + "\\n")
+        return text.upper()
+""", encoding="utf-8")
+        d = self.root / "OpenData/learn_manx/talk/0004"  # AI lines in Manx, in English and in both, and a human recording with English
+        write_work(self.root, "learn_manx/talk/0004", "asr", [("ta mee ayns shoh", [1.0, 1.5, 2.0, 2.5], 90), ("good morning", [4.0, 4.5], ""), ("ta fridge aym", [6.0, 6.5, 7.0], 50)])
+        self.column(d, "ManxColumnLanguage", ["", "en", "mixed"])
+        write_work(self.root, "learn_manx/talk/0005", "human", [("moghrey mie", [1.0, 1.5], "")])
+        self.column(d.with_name("0005"), "English", ["good morning"])
+        self.ai, self.human = d, d.with_name("0005")
+        commit(self.root)
+
+    def column(self, work, name, values):
+        rows = read(work / "document.csv")
+        with open(work / "document.csv", "w", encoding="utf-8", newline="") as f:
+            w = csv.DictWriter(f, DOC[:3] + [name] + DOC[3:], lineterminator="\n")
+            w.writeheader()
+            w.writerows({**r, name: v} for r, v in zip(rows, values))
+
+    def translate(self):
+        os.environ["TRANSLATION_CACHE"] = str(self.root / "cache.jsonl")
+        self.addCleanup(os.environ.pop, "TRANSLATION_CACHE", None)
+        code, out = self.run_script("translate", self.model)
+        self.assertEqual(code, 0, out)
+        return out
+
+    def given(self):
+        return sorted((self.model / "given.txt").read_text().split("\n")[:-1])
+
+    def test_manx_without_english_gets_machine_english_and_nothing_else_changes(self):
+        before = {d: read(d / "document.csv") for d in (self.ai, self.human)}
+        self.translate()
+        after = read(self.ai / "document.csv")
+        self.assertEqual([r.pop("MachineEnglish") for r in after], ["TA MEE AYNS SHOH", "", "TA FRIDGE AYM"])
+        self.assertEqual(after, before[self.ai])
+        self.assertEqual(read(self.human / "document.csv"), before[self.human])
+        self.assertIn("translation_model", json.loads((self.ai / "manifest.json.txt").read_text()))
+        self.assertNotIn("translation_model", json.loads((self.human / "manifest.json.txt").read_text()))
+
+
+    def test_a_second_run_translates_only_what_changed(self):
+        self.translate()
+        first = self.given()
+        rewrite(self.ai / "document.csv", lambda rows: rows[0].update(Manx="ta mee ayns shen"))
+        self.translate()
+        self.assertEqual(sorted(set(self.given()) - set(first)), ["ta mee ayns shen"])
+        self.assertEqual(len(self.given()), len(first) + 1)
+        self.assertEqual(read(self.ai / "document.csv")[0]["MachineEnglish"], "TA MEE AYNS SHEN")
+
+    def test_a_stopped_run_carries_on(self):
+        self.translate()
+        first, cache = self.given(), self.root / "cache.jsonl"
+        lines = cache.read_text().split("\n")[:-1]
+        cache.write_text("\n".join(lines[:-1]) + "\n" + lines[-1][:9])
+        self.translate()
+        self.assertEqual(len(self.given()), len(first) + 1)
+        self.assertEqual(read(self.ai / "document.csv")[0]["MachineEnglish"], "TA MEE AYNS SHOH")
+
+
+    def test_the_check_passes_with_and_without_translations(self):
+        self.assertEqual(self.run_script("export", "check")[0], 0)
+        self.translate()
+        code, out = self.run_script("export", "check")
+        self.assertEqual(code, 0, out)
+
+    def test_wrong_or_missing_machine_english_fails_the_check(self):
+        self.translate()
+        doc, manifest = self.ai / "document.csv", self.ai / "manifest.json.txt"
+        for row, text, word in ((1, "GOOD MORNING", "0004-002"), (0, "", "0004-001")):
+            with self.subTest(row=row, text=text):
+                good = doc.read_bytes()
+                rewrite(doc, lambda rows: rows[row].update(MachineEnglish=text))
+                self.assertRefused(self.run_script("export", "check"), word)
+                doc.write_bytes(good)
+        manifest.write_text(manifest.read_text().replace("translation_model", "other"))
+        self.assertRefused(self.run_script("export", "check"), "translation_model")
+
+    def test_human_english_with_machine_english_fails_the_check(self):
+        self.translate()
+        rows = read(self.ai / "document.csv")
+        head = list(rows[0])
+        head.insert(head.index("MachineEnglish"), "English")
+        with open(self.ai / "document.csv", "w", encoding="utf-8", newline="") as f:
+            w = csv.DictWriter(f, head, lineterminator="\n")
+            w.writeheader()
+            w.writerows({**r, "English": "I am here" if i == 0 else ""} for i, r in enumerate(rows))
+        self.assertRefused(self.run_script("export", "check"), "0004-001")
+
+    def test_a_recording_left_out_fails_the_check(self):
+        self.translate()
+        write_work(self.root, "learn_manx/talk/0006", "asr", [("moghrey mie", [1.0, 1.5], 90)])
+        self.assertRefused(self.run_script("export", "check"), "translate.py")
+
+
+    def machine(self, name):
+        code, out = self.run_script("corrections", "apply", name)
+        self.assertEqual(code, 0, out)
+        return [r["MachineEnglish"] for r in read(self.root / name / "learn_manx/talk/0004/document.csv")]
+
+    def test_a_corrected_line_never_shows_a_translation_of_its_old_words(self):
+        self.translate()
+        self.correct(self.row("0004-001", text="Ta mee ayns shen.", seen="ta mee ayns shoh"),
+                     self.row("0004-003", kind="confirmation", text="ta fridge aym", seen="ta fridge aym"), rid="0004")
+        self.assertEqual(self.machine("before"), ["", "", "TA FRIDGE AYM"])
+        self.translate()
+        self.assertEqual(self.machine("after"), ["TA MEE AYNS SHEN.", "", "TA FRIDGE AYM"])
+        self.assertEqual(read(self.ai / "document.csv")[0]["MachineEnglish"], "TA MEE AYNS SHOH")
+
+
 class Confidence(CorpusCase):
     """D119, D126, D131: every AI word has a confidence, and a line the mean of its words'"""
 
@@ -485,6 +605,35 @@ class StaticSite(CorrectionCase):
         self.assertEqual(self.idents(floor), ["speech-0006"])
         self.assertEqual([(x.get("language"), x.get("confidence"), x.get("status"), x.get("wordConfidences")) for x in work["lines"]],
                          [(None, 80, None, [70, 90]), ("en", None, None, None), ("mixed", 85, None, [90, 80, -1])])
+
+    def test_machine_english_is_found_last_and_can_be_left_out(self):
+        write_work(self.root, "youtube/demo/0006", "human", [("moghrey mie", [1.0, 1.5], "")])
+        write_work(self.root, "youtube/demo/0008", "asr", [("moghrey mie ooilley", [1.0, 1.5, 2.0], 50), ("as moghrey", [4.0, 4.5], 99)])
+        for rid, head, values in (("0006", "English", ["good morning"]), ("0008", "MachineEnglish", ["Good morning all", "And morning"])):
+            Translation.column(self, self.root / "OpenData/youtube/demo" / rid, head, values)
+        found, without, floor, work = self.ask("Search/morning?english=true", "Search/morning?english=true&machineEnglish=false",
+                                               "Search/morning?english=true&minConfidence=60", "Work/speech-0008")
+        self.assertEqual(self.idents(found), ["speech-0006", "speech-0008"])
+        self.assertEqual((found["numberOfMatches"], found["numberOfLines"], found["numberOfRecordings"]), (3, 3, 2))
+        hit = found["recordings"][1]["hits"][0]
+        self.assertEqual((hit["machineEnglish"], hit["machineEnglishHighlights"], hit["time"]), ("Good morning all", [{"start": 5, "end": 12}], 0))
+        self.assertNotIn("english", hit)
+        self.assertEqual(self.idents(without), ["speech-0006"])
+        self.assertEqual([h["manx"] for h in floor["recordings"][1]["hits"]], ["as moghrey"])
+        self.assertEqual([x["machineEnglish"] for x in work["lines"]], ["Good morning all", "And morning"])
+
+    def test_a_mixed_line_is_found_once_by_its_own_english_before_its_translation(self):
+        write_work(self.root, "youtube/demo/0008", "asr", [("ta fridge aym", [1.0, 1.5, 2.0], 90)])
+        d = self.root / "OpenData/youtube/demo/0008"
+        Translation.column(self, d, "ManxColumnLanguage", ["mixed"])
+        rows = read(d / "document.csv")
+        with open(d / "document.csv", "w", encoding="utf-8", newline="") as f:
+            w = csv.DictWriter(f, [*DOC[:3], "MachineEnglish", "ManxColumnLanguage", *DOC[3:]], lineterminator="\n")
+            w.writeheader()
+            w.writerow({**rows[0], "MachineEnglish": "I have a fridge"})
+        spoken, translated = self.ask("Search/fridge?english=true", "Search/have?english=true")
+        self.assertEqual((spoken["numberOfMatches"], spoken["recordings"][0]["hits"][0]["manxHighlights"]), (1, [{"start": 3, "end": 9}]))
+        self.assertEqual(translated["recordings"][0]["hits"][0]["machineEnglishHighlights"], [{"start": 2, "end": 6}])
 
     def test_a_hidden_segment_is_gone(self):
         self.correct(self.row(segment="0001-003", text="", seen="kiaull kiaull"))

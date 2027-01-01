@@ -53,14 +53,15 @@
     }
 
     /** SpeechService.ToHit: the link at `seconds` less a second, floored; the source itself if it cannot seek */
-    const hit = (work, line, l, seconds, manxHighlights, englishHighlights) => {
+    const hit = (work, line, l, seconds, manxHighlights, englishHighlights, machineEnglishHighlights) => {
         const time = Math.max(0, Math.floor(seconds - 1))
-        const [start, end, manx, english, confidence, speaker, , wordConfidences, language] = line
+        const [start, end, manx, english, confidence, speaker, , wordConfidences, language, machineEnglish] = line
         return {
             lineNumber: l + 2, manx, english: english || undefined, speaker: speaker || undefined, start, end,
-            origin: origin(confidence), confidence: confidence < 0 ? undefined : confidence, wordConfidences: wordConfidences ?? undefined, language,
+            origin: origin(confidence), confidence: confidence < 0 ? undefined : confidence, wordConfidences: wordConfidences ?? undefined,
+            language: language ?? undefined, machineEnglish: machineEnglish ?? undefined,
             status: confidence == CHECKED ? "checked" : undefined,
-            manxHighlights, englishHighlights, time,
+            manxHighlights, englishHighlights, machineEnglishHighlights, time,
             link: work[DEEP] ? work[DEEP].replace("{t}", time) : work[STATUS] == "ok" ? work[SOURCE] : undefined,
         }
     }
@@ -71,31 +72,35 @@
         const minConfidence = Number(params.get("minConfidence")) || 0
         const terms = query.split(/\s+/).map(norm).filter(Boolean)
         const all = await works()
-        const postings = await Promise.all(terms.map(async (t) => (await getJSON(`${lang}/${shard(t)}.json`))?.[t] ?? []))
-        const later = postings.slice(1).map((p) => {
-            const s = new Set()
-            for (let i = 0; i < p.length; i += 4) s.add(`${p[i]},${p[i + 1]},${p[i + 2]}`)
-            return s
-        })
         const found = new Map()
         let matches = 0
-        const first = postings[0] ?? []
-        for (let i = 0; i < first.length; i += 4) {
-            const [w, l, p, c] = [first[i], first[i + 1], first[i + 2], first[i + 3]]
-            if (!later.every((s, k) => s.has(`${w},${l},${p + k + 1}`))) continue
-            if ((from && origin(c) != from) || (platform && all[w][PLATFORM] != platform)
-                || (minConfidence && (c == NONE || (c >= 0 && c < minConfidence)))) continue
-            matches++
-            if (!found.has(w)) found.set(w, new Map())
-            const lines = found.get(w)
-            if (!lines.has(l)) lines.set(l, Object.assign([], { c }))
-            lines.get(l).push(p)
+        // machine English last: a line the English itself matches is not found again in its translation
+        for (const machine of english && params.get("machineEnglish") != "false" ? [false, true] : [false]) {
+            const postings = await Promise.all(terms.map(async (t) => (await getJSON(`${machine ? "mt" : lang}/${shard(t)}.json`))?.[t] ?? []))
+            const later = postings.slice(1).map((p) => {
+                const s = new Set()
+                for (let i = 0; i < p.length; i += 4) s.add(`${p[i]},${p[i + 1]},${p[i + 2]}`)
+                return s
+            })
+            const first = postings[0] ?? []
+            for (let i = 0; i < first.length; i += 4) {
+                const [w, l, p, c] = [first[i], first[i + 1], first[i + 2], first[i + 3]]
+                if (!later.every((s, k) => s.has(`${w},${l},${p + k + 1}`))) continue
+                if ((from && origin(c) != from) || (platform && all[w][PLATFORM] != platform)
+                    || (minConfidence && (c == NONE || (c >= 0 && c < minConfidence)))) continue
+                if (!found.has(w)) found.set(w, Object.assign(new Map(), { machine }))
+                const lines = found.get(w)
+                if (!lines.has(l)) lines.set(l, Object.assign([], { c, machine }))
+                if (lines.get(l).machine != machine) continue
+                matches++
+                lines.get(l).push(p)
+            }
         }
-        // as the server: the mean confidence of the matched lines first (a human or checked line 101, one without 0), then the most matches
+        // as the server: recordings found only in machine English last; then the mean confidence of the matched lines first (a human or checked line 101, one without 0), then the most matches
         const ranked = [...found].map(([w, lines]) => ({
-            w, lines, count: [...lines.values()].reduce((a, x) => a + x.length, 0),
+            w, lines, machine: lines.machine, count: [...lines.values()].reduce((a, x) => a + x.length, 0),
             confidence: [...lines.values()].reduce((a, x) => a + (x.c == NONE ? 0 : x.c < 0 ? 101 : x.c), 0) / lines.size,
-        })).sort((a, b) => b.confidence - a.confidence || b.count - a.count || all[a.w][NAME].localeCompare(all[b.w][NAME]))
+        })).sort((a, b) => a.machine - b.machine || b.confidence - a.confidence || b.count - a.count || all[a.w][NAME].localeCompare(all[b.w][NAME]))
             .slice(0, MAX_RECORDINGS)
         const files = await Promise.all(ranked.map((r) => getJSON(`lines/${r.w}.json`)))
         const recordings = ranked.map((r, i) => {
@@ -107,9 +112,10 @@
                 seekable: work[DEEP] != null, count: r.count, matchedLines: r.lines.size,
                 hits: shown.map((l) => {
                     const line = lines[l], firsts = r.lines.get(l)
-                    const translation = english && line[3] // spoken English is in the line itself
-                    const words = tokens(translation ? line[3] : line[2])
+                    const translation = english && !firsts.machine && line[3] // spoken English is in the line itself
+                    const words = tokens(firsts.machine ? line[9] : translation ? line[3] : line[2])
                     const ranges = firsts.map((p) => ({ start: words[p].start, end: words[p + terms.length - 1].end }))
+                    if (firsts.machine) return hit(work, line, l, line[0], undefined, undefined, ranges)
                     return translation
                         ? hit(work, line, l, line[0], undefined, ranges)
                         : hit(work, line, l, wordStart(line, firsts[0]), ranges, undefined)

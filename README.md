@@ -30,6 +30,10 @@ AI transcripts are cut into lines of one speaker, and number the speakers within
 Manx. `ManxColumnLanguage` is `en` for a line in English and `mixed` for one in both languages, and empty for Manx: skip those to have Manx only.
 English words have no confidence.
 
+Manx without human English has a machine translation in the column `MachineEnglish`; `English` is always human. Each line is translated alone by
+`gv-mt`'s model R7, and where the Manx is a doubtful AI transcript, the English is doubtful too. R7 is built on Meta's NLLB, which is licensed
+[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): non-commercial use only.
+
 In a corrected recording, `document.csv` has a `Status` column: `checked` means a person compared the line with its audio.
 The format of a correction file is at the top of `scripts/corrections.py`.
 

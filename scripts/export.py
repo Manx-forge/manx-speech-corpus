@@ -8,10 +8,10 @@
 
 registers/wrong_audio.tsv lists recordings whose AI segments, up to last_segment, were of another recording (D112).
 
-document.csv: Segment, Speaker, Manx, [Punctuated], [English], [ManxColumnLanguage], SubStart, SubEnd, Origin, Confidence, CutStart,
+document.csv: Segment, Speaker, Manx, [Punctuated], [English], [MachineEnglish], [ManxColumnLanguage], SubStart, SubEnd, Origin, Confidence, CutStart,
 CutEnd (English only where a ground-truth source has it, D7: it is a translation; Confidence on ASR lines only; the cut is the
 segment's original one, D76). The language of a line is en or mixed, or empty for Manx (D136): the column Manx holds what was said.
-Punctuated comes from turns.py for the text it cuts, and from punctuate.py, after the export, for other normalised human text.
+MachineEnglish comes from translate.py, after the export. Punctuated comes from turns.py for the text it cuts, and from punctuate.py, after the export, for other normalised human text.
 words.csv: line, idx, word, start, end, status (times empty if unaligned), confidence (0-100, ASR words only: the calibrated
 probability that the word is right, D126; none for a word of an English line or of the English recogniser, D149). A line's Confidence is the mean of
 its words' (D119); it says nothing of missing words.
@@ -31,6 +31,7 @@ import sys
 from pathlib import Path
 from urllib.parse import unquote
 
+import corrections
 from remove import PODCAST, removed, table, traces
 
 REPO = Path(__file__).resolve().parents[1]
@@ -300,7 +301,7 @@ def check(ref="HEAD"):
         errs += [f"{f.relative_to(REPO)}: rows of removed recordings: {', '.join(sorted(set(found))[:5])}" for f, found in tables]
         errs += [f"registers/{PODCAST.name}: {rid} was removed but has its title or summary" for rid in episodes]
     need = {"ident", "name", "source", "platform", "resource_id", "origin", "aligner", "deep_link", "alt_urls", "link_status"}
-    idents, punctuated, bare = set(), [], []
+    idents, punctuated, bare, translated, foreign = set(), [], [], [], []
     works = sorted(OUT.rglob("manifest.json.txt"))
     for mf in works:
         d = mf.parent
@@ -325,7 +326,15 @@ def check(ref="HEAD"):
                     bad(f"{l['Segment']}: punctuation changed the words")
         if doc and (m["origin"] == "asr" or m.get("transcript_form") == "normalised"):
             (punctuated if "Punctuated" in cols else bare).append(d)
-        if [c for c in cols if c not in ("English", "Punctuated", "ManxColumnLanguage")] != ["Segment", "Speaker", "Manx", "SubStart", "SubEnd", "Origin", "Confidence", "CutStart", "CutEnd"]:
+        if ("MachineEnglish" in cols) != ("translation_model" in m):
+            bad("the column MachineEnglish and the manifest's translation_model go together")
+        if "MachineEnglish" in cols:
+            for l in doc:
+                if bool(l["MachineEnglish"]) != corrections.needs_english(l):
+                    bad(f"{l['Segment']}: machine English where it does not belong, or none where it does")
+        if any(map(corrections.needs_english, doc)):
+            (translated if "MachineEnglish" in cols else foreign).append(d)
+        if [c for c in cols if c not in ("English", "MachineEnglish", "Punctuated", "ManxColumnLanguage")] != ["Segment", "Speaker", "Manx", "SubStart", "SubEnd", "Origin", "Confidence", "CutStart", "CutEnd"]:
             bad(f"document.csv columns {cols}")
             continue
         for i, l in enumerate(doc):
@@ -376,6 +385,8 @@ def check(ref="HEAD"):
         errs += [f"{rid}: published recording lost" for rid in before if rid not in gone]
         if punctuated and bare:
             errs.append(f"{len(bare)} recordings lack punctuation, such as {bare[0].name}: run scripts/punctuate.py")
+        if translated and foreign:
+            errs.append(f"{len(foreign)} recordings lack machine English, such as {foreign[0].name}: run scripts/translate.py")
     print("\n".join(errs) or f"check: {len(works)} works OK")
     sys.exit(1 if errs else 0)
 

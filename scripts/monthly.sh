@@ -1,6 +1,6 @@
 #!/bin/bash
 # Monthly update (D36; monthly, Chris 2026-10-05), run by cron on titan on the 1st: new Abbyr Shen Reesht episodes go
-# through the whole pipeline (fetch -> inventory -> turns.py: speakers, recognition, text, word times, segments -> confidence -> export -> punctuate)
+# through the whole pipeline (fetch -> inventory -> turns.py: speakers, recognition, text, word times, segments -> confidence -> export -> punctuate -> translate)
 # and are pushed. Every stage only does what is new, so a quiet month costs minutes. GPU stages queue on gpusched.
 # Opens a GitHub issue when it pushes new episodes (what was added) or fails (the log's tail); a quiet month says nothing.
 #   crontab: 0 3 1 * * /exp/exp5/acp24csb/manx_speech_corpus/scripts/monthly.sh
@@ -9,6 +9,7 @@ export PYTHONUNBUFFERED=1 HF_HOME=/store/store3/data/hf_cache PATH="$HOME/.local
 REPO=$(cd "$(dirname "$0")/.." && pwd)
 PY=/store/store3/software/bin/anaconda3/envs/speechbrain/bin/python
 WX=/store/store3/software/bin/anaconda3/envs/whisperx/bin/python  # pyannote
+MT=/exp/exp3/acp24csb/envs/gvmt/bin/python  # gv-mt
 GPUSCHED=~/gpu-scheduler/gpusched
 LOG=/store/store3/data/Manx_Resources/manx_speech_corpus/work/logs/monthly_$(date -u +%F).log
 NEW=$LOG.new  # the episodes downloaded this run
@@ -51,6 +52,7 @@ $PY scripts/turns.py cut new
 $PY scripts/confidence.py words
 $PY scripts/export.py
 $PY scripts/punctuate.py
+gpu manx_monthly_translate "$ENV && $MT scripts/translate.py"
 $PY scripts/export.py check
 
 git add OpenData registers

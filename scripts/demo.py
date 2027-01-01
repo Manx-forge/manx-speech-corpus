@@ -12,11 +12,12 @@ from it as OUT/browse/ (the collections) and OUT/browse/<collection>/ (each one'
 
 OUT/data/works.json        [[ident, name, platform, origin, source, deep_link, link_status, date, alt_urls, duration]]
 OUT/data/lines/<w>.json    {meta: {...}, lines: [[start, end, manx, english, confidence, speaker, [word start cs],
-                           [word confidence], language]]}, the last two on AI lines only, if they have them: a word of the English
+                           [word confidence], language, machine English]]}, the last three if they have them: a word of the English
                            recogniser has confidence -1, and the language is en or mixed
-OUT/data/<gv|en>/<k>.json  {term: [work, line, position, confidence, ...]}: the postings of every term whose first two
+OUT/data/<gv|en|mt>/<k>.json  {term: [work, line, position, confidence, ...]}: the postings of every term whose first two
                            characters are k (confidence -1 for human lines, -2 for AI lines a person has
-                           checked, -3 for AI lines without one), so a query fetches a few small files. Spoken English is under en too
+                           checked, -3 for AI lines without one), so a query fetches a few small files. Spoken English is under en too,
+                           and machine English under mt
 Terms are normalised as speech-api.js normalises queries: lowercase, accents off, apostrophes kept inside a word.
 """
 import collections
@@ -93,7 +94,7 @@ def main(out, client, base, data, server=None):
         (out / path).write_text(page, encoding="utf-8")
 
     (out / "data/lines").mkdir(parents=True, exist_ok=True)
-    works, index = [], {"gv": collections.defaultdict(list), "en": collections.defaultdict(list)}
+    works, index = [], {k: collections.defaultdict(list) for k in ("gv", "en", "mt")}
     for m in sorted(data.rglob("manifest.json.txt")):
         meta = json.loads(m.read_text(encoding="utf-8"))
         doc = list(csv.DictReader(open(m.parent / "document.csv", encoding="utf-8")))
@@ -109,9 +110,12 @@ def main(out, client, base, data, server=None):
         for li, row in enumerate(doc):
             conf = int(row["Confidence"]) if row["Confidence"] else -1 if row["Origin"] == "human" else -2 if row.get("Status") == "checked" else -3
             own, lang = sure[li] if max(sure[li], default=-1) >= 0 else None, row.get("ManxColumnLanguage")
+            extra = [own, lang or None, row.get("MachineEnglish") or None]
+            while extra and extra[-1] is None:
+                extra.pop()
             lines.append([float(row["SubStart"]), float(row["SubEnd"]), row["Manx"], row.get("English") or "", conf,
-                          row["Speaker"], starts[li]] + ([own, lang] if lang else [own] if own else []))
-            for lang, text in (("gv", row["Manx"]), ("en", row.get("English") or (row["Manx"] if lang else ""))):
+                          row["Speaker"], starts[li]] + extra)
+            for lang, text in (("gv", row["Manx"]), ("en", row.get("English") or (row["Manx"] if lang else "")), ("mt", row.get("MachineEnglish") or "")):
                 for pos, word in enumerate(text.split()):
                     if term := norm(word):
                         index[lang][term] += [w, li, pos, conf]

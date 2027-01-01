@@ -8,7 +8,8 @@ In OUT, Manx is the punctuated text (punctuate.py's column Punctuated) where the
 corrections/<recording>.tsv, one row per segment: segment, kind (edit | confirmation), text (empty in an edit: nothing is
 said there, D62), seen (the text the contributor saw), nickname, date, random_check (yes | no). Nothing is quoted.
 A corrected recording's document.csv gains Status (checked | unchecked); without the column, every line is unchecked.
-A checked line has the correction's text and no confidence, nor have its words. Its unchanged words keep their times, the others have none (D67).
+A checked line has machine English only if it was made from the correction's text (TRANSLATED).
+It has the correction's text and no confidence, nor have its words. Its unchanged words keep their times, the others have none (D67).
 """
 import csv
 import difflib
@@ -22,6 +23,7 @@ from pathlib import Path
 REPO = Path(__file__).resolve().parents[1]
 DATA = REPO / "OpenData"
 CORRECTIONS = REPO / "corrections"
+TRANSLATED = REPO / "registers/corrected_translations.tsv"  # machine English of corrections' texts (translate.py): manx, english
 COLS = ["segment", "kind", "text", "seen", "nickname", "date", "random_check"]
 
 
@@ -35,6 +37,11 @@ def write(f, cols, rows):
         w = csv.DictWriter(h, cols, lineterminator="\n")
         w.writeheader()
         w.writerows(rows)
+
+
+def needs_english(r):
+    """Whether a line of document.csv gets a machine translation (D163): it has Manx in it and no human English"""
+    return not (r.get("English") or "").strip() and r.get("ManxColumnLanguage") != "en" and re.search(r"[^\W\d_]", r["Manx"]) is not None
 
 
 def problem(r, segments, seen):
@@ -113,6 +120,7 @@ def show_punctuated(f):
 def apply(out):
     out = Path(out)
     corrections = load()
+    translated = dict(x.split("\t") for x in TRANSLATED.read_text(encoding="utf-8").split("\n")[1:-1]) if TRANSLATED.exists() else {}
     if out.exists():
         sys.exit(f"{out} already exists: give a new folder")
     shutil.copytree(DATA, out)
@@ -129,6 +137,8 @@ def apply(out):
                 if not r["text"].strip():
                     continue
                 own = [{**w, "confidence": ""} for w in retime(r["text"], own)]
+                if line.get("MachineEnglish") and r["text"] != line["Manx"]:
+                    line["MachineEnglish"] = translated.get(" ".join(r["text"].split()), "")
                 line.update(Manx=r["text"], Status="checked", Confidence="")
             new_words += [{**w, "line": len(new_doc), "idx": k} for k, w in enumerate(own)]
             new_doc.append(line)
