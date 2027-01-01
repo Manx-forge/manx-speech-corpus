@@ -4,6 +4,7 @@
   turns.py segment ID...  (GPU)  who speaks when -> turns/<id>.jsonl; also the turns' short ones joined and long ones halved
   turns.py tdnn NAME ID...       TDNN 10-best of every turn, one Kaldi run called NAME -> tdnn/<id>.jsonl
   turns.py decode ID...   (GPU)  standard and fine-tuned Whisper, every candidate scored -> stock/<id>.jsonl, ft/<id>.jsonl
+  turns.py steady ID...   (GPU)  the standard Whisper again where it repeats itself -> steady/<id>.jsonl
   turns.py lid ID...      (GPU)  two letter recognisers that cannot translate, English and Manx -> lid/<id>.jsonl
   turns.py text ID...            rescoring, language, noise -> text/<id>.jsonl
   turns.py align NAME ID...      word times (align.py) -> words/<id>/
@@ -428,6 +429,56 @@ def decode(ids, beam=8, nbest=8, batch=32, group=8):
         torch.cuda.empty_cache()
 
 
+def repeating(text):
+    return unloop(text)[1] or unloop_long(text) != text
+
+
+def steady(ids, beam=5, batch=32):
+    """The standard Whisper's text, decoded again where it repeats itself: this time it stops at the first `beam` finished texts, so a
+    sentence said once wins over the same one followed by a loop. Kept if it no longer repeats"""
+    left = todo("steady", ids)
+    if not left:
+        return
+    import torch
+    from transformers import GenerationMixin, WhisperFeatureExtractor, WhisperForConditionalGeneration, WhisperTokenizer
+    from transformers.modeling_outputs import BaseModelOutput
+    import asr
+    base = next((asr.FT / "whisper_checkpoint/models--openai--whisper-large-v3/snapshots").iterdir())
+    tok = WhisperTokenizer.from_pretrained(next(Path("/store/store3/data/hf_cache/hub/models--openai--whisper-large-v3/snapshots").iterdir()))
+    fe, model = WhisperFeatureExtractor.from_pretrained(base), WhisperForConditionalGeneration.from_pretrained(base)
+    model.generation_config.forced_decoder_ids = None
+    model = model.eval().to("cuda", torch.float16)
+    shared = SharedAudio(model)
+    eot = tok.convert_tokens_to_ids("<|endoftext|>")
+    prompt = tok.convert_tokens_to_ids(["<|startoftranscript|>", "<|en|>", "<|transcribe|>", "<|notimestamps|>"])
+    was = {rid: rows(WORK / "stock" / f"{rid}.jsonl") for rid in left}
+    clip = {c["id"]: c for rid in left for c in rows(WORK / "turns" / f"{rid}.jsonl")}
+    again = sorted((r for rs in was.values() for r in rs if repeating(r["text"])), key=lambda r: clip[r["id"]]["end"] - clip[r["id"]]["start"])
+    new = 0
+    for b in range(0, len(again), batch):
+        part = again[b:b + batch]
+        cs = [clip[r["id"]] for r in part]
+        wavs = [np.concatenate([np.zeros(SR // 4, np.float32), audio(c["wav"], c["start"], c["end"])]) for c in cs]
+        with torch.no_grad():
+            enc = model.model.encoder(fe(wavs, sampling_rate=SR, return_tensors="pt", device="cuda").input_features.to("cuda", torch.float16)).last_hidden_state
+            shared.hear(enc)
+            out = GenerationMixin.generate(model, encoder_outputs=BaseModelOutput(last_hidden_state=enc), decoder_input_ids=torch.tensor([prompt] * len(part), device="cuda"),
+                                           num_beams=beam, early_stopping=True, max_new_tokens=min(220, int(16 + 10 * max(c["end"] - c["start"] for c in cs)))).tolist()
+            seqs = [q[4:q.index(eot, 4)] if eot in q[4:] else None for q in out]  # None: it never ended
+            dec = torch.full((len(part), max(len(q or []) for q in seqs) + 5), eot, device="cuda")
+            for i, q in enumerate(seqs):
+                dec[i, :4 + len(q or [])] = torch.tensor(prompt + (q or []))
+            shared.hear(enc)
+            lp = model(encoder_outputs=(enc,), decoder_input_ids=dec[:, :-1]).logits.float().log_softmax(-1).gather(-1, dec[:, 1:, None])[..., 0]
+        for i, (r, q) in enumerate(zip(part, seqs)):
+            if q is not None and not repeating(text := tok.decode(q).strip()):
+                r.update(text=text, logp=round(lp[i, 3:4 + len(q)].sum().item(), 3), ntok=len(q) + 1)
+                new += 1
+    for rid, rs in was.items():
+        save(WORK / "steady" / f"{rid}.jsonl", rs)
+    print(f"steady: {len(again)} of {sum(map(len, was.values()))} clips repeat, {new} do not any more", flush=True)
+
+
 def lid(ids):
     left = todo("lid", ids)
     if not left:
@@ -575,7 +626,7 @@ def text(ids):
     n = collections.Counter()
     lean, vocab = leaning(set(ids)), set((DATA / "models/english_words.txt").read_text().split())
     for rid in left:
-        clips, stock, ft, ctc = (by_id(rid, s) for s in ("turns", "stock", "ft", "lid"))
+        clips, stock, ft, ctc = (by_id(rid, s) for s in ("turns", "steady", "ft", "lid"))
         best = {i: rescore(r, clips[i]["end"] - clips[i]["start"], lm) for i, r in ft.items()}
 
         def build(c):
@@ -787,4 +838,4 @@ if __name__ == "__main__":
     elif stage in ("tdnn", "align"):
         {"tdnn": tdnn, "align": align}[stage](args[0], listed(args[1:]))
     else:
-        {"segment": segment, "decode": decode, "lid": lid, "text": text, "cut": cut}[stage](listed(args))
+        {"segment": segment, "decode": decode, "steady": steady, "lid": lid, "text": text, "cut": cut}[stage](listed(args))
