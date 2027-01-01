@@ -19,7 +19,7 @@ RECORDINGS = REPO / "registers/recordings.tsv"
 PODCAST = REPO / "registers/abbyr_shen_reesht.tsv"
 OLD = REPO / "automatic_transcriptions/podcasts/abbyr_shen_reesht"
 LOAYR = REPO / "loayr/recordings_metadata.csv"
-TABLES = [RECORDINGS, REPO / "registers/titles.tsv", REPO / "registers/link_register.tsv", LOAYR,
+TABLES = [RECORDINGS, REPO / "registers/titles.tsv", REPO / "registers/link_register.tsv", REPO / "registers/corrected_translations.tsv", LOAYR,
           REPO / "loayr/v2/transcriptions.tsv", REPO / "loayr/full_eng_translations.tsv"]  # the first column is the id
 
 
@@ -101,7 +101,7 @@ def main(rid):
     todo = [f"another recording has the same address, so check whether it is a copy: {i}" for i in same_url if i not in ids]
     todo += [f"the text corpus holds it too, as {w}: ask David" for w in works]
     todo += ["the archived public repositories, Manx-forge/loayr and Manx-forge/automatic_transcriptions",
-             "Titan's working files (asr/, align/ and audio/ in Manx_Resources/manx_speech_corpus) and the source audio",
+             "Titan's working files (asr/, align/, audio/ and translated/ in Manx_Resources/manx_speech_corpus) and the source audio",
              "projects that read those files: manx_tts, gv-mt",
              "look over `git diff`, then commit and push. The repository's history still holds the old text"]
     print("\n".join(f"- {t}" for t in todo))

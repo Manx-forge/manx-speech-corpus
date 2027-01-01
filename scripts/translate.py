@@ -34,10 +34,11 @@ def translate(texts):
     sys.path.insert(0, str(MODEL))
     import nllb_infer
     model = nllb_infer.Translator()
-    nllb_infer.BATCH = 64 if model.device.startswith("cuda") else 16
     texts = sorted(texts, key=lambda t: (-len(t), t))
     for i in range(0, len(texts), CHUNK):
         part = texts[i:i + CHUNK]
+        # no AI line is over 250 characters: with half the room for its translation, three times as many fit in 24 GB
+        nllb_infer.BATCH, nllb_infer.MAX_LENGTH = (192, 128) if len(part[0]) <= 250 else (64, 256)
         yield from zip(part, model.translate("\n".join(part), "gv2en").split("\n"), strict=True)
         print(f"translate: {i + len(part)} of {len(texts)}", flush=True)
 
@@ -78,8 +79,11 @@ def main():
             text = text[:text.rfind("\n") + 1]
             CACHE.write_text(text, encoding="utf-8")
         have = {x["gv"]: x["en"] for x in map(json.loads, text.split("\n")[:-1])}
-    corrected = {" ".join(r["text"].split()) for rows in load().values() for r in rows.values()} - {""}
-    todo = ({shown(r) for _, doc in works for r in doc if needs_english(r)} | corrected) - have.keys()
+    corrections = load()
+    corrected = sorted({(mf.parent.name, " ".join(own[r["Segment"]]["text"].split())) for mf, doc in works
+                        if (own := corrections.get(mf.parent.relative_to(DATA))) for r in doc
+                        if needs_english(r) and own.get(r["Segment"], {}).get("text", "").strip()})
+    todo = ({shown(r) for _, doc in works for r in doc if needs_english(r)} | {gv for _, gv in corrected}) - have.keys()
     print(f"translate: {len(todo)} different lines to do, {len(have)} done before", flush=True)
     if todo:
         with CACHE.open("a", encoding="utf-8") as f:
@@ -97,7 +101,7 @@ def main():
         mf.write_text(json.dumps(m, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     if corrected or TRANSLATED.exists():
         TRANSLATED.parent.mkdir(exist_ok=True)
-        TRANSLATED.write_text("manx\tenglish\n" + "".join(f"{gv}\t{have[gv]}\n" for gv in sorted(corrected)), encoding="utf-8")
+        TRANSLATED.write_text("id\tmanx\tenglish\n" + "".join(f"{rid}\t{gv}\t{have[gv]}\n" for rid, gv in corrected), encoding="utf-8")
     print(f"translate: {len(works)} recordings have machine English")
 
 

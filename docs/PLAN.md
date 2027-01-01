@@ -1,17 +1,21 @@
 # Manx Speech Corpus: plan
 
-## Current state (handover, 2026-12-30)
+## Current state (2027-01-01)
 **Done:** P0–P7, and Steps 1, 2 and 3 of the upgrade. speech.gaelg.im is live, and corpus.gaelg.im links to it (deployed 2026-10-08).
 **Next:** the upgrade in [UPGRADE.md](UPGRADE.md) (D41–D76). Step 1 (CHR-159) was accepted, merged and published on 2026-12-29.
 **No gold set (D113):** nobody transcribes or checks by hand. Step 3 tests confidence on the human transcripts we already have.
 Step 2 (punctuation) was accepted and merged on 2026-12-30 (D116, D117).
 Step 3 (confidence) was accepted and merged on 2026-12-30 (D118–D133): results in `reports/confidence.md`. Still open: the Manx text
 of the site's note on confidence (`confidenceText.ts` in the fork), and whether pairs such as *cabbyl*/*cabbil* are spelling variants.
-**Now:** Step 4, better transcripts (D134–D159). The AI transcripts of all 1,541 recordings were accepted and published on 2027-01-01 (Chris),
+**Now:** Step 7, machine translation, built before Step 5 (D162–D171; spec in `work/upgrade_step7_spec.md` in the data folder; branches
+`claude/step-7-translation` here and `claude/step-7-site` in the fork). R7 passed its test: BLEU 56.3, TER 30.5 on 4,119 lines. The full run is
+gpusched job 604 (log `work/logs/step7_translate.log`; running `scripts/translate.py` again carries on a stopped run). Then: the local site, and **Chris accepts** before
+anything is merged. Known limit: a spoken-English line corrected to Manx gets no machine English, because a correction cannot change a line's language (for Step 5).
+Step 4, better transcripts (D134–D159). The AI transcripts of all 1,541 recordings were accepted and published on 2027-01-01 (Chris),
 with the site and the monthly job, which now uses `turns.py`. The 280 human transcripts of several lines without English beside them were cut again the same day (D160). Left in Step 4: whether to run the
 Claude pass (D144). `turns/` in the data folder holds every stage; don't change `turns/segments/` or `turns/human/`, whose lines have published IDs.
 The correction tool is Step 5.
-`scripts/punctuate.py` must run after every export (for human text); the monthly job does it. The model is in `models/punctuation/` in the data folder.
+`scripts/punctuate.py` (for human text) and then `scripts/translate.py` must run after every export; the monthly job does both. The model is in `models/punctuation/` in the data folder.
 **Waiting on the licence:** PR #3's converted corrections are in `work/step1/corrections/` in the data folder. They stay out of
 Git until its author and Culture Vannin agree (D73). To publish them then, copy the file to `corrections/` and push.
 **Leave this checkout on `main`:** the monthly job runs from it.

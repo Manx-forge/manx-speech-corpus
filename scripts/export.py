@@ -301,7 +301,7 @@ def check(ref="HEAD"):
         errs += [f"{f.relative_to(REPO)}: rows of removed recordings: {', '.join(sorted(set(found))[:5])}" for f, found in tables]
         errs += [f"registers/{PODCAST.name}: {rid} was removed but has its title or summary" for rid in episodes]
     need = {"ident", "name", "source", "platform", "resource_id", "origin", "aligner", "deep_link", "alt_urls", "link_status"}
-    idents, punctuated, bare, translated, foreign = set(), [], [], [], []
+    idents, punctuated, bare, translated, untranslated = set(), [], [], [], []
     works = sorted(OUT.rglob("manifest.json.txt"))
     for mf in works:
         d = mf.parent
@@ -333,7 +333,7 @@ def check(ref="HEAD"):
                 if bool(l["MachineEnglish"]) != corrections.needs_english(l):
                     bad(f"{l['Segment']}: machine English where it does not belong, or none where it does")
         if any(map(corrections.needs_english, doc)):
-            (translated if "MachineEnglish" in cols else foreign).append(d)
+            (translated if "MachineEnglish" in cols else untranslated).append(d)
         if [c for c in cols if c not in ("English", "MachineEnglish", "Punctuated", "ManxColumnLanguage")] != ["Segment", "Speaker", "Manx", "SubStart", "SubEnd", "Origin", "Confidence", "CutStart", "CutEnd"]:
             bad(f"document.csv columns {cols}")
             continue
@@ -385,8 +385,8 @@ def check(ref="HEAD"):
         errs += [f"{rid}: published recording lost" for rid in before if rid not in gone]
         if punctuated and bare:
             errs.append(f"{len(bare)} recordings lack punctuation, such as {bare[0].name}: run scripts/punctuate.py")
-        if translated and foreign:
-            errs.append(f"{len(foreign)} recordings lack machine English, such as {foreign[0].name}: run scripts/translate.py")
+        if translated and untranslated:
+            errs.append(f"{len(untranslated)} recordings lack machine English, such as {untranslated[0].name}: run scripts/translate.py")
     print("\n".join(errs) or f"check: {len(works)} works OK")
     sys.exit(1 if errs else 0)
 

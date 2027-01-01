@@ -96,16 +96,20 @@
                 lines.get(l).push(p)
             }
         }
-        // as the server: recordings found only in machine English last; then the mean confidence of the matched lines first (a human or checked line 101, one without 0), then the most matches
-        const ranked = [...found].map(([w, lines]) => ({
-            w, lines, machine: lines.machine, count: [...lines.values()].reduce((a, x) => a + x.length, 0),
-            confidence: [...lines.values()].reduce((a, x) => a + (x.c == NONE ? 0 : x.c < 0 ? 101 : x.c), 0) / lines.size,
-        })).sort((a, b) => a.machine - b.machine || b.confidence - a.confidence || b.count - a.count || all[a.w][NAME].localeCompare(all[b.w][NAME]))
+        // as the server: recordings found only in machine English last, and the others ranked without it; then the mean confidence of the matched lines first (a human or checked line 101, one without 0), then the most matches
+        const count = (lines) => lines.reduce((a, x) => a + x.length, 0)
+        const ranked = [...found].map(([w, lines]) => {
+            const own = [...lines.values()].filter((x) => x.machine == lines.machine)
+            return {
+                w, lines, machine: lines.machine, count: count([...lines.values()]), ownCount: count(own),
+                confidence: own.reduce((a, x) => a + (x.c == NONE ? 0 : x.c < 0 ? 101 : x.c), 0) / own.length,
+            }
+        }).sort((a, b) => a.machine - b.machine || b.confidence - a.confidence || b.ownCount - a.ownCount || all[a.w][NAME].localeCompare(all[b.w][NAME]))
             .slice(0, MAX_RECORDINGS)
         const files = await Promise.all(ranked.map((r) => getJSON(`lines/${r.w}.json`)))
         const recordings = ranked.map((r, i) => {
             const work = all[r.w], lines = files[i].lines
-            const shown = [...r.lines.keys()].sort((a, b) => a - b).slice(0, LINES_SHOWN)
+            const shown = [...r.lines.keys()].sort((a, b) => r.lines.get(a).machine - r.lines.get(b).machine || a - b).slice(0, LINES_SHOWN)
             return {
                 ident: work[IDENT], name: work[NAME], platform: work[PLATFORM], origin: work[ORIGIN],
                 source: work[SOURCE] ?? undefined, date: work[DATE] ?? undefined, linkStatus: work[STATUS],
@@ -137,7 +141,8 @@
             ident, name: x[NAME], platform: x[PLATFORM], origin: x[ORIGIN], source: x[SOURCE] ?? undefined,
             altUrls: x[ALT], linkStatus: x[STATUS], seekable: x[DEEP] != null, duration: x[DURATION] ?? undefined,
             createdCircaStart: x[DATE] ?? undefined, createdCircaEnd: meta.createdCircaEnd, notes: meta.notes,
-            author: meta.author, translated: meta.translated, asrModel: meta.asr_model, punctuationModel: meta.punctuation_model, corpusWork: meta.corpus_work,
+            author: meta.author, translated: meta.translated, asrModel: meta.asr_model, punctuationModel: meta.punctuation_model,
+            translationModel: meta.translation_model, corpusWork: meta.corpus_work,
             gitHubLink: `${REPO}/tree/main/OpenData/${meta.folder.split("/").map(encodeURIComponent).join("/")}`,
             lines: lines.map((line, l) => hit(x, line, l, line[0])),
         }

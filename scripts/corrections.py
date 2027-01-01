@@ -23,7 +23,7 @@ from pathlib import Path
 REPO = Path(__file__).resolve().parents[1]
 DATA = REPO / "OpenData"
 CORRECTIONS = REPO / "corrections"
-TRANSLATED = REPO / "registers/corrected_translations.tsv"  # machine English of corrections' texts (translate.py): manx, english
+TRANSLATED = REPO / "registers/corrected_translations.tsv"  # machine English of corrections' texts (translate.py): id, manx, english
 COLS = ["segment", "kind", "text", "seen", "nickname", "date", "random_check"]
 
 
@@ -120,7 +120,7 @@ def show_punctuated(f):
 def apply(out):
     out = Path(out)
     corrections = load()
-    translated = dict(x.split("\t") for x in TRANSLATED.read_text(encoding="utf-8").split("\n")[1:-1]) if TRANSLATED.exists() else {}
+    translated = dict(x.split("\t")[1:] for x in TRANSLATED.read_text(encoding="utf-8").split("\n")[1:-1]) if TRANSLATED.exists() else {}
     if out.exists():
         sys.exit(f"{out} already exists: give a new folder")
     shutil.copytree(DATA, out)

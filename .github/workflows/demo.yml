@@ -5,7 +5,7 @@ name: demo
 on:
   push:
     branches: [main]
-    paths: [OpenData/**, corrections/**, registers/removed.tsv, demo/**, scripts/demo.py, scripts/corrections.py, .github/workflows/demo.yml]
+    paths: [OpenData/**, corrections/**, registers/removed.tsv, registers/corrected_translations.tsv, demo/**, scripts/demo.py, scripts/corrections.py, .github/workflows/demo.yml]
   workflow_dispatch:
 permissions:
   contents: read
