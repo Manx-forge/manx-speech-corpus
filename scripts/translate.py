@@ -36,10 +36,20 @@ def translate(texts):
     model = nllb_infer.Translator()
     texts = sorted(texts, key=lambda t: (-len(t), t))
     for i in range(0, len(texts), CHUNK):
-        part = texts[i:i + CHUNK]
-        # no AI line is over 250 characters: with half the room for its translation, three times as many fit in 24 GB
-        nllb_infer.BATCH, nllb_infer.MAX_LENGTH = (192, 128) if len(part[0]) <= 250 else (64, 256)
-        yield from zip(part, model.translate("\n".join(part), "gv2en").split("\n"), strict=True)
+        part, out = texts[i:i + CHUNK], None
+        # no AI line is over 250 characters, so half the room for its translation is enough
+        nllb_infer.BATCH, nllb_infer.MAX_LENGTH = (96, 128) if len(part[0]) <= 250 else (64, 256)
+        while out is None:
+            try:
+                out = model.translate("\n".join(part), "gv2en").split("\n")
+            except RuntimeError as e:
+                if "out of memory" not in str(e) or nllb_infer.BATCH == 1:
+                    raise
+            if out is None:  # outside the except, which would keep the memory in use
+                model.torch.cuda.empty_cache()
+                nllb_infer.BATCH //= 2
+                print(f"translate: out of memory, {nllb_infer.BATCH} lines at a time", flush=True)
+        yield from zip(part, out, strict=True)
         print(f"translate: {i + len(part)} of {len(texts)}", flush=True)
 
 

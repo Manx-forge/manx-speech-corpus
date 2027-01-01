@@ -411,9 +411,14 @@ class Translation(CorrectionCase):
         self.model = self.root / "model"
         self.model.mkdir()
         (self.model / "nllb_infer.py").write_text("""from pathlib import Path
+from types import SimpleNamespace
+ROOM = 10 ** 6  # the largest batch that fits in memory
 class Translator:
+    torch = SimpleNamespace(cuda=SimpleNamespace(empty_cache=lambda: None))
     device = "cpu"
     def translate(self, text, direction):
+        if BATCH > ROOM:
+            raise RuntimeError("CUDA out of memory")
         with open(Path(__file__).with_name("given.txt"), "a") as f:
             f.write(text + "\\n")
         return text.upper()
@@ -462,6 +467,12 @@ class Translator:
         cache.write_text("\n".join(lines[:-1]) + "\n" + lines[-1][:9])
         self.translate()
         self.assertEqual(len(self.given()), len(first) + 1)
+        self.assertEqual(read(self.ai / "document.csv")[0]["MachineEnglish"], "TA MEE AYNS SHOH")
+
+    def test_a_batch_too_big_for_the_gpu_is_halved(self):
+        code = self.model / "nllb_infer.py"
+        code.write_text(code.read_text().replace("10 ** 6", "20"))
+        self.translate()
         self.assertEqual(read(self.ai / "document.csv")[0]["MachineEnglish"], "TA MEE AYNS SHOH")
 
     def test_a_corrected_line_of_spoken_english_is_not_translated(self):
