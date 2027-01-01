@@ -289,6 +289,16 @@ phrase). The site hosts no audio, because of storage and licensing.
 | D159 | Spoken English in search (2027-01-01; carries out D136 and D149) | An English search reads the English and mixed lines of AI transcripts as well as translations. A minimum confidence hides lines that have none, and they rank last. |
 | D160 | Human transcripts of several lines (Chris, 2027-01-01, without sample pages; carries out D148) | `turns.py human` cuts them by speaker and sentence, and no word changes. No speaker labels in recordings under 30 s, in plays whose text names the speakers, or where the lesser of two voices has under a tenth of the words (a reader playing a part). |
 | D161 | AI text not to publish (Chris, 2027-01-01) | `registers/no_transcript.tsv` lists recordings whose AI text is too wrong; the export skips them. |
+| D162 | Step 7 before Step 5 (Chris, 2027-01-01) | Machine translation is built before the correction tool. Its main use is finding Manx speech by searching in English; reading comes second. |
+| D163 | Lines to translate (Chris, 2027-01-01) | All Manx and mixed lines without human English, short and low-confidence ones included. Not spoken English. |
+| D164 | Unit of translation (Chris, 2027-01-01) | Each line alone, so the English belongs to its own Manx and only an edited line goes stale. |
+| D165 | Judging the translations (Chris, 2027-01-01) | Scores decide, with no reading test. The full run goes ahead only at BLEU 50 or more on the 4,119 lines with human English that R7 was not trained on. |
+| D166 | Machine English in the files (Chris, 2027-01-01) | Its own column, apart from `English`, which stays human only. |
+| D167 | Machine English in search (Chris, 2027-01-01) | Included by default, ranked below human and spoken English, with a filter to leave it out. On both sites. |
+| D168 | Translations of doubtful lines (Chris, 2027-01-01) | Shown and searchable. The English of a line under 60 is shaded, and the minimum-confidence filter hides it. |
+| D169 | Label (Chris, 2027-01-01) | "Machine translation", with no percentage. |
+| D170 | Monthly translation (Chris, 2027-01-01) | A stage after punctuation translates new episodes and lines whose Manx has changed. A failure stops the job. |
+| D171 | Model licence (Chris, 2027-01-01) | The README names R7 and its NLLB licence (CC BY-NC 4.0) beside the new column. |
 
 ## Design
 
