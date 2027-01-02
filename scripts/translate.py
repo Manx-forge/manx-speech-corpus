@@ -5,7 +5,7 @@
 
 MODEL holds gv-mt's nllb_infer.py and its models (R7, as live on gaelgai.im). Each line is translated alone, in its punctuated text if it has one.
 Spoken English is left out. The manifest's translation_model names the model. CACHE keeps each translation under the exact Manx it was made
-from, so a line whose Manx changes is done again, a stopped run carries on, and a repeated line is done once.
+from, as the model wrote it, so a line whose Manx changes is done again, a stopped run carries on, and a repeated line is done once.
 """
 import json
 import os
@@ -57,6 +57,18 @@ def bare(text):
     return re.sub(r"[\W_]+", " ", text.lower()).strip()
 
 
+def without_notes(gv, en):
+    """The translation without the notes the model learned from dictionaries: "(see Animals)", "(pl)", "six (6)", "today (today)" (D178)."""
+    if "(" in gv:
+        return en
+
+    def keep(m):
+        note, before = bare(m[1]), bare(en[:m.start()])
+        dictionary = re.fullmatch(r"see [A-Z].*|pl|plural|years|person|beginning|\d{1,2}", m[1])
+        return "" if dictionary or f" {before}".endswith(f" {note}") else m[0]
+    return re.sub(r"\s*\(([^()]+)\)", keep, en).strip() or en
+
+
 def score():
     import sacrebleu
     seen = set()
@@ -104,14 +116,14 @@ def main():
         cols = [c for c in doc[0] if c != "MachineEnglish"]
         cols.insert(max(cols.index(c) for c in ("Manx", "Punctuated", "English") if c in cols) + 1, "MachineEnglish")
         for r in doc:
-            r["MachineEnglish"] = have[shown(r)] if needs_english(r) else ""
+            r["MachineEnglish"] = without_notes(shown(r), have[shown(r)]) if needs_english(r) else ""
         write(mf.parent / "document.csv", cols, doc)
         m = json.loads(mf.read_text(encoding="utf-8"))
         m["translation_model"] = VERSION
         mf.write_text(json.dumps(m, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     if corrected or TRANSLATED.exists():
         TRANSLATED.parent.mkdir(exist_ok=True)
-        TRANSLATED.write_text("id\tmanx\tenglish\n" + "".join(f"{rid}\t{gv}\t{have[gv]}\n" for rid, gv in corrected), encoding="utf-8")
+        TRANSLATED.write_text("id\tmanx\tenglish\n" + "".join(f"{rid}\t{gv}\t{without_notes(gv, have[gv])}\n" for rid, gv in corrected), encoding="utf-8")
     print(f"translate: {len(works)} recordings have machine English")
 
 

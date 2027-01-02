@@ -451,6 +451,26 @@ class Translator:
         self.assertIn("translation_model", json.loads((self.ai / "manifest.json.txt").read_text()))
         self.assertNotIn("translation_model", json.loads((self.human / "manifest.json.txt").read_text()))
 
+    def test_dictionary_notes_of_the_model_are_left_out(self):
+        for gv, en, kept in (
+                ("Lugh ayns yllin", "Mouse in a lamb (see Animals).", "Mouse in a lamb."),
+                ("Row shiu aeg", "Were you (pl) young", "Were you young"),
+                ("Tar,", "come (plural)", "come"),
+                ("Shey", "six (6)", "six"),
+                ("hoght.", "eight (years)", "eight"),
+                ("jiu.", "today (today).", "today."),
+                ("Shennal", "Old (old)", "Old"),
+                # what adds to the English, or is in the Manx, or is all there is, stays
+                ("ec Yn Cheshaght", "by Yn Cheshaght (The Manx Language Society)", None),
+                ("ta jannoo craid.", "that makes a mock (of) me.", None),
+                ("dy bleeaney", "of this year (2021)", None),
+                ("Shey (6)", "six (6)", None),
+                ("Lugh", "(see Animals)", None)):
+            with self.subTest(en):
+                out = subprocess.run([sys.executable, "-c", "import sys; sys.argv = ['t']; from translate import without_notes as w; import os; print(w(os.environ['GV'], os.environ['EN']))"],
+                                     cwd=self.root / "scripts", env={**os.environ, "GV": gv, "EN": en}, capture_output=True, text=True)
+                self.assertEqual(out.stdout.strip(), kept or en, out.stderr)
+
     def test_a_second_run_translates_only_what_changed(self):
         self.translate()
         first = self.given()
