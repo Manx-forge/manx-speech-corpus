@@ -154,8 +154,10 @@ may use the machine English. Lessons and exercises stay there.
   line also gets a permanent web link. The learning platform reads the release, not the site's own data files, which are numbered by position.
 - **Audio:** the learning platform plays it from its source and stores no clips. Recordings without a working link, Common Voice included, are text only.
 - **Reuse rights:** a licence field for each recording, "not known" until its source's published terms are found. Those stay in the feed, so labelled.
-
-**Parked:** flagging unknown words, search across mutations, and simplifying the pipeline.
+- **Search across mutations:** *mie* also finds *vie*. First check whether the text corpus's word-forms index can be reused for speech.
+- **Words not in the dictionary:** AI words in neither the dictionary nor the text corpus are marked "not in the dictionary", never "wrong": some are names.
+- **Simpler pipeline:** the monthly job depends less on Titan's file paths, and search is no longer written twice (C# and JavaScript) if that can be
+  avoided. The monthly job must give the same output before and after. Settle the search part before building search across mutations.
 
 ## Out of scope
 Contributing recordings or whole transcripts, learner pages, user accounts, and moving the site off GitHub Pages.
