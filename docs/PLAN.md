@@ -306,7 +306,7 @@ phrase). The site hosts no audio, because of storage and licensing.
 | D172 | Claude pass dropped (Chris, 2027-01-01) | It lowered the error rate (interviews 58.0% to 55.3%, Loayr-v2 15.2% to 12.6%), but all 78,000 doubtful lines would take about a week of the Claude allowance. Corrections to 95 recordings are kept, unpublished, in `work/step4/claude/full/`. Ends D144–D146. |
 | D173 | Spoken English marked with a pill (Chris, 2027-01-02) | No language column: an English line has an "English" pill beside it, on a recording's page and in search results. Manx and mixed lines have none. Replaces the column in D154. |
 | D174 | Colour bands (Chris, 2027-01-02) | Green from 90, amber 60–89, red below 60, for lines and words. The pill shows the colour only; the percentage shows on pointing at it or tapping it. Replaces D132 and the percentage in D154's badge. |
-| D175 | AI pills (Chris, 2027-01-02) | "AI transcription" and "AI translation", on the right, each level with its own text. A translation's is grey, because it has no confidence. Replaces the labels in D65 ("AI · checked" is now "AI transcription · checked"), D154 and D169. |
+| D175 | AI labels (Chris, 2027-01-02) | Each row has one box on the right, with "AI transcription" and, under it, "AI translation" where the English is one. Its colour and percentage are the transcription's confidence; without one it is grey. Where a person transcribed the line, "AI translation" is a grey pill under "Human". Replaces the labels in D65 ("AI · checked" is now "AI transcription · checked"), D154 and D169. |
 
 ## Design
 
