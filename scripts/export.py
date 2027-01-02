@@ -55,19 +55,12 @@ def is_wrong(segment, wrong):
 
 
 def speakers(rid, segs):
-    """The published name of each speaker number in segs: the same for a person in every recording (speakers.py, D163). In a recording left out
-    of that, letters, which mean nothing in another one"""
-    numbers = list(dict.fromkeys(s["speaker"] for s in segs))
+    """The published ID of each speaker number in segs: the same for a person in every recording (speakers.py, D179)"""
     if not hasattr(speakers, "known"):
-        label = {r["person"]: r["label"] for r in table(SPEAKERS / "people.tsv")}
-        speakers.known = collections.defaultdict(dict)
-        for r in table(SPEAKERS / "voices.tsv"):
-            speakers.known[r["recording"]][int(r["voice"])] = label.get(r["person"], "Unknown speaker")
-    known = speakers.known.get(rid)
-    if not known:
-        return {n: f"Speaker {chr(65 + k)}" if len(numbers) > 1 else "" for k, n in enumerate(numbers)}
-    if "words" in segs[0] and isinstance(segs[0]["words"], list):  # AI text has the voices' own numbers
-        return {n: known.get(n, "Unknown speaker") for n in numbers}
+        speakers.known = {(r["recording"], int(r["voice"])): r["id"] for r in table(SPEAKERS / "voices.tsv")}
+    numbers = list(dict.fromkeys(s["speaker"] for s in segs))
+    if isinstance(segs[0]["words"], list):  # AI text has the voices' own numbers
+        return {n: speakers.known[rid, n] for n in numbers}
     turns = [t for t in map(json.loads, open(TURNS / "turns" / f"{rid}.jsonl", encoding="utf-8")) if t["kind"] == "turn"]
     out = {}
     for n in numbers:  # a human transcript: whoever speaks during most of their lines
@@ -76,7 +69,8 @@ def speakers(rid, segs):
             for t in turns if s["speaker"] == n else ():
                 heard[t["speaker"]] += max(0.0, min(s["end"], t["end"]) - max(s["start"], t["start"]))
         voice, most = heard.most_common(1)[0] if heard else (None, 0)
-        out[n] = known.get(voice, "Unknown speaker") if most >= 0.8 * sum(heard.values()) > 0 else "Unknown speaker" if len(numbers) > 1 else ""
+        # one "speaker" with several voices is a play whose text names them: no ID would be right
+        out[n] = speakers.known[rid, voice] if most and (len(numbers) > 1 or most >= 0.8 * sum(heard.values())) else ""
     return out
 
 

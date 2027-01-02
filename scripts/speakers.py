@@ -1,12 +1,13 @@
-"""One number for a person across recordings (D163), from the voices that `turns.py segment` separated within each.
+"""One ID for a person across recordings (D179, D180), from the voices that `turns.py segment` separated within each.
 
   speakers.py prints   (GPU)  voiceprints of every recording that has none yet -> prints/<id>.npz
-  speakers.py assign          each new voice gets the number of the person it sounds like, or a new number; numbers given never change
+  speakers.py assign          each new voice gets the ID of the person it sounds like, or a new one; IDs given never change
 
-Everything is under SPEAKERS and private, names above all: this repo is public. It gets only the labels, through export.py.
-  voices.tsv: recording, voice (its "speaker" in turns/), person (empty: too short to tell)
-  people.tsv: person, label (as published: "Speaker 5", "Child", "Music", "Unknown speaker"), name
-Common Voice is left out: its terms forbid finding out who the speakers are. `prints` needs the whisperx env.
+Everything is under SPEAKERS and private, names above all: this repo is public. It gets only the IDs, through export.py.
+  voices.tsv: recording, voice (its "speaker" in turns/), person, id (as published: "S005"; "Music" for singing and jingles)
+  people.tsv: person, kind (child, music or empty), name
+A child's voice has another ID in each recording, so that nobody can follow a child. So has a voice too short to match.
+Common Voice is never matched, only given IDs: its terms forbid finding out who the speakers are. `prints` needs the whisperx env.
 """
 import collections
 import csv
@@ -21,7 +22,7 @@ from turns import DATA, SR, WORK, audio, rows
 
 SPEAKERS = Path(os.environ.get("SPEAKERS_WORK", DATA / "speakers"))
 LENGTHS, CLIPS = (6.0, 4.0, 3.0, 2.0, 1.5, 1.0), 12  # seconds of a clip, and clips of a voice
-SAME, ENOUGH = 0.6, 12.0  # a voice this like a person is theirs (D163); an unknown voice needs this many seconds of clips to be a new person
+SAME, ENOUGH = 0.6, 12.0  # a voice this like a person is theirs (D179); an unknown voice needs this many seconds of clips to be a new person
 
 
 def clips(turns):
@@ -94,27 +95,37 @@ def write(name, head, lines):
 
 def assign():
     voices, people = [list(r.values()) for r in table("voices.tsv")], [list(r.values()) for r in table("people.tsv")]
-    known = {r[0] for r in voices}
+    known, kind = {(rid, voice) for rid, voice, *_ in voices}, {int(p[0]): p[1] for p in people}
+    last = max([*kind, *(int(v[3][1:]) for v in voices if v[3] != "Music")])
     total = collections.defaultdict(float)
-    for rid, voice, person in voices:
+    for rid, voice, person, _ in voices:
         if person and (got := voiceprints(rid).get(int(voice))) and got[1] >= ENOUGH:
             total[int(person)] = total[int(person)] + got[0]
-    new = sorted(f.stem for f in (SPEAKERS / "prints").glob("*.npz") if f.stem not in known)
-    for rid in new:
-        for voice, (print_, seconds) in voiceprints(rid).items():
-            person = max(total, key=lambda p: unit(total[p]) @ print_)
-            if unit(total[person]) @ print_ < SAME:
-                person = ""
-                if seconds >= ENOUGH:
-                    person = max(int(p[0]) for p in people) + 1
-                    people.append([person, f"Speaker {person}", ""])
+    new = 0
+    for f in sorted((WORK / "turns").glob("*.jsonl")):
+        rid = f.stem
+        here = [] if rid.startswith("loayr-") else [v for v in dict.fromkeys(t["speaker"] for t in rows(f) if t["kind"] == "turn") if (rid, str(v)) not in known]
+        prints_ = voiceprints(rid) if here and not rid.startswith("sps-") else {}
+        for voice in here:
+            person, (print_, seconds) = "", prints_.get(voice, (None, 0))
+            if seconds:
+                person = max(total, key=lambda p: unit(total[p]) @ print_)
+                person = person if unit(total[person]) @ print_ >= SAME else ""
+            if not person or kind[person] == "child":
+                last += 1
+            id_ = f"S{last:03d}"
+            if seconds >= ENOUGH and not person:
+                person, kind[last] = last, ""
+                people.append([last, "", ""])
+            elif person and kind[person] != "child":
+                id_ = "Music" if kind[person] == "music" else f"S{person:03d}"
             if person and seconds >= ENOUGH:
                 total[person] = total[person] + print_
-            voices.append([rid, voice, person])
-            print(f"  {rid} voice {voice}: {next((p[1] for p in people if int(p[0]) == person), 'too short to tell')}")
-    write("people.tsv", ["person", "label", "name"], people)
-    write("voices.tsv", ["recording", "voice", "person"], voices)
-    print(f"assign: {len(new)} new recordings, {len(people)} people")
+            voices.append([rid, voice, person, id_])
+            new += 1
+    write("people.tsv", ["person", "kind", "name"], people)
+    write("voices.tsv", ["recording", "voice", "person", "id"], voices)
+    print(f"assign: {new} new voices, {len(people)} people")
 
 
 if __name__ == "__main__":

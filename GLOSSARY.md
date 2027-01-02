@@ -19,7 +19,7 @@ A stretch of a recording in which one person speaks. From Step 4 of the upgrade 
 _Avoid_: Paragraph, speaker segment
 
 **Speaker**:
-One person, with the same number in every recording, as "Speaker 27". Who they are is kept private. Children are all "Child", singing and jingles "Music", and a voice too short or mixed to tell "Unknown speaker". In a recording left out of the matching the voices have letters, as "Speaker A", which mean nothing in another recording.
+One person, with the same ID in every recording, as "S027". Who they are is kept private. Children, voices too short to match and Common Voice have another ID in each recording. Singing and jingles are "Music".
 
 **Language**:
 What is spoken in a segment: Manx, English or mixed. Spoken English is part of the transcript, not a translation.
