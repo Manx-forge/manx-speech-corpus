@@ -51,30 +51,22 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09142-s050,S311,mie goll magh as ny,Mie goll magh as ny,,284.69,285.47,asr,41,284.69,285.47
 09142-s051,S311,shailjyn,shailjyn.,,287.63,287.90,asr,18,287.63,287.90
 09142-s052,S311,scrabble,Scrabble,,288.62,288.89,asr,7,288.62,288.89
-09142-s053,Music,ny,Ny,,313.85,313.97,asr,28,313.85,313.97
-09142-s054,Music,yee,Yee.,,331.07,331.58,asr,40,331.07,331.58
+09142-s053,Music,,,,313.85,331.58,asr,,313.85,331.58
 09142-s055,S001,vreeshey,Vreeshey.,,340.23,340.83,asr,92,340.23,340.83
 09142-s056,S001,tar gys my hie tar gys y thie aym noght,"Tar gys my hie, Tar gys y thie aym noght.",,341.04,344.58,asr,96,341.04,344.58
 09142-s057,S001,o foshil jee yn dorrys da breeshey lhig da breejey cheet stiagh,"O, foshil Jee yn dorrys da Breeshey, lhig da breejey cheet stiagh.",,345.30,350.43,asr,93,345.30,350.43
 09142-s058,S001,breeshey,Breeshey.,,351.15,351.72,asr,38,351.15,351.72
 09142-s059,S001,tar gys y thie aym noght,Tar gys y thie aym noght.,,352.17,354.24,asr,93,352.17,354.24
-09142-s060,Music,vel,Vel?,,355.10,355.22,asr,35,355.10,355.22
+09142-s060,Music,,,,355.10,355.22,asr,,355.10,355.22
 09142-s061,S001,shee yee as shee ghooinney,Shee Yee as shee ghooinney.,,374.32,376.39,asr,76,374.32,376.39
 09142-s062,S001,shee yee as cholumb killey,Shee Yee as cholumb killey,,376.90,379.00,asr,71,376.90,379.00
 09142-s063,S001,er dagh uinnag as dagh dorrys er dagh goaill stiagh rehollys er kiare corneilyn y thie,"er dagh uinnag as dagh dorrys, er dagh goaill stiagh rehollys er kiare corneilyn y thie.",,379.79,388.22,asr,96,379.79,388.22
 09142-s064,S001,er y voayl ta mee my lhie,Er y voayl ta mee my lhie.,,389.03,390.71,asr,96,389.03,390.71
 09142-s065,S001,as shee yee orrym pene,As shee Yee orrym pene.,,391.52,393.47,asr,95,391.52,393.47
-09142-s066,Music,shee yee as shee ooilley,Shee Yee as shee ooilley.,,394.54,395.77,asr,52,394.54,395.77
-09142-s067,Music,shee yee as coayl yn keeilleyr,Shee Yee as coayl yn keeilleyr,,401.30,406.43,asr,56,401.30,406.43
-09142-s068,Music,ed achon jag ed ach dores,"Ed achon jag, ed ach dores,",mixed,410.18,413.21,asr,,410.18,413.21
-09142-s069,Music,Ed act hoc est,Ed act hoc est,en,414.77,417.95,asr,,414.77,417.95
-09142-s070,Music,"iach rei holus,","iach rei holus,",en,419.09,419.78,asr,,419.09,419.78
-09142-s071,Music,ecce con ele natai.,ecce con ele natai.,en,420.89,425.00,asr,,420.89,425.00
-09142-s072,Music,er y voayl ta mish my lhie,"Er y voayl ta mish my lhie,",,427.87,431.56,asr,57,427.87,431.56
-09142-s073,Music,as shee yoarey,as shee yoarey,,433.68,436.26,asr,45,433.68,436.26
+09142-s066,Music,,,,394.54,436.26,asr,,394.54,436.26
 09142-s074,S001,ree ny rollageyn,Ree Ny Rollageyn.,,442.39,443.80,asr,97,442.39,443.80
 09142-s075,S001,cur bannaght ort my chree my stoyr,"Cur bannaght ort, my chree, my stoyr.",,443.80,446.29,asr,95,443.80,446.29
-09142-s076,Music,v'ee ny rollageyn cabbann atop my chree my stoyr,"V'ee Ny Rollageyn cabbann atop, my chree my stoyr.",,446.84,452.81,asr,44,446.84,452.81
+09142-s076,Music,,,,446.84,452.81,asr,,446.84,452.81
 09142-s077,S001,bannaght jee nish cur orts nish,Bannaght Jee nish cur orts nish.,,453.91,456.19,asr,93,453.91,456.19
 09142-s078,S001,ayr as mac as spyrryd noo as moirrey,"Ayr as Mac, as Spyrryd Noo, as Moirrey.",,456.40,459.64,asr,96,456.40,459.64
 09142-s079,S001,bannit bishee dty vainney my voa,Bannit bishee dty vainney my voa.,,459.67,462.19,asr,88,459.67,462.19
@@ -739,34 +731,14 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09142-s738,S311,sesshoonyn ashoon,Sesshoonyn ashoon.,,2418.71,2419.49,asr,26,2418.71,2419.49
 09142-s739,S311,radio vannin,Radio Vannin.,,2421.35,2422.82,asr,25,2421.35,2422.82
 09142-s740,S001,goll as gaccan,Goll as gaccan.,,2423.72,2424.71,asr,87,2423.72,2424.71
-09142-s741,Music,quoi ren row eh queeyll cho quaagh,Quoi ren row eh queeyll cho quaagh?,,2429.10,2431.86,asr,60,2429.10,2431.86
-09142-s742,Music,quaillag ny quaiyllyn,Quaillag ny Quaiyllyn?,,2432.46,2433.60,asr,46,2432.46,2433.60
-09142-s743,Music,queig,Queig?,,2434.41,2434.65,asr,71,2434.41,2434.65
-09142-s744,Music,quoi ren row eh queeyll cho quaagh,Quoi ren row eh queeyll cho quaagh?,,2435.88,2438.52,asr,48,2435.88,2438.52
-09142-s745,Music,quaillag ny quaiyllyn,Quaillag ny Quaiyllyn?,,2439.39,2440.44,asr,40,2439.39,2440.44
-09142-s746,Music,quoi,Quoi,,2441.13,2441.34,asr,57,2441.13,2441.34
-09142-s747,Music,quoi ren row ny queeyll cho quaagh,quoi ren row ny queeyll cho quaagh?,,2442.74,2445.44,asr,62,2442.74,2445.44
-09142-s748,Music,quaillit ny quaiyllynquaquaqua,Quaillit ny Quaiyllynquaquaqua?,mixed,2446.19,2447.66,asr,42,2446.19,2447.66
-09142-s749,Music,quoi ren rouyr,Quoi ren rouyr?,,2449.66,2450.86,asr,47,2449.66,2450.86
-09142-s750,Music,queeylhoalquaagh quaillit ny quaillit,Queeylhoalquaagh Quaillit ny quaillit?,mixed,2451.68,2455.07,asr,46,2451.68,2455.07
-09142-s751,Music,quoi,Quoi,,2455.07,2455.18,asr,62,2455.07,2455.18
+09142-s741,Music,,,,2429.10,2455.18,asr,,2429.10,2455.18
 09142-s752,S006,quoi ren row eh queeyl pock quaagh,Quoi ren row eh queeyl pock quaagh?,,2459.31,2462.01,asr,73,2459.31,2462.01
 09142-s753,S006,quaillag ny quaiyllyn,Quaillag ny Quaiyllyn?,,2462.34,2463.48,asr,93,2462.34,2463.48
 09142-s754,S006,quoi,Quoi,,2464.68,2464.92,asr,52,2464.68,2464.92
 09142-s755,S006,quoi ren row eh queeyll cho quaagh,quoi ren row eh queeyll cho quaagh?,,2465.94,2467.89,asr,85,2465.94,2467.89
 09142-s756,S006,quaillag ny quaiyllyn,Quaillag ny Quaiyllyn?,,2468.07,2469.42,asr,95,2468.07,2469.42
 09142-s757,S006,quoi,Quoi,,2469.81,2470.11,asr,96,2469.81,2470.11
-09142-s758,Music,quoi ren row eh queeyll cho quaagh,Quoi ren row eh queeyll cho quaagh?,,2474.50,2477.29,asr,65,2474.50,2477.29
-09142-s759,Music,quaillag ny quaiyllyn,Quaillag ny quaiyllyn?,,2477.89,2479.03,asr,43,2477.89,2479.03
-09142-s760,Music,queig queiglaa,Queig queiglaa.,,2479.84,2480.56,asr,40,2479.84,2480.56
-09142-s761,Music,quoi ren row eh queeyll cho quaagh,Quoi ren row eh queeyll cho quaagh?,,2481.31,2483.92,asr,58,2481.31,2483.92
-09142-s762,Music,quaillag ny quaiyllyn,Quaillag ny Quaiyllyn?,,2484.82,2485.87,asr,43,2484.82,2485.87
-09142-s763,Music,quoi,Quoi,,2486.53,2486.74,asr,58,2486.53,2486.74
-09142-s764,Music,quoi ren row ny queeyll cho quaagh,quoi ren row ny queeyll cho quaagh?,,2488.18,2490.85,asr,62,2488.18,2490.85
-09142-s765,Music,quaillit ny quaiyllynquaquaqua,Quaillit ny Quaiyllynquaquaqua,mixed,2491.60,2493.07,asr,34,2491.60,2493.07
-09142-s766,Music,quoi ren rouney,Quoi ren Rouney?,,2495.08,2496.64,asr,46,2495.08,2496.64
-09142-s767,Music,queeylhoalquaagh quaillit ny quaillit,Queeylhoalquaagh Quaillit ny quaillit?,mixed,2497.12,2499.61,asr,49,2497.12,2499.61
-09142-s768,Music,quoi,Quoi,,2500.27,2500.45,asr,64,2500.27,2500.45
+09142-s758,Music,,,,2474.50,2500.45,asr,,2474.50,2500.45
 09142-s769,S006,goll as gaccan,Goll as gaccan?,,2502.86,2503.91,asr,90,2502.86,2503.91
 09142-s770,S006,v'eh grait dy dod eh shassoo er shooylaghan ghoolish as gallic mac rish deiney ayns baatyn va ny sodjey magh ny chionney skyr,"V'eh grait dy dod eh shassoo er shooylaghan Ghoolish as Gallic Mac rish deiney ayns baatyn va ny sodjey magh ny chionney skyr,",,2504.24,2512.46,asr,90,2504.24,2512.46
 09142-s771,S006,as vad abyl clashtyn eh,as vad abyl clashtyn eh.,,2512.82,2515.16,asr,91,2512.82,2515.16
@@ -892,11 +864,6 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09142-s891,S001,as myr shoh ta shin er jeet gys jerrey phodcast,as myr shoh ta shin er jeet gys jerrey phodcast.,,3168.86,3171.41,asr,97,3168.86,3171.41
 09142-s892,S001,shoh abbyr shen reesht reesht slane lhiu,"Shoh abbyr shen, reesht, reesht, slane lhiu.",,3171.64,3174.70,asr,95,3171.64,3174.70
 09142-s893,S311,stashoonyn ashoon radio vannin,Stashoonyn ashoon Radio Vannin.,,3175.36,3178.84,asr,44,3175.36,3178.84
-09142-s894,Music,Don't sit in the slow lane.,Don't sit in the slow lane.,en,3180.56,3181.97,asr,,3180.56,3181.97
-09142-s895,Music,Join the fast lane right now with Shure's all-new Superfast Plus Broadband.,Join the fast lane right now with Shure's all-new Superfast Plus Broadband.,en,3182.18,3187.16,asr,,3182.18,3187.16
-09142-s896,Music,"Enjoy more bandwidth, amazing speeds and the best value on the island from just £23.95 per month.","Enjoy more bandwidth, amazing speeds and the best value on the island from just £23.95 per month.",en,3187.67,3193.73,asr,,3187.67,3193.73
-09142-s897,Music,So don't be left behind.,So don't be left behind.,en,3194.24,3195.62,asr,,3194.24,3195.62
-09142-s898,Music,Get a piece of the high-speed action with Superfast Plus Broadband from Shure.,Get a piece of the high-speed action with Superfast Plus Broadband from Shure.,en,3195.83,3200.33,asr,,3195.83,3200.33
-09142-s899,Music,"For details, visit our stores in Douglas, Ramsey and Port Erin or click shure.com.","For details, visit our stores in Douglas, Ramsey and Port Erin or click shure.com.",en,3200.90,3205.61,asr,,3200.90,3205.61
+09142-s894,Music,,,,3180.56,3205.61,asr,,3180.56,3205.61
 09142-s900,S311,logh bee ayns shoh,Logh bee ayns shoh.,,3206.93,3208.55,asr,46,3206.93,3208.55
-09142-s901,Music,Terms and conditions apply.,Terms and conditions apply.,en,3208.92,3209.88,asr,,3208.92,3209.88
+09142-s901,Music,,,,3208.92,3209.88,asr,,3208.92,3209.88

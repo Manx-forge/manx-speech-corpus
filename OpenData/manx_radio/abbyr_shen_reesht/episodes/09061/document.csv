@@ -1,6 +1,6 @@
 Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
 09061-s001,S001,Manx Radio Pod,Manx Radio Pod,en,0.09,1.23,asr,,0.09,1.23
-09061-s002,Music,Podcasts.,Podcasts.,en,0.96,1.89,asr,,0.96,1.89
+09061-s002,Music,,,,0.96,1.89,asr,,0.96,1.89
 09061-s003,S001,bee shoh,Bee shoh,,2.03,3.05,asr,51,2.03,3.05
 09061-s004,S001,shoh diu abbyr shen reesht lesh meeryn sy ghaelg ass claare radio vannin er yn chiaghtin shoh chaie,"shoh diu, Abbyr shen reesht lesh meeryn sy Ghaelg ass claare Radio Vannin Er yn chiaghtin shoh chaie",,9.20,15.29,asr,96,9.20,15.29
 09061-s005,S310,radio,Radio,,20.08,20.56,asr,21,20.08,20.56
@@ -766,11 +766,6 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09061-s765,S001,abbyr shen reesht,Abbyr shen reesht.,,3073.88,3074.75,asr,96,3073.88,3074.75
 09061-s766,S001,slane lhiu,Slane lhiu,,3074.84,3075.35,asr,75,3074.84,3075.35
 09061-s767,S310,seshoonyn ashoon marino vannin,Seshoonyn Ashoon Marino Vannin.,,3075.99,3079.44,asr,41,3075.99,3079.44
-09061-s768,Music,Don't sit in the slow lane.,Don't sit in the slow lane.,en,3081.00,3082.41,asr,,3081.00,3082.41
-09061-s769,Music,Join the fast lane right now with Shure's all-new Superfast Plus Broadband.,Join the fast lane right now with Shure's all-new Superfast Plus Broadband.,en,3082.62,3087.60,asr,,3082.62,3087.60
-09061-s770,Music,"Enjoy more bandwidth, amazing speeds, and the best value on the island from just mee dy.","Enjoy more bandwidth, amazing speeds, and the best value on the island from just mee dy.",en,3088.11,3093.63,asr,,3088.11,3093.63
-09061-s771,Music,So don't be left behind.,So don't be left behind.,en,3094.71,3096.06,asr,,3094.71,3096.06
-09061-s772,Music,Get a piece of the high-speed action with Superfast Plus Broadband from Shure.,Get a piece of the high-speed action with Superfast Plus Broadband from Shure.,en,3096.27,3100.77,asr,,3096.27,3100.77
-09061-s773,Music,"For details, visit our stores in Douglas, Ramsey, and Port Erin, or click shure.com.","For details, visit our stores in Douglas, Ramsey, and Port Erin, or click shure.com.",en,3101.34,3105.93,asr,,3101.34,3105.93
+09061-s768,Music,,,,3081.00,3105.93,asr,,3081.00,3105.93
 09061-s774,S310,logh bee ayns shoh,Logh bee ayns shoh.,,3107.37,3108.54,asr,46,3107.37,3108.54
-09061-s775,Music,daunsin audishyn supply,Daunsin audishyn supply,mixed,3109.36,3110.32,asr,40,3109.36,3110.32
+09061-s775,Music,,,,3109.36,3110.32,asr,,3109.36,3110.32

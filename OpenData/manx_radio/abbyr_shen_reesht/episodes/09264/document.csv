@@ -1,7 +1,7 @@
 Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-09264-s001,Music,Manx Radio Pod,Manx Radio Pod,en,0.09,1.23,asr,,0.09,1.23
+09264-s001,Music,,,,0.09,1.23,asr,,0.09,1.23
 09264-s002,S001,Podcasts podcast,Podcasts podcast,en,0.96,2.31,asr,,0.96,2.31
-09264-s003,Music,powered by shure,Powered by Shure.,mixed,2.02,3.01,asr,,2.02,3.01
+09264-s003,Music,,,,2.02,3.01,asr,,2.02,3.01
 09264-s004,S311,hooar,Hooar,,4.39,4.54,asr,19,4.39,4.54
 09264-s005,S001,abbyr shen reesht as ta shin goaill toshiaght lesh kiaull as cooish as aynjee ta dooinney quaiyl-chied y neesht jeu kiaull as cooish,"Abbyr shen reesht, as ta shin goaill toshiaght lesh kiaull as cooish, as aynjee ta dooinney quaiyl-chied y neesht jeu, Kiaull as cooish.",,7.97,15.95,asr,94,7.97,15.95
 09264-s006,S001,agh ayns abbyr shen reesht cha nel shin clashtyn ny cooishyn echey,"Agh ayns abbyr shen reesht, cha nel shin clashtyn ny cooishyn echey.",,16.25,19.79,asr,97,16.25,19.79
@@ -443,11 +443,6 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09264-s442,S001,slane lhiu,Slane lhiu,,1944.31,1944.94,asr,96,1944.31,1944.94
 09264-s443,S311,seshoonyn ashoon,Seshoonyn ashoon.,,1950.36,1951.20,asr,50,1950.36,1951.20
 09264-s444,S311,radio vannin,Radio Vannin.,mixed,1952.91,1954.47,asr,39,1952.91,1954.47
-09264-s445,Music,Don't sit in the slow lane.,Don't sit in the slow lane.,en,1955.14,1956.53,asr,,1955.14,1956.53
-09264-s446,Music,Join the fast lane right now with Shure's all-new Superfast Plus Broadband.,Join the fast lane right now with Shure's all-new Superfast Plus Broadband.,en,1956.73,1961.74,asr,,1956.73,1961.74
-09264-s447,Music,"Enjoy more bandwidth, amazing speeds, and the best value on the island from just mee dy.","Enjoy more bandwidth, amazing speeds, and the best value on the island from just mee dy.",en,1962.22,1966.69,asr,,1962.22,1966.69
-09264-s448,Music,So don't be left behind.,So don't be left behind.,en,1966.93,1970.17,asr,,1966.93,1970.17
-09264-s449,Music,Get a piece of the high-speed action with Superfast Plus Broadband from Shure.,Get a piece of the high-speed action with Superfast Plus Broadband from Shure.,en,1970.38,1974.88,asr,,1970.38,1974.88
-09264-s450,Music,"For details, visit our stores in Douglas, Ramsey, and Port Erin, or click shure.com.","For details, visit our stores in Douglas, Ramsey, and Port Erin, or click shure.com.",en,1975.45,1980.19,asr,,1975.45,1980.19
+09264-s445,Music,,,,1955.14,1980.19,asr,,1955.14,1980.19
 09264-s451,S311,logh bee ayns shoh,Logh bee ayns shoh.,,1981.49,1982.66,asr,43,1981.49,1982.66
-09264-s452,Music,Terms and conditions apply.,Terms and conditions apply.,en,1983.46,1984.42,asr,,1983.46,1984.42
+09264-s452,Music,,,,1983.46,1984.42,asr,,1983.46,1984.42

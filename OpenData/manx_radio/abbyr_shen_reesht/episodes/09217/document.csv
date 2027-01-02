@@ -1,7 +1,7 @@
 Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
 09217-s001,S001,Manx Radio Podcasts.,Manx Radio Podcasts.,en,0.12,1.86,asr,,0.12,1.86
 09217-s002,S001,powered by shure,Powered by Shure.,mixed,2.07,3.03,asr,,2.07,3.03
-09217-s003,Music,sessal,Sessal.,mixed,3.44,4.04,asr,10,3.44,4.04
+09217-s003,Music,,,,3.44,4.04,asr,,3.44,4.04
 09217-s004,S001,cha row traa dou dy aarlaghey abbyr shen reesht roish my jagh mee dy cheau kuse dy laghyn cheumooie jeh'n ellan as cha nel glioonag aym ec y traa t'ayn noadyr,"Cha row traa dou dy aarlaghey Abbyr shen reesht roish my jagh mee dy cheau kuse dy laghyn cheumooie jeh'n Ellan, as cha nel glioonag aym ec y traa t'ayn noadyr.",,9.23,18.44,asr,96,9.23,18.44
 09217-s005,S001,myr shoh shen yn oyr dy vel shoh magh agglagh gyn caa dy yannoo eh derrey haink mee reesht,"Myr shoh, shen yn oyr dy vel shoh magh agglagh gyn caa dy yannoo eh derrey haink mee reesht.",,18.80,24.77,asr,96,18.80,24.77
 09217-s006,S001,as dy jarroo cha nel shiaght laa goll ec y traa t'ayn,"As dy jarroo, cha nel shiaght laa goll ec y traa t'ayn.",,25.68,28.80,asr,96,25.68,28.80
@@ -102,7 +102,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09217-s101,S001,ren eshyn toiggal neesht dy ren shin ooilley kenjallys erskyn coontey ren coyrlaghey da,Ren eshyn toiggal neesht dy ren shin ooilley kenjallys erskyn coontey ren coyrlaghey da.,,449.10,455.28,asr,96,449.10,455.28
 09217-s102,S001,dy lhissagh yn laue echeysyn ny ve shen yinnagh cur rooshee erash bun myr cooinaghtyn casherick as cha nee meechasherick,"Dy lhissagh yn laue echeysyn ny ve shen yinnagh cur Rooshee erash bun myr cooinaghtyn casherick, as cha nee meechasherick.",,455.55,463.86,asr,87,455.55,463.86
 09217-s103,S001,ghow eh kesmad er oaie as dooyrt eh dy dunnal ga,"Ghow eh kesmad er oaie as dooyrt eh dy dunnal, Ga",,465.61,468.88,asr,93,465.61,468.88
-09217-s104,Music,ga dy row,Ga dy row,,468.64,469.30,asr,59,468.64,469.30
+09217-s104,Music,,,,468.64,469.30,asr,,468.64,469.30
 09217-s105,S001,braew yn laue echey er-creau as dy row yn eddin echey cho bane as sniaghtey,"Braew yn laue echey er-creau, as dy row yn eddin echey cho bane as sniaghtey,",,468.81,473.37,asr,93,468.81,473.37
 09217-s106,S001,my charrey feer veih bun y chree brisht aym ta mee cur booise dhyt,"My charrey feer veih bun y chree brisht aym, ta mee cur booise dhyt.",,474.50,480.00,asr,94,474.50,480.00
 09217-s107,S001,insh dou ny vees orrym jannoo as cha jeanym tuittym,"Insh dou ny vees orrym jannoo, as cha jeanym tuittym.",,480.68,483.44,asr,96,480.68,483.44
@@ -178,11 +178,6 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09217-s177,S001,slane lhiu,Slane lhiu,,836.38,837.01,asr,96,836.38,837.01
 09217-s178,S311,seshoon yn ashoon,Seshoon yn Ashoon,,843.03,843.54,asr,26,843.03,843.54
 09217-s179,S311,radio vannin,Radio Vannin.,,845.37,846.81,asr,52,845.37,846.81
-09217-s180,Music,Don't sit in the slow lane.,Don't sit in the slow lane.,en,847.63,849.01,asr,,847.63,849.01
-09217-s181,Music,Join the fast lane right now with Shure's all-new Superfast Plus Broadband.,Join the fast lane right now with Shure's all-new Superfast Plus Broadband.,en,849.22,854.23,asr,,849.22,854.23
-09217-s182,Music,"Enjoy more bandwidth, amazing speeds and the best value on the island from just £23.95 per month.","Enjoy more bandwidth, amazing speeds and the best value on the island from just £23.95 per month.",en,854.71,860.80,asr,,854.71,860.80
-09217-s183,Music,So don't be left behind.,So don't be left behind.,en,861.31,862.66,asr,,861.31,862.66
-09217-s184,Music,Get a piece of the high-speed action with Superfast Plus Broadband from Shure.,Get a piece of the high-speed action with Superfast Plus Broadband from Shure.,en,862.87,867.40,asr,,862.87,867.40
-09217-s185,Music,"For details, visit our stores in Douglas, Ramsey and Port Erin or click shure.com.","For details, visit our stores in Douglas, Ramsey and Port Erin or click shure.com.",en,867.94,872.68,asr,,867.94,872.68
+09217-s180,Music,,,,847.63,872.68,asr,,847.63,872.68
 09217-s186,S311,logh bee ayns shoh,Logh bee ayns shoh,,873.98,875.15,asr,45,873.98,875.15
-09217-s187,Music,daunsin audition supply,Daunsin audition supply,mixed,875.97,876.93,asr,39,875.97,876.93
+09217-s187,Music,,,,875.97,876.93,asr,,875.97,876.93

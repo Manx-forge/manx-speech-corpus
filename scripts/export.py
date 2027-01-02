@@ -37,6 +37,7 @@ REPO = Path(__file__).resolve().parents[1]
 OUT = REPO / "OpenData"
 TURNS = Path("/store/store3/data/Manx_Resources/manx_speech_corpus/turns")  # segments/: turns.py cut, confidence/: confidence.py words
 SPEAKERS = TURNS.parent / "speakers"  # speakers.py; private
+MUSIC = "Music"  # the Speaker of singing and jingles
 PUNCTUATION = TURNS.with_name("models") / "punctuation/punctuator.json"
 ENGLISH = REPO / "loayr/full_eng_translations.tsv"
 ASR_MODEL = "Whisper large-v3 fine-tuned (unfreeze_top12), n-best rescored with TDNN + KenLM; spoken English by Whisper large-v3; speakers by pyannote"
@@ -240,6 +241,14 @@ def export():
             origin, (segs, conf_model) = "asr", spoken(rid)
             words, confs, lines, spans, cuts, who = [], [], [], [], [], speakers(rid, segs)
             for k, s in enumerate(segs, 1):
+                if who[s["speaker"]] == MUSIC:  # no text: one empty line for all of it, until someone speaks (D181)
+                    if lines and lines[-1][0] == MUSIC:
+                        spans[-1], cuts[-1] = (spans[-1][0], max(spans[-1][1], s["end"])), (*cuts[-1][:2], max(cuts[-1][2], s["end"]))
+                    else:
+                        lines.append((MUSIC, "", [], "asr", "", "", ""))
+                        spans.append((s["start"], s["end"]))
+                        cuts.append((f"{rid}-s{k:03d}", s["start"], s["end"]))
+                    continue
                 said = s["text"] if s["lang"] == "en" else unmarked(s["text"])
                 lines.append((who[s["speaker"]], "", list(range(len(words), len(words) + len(s["words"]))), "asr",
                               mean(s["confs"]), s["text"], "" if s["lang"] == "gv" else s["lang"]))
@@ -273,9 +282,9 @@ def export():
                     w.writerow([li, k, x["word"].lower() if lower else x["word"], f"{x['start']:.2f}" if al else "",
                                 f"{x['end']:.2f}" if al else "", "aligned" if al else "unaligned", confs[i]])
         cw = corpus_manifests().get(r["corpus_work"], {})
-        opening = " ".join(" ".join(words[i]["word"] for i in lines[0][2]).split()[:6])  # untitled: its first words
+        opening = " ".join(" ".join(words[i]["word"] for i in next((l[2] for l in lines if l[2]), [])).split()[:6])  # untitled: its first words
         m = {"ident": f"speech-{rid}", "name": cw.get("name") or unquote(r["title"]).strip()
-             or f"“{opening}…” ({'Learn Manx app' if r['source'] == 'learn_manx' else r['source']})",
+             or f"{f'“{opening}…”' if opening else MUSIC} ({'Learn Manx app' if r['source'] == 'learn_manx' else r['source']})",
              **{k: cw[k] for k in ("createdCircaStart", "createdCircaEnd", "author", "notes", "translated") if k in cw},
              **({"createdCircaStart": r["date"], "createdCircaEnd": r["date"]} if len(r["date"]) > 4  # a day
                 else {"createdCircaStart": f"{r['date']}-01-01", "createdCircaEnd": f"{r['date']}-12-31"} if r["date"] else {}),
@@ -352,7 +361,7 @@ def check(ref="HEAD"):
             continue
         for i, l in enumerate(doc):
             a, b = float(l["SubStart"]), float(l["SubEnd"])
-            if not 0 <= a <= b or not l["Manx"] or l["Origin"] not in ("human", "asr") \
+            if not 0 <= a <= b or (not l["Manx"]) != (l["Speaker"] == MUSIC and l["Origin"] == "asr") or l["Origin"] not in ("human", "asr") \
                     or (l["Confidence"] != "" if l["Origin"] == "human" else not 0 <= int(l["Confidence"] or 0) <= 100) \
                     or l.get("ManxColumnLanguage", "") not in ("", "en", "mixed") or l.get("ManxColumnLanguage") == "en" and l["Confidence"]:
                 bad(f"line {i}: {l}")
@@ -365,6 +374,9 @@ def check(ref="HEAD"):
         old = [o for o in old if m["origin"] != "asr" or not is_wrong(o[0], wrong)]
         if doc and all(re.search(r"-s\d+$", l["Segment"]) for l in doc):  # the one time a recording was cut anew (D134, D148)
             old = [o for o in old if re.search(r"-s\d+$", o[0])]
+        music = [(float(l["CutStart"]), float(l["CutEnd"])) for l in doc if not l["Manx"]]
+        quiet = {o[0] for o in old if any(a <= float(o[1]) and float(o[2]) <= b for a, b in music)}  # found to be music since (D181)
+        old, now = [o for o in old if o[0] not in quiet], [n for n in now if n[0] not in quiet]
         if now != old:
             changed = [o[0] for o in old if o not in now]
             bad(f"published segments lost or recut: {', '.join(changed[:5])}" if changed else "published segments reordered")

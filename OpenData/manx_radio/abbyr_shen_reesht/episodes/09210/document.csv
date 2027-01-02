@@ -221,7 +221,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09210-s220,S001,foast goll as gaccan fastyr jedoonee,"Foast goll as Gaccan, Fastyr Jedoonee.",,1133.09,1135.61,asr,94,1133.09,1135.61
 09210-s221,S001,va simon clarke briaght jeh phil goll mychione yn arrane oie vie as myr shoh dinsh fill da focklyn yn daa rolley,"Va Simon Clarke briaght jeh Phil goll mychione yn arrane oie vie, as myr shoh dinsh fill da focklyn yn daa rolley,",,1136.18,1144.01,asr,91,1136.18,1144.01
 09210-s222,S001,agh va recortys jeant ec culture vannin jeh fill goaill arrane neesht as myr shoh son dooragh myr dooyrt mee ta shin clashtyn recortys shen neesht,"agh va recortys jeant ec Culture Vannin jeh fill goaill arrane neesht, as myr shoh son dooragh, Myr dooyrt mee, ta shin clashtyn recortys shen neesht.",,1145.00,1153.94,asr,95,1145.00,1153.94
-09210-s223,Music,goll as gaccan,Goll as Gaccan.,,1154.83,1155.88,asr,64,1154.83,1155.88
+09210-s223,Music,,,,1154.83,1155.88,asr,,1154.83,1155.88
 09210-s224,S006,t'ee goll thie as goll dy lhiat,T'ee goll thie as goll dy lhiat.,,1157.04,1159.29,asr,92,1157.04,1159.29
 09210-s225,S006,ta'n stoyl ta foym greinnagh mee roym,Ta'n stoyl ta foym Greinnagh mee roym.,,1159.53,1162.13,asr,95,1159.53,1162.13
 09210-s226,S006,t'ee,T'ee.,,1162.70,1162.88,asr,97,1162.70,1162.88
@@ -233,21 +233,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09210-s232,S006,t'eh geginagh shin ta goll dy lhie,T'eh geginagh shin ta goll dy lhie.,,1173.57,1177.02,asr,93,1173.57,1177.02
 09210-s233,S006,t'eh bunnys traa dy ghra,T'eh bunnys traa dy ghra.,,1177.59,1179.45,asr,97,1177.59,1179.45
 09210-s234,S006,oie vie,Oie vie.,,1179.90,1180.56,asr,97,1179.90,1180.56
-09210-s235,Music,te tregol tai,Te tregol tai,mixed,1181.88,1183.41,asr,,1181.88,1183.41
-09210-s236,Music,"asgol a lai,","asgol a lai,",en,1185.48,1186.98,asr,,1185.48,1186.98
-09210-s237,Music,tan stolt a fom grein ag mi-rom,tan stolt a fom grein ag mi-rom.,mixed,1188.81,1193.31,asr,,1188.81,1193.31
-09210-s238,Music,t'ee the signal dooin,T'ee the signal dooin,,1195.34,1197.56,asr,58,1195.34,1197.56
-09210-s239,Music,gleashagh,gleashagh.,,1199.45,1200.08,asr,31,1199.45,1200.08
-09210-s240,Music,t'eh tayrn dys traa,T'eh tayrn dys traa,,1202.00,1203.77,asr,34,1202.00,1203.77
-09210-s241,Music,ny lhiabbagh,ny lhiabbagh.,,1205.36,1205.69,asr,10,1205.36,1205.69
-09210-s242,Music,my guillyn vie,My guillyn vie.,,1209.49,1210.72,asr,64,1209.49,1210.72
-09210-s243,Music,shegin dooin goll thie,Shegin dooin goll thie.,,1212.40,1214.74,asr,70,1212.40,1214.74
-09210-s244,Music,ta'n ard jeh,Ta'n ard jeh,,1216.88,1219.31,asr,50,1216.88,1219.31
-09210-s245,Music,deyrey chiolley,deyrey chiolley.,,1221.19,1222.15,asr,51,1221.19,1222.15
-09210-s246,Music,t'eh geaynag shin goll dy lhie,T'eh geaynag shin goll dy lhie.,,1224.90,1229.16,asr,49,1224.90,1229.16
-09210-s247,Music,t'eh bunnys,T'eh bunnys.,,1233.00,1233.78,asr,66,1233.00,1233.78
-09210-s248,Music,traa dy ghra,Traa dy ghra.,,1234.41,1236.66,asr,51,1234.41,1236.66
-09210-s249,Music,oie va,Oie va,,1240.20,1240.35,asr,68,1240.20,1240.35
+09210-s235,Music,,,,1181.88,1240.35,asr,,1181.88,1240.35
 09210-s250,S311,stationyn adsyn radio vannin,Stationyn Adsyn Radio Vannin,,1249.40,1253.51,asr,37,1249.40,1253.51
 09210-s251,S001,goll as gaccan,Goll as gaccan.,,1254.40,1255.39,asr,89,1254.40,1255.39
 09210-s252,S001,phil gawne ginsh da simon clarke focklyn yn arrane oie vie,"Phil Gawne ginsh da Simon Clarke focklyn yn arrane Oie vie,",,1255.95,1259.70,asr,80,1255.95,1259.70
@@ -379,11 +365,6 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09210-s378,S001,she bee eh mysh shiaght beeym,She bee eh mysh shiaght beeym.,,1858.38,1859.94,asr,96,1858.38,1859.94
 09210-s379,S001,as er shen ta'n traa er jeet dy chur kione er,As er shen ta'n traa er jeet dy chur kione er.,,1861.31,1863.86,asr,92,1861.31,1863.86
 09210-s380,S001,abbyr shen reesht cheayrt shoh as myr shoh slane lhiu,"Abbyr shen reesht cheayrt shoh, as myr shoh slane lhiu.",,1863.86,1867.25,asr,96,1863.86,1867.25
-09210-s381,Music,Don't sit in the slow lane.,Don't sit in the slow lane.,en,1876.73,1878.14,asr,,1876.73,1878.14
-09210-s382,Music,Join the fast lane right now with Shure's all-new Superfast Plus Broadband.,Join the fast lane right now with Shure's all-new Superfast Plus Broadband.,en,1878.35,1883.33,asr,,1878.35,1883.33
-09210-s383,Music,"Enjoy more bandwidth, amazing speeds and the best value on the island from just mee dy.","Enjoy more bandwidth, amazing speeds and the best value on the island from just mee dy.",en,1883.84,1889.54,asr,,1883.84,1889.54
-09210-s384,Music,So don't be left behind.,So don't be left behind.,en,1890.41,1891.79,asr,,1890.41,1891.79
-09210-s385,Music,Get a piece of the high-speed action with Superfast Plus Broadband from Shure.,Get a piece of the high-speed action with Superfast Plus Broadband from Shure.,en,1892.00,1896.50,asr,,1892.00,1896.50
-09210-s386,Music,"For details, visit our stores in Douglas, Ramsey and Port Erin or click shure.com.","For details, visit our stores in Douglas, Ramsey and Port Erin or click shure.com.",en,1897.07,1901.81,asr,,1897.07,1901.81
+09210-s381,Music,,,,1876.73,1901.81,asr,,1876.73,1901.81
 09210-s387,S311,logh bee ayns shoh,Logh bee ayns shoh.,,1903.09,1904.26,asr,48,1903.09,1904.26
-09210-s388,Music,Terms and conditions apply.,Terms and conditions apply.,en,1905.06,1906.05,asr,,1905.06,1906.05
+09210-s388,Music,,,,1905.06,1906.05,asr,,1905.06,1906.05

@@ -1,10 +1,10 @@
 Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
 09151-s001,S001,Manx Radio Podcasts.,Manx Radio Podcasts.,en,0.12,1.86,asr,,0.12,1.86
 09151-s002,S001,powered by shure,Powered by Shure.,mixed,2.07,3.03,asr,,2.07,3.03
-09151-s003,Music,radio vannin,Radio Vannin,mixed,5.40,5.88,asr,36,5.40,5.88
+09151-s003,Music,,,,5.40,5.88,asr,,5.40,5.88
 09151-s004,S001,as shoh dy liooar,As shoh dy liooar,,8.55,10.32,asr,71,8.55,10.32
 09151-s005,S001,myr shen reesht as meeryn sy ghaelg aynsyn va ry chlashtyn ayns claareyn radio vannin er yn chiaghtin,myr shen reesht as meeryn sy Ghaelg aynsyn va ry chlashtyn ayns claareyn Radio Vannin er yn chiaghtin,,11.34,17.04,asr,89,11.34,17.04
-09151-s006,Music,seshanyn ashoon radio vannin,Seshanyn Ashoon Radio Vannin.,,17.71,20.86,asr,44,17.71,20.86
+09151-s006,Music,,,,17.71,20.86,asr,,17.71,20.86
 09151-s007,S001,atreih,Atreih.,,23.52,24.06,asr,92,23.52,24.06
 09151-s008,S001,cha row jamys jeheiney goll er scaalheaney fastyr jeheiney shoh chaie,"Cha row Jamys Jeheiney goll er scaalheaney fastyr Jeheiney shoh chaie,",,24.12,28.08,asr,95,24.12,28.08
 09151-s009,S001,myr shoh cha nel agh meeryn ass goll as gaccan as claare ny gael reesht,myr shoh cha nel agh meeryn ass Goll as Gaccan as Claare ny Gael reesht.,,28.75,32.83,asr,93,28.75,32.83
@@ -16,30 +16,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09151-s015,S006,traa ta mee dooisht ayns y voghrey,Traa ta mee dooisht ayns y voghrey,,61.41,63.54,asr,92,61.41,63.54
 09151-s016,S006,roish my vrishey-trostey s'mie lhiam jeeaghyn magh ass yn uinnag,"roish my vrishey-trostey, S'mie lhiam jeeaghyn magh ass yn uinnag.",,64.27,68.95,asr,94,64.27,68.95
 09151-s017,S006,s'mie lhiam gra moghrey mie grian,"S'mie lhiam gra, Moghrey mie grian.",,69.13,72.28,asr,96,69.13,72.28
-09151-s018,Music,tra ta mee dooisht ayns y,Tra ta mee dooisht ayns y,,78.11,79.28,asr,61,78.11,79.28
-09151-s019,Music,voghrey roish my brishey-trostey,voghrey roish my brishey-trostey.,,80.69,81.75,asr,55,80.69,81.75
-09151-s020,Music,s'mie lhiam jeeaghyn magh ass yn uinnag,S'mie lhiam jeeaghyn magh ass yn uinnag.,,83.03,85.38,asr,60,83.03,85.38
-09151-s021,Music,s'mie lhiam gra,"S'mie lhiam gra,",,85.38,86.91,asr,63,85.38,86.91
-09151-s022,Music,moghrey,Moghrey,,88.85,89.09,asr,66,88.85,89.09
-09151-s023,Music,mie ghrian,mie ghrian.,,96.14,97.10,asr,50,96.14,97.10
-09151-s024,Music,tra ta mee dooisht ayns y,Tra ta mee dooisht ayns y,,101.03,102.41,asr,74,101.03,102.41
-09151-s025,Music,voghrey roish my vees er-trostey,voghrey roish my vees er-trostey.,,103.70,105.26,asr,61,103.70,105.26
-09151-s026,Music,s'mie lhiam jeeaghyn magh ass yn uinnag,S'mie lhiam jeeaghyn magh ass yn uinnag.,,106.01,108.35,asr,67,106.01,108.35
-09151-s027,Music,s'mie lhiam gra,"S'mie lhiam gra,",,108.35,110.36,asr,71,108.35,110.36
-09151-s028,Music,moghrey mie fliaghey,Moghrey mie fliaghey.,,111.74,114.71,asr,67,111.74,114.71
-09151-s029,Music,moghrey my hiarn,"Moghrey my Hiarn,",,118.17,119.43,asr,40,118.17,119.43
-09151-s030,Music,tra ta mee dooisht ayns y,Tra ta mee dooisht ayns y,,123.96,125.10,asr,81,123.96,125.10
-09151-s031,Music,voghrey roish my vees er-trostey,voghrey roish my vees er-trostey.,,126.39,127.80,asr,57,126.39,127.80
-09151-s032,Music,s'mie lhiam jeeaghyn magh ass yn uinnag,S'mie lhiam jeeaghyn magh ass yn uinnag.,,128.67,131.01,asr,62,128.67,131.01
-09151-s033,Music,s'mie lhiam gra,"S'mie lhiam gra,",,131.01,132.51,asr,69,131.01,132.51
-09151-s034,Music,moghrey mie gheay,Moghrey mie gheay.,,133.56,134.85,asr,53,133.56,134.85
-09151-s035,Music,moghrey mie gheay,Moghrey mie gheay.,,136.08,139.38,asr,54,136.08,139.38
-09151-s036,Music,tra ta mee dooisht ayns y voghrey,Tra ta mee dooisht ayns y voghrey,,169.66,172.30,asr,63,169.66,172.30
-09151-s037,Music,roish ny brishey trustyr,roish ny brishey trustyr.,,172.28,173.59,asr,46,172.28,173.59
-09151-s038,Music,s'mie lhiam jeeaghyn magh ass yn uinnag,S'mie lhiam jeeaghyn magh ass yn uinnag.,,174.50,176.69,asr,62,174.50,176.69
-09151-s039,Music,s'mie lhiam gra,"S'mie lhiam gra,",,176.69,178.06,asr,63,176.69,178.06
-09151-s040,Music,moghrey mie ghrian,Moghrey mie ghrian.,,183.81,185.69,asr,47,183.81,185.69
-09151-s041,Music,stationyn adsyn radio vannin,Stationyn adsyn Radio Vannin.,,193.83,197.94,asr,31,193.83,197.94
+09151-s018,Music,,,,78.11,197.94,asr,,78.11,197.94
 09151-s042,S001,goll as gaccan,Goll as gaccan,,198.84,199.82,asr,94,198.84,199.82
 09151-s043,S001,goin as v'eh chebbal recortys jeh ny raaghyn shen,"goin, as v'eh chebbal recortys jeh ny raaghyn shen.",,200.80,204.16,asr,92,200.80,204.16
 09151-s044,S001,moghrey mie ghrian ayns goll as gaccan fastyr jedoonee,"Moghrey mie ghrian, ayns goll as gaccan, fastyr Jedoonee,",,204.46,208.09,asr,96,204.46,208.09
@@ -141,8 +118,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09151-s140,S001,choud's v'ee shlee ny feeackleyn as ny meillyn eck as dod mee ennaghtyn yn ennal cheh er my scoarnagh,"choud's v'ee shlee ny feeackleyn as ny meillyn eck, as dod mee ennaghtyn yn ennal cheh er my scoarnagh.",,748.13,754.59,asr,44,748.13,754.59
 09151-s141,S001,eisht ghow crackan my scoarnagh toshiaght er jialgaghey syn aght ta'n crackan ayd,Eisht ghow crackan my scoarnagh toshiaght er jialgaghey syn aght ta'n crackan ayd.,,755.31,761.61,asr,96,755.31,761.61
 09151-s142,S001,tra ta'n laue vees er-chee kickley eh cheet ny sniessey,"Tra ta'n laue vees er-chee, kickley eh cheet ny sniessey",,761.61,765.33,asr,94,761.61,765.33
-09151-s143,Music,eddyr,Eddyr.,,764.91,765.24,asr,27,764.91,765.24
-09151-s144,Music,as ny sniessey,As ny sniessey,,765.75,766.80,asr,82,765.75,766.80
+09151-s143,Music,,,,764.91,766.80,asr,,764.91,766.80
 09151-s145,S001,dod mee ennaghtyn loght meen,Dod mee ennaghtyn loght meen.,,767.93,770.54,asr,97,767.93,770.54
 09151-s146,S001,bibbernee ny meillyn er creg er yn ard ennaghtagh my scoarnagh as ny booghyn creoi jeh daa feeackle birragh,"Bibbernee ny meillyn er creg er yn ard ennaghtagh my scoarnagh, as ny booghyn creoi jeh daa feeackle birragh.",,770.72,779.03,asr,93,770.72,779.03
 09151-s147,S001,veg agh bentyn rhym as fargaghey ayns shen,Veg agh bentyn rhym as fargaghey ayns shen.,,779.48,782.78,asr,96,779.48,782.78
@@ -166,12 +142,4 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09151-s165,S001,as ayns shen shen eh voish,As ayns shen shen eh voish.,,879.46,880.99,asr,92,879.46,880.99
 09151-s166,S001,abbyr shen reesht,Abbyr shen reesht.,,881.08,882.10,asr,97,881.08,882.10
 09151-s167,S001,myr shoh nish slane lhiu,Myr shoh nish slane lhiu.,,882.55,884.02,asr,95,882.55,884.02
-09151-s168,Music,"It's my shouldn't, not shouldn't,","It's my shouldn't, not shouldn't,",en,888.60,891.42,asr,,888.60,891.42
-09151-s169,Music,not in your mind,not in your mind,en,892.59,893.01,asr,,892.59,893.01
-09151-s170,Music,"Don't sit in the slow lane, join the fast lane right now with Shure's all new Superfast Plus Broadband.","Don't sit in the slow lane, join the fast lane right now with Shure's all new Superfast Plus Broadband.",en,893.81,900.41,asr,,893.81,900.41
-09151-s171,Music,"Enjoy more bandwidth, amazing speeds and the best value on the island from just mee","Enjoy more bandwidth, amazing speeds and the best value on the island from just mee",en,900.89,906.14,asr,,900.89,906.14
-09151-s172,Music,dy,dy.,,907.52,907.58,asr,46,907.52,907.58
-09151-s173,Music,"So don't be left behind, get a piece of the high speed action with Superfast Plus Broadband from Shure.","So don't be left behind, get a piece of the high speed action with Superfast Plus Broadband from Shure.",en,907.58,913.55,asr,,907.58,913.55
-09151-s174,Music,"For details, visit our stores in Douglas, Ramsey and Port Erin or click shure.com.","For details, visit our stores in Douglas, Ramsey and Port Erin or click shure.com.",en,914.12,918.86,asr,,914.12,918.86
-09151-s175,Music,logh bee ayns shoh,Logh bee ayns shoh.,,920.17,921.34,asr,40,920.17,921.34
-09151-s176,Music,Terms and conditions apply.,Terms and conditions apply.,en,922.14,923.10,asr,,922.14,923.10
+09151-s168,Music,,,,888.60,923.10,asr,,888.60,923.10

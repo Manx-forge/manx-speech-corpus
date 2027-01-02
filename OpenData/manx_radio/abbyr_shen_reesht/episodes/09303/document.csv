@@ -1,7 +1,7 @@
 Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
 09303-s001,S001,Manx Radio Podcasts.,Manx Radio Podcasts.,en,0.09,1.83,asr,,0.09,1.83
 09303-s002,S001,powered by shure,Powered by Shure.,mixed,2.04,3.00,asr,,2.04,3.00
-09303-s003,Music,stationyn na,Stationyn na,mixed,3.41,4.64,asr,22,3.41,4.64
+09303-s003,Music,,,,3.41,4.64,asr,,3.41,4.64
 09303-s004,S319,eh,Eh,,6.69,6.75,asr,40,6.69,6.75
 09303-s005,S001,shoh dy jarroo,"Shoh, dy jarroo.",,8.81,9.60,asr,83,8.81,9.60
 09303-s006,S001,podcast abbyr shen reesht as s'mie lhiam gra dy row dooinney quaiyl ayns shoh sy chlaare echey kiaull as cooish,"Podcast Abbyr shen reesht, as s'mie lhiam gra dy row dooinney quaiyl ayns shoh sy chlaare echey, Kiaull as cooish.",,9.74,16.25,asr,95,9.74,16.25
@@ -41,8 +41,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09303-s040,S002,ta shin er ve ny shiaght shiaghtinyn shoh chaie ta shin er ve jeeaghyn,Ta shin er ve ny shiaght shiaghtinyn shoh chaie ta shin er ve jeeaghyn.,,176.29,180.79,asr,84,176.29,180.79
 09303-s041,S002,ta shin er ve ersooyl rish pretty hiaghtin ennagh roish shen va shin cloie feer ny foalsey,Ta shin er ve ersooyl rish pretty hiaghtin ennagh roish shen va shin cloie feer ny foalsey.,,182.76,187.32,asr,94,182.76,187.32
 09303-s042,S002,so shoh diu gamman elley jeh feer ny foalsey,So shoh diu gamman elley jeh feer ny foalsey.,,187.89,192.93,asr,97,187.89,192.93
-09303-s043,Music,feer,Feer,,196.24,196.57,asr,79,196.24,196.57
-09303-s044,Music,oh,Oh.,,197.10,197.16,asr,29,197.10,197.16
+09303-s043,Music,,,,196.24,197.16,asr,,196.24,197.16
 09303-s045,S002,ny,Ny,,197.54,197.60,asr,27,197.54,197.60
 09303-s046,S002,ayns y ghamman shoh shegin diu ginsh dou cre'n skeeal va crooit enmys,"Ayns y ghamman shoh, shegin diu ginsh dou cre'n skeeal va crooit enmys.",,198.65,204.11,asr,96,198.65,204.11
 09303-s047,S002,ta three skeeallyn veih yn naight aym agh nane jeu cha nel eh veih'n naight er chor erbee ve crooit enmys,"Ta three skeeallyn veih yn naight aym, agh nane jeu, cha nel eh veih'n naight er chor erbee ve crooit enmys.",,204.62,212.00,asr,92,204.62,212.00
@@ -70,7 +69,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09303-s069,S002,garey marish aynshoh,garey marish aynshoh.,,289.19,291.41,asr,76,289.19,291.41
 09303-s070,S002,lioaran shoh,Lioaran shoh,,291.62,292.34,asr,28,291.62,292.34
 09303-s071,S319,kiaull,Kiaull,,292.59,293.19,asr,56,292.59,293.19
-09303-s072,Music,boallagh,Boallagh.,,292.71,292.95,asr,8,292.71,292.95
+09303-s072,Music,,,,292.71,292.95,asr,,292.71,292.95
 09303-s073,S002,shen gollrish gearey,Shen gollrish gearey,,294.74,296.02,asr,51,294.74,296.02
 09303-s074,S002,marish anthoil orrin,marish anthoil orrin.,,298.10,299.69,asr,66,298.10,299.69
 09303-s075,S002,shoh,Shoh.,,299.69,300.13,asr,94,299.69,300.13
@@ -182,7 +181,7 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09303-s181,S319,Aw.,Aw.,en,766.10,766.16,asr,,766.10,766.16
 09303-s182,S002,bashen kieran ryan band lesh domesticated,"Bashen, Kieran Ryan Band, Lesh Domesticated.",mixed,767.31,770.49,asr,,767.31,770.49
 09303-s183,S002,so lhig dooin goll erash dys yn ghamman ain,So lhig dooin goll erash dys yn ghamman ain.,,772.50,775.56,asr,92,772.50,775.56
-09303-s184,Music,boayl feer,Boayl feer,,777.72,779.16,asr,46,777.72,779.16
+09303-s184,Music,,,,777.72,779.16,asr,,777.72,779.16
 09303-s185,S002,ny,Ny,,780.15,780.21,asr,28,780.15,780.21
 09303-s186,S002,shoh yn skeeal sjerree mie huyr,"shoh, yn skeeal sjerree mie huyr.",,782.56,785.65,asr,94,782.56,785.65
 09303-s187,S002,vel shoh feer ny foalsey,Vel shoh feer ny foalsey?,,785.65,787.36,asr,97,785.65,787.36
@@ -336,12 +335,6 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09303-s335,S001,shen eh eisht as ta shin er jeet gys jerrey phodcast y cheayrt shoh myr shoh veih abbyr shen reesht,"Shen eh eisht, as ta shin er jeet gys jerrey phodcast y cheayrt shoh, Myr shoh veih Abbyr shen reesht.",,1507.56,1513.13,asr,94,1507.56,1513.13
 09303-s336,S001,slane lhiat,Slane lhiat,,1513.35,1513.97,asr,96,1513.35,1513.97
 09303-s337,S319,eh,Eh.,,1520.66,1520.81,asr,42,1520.66,1520.81
-09303-s338,Music,Don't sit in the slow lane.,Don't sit in the slow lane.,en,1523.20,1524.58,asr,,1523.20,1524.58
-09303-s339,Music,Join the fast lane right now with Shure's all-new Superfast Plus Broadband.,Join the fast lane right now with Shure's all-new Superfast Plus Broadband.,en,1524.79,1529.80,asr,,1524.79,1529.80
-09303-s340,Music,"Enjoy more bandwidth, amazing speeds, and the best value on the island from just mee","Enjoy more bandwidth, amazing speeds, and the best value on the island from just mee",en,1530.28,1535.53,asr,,1530.28,1535.53
-09303-s341,Music,dy,dy.,,1536.91,1536.97,asr,19,1536.91,1536.97
-09303-s342,Music,So don't be left behind.,So don't be left behind.,en,1536.97,1538.23,asr,,1536.97,1538.23
-09303-s343,Music,Get a piece of the high-speed action with Superfast Plus Broadband from Shure.,Get a piece of the high-speed action with Superfast Plus Broadband from Shure.,en,1538.44,1542.94,asr,,1538.44,1542.94
-09303-s344,Music,"For details, visit our stores in Douglas, Ramsey, and Port Erin, or click shure.com.","For details, visit our stores in Douglas, Ramsey, and Port Erin, or click shure.com.",en,1543.51,1548.22,asr,,1543.51,1548.22
+09303-s338,Music,,,,1523.20,1548.22,asr,,1523.20,1548.22
 09303-s345,S319,logh bee ayns shoh,Logh bee ayns shoh.,,1549.55,1551.17,asr,44,1549.55,1551.17
-09303-s346,Music,Terms and conditions apply.,Terms and conditions apply.,en,1551.52,1552.48,asr,,1551.52,1552.48
+09303-s346,Music,,,,1551.52,1552.48,asr,,1551.52,1552.48

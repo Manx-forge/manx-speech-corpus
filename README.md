@@ -27,7 +27,8 @@ AI transcripts, and human ones that came without punctuation, have a `Punctuated
 `Manx`, with punctuation and capitals added by a machine. The corrected copy shows that text as `Manx`.
 
 AI transcripts are cut into lines of one speaker. `Speaker` is an ID such as `S027`, the same for a person in every recording. It is matched by voice, so it
-can be wrong, and who they are is not published. Children, very short voices and Common Voice have another ID in each recording. Spoken English is kept, in the same column as the
+can be wrong, and who they are is not published. Children, very short voices and Common Voice have another ID in each recording.
+Singing and jingles are one line with the speaker `Music` and no text. Spoken English is kept, in the same column as the
 Manx. `ManxColumnLanguage` is `en` for a line in English and `mixed` for one in both languages, and empty for Manx: skip those to have Manx only.
 English words have no confidence.
 

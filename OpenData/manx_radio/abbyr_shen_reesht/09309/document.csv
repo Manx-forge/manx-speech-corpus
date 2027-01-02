@@ -1,7 +1,7 @@
 Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
 09309-s001,S001,Manx Radio Podcasts.,Manx Radio Podcasts.,en,0.09,1.83,asr,,0.09,1.83
 09309-s002,S001,powered by shure,Powered by Shure.,mixed,2.04,3.00,asr,,2.04,3.00
-09309-s003,Music,sessal,Sessal,,3.42,3.99,asr,42,3.42,3.99
+09309-s003,Music,,,,3.42,3.99,asr,,3.42,3.99
 09309-s004,S311,eh,Eh.,,6.08,6.24,asr,15,6.08,6.24
 09309-s005,S001,ta shoh abbyr shen reesht goaill toshiaght lesh meeryn ass shiaght laa vees ry chlashtyn ec y traa t'ayn ec lieh oor lurg queig fastyr jerdein,Ta shoh abbyr shen reesht goaill toshiaght lesh meeryn ass shiaght laa vees ry chlashtyn ec y traa t'ayn ec lieh oor lurg queig fastyr Jerdein,,8.85,18.60,asr,95,8.85,18.60
 09309-s006,S001,ec yn wheiggoo laa as feed mean fouyir nuy cheead jeig as three feed as hoght-jeig,"ec yn wheiggoo laa as feed mean Fouyir, nuy cheead jeig as three feed as hoght-jeig.",,23.98,28.90,asr,93,23.98,28.90
@@ -140,9 +140,6 @@ Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confid
 09309-s139,S001,she skeealyn ass chaglym ny braaraghyn grimm dy ry chlashtyn ayns chyndaays sy ghaelg,She skeealyn ass chaglym ny braaraghyn grimm dy ry chlashtyn ayns chyndaays sy Ghaelg.,,767.65,772.24,asr,94,767.65,772.24
 09309-s140,S001,shen eh eisht as shoh jerrey yn earroo shoh jeh'n phodcast,"Shen eh eisht, as shoh jerrey yn earroo shoh jeh'n phodcast.",,773.19,776.61,asr,90,773.19,776.61
 09309-s141,S001,abbyr shen reesht as myr shoh slane lhiat,"Abbyr shen reesht, as myr shoh slane lhiat.",,776.70,779.55,asr,97,776.70,779.55
-09309-s142,Music,"Don't sit in the slow lane, join the fast lane right now with Shure's all-new Superfast Plus Broadband.","Don't sit in the slow lane, join the fast lane right now with Shure's all-new Superfast Plus Broadband.",en,789.80,796.43,asr,,789.80,796.43
-09309-s143,Music,"Enjoy more bandwidth, amazing speeds and the best value on the island from just £23.95 per month.","Enjoy more bandwidth, amazing speeds and the best value on the island from just £23.95 per month.",en,796.91,803.00,asr,,796.91,803.00
-09309-s144,Music,"So don't be left behind, get a piece of the high-speed action with Superfast Plus Broadband from Shure.","So don't be left behind, get a piece of the high-speed action with Superfast Plus Broadband from Shure.",en,803.51,809.57,asr,,803.51,809.57
-09309-s145,Music,"For details, visit our stores in Douglas, Ramsey and Port Erin or click shure.com.","For details, visit our stores in Douglas, Ramsey and Port Erin or click shure.com.",en,810.14,814.85,asr,,810.14,814.85
+09309-s142,Music,,,,789.80,814.85,asr,,789.80,814.85
 09309-s146,S311,logh bee ayns shoh,Logh bee ayns shoh.,,816.17,817.79,asr,49,816.17,817.79
-09309-s147,Music,Terms and conditions apply.,Terms and conditions apply.,en,818.16,819.12,asr,,818.16,819.12
+09309-s147,Music,,,,818.16,819.12,asr,,818.16,819.12

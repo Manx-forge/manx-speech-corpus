@@ -299,6 +299,17 @@ class SpokenEnglish(CorrectionCase):
     def check(self):
         return self.run_script("export", "check")
 
+    def test_lines_found_to_be_music_lose_their_text(self):
+        commit(self.root)
+        head, one, two, three = self.DOC.splitlines()
+        words = self.WORDS.splitlines()
+        music = "0001-s001,Music,,,,1.00,2.90,asr,,1.00,2.90"
+        self.publish("\n".join([head, music, three]) + "\n", "\n".join([words[0], *(w.replace("2,", "1,", 1) for w in words[5:])]) + "\n")
+        code, out = self.check()
+        self.assertEqual(code, 0, out)
+        self.publish("\n".join([head, music.replace("Music", "S001"), three]) + "\n", "\n".join([words[0], *(w.replace("2,", "1,", 1) for w in words[5:])]) + "\n")
+        self.assertRefused(self.check(), "0001")
+
     def test_ai_text_may_be_cut_anew_once_and_is_then_frozen(self):
         code, out = self.check()
         self.assertEqual(code, 0, out)
