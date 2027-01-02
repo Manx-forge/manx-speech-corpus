@@ -92,7 +92,10 @@ higher on Loayr-v2; and at most 2% of Loayr-v2 segments are labelled English. If
 **Done when:** every source is on the new method; no human word has changed; confidence is refitted and punctuation rerun, each with its
 version recorded; the monthly job uses the new method; Chris has accepted it on the local site, and it is published in one go.
 
-## Step 5: Correction tool (Manx only)
+## Step 5: Correction tool (deferred)
+**Deferred on 2027-01-02, on ethical grounds (D184).** D185–D196 and the spec (`work/upgrade_step5_spec.md` in the data folder) replace the plan below where they
+differ: mainly, corrections go to a private list and not to pull requests, there is no GitHub App, and more than the Manx can be corrected.
+
 **The contributor sees** an "Improve this transcript" button on each recording. For each segment: play, slow down, repeat,
 an edit box, **Save** and **This is correct**, with buttons for *ç* and *Ç*. Low-confidence words are highlighted, and
 filters show low-confidence or unchecked segments. Edits stay in the browser until **Send**, with a count of those waiting.
@@ -113,7 +116,7 @@ works well on a phone.
 malformed and script-containing submissions are refused in tests; with the service down, the corpus works and unsent edits
 are kept.
 
-## Step 6: Volunteer test, then launch
+## Step 6: Volunteer test, then launch (waits for Step 5)
 - One fluent volunteer uses a test link on their own device. The author of PR #3 is the first person to ask.
 - Fix what stops or confuses them, then open the tool to everyone.
 - After the first batch of random checks, re-test confidence and refit if needed.
