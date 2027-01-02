@@ -10,14 +10,15 @@ Step 3 (confidence) was accepted and merged on 2026-12-30 (D118–D133): results
 of the site's note on confidence (`confidenceText.ts` in the fork), and whether pairs such as *cabbyl*/*cabbil* are spelling variants.
 Step 7 (machine translation, built before Step 5: D164–D171, D173–D178, D182; spec in `work/upgrade_step7_spec.md` in the data folder) was accepted
 and published on 2027-01-02 (Chris), with the Speech page's new labels, colours, Recently added and Contributions. R7 passed its test: BLEU 56.3, TER 30.5 on
-4,119 lines. The local site runs on titan at `localhost:5185`. Still open: place names translated as words (Regaby became "fridge"). Known limit: a spoken-English line corrected to Manx gets no machine English, because a correction cannot change a line's language (for Step 5).
+4,119 lines. The local site runs on titan at `localhost:5185`. Still open: place names translated as words (Regaby became "fridge"). Known limit: a spoken-English line corrected to Manx gets no machine English, because a correction cannot change a line's language (D185, deferred).
 Step 4, better transcripts (D134–D159). The AI transcripts of all 1,541 recordings were accepted and published on 2027-01-01 (Chris),
 with the site and the monthly job, which now uses `turns.py`. The 280 human transcripts of several lines without English beside them were cut again the same day (D160). Step 4 is closed: the Claude pass is dropped (D162). `turns/` in the data folder holds every stage; don't change `turns/segments/` or `turns/human/`, whose lines have published IDs.
 Speakers have one ID across recordings (D179, D180): `scripts/speakers.py`, with the private list in `speakers/` in the data folder.
-**Next:** the correction tool, Step 5.
+Step 5, the correction tool, is **deferred** (D184, Chris, 2027-01-02) on ethical grounds, and Step 6 with it. Its decisions are D185–D196; the spec and a clickable page that sends nothing are in
+`work/upgrade_step5_spec.md` and `work/step5/` in the data folder. Don't build it or set up accounts until Chris restarts it. Everything live stays as it is, the monthly job included.
 `scripts/punctuate.py` (for human text) and then `scripts/translate.py` must run after every export; the monthly job does both. The model is in `models/punctuation/` in the data folder.
 **Waiting on the licence:** PR #3's converted corrections are in `work/step1/corrections/` in the data folder. They stay out of
-Git until its author and Culture Vannin agree (D73). To publish them then, copy the file to `corrections/` and push.
+Git until its author and Culture Vannin agree (D73). They use line IDs from before Step 4, so move them to the new lines first; then copy the file to `corrections/` and push.
 **Leave this checkout on `main`:** the monthly job runs from it.
 **Check on 1 January:** the monthly job runs at 03:00 and should add episodes 09369–09376. Its GitHub issue will not list
 them as new, because the failed runs had already downloaded them.
@@ -313,6 +314,19 @@ phrase). The site hosts no audio, because of storage and licensing.
 | D181 | Music has no text (Chris, 2027-01-02) | In an AI transcript, each stretch of singing or jingle is one line with the speaker "Music" and no words, so it is neither searched nor translated. The check lets published segments inside such a line go. Lyrics in a human transcript stay, labelled "Music". |
 | D182 | Recently added and All contributions (Chris, 2027-01-02) | The Speech page looks like the Text page: what was published last, a row for each collection with a link to its Browse page (which lists its newest recordings first), and a link to `/speech/contributions`, which lists where the recordings come from, by number. The date is when a recording first entered this repository's history; `corrections.py apply` writes the list to `newdocs.txt`, as for texts. Speakers are not listed there (D180). |
 | D183 | Finding the music (Chris, 2027-01-02) | `music.py` is a step of its own: an audio tagger (AST, trained on AudioSet) scores every turn of the AI transcripts, and the export drops the text of those that are music (D181). Speech over music is kept, and so are short turns with confident words. The voices Chris marked as jingles and singing stay music too, since a jingle's spoken slogan sounds like speech to the tagger. |
+| D184 | Step 5 deferred (Chris, 2027-01-02) | On ethical grounds. Its decisions, D185–D196, are settled but nothing is built. The spec (`work/upgrade_step5_spec.md` in the data folder) lists the ethics questions to answer first. Only Chris restarts it. Step 6 waits with it. |
+| D185 | Correcting language and speaker (Chris, 2027-01-02) | Both can be corrected. A speaker is an ID already in the recording, or "someone else"; no name can be typed. A line changed to Manx gets machine English at the next monthly run. |
+| D186 | Correcting music (Chris, 2027-01-02) | Both ways: "This isn't music" opens an empty box and a speaker choice, "This is music" clears the line. "Nothing said" stays separate. |
+| D187 | Correcting English (Chris, 2027-01-02) | Machine English can be corrected, and is then labelled as checked by a person. Human English cannot. If only the Manx changes, the machine English is hidden until the monthly job redoes it. |
+| D188 | Fillers in corrections (Chris, 2027-01-02) | Ums and false starts are left out, `[?]` marks a word nobody can make out, and punctuation is changed only where wrong. `SPELLING.md` is shortened to match when the tool is built. |
+| D189 | Where the tool appears (Chris, 2027-01-02) | Only on recordings that can play on our page, about 90% of lines. |
+| D190 | Where a sent correction goes (Chris, 2027-01-02) | To a private list that only reviewers see, not a public pull request. Replaces the pull requests in Step 5's first plan. |
+| D191 | Who accepts corrections (Chris, 2027-01-02) | A fluent reviewer, named before launch. Never Chris, and never an automatic rule. Refines D57. |
+| D192 | How accepted corrections go live (Chris, 2027-01-02) | Once a day a workflow in this repo fetches them, runs every check, commits and republishes; if a check fails, nothing changes and an issue is opened. Off until launch. No GitHub App. |
+| D193 | What is public (Chris, 2027-01-02) | Accepted corrections, their date, and a nickname if given. Refused ones are deleted after 30 days. Internet addresses are not stored with corrections. |
+| D194 | Wording beside Send (Chris, 2027-01-02) | The draft in the spec, CC BY 4.0, until Culture Vannin agrees (D55). The test version says that nothing sent will be published. |
+| D195 | Random checks (Chris, 2027-01-02) | "Check random lines" on the Speech page: 10 AI lines at a time, with no colours or percentages. Skips are allowed and counted. |
+| D196 | Cloudflare (Chris, 2027-01-02) | Chris owns a free account, with a free Cloudflare address, so gaelg.im does not change. Nothing is set up until the clickable page is approved. |
 
 ## Design
 
