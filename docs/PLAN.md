@@ -263,7 +263,7 @@ phrase). The site hosts no audio, because of storage and licensing.
 | D129 | Segments over 30 s (Chris, 2026-12-30) | Every word gets the same confidence, from agreement alone, because there is no word evidence. |
 | D130 | If the interviews and Loayr disagree (Chris, 2026-12-30) | Fit on both, each set counting equally. If the interviews are still more than 5 points out, publish the fit on Loayr alone and state the interview result as a limit. |
 | D131 | Refitting (Chris, 2026-12-30) | Monthly episodes use the stored fit. It is refitted only when a recogniser changes or Step 6's random checks come in. Each manifest records the version of the fit. |
-| D132 | Colour bands (Chris, 2026-12-30) | Green from 80, amber 60–79, red below 60, for lines and words. Held-out Loayr: 91%, 72% and 52% of words right. Replaces D125. |
+| D132 | Colour bands (Chris, 2026-12-30) | Green from 80, amber 60–79, red below 60, for lines and words. Held-out Loayr: 91%, 72% and 52% of words right. Replaces D125. Replaced by D174. |
 | D133 | Each word's confidence on the site (Chris, 2026-12-30) | Shown on pointing at or tapping an AI word; amber and red words are lightly shaded. Replaces D127. |
 | D134 | Better transcripts: a new Step 4 (Chris, 2026-12-30) | Speakers, English and sentences, with the method used for the Triskelion transcripts, before the correction tool. All AI segments get new cuts and IDs once, then are frozen again. No corrections are published yet, so it costs least now. PR #3's are carried over by hand. An exception to D45 and D61; changes D41's order. |
 | D135 | What a segment is (Chris, 2026-12-30) | One speaker's words, cut at a sentence end or a long pause. The longer speaker turn is used only for recognition. Replaces D24 for AI text. |
@@ -300,10 +300,13 @@ phrase). The site hosts no audio, because of storage and licensing.
 | D166 | Machine English in the files (Chris, 2027-01-01) | Its own column, apart from `English`, which stays human only. |
 | D167 | Machine English in search (Chris, 2027-01-01) | Included by default, ranked below human and spoken English, with a filter to leave it out. On both sites. |
 | D168 | Translations of doubtful lines (Chris, 2027-01-01) | Shown and searchable. The English of a line under 60 is shaded, and the minimum-confidence filter hides it. |
-| D169 | Label (Chris, 2027-01-01) | "Machine translation", with no percentage. |
+| D169 | Label (Chris, 2027-01-01) | "Machine translation", with no percentage. Replaced by D175. |
 | D170 | Monthly translation (Chris, 2027-01-01) | A stage after punctuation translates new episodes and lines whose Manx has changed. A failure stops the job. |
 | D171 | Model licence (Chris, 2027-01-01) | The README names R7 and its NLLB licence (CC BY-NC 4.0) beside the new column. |
 | D172 | Claude pass dropped (Chris, 2027-01-01) | It lowered the error rate (interviews 58.0% to 55.3%, Loayr-v2 15.2% to 12.6%), but all 78,000 doubtful lines would take about a week of the Claude allowance. Corrections to 95 recordings are kept, unpublished, in `work/step4/claude/full/`. Ends D144–D146. |
+| D173 | Spoken English marked with a pill (Chris, 2027-01-02) | No language column: an English line has an "English" pill beside it, on a recording's page and in search results. Manx and mixed lines have none. Replaces the column in D154. |
+| D174 | Colour bands (Chris, 2027-01-02) | Green from 90, amber 60–89, red below 60, for lines and words. The pill shows the colour only; the percentage shows on pointing at it or tapping it. Replaces D132 and the percentage in D154's badge. |
+| D175 | AI pills (Chris, 2027-01-02) | "AI transcription" and "AI translation", on the right, each level with its own text. A translation's is grey, because it has no confidence. Replaces the labels in D65 ("AI · checked" is now "AI transcription · checked"), D154 and D169. |
 
 ## Design
 
@@ -332,7 +335,7 @@ registers/
 ```
 - **Origin** is per line, so a work can mix human and ASR lines, with human taking priority (D17).
 - **Confidence** applies to ASR words, and a line shows the mean of its words' (D119). It is the probability that the word is right,
-  fitted on human transcripts (`reports/confidence.md`). The colours are D132's.
+  fitted on human transcripts (`reports/confidence.md`). The colours are D174's.
 - Text normalisation for search reuses the site's `NormalizeManx`. ASR text is stored lowercased (D6).
 
 ### Site changes (`speech` branch)
