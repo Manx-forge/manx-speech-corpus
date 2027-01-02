@@ -48,7 +48,7 @@ history still holds the old text.
 | Path | Contents |
 |---|---|
 | `OpenData/<source>/<collection>/<work>/` | `manifest.json.txt`, `document.csv`, `words.csv` per recording |
-| `registers/` | master recording inventory, link register, machine English of corrected lines |
+| `registers/` | master recording inventory, link register, recordings that are in the corpus twice, machine English of corrected lines |
 | `corrections/` | accepted corrections, one file per recording (none yet) |
 | `scripts/` | build pipeline (inventory, ASR, alignment, export, link checks) |
 | `reports/` | per-phase build reports |

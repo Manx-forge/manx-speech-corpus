@@ -146,6 +146,7 @@
             createdCircaStart: x[DATE] ?? undefined, createdCircaEnd: meta.createdCircaEnd, notes: meta.notes,
             author: meta.author, translated: meta.translated, asrModel: meta.asr_model, punctuationModel: meta.punctuation_model,
             translationModel: meta.translation_model, corpusWork: meta.corpus_work,
+            sameAs: (meta.same_as ?? []).map((i) => ({ ident: i, name: all.find((y) => y[IDENT] == i)?.[NAME] })).filter((y) => y.name),
             gitHubLink: `${REPO}/tree/main/OpenData/${meta.folder.split("/").map(encodeURIComponent).join("/")}`,
             lines: lines.map((line, l) => hit(x, line, l, line[0])),
         }

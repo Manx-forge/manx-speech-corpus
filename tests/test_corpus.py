@@ -784,11 +784,67 @@ class StaticSite(CorrectionCase):
         write_work(self.root, "youtube/demo/0008", "asr", [("moghrey mie", [1.0, 1.5], 50)], translation_model="gv-mt R7")
         self.assertEqual(self.ask("Work/speech-0008")[0]["translationModel"], "gv-mt R7")
 
+    def test_a_recording_names_its_copy(self):
+        f = self.root / "OpenData/youtube/demo/0001/manifest.json.txt"
+        f.write_text(json.dumps({**json.loads(f.read_text()), "same_as": ["speech-0002"]}))
+        copy, other = self.ask("Work/speech-0001", "Work/speech-0002")
+        self.assertEqual(copy["sameAs"], [{"ident": "speech-0002", "name": "Recording 0002"}])
+        self.assertEqual(other["sameAs"], [])
+
     def test_a_hidden_segment_is_gone(self):
         self.correct(self.row(segment="0001-003", text="", seen="kiaull kiaull"))
         found, work = self.ask("Search/kiaull", "Work/speech-0001")
         self.assertEqual(found["recordings"], [])
         self.assertEqual(len(work["lines"]), 2)
+
+
+class Duplicates(CorrectionCase):
+    """0003 is 0001 again, quieter and a little longer; 0004 says the same words in another recording; 0005 is an extract of 0001"""
+
+    def setUp(self):
+        super().setUp()
+        import numpy as np
+        import soundfile
+        noise = np.random.default_rng(1).normal(0, 0.1, (2, 8 * 16000)).astype("float32")
+        sounds = {"0001": noise[0], "0003": np.r_[noise[1][:8000], noise[0] * 0.5], "0004": noise[1], "0005": noise[0][:5 * 16000]}
+        text = [("ta mee cummal ayns doolish", [1.0, 1.5, 2.0, 2.5, 3.0], 40)]
+        for rid, x in sounds.items():
+            if rid != "0001":
+                write_work(self.root, f"youtube/demo/{rid}", "asr", text)
+            soundfile.write(self.root / f"{rid}.wav", x, 16000)
+            f = self.root / f"OpenData/youtube/demo/{rid}/manifest.json.txt"
+            f.write_text(json.dumps({**json.loads(f.read_text()), "duration": len(x) / 16000}))
+        (self.root / "registers").mkdir(exist_ok=True)
+        (self.root / "registers/recordings.tsv").write_text("id\ttitle\turl\tdup_of\tcorpus_work\taudio\n" + "".join(
+            f"{rid}\t\t\t\t\t{self.root / rid}.wav\n" for rid in sounds))
+        code, self.out = self.run_script("duplicates")
+        self.assertEqual(code, 0, self.out)
+        commit(self.root)
+
+    def same_as(self):
+        works = (json.loads(f.read_text()) for f in (self.root / "OpenData").rglob("manifest.json.txt"))
+        return {m["resource_id"]: m["same_as"] for m in works if "same_as" in m}
+
+    def test_the_same_sound_is_linked_both_ways_and_the_same_words_are_not(self):
+        self.assertEqual(self.same_as(), {"0001": ["speech-0003"], "0003": ["speech-0001"]}, self.out)
+        self.assertEqual(read(self.root / "registers/duplicates.tsv", "\t"), [{"id": "0001", "same_as": "0003"}, {"id": "0003", "same_as": "0001"}])
+        code, out = self.run_script("export", "check")
+        self.assertEqual(code, 0, out)
+        self.run_script("duplicates")
+        self.assertEqual(subprocess.run(["git", "status", "--short"], cwd=self.root, capture_output=True, text=True).stdout, "")
+
+    def test_a_link_that_is_not_returned_fails_the_check(self):
+        f = self.root / "OpenData/youtube/demo/0003/manifest.json.txt"
+        f.write_text(json.dumps({k: v for k, v in json.loads(f.read_text()).items() if k != "same_as"}))
+        self.assertRefused(self.run_script("export", "check"), "speech-0001", "duplicates.py")
+
+    def test_removing_a_recording_removes_its_copy(self):
+        code, out = self.run_script("remove", "0003")
+        self.assertEqual(code, 0, out)
+        self.assertEqual({f.parent.name for f in (self.root / "OpenData").rglob("manifest.json.txt")}, {"0002", "0004", "0005"})
+        self.assertEqual(read(self.root / "registers/duplicates.tsv", "\t"), [])
+        code, out = self.run_script("export", "check")
+        self.assertEqual(code, 0, out)
 
 
 class Removal(CorrectionCase):

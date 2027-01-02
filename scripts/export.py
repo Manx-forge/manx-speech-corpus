@@ -32,7 +32,7 @@ from pathlib import Path
 from urllib.parse import unquote
 
 import corrections
-from remove import PODCAST, removed, table, traces
+from remove import DUPLICATES, PODCAST, removed, table, traces
 
 REPO = Path(__file__).resolve().parents[1]
 OUT = REPO / "OpenData"
@@ -227,6 +227,7 @@ def export():
     recs = {}
     for r in recordings():
         recs.setdefault(r["id"], r)  # the master repeats two ids; alignment used the first row too
+    same = {r["id"]: [f"speech-{x}" for x in r["same_as"].split()] for r in table(DUPLICATES)}
     alt = collections.defaultdict(list)
     for r in recs.values():
         if r["dup_of"] and not r["dup_of"].startswith("disk:") and r["url"]:
@@ -313,7 +314,8 @@ def export():
              "aligner": "timestamper", "duration": float(r["duration_s"] or 0) or None,
              "deep_link": deep_link(r) if rid not in issues else None, "alt_urls": alt.get(rid, []),
              "link_status": issues.get(rid, "ok"), **({"archive_url": archived[rid]} if rid in archived else {}),
-             **({"corpus_work": r["corpus_work"]} if r["corpus_work"] else {})}
+             **({"corpus_work": r["corpus_work"]} if r["corpus_work"] else {}),
+             **({"same_as": same[rid]} if rid in same else {})}
         (d / "manifest.json.txt").write_text(json.dumps(m, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         n[origin] += 1
         n["lines"] += len(lines)
@@ -350,7 +352,7 @@ def check(ref="HEAD"):
         errs += [f"{f.relative_to(REPO)}: rows of removed recordings: {', '.join(sorted(set(found))[:5])}" for f, found in tables]
         errs += [f"registers/{PODCAST.name}: {rid} was removed but has its title or summary" for rid in episodes]
     need = {"ident", "name", "source", "platform", "resource_id", "origin", "aligner", "deep_link", "alt_urls", "link_status"}
-    idents, punctuated, bare, translated, untranslated = set(), [], [], [], []
+    idents, punctuated, bare, translated, untranslated, same_as = set(), [], [], [], [], {}
     works = sorted(OUT.rglob("manifest.json.txt"))
     for mf in works:
         d = mf.parent
@@ -361,6 +363,7 @@ def check(ref="HEAD"):
         if m.get("ident") in idents:
             bad("duplicate ident")
         idents.add(m.get("ident"))
+        same_as[m.get("ident")] = m.get("same_as", [])
         reader = csv.DictReader(open(d / "document.csv", encoding="utf-8"))
         doc, cols = list(reader), reader.fieldnames or []
         if not doc and m["resource_id"] not in wrong:
@@ -435,6 +438,9 @@ def check(ref="HEAD"):
             break
     else:
         errs += [f"{rid}: published recording lost" for rid in before if rid not in gone]
+        for ident, others in same_as.items():
+            if ident in others or any(ident not in same_as.get(x, []) for x in others):
+                errs.append(f"{ident}: same_as must name other recordings of the corpus that name it back: run scripts/duplicates.py")
         if punctuated and bare:
             errs.append(f"{len(bare)} recordings lack punctuation, such as {bare[0].name}: run scripts/punctuate.py")
         if translated and untranslated:

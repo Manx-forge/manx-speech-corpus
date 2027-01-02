@@ -16,10 +16,11 @@ from pathlib import Path
 REPO = Path(__file__).resolve().parents[1]
 REMOVED = REPO / "registers/removed.tsv"
 RECORDINGS = REPO / "registers/recordings.tsv"
+DUPLICATES = REPO / "registers/duplicates.tsv"  # duplicates.py: id, same_as
 PODCAST = REPO / "registers/abbyr_shen_reesht.tsv"
 OLD = REPO / "automatic_transcriptions/podcasts/abbyr_shen_reesht"
 LOAYR = REPO / "loayr/recordings_metadata.csv"
-TABLES = [RECORDINGS, REPO / "registers/titles.tsv", REPO / "registers/link_register.tsv", REPO / "registers/corrected_translations.tsv", LOAYR,
+TABLES = [RECORDINGS, REPO / "registers/titles.tsv", REPO / "registers/link_register.tsv", REPO / "registers/corrected_translations.tsv", DUPLICATES, LOAYR,
           REPO / "loayr/v2/transcriptions.tsv", REPO / "loayr/full_eng_translations.tsv"]  # the first column is the id
 
 
@@ -68,8 +69,9 @@ def main(rid):
     if rid not in {r["id"] for r in rows} | {r["recording_id"] for r in loayr} | removed() and not traces({rid})[0]:
         sys.exit(f"{rid}: no such recording")
     ids = {rid}
-    while more := {x for r in rows if r["dup_of"] and {r["id"], r["dup_of"]} & ids for x in (r["id"], r["dup_of"])
-                   if not x.startswith("disk:")} - ids:
+    same = {r["id"]: {r["id"], *r["same_as"].split()} for r in table(DUPLICATES)}
+    while more := ({x for i in ids for x in same.get(i, ())} | {x for r in rows if r["dup_of"] and {r["id"], r["dup_of"]} & ids for x in (r["id"], r["dup_of"])
+                   if not x.startswith("disk:")}) - ids:
         ids |= more
     urls = {r["url"] for r in rows if r["id"] in ids and r["url"].startswith("http")}
     same_url = sorted({r["id"] for r in rows if r["url"] in urls} | {r["recording_id"] for r in loayr if r["url/source"] in urls})
