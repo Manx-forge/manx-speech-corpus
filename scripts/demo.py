@@ -23,6 +23,7 @@ Terms are normalised as speech-api.js normalises queries: lowercase, accents off
 """
 import collections
 import csv
+import hashlib
 import json
 import re
 import shutil
@@ -89,7 +90,9 @@ def main(out, client, base, data, server=None):
     shutil.copy(REPO / "demo/speech-api.js", out)
     # the API script runs first (module scripts are deferred); deep links and the two pages load the same shell
     page = (out / "index.html").read_text(encoding="utf-8")
-    page = page.replace("<script type=\"module\"", f"<script src=\"{base}speech-api.js\"></script>\n    <script type=\"module\"", 1)
+    # its address changes with its content: Cloudflare keeps a .js file for four hours
+    version = hashlib.sha256((out / "speech-api.js").read_bytes()).hexdigest()[:8]
+    page = page.replace("<script type=\"module\"", f"<script src=\"{base}speech-api.js?v={version}\"></script>\n    <script type=\"module\"", 1)
     for path in ["index.html", "404.html", "speech/index.html", "speech/contributions/index.html", "contribute/index.html"]:
         (out / path).parent.mkdir(parents=True, exist_ok=True)
         (out / path).write_text(page, encoding="utf-8")

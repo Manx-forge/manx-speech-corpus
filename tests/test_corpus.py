@@ -679,6 +679,7 @@ class StaticSite(CorrectionCase):
             self.assertEqual(code, 0, out)
         r = subprocess.run(["node", Path(__file__).with_name("speech_api.mjs"), site, *paths], capture_output=True, text=True)
         self.assertEqual(r.returncode, 0, r.stderr)
+        self.assertRegex((site / "speech/index.html").read_text(), r'<script src="/speech-api\.js\?v=[0-9a-f]{8}"></script>')
         return json.loads(r.stdout)
 
     def test_the_newest_recordings_and_the_sources_are_saved_from_the_server(self):
