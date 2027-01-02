@@ -1,15 +1,12 @@
 Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
 09238-s001,S001,Manx Radio Podcasts.,Manx Radio Podcasts.,,en,0.12,1.86,asr,,0.12,1.86
 09238-s002,S001,powered by shure,Powered by Shure.,T'eh goll dys y traa.,mixed,2.07,3.03,asr,,2.07,3.03
-09238-s003,S006,stationyn,Stationyn.,Railway stations.,,3.45,4.11,asr,8,3.45,4.11
-09238-s004,S311,Oh.,Oh.,,en,6.43,6.61,asr,,6.43,6.61
+09238-s003,Music,,,,,3.45,6.61,asr,,3.45,6.61
 09238-s005,S001,abbyr shen reesht,Abbyr shen reesht.,Say that again.,,8.84,9.74,asr,97,8.84,9.74
 09238-s006,S001,ta'n podcast shoh,Ta'n podcast shoh.,This podcast.,,9.74,10.91,asr,90,9.74,10.91
 09238-s007,S001,lhig dooin goaill toshiaght lesh ny cooishyn ass yn chlaare vees goll er jannoo eddyr rugby shee as radio vannin,"Lhig dooin goaill toshiaght lesh ny cooishyn ass yn chlaare vees goll er jannoo eddyr rugby, Shee as Radio Vannin.","Let's start with the topics from the programme that will be made between rugby, Peace and Manx Radio.",,11.36,16.58,asr,94,11.36,16.58
 09238-s008,S001,er am threejeig sheyadhoght fastyr jeheiney as vees goll er chebbal liorish dooinney quaiyl shen dy ghra kiaull as cooish,"Er am threejeig sheyadhoght fastyr Jeheiney, as vees goll er chebbal liorish dooinney quaiyl, shen dy ghra, Kiaull as cooish.","At the thirteenth hour on Friday evening, and it will be offered by a courting man, that is to say, Music and Theme.",,16.70,24.74,asr,95,16.70,24.74
-09238-s009,S311,ta shiu geaishtagh rish,Ta shiu geaishtagh rish,You are listening to it,,25.50,26.55,asr,78,25.50,26.55
-09238-s010,S001,skiaulley,Skiaulley.,Sailing away.,,26.31,26.91,asr,11,26.31,26.91
-09238-s011,S311,kiaull as,Kiaull as,music and,,31.50,31.80,asr,60,31.50,31.80
+09238-s009,Music,,,,,25.50,31.80,asr,,25.50,31.80
 09238-s012,S002,the kiaull as cooish,The Kiaull as cooish.,The Music and the Theme.,,33.46,34.69,asr,92,33.46,34.69
 09238-s013,S002,mish deiney quaiyl as er y claare fastyr jiu kiaull veih ram buill celtiagh,"Mish, deiney quaiyl, as er y claare fastyr jiu Kiaull veih ram buill Celtiagh.","Me, courting men, and on the programme this evening Music from many Celtic places.",,34.75,41.23,asr,92,34.75,41.23
 09238-s014,S002,er lhiam's t'eh jeeaghyn,Er lhiam's t'eh jeeaghyn.,I think it does.,,41.29,42.31,asr,66,41.29,42.31
@@ -356,7 +353,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09238-s355,S006,ta clistaghyn ennagh jannoo orrym dooyrt y ven share,"Ta clistaghyn ennagh jannoo orrym, dooyrt y ven share","There are some noises affecting me, said the best woman,",,1536.98,1542.56,asr,93,1536.98,1542.56
 09238-s356,S006,da ve cur un chass roish y chass elley ny shassoo ayns shoh,da ve cur un chass roish y chass elley ny shassoo ayns shoh.,to be putting one foot in front of the other or standing here.,,1543.46,1548.53,asr,92,1543.46,1548.53
 09238-s357,S006,jeeaghyn tootagh,Jeeaghyn tootagh,Looking tame,,1548.53,1549.70,asr,91,1548.53,1549.70
-09238-s358,S311,stationyn adsyn radio vannin,Stationyn adsyn Radio Vannin.,Manx Radio stations.,,1555.66,1559.77,asr,17,1555.66,1559.77
+09238-s358,Music,,,,,1555.66,1559.77,asr,,1555.66,1559.77
 09238-s359,S001,goll as gaccan,Goll as Gaccan.,Going and gagging.,,1560.68,1561.67,asr,90,1560.68,1561.67
 09238-s360,S001,toshiaght y skeeal noa shen liorish dora broome as chyndaait sy ghaelg ec brian mac stoyll,"Toshiaght y skeeal noa shen liorish Dora Broome, as chyndaait sy Ghaelg ec Brian Mac Stoyll.","The beginning of that new story by Dora Broome, and translated into Manx by Brian Stowell.",,1562.39,1567.49,asr,93,1562.39,1567.49
 09238-s361,S001,cheayll shin fill goan lhaih magh shen ernynson ayns goll as gaccan,Cheayll shin fill goan lhaih magh shen Ernynson ayns Goll as Gaccan,We heard Ernynson's words read out there in Goll as Gaccan,,1568.26,1572.31,asr,89,1568.26,1572.31
@@ -475,8 +472,4 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09238-s474,S001,shen eh kiart nish,Shen eh kiart nish.,That's it right now.,,2158.34,2159.69,asr,94,2158.34,2159.69
 09238-s475,S001,myr shoh veih abbyr shen reesht,Myr shoh veih Abbyr shen reesht.,Like this from Say that again.,,2159.75,2161.34,asr,96,2159.75,2161.34
 09238-s476,S001,slane lhiu,Slane lhiu.,Farewell.,,2161.52,2162.12,asr,96,2161.52,2162.12
-09238-s477,S311,stationyn na shen,Stationyn na shen.,Overhead stations.,,2174.84,2177.27,asr,20,2174.84,2177.27
-09238-s478,S311,rheynn obbyr,Rheynn obbyr.,Division of labour.,,2177.27,2177.90,asr,54,2177.27,2177.90
-09238-s479,Music,,,,,2179.88,2204.93,asr,,2179.88,2204.93
-09238-s485,S311,logh bee ayns shoh,Logh bee ayns shoh.,There will be a lake here.,,2206.23,2207.40,asr,46,2206.23,2207.40
-09238-s486,Music,,,,,2208.22,2209.18,asr,,2208.22,2209.18
+09238-s477,Music,,,,,2174.84,2209.18,asr,,2174.84,2209.18

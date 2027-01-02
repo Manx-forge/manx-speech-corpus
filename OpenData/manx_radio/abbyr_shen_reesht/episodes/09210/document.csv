@@ -1,7 +1,7 @@
 Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
 09210-s001,S001,Manx Radio Podcasts.,Manx Radio Podcasts.,,en,0.00,1.86,asr,,0.00,1.86
 09210-s002,S001,powered by shure,Powered by Shure.,T'eh goll dys y traa.,mixed,2.07,3.03,asr,,2.07,3.03
-09210-s003,S311,ashoon ashoon radio vannin,Ashoon Ashoon Radio Vannin,Manx Radio,,4.88,6.95,asr,47,4.88,6.95
+09210-s003,Music,,,,,4.88,6.95,asr,,4.88,6.95
 09210-s004,S001,the keayrt shoh chaie ayns abbyr shen reesht ta palchey son y cheayrt shoh lesh drane noa goaill toshiaght jeh shiaght laa,"The keayrt shoh chaie ayns Abbyr shen reesht, ta palchey son y cheayrt shoh lesh drane noa goaill toshiaght jeh shiaght laa.","This time last say that again, there is plenty for this time with a new verse beginning of seven days.",,8.09,17.23,asr,90,8.09,17.23
 09210-s005,S001,va dooinney quaiyl shoh reesht dy yannoo kiaull as cooish,Va dooinney quaiyl shoh reesht dy yannoo kiaull as cooish.,This courting man was again to make music and a story.,,17.84,20.62,asr,91,17.84,20.62
 09210-s006,S001,ta meer ernynson ass goll as gaccan goaill arrane neesht son dooragh as ta meer elley ass yn chyndaays sy ghaelg jeh dracula vees ry chlashtyn ayns claare ny gael,"Ta meer Ernynson ass goll as Gaccan, goaill arrane neesht son dooragh, as ta meer elley ass yn chyndaays sy Ghaelg jeh Dracula vees ry chlashtyn ayns claare ny Gael","There's an Ernynson piece like Gaccan, also singing a song for a gift, and there's another piece from the Manx translation of Dracula that will be heard in the Manx language programme",,21.31,30.88,asr,93,21.31,30.88
@@ -36,7 +36,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09210-s035,S001,ta paart jeh ny taghyrtyn ta dooinney cheet er sy chlaare jeant as harrish hannah,Ta paart jeh ny taghyrtyn ta dooinney cheet er sy chlaare jeant as harrish hannah.,Some of the events that a man comes on the programme are done and over already.,,170.40,174.90,asr,96,170.40,174.90
 09210-s036,S001,myr shoh baare diu jannoo shickyr mychione yn david,"Myr shoh, baare diu jannoo shickyr mychione yn David.",Thus you had better make sure concerning the David.,,175.44,178.23,asr,84,175.44,178.23
 09210-s037,S001,my vees red ennagh ayns shoh ta cleayney shiu,My vees red ennagh ayns shoh ta cleayney shiu,If there be anything in this that tempts you,,178.56,180.72,asr,95,178.56,180.72
-09210-s038,S642,as oo geaishtagh rish kiaull as cooish,As oo geaishtagh rish kiaull as cooish.,And you'll listen to music and talk.,,184.69,186.56,asr,50,184.69,186.56
+09210-s038,Music,,,,,184.69,186.56,asr,,184.69,186.56
 09210-s039,S002,ta shiu geaishtagh rish kiaull as cooish er radio vannin eh aym nish dunnal quaiyl as er possan va lurg round,Ta shiu geaishtagh rish kiaull as cooish er Radio Vannin eh aym nish Dunnal quaiyl as er possan va lurg round,You are listening to music and a talk on Manx Radio I have it now on Dunnall Quayle and on a group that was after a round of,,187.81,195.73,asr,95,187.81,195.73
 09210-s040,S002,v'ayn ayns daa housane as queigjeig goaill stiagh muslimee,"v'ayn, ayns daa housane as queigjeig goaill stiagh Muslimee.","there were, in two thousand and fifteen, including Muslims.",,196.48,200.86,asr,96,196.48,200.86
 09210-s041,S002,nee,Nee,will,,200.86,201.07,asr,97,200.86,201.07
@@ -233,8 +233,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09210-s232,S006,t'eh geginagh shin ta goll dy lhie,T'eh geginagh shin ta goll dy lhie.,He commands us to go to bed.,,1173.57,1177.02,asr,93,1173.57,1177.02
 09210-s233,S006,t'eh bunnys traa dy ghra,T'eh bunnys traa dy ghra.,It's nearly time to say.,,1177.59,1179.45,asr,97,1177.59,1179.45
 09210-s234,S006,oie vie,Oie vie.,Good night.,,1179.90,1180.56,asr,97,1179.90,1180.56
-09210-s235,Music,,,,,1181.88,1240.35,asr,,1181.88,1240.35
-09210-s250,S311,stationyn adsyn radio vannin,Stationyn Adsyn Radio Vannin,Manx Radio's own stations,,1249.40,1253.51,asr,37,1249.40,1253.51
+09210-s235,Music,,,,,1181.88,1253.51,asr,,1181.88,1253.51
 09210-s251,S001,goll as gaccan,Goll as gaccan.,Going and complaining.,,1254.40,1255.39,asr,89,1254.40,1255.39
 09210-s252,S001,phil gawne ginsh da simon clarke focklyn yn arrane oie vie,"Phil Gawne ginsh da Simon Clarke focklyn yn arrane Oie vie,","Phil Gawne told Simon Clarke the words of the song Goodnight,",,1255.95,1259.70,asr,80,1255.95,1259.70
 09210-s253,S001,as cheayll shin recortys jeh fill goaill arrane neesht,"as cheayll shin recortys jeh fill goaill arrane neesht,","and we heard a recording of a film singing too,",,1260.34,1263.19,asr,91,1260.34,1263.19
@@ -365,6 +364,4 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09210-s378,S001,she bee eh mysh shiaght beeym,She bee eh mysh shiaght beeym.,"Yes, it will be about seven I will be.",,1858.38,1859.94,asr,96,1858.38,1859.94
 09210-s379,S001,as er shen ta'n traa er jeet dy chur kione er,As er shen ta'n traa er jeet dy chur kione er.,And the time has come to put an end to that.,,1861.31,1863.86,asr,92,1861.31,1863.86
 09210-s380,S001,abbyr shen reesht cheayrt shoh as myr shoh slane lhiu,"Abbyr shen reesht cheayrt shoh, as myr shoh slane lhiu.","Say that again this time, and thus you will be whole.",,1863.86,1867.25,asr,96,1863.86,1867.25
-09210-s381,Music,,,,,1876.73,1901.81,asr,,1876.73,1901.81
-09210-s387,S311,logh bee ayns shoh,Logh bee ayns shoh.,There will be a lake here.,,1903.09,1904.26,asr,48,1903.09,1904.26
-09210-s388,Music,,,,,1905.06,1906.05,asr,,1905.06,1906.05
+09210-s381,Music,,,,,1876.73,1906.05,asr,,1876.73,1906.05

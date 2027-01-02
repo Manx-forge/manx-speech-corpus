@@ -5,10 +5,6 @@ line,idx,word,start,end,status,confidence
 1,0,powered,2.04,2.40,aligned,
 1,1,by,2.43,2.67,aligned,
 1,2,shure,2.67,3.00,aligned,
-2,0,seshoon,7.06,7.33,aligned,49
-2,1,yn,7.33,7.39,aligned,59
-2,2,ashoon,7.39,7.57,aligned,42
-2,3,myr,7.57,7.66,aligned,26
 3,0,abbyr,13.77,14.07,aligned,96
 3,1,shen,14.07,14.34,aligned,97
 3,2,reesht,14.34,14.79,aligned,96
@@ -805,10 +801,6 @@ line,idx,word,start,end,status,confidence
 64,4,noa,372.77,373.13,aligned,97
 65,0,enmyssit,374.41,374.74,aligned,64
 65,1,bretin,374.74,375.19,aligned,36
-66,0,my,378.12,378.24,aligned,17
-66,1,t'ou,378.24,378.39,aligned,19
-66,2,clashtyn,378.39,378.87,aligned,90
-66,3,shen,378.87,379.20,aligned,94
 67,0,ta,381.10,381.16,aligned,77
 67,1,mish,381.16,381.31,aligned,86
 67,2,clashtyn,381.31,381.73,aligned,96
@@ -3675,7 +3667,3 @@ line,idx,word,start,end,status,confidence
 348,18,shen,1898.55,1898.93,aligned,97
 348,19,slane,1899.33,1899.78,aligned,97
 348,20,ayd,1899.78,1899.95,aligned,97
-350,0,logh,1930.44,1930.59,aligned,27
-350,1,bee,1930.86,1931.01,aligned,42
-350,2,ayns,1931.22,1931.46,aligned,64
-350,3,shoh,1931.46,1932.06,aligned,64

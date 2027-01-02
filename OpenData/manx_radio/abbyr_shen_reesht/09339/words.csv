@@ -1,7 +1,6 @@
 line,idx,word,start,end,status,confidence
 1,0,buy,2.28,2.67,aligned,48
 1,1,shoh,2.67,3.21,aligned,82
-2,0,hooar,4.40,4.55,aligned,14
 3,0,foddey,7.32,7.56,aligned,45
 3,1,shoh,7.62,8.25,aligned,97
 3,2,abbyr,8.34,8.64,aligned,96
@@ -1563,9 +1562,6 @@ line,idx,word,start,end,status,confidence
 182,7,ny,853.41,853.53,aligned,97
 182,8,meeryn,853.53,853.92,aligned,96
 182,9,shen,853.92,854.34,aligned,96
-183,0,goll,855.25,855.49,aligned,63
-183,1,as,855.49,855.67,aligned,89
-183,2,gaccan,855.67,856.27,aligned,63
 184,0,gaelg,856.96,857.35,aligned,96
 185,0,ta,858.16,858.28,aligned,97
 185,1,gaelg,858.28,858.55,aligned,96
@@ -1615,10 +1611,6 @@ line,idx,word,start,end,status,confidence
 189,12,vunscoill,879.09,879.69,aligned,95
 189,13,goaill,880.05,880.32,aligned,96
 189,14,moyrn,880.32,880.65,aligned,82
-190,0,stashoonyn,886.38,886.98,aligned,32
-190,1,ashoon,886.98,887.16,aligned,44
-190,2,radio,889.20,889.56,aligned,12
-190,3,vannin,890.28,890.49,aligned,24
 191,0,goll,891.43,891.61,aligned,81
 191,1,as,891.61,891.79,aligned,97
 191,2,gaccan,891.79,892.45,aligned,81
@@ -3161,4 +3153,3 @@ line,idx,word,start,end,status,confidence
 314,2,shoh,1572.41,1572.86,aligned,97
 314,3,slane,1572.95,1573.37,aligned,97
 314,4,ayd,1573.37,1573.58,aligned,97
-316,0,oh,1607.11,1607.17,aligned,19

@@ -1,8 +1,7 @@
 Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
 09190-s001,S001,Manx Radio Podcasts.,Manx Radio Podcasts.,,en,0.12,1.86,asr,,0.12,1.86
 09190-s002,S001,powered by shure,Powered by Shure.,T'eh goll dys y traa.,mixed,2.07,3.03,asr,,2.07,3.03
-09190-s003,S630,stationyn,Stationyn.,Railway stations.,,3.46,4.12,asr,10,3.46,4.12
-09190-s004,S313,Oh.,Oh.,,en,6.47,6.62,asr,,6.47,6.62
+09190-s003,Music,,,,,3.46,6.62,asr,,3.46,6.62
 09190-s005,S001,ayns abbyr shen reesht,Ayns abbyr shen reesht.,In other words.,,8.55,9.54,asr,97,8.55,9.54
 09190-s006,S001,cheayrt shoh ta caa dooin clashtyn yn claare s'jerree sy straih shoh jeh shiaght laa as t'eh goll er chebbal dy fiona mcardle,"Cheayrt shoh, ta caa dooin clashtyn yn claare s'jerree sy straih shoh jeh shiaght laa, as t'eh goll er chebbal dy Fiona Mcardle.","This time, we have the opportunity to hear the final programme in this seven day series, presented by Fiona Mcardle.",,9.63,18.00,asr,96,9.63,18.00
 09190-s007,S018,yn chiaghtin shoh chaie,"Yn chiaghtin shoh chaie,","Last week,",,23.84,24.98,asr,87,23.84,24.98
@@ -80,10 +79,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09190-s079,S002,neemayd clashtyn arrane neesht ren cheet magh ayns y vlein cheddin,Neemayd clashtyn arrane neesht ren cheet magh ayns y vlein cheddin.,We will hear a song too that came out in the same year.,,351.16,355.03,asr,96,351.16,355.03
 09190-s080,S002,ta ny raaghyn shoh veih'n raaneyder americaanagh keayrtee perry as ta'n arrane enmyssit iaghyst y gaaue,Ta ny raaghyn shoh veih'n Raaneyder Americaanagh keayrtee Perry as ta'n arrane enmyssit Iaghyst y Gaaue,These are the words from the American singer Kerriette Perry and the song is called Iaghyst y Gaaue (The Return of the Danger).,,356.56,366.28,asr,83,356.56,366.28
 09190-s081,S002,iaghyst,Iaghyst,Iced,,367.36,367.69,asr,10,367.36,367.69
-09190-s082,S313,"Girl, I liked it.","Girl, I liked it.",,en,367.87,369.94,asr,,367.87,369.94
-09190-s083,S313,The taste of her cherry chapstick.,The taste of her cherry chapstick.,,en,369.94,373.04,asr,,369.94,373.04
-09190-s084,S313,I kissed a girl just to try it.,I kissed a girl just to try it.,,en,373.04,377.17,asr,,373.04,377.17
-09190-s085,S313,I hope my boyfriend don't mind it.,I hope my boyfriend don't mind it.,,en,377.17,380.78,asr,,377.17,380.78
+09190-s082,Music,,,,,367.87,380.78,asr,,367.87,380.78
 09190-s086,S002,veih ren cheet magh ayns y vlein cheddin as ny fillymyn woallee as rooisht,"Veih ren cheet magh ayns y vlein cheddin as ny fillymyn woallee as rooisht,","From that came out in the same year as the naked and woolly films,",,382.73,389.72,asr,95,382.73,389.72
 09190-s087,S002,as yn vlein cheddin ayn ren yn lord had roin cloieder fosley,"As yn vlein cheddin ayn, ren yn lord had roin cloieder fosley","And the same year in, the lord had opened for us a player",,390.29,395.18,asr,95,390.29,395.18
 09190-s088,S002,nish,nish.,now.,,396.89,397.07,asr,97,396.89,397.07
@@ -119,18 +115,13 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09190-s118,S002,agh cre yn chiangley eddyr ny harraneyn shoh,Agh cre yn chiangley eddyr ny harraneyn shoh?,But what's the connection between these songs?,,533.36,535.85,asr,96,533.36,535.85
 09190-s119,S002,shoh yn chied arrane,Shoh yn chied arrane.,This is the first song.,,536.60,537.86,asr,97,536.60,537.86
 09190-s120,S002,oie need y dolley,Oie need y Dolley,A Night in the Neck of the Dolly,,538.79,540.26,asr,57,538.79,540.26
-09190-s121,S313,Band,Band,,en,540.43,540.88,asr,,540.43,540.88
-09190-s122,S313,yn,Yn,The,,547.59,547.65,asr,35,547.59,547.65
+09190-s121,Music,,,,,540.43,547.65,asr,,540.43,547.65
 09190-s123,S002,t'eh ayns un ghamman kianglaghyn kiaullee son yn chiaghtin shoh,T'eh ayns un ghamman kianglaghyn kiaullee son yn chiaghtin shoh.,He is in the midst of a musical engagement for this week.,,550.49,554.36,asr,91,550.49,554.36
 09190-s124,S002,eie need y dolley veih allow black,Eie need y Dolley veih Allow Black.,Call Needle from Allow Black.,mixed,555.14,557.78,asr,91,555.14,557.78
 09190-s125,S002,agh cre yn chiangley eddyr ny raaghyn shen as ny harraneyn elley,Agh cre yn chiangley eddyr ny raaghyn shen as ny harraneyn elley?,But what is the connection between those sayings and the other psalms?,,558.35,563.24,asr,96,558.35,563.24
 09190-s126,S002,neemayd clashtyn myr cliaghtagh lhig dooin clashtyn yn nah arrane son nagh vel laa kiangley,"Neemayd clashtyn myr cliaghtagh, Lhig dooin clashtyn yn nah arrane, son nagh vel laa kiangley","We will hear as usual, ""Let us hear the second song, for does not day bind?""",,563.24,569.87,asr,95,563.24,569.87
 09190-s127,S002,eddyr un arrane,eddyr un arrane?,between one song?,,571.27,572.35,asr,68,571.27,572.35
-09190-s128,S631,dasyn,Dasyn,for him,,573.38,573.76,asr,61,573.38,573.76
-09190-s129,S631,bleeantyn,bleeantyn,years,,578.77,579.25,asr,13,578.77,579.25
-09190-s130,S631,"That ain't working, that's the way you do it.","That ain't working, that's the way you do it.",,en,580.31,584.22,asr,,580.31,584.22
-09190-s131,S631,Money for nothing and your chicks for free.,Money for nothing and your chicks for free.,,en,584.22,587.70,asr,,584.22,587.70
-09190-s132,S631,"Money for nothing, yeah.","Money for nothing, yeah.",,en,587.70,589.44,asr,,587.70,589.44
+09190-s128,Music,,,,,573.38,589.44,asr,,573.38,589.44
 09190-s133,S002,foddey ny red shegin diu jannoo shen,Foddey ny red shegin diu jannoo shen.,Perhaps you must do that.,,590.72,593.42,asr,84,590.72,593.42
 09190-s134,S002,ginsh dou cre yn chiangley eddyr ny raaghyn shen,Ginsh dou cre yn chiangley eddyr ny raaghyn shen?,"Tell me, what is the connection between those sayings?",,593.54,596.39,asr,96,593.54,596.39
 09190-s135,S002,my nee va ny phing veih deiyr streets as nagh ren cheayll shin roish shen,"My nee va ny phing veih deiyr streets, as nagh ren cheayll shin roish shen.","If the pennies were from following streets, and we didn't hear before that.",,597.02,600.59,asr,89,597.02,600.59
@@ -165,9 +156,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09190-s164,S002,agh ayns cre'n vlein,Agh ayns cre'n vlein?,But in what year?,,747.19,749.38,asr,94,747.19,749.38
 09190-s165,S002,as chouds ta shiu smooinaghtyn er shen erlhiams dy lhisagh shin geaishtagh rish yn trass arrane ayns un ghamman ain,"As chouds ta shiu smooinaghtyn er shen, Erlhiams dy lhisagh shin geaishtagh rish yn trass arrane ayns un ghamman ain.","And whilst you are thinking about that, I think that we should listen to the third song in one of our games.",,751.02,758.91,asr,94,751.02,758.91
 09190-s166,S002,kianglaghyn kiaullee shoh rhyt veihlyn ayns,Kianglaghyn kiaullee shoh rhyt veihlyn ayns,These musical connections with you from people in,,760.66,765.31,asr,62,760.66,765.31
-09190-s167,S313,"I'm a rich girl, and you're going too far, cause you know it don't matter anyway.","I'm a rich girl, and you're going too far, cause you know it don't matter anyway.",,en,765.63,770.69,asr,,765.63,770.69
-09190-s168,S313,"Somebody, money won't get","Somebody, money won't get",,en,783.36,784.98,asr,,783.36,784.98
-09190-s169,S313,"you too far, get you too far.","you too far, get you too far.",,en,786.00,787.14,asr,,786.00,787.14
+09190-s167,Music,,,,,765.63,787.14,asr,,765.63,787.14
 09190-s170,S002,shen yn arrane sjerree ayns y ghamman ain,Shen yn arrane sjerree ayns y ghamman ain.,That's the last song in our game.,,788.17,790.81,asr,84,788.17,790.81
 09190-s171,S002,kianglaghyn kiaullee sy cre yn chiangley eddyr yn arrane shen yn arrane muinnee va nothing,"Kianglaghyn kiaullee sy cre yn chiangley eddyr yn arrane Shen yn arrane muinnee va nothing,","Musical connections in what the connection between the song was that the tune of the tune was nothing,",,792.19,798.67,asr,66,792.19,798.67
 09190-s172,S002,as nagh ren eh need dolley foiljaghey fys dooin er yn duillag tuittym ny fys dhyt eh,as nagh ren eh need Dolley foiljaghey fys dooin er yn duillag tuittym ny fys dhyt eh.,"and that he didn't need Dolley to disclose information to us about the falling leaf, don't you know it.",,799.12,804.58,asr,47,799.12,804.58
@@ -238,10 +227,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09190-s237,S002,americaanee affrickagh thie son yn chied cheayrt,Americaanee affrickagh thie son yn chied cheayrt.,Afro-Americans home for the first time.,,1067.40,1069.98,asr,93,1067.40,1069.98
 09190-s238,S002,as haink ny fillymyn the sound of music as mike fa lheidee magh,"As haink ny Fillymyn The Sound of Music, as Mike fa lheidee magh,","And the films came The Sound of Music, with Mike fa leading out,",mixed,1070.64,1074.96,asr,94,1070.64,1074.96
 09190-s239,S002,my vees fys eu cur fys dooin as lhig dooin clashtyn arrane veih'n vlein cheddin shoh help veih ny beetys,"my vees fys eu cur fys dooin, as lhig dooin clashtyn arrane veih'n vlein cheddin shoh help veih ny beetys.","if you know, let us know, and let us hear a song from the same year help from the beatitude.",,1076.10,1085.13,asr,95,1076.10,1085.13
-09190-s240,S630,cha nee son baatey,Cha nee son baatey,Not for a boat,,1086.64,1087.60,asr,62,1086.64,1087.60
-09190-s241,S630,nod,Nod.,Point of departure.,,1088.86,1089.10,asr,63,1088.86,1089.10
-09190-s242,S630,as denee baatey,As denee baatey,And he asked for a boat.,,1089.10,1090.00,asr,55,1089.10,1090.00
-09190-s243,S630,yannoo unnane,yannoo unnane.,make one.,,1091.38,1091.98,asr,52,1091.38,1091.98
+09190-s240,Music,,,,,1086.64,1091.98,asr,,1086.64,1091.98
 09190-s244,S002,cre'n vlein haink shen,Cre'n vlein haink shen?,What year was that?,,1095.27,1097.22,asr,90,1095.27,1097.22
 09190-s245,S002,my vees fys eu cur fys dooinyn as foddee shiu cosney va mee,"My vees fys eu cur fys dooinyn, As foddee shiu cosney va mee.","If you know, let us know, and you can win me over.",,1098.60,1103.04,asr,94,1098.60,1103.04
 09190-s246,S002,foddee napin,Foddee napin.,Maybe a turnip.,,1103.64,1104.39,asr,96,1103.64,1104.39
@@ -302,12 +288,9 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09190-s301,S006,ta eayst jesarn servant dy liooar ayns shiaght bleeaney,Ta eayst Jesarn servant dy liooar ayns shiaght bleeaney.,A Saturday's moon is enough servant in seven years.,,1370.45,1375.76,asr,95,1370.45,1375.76
 09190-s302,S006,share cragh ve sy cheer na mee mayrnt cheet stiagh mee,Share cragh ve sy cheer na mee Mayrnt cheet stiagh mee,Better be a ruin in the country than March coming in.,,1377.36,1383.33,asr,88,1377.36,1383.33
 09190-s303,S006,keillagh maynt nee dy chooilley oor trooid yn oie bayrt ayns maynt as guirt ayns maynt,"Keillagh maynt nee dy chooilley oor trooid yn oie bayrt ayns maynt, as guirt ayns maynt.","A mistletoe will every hour through the night turn into mistletoe, and wound into mistletoe.",,1385.67,1393.32,asr,88,1385.67,1393.32
-09190-s304,S313,stashoonyn ashoon,Stashoonyn ashoon.,National stations.,,1398.99,1399.77,asr,40,1398.99,1399.77
-09190-s305,S313,radio vannin,Radio Vannin.,Manx Radio.,,1401.66,1403.10,asr,22,1401.66,1403.10
+09190-s304,Music,,,,,1398.99,1403.10,asr,,1398.99,1403.10
 09190-s306,S001,goll as gaccan,Goll as Gaccan.,Going and gagging.,,1404.01,1405.00,asr,94,1404.01,1405.00
-09190-s307,S313,as ta un noo lanenee er yn,As ta un Noo Lanenee er yn,And there is one Saint Lhen on the,,1446.04,1448.71,asr,74,1446.04,1448.71
-09190-s308,S313,mee er y vanglane,mee er y vanglane.,me on the branch.,,1455.05,1456.40,asr,51,1455.05,1456.40
-09190-s309,S313,as nee,As nee,And will,,1462.81,1463.23,asr,46,1462.81,1463.23
+09190-s307,Music,,,,,1446.04,1463.23,asr,,1446.04,1463.23
 09190-s310,S006,tree ooylyn appee tree ooylyn appee er y vanglane,"Tree ooylyn appee, Tree ooylyn appee er y vanglane.","Three ripe apples, Three ripe apples on the branch.",,1471.01,1475.60,asr,74,1471.01,1475.60
 09190-s311,S006,tree ooylyn appee er y vanglane,Tree ooylyn appee er y vanglane.,Three ripe apples on the branch.,,1476.14,1478.75,asr,91,1476.14,1478.75
 09190-s312,S006,gaalyn unnane veih'n vanglane,"Gaalyn unnane veih'n vanglane,","Calls one from the branch,",,1479.23,1482.14,asr,95,1479.23,1482.14
@@ -319,10 +302,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09190-s318,S006,un oor appee er y vanglane,Un oor appee er y vanglane.,One hour ripe on the bough.,,1504.15,1506.43,asr,90,1504.15,1506.43
 09190-s319,S006,nish ghowym eh as neeym gee eh,"Nish, ghowym eh as neeym gee eh,","Now, I'll take it and I'll eat it,",,1507.06,1510.06,asr,86,1507.06,1510.06
 09190-s320,S006,as cha nel oo faagit er y vanglane,as cha nel oo faagit er y vanglane.,and you are not left on the branch.,,1511.25,1514.52,asr,96,1511.25,1514.52
-09190-s321,S313,ee er y vanglane,Ee er y vanglane.,Eating on the branch.,,1564.72,1565.98,asr,67,1564.72,1565.98
-09190-s322,S313,lhiabbee er y vanglane,"Lhiabbee er y vanglane,","A bed on the branch,",,1566.28,1570.30,asr,53,1566.28,1570.30
-09190-s323,S313,as nee,As nee,And will,,1572.30,1572.63,asr,58,1572.30,1572.63
-09190-s324,S313,stationyn ashoon radio vannin,stationyn ashoon Radio Vannin,Manx Radio's national stations,,1584.90,1589.01,asr,31,1584.90,1589.01
+09190-s321,Music,,,,,1564.72,1589.01,asr,,1564.72,1589.01
 09190-s325,S001,goll as gaccan,"Goll as gaccan,","Going and complaining,",,1589.91,1590.90,asr,92,1589.91,1590.90
 09190-s326,S001,goll as gaccan vees goll er chebbal ec simon clarke as phil gawne fastyr jedoonee eddyr kiare as shey bio,"Goll as gaccan vees goll er chebbal ec Simon Clarke as Phil Gawne, fastyr Jedoonee eddyr kiare as shey bio","Going and complaining will be presented by Simon Clarke and Phil Gawne, on Sunday afternoon between 4 and 6 p.m.",,1591.88,1598.60,asr,95,1591.88,1598.60
 09190-s327,S001,ec jerrey chlaare shen ec she beeym,ec jerrey chlaare Shen ec she beeym.,at the end of the programme That's what I'll be at.,,1599.63,1601.85,asr,89,1599.63,1601.85
@@ -358,12 +338,11 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09190-s357,S001,va ourys aym as ren mee scrutaghey y seagh teamee,"Va ourys aym as ren mee scrutaghey y seagh teamee,","I had a doubt and I examined the awful trouble,",,1759.18,1762.60,asr,84,1759.18,1762.60
 09190-s358,S001,va soar echey jeh lordanym,va soar echey jeh lordanym.,he smelled lordany.,,1763.37,1765.41,asr,86,1763.37,1765.41
 09190-s359,S001,as tra yeeagh mee er y voayrd shirveishagh hooar mee magh dy row boteil jeh ta fer lhee my vayrey jannoo ymmyd ereson,"As tra yeeagh mee er y voayrd Shirveishagh, hooar mee magh dy row boteil jeh ta fer lhee my vayrey jannoo ymmyd ereson.","And when I looked on the Ministr's table, I found out that there was a bottle of it that my mother's lover uses for breakfast.",,1766.04,1773.72,asr,94,1766.04,1773.72
-09190-s360,S313,oh va,"Oh, va","Oh, yes",,1774.04,1775.60,asr,49,1774.04,1775.60
+09190-s360,Music,,,,,1774.04,1775.60,asr,,1774.04,1775.60
 09190-s361,S001,jannoo ymmyd jeh,Jannoo ymmyd jeh,make use of,,1776.07,1777.06,asr,97,1776.07,1777.06
 09190-s362,S001,follym,follym.,empty.,,1778.00,1778.48,asr,55,1778.00,1778.48
 09190-s363,S001,cre,Cre,what?,,1779.69,1779.96,asr,59,1779.69,1779.96
-09190-s364,S313,foddym jannoo,Foddym jannoo?,Can I do?,,1780.02,1780.80,asr,95,1780.02,1780.80
-09190-s365,S313,cre foddym,Cre foddym?,What can I do?,,1781.25,1782.00,asr,96,1781.25,1782.00
+09190-s364,Music,,,,,1780.02,1782.00,asr,,1780.02,1782.00
 09190-s366,S001,ta mee erash sy chamyr marish my voir,Ta mee erash sy chamyr marish my voir.,I am back in the room with my mother.,,1784.77,1787.29,asr,96,1784.77,1787.29
 09190-s367,S001,cha noddym faagail ee,Cha noddym faagail ee.,I cannot leave her.,,1787.68,1789.12,asr,97,1787.68,1789.12
 09190-s368,S001,as ta mee my lomarcan er-lhimmey jeh ny sharvaantyn ta nyn gadley as ta peiagh ennagh y chur druggey daue,"As ta mee my lomarcan er-lhimmey jeh ny sharvaantyn ta nyn gadley, as ta peiagh ennagh y chur druggey daue.","And I am alone except for the servants who are asleep, and someone is giving them a drug.",,1789.12,1796.41,asr,94,1789.12,1796.41
@@ -373,7 +352,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09190-s372,S001,ta'n ayr jeeaghyn dy ve lane dy hramman,Ta'n Ayr jeeaghyn dy ve lane dy hramman.,The Father seems to be full of compassion.,,1808.55,1811.10,asr,89,1808.55,1811.10
 09190-s373,S001,ta floaddey as goll ayns kiarkylyn sy chea veih'n uinnag,Ta floaddey as goll ayns kiarkylyn sy chea veih'n uinnag.,That floats and goes in circles in the flight from the window.,,1811.55,1815.87,asr,93,1811.55,1815.87
 09190-s374,S001,as ta ny soilshaghyn lostey gorrym as faase,As ta ny soilshaghyn lostey gorrym as faase.,And the lights are burning blue and faint.,,1816.54,1819.45,asr,92,1816.54,1819.45
-09190-s375,S313,cre foddym jannoo,Cre foddym jannoo?,What can I do?,,1820.28,1821.45,asr,96,1820.28,1821.45
+09190-s375,Music,,,,,1820.28,1821.45,asr,,1820.28,1821.45
 09190-s376,S001,yee,Yee?,God?,,1822.02,1822.65,asr,96,1822.02,1822.65
 09190-s377,S001,jean coadey meeviallee yn oie shoh,"Jean coadey meeviallee yn oie shoh,","Protect the disobedient this night,",,1822.65,1825.35,asr,86,1822.65,1825.35
 09190-s378,S001,nee'm follaghey pabyr shoh syn oghrish aym,Nee'm follaghey pabyr shoh syn oghrish aym.,I'll hide this paper in my chest.,,1826.88,1829.58,asr,90,1826.88,1829.58
@@ -455,7 +434,4 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09190-s454,S001,as shen ooilley ny meeryn tin y cheayrt shoh myr shoh voish,"As shen ooilley ny meeryn Tin y cheayrt shoh, myr shoh voish.","And that is all the pieces of Tin this time, from like this.",,2224.58,2227.61,asr,90,2224.58,2227.61
 09190-s455,S001,abbyr shen reesht,Abbyr shen reesht.,Say that again.,,2227.61,2228.51,asr,97,2227.61,2228.51
 09190-s456,S001,slane lhiu,Slane lhiu.,Farewell.,,2228.75,2229.32,asr,96,2228.75,2229.32
-09190-s457,S313,seshtanyn ashoon radio bayrnane,Seshtanyn ashoon Radio Bayrnane,Radio Bayrnane's national anthems,mixed,2233.40,2234.39,asr,31,2233.40,2234.39
-09190-s458,Music,,,,,2238.83,2263.88,asr,,2238.83,2263.88
-09190-s462,S313,logh bee ayns shoh,Logh bee ayns shoh.,There will be a lake here.,,2265.20,2266.34,asr,43,2265.20,2266.34
-09190-s463,Music,,,,,2267.16,2268.12,asr,,2267.16,2268.12
+09190-s457,Music,,,,,2233.40,2268.12,asr,,2233.40,2268.12

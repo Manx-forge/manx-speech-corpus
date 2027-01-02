@@ -5,7 +5,6 @@ line,idx,word,start,end,status,confidence
 1,0,powered,2.07,2.46,aligned,
 1,1,by,2.49,2.73,aligned,
 1,2,shure,2.73,3.03,aligned,
-2,0,sessana,3.47,4.04,aligned,16
 3,0,the,9.09,9.30,aligned,37
 3,1,abbyr,9.39,9.66,aligned,96
 3,2,shen,9.66,9.93,aligned,97
@@ -103,8 +102,6 @@ line,idx,word,start,end,status,confidence
 10,11,sy,41.68,41.86,aligned,97
 10,12,phodcast,41.86,42.34,aligned,96
 10,13,shoh,42.34,42.73,aligned,97
-11,0,kiaull,46.41,46.65,aligned,45
-11,1,as,46.65,46.71,aligned,48
 12,0,as,47.88,48.09,aligned,97
 12,1,ta,48.09,48.21,aligned,97
 12,2,shiu,48.21,48.36,aligned,97
@@ -1048,9 +1045,6 @@ line,idx,word,start,end,status,confidence
 112,7,tooilley,535.90,536.23,aligned,96
 112,8,fys,536.23,536.68,aligned,97
 112,9,mychione,536.77,537.37,aligned,96
-113,0,vel,538.95,539.31,aligned,95
-113,1,eh,539.31,539.40,aligned,91
-113,2,agglagh,539.40,539.91,aligned,94
 114,0,nagh,539.64,540.21,aligned,95
 114,1,bee,540.21,540.42,aligned,95
 114,2,yn,540.42,540.54,aligned,94
@@ -1657,10 +1651,6 @@ line,idx,word,start,end,status,confidence
 169,10,caarjyn,823.76,824.18,aligned,95
 169,11,agam,824.18,824.42,aligned,68
 169,12,aynshen,824.42,824.75,aligned,77
-170,0,stationyn,830.11,830.71,aligned,31
-170,1,adsyn,831.73,832.03,aligned,9
-170,2,radio,832.78,833.29,aligned,50
-170,3,vannin,834.01,834.22,aligned,48
 171,0,goll,835.15,835.33,aligned,77
 171,1,as,835.33,835.54,aligned,96
 171,2,gaccan,835.54,836.17,aligned,77
@@ -2766,7 +2756,6 @@ line,idx,word,start,end,status,confidence
 259,5,as,1307.15,1307.33,aligned,98
 259,6,gyn,1307.33,1307.54,aligned,97
 259,7,treisht,1307.54,1308.14,aligned,96
-260,0,Finis,1309.12,1309.63,aligned,
 261,0,the,1312.95,1313.04,aligned,77
 261,1,westminster,1313.04,1313.64,aligned,64
 261,2,gys,1313.64,1313.85,aligned,79
@@ -3071,8 +3060,3 @@ line,idx,word,start,end,status,confidence
 282,2,shoh,1436.04,1436.42,aligned,97
 282,3,slane,1436.63,1436.99,aligned,97
 282,4,nieu,1436.99,1437.30,aligned,53
-283,0,yn,1454.87,1454.93,aligned,24
-285,0,logh,1483.83,1483.94,aligned,11
-285,1,bee,1483.94,1484.04,aligned,44
-285,2,ayns,1484.61,1484.85,aligned,54
-285,3,shoh,1484.85,1485.44,aligned,54

@@ -1,6 +1,6 @@
 #!/bin/bash
 # Monthly update (D36; monthly, Chris 2026-10-05), run by cron on titan on the 1st: new Abbyr Shen Reesht episodes go
-# through the whole pipeline (fetch -> inventory -> turns.py: speakers, recognition, text, word times, segments -> speakers.py: who is who -> confidence -> export -> punctuate -> translate)
+# through the whole pipeline (fetch -> inventory -> turns.py: speakers, recognition, text, word times, segments -> speakers.py: who is who -> music.py: singing and jingles -> confidence -> export -> punctuate -> translate)
 # and are pushed. Every stage only does what is new, so a quiet month costs minutes. GPU stages queue on gpusched.
 # Opens a GitHub issue when it pushes new episodes (what was added) or fails (the log's tail); a quiet month says nothing.
 #   crontab: 0 3 1 * * /exp/exp5/acp24csb/manx_speech_corpus/scripts/monthly.sh
@@ -49,7 +49,7 @@ gpu manx_monthly_decode "$ENV && $PY scripts/turns.py decode new && $PY scripts/
 $PY scripts/turns.py text new
 $PY scripts/turns.py align "$BATCH" new
 $PY scripts/turns.py cut new
-gpu manx_monthly_speakers "$ENV && $WX scripts/speakers.py prints"
+gpu manx_monthly_speakers "$ENV && $WX scripts/speakers.py prints && $PY scripts/music.py"
 $PY scripts/speakers.py assign
 $PY scripts/confidence.py words
 $PY scripts/export.py

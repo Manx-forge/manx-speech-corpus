@@ -1,7 +1,7 @@
 Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
 09198-s001,S001,Manx Radio Podcasts.,Manx Radio Podcasts.,,en,0.12,1.89,asr,,0.12,1.89
 09198-s002,S001,powered by shure,Powered by Shure.,T'eh goll dys y traa.,mixed,2.07,3.03,asr,,2.07,3.03
-09198-s003,S021,sessal,Sessal,scallop,,3.33,3.96,asr,11,3.33,3.96
+09198-s003,Music,,,,,3.33,3.96,asr,,3.33,3.96
 09198-s004,S001,shoh diu podcast vees enmyssit abbyr shen reesht,Shoh diu podcast vees enmyssit Abbyr shen reesht.,This is a podcast for you that will be called Say That Again.,,8.49,11.46,asr,95,8.49,11.46
 09198-s005,S001,ta dooinney quaiyl y chur cummey noa lieh echeysyn hene er y chlaare echey kiaull as cooish sy lhing shoh as te jeeraghey er yn kiaull,"Ta dooinney quaiyl y chur cummey noa lieh echeysyn hene er y chlaare echey Kiaull as cooish sy lhing shoh, as te jeeraghey er yn kiaull.","A court man is reshaping half of himself on his programme Music is a topic in this day and age, and it's directed towards the music.",,12.48,20.73,asr,93,12.48,20.73
 09198-s006,S001,ta mee treishteil dy bee,Ta mee treishteil dy bee,I hope there will be,,21.68,22.82,asr,97,21.68,22.82
@@ -90,31 +90,13 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09198-s089,S001,oie shen blein ny ghaa er dy henney as uss shoh ta shin clashtyn eh ginsh dooin fockleyder cho-chionnal as eisht ta boayl as anna cur slane lerphoyllys simon,"Oie shen blein ny ghaa er dy henney, as uss shoh ta shin clashtyn eh ginsh dooin fockleyder cho-chionnal, as eisht ta boayl as Anna cur slane Lerphoyllys Simon.","That night a year or two ago, and this is you we hear him telling us a conference speaker, and then a place called Anna gives the whole of Simon's Liverpool.",,433.91,443.00,asr,94,433.91,443.00
 09198-s090,S001,as cre'n fa nagh ga nagh row eh ry-chlashtyn sy chlaare hene dy recortys aym jeh'n clane arrane,"As cre'n fa nagh, ga nagh row eh ry-chlashtyn sy chlaare hene dy recortys aym jeh'n clane arrane?","And why not, although it wasn't to be heard in the very programme of my recording of the complete song?",,443.91,449.64,asr,92,443.91,449.64
 09198-s091,S001,as myr shoh neemayd clashtyn shen neesht,As myr shoh neemayd clashtyn shen neesht.,And this is how we will hear that too.,,450.03,452.19,asr,97,450.03,452.19
-09198-s092,S021,goll as gaccan,Goll as gaccan,Going and complaining,,453.26,454.25,asr,77,453.26,454.25
-09198-s093,S021,noght,noght.,tonight.,,455.08,455.50,asr,97,455.08,455.50
-09198-s094,S021,oie voaldyn aile syn oie,"Oie Voaldyn, aile syn oie.","May Eve, fire in the night.",,455.56,457.39,asr,95,455.56,457.39
-09198-s095,S021,daunsejee marin,Daunsejee marin.,Dance with us.,,457.98,459.06,asr,69,457.98,459.06
-09198-s096,S021,nane jees tree,Nane jees tree.,One two three.,,459.18,460.44,asr,95,459.18,460.44
-09198-s097,S021,ta'n vadran cheet as yn fer lhee,"Ta'n vadran cheet, as yn fer lhee,","The dawn is coming, and the doctor,",,461.09,463.91,asr,68,461.09,463.91
-09198-s098,S021,yn sourey as lughtyn bwee,yn sourey as lughtyn bwee.,the summer and flowery meadows.,,464.53,467.11,asr,94,464.53,467.11
+09198-s092,Music,,,,,453.26,467.11,asr,,453.26,467.11
 09198-s099,S006,gura mie mooar eu son cheet er yn claare fastyr jiu as s'treisht lhiam,"Gura mie mooar eu son cheet er yn claare fastyr jiu, as s'treisht lhiam","Thank you very much for coming on the programme this evening, and I hope",,468.13,472.45,asr,89,468.13,472.45
-09198-s100,S021,bee,Bee,food,,472.55,472.94,asr,87,472.55,472.94
+09198-s100,Music,,,,,472.55,472.94,asr,,472.55,472.94
 09198-s101,S006,giu couyral dy gerrid,Giu couyral dy gerrid.,Drink a quick fix.,,472.84,474.22,asr,79,472.84,474.22
-09198-s102,S021,agh gura mie mooar eu gura mie mooar eu,"Agh gura mie mooar eu, Gura mie mooar eu.","But thank you very much, Thank you very much.",,475.23,477.15,asr,84,475.23,477.15
-09198-s103,S021,sliennoo synney,Sliennoo synney,Snail's whistle,mixed,477.51,479.16,asr,68,477.51,479.16
-09198-s104,S311,stashoonyn ashoon,Stashoonyn ashoon.,National stations.,,484.95,485.73,asr,53,484.95,485.73
-09198-s105,S311,radio vannin,Radio Vannin.,Manx Radio.,,487.62,489.06,asr,24,487.62,489.06
+09198-s102,Music,,,,,475.23,489.06,asr,,475.23,489.06
 09198-s106,S001,goll as gaccan,Goll as gaccan,Going and complaining,,490.00,490.99,asr,90,490.00,490.99
-09198-s107,S021,ainlyn lostey ayns dagh ayrn crink as coyrleyn mullagh varrool,Ainlyn lostey ayns dagh ayrn crink as coyrleyn mullagh varrool.,Angels burning in every part of the hills and deadly top tips.,,495.68,499.79,asr,69,495.68,499.79
-09198-s108,S021,bwoaill-jee doallan sheidee caayrn geiyrt with ersooyl noght voaldyn as,"Bwoaill-jee doallan, Sheidee caayrn geiyrt with ersooyl noght Voaldyn, as","Strike a blind, blow a trumpet chasing away Maydyn tonight, and",,500.06,505.79,asr,59,500.06,505.79
-09198-s109,S021,yn eaddyn cheet dys baaree,yn eaddyn cheet dys baaree.,the clothes coming to a close.,,508.52,510.23,asr,63,508.52,510.23
-09198-s110,S021,nee yn sourey,Nee yn sourey,Is it the summer?,,510.38,511.43,asr,65,510.38,511.43
-09198-s111,S021,as muc da'n jee ta'n ben seihll er,as muc da'n Jee ta'n ben seihll er.,and the woman of the world is a pig to the God on him.,,528.98,533.54,asr,34,528.98,533.54
-09198-s112,S021,ren mee jee son benrein y touree ain as ayns attey nee mee hene baagh y ben-ynsee,"Ren mee Jee son Benrein y touree ain, as ayns attey nee mee hene baagh y ben-ynsee.","I made God our Summer Queen, and crowned myself a teacher's pet.",,533.54,543.22,asr,24,533.54,543.22
-09198-s113,S021,er-draih noght voaldyn as erlhee da'n,"Er-draih noght Voaldyn, as erlhee da'n","On May eve, and especially for the",,543.22,546.63,asr,17,543.22,546.63
-09198-s114,S021,as mucyn gwee cheshaght gheuree magh caggey mooar,as mucyn gwee cheshaght gheuree magh caggey mooar.,and pigs crowing together wintering out a great battle.,,546.43,554.02,asr,53,546.43,554.02
-09198-s115,S021,as cre vees eh ghow yn sourey,As cre vees eh ghow yn sourey.,And what it will be for the summer.,,554.02,560.66,asr,63,554.02,560.66
-09198-s116,S021,bare lhiat yeearree gheuree mygeayrt yn,Bare lhiat yeearree gheuree mygeayrt yn,You'd prefer to wish winter around the,,560.66,566.36,asr,41,560.66,566.36
+09198-s107,Music,,,,,495.68,566.36,asr,,495.68,566.36
 09198-s117,S001,y boayl son y chooid smoo agh neesht ayns goll as gaccan,"Y boayl son y chooid smoo agh neesht ayns goll as Gaccan,","The place for the most part but also in going to and from Gaccan,",,567.67,571.57,asr,92,567.67,571.57
 09198-s118,S001,as cheayll shin arrane mychione oie voaldyn,"As cheayll shin arrane mychione oie Voaldyn,","And we heard a song about Maynight,",,572.22,574.89,asr,90,572.22,574.89
 09198-s119,S001,goll as gaccan goll er scaalheaney,"goll as Gaccan, goll er scaalheaney.","like a rooster, going on a scattering.",,576.04,577.87,asr,96,576.04,577.87
@@ -231,6 +213,4 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09198-s230,S001,she bee eh mysh shiaght beeym,She bee eh mysh shiaght beeym.,"Yes, it will be about seven I will be.",,1161.94,1163.53,asr,97,1161.94,1163.53
 09198-s231,S001,shen eh reesht veihn phodcast shoh,Shen eh reesht veihn phodcast shoh.,That's it again from this podcast.,,1164.62,1166.52,asr,96,1164.62,1166.52
 09198-s232,S001,abbyr shen reesht as myr shoh slane oo,"Abbyr shen reesht, as myr shoh, slane oo.","Say that again, and like this, you are whole.",,1166.63,1169.45,asr,94,1166.63,1169.45
-09198-s233,Music,,,,,1189.13,1214.15,asr,,1189.13,1214.15
-09198-s239,S311,logh bee ayns shoh,Logh bee ayns shoh.,There will be a lake here.,,1215.48,1216.65,asr,42,1215.48,1216.65
-09198-s240,Music,,,,,1217.45,1218.41,asr,,1217.45,1218.41
+09198-s233,Music,,,,,1189.13,1218.41,asr,,1189.13,1218.41

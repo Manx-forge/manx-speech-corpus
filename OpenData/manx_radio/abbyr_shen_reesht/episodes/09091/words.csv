@@ -758,10 +758,6 @@ line,idx,word,start,end,status,confidence
 110,0,ta,439.34,439.40,aligned,85
 110,1,mee,439.40,439.58,aligned,94
 110,2,gra,439.67,440.03,aligned,97
-111,0,stationyn,450.28,450.91,aligned,11
-111,1,adsyn,451.93,452.20,aligned,9
-111,2,radio,452.95,453.46,aligned,9
-111,3,vannin,454.21,454.39,aligned,27
 112,0,goll,455.30,455.51,aligned,77
 112,1,as,455.51,455.69,aligned,81
 112,2,gaccan,455.69,456.32,aligned,69
@@ -1199,10 +1195,6 @@ line,idx,word,start,end,status,confidence
 153,20,magh,650.90,651.23,aligned,97
 153,21,ass,651.23,651.41,aligned,97
 153,22,shilley,651.41,651.83,aligned,96
-154,0,stationyn,657.24,657.84,aligned,17
-154,1,adsyn,658.86,659.16,aligned,14
-154,2,radio,659.91,660.39,aligned,49
-154,3,vannin,661.14,661.35,aligned,42
 155,0,goll,662.29,662.47,aligned,97
 155,1,as,662.47,662.65,aligned,97
 155,2,gaccan,662.65,663.31,aligned,96
@@ -2571,4 +2563,3 @@ line,idx,word,start,end,status,confidence
 266,9,saw,1255.25,1255.46,aligned,
 266,10,sled,1255.73,1256.12,aligned,
 266,11,new,1256.12,1256.45,aligned,
-268,0,oc,1290.65,1290.74,aligned,31

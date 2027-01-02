@@ -1,7 +1,7 @@
 Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
 09075-s001,S001,Manx Radio Podcasts.,Manx Radio Podcasts.,,en,0.00,1.86,asr,,0.00,1.86
 09075-s002,S001,powered by shure,Powered by Shure.,T'eh goll dys y traa.,mixed,2.04,3.00,asr,,2.04,3.00
-09075-s003,S311,yn,Yn.,The.,,20.47,20.53,asr,16,20.47,20.53
+09075-s003,Music,,,,,20.47,20.53,asr,,20.47,20.53
 09075-s004,S001,as myr shoh abbyr shen reesht shen eh,"As myr shoh, Abbyr shen reesht, shen eh.","And thus, Say that again, that is it.",,23.00,25.55,asr,95,23.00,25.55
 09075-s005,S001,shoh diu pod creeley shen mie dy liooar,"Shoh diu pod creeley, Shen mie dy liooar.","Here's some creel for you, that's good enough.",,25.55,27.59,asr,87,25.55,27.59
 09075-s006,S001,commish meeryn giarey sy ghaelg feiy'n laa er radio vannin,Commish meeryn giarey sy Ghaelg feiy'n laa er Radio Vannin.,Commissioned short pieces in Manx throughout the day on Manx Radio.,,28.51,32.05,asr,89,28.51,32.05
@@ -186,7 +186,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09075-s185,S003,quoi yn karracteyr shoh karracteyr my my share lhiat,"Quoi yn karracteyr shoh Karracteyr, my my share lhiat.","Who is this Character, if you like?",,714.91,719.59,asr,90,714.91,719.59
 09075-s186,S558,I need your help to stop Swiper.,I need your help to stop Swiper.,,en,720.75,722.97,asr,,720.75,722.97
 09075-s187,S558,You have to say Swiper.,You have to say Swiper.,,en,723.75,724.68,asr,,723.75,724.68
-09075-s188,S558,dy,Dy,to,,726.07,726.13,asr,33,726.07,726.13
+09075-s188,Music,,,,,726.07,726.13,asr,,726.07,726.13
 09075-s189,S003,kiare queig shey,Kiare queig shey.,Four five six.,,726.65,728.48,asr,96,726.65,728.48
 09075-s190,S003,quoi v'ad shen,Quoi v'ad shen?,Who were those?,,728.63,729.77,asr,95,728.63,729.77
 09075-s191,S003,ennym ny karracteyryn as cha nee ny attyryn,"Ennym ny karracteyryn, as cha nee ny attyryn.","Name the characters, and not the attributes.",,729.89,733.49,asr,76,729.89,733.49
@@ -230,7 +230,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09075-s229,S558,I need your help to stop Swiper.,I need your help to stop Swiper.,,en,848.29,850.78,asr,,848.29,850.78
 09075-s230,S558,You have to say Swiper.,You have to say Swiper.,,en,851.56,852.52,asr,,851.56,852.52
 09075-s231,S129,yn,Yn,The,,852.45,852.51,asr,19,852.45,852.51
-09075-s232,S558,Now Glion.,Now Glion.,,en,852.84,853.71,asr,,852.84,853.71
+09075-s232,Music,,,,,852.84,853.71,asr,,852.84,853.71
 09075-s233,S003,dy jarroo,Dy jarroo.,Indeed.,,854.60,855.02,asr,96,854.60,855.02
 09075-s234,S003,jeant dy mie as doardee spoarey,"Jeant dy mie, as doardee spoarey.","Well done, and ordered a spare.",,855.14,858.26,asr,96,855.14,858.26
 09075-s235,S003,myr ta fys eu er fockle mie son explorer ayns gaelg yn shiu dou son ren mee shirrey son fockle mysh yn tammylt er lhienney,"Myr ta fys eu er fockle mie son Explorer ayns Gaelg yn shiu dou, son ren mee shirrey son fockle mysh yn tammylt er lhienney.","As you know about a good word for 'Explorer' in Manx, tell me, because I searched for a word about it a while ago.",,858.71,867.56,asr,93,858.71,867.56
@@ -288,15 +288,13 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09075-s287,S003,ta yn arrane ennym yn arrane yn fillym ve ayn son te,Ta yn arrane ennym yn arrane yn fillym ve ayn son te.,The song is the name of the song of the film to be in because it is.,,1110.75,1115.01,asr,93,1110.75,1115.01
 09075-s288,S003,v'eh ayns fillym as y raa,V'eh ayns fillym as y raa.,He was in the film and the talk.,,1115.61,1117.35,asr,86,1115.61,1117.35
 09075-s289,S003,nagh quoi ta goaill arrane sy ergooyl,Nagh quoi ta goaill arrane sy ergooyl?,Isn't who singing in the background?,,1117.35,1120.14,asr,85,1117.35,1120.14
-09075-s290,S284,Is,Is,,en,1135.28,1135.39,asr,,1135.28,1135.39
-09075-s291,S284,niarn as ooilley,niarn as ooilley.,iron and all.,,1139.37,1141.20,asr,19,1139.37,1141.20
+09075-s290,Music,,,,,1135.28,1141.20,asr,,1135.28,1141.20
 09075-s292,S003,ta mee cliaghtey ec y traa shoh ta doo smooinaghtyn agh cha nel yn traa shen ain,"Ta mee cliaghtey ec y traa shoh ta doo smooinaghtyn, agh cha nel yn traa shen ain.","I am used at this time to think black, but we don't have that time.",,1148.05,1152.91,asr,96,1148.05,1152.91
 09075-s293,S003,myr shen chiarn er,Myr shen Chiarn er.,"So, Lord of it.",,1153.60,1155.52,asr,93,1153.60,1155.52
 09075-s294,S003,ny cheeayl shiu,Ny cheeayl shiu,Don't you think,,1156.30,1156.96,asr,90,1156.30,1156.96
-09075-s295,S284,tale as old as time,Tale as old as time,Tale as old as time,mixed,1162.13,1164.59,asr,,1162.13,1164.59
-09075-s296,S284,Grow as it can be.,Grow as it can be.,,en,1167.67,1169.11,asr,,1167.67,1169.11
+09075-s295,Music,,,,,1162.13,1169.11,asr,,1162.13,1169.11
 09075-s297,S284,yee,Yee.,God's word.,,1173.16,1173.46,asr,50,1173.16,1173.46
-09075-s298,S284,Then somebody bends unexpectedly,Then somebody bends unexpectedly,,en,1174.99,1179.25,asr,,1174.99,1179.25
+09075-s298,Music,,,,,1174.99,1179.25,asr,,1174.99,1179.25
 09075-s299,S003,dy jarroo meeteil theihll dys thieyn beatyn erbee,"Dy jarroo, meeteil theihll dys thieyn beatyn erbee.","Indeed, meeting people to any pubs.",,1180.37,1183.37,asr,77,1180.37,1183.37
 09075-s300,S003,as ansherbee va goaill arrane shen ooilley yn traa ain,"As ansherbee, va goaill arrane, shen ooilley yn traa ain.","And anyway, there was singing, that was all the time we had.",,1183.37,1186.82,asr,94,1183.37,1186.82
 09075-s301,S003,ansherbee so slane lhiu,"Ansherbee, so slane lhiu.","Anyway, goodbye.",,1186.82,1188.62,asr,92,1186.82,1188.62
@@ -322,7 +320,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09075-s321,S006,ta mee cur shen dhyt,Ta mee cur shen dhyt.,I give that to you.,,1249.49,1250.81,asr,91,1249.49,1250.81
 09075-s322,S006,vel oo shen dou,Vel oo shen dou?,Is that you for me?,,1252.47,1253.91,asr,88,1252.47,1253.91
 09075-s323,S006,cur dou eh,Cur dou eh?,Give it to me?,,1255.55,1256.27,asr,75,1255.55,1256.27
-09075-s324,S311,"Session and action, ready, go, fun and","Session and action, ready, go, fun and",,en,1266.25,1269.40,asr,,1266.25,1269.40
+09075-s324,Music,,,,,1266.25,1269.40,asr,,1266.25,1269.40
 09075-s325,S001,goll as gaccan,Goll as Gaccan.,Going and gagging.,,1271.27,1272.32,asr,91,1271.27,1272.32
 09075-s326,S001,phil gawne ayns goll as gaccan,"Phil Gawne, ayns Goll as Gaccan,","Phil Gawne, in Goll as Gaccan,",,1272.71,1274.75,asr,83,1272.71,1274.75
 09075-s327,S001,ayns claare ny gael,ayns Claare ny Gael.,in the Manx Language.,,1276.12,1277.08,asr,96,1276.12,1277.08
@@ -436,7 +434,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09075-s435,S001,ayns traa dy loayr cheayll shin cloie ve jeant ec studeyryn vunscoill ghaelgagh,ayns traa dy loayr cheayll shin cloie ve jeant ec studeyryn Vunscoill Ghaelgagh,in time to speak we heard a play being made by Bunscoill Ghaelgagh students,,1812.07,1816.75,asr,95,1812.07,1816.75
 09075-s436,S001,mychione ve goit ec y vooinjer veggey as ta'n fer shoh goaill stiagh arrane neesht,"mychione ve goit ec y Vooinjer Veggey, as ta'n fer shoh goaill stiagh arrane neesht.","about being taken by the Mooinjer Veggey, and this one is singing in too.",,1817.38,1822.51,asr,96,1817.38,1822.51
 09075-s437,S001,myr shoh lhig dooin geaishtagh rish radio vunscoill,Myr shoh lhig dooin geaishtagh rish Radio Vunscoill,So let's listen to Bunscoill Radio,,1822.78,1826.14,asr,92,1822.78,1826.14
-09075-s438,S129,keead,Keead.,Hundred.,,1836.77,1836.98,asr,12,1836.77,1836.98
+09075-s438,Music,,,,,1836.77,1836.98,asr,,1836.77,1836.98
 09075-s439,S129,t'ee yn shooyl,T'ee yn shooyl.,She's on the walk.,,1855.64,1856.81,asr,39,1855.64,1856.81
 09075-s440,S129,ta shiu feer vie,Ta shiu feer vie.,You are very good.,,1859.56,1861.30,asr,60,1859.56,1861.30
 09075-s441,S129,ta,Ta.,"Yes, there is.",,1861.60,1861.81,asr,67,1861.60,1861.81
@@ -460,7 +458,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09075-s459,S129,ta my,"Ta, my","Yes, if",,1913.85,1914.12,asr,57,1913.85,1914.12
 09075-s460,S129,vel oo geearree dy geddyn er yn ram sleih shinyn my hie v'eh ny laghyn my hie lhieu as ardjyn,"vel oo geearree dy geddyn er yn ram sleih Shinyn my hie v'eh ny laghyn, my hie lhieu as ardjyn","are you wanting to get on with the lot of people? Us if it were the days, if they went with us and regions",,1915.65,1921.92,asr,40,1915.65,1921.92
 09075-s461,S129,son shibber,son shibber.,for supper.,,1925.14,1925.98,asr,74,1925.14,1925.98
-09075-s462,S311,c'raad shibber,C'raad shibber?,Where's supper?,,1927.11,1928.76,asr,48,1927.11,1928.76
+09075-s462,Music,,,,,1927.11,1928.76,asr,,1927.11,1928.76
 09075-s463,S284,shamyr,Shamyr?,A room?,,1931.48,1931.78,asr,24,1931.48,1931.78
 09075-s464,S129,My name is Maxi Bridgeland.,My name is Maxi Bridgeland.,,en,1931.59,1933.27,asr,,1931.59,1933.27
 09075-s465,S129,My name is Harrison,My name is Harrison,,en,1933.78,1934.53,asr,,1933.78,1934.53
@@ -533,7 +531,4 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09075-s532,S001,as shen eh voish y fockleyder shoh,As shen eh voish y fockleyder shoh.,And that is it from this dictionary.,,2188.47,2190.26,asr,86,2188.47,2190.26
 09075-s533,S001,voish abbyr shen reesht,Voish abbyr shen reesht.,From repeating that.,,2190.39,2191.47,asr,96,2190.39,2191.47
 09075-s534,S001,slane lhiu,Slane lhiu,Farewell,,2191.64,2192.28,asr,96,2191.64,2192.28
-09075-s535,S311,seshoonyn adsyn radio vannin,Seshoonyn Adsyn Radio Vannin.,Manx Radio's thematic sessions.,,2197.81,2201.92,asr,36,2197.81,2201.92
-09075-s536,Music,,,,,2203.03,2227.93,asr,,2203.03,2227.93
-09075-s543,S311,logh bee ayns shoh,Logh bee ayns shoh.,There will be a lake here.,,2229.13,2230.57,asr,34,2229.13,2230.57
-09075-s544,Music,,,,,2231.39,2232.35,asr,,2231.39,2232.35
+09075-s535,Music,,,,,2197.81,2232.35,asr,,2197.81,2232.35

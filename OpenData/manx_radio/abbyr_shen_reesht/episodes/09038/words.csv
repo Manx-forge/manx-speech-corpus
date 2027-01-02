@@ -2524,8 +2524,6 @@ line,idx,word,start,end,status,confidence
 424,0,vel,1390.98,1391.07,aligned,86
 424,1,oo,1391.07,1391.13,aligned,87
 424,2,kionnaghey,1391.94,1392.48,aligned,79
-425,0,ayns,1392.97,1393.39,aligned,44
-425,1,hooill,1393.78,1393.96,aligned,20
 426,0,cha,1394.05,1394.17,aligned,74
 426,1,nel,1394.17,1394.41,aligned,74
 426,2,foast,1394.41,1394.92,aligned,59
@@ -2583,9 +2581,6 @@ line,idx,word,start,end,status,confidence
 435,0,broojit,1433.15,1433.39,aligned,47
 436,0,trustyr,1433.39,1433.84,aligned,25
 437,0,ta,1434.11,1434.20,aligned,68
-438,0,ta,1434.11,1434.29,aligned,28
-438,1,shiu,1434.29,1434.47,aligned,22
-438,2,gra,1435.10,1435.19,aligned,15
 439,0,ram,1435.10,1435.19,aligned,
 439,1,ram,1435.19,1435.34,aligned,
 439,2,ram,1435.82,1435.97,aligned,
@@ -3051,7 +3046,6 @@ line,idx,word,start,end,status,confidence
 517,6,as,1719.46,1719.64,aligned,97
 517,7,marroo,1719.64,1720.04,aligned,97
 517,8,sleih,1720.04,1720.42,aligned,96
-518,0,Oh.,1722.04,1722.28,aligned,
 519,0,lhiam,1725.57,1725.93,aligned,68
 519,1,shen,1725.93,1726.23,aligned,97
 519,2,reesht,1726.23,1726.65,aligned,90
@@ -3439,9 +3433,6 @@ line,idx,word,start,end,status,confidence
 580,9,atomic,1946.77,1947.43,aligned,96
 580,10,ayns,1947.55,1947.79,aligned,96
 580,11,syrjeyder,1947.79,1948.36,aligned,23
-581,0,-,,,unaligned,
-581,1,Atomic,1948.44,1949.04,aligned,
-581,2,bomb.,1949.13,1949.43,aligned,
 582,0,red,1950.35,1950.46,aligned,97
 582,1,beg,1950.46,1950.80,aligned,97
 582,2,gollrish,1950.80,1951.34,aligned,96
@@ -4319,10 +4310,6 @@ line,idx,word,start,end,status,confidence
 715,9,daa,2428.88,2429.26,aligned,94
 715,10,phrice,2429.26,2429.62,aligned,40
 715,11,yrjid,2429.62,2430.20,aligned,71
-716,0,stationyn,2435.94,2436.57,aligned,8
-716,1,adsyn,2437.56,2437.86,aligned,9
-716,2,radio,2438.61,2439.12,aligned,22
-716,3,vannin,2439.87,2440.05,aligned,28
 717,0,goll,2440.96,2441.17,aligned,57
 717,1,as,2441.17,2441.35,aligned,74
 717,2,gaccan,2441.35,2441.95,aligned,35
@@ -5694,8 +5681,3 @@ line,idx,word,start,end,status,confidence
 838,9,reesht,3080.51,3080.93,aligned,95
 839,0,slane,3081.11,3081.53,aligned,93
 839,1,lhiu,3081.53,3081.80,aligned,92
-840,0,ansherbee,3082.38,3082.91,aligned,9
-842,0,logh,3113.64,3113.76,aligned,38
-842,1,bee,3114.33,3114.45,aligned,28
-842,2,ayns,3114.63,3114.90,aligned,61
-842,3,shoh,3114.90,3115.50,aligned,64

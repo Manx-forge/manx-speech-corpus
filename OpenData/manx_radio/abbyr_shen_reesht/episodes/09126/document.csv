@@ -1,10 +1,10 @@
 Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
 09126-s001,S001,Manx Radio Podcasts.,Manx Radio Podcasts.,,en,0.00,1.86,asr,,0.00,1.86
 09126-s002,S001,powered by shure,Powered by Shure.,T'eh goll dys y traa.,mixed,2.07,3.03,asr,,2.07,3.03
-09126-s003,S311,seshoon yn ashoon radio vannin,Seshoon yn Ashoon Radio Vannin.,Manx Radio's Manx Nation series.,,5.08,6.94,asr,38,5.08,6.94
+09126-s003,Music,,,,,5.08,6.94,asr,,5.08,6.94
 09126-s004,S001,abbyr shen reesht,Abbyr shen reesht,Say that again.,,8.60,9.62,asr,81,8.60,9.62
 09126-s005,S001,as oc dy caa dooin clashtyn meeryn sy ghaelg va ry chlashtyn ayns shiartanse dy chlaareyn radio vannin er yn chiaghtin,as oc dy caa dooin clashtyn meeryn sy Ghaelg va ry chlashtyn ayns shiartanse dy chlaareyn Radio Vannin er yn chiaghtin,and of them to give us an opportunity to hear pieces in Manx that were to be heard in several Manx Radio programmes during the week,,11.12,18.20,asr,94,11.12,18.20
-09126-s006,S311,seshoonyn ashoon marry goll vannin,Seshoonyn Ashoon Marry goll Vannin.,Manx Sea Nation sessions.,,18.51,21.66,asr,48,18.51,21.66
+09126-s006,Music,,,,,18.51,21.66,asr,,18.51,21.66
 09126-s007,S001,fastyr jelune er radio vannin,Fastyr Jelune er Radio Vannin.,Monday evening on Manx Radio.,,24.55,26.44,asr,96,24.55,26.44
 09126-s008,S001,am threejeig sheyadhoght traa dy liooar,Am threejeig sheyadhoght traa dy liooar.,The thirteenth of July is plenty of time.,,26.86,29.35,asr,96,26.86,29.35
 09126-s009,S001,va meer ass pargys caillt ain reesht as juan y geill lhaih yn shen ernynson,Va meer ass Pargys caillt ain reesht as Juan y Geill lhaih yn shen Ernynson.,We had a piece from Pargys Lost again with John Gell reading that Ernynson.,,29.95,36.10,asr,96,29.95,36.10
@@ -538,7 +538,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09126-s537,S003,And diocese J.,And diocese J.,,en,2198.31,2199.30,asr,,2198.31,2199.30
 09126-s538,S003,Soder as man.,Soder as man.,,en,2199.36,2200.38,asr,,2199.36,2200.38
 09126-s539,S003,mee,Mee,month,,2203.25,2203.85,asr,40,2203.25,2203.85
-09126-s540,S207,Every yesterday noa.,Every yesterday noa.,,en,2206.73,2208.62,asr,,2206.73,2208.62
+09126-s540,Music,,,,,2206.73,2208.62,asr,,2206.73,2208.62
 09126-s541,S207,"I did what I was born to do, what any good soldier would have done when a live grenade threatened his commander.","I did what I was born to do, what any good soldier would have done when a live grenade threatened his commander.",,en,2209.61,2215.88,asr,,2209.61,2215.88
 09126-s542,S207,I threw myself upon it and bore its terrible brunt.,I threw myself upon it and bore its terrible brunt.,,en,2216.18,2220.32,asr,,2216.18,2220.32
 09126-s543,S003,well smooinee mee dy beagh fys ve eu er shoh ve feiyr steam,"Well, smooinee mee dy beagh fys ve eu er shoh ve feiyr steam.","Well, I thought you would know this was a steam noise.",,2220.84,2224.53,asr,87,2220.84,2224.53
@@ -585,8 +585,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09126-s590,S006,ren leighyn sleih lossreeyn,Ren leighyn sleih lossreeyn.,The laws of the people made vegetables.,,2395.05,2397.18,asr,47,2395.05,2397.18
 09126-s591,S006,ren leighyn sleih limonyn,Ren leighyn sleih limonyn.,The laws of the people made lemonade.,,2397.69,2399.64,asr,54,2397.69,2399.64
 09126-s592,S006,ren leighyn sleih laueanyn agh cha ren eh gee nish,"Ren leighyn sleih laueanyn, agh cha ren eh gee nish","People made gloves, but he didn't eat now.",,2400.03,2403.96,asr,74,2400.03,2403.96
-09126-s593,Music,,,,,2406.43,2432.45,asr,,2406.43,2432.45
-09126-s600,S311,stationyn adsyn radio vannin,Stationyn adsyn Radio Vannin.,Manx Radio stations.,,2449.91,2454.02,asr,39,2449.91,2454.02
+09126-s593,Music,,,,,2406.43,2454.02,asr,,2406.43,2454.02
 09126-s601,S001,goll as gaccan,Goll as Gaccan.,Going and gagging.,,2454.95,2455.95,asr,93,2454.95,2455.95
 09126-s602,S006,erlhiam nagh vel eh feayr jiu,Erlhiam nagh vel eh feayr jiu?,I don't suppose it's cold today?,,2465.04,2466.84,asr,90,2465.04,2466.84
 09126-s603,S006,erlhiam nagh vel eh feayr jiu,Erlhiam nagh vel eh feayr jiu.,I don't think it's cold today.,,2467.32,2469.63,asr,90,2467.32,2469.63
@@ -595,7 +594,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09126-s606,S006,erlhiam nagh vel eh feayr jiu as ta mee geearree jeeaghyn er ny blaaghyn uss ny cleighyn,"Erlhiam nagh vel eh feayr jiu, As ta mee geearree jeeaghyn er ny blaaghyn, uss ny cleighyn.","I reckon that it isn't cold today, and I want to look at the flowers, you hedges.",,2485.17,2491.29,asr,95,2485.17,2491.29
 09126-s607,S006,tra ta mee scuirr veih shooyl erlhiam nagh vel eh feayr jiu,"Tra ta mee scuirr veih shooyl, erlhiam nagh vel eh feayr jiu,","When I stop from walking, I think it's not cold today,",,2491.86,2496.84,asr,96,2491.86,2496.84
 09126-s608,S006,as ta mee geearree jeeaghyn er ny blaaghyn ayns ny cleighyn tra ta mee scuirr veih shooyl,As ta mee geearree jeeaghyn er ny blaaghyn ayns ny cleighyn tra ta mee scuirr veih shooyl.,And I want to look at the flowers in the hedges when I stop from walking.,,2497.38,2503.59,asr,95,2497.38,2503.59
-09126-s609,S311,stationyn adsyn radio vannin,Stationyn Adsyn Radio Vannin.,Manx Radio stations.,,2514.34,2518.45,asr,42,2514.34,2518.45
+09126-s609,Music,,,,,2514.34,2518.45,asr,,2514.34,2518.45
 09126-s610,S001,goll as gaccan,Goll as Gaccan.,Going and gagging.,,2519.35,2520.34,asr,89,2519.35,2520.34
 09126-s611,S001,vel goan ayns goll as gaccan,Vel goan ayns goll as gaccan?,Are there words in going and complaining?,,2521.21,2522.92,asr,88,2521.21,2522.92
 09126-s612,S001,yn chlaare shen t'eh chebbal marish simon clarke,Yn chlaare shen T'eh chebbal marish Simon Clarke,That programme he's presenting with Simon Clarke,,2523.19,2525.89,asr,90,2523.19,2525.89
@@ -713,7 +712,4 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09126-s724,S001,rere y coodagh scruit hoshiaght sy vaarle ec david boggey as chyndait sy ghaelg son claare ny gael fastyr beg yn doonee,Rere y coodagh scruit hoshiaght sy Vaarle ec David Boggey as chyndait sy Ghaelg son Claare ny Gael fastyr beg yn Doonee.,"According to the cover, originally written in English by David Boxey and translated into Manx for the Manx Language Programme on Sunday evening.",,3047.71,3055.42,asr,95,3047.71,3055.42
 09126-s725,S001,as ayns shen ta shin er jeet gys jerrey phodcast,As ayns shen ta shin er jeet gys jerrey phodcast.,And there we have come to the end of the podcast.,,3056.27,3058.79,asr,92,3056.27,3058.79
 09126-s726,S001,shoh abbyr shen reesht as myr shoh slane lhiu,"Shoh, abbyr shen reesht, as myr shoh slane lhiu","This, say that again, and thus you will be satisfied",,3059.06,3062.72,asr,97,3059.06,3062.72
-09126-s727,S311,seshoon ashoon radio vannin,Seshoon ashoon Radio Vannin.,Manx Radio's nationwide session.,,3063.14,3066.20,asr,38,3063.14,3066.20
-09126-s728,Music,,,,,3068.17,3093.19,asr,,3068.17,3093.19
-09126-s735,S311,logh bee ayns shoh,Logh bee ayns shoh.,There will be a lake here.,,3094.50,3095.67,asr,43,3094.50,3095.67
-09126-s736,Music,,,,,3096.48,3097.44,asr,,3096.48,3097.44
+09126-s727,Music,,,,,3063.14,3097.44,asr,,3063.14,3097.44

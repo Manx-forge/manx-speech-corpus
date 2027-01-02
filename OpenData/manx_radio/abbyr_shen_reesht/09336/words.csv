@@ -5,7 +5,6 @@ line,idx,word,start,end,status,confidence
 0,3,powered,2.04,2.40,aligned,
 0,4,by,2.43,2.67,aligned,
 0,5,Shure.,2.67,3.00,aligned,
-1,0,yn,20.46,20.52,aligned,21
 2,0,abbyr,23.91,24.18,aligned,96
 2,1,shen,24.18,24.48,aligned,97
 2,2,reesht,24.48,24.90,aligned,96
@@ -166,13 +165,6 @@ line,idx,word,start,end,status,confidence
 15,2,soylley,95.14,95.50,aligned,64
 15,3,jeh'n,95.74,95.98,aligned,64
 15,4,chlag,95.98,96.19,aligned,34
-16,0,Session,96.91,97.30,aligned,
-16,1,and,98.77,98.95,aligned,
-16,2,"action,",98.95,99.13,aligned,
-16,3,running,99.13,99.37,aligned,
-16,4,over,99.58,99.70,aligned,
-16,5,an,99.70,99.76,aligned,
-16,6,end,101.23,101.32,aligned,
 17,0,shen,102.94,103.24,aligned,95
 17,1,veih'n,104.20,104.50,aligned,94
 17,2,loghlyn,104.50,105.01,aligned,93
@@ -4596,11 +4588,3 @@ line,idx,word,start,end,status,confidence
 467,19,ghra,2202.07,2202.49,aligned,97
 467,20,slane,2202.73,2203.18,aligned,97
 467,21,ayd,2203.18,2203.36,aligned,97
-468,0,seshoon,2204.01,2204.46,aligned,44
-468,1,nashoon,2205.60,2205.93,aligned,14
-468,2,radio,2206.29,2206.68,aligned,54
-468,3,vannin,2206.80,2207.07,aligned,43
-470,0,logh,2235.32,2235.44,aligned,21
-470,1,bee,2235.98,2236.19,aligned,39
-470,2,ayns,2236.34,2236.58,aligned,57
-470,3,shoh,2236.58,2237.18,aligned,57

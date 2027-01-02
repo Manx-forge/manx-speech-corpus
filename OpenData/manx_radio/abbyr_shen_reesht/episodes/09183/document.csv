@@ -1,7 +1,7 @@
 Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
 09183-s001,S001,Manx Radio Podcasts.,Manx Radio Podcasts.,,en,0.00,1.86,asr,,0.00,1.86
 09183-s002,S001,powered by shure,Powered by Shure.,T'eh goll dys y traa.,mixed,2.07,3.03,asr,,2.07,3.03
-09183-s003,S310,yn,Yn,The,,20.49,20.55,asr,20,20.49,20.55
+09183-s003,Music,,,,,20.49,20.55,asr,,20.49,20.55
 09183-s004,S001,rere yn chenn eaillere,Rere yn chenn eaillere.,According to the old saying.,,23.36,24.95,asr,82,23.36,24.95
 09183-s005,S001,ta laa ny nollick cheet yn un laa as yn wheiggoo laa jerrey geuree rere yn eaillere noaemshiragh,"Ta Laa ny Nollick cheet yn un laa, as yn wheiggoo laa jerrey geuree rere yn eaillere noaemshiragh.","Christmas Day comes the same day, and the fifth last day of winter according to the modern calendar.",,25.05,30.75,asr,93,25.05,30.75
 09183-s006,S001,myr shoh ta shin clashtyn fill goanlys simon clarke cur bannaght ny nollick er y cheilley,"Myr shoh ta shin clashtyn fill goanlys Simon Clarke cur bannaght ny Nollick er y cheilley,","Thus we hear the filthy malice of Simon Clarke putting a Christmas blessing on each other,",,31.40,36.23,asr,94,31.40,36.23
@@ -25,7 +25,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09183-s024,S626,kanys ta shiu,Kanys ta shiu?,How are you?,,98.62,99.40,asr,87,98.62,99.40
 09183-s025,S626,goll as gaccan,Goll as Gaccan?,Going and gagging?,,100.21,101.11,asr,97,100.21,101.11
 09183-s026,S626,goll as cooid bwooise,Goll as cooid bwooise.,Going on a 'thank you' trip.,,101.68,102.82,asr,85,101.68,102.82
-09183-s027,S310,stationyn ashoon radio vannin,Stationyn Ashoon Radio Vannin.,Manx National Radio stations.,,108.88,112.99,asr,35,108.88,112.99
+09183-s027,Music,,,,,108.88,112.99,asr,,108.88,112.99
 09183-s028,S001,goll as gaccan,"Goll as Gaccan,","Going and stinking,",,113.92,114.91,asr,90,113.92,114.91
 09183-s029,S001,yn cottey myr ve ry chlashtyn ayns goll as gaccan,"yn cottey myr ve ry chlashtyn ayns goll as Gaccan,","the coat as it was to be heard in like a roar,",,116.13,119.22,asr,88,116.13,119.22
 09183-s030,S001,ny vees shen goll as cur bwooise maghey shoh,"ny vees shen goll as cur bwooise maghey shoh,","or that will be going and giving thanks from now on,",,120.11,123.05,asr,93,120.11,123.05
@@ -49,9 +49,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09183-s048,S002,mie dy liooar,Mie dy liooar.,Good enough.,,209.04,209.58,asr,97,209.04,209.58
 09183-s049,S002,well lhig dooin goaill toshiaght lesh yn chied arrane ain,"Well, lhig dooin goaill toshiaght lesh yn chied arrane ain","Well, let's begin with our first song",,209.58,213.27,asr,96,209.58,213.27
 09183-s050,S002,er,er,on,,216.69,216.81,asr,54,216.69,216.81
-09183-s051,S310,nane er unnane t'eh,"Nane er unnane, t'eh","One by one, it's",,219.09,221.10,asr,47,219.09,221.10
-09183-s052,S310,eh,eh.,him / it.,,228.72,228.93,asr,32,228.72,228.93
-09183-s053,S310,"Every step you take, I'll be watching you.","Every step you take, I'll be watching you.",,en,230.87,234.05,asr,,230.87,234.05
+09183-s051,Music,,,,,219.09,234.05,asr,,219.09,234.05
 09183-s054,S002,every breath you take liorish ny please aym,Every breath you take liorish ny please aym.,Every breath you take by me please.,mixed,236.37,241.35,asr,68,236.37,241.35
 09183-s055,S002,possan kiaullee lesh share,Possan kiaullee lesh share,A best-selling music group,,241.71,243.96,asr,82,241.71,243.96
 09183-s056,S002,sting and son as as stewart complaint haink dy ve ennoil ayns ny bleeantyn,"sting and son, as, as Stewart Complaint, haink dy ve ennoil ayns ny bleeantyn","sting and for, and, and, and Stewart Complaint, became famous in the years",,245.44,252.01,asr,87,245.44,252.01
@@ -80,10 +78,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09183-s079,S002,cha nod shiu,Cha nod shiu,You can't,,354.32,355.10,asr,97,354.32,355.10
 09183-s080,S002,cur cheb er kiangley eddyr un arrane cha nod kiangley ve ayn,"cur cheb er kiangley eddyr un arrane, cha nod kiangley ve ayn.","making an offer to bind between one song, there cannot be a binding.",,355.86,359.94,asr,94,355.86,359.94
 09183-s081,S002,shoh yn nah shoh option gaal ec billy joe,Shoh yn nah shoh Option Gaal ec Billy Joe.,This is Billy Joe's second Option Gaal.,,360.42,363.39,asr,84,360.42,363.39
-09183-s082,S310,screeu,Screeu.,Writing in writing.,,364.58,365.29,asr,4,364.58,365.29
-09183-s083,S310,"Uptown girl, she's been living in her uptown world.","Uptown girl, she's been living in her uptown world.",,en,365.29,371.68,asr,,365.29,371.68
-09183-s084,S310,i bet raa er jees guy,I bet raa er jees guy.,I bet a word on two boys.,mixed,371.68,375.94,asr,62,371.68,375.94
-09183-s085,S310,ec yn,ec yn,at the,,376.41,378.12,asr,31,376.41,378.12
+09183-s082,Music,,,,,364.58,378.12,asr,,364.58,378.12
 09183-s086,S002,shen option gaal liorish illiam joh er arraneyder americaanagh aym,Shen Option Gaal liorish Illiam Joh er arraneyder Americaanagh aym.,That's William Joh's Option Gaal on an American singer at me.,,384.06,391.08,asr,86,384.06,391.08
 09183-s087,S002,haink dy ve ennoil myr yn dooinney pianney as,Haink dy ve ennoil myr yn dooinney pianney as,Came to be famous as the piano man and,,392.28,397.71,asr,96,392.28,397.71
 09183-s088,S002,va'n arrane shen er yn nuyoo albym echey er and inisyn manx,"va'n arrane shen er yn nuyoo albym echey er, and inisyn Manx.","that song was on his ninth album, Manx Stories.",,398.82,404.07,asr,79,398.82,404.07
@@ -155,10 +150,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09183-s154,S002,cur diu yn trass arrane ayns y ghamman ain jiu as nagh raane sjerree ayns kianglaghyn kiaullee son daa housane as jees as feed,"Cur diu yn trass arrane ayns y ghamman ain jiu, As nagh raane sjerree ayns kianglaghyn kiaullee son daa housane as jees as feed.","Give you the third song in our game today, And no lasting pledge in musical bonds for twenty-two thousand.",,637.65,647.25,asr,75,637.65,647.25
 09183-s155,S002,shoh carmeeyn liorish cultoor club raa,Shoh carmeeyn liorish cultoor club Raa,Here are some tips from culture club Rae,,647.97,652.41,asr,43,647.97,652.41
 09183-s156,S001,earroo tree,Earroo tree,number three,,652.96,653.68,asr,60,652.96,653.68
-09183-s157,S310,mee,Mee,month,,655.97,656.05,asr,33,655.97,656.05
-09183-s158,S310,"Come and go, you come and go, love will be easy because you're like my dream.","Come and go, you come and go, love will be easy because you're like my dream.",,en,658.87,668.67,asr,,658.87,668.67
-09183-s159,S310,"Red, gold, and green.","Red, gold, and green.",,en,669.57,670.35,asr,,669.57,670.35
-09183-s160,S310,"Red, gold, and green.","Red, gold, and green.",,en,673.44,673.92,asr,,673.44,673.92
+09183-s157,Music,,,,,655.97,673.92,asr,,655.97,673.92
 09183-s161,S002,lhig dou cur yn lheead sjerree diu son kianglaghyn kiaullee,Lhig dou cur yn lheead sjerree diu son kianglaghyn kiaullee.,Let me give you the last width for musical instruments.,,681.73,686.32,asr,96,681.73,686.32
 09183-s162,S002,cha nee kianglaghyn kiaullee,Cha nee kianglaghyn kiaullee.,Not musical ensembles.,,686.74,687.82,asr,88,686.74,687.82
 09183-s163,S002,cre'n cheer ta mee er ninsh diu hannah,Cre'n cheer ta mee er ninsh diu hannah?,What country have I told you already?,,688.24,691.24,asr,95,688.24,691.24
@@ -314,8 +306,4 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09183-s313,S001,shen eh,Shen eh.,That's it.,,1430.20,1430.71,asr,95,1430.20,1430.71
 09183-s314,S001,ta shin er jeet gys jerrey yn earroo shoh jeh,Ta shin er jeet gys jerrey yn earroo shoh jeh.,We have come to the end of this number of it.,,1430.92,1433.50,asr,97,1430.92,1433.50
 09183-s315,S001,abbyr shen reesht as myr shoh nish slane lhiu,"Abbyr shen reesht, as myr shoh nish slane lhiu.","Say that again, and thus now with you all.",,1433.56,1436.83,asr,95,1433.56,1436.83
-09183-s316,S310,stashoon yn radio,Stashoon yn radio,radio station,,1437.70,1438.48,asr,36,1437.70,1438.48
-09183-s317,S310,fakin,fakin.,seeing,,1440.37,1440.52,asr,12,1440.37,1440.52
-09183-s318,Music,,,,,1443.06,1468.11,asr,,1443.06,1468.11
-09183-s324,S310,laa bee ayns shoh,Laa bee ayns shoh.,A day's stay here.,,1469.54,1470.59,asr,48,1469.54,1470.59
-09183-s325,Music,,,,,1471.40,1472.37,asr,,1471.40,1472.37
+09183-s316,Music,,,,,1437.70,1472.37,asr,,1437.70,1472.37

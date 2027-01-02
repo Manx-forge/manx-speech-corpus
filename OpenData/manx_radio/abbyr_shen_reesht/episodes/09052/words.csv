@@ -5,10 +5,6 @@ line,idx,word,start,end,status,confidence
 1,0,powered,2.04,2.40,aligned,
 1,1,by,2.43,2.67,aligned,
 1,2,shure,2.67,3.00,aligned,
-2,0,seshoonyn,5.08,5.53,aligned,25
-2,1,ashoon,5.53,5.71,aligned,61
-2,2,radio,5.71,6.58,aligned,62
-2,3,vaynrey,6.58,6.91,aligned,22
 3,0,sy,8.19,8.31,aligned,94
 3,1,phodcast,8.31,8.58,aligned,85
 3,2,shoh,8.88,9.24,aligned,97
@@ -106,10 +102,6 @@ line,idx,word,start,end,status,confidence
 10,6,eggey,40.12,40.39,aligned,95
 10,7,radio,40.39,40.72,aligned,97
 10,8,vannin,40.72,41.08,aligned,97
-11,0,seshoonyn,41.47,42.04,aligned,49
-11,1,ashoon,42.04,42.22,aligned,42
-11,2,radio,43.90,44.17,aligned,19
-11,3,vannin,45.37,45.58,aligned,54
 12,0,reesht,46.30,46.60,aligned,92
 12,1,ayns,46.60,46.78,aligned,96
 12,2,goll,46.78,47.02,aligned,97
@@ -163,9 +155,6 @@ line,idx,word,start,end,status,confidence
 15,11,y,63.54,63.60,aligned,89
 15,12,skeeal,63.60,64.02,aligned,95
 15,13,hene,64.02,64.38,aligned,96
-16,0,goll,65.07,65.28,aligned,63
-16,1,as,65.28,65.46,aligned,80
-16,2,gaccan,65.46,65.97,aligned,38
 17,0,moghrey,67.20,67.44,aligned,96
 17,1,jiu,67.44,67.83,aligned,97
 18,0,ta,68.07,68.19,aligned,97
@@ -246,9 +235,6 @@ line,idx,word,start,end,status,confidence
 37,2,cappan,107.04,107.46,aligned,90
 37,3,dy,107.46,107.52,aligned,92
 37,4,hey,107.52,107.82,aligned,92
-38,0,goll,108.30,108.54,aligned,90
-38,1,as,108.54,108.72,aligned,96
-38,2,gaccan,108.72,109.23,aligned,87
 39,0,ta,126.95,127.10,aligned,93
 39,1,mee,127.10,127.28,aligned,92
 39,2,brishey,128.24,128.57,aligned,96
@@ -294,7 +280,6 @@ line,idx,word,start,end,status,confidence
 50,1,yindyssagh,167.37,168.15,aligned,93
 50,2,nagh,168.15,168.45,aligned,97
 50,3,vel,168.45,168.78,aligned,89
-51,0,goll,176.68,177.07,aligned,63
 52,0,as,176.91,177.09,aligned,75
 52,1,gaccan,177.09,177.72,aligned,78
 53,0,Skeealaght,178.29,179.07,aligned,
@@ -1682,11 +1667,3 @@ line,idx,word,start,end,status,confidence
 180,1,shen,776.77,777.01,aligned,97
 180,2,reesht,777.01,777.40,aligned,96
 181,0,sliennoo,777.76,778.21,aligned,75
-182,0,stashoonyn,778.67,779.36,aligned,45
-182,1,adsyn,781.73,781.88,aligned,59
-182,2,radio,783.11,783.35,aligned,62
-182,3,vannin,783.35,783.56,aligned,8
-184,0,logh,810.09,810.21,aligned,28
-184,1,bee,810.21,810.30,aligned,37
-184,2,ayns,810.87,811.11,aligned,61
-184,3,shoh,811.11,811.71,aligned,64

@@ -5,11 +5,6 @@ line,idx,word,start,end,status,confidence
 1,0,powered,2.04,2.40,aligned,
 1,1,by,2.43,2.67,aligned,
 1,2,shure,2.67,3.00,aligned,
-2,0,Session,7.35,7.56,aligned,
-2,1,in,7.56,7.71,aligned,
-2,2,national,9.96,10.32,aligned,
-2,3,radio,11.61,11.82,aligned,
-2,4,fan-in,11.82,12.03,aligned,
 3,0,abbyr,12.61,12.79,aligned,78
 3,1,shen,12.79,13.06,aligned,91
 3,2,reesht,13.06,13.33,aligned,79
@@ -152,9 +147,6 @@ line,idx,word,start,end,status,confidence
 12,12,skeeal,57.93,58.23,aligned,96
 12,13,elley,58.23,58.56,aligned,97
 12,14,assjee,58.56,59.07,aligned,96
-13,0,goll,59.85,60.09,aligned,69
-13,1,as,60.09,60.27,aligned,81
-13,2,gaccan,60.27,60.78,aligned,68
 14,0,ta,78.38,78.53,aligned,88
 14,1,mee,78.56,78.74,aligned,77
 14,2,goll,78.74,79.07,aligned,59
@@ -324,7 +316,6 @@ line,idx,word,start,end,status,confidence
 40,13,yn,208.00,208.09,aligned,98
 40,14,chied,208.09,208.42,aligned,97
 40,15,cheayrt,208.42,208.84,aligned,92
-41,0,goll,210.06,210.63,aligned,63
 42,0,as,210.15,210.44,aligned,63
 42,1,gaccan,210.44,211.10,aligned,55
 43,0,Skeealaght,211.93,212.71,aligned,
@@ -521,10 +512,6 @@ line,idx,word,start,end,status,confidence
 67,8,my,305.57,305.69,aligned,97
 67,9,yishag,305.69,306.08,aligned,96
 67,10,vooar,306.08,306.47,aligned,96
-68,0,stationyn,312.33,312.93,aligned,26
-68,1,adsyn,313.95,314.22,aligned,16
-68,2,radio,315.12,315.48,aligned,33
-68,3,vannin,316.23,316.44,aligned,36
 69,0,goll,317.33,317.54,aligned,74
 69,1,as,317.54,317.72,aligned,82
 69,2,gaccan,317.72,318.32,aligned,71
@@ -1818,7 +1805,3 @@ line,idx,word,start,end,status,confidence
 203,5,reesht,885.75,886.11,aligned,96
 204,0,slane,886.23,886.53,aligned,93
 204,1,lhiu,886.53,886.77,aligned,94
-206,0,logh,933.31,933.46,aligned,20
-206,1,bee,933.73,933.91,aligned,41
-206,2,ayns,934.06,934.33,aligned,64
-206,3,shoh,934.33,934.45,aligned,64

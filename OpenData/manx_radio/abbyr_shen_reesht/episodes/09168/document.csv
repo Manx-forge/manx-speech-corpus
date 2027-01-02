@@ -1,76 +1,36 @@
 Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
 09168-s001,S001,Manx Radio Podcasts.,Manx Radio Podcasts.,,en,0.12,1.89,asr,,0.12,1.89
 09168-s002,S001,powered by shure,Powered by Shure.,T'eh goll dys y traa.,mixed,2.07,3.03,asr,,2.07,3.03
-09168-s003,S311,eh,Eh,him,,9.54,9.69,asr,33,9.54,9.69
+09168-s003,Music,,,,,9.54,9.69,asr,,9.54,9.69
 09168-s004,S001,sy vun shoh ta shin er-chee briaght jeh sleih abbyr shen reesht,"Sy vun shoh ta shin er-chee briaght jeh sleih, Abbyr shen reesht,","On this basis we are seeking to ask people, Say that again,",,12.99,17.46,asr,78,12.99,17.46
 09168-s005,S001,as cheayrt shoh ta meeryn sy ghaelg ass goll as gaccan as claare ny gael,as cheayrt shoh ta meeryn sy Ghaelg ass goll as Gaccan as Claare ny Gael.,and this time there are pieces in Manx like Gaccan and the Manx Language.,,18.10,22.87,asr,95,18.10,22.87
 09168-s006,S001,va phil gawne reesht cheayrt shoh choud's v'eh chebbal goll as gaccan as hollys recortyssyn ass tashtey culture vannin,"Va Phil Gawne reesht, cheayrt shoh choud's v'eh chebbal Goll as Gaccan, as Hollys recortyssyn ass Tashtey Culture Vannin.","Phil Gawne was again, this time while he was offering Goll as Gaccan, and Holly's recordings from the Culture Vannin Museum.",,24.33,32.19,asr,89,24.33,32.19
 09168-s007,S001,cheayll shin daa ghrain jeant liorish mooinjer veggey dy ynsaghey sheeanyn ny gaelgey da ny paitchyn,Cheayll shin daa ghrain jeant liorish Mooinjer Veggey dy ynsaghey sheeanyn ny Gaelgey da ny paitchyn.,We heard two songs made by Mooinjer Veggey to teach the sounds of Manx to the children.,,32.58,38.58,asr,96,32.58,38.58
 09168-s008,S001,she phil hene ta goaill arrane as annie kissack cloie yn acadeeyn chouds ta shin clashtyn drane son yn sheean ro as eisht son yn sheean g,She Phil hene ta goaill arrane as Annie Kissack cloie yn acadeeyn chouds ta shin clashtyn drane son yn sheean ro as eisht son yn sheean g.,It is Phil himself who sings and Annie Kissack playing the accordion whilst we hear a tune for the vowel before and then for the vowel g.,,39.47,48.71,asr,90,39.47,48.71
 09168-s009,S163,goll as gaccan,Goll as Gaccan.,Going and gagging.,,49.61,50.66,asr,70,49.61,50.66
-09168-s010,S006,dooyrt raanee ribbit rish moddey ribbit,"Dooyrt Raanee, Ribbit rish moddey ribbit.","Said Raanee, ""A snare to a snare to a dog.""",,56.51,60.02,asr,39,56.51,60.02
-09168-s011,S006,dooyrt raanig,Dooyrt Raanig.,Said Manxman.,,61.78,62.62,asr,34,61.78,62.62
-09168-s012,S006,ribbit rish moddey ribbit,Ribbit rish moddey ribbit.,Trapped by a trapped dog.,,62.77,64.90,asr,57,62.77,64.90
-09168-s013,S006,dooyrt rannag,Dooyrt Rannag.,Said Rannag.,,66.85,67.75,asr,44,66.85,67.75
-09168-s014,S006,ribbit rish moddey ribbit,Ribbit rish moddey ribbit.,Trapped by a trapped dog.,,67.84,70.21,asr,47,67.84,70.21
-09168-s015,S006,ren rannag jannoo er moddey,Ren Rannag jannoo er moddey,Rannag did on a dog,,71.85,73.71,asr,67,71.85,73.71
-09168-s016,S006,rhyt,rhyt.,with you.,,74.76,75.06,asr,15,74.76,75.06
-09168-s017,S006,dooyrt rannag,Dooyrt Rannag.,Said Rannag.,,82.31,83.24,asr,68,82.31,83.24
-09168-s018,S006,ribbit rish moddey ribbit,Ribbit rish moddey ribbit.,Trapped by a trapped dog.,,83.24,85.64,asr,36,83.24,85.64
-09168-s019,S006,dooyrt frannag,Dooyrt Frannag.,Said a Frenchman.,,87.42,88.29,asr,30,87.42,88.29
-09168-s020,S006,ribbit rish moddey,Ribbit rish moddey,Trapped with a dog,,88.47,89.31,asr,48,88.47,89.31
-09168-s021,S006,ribbit,ribbit.,entangled.,,90.36,90.90,asr,51,90.36,90.90
-09168-s022,S006,dooyrt rannag,Dooyrt Rannag.,Said Rannag.,,92.66,93.29,asr,56,92.66,93.29
-09168-s023,S006,ribbit rish moddey ribbit,Ribbit rish moddey ribbit.,Trapped by a trapped dog.,,93.68,95.87,asr,43,93.68,95.87
-09168-s024,S006,ren raanee jannoo er moddey,Ren raanee jannoo er moddey,A pledge made on a dog,,97.80,99.69,asr,63,97.80,99.69
-09168-s025,S006,robert,Robert.,Robert the Great.,,100.74,101.01,asr,44,100.74,101.01
+09168-s010,Music,,,,,56.51,101.01,asr,,56.51,101.01
 09168-s026,S006,dooyrt rannag,Dooyrt Rannag.,Said Rannag.,,103.98,104.88,asr,94,103.98,104.88
 09168-s027,S006,ribbit rish moddey,Ribbit rish moddey,Trapped with a dog,,105.24,106.98,asr,75,105.24,106.98
-09168-s028,S006,Ribbent.,Ribbent.,,en,107.42,107.90,asr,,107.42,107.90
+09168-s028,Music,,,,,107.42,107.90,asr,,107.42,107.90
 09168-s029,S006,dooyrt rannag rellick rish moddey,Dooyrt Rannag Rellick rish moddey,"Said Rannag Rellick to a dog,",,109.60,111.13,asr,82,109.60,111.13
-09168-s030,S006,Ribbit.,Ribbit.,,en,111.75,112.05,asr,,111.75,112.05
+09168-s030,Music,,,,,111.75,112.05,asr,,111.75,112.05
 09168-s031,S006,dy rannag ribbit rish moddey,"Dy Rannag, ribbit rish moddey","Of Rannagh, entangled with a dog.",,113.71,115.18,asr,75,113.71,115.18
-09168-s032,S006,libbit,Libbit.,Libido.,,115.60,116.08,asr,13,115.60,116.08
+09168-s032,Music,,,,,115.60,116.08,asr,,115.60,116.08
 09168-s033,S006,ren rannag jannoo er moddey,Ren Rannag jannoo er moddey,Rannag did on a dog,,117.70,120.28,asr,85,117.70,120.28
-09168-s034,S006,Ribbent.,Ribbent.,,en,120.73,121.24,asr,,120.73,121.24
-09168-s035,S006,dooyrt ren eh rhymmit rish moddey rhymmit,Dooyrt ren eh rhymmit rish moddey rhymmit.,Said he wrestled with a wrestling dog.,,128.50,132.01,asr,46,128.50,132.01
-09168-s036,S006,dooyrt raanig,Dooyrt Raanig.,Said Manxman.,,133.76,134.60,asr,34,133.76,134.60
-09168-s037,S006,ribbit rish moddey ribbit,Ribbit rish moddey ribbit.,Trapped by a trapped dog.,,134.78,136.91,asr,57,134.78,136.91
-09168-s038,S006,dooyrt rannag,Dooyrt Rannag.,Said Rannag.,,138.86,139.46,asr,31,138.86,139.46
-09168-s039,S006,ribbit rish moddey ribbit,Ribbit rish moddey ribbit.,Trapped by a trapped dog.,,139.82,142.01,asr,53,139.82,142.01
-09168-s040,S006,ren mannag jannoo er moddey,Ren Mannag jannoo er moddey,Mannag made on a dog.,,143.84,145.70,asr,65,143.84,145.70
-09168-s041,S006,rhym,rhym.,to me.,,146.75,147.05,asr,16,146.75,147.05
-09168-s042,S006,dooyrt rannag rhymmit rish moddey rhymmit,Dooyrt Rannag rhymmit rish moddey rhymmit.,Said Rannag confused to a confused dog.,,154.30,157.63,asr,45,154.30,157.63
-09168-s043,S006,dooyrt raaneig ribbit rish moddey,"Dooyrt Raaneig, Ribbit rish moddey","Said Raaneig, ""Ribbit to a dog""",,159.42,161.31,asr,38,159.42,161.31
-09168-s044,S006,ribbit,ribbit.,entangled.,,162.36,162.90,asr,34,162.36,162.90
-09168-s045,S006,ribbit rish moddey ribbit,Ribbit rish moddey ribbit.,Trapped by a trapped dog.,,165.67,168.10,asr,49,165.67,168.10
-09168-s046,S006,ren raanee jannoo er moddey,Ren raanee jannoo er moddey,A pledge made on a dog,,169.81,171.70,asr,56,169.81,171.70
-09168-s047,S006,robert,Robert.,Robert the Great.,mixed,172.75,173.26,asr,42,172.75,173.26
-09168-s048,S311,stashoonyn ashoon mario,Stashoonyn ashoon Mario,Stations of the Mario Nation,,180.25,182.96,asr,26,180.25,182.96
-09168-s049,S311,vannin,Vannin.,The Isle of Mann.,,184.19,184.37,asr,29,184.19,184.37
+09168-s034,Music,,,,,120.73,184.37,asr,,120.73,184.37
 09168-s050,S163,goll as gaccan,Goll as Gaccan.,Going and gagging.,,185.30,186.29,asr,92,185.30,186.29
-09168-s051,S006,v'ad gorrym gerrid,V'ad gorrym gerrid,They were blue recently,,192.80,193.97,asr,39,192.80,193.97
+09168-s051,Music,,,,,192.80,193.97,asr,,192.80,193.97
 09168-s052,S163,Garit.,Garit.,,en,198.58,199.09,asr,,198.58,199.09
-09168-s053,S006,t'ee er muckyn,T'ee er muckyn.,She is on pigs.,,199.29,200.28,asr,41,199.29,200.28
-09168-s054,S006,bee ny,Bee ny.,Don't be.,,200.69,201.59,asr,48,200.69,201.59
+09168-s053,Music,,,,,199.29,201.59,asr,,199.29,201.59
 09168-s055,S163,ga,Ga,although,,202.99,203.08,asr,64,202.99,203.08
 09168-s056,S163,yn robert,yn Robert,the Robert,,207.26,208.10,asr,64,207.26,208.10
-09168-s057,S006,v'ad gorrym ga,"V'ad gorrym, ga","They were blue, though",,207.89,209.18,asr,38,207.89,209.18
-09168-s058,S163,garagee,Garagee,garage,,208.90,209.44,asr,12,208.90,209.44
-09168-s059,S006,garaghtee er muckyn wooin gaelgagh,Garaghtee er muckyn Wooin Gaelgagh,Laughing at Wooin Gaelgagh's pigs,,213.41,216.68,asr,44,213.41,216.68
-09168-s060,S163,gy g',Gy g',that,,218.59,219.79,asr,42,218.59,219.79
-09168-s061,S006,gy gy,Gy gy,that,,220.83,220.98,asr,50,220.83,220.98
+09168-s057,Music,,,,,207.89,220.98,asr,,207.89,220.98
 09168-s062,S006,ren robot gorrym gerraghtee gerraghtee er mucyn boy gerraghtee er mucyn boy,"ren robot gorrym, gerraghtee, gerraghtee er mucyn boy, Gerraghtee er mucyn boy,","did a blue robot, laughing, laughing at boy pigs, laughing at a boy pig,",,222.48,230.79,asr,72,222.48,230.79
 09168-s063,S006,gerraghtee er,Gerraghtee er,laughing at,,232.44,234.27,asr,48,232.44,234.27
-09168-s064,S163,gy gys,Gy gys,That to,,239.15,240.04,asr,54,239.15,240.04
-09168-s065,S006,gyr ren robert gorrym garaghtee,Gyr ren Robert gorrym garaghtee,When Robert the Blue laughed,,241.41,243.60,asr,60,241.41,243.60
-09168-s066,S006,t'ee er muckyn,t'ee er muckyn.,she's on pigs,,248.72,249.68,asr,45,248.72,249.68
+09168-s064,Music,,,,,239.15,249.68,asr,,239.15,249.68
 09168-s067,S163,ga,Ga,although,,252.40,252.46,asr,58,252.40,252.46
 09168-s068,S163,yn robert,yn Robert,the Robert,,256.69,257.53,asr,68,256.69,257.53
-09168-s069,S006,va orrym,Va orrym,I had to,,257.30,258.11,asr,18,257.30,258.11
-09168-s070,S163,garaghtee,Garaghtee.,Laughing laugh.,,258.32,259.25,asr,34,258.32,259.25
-09168-s071,S006,garaghtee er muckyn wooin,Garaghtee er muckyn wooin.,Laughing at us pigs.,,262.83,265.29,asr,57,262.83,265.29
-09168-s072,S311,stashoonyn ashoon radio vannin,Stashoonyn Ashoon Radio Vannin.,Manx Radio's National Stations.,,276.79,280.90,asr,34,276.79,280.90
+09168-s069,Music,,,,,257.30,280.90,asr,,257.30,280.90
 09168-s073,S001,goll as gaccan,Goll as Gaccan.,Going and gagging.,,281.79,282.81,asr,62,281.79,282.81
 09168-s074,S001,phil gawne ayns goll as gaccan vees ry chlashtyn,Phil Gawne ayns goll as Gaccan vees ry chlashtyn.,Phil Gawne in attendance and a Manxman will be heard.,,283.39,286.15,asr,87,283.39,286.15
 09168-s075,S001,fastyr jedoonee eddyr kiare piyr mysh shey beeym,Fastyr Jedoonee eddyr kiare piyr mysh shey beeym,Sunday afternoon between four pairs about six I'll be,,286.15,289.51,asr,87,286.15,289.51
@@ -199,11 +159,9 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09168-s198,S001,releef mooar ec ny deiney tra ronsagh jeant as harrish,releef mooar ec ny deiney tra ronsagh jeant as harrish.,the men had great relief when search was made and over.,,887.86,891.73,asr,91,887.86,891.73
 09168-s199,S001,as hie ad back as yn obbyr oc dy gennal,As hie ad back as yn obbyr oc dy gennal,And they went back to their work cheerfully,,892.39,894.70,asr,97,892.39,894.70
 09168-s200,S001,ren ard ve grouigey,ren ard ve grouigey.,that loudly groaned.,,896.21,898.07,asr,82,896.21,898.07
-09168-s201,S311,agh,Agh,but,,899.26,899.44,asr,15,899.26,899.44
+09168-s201,Music,,,,,899.26,899.44,asr,,899.26,899.44
 09168-s202,S001,cha dooyrt eh veg,Cha dooyrt eh veg.,He said nothing.,,899.86,900.82,asr,88,899.86,900.82
 09168-s203,S001,obbyr ard-vooagh bram stoker yn lioar dracula,"Obbyr ard-vooagh, Bram Stoker yn lioar Dracula.","Great work, Bram Stoker's book Dracula.",,907.93,911.48,asr,80,907.93,911.48
 09168-s204,S001,as va'n meer shen chyndaays sy ghaelg ry chlashtyn ayns claare ny gael,As va'n meer shen chyndaays sy Ghaelg ry chlashtyn ayns Claare ny Gael.,And that piece was translated into Manx to be heard in the Manx language.,,912.19,916.81,asr,92,912.19,916.81
 09168-s205,S001,shen eh dy jarroo veih abbyr shen reesht cheayrt shoh as myr shoh slane lhiu,"Shen eh dy jarroo veih abbyr shen reesht cheayrt shoh, as myr shoh slane lhiu.","That is it indeed from saying that again this time, and thus complete with you.",,918.01,922.72,asr,96,918.01,922.72
-09168-s206,Music,,,,,928.68,953.73,asr,,928.68,953.73
-09168-s212,S311,logh bee ayns shoh,Logh bee ayns shoh.,There will be a lake here.,,955.05,956.19,asr,38,955.05,956.19
-09168-s213,Music,,,,,957.02,957.98,asr,,957.02,957.98
+09168-s206,Music,,,,,928.68,957.98,asr,,928.68,957.98

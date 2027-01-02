@@ -1,7 +1,7 @@
 Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
 09105-s001,S001,Manx Radio Podcasts.,Manx Radio Podcasts.,,en,0.12,1.86,asr,,0.12,1.86
 09105-s002,S001,powered by shure,Powered by Shure.,T'eh goll dys y traa.,mixed,2.07,3.03,asr,,2.07,3.03
-09105-s003,S311,eh,Eh.,Him.,,9.53,9.68,asr,34,9.53,9.68
+09105-s003,Music,,,,,9.53,9.68,asr,,9.53,9.68
 09105-s004,S001,lhig dooin goaill toshiaght er phodcast shoh abbyr shen reesht lesh peesh as pargys caillt,"Lhig dooin goaill toshiaght er phodcast shoh, abbyr shen reesht lesh peesh as Pargys Caillt.","Let's start this podcast, say that again with a piece by Pargys Ca Lost.",,12.63,18.21,asr,91,12.63,18.21
 09105-s005,S001,dy jarroo yn chied duillag jeh'n daa inneen syn aght t'eh prentit ayns lioar feer da'n cheshaght vanninagh sy vlein hoght cheead jeig tree feed as daa-yeig,"Dy jarroo, yn chied duillag jeh'n daa inneen syn aght t'eh prentit ayns lioar feer da'n Cheshaght Vanninagh sy vlein hoght cheead jeig tree feed as daa-yeig.","Indeed, the first page of the two girls in the way it is printed in a very book for the Manx Society in the year eighteen hundred and ninety-two.",,18.60,27.51,asr,95,18.60,27.51
 09105-s006,S001,shoh dooin juan y geill myr v'eh ry chlashtyn ayns traa dy liooar,Shoh dooin Juan y Geill myr v'eh ry chlashtyn ayns traa dy liooar.,This is to us John Gell as he was to be heard in plenty of time.,,28.21,31.90,asr,94,28.21,31.90
@@ -98,10 +98,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09105-s097,S333,ta mee skee as mee lhiam,Ta mee skee as mee lhiam.,I am tired of it.,,425.63,427.70,asr,67,425.63,427.70
 09105-s098,S333,beeym bun as bun dy cheintagh,Beeym bun as bun dy cheintagh.,I'll be thoroughly confused.,,427.79,430.25,asr,42,427.79,430.25
 09105-s099,S015,doolish y karagher,Doolish y Karagher.,Douglas Fargher.,,431.81,432.98,asr,94,431.81,432.98
-09105-s100,S194,hie mee skee as mee lhiam hene bwaane ny annagh,"Hie mee skee as mee lhiam hene, Bwaane ny annagh.","I went tired by myself, a shed of the narrow.",,434.27,439.70,asr,62,434.27,439.70
-09105-s101,S194,bwaane ny annagh,Bwaane ny annagh.,The barn of the crow.,,439.76,441.36,asr,57,439.76,441.36
-09105-s102,S194,hie mee skee as mee lhiam hene bwaane ny annagh,"Hie mee skee as mee lhiam hene, Bwaane ny annagh.","I went tired by myself, a shed of the narrow.",,441.60,446.79,asr,60,441.60,446.79
-09105-s103,S194,unnane,Unnane,one,,447.89,448.46,asr,43,447.89,448.46
+09105-s100,Music,,,,,434.27,448.46,asr,,434.27,448.46
 09105-s104,S015,magh yn siyr,Magh yn siyr.,In a hurry.,,450.24,451.08,asr,58,450.24,451.08
 09105-s105,S015,ta mee skee as mee lhiam pene buinn y renniagh,"Ta mee skee as mee lhiam pene, Buinn y Renniagh.","I'm tired and I like myself, Reinn y Renniagh.",,452.11,455.89,asr,97,452.11,455.89
 09105-s106,S015,buinn y renniagh,Buinn y Renniagh.,Harvest of the Spring.,,456.13,457.09,asr,55,456.13,457.09
@@ -118,26 +115,12 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09105-s117,S015,ayns cronk ny shee,Ayns cronk ny shee.,In the Hill of Peace.,,493.92,495.24,asr,97,493.92,495.24
 09105-s118,S015,veign skee as stiagh my chree ve gortit tra vees cagh aash goaill arrane,Veign skee as stiagh my chree ve gortit tra vees cagh aash goaill arrane.,I would be tired and inwardly my heart would be hurt when every rest will be singing.,,495.65,501.65,asr,93,495.65,501.65
 09105-s119,S015,cha jean nish agh crynane,Cha jean nish agh crynane.,Now only a hill.,,502.23,504.32,asr,91,502.23,504.32
-09105-s120,S194,hie mee skee as mee lhiam hene bwaane ny annagh,"Hie mee skee as mee lhiam hene, Bwaane ny annagh.","I went tired by myself, a shed of the narrow.",,505.76,511.16,asr,65,505.76,511.16
-09105-s121,S194,bwaane ny annagh,Bwaane ny annagh.,The barn of the crow.,,511.25,512.84,asr,61,511.25,512.84
-09105-s122,S194,hie mee skee as mee lhiam hene bwaane,"Hie mee skee as mee lhiam hene, Bwaane.","I went tired by myself, Boane.",,513.08,517.01,asr,63,513.08,517.01
-09105-s123,S194,raanee,Raanee.,Bail bond.,,517.64,518.36,asr,4,517.64,518.36
-09105-s124,S194,aw ayns yn jee ain,"Aw, ayns yn jee ain.","Aw, in our God.",,520.58,522.29,asr,66,520.58,522.29
-09105-s125,S194,oh cur skee mee,Oh cur skee mee.,Oh make me tired.,,522.45,524.07,asr,52,522.45,524.07
-09105-s126,S194,s'treisht mughtee er gaillian,"S'treisht mughtee er Gaillian,","How many trust in Gaillian,",,524.25,526.59,asr,10,524.25,526.59
-09105-s127,S194,nuy ard vees gagh er,nuy ard vees gagh er.,nine points will be awarded on it.,,528.00,529.68,asr,11,528.00,529.68
-09105-s128,S194,she nyn luinag cha jeean,She nyn luinag cha jeean.,Our ship is so keen.,,529.68,532.32,asr,31,529.68,532.32
-09105-s129,S194,mish shiaght cronan,Mish shiaght cronan.,I am seven knots.,,532.47,534.84,asr,31,532.47,534.84
-09105-s130,S194,cha nee skee as meillyn,Cha nee skee as meillyn.,Not tired of lips.,,535.38,537.84,asr,27,535.38,537.84
-09105-s131,S194,booa,Booa.,Cow cow.,,539.01,539.28,asr,20,539.01,539.28
-09105-s132,S194,booa,Booa.,Cow cow.,,540.81,540.96,asr,22,540.81,540.96
+09105-s120,Music,,,,,505.76,540.96,asr,,505.76,540.96
 09105-s133,S333,so,So,so,,541.30,541.57,asr,76,541.30,541.57
-09105-s134,S194,v'eh ayrn ayns,V'eh ayrn ayns,He was a part in,,541.70,542.48,asr,25,541.70,542.48
-09105-s135,S194,neesht,neesht.,too.,,544.13,544.31,asr,43,544.13,544.31
-09105-s136,S194,mee,Mee,month,,545.12,545.24,asr,31,545.12,545.24
+09105-s134,Music,,,,,541.70,545.24,asr,,541.70,545.24
 09105-s137,S333,lhiam,Lhiam.,I think so.,,545.27,545.42,asr,30,545.27,545.42
 09105-s138,S333,bee,Bee,food,,545.45,545.57,asr,14,545.45,545.57
-09105-s139,S194,ny,Ny,the,,547.34,547.46,asr,35,547.34,547.46
+09105-s139,Music,,,,,547.34,547.46,asr,,547.34,547.46
 09105-s140,S333,ta,Ta,yes,,547.38,547.52,asr,24,547.38,547.52
 09105-s141,S001,Leeider,Leeider,,en,548.01,548.31,asr,,548.01,548.31
 09105-s142,S001,maralyn crellin as shiaght laa,maralyn Crellin as shiaght laa.,the executions of Crellin and seven days.,,552.72,554.61,asr,95,552.72,554.61
@@ -529,13 +512,11 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09105-s528,S006,ta mee cheet voish rhumsaa jiu,Ta mee cheet voish Rhumsaa Jiu.,I am coming from Ramsey today.,,2034.67,2037.01,asr,92,2034.67,2037.01
 09105-s529,S006,ta mee goll dys balley chashtal,Ta mee goll dys Balley Chashtal.,I am going to Castletown.,,2038.90,2041.36,asr,95,2038.90,2041.36
 09105-s530,S006,nish ta mee goll dys balley chashtal nish,Nish ta mee goll dys Balley Chashtal nish.,Now I am going to Castletown now.,,2041.48,2044.96,asr,96,2041.48,2044.96
-09105-s531,S311,stationyn adsyn radio vannin,Stationyn adsyn Radio Vannin,The stations of Manx Radio,,2054.09,2058.20,asr,32,2054.09,2058.20
+09105-s531,Music,,,,,2054.09,2058.20,asr,,2054.09,2058.20
 09105-s532,S333,goll as gaccan,Goll as gaccan,Going and complaining,,2059.14,2060.12,asr,93,2059.14,2060.12
 09105-s533,Music,,,,,2067.59,2071.45,asr,,2067.59,2071.45
 09105-s535,S006,ren killagh as kengey oo cleigh symraa,Ren killagh as kengey oo cleigh symraa.,A church and a tongue you made a hedge of blackberries.,,2074.45,2078.05,asr,44,2074.45,2078.05
-09105-s536,Music,,,,,2081.25,2084.67,asr,,2081.25,2084.67
-09105-s537,S006,ren caillink as kangyr roo clea lesh shamraig,Ren caillink as kangyr roo clea lesh shamraig.,A mole with cancer fenced them with a camera.,,2084.78,2088.41,asr,47,2084.78,2088.41
-09105-s538,Music,,,,,2097.96,2101.53,asr,,2097.96,2101.53
+09105-s536,Music,,,,,2081.25,2101.53,asr,,2081.25,2101.53
 09105-s539,S006,ren caillit as kangyr roo cleiy lesh shamraig,"Ren caillit, as kangyr roo cleiy lesh shamraig.","Was lost, and cancer digging for them with a chamber.",,2104.66,2108.29,asr,62,2104.66,2108.29
 09105-s540,Music,,,,,2111.53,2114.83,asr,,2111.53,2114.83
 09105-s541,S006,ren caillit as roo cloie lesh shamraig,Ren caillit as roo cloie lesh shamraig.,Did lost and too play with a camera.,,2114.95,2118.37,asr,43,2114.95,2118.37
@@ -544,15 +525,10 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09105-s544,S006,ren killic as kangyr oo cloie lesh shamraig,Ren killic as kangyr oo cloie lesh shamraig.,A crick and a cancer you played with a camera.,,2145.78,2149.74,asr,82,2145.78,2149.74
 09105-s545,Music,,,,,2157.09,2160.96,asr,,2157.09,2160.96
 09105-s547,S006,ren killagh as kangyr oo cleigh symraa,Ren killagh as kangyr oo cleigh symraa.,A church with cancer made you a hedge of blackberries.,,2163.96,2167.44,asr,49,2163.96,2167.44
-09105-s548,Music,,,,,2170.75,2174.05,asr,,2170.75,2174.05
-09105-s549,S006,ren caillink as kangyr roo clea,Ren caillink as kangyr roo clea.,A stye and cancer stalked them.,,2174.30,2176.73,asr,51,2174.30,2176.73
-09105-s550,S006,shamraig,Shamraig,camera,,2177.03,2177.93,asr,57,2177.03,2177.93
-09105-s551,Music,,,,,2187.47,2190.77,asr,,2187.47,2190.77
-09105-s552,S006,ren caillit as kangyr oo cloie lesh shamraig,"Ren caillit, as kangyr oo cloie lesh shamraig.","Did you lose, and you played with a camera.",,2194.20,2197.83,asr,53,2194.20,2197.83
-09105-s553,Music,,,,,2201.04,2204.34,asr,,2201.04,2204.34
+09105-s548,Music,,,,,2170.75,2204.34,asr,,2170.75,2204.34
 09105-s554,S006,ren caillic as kangyr roo cleiy,Ren caillic as kangyr roo cleiy.,Baldness and cancer grazed them.,,2204.46,2206.89,asr,42,2204.46,2206.89
 09105-s555,S006,shenn lag,Shenn lag,An old bog,,2207.16,2207.88,asr,39,2207.16,2207.88
-09105-s556,S311,stationyn adsyn radio vannin,Stationyn adsyn Radio Vannin.,Manx Radio stations.,,2230.71,2234.82,asr,37,2230.71,2234.82
+09105-s556,Music,,,,,2230.71,2234.82,asr,,2230.71,2234.82
 09105-s557,S001,goll as gaccan,Goll as Gaccan.,Going and gagging.,,2235.73,2236.72,asr,88,2235.73,2236.72
 09105-s558,S001,trimmid er y fo neeym sy traa shen,Trimmid er y fo neeym sy traa shen.,I will have a weight on my shoulders at that time.,,2237.28,2240.58,asr,94,2237.28,2240.58
 09105-s559,S001,scrutag sharroo crushtin vees gobbraghey da'n vunscoill ghaelgagh,"Scrutag sharroo Crushtin vees gobbraghey da'n Vunscoill Ghaelgagh,","Crushtin's focus will be working for Bunscoill Ghaelgagh,",,2240.58,2244.06,asr,88,2240.58,2244.06
@@ -687,6 +663,4 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09105-s688,S001,lesh meeryn ass screeuyn neddy beg neesht,lesh meeryn ass screeuyn Neddy beg neesht.,with excerpts from Neddy's little letter too.,,2866.60,2868.79,asr,95,2866.60,2868.79
 09105-s689,S001,as shen eh voish y focklioar shoh reesht as myr shoh voish abbyr shen reesht,"As shen eh voish y focklioar shoh reesht, as myr shoh voish Abbyr shen reesht.","And so on from this word again, and so on from Say that again.",,2869.88,2873.75,asr,94,2869.88,2873.75
 09105-s690,S001,slane lhiu,Slane lhiu.,Farewell.,,2874.05,2874.62,asr,95,2874.05,2874.62
-09105-s691,Music,,,,,2878.75,2903.80,asr,,2878.75,2903.80
-09105-s698,S311,logh bee ayns shoh,Logh bee ayns shoh.,There will be a lake here.,,2905.12,2906.29,asr,44,2905.12,2906.29
-09105-s699,Music,,,,,2907.10,2908.06,asr,,2907.10,2908.06
+09105-s691,Music,,,,,2878.75,2908.06,asr,,2878.75,2908.06

@@ -1,12 +1,11 @@
 Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
 09029-s001,S001,Manx Radio Podcasts.,Manx Radio Podcasts.,,en,0.09,1.83,asr,,0.09,1.83
 09029-s002,S001,powered by shure,Powered by Shure.,T'eh goll dys y traa.,mixed,2.04,3.00,asr,,2.04,3.00
-09029-s003,S311,seshoonyn ashoon radio vaynrey,Seshoonyn Ashoon Radio Vaynrey.,Manx National Radio sessions.,,5.17,6.91,asr,43,5.17,6.91
+09029-s003,Music,,,,,5.17,6.91,asr,,5.17,6.91
 09029-s004,S001,foddey shoh ta shin geaishtagh reesht lesh meeryn ny ghaa sy ghaelg va ry chlashtyn hoshiaght ayns claare radio vannin er yn chiaghtin,Foddey shoh ta shin geaishtagh reesht lesh meeryn ny ghaa sy Ghaelg va ry chlashtyn hoshiaght ayns claare Radio Vannin er yn chiaghtin.,Perhaps this time we will listen again to several pieces in Manx that were first heard in Manx Radio's weekly programme.,,8.55,15.18,asr,92,8.55,15.18
 09029-s005,S001,agh shegin dou gyn jarroo dy inshjue neesht,Agh shegin dou gyn jarroo dy inshjue neesht.,But I must of course tell too.,,15.57,18.00,asr,82,15.57,18.00
 09029-s006,S001,abbyr shen reesht ennym fo freaylley shoh s'er,Abbyr shen reesht ennym fo freaylley shoh s'er,"Say that again, keeping this and that name under him,",,18.45,20.91,asr,80,18.45,20.91
-09029-s007,S311,shirrey shenn radio,Shirrey Shenn Radio,Searching for an Old Radio,,21.09,23.37,asr,35,21.09,23.37
-09029-s008,S311,vannin,Vannin.,The Isle of Mann.,,24.60,24.81,asr,42,24.60,24.81
+09029-s007,Music,,,,,21.09,24.81,asr,,21.09,24.81
 09029-s009,S001,she mish ren chebbal shiaght laa as va mee loayrt mychione shalee liorish servant mess aundyr,"She mish ren chebbal shiaght laa as va mee loayrt mychione shalee liorish servant mess aundyr,","It was I who offered seven days and I was speaking about a project by a servant of the fruit of an award,",,25.68,31.68,asr,88,25.68,31.68
 09029-s010,S001,as ish laccal rheynn obbyr robin drannaght taggoyr rish tooilley sleih liorish jannoo vershoonyn ynrican ayns bangor,as ish laccal rheynn obbyr Robin Drannaght taggoyr rish tooilley sleih liorish jannoo vershoonyn ynrican ayns Bangor.,and she wants to share the work of Robin Drannaght with a wider audience by making Bangor-only releases.,,32.10,39.72,asr,91,32.10,39.72
 09029-s011,S001,agh sy ghaelg neesht,Agh sy Ghaelg neesht.,But in Manx too.,,40.05,41.37,asr,96,40.05,41.37
@@ -49,10 +48,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09029-s048,S001,shen ta shin er jeet gys jerrey y claare shoh,Shen ta shin er jeet gys jerrey y claare shoh.,That brings us to the end of this programme.,,235.98,238.32,asr,94,235.98,238.32
 09029-s049,S001,beeym robard carsalagh nollick,"Beeym Robard Carsalagh, Nollick.","I'll be Robert Faragher, Christmas.",,238.68,240.63,asr,89,238.68,240.63
 09029-s050,S001,ghennal erriu as blein feer vie as slane nieu,Ghennal erriu as blein feer vie as slane nieu.,Merry on you and a very good and a whole new year.,,240.63,243.63,asr,94,240.63,243.63
-09029-s051,S311,"Science, sports, math, jack,","Science, sports, math, jack,",,en,250.61,252.17,asr,,250.61,252.17
-09029-s052,S311,"math, the Bible, time, and stuff.","math, the Bible, time, and stuff.",,en,253.73,254.57,asr,,253.73,254.57
-09029-s053,S311,Open!,Open!,,en,254.57,254.69,asr,,254.57,254.69
-09029-s054,S311,"Science, fortune, rank and rank, it's powerful time and space.","Science, fortune, rank and rank, it's powerful time and space.",,en,261.56,265.28,asr,,261.56,265.28
+09029-s051,Music,,,,,250.61,265.28,asr,,250.61,265.28
 09029-s055,S001,shiaght laa,Shiaght laa,seven days,,267.99,268.77,asr,92,267.99,268.77
 09029-s056,S001,va jamys kinry ny lomarcan son chlaare echey jamys jeheiney agh va caarjyn goaill ayrn marish trooid tushtey as chaghteraghtyn elley ayns y ghamman y nah linney,"va Jamys Kinry ny lomarcan son chlaare echey Jamys Jeheiney, agh va caarjyn goaill ayrn marish trooid tushtey as chaghteraghtyn elley ayns y ghamman, y nah linney.","James Kinry was only for his James Friday programme, but friends were taking part with him through knowledge and other messages in the game, the second line.",,269.88,279.87,asr,95,269.88,279.87
 09029-s057,S003,hello fastyr mie as failt erriu dys jamys jeheiney,"Hello, fastyr mie, as failt erriu dys Jamys Jeheiney","Hello, good afternoon, and welcome to James on Friday",,286.52,290.60,asr,90,286.52,290.60
@@ -211,7 +207,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09029-s210,S003,cha nel mee cha nel mee credjal shen as ta mee jus echey text nish voish michael,"Cha nel mee, cha nel mee credjal shen, as ta mee jus echey text nish voish Michael.","I don't, I don't believe that, and I just got a text now from Michael.",,817.72,822.79,asr,95,817.72,822.79
 09029-s211,S003,t'eh gra ta fys ain er yn arrane agh cha nel fys aym er y nah linney,"T'eh gra, Ta fys ain er yn arrane, agh cha nel fys aym er y nah linney.","He says, We know the tune, but I don't know the second verse.",,823.93,828.50,asr,93,823.93,828.50
 09029-s212,S003,va,Va.,Yes it was.,,829.07,829.18,asr,79,829.07,829.18
-09029-s213,S311,"Right, okay.","Right, okay.",,en,829.50,830.16,asr,,829.50,830.16
+09029-s213,Music,,,,,829.50,830.16,asr,,829.50,830.16
 09029-s214,S003,ta chris gra,"Ta Chris gra,","Chris says,",,830.35,831.28,asr,85,830.35,831.28
 09029-s215,S003,tar scoill poltey ayns meeryn,Tar scoill poltey ayns meeryn.,Comes polishing school in pieces.,,833.78,836.78,asr,88,833.78,836.78
 09029-s216,S003,veagh shen kiart dy liooar,Veagh shen kiart dy liooar.,That would suffice.,,837.58,838.60,asr,97,837.58,838.60
@@ -562,6 +558,4 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09029-s561,S001,ayrn elley yn skeeal shen va scruit ec joh joel as chyndaait sy ghaelg son claare ny gael,"Ayrn elley yn skeeal shen va scruit ec Joh Joel as chyndaait sy Ghaelg son claare ny Gael,","Another part of that story was written by John Joel and translated into Manx for the Manx language programme,",,2243.86,2249.56,asr,95,2243.86,2249.56
 09029-s562,S001,as er shen ta shin er jeet gys jerrey y villey shoh,as er shen ta shin er jeet gys jerrey y villey shoh.,and on that we have come to the end of this tree.,,2250.43,2253.28,asr,90,2250.43,2253.28
 09029-s563,S001,abbyr shen reesht as myr shoh slane oo,"Abbyr shen reesht, as myr shoh slane oo.","Say that again, and thus you shall be whole.",,2253.31,2255.95,asr,95,2253.31,2255.95
-09029-s564,Music,,,,,2265.48,2290.53,asr,,2265.48,2290.53
-09029-s570,S311,logh bee ayns shoh,Logh bee ayns shoh.,There will be a lake here.,,2291.83,2293.00,asr,34,2291.83,2293.00
-09029-s571,Music,,,,,2293.79,2294.78,asr,,2293.79,2294.78
+09029-s564,Music,,,,,2265.48,2294.78,asr,,2265.48,2294.78

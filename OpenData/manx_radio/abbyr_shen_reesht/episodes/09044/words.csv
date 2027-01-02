@@ -1,13 +1,5 @@
 line,idx,word,start,end,status,confidence
-0,0,Manx,0.09,0.48,aligned,
-0,1,Radio,0.48,0.93,aligned,
-0,2,"Podcasts,",0.93,1.83,aligned,
-0,3,powered,2.04,2.40,aligned,
-0,4,by,2.43,2.67,aligned,
-0,5,Shure.,2.67,3.00,aligned,
 1,0,boayl,2.79,3.12,aligned,15
-2,0,foddee,20.20,20.44,aligned,82
-2,1,oo,20.44,20.56,aligned,33
 3,0,by,22.86,22.92,aligned,88
 3,1,vie,22.92,23.13,aligned,88
 3,2,lhiam,23.13,23.37,aligned,95
@@ -272,8 +264,6 @@ line,idx,word,start,end,status,confidence
 34,1,jees,131.93,132.23,aligned,96
 34,2,tree,132.50,132.80,aligned,96
 34,3,kiare,133.07,133.40,aligned,95
-35,0,cha,191.31,191.40,aligned,12
-35,1,nel,191.40,191.52,aligned,12
 36,0,fee,250.88,251.31,aligned,93
 36,1,bee,251.31,251.60,aligned,96
 36,2,fashlee,251.60,252.32,aligned,43
@@ -591,10 +581,6 @@ line,idx,word,start,end,status,confidence
 101,8,boght,883.91,884.45,aligned,95
 101,9,dy,884.57,884.66,aligned,87
 101,10,kinjagh,884.69,885.38,aligned,72
-102,0,stashoonyn,890.81,891.44,aligned,30
-102,1,ashoon,891.44,891.62,aligned,19
-102,2,radio,893.45,893.96,aligned,40
-102,3,vannin,894.71,894.92,aligned,39
 103,0,goll,895.82,896.03,aligned,65
 103,1,as,896.03,896.21,aligned,85
 103,2,gaccan,896.21,896.81,aligned,57
@@ -717,14 +703,6 @@ line,idx,word,start,end,status,confidence
 112,6,er,947.50,947.68,aligned,97
 112,7,maaley,947.68,948.13,aligned,93
 112,8,ard,948.52,948.76,aligned,95
-113,0,giare,949.49,949.78,aligned,50
-113,1,lurgaghyn,950.12,950.57,aligned,55
-113,2,mie,951.40,951.62,aligned,66
-113,3,daa,951.98,952.22,aligned,66
-113,4,lurgey,952.88,953.26,aligned,36
-113,5,ny,953.41,953.60,aligned,90
-113,6,share,953.60,953.99,aligned,62
-113,7,er,954.08,954.59,aligned,84
 114,0,v'eh,955.68,955.80,aligned,90
 114,1,goll,955.80,956.07,aligned,97
 114,2,er,956.07,956.46,aligned,98
@@ -1846,7 +1824,3 @@ line,idx,word,start,end,status,confidence
 217,2,reesht,1473.92,1474.29,aligned,96
 218,0,slane,1474.53,1474.88,aligned,97
 218,1,lhiu,1474.88,1475.12,aligned,97
-220,0,logh,1511.08,1511.20,aligned,29
-220,1,bee,1511.20,1511.29,aligned,40
-220,2,ayns,1511.86,1512.10,aligned,61
-220,3,shoh,1512.10,1512.70,aligned,64

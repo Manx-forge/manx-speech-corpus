@@ -1859,7 +1859,6 @@ line,idx,word,start,end,status,confidence
 399,7,baagh,1045.98,1046.58,aligned,36
 399,8,jeed,1046.97,1047.36,aligned,96
 399,9,feyshtyn,1047.36,1047.87,aligned,95
-400,0,Uh...,1048.72,1048.78,aligned,
 401,0,well,1050.47,1050.98,aligned,78
 401,1,oddagh,1051.40,1051.83,aligned,95
 401,2,agh,1051.86,1052.07,aligned,96
@@ -2646,12 +2645,10 @@ line,idx,word,start,end,status,confidence
 560,1,ayns,1489.04,1489.28,aligned,96
 560,2,ribbey,1489.28,1489.76,aligned,96
 560,3,atchimagh,1489.79,1490.48,aligned,95
-561,0,with,1490.80,1490.92,aligned,62
 562,0,un,1490.97,1491.06,aligned,76
 562,1,ribbey,1491.21,1491.54,aligned,75
 562,2,y,1491.69,1491.75,aligned,88
 562,3,trap,1491.75,1492.11,aligned,52
-563,0,ayns,1492.96,1493.44,aligned,59
 564,0,ayns,1493.25,1493.43,aligned,82
 564,1,ribbey,1493.43,1493.88,aligned,96
 564,2,atchimagh,1493.88,1494.51,aligned,95
@@ -3413,7 +3410,6 @@ line,idx,word,start,end,status,confidence
 720,10,daan,1917.45,1917.99,aligned,73
 721,0,ren,1918.11,1918.32,aligned,96
 721,1,timber-screeuyn,1918.32,1919.25,aligned,38
-722,0,Oh.,1919.47,1919.71,aligned,
 723,0,ta,1919.65,1919.71,aligned,38
 724,0,as,1920.22,1920.37,aligned,92
 724,1,screeu,1920.37,1920.70,aligned,76
@@ -4986,9 +4982,3 @@ line,idx,word,start,end,status,confidence
 894,4,shoh,2661.29,2661.65,aligned,96
 894,5,slane,2661.83,2662.22,aligned,96
 894,6,oo,2662.22,2662.43,aligned,52
-895,0,stashoonyn,2663.01,2663.61,aligned,50
-896,0,adsyn,2667.93,2668.11,aligned,45
-898,0,logh,2694.34,2694.52,aligned,21
-898,1,bee,2694.76,2694.91,aligned,63
-898,2,ayns,2695.12,2695.36,aligned,61
-898,3,shoh,2695.36,2695.51,aligned,64

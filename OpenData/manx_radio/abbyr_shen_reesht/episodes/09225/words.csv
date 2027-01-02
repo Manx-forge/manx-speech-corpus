@@ -5,11 +5,6 @@ line,idx,word,start,end,status,confidence
 0,3,powered,2.07,2.43,aligned,
 0,4,by,2.46,2.70,aligned,
 0,5,Shure.,2.70,3.03,aligned,
-1,0,sessal,3.47,3.95,aligned,39
-1,1,er,3.95,4.01,aligned,21
-1,2,yn,4.01,4.07,aligned,41
-1,3,radio,4.07,4.22,aligned,54
-1,4,fakin,6.14,6.29,aligned,47
 2,0,shoh,8.75,8.96,aligned,94
 2,1,diu,8.96,9.20,aligned,96
 2,2,abbyr,9.29,9.53,aligned,97
@@ -242,9 +237,6 @@ line,idx,word,start,end,status,confidence
 19,7,cocktail,96.03,96.69,aligned,32
 20,0,oh,96.69,96.75,aligned,29
 20,1,well,97.20,97.38,aligned,52
-21,0,as,97.92,98.09,aligned,94
-21,1,bonnag,98.09,98.55,aligned,65
-21,2,eh,98.69,98.81,aligned,64
 22,0,my,98.86,98.98,aligned,24
 22,1,jingan,99.13,99.52,aligned,28
 22,2,sy,99.61,99.67,aligned,66
@@ -709,10 +701,6 @@ line,idx,word,start,end,status,confidence
 76,0,jiarg,303.81,304.35,aligned,88
 76,1,ny,304.50,304.59,aligned,95
 76,2,jiarg,304.59,305.04,aligned,79
-77,0,cha,304.81,305.05,aligned,16
-77,1,nel,305.32,305.50,aligned,9
-77,2,mee,305.95,306.07,aligned,20
-77,3,roie,306.22,306.34,aligned,17
 78,0,as,306.18,306.42,aligned,97
 78,1,bee,306.42,306.54,aligned,97
 78,2,shen,306.54,306.90,aligned,97
@@ -807,8 +795,6 @@ line,idx,word,start,end,status,confidence
 87,9,balley,346.36,346.60,aligned,96
 87,10,keeill,346.60,346.78,aligned,96
 87,11,eoin,346.78,346.99,aligned,97
-88,0,cronk,347.18,347.48,aligned,82
-88,1,dooin,347.48,347.75,aligned,30
 89,0,as,348.04,348.34,aligned,93
 90,0,bee,349.72,349.93,aligned,97
 90,1,cooish,349.99,350.29,aligned,96
@@ -2984,10 +2970,6 @@ line,idx,word,start,end,status,confidence
 356,2,cappan,1396.86,1397.16,aligned,96
 356,3,dy,1397.16,1397.25,aligned,94
 356,4,hey,1397.25,1397.64,aligned,96
-357,0,stationyn,1403.23,1403.83,aligned,19
-357,1,ashoon,1403.83,1404.01,aligned,27
-357,2,radio,1405.87,1406.38,aligned,25
-357,3,vannin,1407.13,1407.34,aligned,43
 358,0,goll,1408.25,1408.46,aligned,92
 358,1,as,1408.46,1408.64,aligned,95
 358,2,gaccan,1408.64,1409.24,aligned,89
@@ -4386,8 +4368,3 @@ line,idx,word,start,end,status,confidence
 497,9,reesht,2009.73,2010.12,aligned,95
 498,0,slane,2010.24,2010.57,aligned,96
 498,1,lhiu,2010.57,2010.81,aligned,95
-499,0,eh,2017.44,2017.59,aligned,25
-501,0,logh,2046.41,2046.53,aligned,26
-501,1,bee,2046.53,2046.62,aligned,42
-501,2,ayns,2047.19,2047.43,aligned,57
-501,3,shoh,2047.43,2048.03,aligned,57

@@ -36,7 +36,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09094-s035,S006,ta mee fakin as vel shiu goll,"Ta mee fakin, as vel shiu goll?","I see, and are you going?",,184.88,187.07,asr,91,184.88,187.07
 09094-s036,S006,ta mee fakin dy vel shiu goll,Ta mee fakin dy vel shiu goll.,I see you are going.,,187.07,190.16,asr,92,187.07,190.16
 09094-s037,S006,ta,Ta,yes,,190.16,190.46,asr,62,190.16,190.46
-09094-s038,S311,stationyn ashoon radio vannin,Stationyn Ashoon Radio Vannin.,Manx National Radio stations.,,201.38,205.46,asr,28,201.38,205.46
+09094-s038,Music,,,,,201.38,205.46,asr,,201.38,205.46
 09094-s039,S011,goll as gaccan,"Goll as Gaccan,","Going and stinking,",,206.38,207.40,asr,93,206.38,207.40
 09094-s040,S011,cantoon jees as feed,Cantoon jees as feed,Twenty-second canton,,208.51,210.01,asr,75,208.51,210.01
 09094-s041,S011,da portpatrick,da Portpatrick.,to Port Patrick.,,211.25,212.31,asr,71,211.25,212.31
@@ -77,7 +77,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09094-s076,S011,tra ghow shin toshiaght er y varrinys cha row agh beggan fys ain er y vaatey ny red erbee elley bentyn rish yn treiltys,"Tra ghow shin toshiaght er y varrinys, cha row agh beggan fys ain er y vaatey ny red erbee elley bentyn rish yn treiltys,","When we began on the voyage, we only knew a little about the boat or anything else concerning the treacle,",,383.53,391.00,asr,95,383.53,391.00
 09094-s077,S011,lhiam pene dy row startey mie jeant ain shiaulley yn baatey as foddee eer ny smoo scanshoil,lhiam pene dy row startey mie jeant ain shiaulley yn baatey as foddee eer ny smoo scanshoil,I think myself that we had a good job sailing the boat and maybe even more important,,391.77,398.10,asr,95,391.77,398.10
 09094-s078,S011,cur ellan vannin er y toshiaght er soilshaghey magh filley thousane blein yn reiltys ain,cur Ellan Vannin er y toshiaght er soilshaghey magh filley thousane blein yn reiltys ain,launching the Isle of Man Exhibition to celebrate the centenary of our founding,,398.46,404.37,asr,90,398.46,404.37
-09094-s079,S311,stationyn ashoon mario vannin,Stationyn Ashoon Mario Vannin.,Stations of the Mario Vannin Nation.,mixed,409.84,413.92,asr,20,409.84,413.92
+09094-s079,Music,,,,,409.84,413.92,asr,,409.84,413.92
 09094-s080,S001,goll as gaccan,Goll as Gaccan.,Going and gagging.,,414.87,415.88,asr,88,414.87,415.88
 09094-s081,S001,cheayll shin fill goan hoshiaght ayns goll as gaccan as eisht cheayll shin david fisher,"Cheayll shin fill goan hoshiaght ayns Goll as Gaccan, as eisht cheayll shin David Fisher.","We heard the lyrics first in Goll as Gaccan, and then we heard David Fisher.",,416.25,421.17,asr,95,416.25,421.17
 09094-s082,S001,va skeeal ghiare ain reesht ayns claare ny gael lesh chyndaays sy ghaelg jeh skeeal scruit hoshiaght sy vaarle ec brindley hallam dennis,"Va skeeal ghiare ain reesht ayns Claare ny Gael lesh chyndaays sy Ghaelg jeh skeeal scruit hoshiaght sy Vaarle ec brindley Hallam Dennis,","We had a short story again in Manx with a translation in Manx of a story first written in English by Hallam Dennis,",,422.54,430.22,asr,94,422.54,430.22
@@ -213,11 +213,8 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09094-s212,S001,jeean dy mooar gollrishyn,Jeean dy mooar gollrishyn,Looking greatly like him,,948.71,951.02,asr,82,948.71,951.02
 09094-s213,S001,chyndaays sy ghaelg jeh skeeal liorish brindley hallam dennis,Chyndaays sy Ghaelg jeh skeeal liorish brindley Hallam Dennis.,A Manx translation of a story by the Hallam Dennis brindley.,,957.66,961.02,asr,96,957.66,961.02
 09094-s214,S001,as sy chyndaays shoh she yn paart dy chur caa smoo dasyn va ennym y skeeal,As sy chyndaays shoh she yn paart dy chur caa smoo dasyn va ennym y skeeal,And in this translation it is the part to give more opportunity to the man who was the name of the story.,,961.47,966.48,asr,96,961.47,966.48
-09094-s215,S311,seshoonyn ashoon radio vannin,Seshoonyn ashoon Radio Vannin.,Manx Radio's national shows.,,968.41,970.27,asr,52,968.41,970.27
+09094-s215,Music,,,,,968.41,970.27,asr,,968.41,970.27
 09094-s216,S001,as myr shoh ta shin er jeet gys jerrey phodcast,As myr shoh ta shin er jeet gys jerrey phodcast.,And thus we have come to the end of the podcast.,,971.48,974.21,asr,94,971.48,974.21
 09094-s217,S001,shoh abbyr shen reesht,"Shoh, abbyr shen reesht.","This, say that again.",,974.36,975.74,asr,96,974.36,975.74
 09094-s218,S001,slane lhiu slane,"Slane lhiu, slane","Farewell, farewell",,976.16,977.12,asr,89,976.16,977.12
-09094-s219,S311,seshoonyn ashoon radio vannin,Seshoonyn ashoon Radio Vannin.,Manx Radio's national shows.,,976.94,980.09,asr,38,976.94,980.09
-09094-s220,Music,,,,,982.27,1007.32,asr,,982.27,1007.32
-09094-s226,S311,logh bee ayns shoh,Logh bee ayns shoh.,There will be a lake here.,,1008.63,1009.92,asr,32,1008.63,1009.92
-09094-s227,Music,,,,,1010.60,1011.56,asr,,1010.60,1011.56
+09094-s219,Music,,,,,976.94,1011.56,asr,,976.94,1011.56

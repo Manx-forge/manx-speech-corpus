@@ -5,7 +5,6 @@ line,idx,word,start,end,status,confidence
 1,0,powered,2.04,2.40,aligned,
 1,1,by,2.43,2.67,aligned,
 1,2,shure,2.67,3.00,aligned,
-2,0,eh,9.50,9.65,aligned,40
 3,0,ta,12.65,12.71,aligned,74
 3,1,shoh,13.34,13.64,aligned,97
 3,2,enmyssit,13.73,14.21,aligned,96
@@ -79,8 +78,6 @@ line,idx,word,start,end,status,confidence
 6,12,illiam,38.81,39.05,aligned,95
 6,13,dhone,39.05,39.44,aligned,97
 6,14,ernynson,39.44,40.16,aligned,94
-7,0,the,53.63,53.72,aligned,88
-7,1,killing,55.76,56.03,aligned,47
 8,0,shen,61.81,62.08,aligned,89
 8,1,carr,62.08,62.47,aligned,89
 8,2,cochianglt,62.47,63.10,aligned,95
@@ -3516,8 +3513,6 @@ line,idx,word,start,end,status,confidence
 559,4,er,1987.18,1987.36,aligned,67
 559,5,y,1987.36,1987.42,aligned,40
 559,6,radio,1987.42,1987.81,aligned,66
-560,0,v'ad,1987.95,1988.10,aligned,69
-560,1,er,1988.76,1988.85,aligned,26
 561,0,eddyr,1988.84,1989.08,aligned,74
 562,0,ta'n,1989.83,1989.98,aligned,81
 562,1,ooilley,1989.98,1990.22,aligned,80
@@ -6044,11 +6039,3 @@ line,idx,word,start,end,status,confidence
 888,4,shoh,3385.03,3385.39,aligned,97
 888,5,slane,3385.60,3385.96,aligned,95
 888,6,lhiu,3385.96,3386.20,aligned,85
-889,0,sesshon,3386.96,3387.50,aligned,10
-889,1,yn,3387.50,3387.59,aligned,45
-889,2,radio,3387.59,3387.74,aligned,46
-889,3,fakin,3389.66,3389.81,aligned,46
-891,0,logh,3418.73,3418.85,aligned,18
-891,1,bee,3418.85,3418.94,aligned,32
-891,2,ayns,3419.51,3419.75,aligned,57
-891,3,shoh,3419.75,3420.35,aligned,57

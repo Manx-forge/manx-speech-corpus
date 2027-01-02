@@ -1,7 +1,6 @@
 Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
 09181-s001,S001,"Manx Radio Podcasts, powered by Shure.","Manx Radio Podcasts, powered by Shure.",,en,0.12,3.03,asr,,0.12,3.03
-09181-s002,S245,sessal nyn,Sessal nyn,Assessing their,,3.44,4.22,asr,26,3.44,4.22
-09181-s003,S310,bee,Bee.,Foodstuff.,,7.58,7.67,asr,31,7.58,7.67
+09181-s002,Music,,,,,3.44,7.67,asr,,3.44,7.67
 09181-s004,S001,abbyr shen reesht,Abbyr shen reesht.,Say that again.,,9.06,9.96,asr,96,9.06,9.96
 09181-s005,S001,cheayrt shoh neemayd clashtyn meeryn sy ghaelg ass jamys jeheiney as ass claare ny gael,"Cheayrt shoh, neemayd clashtyn meeryn sy Ghaelg ass Jamys Jeheiney as ass Claare ny Gael.","This time, we will hear pieces in Manx from James Friday and from Claare ny Gael (The Manx Language Programme).",,10.05,15.57,asr,96,10.05,15.57
 09181-s006,S001,myr shoh hoshiaght shoh dooin dooinney quaiyl as jamys jeheiney claare vees goll er jalloo eddyr rugby shee as radio vannin,"Myr shoh, hoshiaght shoh dooin dooinney quaiyl as Jamys Jeheiney Claare vees goll er jalloo eddyr rugby Shee as Radio Vannin,","So, first here for us is a courting man and James Friday a programme that will be on a picture between Rugby Union and Manx Radio,",,15.99,22.77,asr,92,15.99,22.77
@@ -62,8 +61,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09181-s061,S002,cha nel aundyryn erbee ayn agh bee fys eu dy ren shiu cosney gamman er jamys jeheiney,"Cha nel aundyryn erbee ayn, agh bee fys eu dy ren shiu cosney gamman er Jamys Jeheiney","There are no awards, but you'll know that you won a game on James on Friday",,279.26,285.11,asr,97,279.26,285.11
 09181-s062,S002,oon,oon.,nail.,,287.19,287.85,asr,50,287.19,287.85
 09181-s063,S002,nagh veagh shen yindyssagh,Nagh veagh shen yindyssagh.,Wouldn't that be wonderful.,,289.02,290.61,asr,84,289.02,290.61
-09181-s064,S310,ta shiu geaishtagh rish jamys,Ta shiu geaishtagh rish Jamys,You are listening to James,,291.18,292.38,asr,73,291.18,292.38
-09181-s065,S310,jaman,Jaman.,Old Manxman.,,293.61,293.79,asr,9,293.61,293.79
+09181-s064,Music,,,,,291.18,293.79,asr,,291.18,293.79
 09181-s066,S002,ta shiu geaishtagh rish jamys jeheiney,Ta shiu geaishtagh rish Jamys Jeheiney.,You are listening to James on Friday.,,294.10,295.66,asr,96,294.10,295.66
 09181-s067,S002,as erlhiams dy vel eh traa son gamman,As erlhiams dy vel eh traa son gamman.,And I think it's time for a game.,,295.69,297.70,asr,94,295.69,297.70
 09181-s068,S002,lhig dooin cloie gamman enmyssit kianglaghyn kiaullee ayns shegin diu ginsh dou cre yn chiangley eddyr tree arraneyn,Lhig dooin cloie gamman enmyssit kianglaghyn kiaullee ayns shegin diu ginsh dou cre yn chiangley eddyr tree arraneyn.,Let's play a game called musical harmony in which you must tell me what the harmony between three songs is.,,298.30,306.07,asr,95,298.30,306.07
@@ -74,8 +72,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09181-s073,S002,fakin dy row shen red beg doillee ta mee er nyannoo er red beg saaseyn,"Fakin dy row shen red beg doillee, ta mee er nyannoo er red beg saaseyn.","Seeing that that was a little difficult, I have done it on a few measures.",,323.18,326.66,asr,94,323.18,326.66
 09181-s074,S002,shoh yn chied arrane,Shoh yn chied arrane,This is the first song,,327.41,328.40,asr,96,327.41,328.40
 09181-s075,S002,er,er.,on him.,,329.51,330.41,asr,74,329.51,330.41
-09181-s076,S245,cha nel,Cha nel,it isn't,,330.90,331.89,asr,15,330.90,331.89
-09181-s077,S310,eh,Eh.,Him.,,332.50,332.59,asr,22,332.50,332.59
+09181-s076,Music,,,,,330.90,332.59,asr,,330.90,332.59
 09181-s078,S002,as shen yn chied arrane ayns un ghamman ain,As shen yn chied arrane ayns un ghamman ain.,And that's the first song in one of our games.,,344.57,347.15,asr,96,344.57,347.15
 09181-s079,S002,kianglaghyn kiaullee yn chiaghtin shoh,Kianglaghyn kiaullee yn chiaghtin shoh.,Musical commitments this week.,,347.30,349.07,asr,96,347.30,349.07
 09181-s080,S002,shen na king coayl as va christmas song nish,Shen na king coayl as va Christmas Song Nish.,That was a lost end and Christmas Song was now.,,350.18,354.74,asr,90,350.18,354.74
@@ -84,10 +81,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09181-s083,S002,nish,nish.,now.,,366.86,367.12,asr,96,366.86,367.12
 09181-s084,S002,lhig dou dyn jummal traa erbee as hig yn clashtyn,Lhig dou dyn jummal traa erbee as hig yn clashtyn,Let me not waste any time and the hearing will come,,367.45,370.88,asr,84,367.45,370.88
 09181-s085,S002,y raa er,y raa er.,the saying on it.,,372.80,374.32,asr,77,372.80,374.32
-09181-s086,S245,So this is Christmas,So this is Christmas,,en,374.51,376.19,asr,,374.51,376.19
-09181-s087,S245,And what have you done?,And what have you done?,,en,379.36,381.07,asr,,379.36,381.07
-09181-s088,S245,bee,Bee,food,,390.43,390.52,asr,22,390.43,390.52
-09181-s089,S245,yn sollys as christmas,yn sollys as Christmas,the light and Christmas,,393.97,395.80,asr,34,393.97,395.80
+09181-s086,Music,,,,,374.51,395.80,asr,,374.51,395.80
 09181-s090,S002,happy christmas boirit er ny nah arrane ayns un ghamman ain,Happy Christmas boirit er ny nah arrane ayns un ghamman ain.,Happy Christmas bothered on the second song in one of our games.,,398.80,404.05,asr,87,398.80,404.05
 09181-s091,S002,kianglaghyn kiaullee yn chiaghtin shoh nish my vees fys eu cre yn chiangley eddyr ny raaghyn shen liorish john lennon yn kiaulleyder,"Kianglaghyn kiaullee yn chiaghtin shoh nish, my vees fys eu cre yn chiangley eddyr ny raaghyn shen liorish John Lennon, yn kiaulleyder","Music links this week now, if you will know what the connection is between those sayings by John Lennon, the musician",,404.05,412.72,asr,95,404.05,412.72
 09181-s092,S002,hostynagh v'ayns y phossan dy beetys as yn arrane elley liorish coayl er naa,"Hostynagh v'ayns y phossan dy beetys as yn arrane elley liorish coayl er naa,","An Englishman who was in the group of beetles and the other song by lost on him,",,413.21,420.38,asr,95,413.21,420.38
@@ -112,7 +106,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09181-s111,S002,yn villey shinney syn oarpey,Yn villey shinney syn Oarpey.,The oldest tree in Europe.,,502.04,505.04,asr,94,502.04,505.04
 09181-s112,S002,well my vees fys eu cre'n cheer ayn ta shen cur fys dooin er y duillag fistard ain,"Well, my vees fys eu cre'n cheer ayn ta shen, cur fys dooin er y duillag fistard ain.","Well, if you will know which country that is in, let us know on our Fistard page.",,505.89,511.26,asr,94,505.89,511.26
 09181-s113,S002,nish ta shiu geaishtagh rish jamys jeheiney,"Nish, ta shiu geaishtagh rish Jamys Jeheiney","Now, you are listening to James Friday",,511.95,515.46,asr,97,511.95,515.46
-09181-s114,S310,er radio vannin,Er Radio Vannin,On Manx Radio,,515.80,516.52,asr,93,515.80,516.52
+09181-s114,Music,,,,,515.80,516.52,asr,,515.80,516.52
 09181-s115,S002,as ta shin play y ghamman cheer ayn,As ta shin play y ghamman cheer ayn.,And we are playing the country game in it.,,520.61,523.13,asr,93,520.61,523.13
 09181-s116,S002,shegin diu ginsh dou cre'n cheer mychione ta mee loayrt,Shegin diu ginsh dou cre'n cheer mychione ta mee loayrt,You must tell me which country I'm talking about,,524.72,527.63,asr,97,524.72,527.63
 09181-s117,S002,veih ny tree leeidyn,veih ny tree leeidyn.,from the three directions.,,528.34,529.93,asr,83,528.34,529.93
@@ -143,12 +137,12 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09181-s142,S002,well er lhiam's ec traa son yn arrane sjerree ayns y ghamman ain kianglaghyn kiaullee,"Well, er lhiam's ec traa son yn arrane sjerree ayns y ghamman ain kianglaghyn kiaullee.","Well, I think it's time for the last song in our game of musical laces.",,631.52,636.92,asr,92,631.52,636.92
 09181-s143,S002,cre yn chiangley eddyr shoh as ny harraneyn elley,Cre yn chiangley eddyr shoh as ny harraneyn elley?,What's the connection between this and the other songs?,,637.52,640.70,asr,94,637.52,640.70
 09181-s144,S002,cur fys dooin er y raa,Cur fys dooin er y raa,Let us know the saying.,,641.24,643.70,asr,97,641.24,643.70
-09181-s145,S310,tree,Tree.,Three in number.,,644.76,645.00,asr,61,644.76,645.00
+09181-s145,Music,,,,,644.76,645.00,asr,,644.76,645.00
 09181-s146,S002,lhig dooin jus cur cooinaghtyn dooin reesht er ny harraneyn elley,Lhig dooin jus cur cooinaghtyn dooin reesht er ny harraneyn elley.,Let's just remind ourselves again of the other songs.,,682.15,688.12,asr,94,682.15,688.12
 09181-s147,S002,so va shoh yn chied arrane,So va shoh yn chied arrane.,So this was the first song.,,688.87,690.67,asr,88,688.87,690.67
 09181-s148,S002,The Christmas song by Nat King Cole.,The Christmas song by Nat King Cole.,,en,694.12,697.69,asr,,694.12,697.69
 09181-s149,S002,earroo jees,Earroo jees.,Number two.,,700.09,700.96,asr,71,700.09,700.96
-09181-s150,S245,So this is Christmas,So this is Christmas,,en,701.13,702.60,asr,,701.13,702.60
+09181-s150,Music,,,,,701.13,702.60,asr,,701.13,702.60
 09181-s151,S002,ta happee christmas woa is over liorish john laanyn as yiow know as ta plastagh goll noo bayrn aggle,"Ta happee Christmas Woa is over liorish John Laanyn, as yiow know, as ta plastagh goll Noo bayrn aggle.","A merry Christmas is over by John Laanyn, and you'll get to know, that plastic goes a dreadful way.",,702.89,712.01,asr,80,702.89,712.01
 09181-s152,S002,as myr shen rish bunnys,"As myr shen rish bunnys,","And so nearly,",,713.39,715.23,asr,89,713.39,715.23
 09181-s153,S002,lane liurid jehn arrane,lane liurid jehn arrane.,full length of a song.,,717.29,718.91,asr,76,717.29,718.91
@@ -346,7 +340,4 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09181-s345,S001,she bee eh mysh shiaght,She bee eh mysh shiaght.,"Yes, it will be about seven.",,1631.95,1633.09,asr,89,1631.95,1633.09
 09181-s346,S001,beeym paart elley jeh chyndaays sy ghaelg jeh dracula liorish bram stoker,Beeym paart elley jeh chyndaays sy Ghaelg jeh Dracula liorish Bram Stoker.,I will be another part of the Manx translation of Bram Stoker's Dracula.,,1633.09,1638.37,asr,96,1633.09,1638.37
 09181-s347,S001,woish abbyr shen reesht cheayrt shoh as myr shoh slane lhiu,"Woish abbyr shen reesht cheayrt shoh, as myr shoh slane lhiu","From him say that again this time, and thus complete",,1639.85,1643.06,asr,91,1639.85,1643.06
-09181-s348,S310,eh,Eh.,Him.,,1649.67,1649.82,asr,27,1649.67,1649.82
-09181-s349,Music,,,,,1652.36,1677.41,asr,,1652.36,1677.41
-09181-s354,S310,logh bee ayns shoh,Logh bee ayns shoh.,There will be a lake here.,,1678.73,1679.90,asr,50,1678.73,1679.90
-09181-s355,Music,,,,,1680.72,1681.68,asr,,1680.72,1681.68
+09181-s348,Music,,,,,1649.67,1681.68,asr,,1649.67,1681.68

@@ -1,7 +1,7 @@
 Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
 09364-s001,S001,Manx Radio Podcasts.,Manx Radio Podcasts.,,en,0.09,1.83,asr,,0.09,1.83
 09364-s002,S001,powered by shure,Powered by Shure.,T'eh goll dys y traa.,mixed,2.04,3.00,asr,,2.04,3.00
-09364-s003,S311,seshoonyn ashoon radio vannin,Seshoonyn Ashoon Radio Vannin.,Manx Radio Isle of Man sessions.,,8.36,12.41,asr,38,8.36,12.41
+09364-s003,Music,,,,,8.36,12.41,asr,,8.36,12.41
 09364-s004,S001,ga dy nee abbyr shen reesht ta shoh ta shin erash gys yn shenn arraneyder kiaull cheerey shen slieau biggin,"Ga dy nee abbyr shen reesht, ta shoh ta shin erash gys yn shenn arraneyder Kiaull cheerey shen slieau biggin.","Although say that again, here we are back to the old country music singer that little mountain.",,14.04,21.18,asr,81,14.04,21.18
 09364-s005,S001,ta shiaght laa er jeet gy jerrey,Ta shiaght laa er jeet gy jerrey.,Seven days have come to an end.,,22.29,24.03,asr,32,22.29,24.03
 09364-s006,S001,va shin jerkal rish daa chlaare elley foast agh va feme er jannoo ymmyd jeh'n traa,"Va shin jerkal rish daa chlaare elley foast, agh va feme er jannoo ymmyd jeh'n traa","We were still looking forward to two more programmes, but the time was up for debate.",,24.60,29.55,asr,32,24.60,29.55
@@ -81,7 +81,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09364-s080,S001,lurg paart dy hraa haink dooinney shiar ren fakin ee as v'eh smooinaghtyn dy row ee jannoo red ennagh olk ayns rouyr dy gheddyn ny nappinyn,"Lurg paart dy hraa haink dooinney shiar ren fakin ee, as v'eh smooinaghtyn dy row ee jannoo red ennagh olk ayns rouyr dy gheddyn ny nappinyn.","After some time an eastern man came who saw her, and he was thinking that she was doing something bad in too much to get the turnips.",,411.93,420.03,asr,90,411.93,420.03
 09364-s081,S001,myr shoh ren ee roie dy tappee stiagh sy valley beg cheerey as dooyrt eh rish y phesson,"Myr shoh ren ee roie dy tappee stiagh sy valley beg cheerey, as dooyrt eh rish y phesson.","So she ran hastily into the village, and said to the parson,",,420.82,426.10,asr,95,420.82,426.10
 09364-s082,S001,o phesson ta drogh chretoor ennagh reuyrey sy vagher ayd dy naboonyn,"O Phesson, Ta drogh chretoor ennagh reuyrey sy vagher ayd dy naboonyn.","O, Pesson, there is some evil creature roaming in the field of your neighbours.",,426.40,431.14,asr,92,426.40,431.14
-09364-s083,S311,Oh,Oh,,en,432.21,432.39,asr,,432.21,432.39
+09364-s083,Music,,,,,432.21,432.39,asr,,432.21,432.39
 09364-s084,S001,cha nee dreggyr y phesson ta casmaghagh aym cha noddym eebyrt ersooyl eh,"Cha nee, dreggyr y Phesson, ta casmaghagh aym, Cha noddym eebyrt ersooyl eh.","No, answered the Pesson, I have a curse, I cannot drive him away.",,432.54,438.06,asr,89,432.54,438.06
 09364-s085,S001,as ren yn dooinney chebbal chelleeragh dy chur lesh eh er e ghreeym as shen myr ren eh,"As ren yn dooinney chebbal chelleeragh dy chur lesh eh er e ghreeym, as shen myr ren eh",And the man made haste to carry him upon his back; and so he did.,,439.30,444.43,asr,96,439.30,444.43
 09364-s086,S001,coyrt myr v'ad roshtyn y magher jirree keayrt as v'ee ny shassoo seose dy jeeragh,"coyrt myr v'ad roshtyn y magher jirree keayrt, as v'ee ny shassoo seose dy jeeragh.","putting as they were reaching the field she said once, and she was standing up straight.",,445.63,450.98,asr,88,445.63,450.98
@@ -214,8 +214,4 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09364-s213,S001,yn chied laa jeig jerrey fouyir nuy cheead jeig tree feed as jeih yn chied chlaare sy ghaelg er radio vannin,"Yn chied laa jeig Jerrey Fouyir, nuy cheead jeig tree feed as jeih yn chied chlaare sy Ghaelg er Radio Vannin,","The eleventh of October, nineteen hundred and ninety-nine, the first programme in Manx on Manx Radio,",,1096.48,1103.65,asr,97,1096.48,1103.65
 09364-s214,S001,as shen eh y cheayrt shoh myr shoh veih abbyr shen reesht,"As shen eh y cheayrt shoh, myr shoh veih Abbyr shen reesht.","And that is it this time, thus from Say that again.",,1104.82,1108.30,asr,95,1104.82,1108.30
 09364-s215,S001,slane ayd,Slane ayd.,Farewell.,,1108.75,1109.32,asr,97,1108.75,1109.32
-09364-s216,S311,"Session and action,","Session and action,",,en,1109.91,1110.75,asr,,1109.91,1110.75
-09364-s217,S311,radio fun and,radio fun and,,en,1111.83,1112.19,asr,,1111.83,1112.19
-09364-s218,Music,,,,,1115.33,1140.38,asr,,1115.33,1140.38
-09364-s225,S311,logh bee ayns shoh,Logh bee ayns shoh.,There will be a lake here.,,1141.69,1142.86,asr,43,1141.69,1142.86
-09364-s226,Music,,,,,1143.67,1144.63,asr,,1143.67,1144.63
+09364-s216,Music,,,,,1109.91,1144.63,asr,,1109.91,1144.63

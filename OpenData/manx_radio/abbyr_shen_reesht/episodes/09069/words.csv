@@ -3118,8 +3118,6 @@ line,idx,word,start,end,status,confidence
 429,13,ayns,1767.33,1767.57,aligned,97
 429,14,traa,1767.57,1767.81,aligned,96
 429,15,gerrid,1767.81,1768.17,aligned,95
-430,0,paart,1771.14,1771.44,aligned,31
-430,1,dy,1771.44,1771.50,aligned,15
 431,0,my,1773.40,1773.55,aligned,95
 431,1,ta,1773.55,1773.67,aligned,97
 431,2,crackan,1773.67,1774.18,aligned,67
@@ -3147,10 +3145,6 @@ line,idx,word,start,end,status,confidence
 432,11,feayr,1784.10,1784.49,aligned,93
 432,12,sterrymagh,1784.58,1785.30,aligned,95
 433,0,nee,1785.81,1786.11,aligned,88
-434,0,stationyn,1791.50,1792.16,aligned,8
-434,1,adsyn,1793.15,1793.42,aligned,24
-434,2,radio,1794.35,1794.68,aligned,35
-434,3,vannin,1795.43,1795.64,aligned,31
 435,0,goll,1796.54,1796.75,aligned,63
 435,1,as,1796.75,1796.93,aligned,82
 435,2,gaccan,1796.93,1797.53,aligned,47
@@ -4489,4 +4483,3 @@ line,idx,word,start,end,status,confidence
 575,2,reesht,2387.87,2388.26,aligned,96
 575,3,slane,2388.41,2388.77,aligned,96
 575,4,lhiu,2388.77,2388.98,aligned,96
-577,0,oc,2437.09,2437.16,aligned,17

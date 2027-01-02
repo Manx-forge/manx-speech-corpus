@@ -5,7 +5,6 @@ line,idx,word,start,end,status,confidence
 0,3,powered,2.04,2.40,aligned,
 0,4,by,2.43,2.67,aligned,
 0,5,Shure.,2.67,3.00,aligned,
-1,0,yn,20.46,20.52,aligned,22
 2,0,shoh,22.88,23.12,aligned,79
 2,1,diu,23.12,23.33,aligned,81
 2,2,abbyr,23.48,23.72,aligned,96
@@ -91,9 +90,6 @@ line,idx,word,start,end,status,confidence
 8,12,sy,52.87,53.05,aligned,94
 8,13,lessoon,53.05,53.50,aligned,96
 8,14,echey,53.50,53.80,aligned,97
-9,0,goll,54.47,54.71,aligned,75
-9,1,as,54.71,54.86,aligned,82
-9,2,gaccan,54.86,55.37,aligned,70
 10,0,jeeaghyn,62.17,62.74,aligned,76
 10,1,er,62.74,62.98,aligned,83
 10,2,ny,62.98,63.13,aligned,83
@@ -161,13 +157,6 @@ line,idx,word,start,end,status,confidence
 24,2,cosney,96.00,96.78,aligned,95
 24,3,barriaght,97.23,97.74,aligned,51
 24,4,reeshtagh,97.83,98.40,aligned,76
-25,0,Session,106.67,107.24,aligned,
-25,1,and,107.24,107.33,aligned,
-25,2,"action,",108.14,108.35,aligned,
-25,3,"ready,",109.13,109.40,aligned,
-25,4,"go,",109.49,109.61,aligned,
-25,5,fun,109.61,109.73,aligned,
-25,6,and,109.73,109.85,aligned,
 26,0,goll,111.69,111.90,aligned,86
 26,1,as,111.90,112.08,aligned,94
 26,2,gaccan,112.08,112.68,aligned,82
@@ -1644,9 +1633,3 @@ line,idx,word,start,end,status,confidence
 160,4,shoh,777.59,777.92,aligned,97
 160,5,slane,778.04,778.40,aligned,96
 160,6,lhiu,778.40,778.64,aligned,91
-161,0,Stationyn.,779.35,779.98,aligned,
-162,0,nah,780.97,781.09,aligned,23
-162,1,shenn,781.09,781.39,aligned,14
-162,2,radio,781.90,782.53,aligned,50
-162,3,vannin,782.53,782.80,aligned,44
-164,0,oc,812.22,812.34,aligned,21

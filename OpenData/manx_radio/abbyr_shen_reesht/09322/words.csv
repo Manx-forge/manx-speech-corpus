@@ -5,12 +5,6 @@ line,idx,word,start,end,status,confidence
 1,0,powered,2.04,2.40,aligned,
 1,1,by,2.43,2.67,aligned,
 1,2,shure,2.67,3.00,aligned,
-2,0,stashoonyn,3.45,4.11,aligned,49
-2,1,nah,4.50,4.65,aligned,45
-2,2,shenn,6.30,6.45,aligned,30
-2,3,rheynn,6.45,6.66,aligned,33
-2,4,goll,6.66,6.78,aligned,64
-2,5,bayrnane,8.01,8.28,aligned,25
 3,0,ve,9.26,9.38,aligned,44
 3,1,sy,9.56,9.74,aligned,97
 3,2,ghaelg,9.74,10.16,aligned,96
@@ -37,9 +31,6 @@ line,idx,word,start,end,status,confidence
 4,10,kiaull,19.43,19.76,aligned,96
 4,11,as,19.76,19.91,aligned,97
 4,12,cooish,19.91,20.36,aligned,96
-5,0,geaishtagh,24.95,25.55,aligned,88
-5,1,rish,25.55,25.73,aligned,92
-5,2,kiaull,25.73,26.06,aligned,65
 6,0,fastyr,31.62,31.92,aligned,96
 6,1,mie,31.92,32.34,aligned,97
 6,2,failt,32.82,33.09,aligned,96
@@ -182,8 +173,6 @@ line,idx,word,start,end,status,confidence
 24,0,shoh,104.65,105.10,aligned,97
 24,1,lurg,105.40,105.58,aligned,90
 24,2,club,105.58,105.88,aligned,52
-25,0,kiaull,106.51,106.81,aligned,52
-25,1,as,106.81,106.87,aligned,37
 26,0,shen,107.80,108.10,aligned,96
 26,1,foast,108.25,108.70,aligned,96
 26,2,moon,108.70,109.12,aligned,96
@@ -3250,7 +3239,3 @@ line,idx,word,start,end,status,confidence
 316,8,reesht,1623.30,1623.72,aligned,97
 317,0,slane,1624.08,1624.32,aligned,91
 317,1,lhiat,1624.32,1624.62,aligned,91
-319,0,logh,1671.09,1671.21,aligned,17
-319,1,bee,1671.75,1671.90,aligned,28
-319,2,ayns,1672.11,1672.35,aligned,57
-319,3,shoh,1672.35,1672.50,aligned,57

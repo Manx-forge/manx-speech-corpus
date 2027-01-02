@@ -459,10 +459,6 @@ line,idx,word,start,end,status,confidence
 35,5,ta,211.63,211.84,aligned,97
 35,6,shin,211.84,212.11,aligned,97
 35,7,bio,212.11,212.50,aligned,97
-36,0,stationyn,217.97,218.63,aligned,18
-36,1,ashoon,218.63,218.81,aligned,32
-36,2,radio,220.64,221.15,aligned,33
-36,3,vannin,221.90,222.08,aligned,41
 37,0,goll,223.00,223.21,aligned,91
 37,1,as,223.21,223.39,aligned,97
 37,2,gaccan,223.39,223.99,aligned,88
@@ -1811,12 +1807,3 @@ line,idx,word,start,end,status,confidence
 172,2,shoh,823.46,823.85,aligned,97
 172,3,slane,824.09,824.54,aligned,97
 172,4,oo,824.54,824.78,aligned,69
-173,0,seshoon,825.52,826.10,aligned,18
-173,1,yn,826.10,826.15,aligned,24
-173,2,ashoon,826.15,826.34,aligned,20
-174,0,radio,828.11,828.71,aligned,54
-174,1,vannin,828.71,828.98,aligned,52
-176,0,logh,856.87,856.99,aligned,20
-176,1,bee,856.99,857.08,aligned,54
-176,2,ayns,857.65,857.86,aligned,53
-176,3,shoh,858.85,858.97,aligned,53

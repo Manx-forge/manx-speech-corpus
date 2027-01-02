@@ -5,7 +5,6 @@ line,idx,word,start,end,status,confidence
 1,0,powered,2.04,2.40,aligned,
 1,1,by,2.43,2.67,aligned,
 1,2,shure,2.67,3.00,aligned,
-2,0,eh,9.49,9.64,aligned,33
 3,0,abbyr,12.99,13.20,aligned,93
 3,1,shen,13.29,13.50,aligned,96
 3,2,reesht,13.50,13.77,aligned,95
@@ -20,12 +19,6 @@ line,idx,word,start,end,status,confidence
 4,8,marish,18.75,19.08,aligned,96
 4,9,dooinney,19.08,19.47,aligned,70
 4,10,quaiyl,19.47,19.86,aligned,93
-5,0,ta,20.27,20.33,aligned,71
-5,1,shiu,20.33,20.51,aligned,74
-5,2,geaishtagh,20.51,21.14,aligned,87
-5,3,rish,21.14,21.32,aligned,91
-5,4,kiaull,21.32,21.62,aligned,83
-5,5,as,21.62,21.68,aligned,87
 6,0,fastyr,28.30,28.63,aligned,96
 6,1,mie,28.63,29.17,aligned,96
 6,2,as,29.77,30.07,aligned,97
@@ -640,7 +633,6 @@ line,idx,word,start,end,status,confidence
 81,15,foast,357.88,358.39,aligned,97
 82,0,fodmayd,360.09,360.42,aligned,72
 82,1,treishteil,360.48,361.17,aligned,91
-83,0,well,362.44,362.77,aligned,96
 84,0,but,362.59,362.77,aligned,81
 84,1,nish,362.89,363.43,aligned,97
 84,2,ta,364.03,364.18,aligned,89
@@ -1344,8 +1336,6 @@ line,idx,word,start,end,status,confidence
 167,14,cheet,764.60,764.78,aligned,73
 167,15,back,764.78,765.44,aligned,48
 168,0,veih,766.59,766.95,aligned,93
-169,0,yn,767.14,767.32,aligned,96
-169,1,corran,767.32,767.77,aligned,41
 170,0,the,767.58,767.70,aligned,24
 170,1,red,769.05,769.26,aligned,95
 170,2,elley,769.35,769.65,aligned,94
@@ -2409,7 +2399,6 @@ line,idx,word,start,end,status,confidence
 277,1,dooyrt,1324.29,1324.65,aligned,95
 277,2,with,1324.65,1324.92,aligned,92
 277,3,lhing,1324.92,1325.19,aligned,42
-278,0,agh,1324.06,1324.18,aligned,16
 279,0,faag,1326.03,1326.54,aligned,97
 279,1,shiu,1326.54,1326.81,aligned,96
 279,2,ayns,1326.81,1327.08,aligned,94
@@ -3623,7 +3612,3 @@ line,idx,word,start,end,status,confidence
 382,11,reesht,1863.23,1863.62,aligned,97
 383,0,slane,1863.95,1864.37,aligned,97
 383,1,ayd,1864.37,1864.58,aligned,96
-385,0,logh,1896.64,1896.76,aligned,14
-385,1,bee,1897.33,1897.48,aligned,34
-385,2,ayns,1897.69,1897.93,aligned,49
-385,3,shoh,1897.93,1898.08,aligned,49

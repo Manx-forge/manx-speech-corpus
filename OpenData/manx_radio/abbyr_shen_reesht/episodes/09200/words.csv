@@ -5,10 +5,6 @@ line,idx,word,start,end,status,confidence
 1,0,powered,2.07,2.46,aligned,
 1,1,by,2.49,2.73,aligned,
 1,2,shure,2.73,3.03,aligned,
-2,0,seshoon,3.49,4.12,aligned,49
-2,1,adsyn,5.11,5.41,aligned,13
-2,2,radio,5.80,6.16,aligned,53
-2,3,vannin,6.37,6.55,aligned,51
 3,0,shoh,9.58,9.76,aligned,96
 3,1,diu,9.76,9.97,aligned,97
 3,2,reesht,9.97,10.24,aligned,96
@@ -315,9 +311,6 @@ line,idx,word,start,end,status,confidence
 50,1,aym,178.84,179.26,aligned,83
 51,0,yn,179.80,179.95,aligned,70
 51,1,ram,180.31,180.64,aligned,97
-52,0,ta,181.94,182.00,aligned,19
-52,1,shen,182.00,182.18,aligned,53
-52,2,yn,182.63,182.90,aligned,24
 53,0,yn,182.61,182.97,aligned,52
 53,1,chenn,185.73,186.24,aligned,79
 53,2,lhieggan,186.33,187.11,aligned,57
@@ -589,7 +582,6 @@ line,idx,word,start,end,status,confidence
 90,0,It's,328.63,328.75,aligned,
 90,1,Spotify.,328.75,329.17,aligned,
 91,0,veg,328.94,329.33,aligned,25
-92,0,Huh.,330.82,331.00,aligned,
 93,0,fys,332.20,332.44,aligned,83
 93,1,as,333.13,333.46,aligned,97
 93,2,bwooise,333.55,333.94,aligned,96
@@ -787,10 +779,6 @@ line,idx,word,start,end,status,confidence
 109,10,ayns,433.50,433.80,aligned,96
 109,11,ellan,433.86,434.25,aligned,96
 109,12,vannin,434.25,434.70,aligned,95
-110,0,stationyn,440.31,440.91,aligned,11
-110,1,ashoon,440.91,441.09,aligned,47
-110,2,radio,442.95,443.46,aligned,15
-110,3,vannin,444.21,444.42,aligned,36
 111,0,goll,445.31,445.52,aligned,92
 111,1,as,445.52,445.70,aligned,95
 111,2,gaccan,445.70,446.30,aligned,91
@@ -2243,12 +2231,3 @@ line,idx,word,start,end,status,confidence
 234,9,shoh,1063.96,1064.33,aligned,97
 234,10,slane,1064.54,1065.05,aligned,97
 234,11,oo,1065.05,1065.29,aligned,72
-235,0,seshoon,1069.10,1069.37,aligned,33
-235,1,yn,1069.37,1069.42,aligned,42
-235,2,ashoon,1069.42,1069.61,aligned,51
-235,3,radio,1069.61,1069.82,aligned,53
-235,4,bayrnane,1069.82,1070.06,aligned,8
-237,0,logh,1101.02,1101.13,aligned,13
-237,1,bee,1101.13,1101.22,aligned,29
-237,2,ayns,1101.88,1102.04,aligned,57
-237,3,shoh,1102.04,1102.18,aligned,57

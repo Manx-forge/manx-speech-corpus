@@ -1,7 +1,7 @@
 Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
 09325-s001,S001,Manx Radio Podcasts.,Manx Radio Podcasts.,,en,0.09,1.83,asr,,0.09,1.83
 09325-s002,S001,powered by shure,Powered by Shure.,T'eh goll dys y traa.,mixed,2.04,3.00,asr,,2.04,3.00
-09325-s003,S319,eh,Eh.,Him.,,9.50,9.65,asr,42,9.50,9.65
+09325-s003,Music,,,,,9.50,9.65,asr,,9.50,9.65
 09325-s004,S001,shoh dhyt abbyr shen reesht,"Shoh dhyt, abbyr shen reesht.","Here's to you, say that again.",,12.35,14.09,asr,88,12.35,14.09
 09325-s005,S001,shoh dhyt shiaght laa fastyr jerdein,Shoh dhyt shiaght laa fastyr Jerdein,Here's to you seven days Thursday afternoon,,14.68,17.32,asr,96,14.68,17.32
 09325-s006,S001,offisher sy cheshaght chaggee ghoaldagh,Offisher sy Cheshaght Chaggee Ghoaldagh.,Officer in the British Army.,,23.18,25.49,asr,82,23.18,25.49
@@ -30,7 +30,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09325-s029,S319,shiaght,Shiaght,seven,,185.47,185.86,asr,78,185.47,185.86
 09325-s030,S001,v'ad ooilley y sarey fastyr jeheiney agh va'n claare kiaull as cooish ry chlashtyn as myr shoh shoh dhyt ny cooishyn as sy chlaare shen,"V'ad ooilley y sarey, fastyr Jeheiney, agh va'n claare kiaull as cooish ry chlashtyn, as myr shoh shoh dhyt ny cooishyn, as sy chlaare shen","They were all the command, Friday afternoon, but the programme of music and a talk was to be heard, and thus for you the topics, and in that programme",,187.92,197.04,asr,91,187.92,197.04
 09325-s031,S319,ta shiu geaishtagh rish,Ta shiu geaishtagh rish,You are listening to it,,197.66,199.04,asr,66,197.66,199.04
-09325-s032,S001,kiaull,Kiaull.,Musical accompaniment.,,199.12,199.43,asr,12,199.12,199.43
+09325-s032,Music,,,,,199.12,199.43,asr,,199.12,199.43
 09325-s033,S001,fastyr mie as by vie lhiam uss oltaghey gys yn claare shoh kiaull as cooish as mish ayns shoh son dooinney whaiyll vees y seyragh y cheayrt shoh,"Fastyr mie, as by vie lhiam uss oltaghey gys yn claare shoh, Kiaull as cooish, as mish ayns shoh son dooinney whaiyll vees y seyragh y cheayrt shoh.","Good evening, and I would like to welcome you to this programme, Music and Discourse, with me here for a courting man who will be the host this time.",,205.39,214.42,asr,92,205.39,214.42
 09325-s034,S001,fastyr jiu jeheiney yn chiarroo laa jeig mee houney,"Fastyr jiu Jeheiney, yn chiarroo laa jeig Mee Houney,","This Friday afternoon, the fourteenth of November,",,214.51,218.26,asr,97,214.51,218.26
 09325-s035,S001,as myr shoh hooin roin as shoh paart dy chiaull veih possan kiaullee vayns shoh son yn chruinnaght mleeaney ass y vretyn as t'ad enmyssit abbanck,"as myr shoh hooin roin, As shoh paart dy chiaull veih possan kiaullee vayns shoh son yn Chruinnaght mleeaney ass y Vretyn, as t'ad enmyssit Abbanck","And here is some music from a group of musicians from here for this year's Crunch from the Isle of Man, and they are called Abbanck",,218.80,228.43,asr,93,218.80,228.43
@@ -381,7 +381,4 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09325-s380,S001,agh haink kuse jeh ny skeealyn dy ve jeant ayns aght s'meney ny sanmee va geddyn rea rish paart jeh'n raghlid v'ayn dou y neughennallys as dy jarroo baase,"agh haink kuse jeh ny skeealyn dy ve jeant ayns aght s'meney ny sanmee va geddyn rea rish paart jeh'n raghlid v'ayn dou y neughennallys, As dy jarroo, baase,","but some of the stories came to be done in a more delicate way than before that was getting rid of some of the danger there was to me, the unhappiness, and indeed, death,",,2020.58,2030.45,asr,93,2020.58,2030.45
 09325-s381,S001,as syn aght shen ta dy mennick ry akin myr skeeal bunneydagh son phanto ain,As syn aght shen ta dy mennick ry akin myr skeeal bunneydagh son phanto ain.,And in that way it is often seen as an original story for our pantheon.,,2030.93,2034.86,asr,91,2030.93,2034.86
 09325-s382,S001,ansherbee shen eh nish veih abbyr shen reesht as myr shoh slane ayd,"Ansherbee, shen eh nish veih abbyr shen reesht, as myr shoh slane ayd.","Anyway, that's it now from saying that again, and thus you are whole.",,2035.49,2039.57,asr,95,2035.49,2039.57
-09325-s383,S319,sesshoonyn ashoon radio vannin,Sesshoonyn ashoon Radio Vannin.,Manx Radio's nationwide sessions.,,2039.93,2043.41,asr,29,2039.93,2043.41
-09325-s384,Music,,,,,2044.86,2069.91,asr,,2044.86,2069.91
-09325-s391,S319,logh bee ayns shoh,Logh bee ayns shoh.,There will be a lake here.,,2071.21,2072.38,asr,43,2071.21,2072.38
-09325-s392,Music,,,,,2073.18,2074.14,asr,,2073.18,2074.14
+09325-s383,Music,,,,,2039.93,2074.14,asr,,2039.93,2074.14

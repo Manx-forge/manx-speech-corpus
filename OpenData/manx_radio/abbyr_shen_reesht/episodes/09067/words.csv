@@ -5,10 +5,6 @@ line,idx,word,start,end,status,confidence
 1,0,powered,2.04,2.40,aligned,
 1,1,by,2.43,2.67,aligned,
 1,2,shure,2.67,3.00,aligned,
-2,0,seshoon,3.44,4.01,aligned,25
-2,1,nashoon,5.03,5.33,aligned,11
-2,2,radio,5.72,6.14,aligned,50
-2,3,vannin,6.14,6.32,aligned,48
 3,0,hooin,9.55,9.82,aligned,74
 3,1,roin,9.82,10.21,aligned,80
 3,2,reesht,10.21,10.66,aligned,96
@@ -2445,7 +2441,6 @@ line,idx,word,start,end,status,confidence
 349,4,pyshooney,1472.78,1473.44,aligned,94
 349,5,ny,1474.07,1474.19,aligned,97
 349,6,noidyn,1474.19,1474.79,aligned,94
-350,0,Again.,1475.25,1475.49,aligned,
 351,0,as,1477.32,1477.71,aligned,96
 351,1,cre,1477.71,1478.04,aligned,79
 351,2,ta,1478.64,1478.88,aligned,90
@@ -3084,12 +3079,6 @@ line,idx,word,start,end,status,confidence
 423,3,ayns,1789.80,1789.95,aligned,97
 423,4,y,1789.95,1789.98,aligned,98
 423,5,sheear,1789.98,1790.43,aligned,96
-424,0,Session,1796.14,1796.65,aligned,
-424,1,and,1797.70,1797.82,aligned,
-424,2,"action,",1797.82,1798.06,aligned,
-424,3,radio,1798.81,1799.08,aligned,
-424,4,fun,1799.08,1799.17,aligned,
-424,5,and...,1799.17,1799.29,aligned,
 425,0,goll,1801.18,1801.36,aligned,77
 425,1,as,1801.36,1801.54,aligned,97
 425,2,gaccan,1801.54,1802.20,aligned,79

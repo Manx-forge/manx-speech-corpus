@@ -5,12 +5,6 @@ line,idx,word,start,end,status,confidence
 1,0,powered,2.04,2.40,aligned,
 1,1,by,2.43,2.67,aligned,
 1,2,shure,2.67,3.00,aligned,
-2,0,And,4.86,4.98,aligned,
-2,1,I,4.98,5.01,aligned,
-2,2,shouldn't,5.16,5.52,aligned,
-2,3,write,5.88,6.18,aligned,
-2,4,it,6.18,6.24,aligned,
-2,5,over,6.24,6.57,aligned,
 3,0,abbyr,8.31,8.58,aligned,96
 3,1,shen,8.61,8.88,aligned,96
 3,2,reesht,8.97,9.33,aligned,82
@@ -35,10 +29,6 @@ line,idx,word,start,end,status,confidence
 3,21,chiaghtin,14.91,15.42,aligned,95
 3,22,shoh,15.42,15.75,aligned,96
 3,23,chaie,15.75,16.17,aligned,96
-4,0,seshtionyn,16.29,16.86,aligned,14
-4,1,adsyn,17.91,18.18,aligned,12
-4,2,radio,18.93,19.20,aligned,58
-4,3,vannin,19.20,19.41,aligned,56
 5,0,as,22.48,22.66,aligned,95
 5,1,hoshiaght,22.66,23.02,aligned,95
 5,2,shoh,23.02,23.29,aligned,97
@@ -3800,11 +3790,3 @@ line,idx,word,start,end,status,confidence
 367,10,shoh,1825.68,1826.10,aligned,97
 367,11,slane,1826.25,1826.70,aligned,97
 367,12,ayd,1826.70,1826.88,aligned,97
-368,0,seshoon,1827.53,1828.18,aligned,49
-368,1,nashoon,1829.14,1829.44,aligned,14
-369,0,radio,1829.81,1830.19,aligned,53
-369,1,vannin,1830.35,1830.59,aligned,51
-371,0,logh,1858.93,1859.08,aligned,23
-371,1,bee,1859.35,1859.44,aligned,41
-371,2,ayns,1859.71,1859.95,aligned,57
-371,3,shoh,1859.95,1860.10,aligned,57

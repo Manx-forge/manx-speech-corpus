@@ -5,11 +5,6 @@ line,idx,word,start,end,status,confidence
 1,0,powered,2.04,2.40,aligned,
 1,1,by,2.43,2.67,aligned,
 1,2,shure,2.67,3.00,aligned,
-2,0,STATION,3.42,3.99,aligned,
-2,1,AND,3.99,4.08,aligned,
-2,2,NATION,4.08,4.26,aligned,
-2,3,RADIO,6.09,6.24,aligned,
-2,4,FUNNYNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN,6.30,8.25,aligned,
 3,0,shoh,9.26,9.50,aligned,97
 3,1,diu,9.50,9.83,aligned,97
 3,2,abbyr,9.95,10.28,aligned,97
@@ -313,10 +308,6 @@ line,idx,word,start,end,status,confidence
 75,6,ec,229.09,229.24,aligned,96
 75,7,y,229.24,229.30,aligned,95
 75,8,thie,229.30,229.81,aligned,89
-76,0,stationyn,242.98,243.64,aligned,17
-76,1,ashoon,243.64,243.82,aligned,22
-76,2,radio,245.65,246.16,aligned,43
-76,3,vannin,246.91,247.09,aligned,41
 77,0,goll,248.02,248.23,aligned,95
 77,1,as,248.23,248.41,aligned,94
 77,2,gaccan,248.41,249.01,aligned,92
@@ -1075,10 +1066,6 @@ line,idx,word,start,end,status,confidence
 142,21,heyrey,615.82,616.24,aligned,76
 142,22,ayns,616.33,616.60,aligned,97
 142,23,mannin,616.60,616.99,aligned,96
-143,0,stationyn,623.38,623.98,aligned,11
-143,1,ashoon,623.98,624.16,aligned,48
-143,2,radio,626.05,626.56,aligned,21
-143,3,vannin,627.31,627.49,aligned,31
 144,0,goll,628.42,628.60,aligned,93
 144,1,as,628.60,628.78,aligned,94
 144,2,gaccan,628.78,629.41,aligned,90
@@ -2338,8 +2325,3 @@ line,idx,word,start,end,status,confidence
 239,7,shoh,1153.42,1153.78,aligned,97
 239,8,slane,1154.02,1154.38,aligned,97
 239,9,lhiu,1154.38,1154.62,aligned,94
-240,0,yn,1172.28,1172.34,aligned,17
-242,0,logh,1201.31,1201.49,aligned,12
-242,1,bee,1201.73,1201.82,aligned,63
-242,2,ayns,1202.09,1202.33,aligned,61
-242,3,shoh,1202.33,1202.48,aligned,64

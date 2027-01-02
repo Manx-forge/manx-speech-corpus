@@ -5,8 +5,6 @@ line,idx,word,start,end,status,confidence
 1,0,powered,2.07,2.43,aligned,
 1,1,by,2.46,2.70,aligned,
 1,2,shure,2.70,3.03,aligned,
-2,0,ready,20.11,20.45,aligned,11
-2,1,over,20.45,20.57,aligned,29
 3,0,abbyr,23.95,24.23,aligned,96
 3,1,shen,24.23,24.50,aligned,97
 3,2,reesht,24.50,24.95,aligned,96
@@ -98,8 +96,6 @@ line,idx,word,start,end,status,confidence
 12,6,ock,72.46,72.73,aligned,35
 12,7,may,73.18,73.57,aligned,68
 12,8,monday,73.93,74.38,aligned,63
-13,0,cheet,75.86,76.04,aligned,97
-13,1,magh,76.04,76.43,aligned,97
 14,0,bleeantyn,76.65,77.19,aligned,95
 14,1,er,77.19,77.31,aligned,97
 14,2,dy,77.31,77.40,aligned,97
@@ -2517,7 +2513,6 @@ line,idx,word,start,end,status,confidence
 286,14,y,1287.84,1287.92,aligned,97
 286,15,moddey,1287.92,1288.43,aligned,96
 286,16,oaldey,1288.46,1288.91,aligned,97
-287,0,eisht,1290.51,1290.90,aligned,42
 288,0,ish,1290.58,1290.94,aligned,80
 288,1,rhym,1290.94,1291.24,aligned,96
 288,2,my,1291.24,1291.36,aligned,97
@@ -3858,11 +3853,3 @@ line,idx,word,start,end,status,confidence
 380,2,reesht,1854.62,1855.01,aligned,97
 381,0,slane,1855.40,1855.85,aligned,97
 381,1,ayd,1855.85,1856.06,aligned,97
-382,0,seshoon,1856.70,1857.15,aligned,26
-382,1,ashoon,1858.32,1858.62,aligned,12
-382,2,radio,1858.98,1859.46,aligned,47
-382,3,vannin,1859.49,1859.76,aligned,49
-384,0,logh,1888.24,1888.39,aligned,17
-384,1,bee,1888.66,1888.87,aligned,43
-384,2,ayns,1889.02,1889.26,aligned,56
-384,3,shoh,1889.26,1889.41,aligned,56

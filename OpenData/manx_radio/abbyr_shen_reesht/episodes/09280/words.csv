@@ -1824,10 +1824,6 @@ line,idx,word,start,end,status,confidence
 195,16,eunyssyn,917.87,918.68,aligned,73
 195,17,dy,918.92,919.01,aligned,73
 195,18,ghraih,919.01,919.55,aligned,86
-196,0,stationyn,925.05,925.65,aligned,31
-196,1,ashoon,925.65,925.83,aligned,15
-196,2,radio,927.87,928.23,aligned,52
-196,3,vannin,928.98,929.16,aligned,50
 197,0,well,930.16,930.28,aligned,20
 197,1,as,930.28,930.50,aligned,80
 197,2,gaccan,930.50,931.10,aligned,59
@@ -1868,10 +1864,6 @@ line,idx,word,start,end,status,confidence
 202,4,c'red,954.88,955.18,aligned,71
 202,5,ta'n,955.18,955.39,aligned,59
 202,6,etc,955.78,955.87,aligned,62
-203,0,stationyn,961.16,961.76,aligned,25
-203,1,adsyn,962.78,963.05,aligned,11
-203,2,radio,963.83,964.31,aligned,40
-203,3,vannin,965.06,965.27,aligned,38
 204,0,goll,966.17,966.38,aligned,70
 204,1,as,966.38,966.57,aligned,75
 204,2,gaccan,966.57,967.08,aligned,59
@@ -3304,11 +3296,3 @@ line,idx,word,start,end,status,confidence
 324,14,shoh,1584.48,1584.87,aligned,97
 324,15,slane,1585.11,1585.56,aligned,97
 324,16,lhiu,1585.56,1585.80,aligned,93
-325,0,stashoon,1586.48,1587.05,aligned,12
-325,1,yn,1587.05,1587.11,aligned,57
-325,2,radio,1587.11,1587.26,aligned,63
-326,0,fakin,1589.15,1589.30,aligned,30
-328,0,logh,1618.20,1618.35,aligned,22
-328,1,bee,1618.59,1618.77,aligned,43
-328,2,ayns,1618.98,1619.22,aligned,50
-328,3,shoh,1619.22,1619.37,aligned,50

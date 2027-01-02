@@ -5,7 +5,6 @@ line,idx,word,start,end,status,confidence
 1,0,powered,2.07,2.46,aligned,
 1,1,by,2.49,2.73,aligned,
 1,2,shure,2.73,3.03,aligned,
-2,0,eh,9.56,9.71,aligned,36
 3,0,ayns,12.90,13.02,aligned,81
 3,1,abbyr,13.20,13.47,aligned,97
 3,2,shen,13.47,13.68,aligned,97
@@ -1653,8 +1652,6 @@ line,idx,word,start,end,status,confidence
 279,2,eh,824.44,824.59,aligned,68
 279,3,eh,825.82,825.94,aligned,76
 279,4,er,826.15,826.24,aligned,51
-280,0,-,,,unaligned,
-280,1,Yeah.,827.74,827.86,aligned,
 281,0,t'eshyn,827.89,828.22,aligned,73
 281,1,yindyssagh,828.22,828.76,aligned,92
 282,0,t'eh,828.76,829.00,aligned,89
@@ -2251,7 +2248,6 @@ line,idx,word,start,end,status,confidence
 403,1,partee,1145.99,1146.32,aligned,61
 403,2,mooaraghyn,1146.32,1146.65,aligned,27
 403,3,jerrey,1146.65,1146.86,aligned,53
-404,0,phaitchey,1147.18,1147.51,aligned,15
 405,0,as,1147.80,1147.95,aligned,97
 405,1,ta,1149.69,1149.87,aligned,97
 405,2,daa,1150.11,1150.59,aligned,97
@@ -4405,11 +4401,3 @@ line,idx,word,start,end,status,confidence
 654,9,reesht,2148.30,2148.66,aligned,97
 655,0,slane,2148.78,2149.14,aligned,96
 655,1,lhiu,2149.14,2149.38,aligned,92
-656,0,stashoon,2149.99,2150.53,aligned,13
-656,1,yn,2150.53,2150.62,aligned,61
-656,2,radio,2150.62,2150.77,aligned,47
-657,0,fakin,2152.66,2152.81,aligned,47
-659,0,lob,2181.78,2181.86,aligned,10
-659,1,bee,2182.47,2182.55,aligned,28
-659,2,ayns,2182.82,2183.07,aligned,57
-659,3,shoh,2183.07,2183.64,aligned,57

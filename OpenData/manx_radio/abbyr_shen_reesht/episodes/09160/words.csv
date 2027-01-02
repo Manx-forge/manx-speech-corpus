@@ -5,11 +5,6 @@ line,idx,word,start,end,status,confidence
 1,0,powered,2.07,2.43,aligned,
 1,1,by,2.46,2.70,aligned,
 1,2,shure,2.70,3.03,aligned,
-2,0,seshoon,5.17,5.44,aligned,36
-2,1,yn,5.44,5.56,aligned,31
-2,2,ashoon,5.56,5.74,aligned,62
-2,3,radio,5.74,6.61,aligned,64
-2,4,vannin,6.61,6.94,aligned,62
 3,0,ta,8.43,8.52,aligned,82
 3,1,meeryn,8.61,8.94,aligned,78
 3,2,ain,8.94,9.15,aligned,72
@@ -32,10 +27,6 @@ line,idx,word,start,end,status,confidence
 3,19,claare,15.63,15.93,aligned,96
 3,20,ny,15.99,16.05,aligned,97
 3,21,gael,16.05,16.38,aligned,96
-4,0,seshoonyn,16.78,17.38,aligned,42
-4,1,ashoon,17.38,17.56,aligned,26
-4,2,radio,19.21,19.72,aligned,63
-4,3,vannin,19.72,19.93,aligned,61
 5,0,fastyr,22.22,22.61,aligned,96
 5,1,beg,22.70,22.94,aligned,97
 5,2,jerdein,22.94,23.69,aligned,96
@@ -4265,10 +4256,6 @@ line,idx,word,start,end,status,confidence
 409,0,yindyssagh,1932.20,1932.62,aligned,87
 410,0,gaelg,1933.82,1934.27,aligned,70
 410,1,aboo,1934.27,1934.45,aligned,21
-411,0,stationyn,1940.69,1941.29,aligned,16
-411,1,adsyn,1942.31,1942.61,aligned,13
-411,2,radio,1943.36,1943.84,aligned,50
-411,3,vannin,1944.62,1944.80,aligned,44
 412,0,goll,1945.70,1945.91,aligned,92
 412,1,as,1945.91,1946.09,aligned,95
 412,2,gaccan,1946.09,1946.69,aligned,90
@@ -5607,7 +5594,3 @@ line,idx,word,start,end,status,confidence
 543,9,reesht,2527.69,2528.05,aligned,96
 544,0,slane,2528.14,2528.53,aligned,95
 544,1,lhiu,2528.53,2528.74,aligned,93
-546,0,logh,2560.81,2560.96,aligned,18
-546,1,bee,2561.50,2561.65,aligned,33
-546,2,ayns,2561.86,2562.10,aligned,49
-546,3,shoh,2562.10,2562.70,aligned,49

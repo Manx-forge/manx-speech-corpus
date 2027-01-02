@@ -916,7 +916,6 @@ line,idx,word,start,end,status,confidence
 203,5,sassey,530.67,531.09,aligned,96
 204,0,and,532.62,532.83,aligned,24
 204,1,about,532.89,533.19,aligned,30
-205,0,yn,532.68,532.80,aligned,32
 206,0,cha,533.40,533.52,aligned,71
 206,1,vod,533.52,533.79,aligned,72
 207,0,er,537.43,537.52,aligned,83
@@ -1628,7 +1627,6 @@ line,idx,word,start,end,status,confidence
 326,5,eyes,925.61,926.18,aligned,
 326,6,nagh,926.18,926.42,aligned,94
 326,7,vel,926.42,926.66,aligned,95
-327,0,goll,927.36,927.54,aligned,51
 328,0,cha,928.94,929.03,aligned,96
 328,1,nel,929.03,929.21,aligned,97
 328,2,shin,929.21,929.48,aligned,81
@@ -1787,12 +1785,10 @@ line,idx,word,start,end,status,confidence
 359,8,haink,1020.09,1020.48,aligned,96
 359,9,dy,1020.66,1020.78,aligned,97
 359,10,ve,1020.78,1021.26,aligned,97
-360,0,Mm-hmm.,1022.34,1022.55,aligned,
 361,0,They,1022.92,1023.04,aligned,
 361,1,ended,1023.95,1024.24,aligned,
 361,2,up,1024.24,1024.39,aligned,
 361,3,somewhere.,1024.39,1024.88,aligned,
-362,0,Yeah.,1025.09,1025.41,aligned,
 363,0,cha,1025.21,1025.33,aligned,35
 363,1,oddagh,1026.11,1026.44,aligned,96
 363,2,oo,1026.44,1026.56,aligned,97
@@ -4198,11 +4194,3 @@ line,idx,word,start,end,status,confidence
 683,2,reesht,2228.74,2229.16,aligned,96
 684,0,slane,2229.37,2229.61,aligned,84
 684,1,lhiu,2229.61,2229.88,aligned,85
-685,0,seshoon,2230.40,2231.00,aligned,39
-685,1,ashoon,2232.05,2232.32,aligned,17
-686,0,radio,2232.68,2233.07,aligned,52
-686,1,vannin,2233.22,2233.46,aligned,9
-688,0,logh,2262.09,2262.27,aligned,25
-688,1,bee,2262.51,2262.72,aligned,45
-688,2,ayns,2262.87,2263.11,aligned,60
-688,3,shoh,2263.11,2263.26,aligned,64

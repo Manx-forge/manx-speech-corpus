@@ -1,7 +1,7 @@
 Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
 09116-s001,S001,Manx Radio Podcasts.,Manx Radio Podcasts.,,en,0.12,1.86,asr,,0.12,1.86
 09116-s002,S001,powered by shure,Powered by Shure.,T'eh goll dys y traa.,mixed,2.07,3.03,asr,,2.07,3.03
-09116-s003,S001,hooar,Hooar,got,,20.43,20.57,asr,16,20.43,20.57
+09116-s003,Music,,,,,20.43,20.57,asr,,20.43,20.57
 09116-s004,S001,shoh diu abbyr shen reesht agh ta fys eu er shen er-yn-oyr dy ren shiu criggyl y cramman myr shoh,"shoh diu abbyr shen reesht, agh ta fys eu er shen, er-yn-oyr dy ren shiu criggyl y cramman myr shoh.","this to you say that again, but you know that, because you girded the bundle like this.",,23.44,29.23,asr,95,23.44,29.23
 09116-s005,S001,lhig dooin toshiaght y ghoaill lesh meer ass pargys caillt va ry chlashtyn ayns traa dy liooar,Lhig dooin toshiaght y ghoaill lesh meer ass Pargys Caillt va ry chlashtyn ayns traa dy liooar.,Let's begin with a piece from Pargys Cailt that was to be heard in plenty of time.,,29.23,34.48,asr,96,29.23,34.48
 09116-s006,S001,fastyr jelune shoh chaie,Fastyr Jelune shoh chaie.,Last Monday afternoon.,,34.48,36.10,asr,97,34.48,36.10
@@ -65,7 +65,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09116-s064,S001,fastyr jeheiney,Fastyr Jeheiney,Friday afternoon,,246.25,247.31,asr,96,246.25,247.31
 09116-s065,S001,ooilley shen dy ghra nagh row jamys jeheiney ry chlashtyn cheayrt shoh er oaie gys goll as gaccan,"ooilley shen dy ghra, nagh row Jamys Jeheiney ry chlashtyn Cheayrt shoh er oaie gys Goll as Gaccan,","all that to say, wasn't James Friday to be heard this time on the grave to Gould and Gaccan,",,248.14,254.59,asr,97,248.14,254.59
 09116-s066,S001,as shoh dy lessoon sy ghaelg marish phil gawne dy gobbragh sy gharey as ta sooill echey sorch dou dy son yn obbyr echey,As shoh dy lessoon sy Ghaelg marish Phil Gawne dy gobbragh sy gharey as ta sooill echey Sorch dou dy son yn obbyr echey.,And here is a lesson in Manx with Phil Gawne to work in the garden and he has an eye for me for his work.,,255.10,262.66,asr,93,255.10,262.66
-09116-s067,S311,goll as gac,Goll as Gac,Going and gagging,,263.30,264.11,asr,72,263.30,264.11
+09116-s067,Music,,,,,263.30,264.11,asr,,263.30,264.11
 09116-s068,S007,Back in.,Back in.,,en,263.72,264.20,asr,,263.72,264.20
 09116-s069,S006,ta mee jeeaghyn er ny blaaghyn as ta mee smooinaghtyn er gobbragh sy gharey,Ta mee jeeaghyn er ny blaaghyn as ta mee smooinaghtyn er gobbragh sy gharey.,I am looking at the flowers and I am thinking about working in the garden.,,273.19,279.13,asr,94,273.19,279.13
 09116-s070,S006,ta mee jeeaghyn er ny blaaghyn as ta mee smooinaghtyn er gobbragh sy gharey,Ta mee jeeaghyn er ny blaaghyn as ta mee smooinaghtyn er gobbragh sy gharey.,I am looking at the flowers and I am thinking about working in the garden.,,280.07,285.41,asr,95,280.07,285.41
@@ -75,7 +75,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09116-s074,S006,agh nish ta mee giu gless dy hushtey,agh nish ta mee giu Gless dy hushtey.,but now I am drinking a glass of understanding.,,299.76,302.76,asr,90,299.76,302.76
 09116-s075,S006,gless dy hushtey ve,Gless dy hushtey ve.,It was a glass of knowledge.,,304.07,305.36,asr,93,304.07,305.36
 09116-s076,S006,ta mee giu gless dy hushtey gless dy hushtey ve,"Ta mee giu gless dy hushtey, gless dy hushtey ve.","I am drinking a glass of knowledge, a glass of knowledge be.",,306.15,309.99,asr,92,306.15,309.99
-09116-s077,S311,stationyn adsyn radio vannin,Stationyn adsyn Radio Vannin.,Manx Radio stations.,,320.23,324.34,asr,38,320.23,324.34
+09116-s077,Music,,,,,320.23,324.34,asr,,320.23,324.34
 09116-s078,S001,goll as gaccan fill goan,"Goll as Gaccan, fill goan","Going and gagging, filling words.",,325.25,327.35,asr,92,325.25,327.35
 09116-s079,S001,as giu ushtey as eer ushtey ve myr dys gobbragh dy hroailt sy gharey echey,as giu ushtey as eer ushtey ve myr dys gobbragh dy hroailt sy gharey echey.,and drinking water and even water was like working to travel in his garden.,,327.91,334.57,asr,93,327.91,334.57
 09116-s080,S001,lessoon shen va ry chlashtyn ayns goll as gaccan,"Lessoon shen va ry chlashtyn ayns goll as Gaccan,","A lesson that was to be heard in like a roar,",,335.32,337.78,asr,92,335.32,337.78
@@ -223,7 +223,4 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09116-s222,S001,as va shen ry chlashtyn ayns claare ny gael,as va shen ry chlashtyn ayns Claare ny Gael.,and that was to be heard in the Manx Language.,,920.39,922.52,asr,95,920.39,922.52
 09116-s223,S001,agh nish voish abbyr shen reesht shen eh,"Agh nish voish Abbyr shen reesht, shen eh.","But now from Say that again, that's it.",,923.60,926.45,asr,97,923.60,926.45
 09116-s224,S001,as myr shoh slane lhiu,As myr shoh slane lhiu.,And thus wholeheartedly.,,926.75,928.46,asr,92,926.75,928.46
-09116-s225,S311,seshoon nashoon radio vannin,Seshoon nashoon Radio Vannin.,Manx Radio's national session.,mixed,929.00,931.78,asr,38,929.00,931.78
-09116-s226,Music,,,,,934.31,959.36,asr,,934.31,959.36
-09116-s233,S311,logh bee ayns shoh,Logh bee ayns shoh.,There will be a lake here.,,960.68,961.82,asr,44,960.68,961.82
-09116-s234,Music,,,,,962.65,963.61,asr,,962.65,963.61
+09116-s225,Music,,,,,929.00,963.61,asr,,929.00,963.61

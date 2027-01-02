@@ -1,7 +1,7 @@
 Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
 09148-s001,S001,Manx Radio Podcasts.,Manx Radio Podcasts.,,en,0.12,1.89,asr,,0.12,1.89
 09148-s002,S001,powered by shure,Powered by Shure.,T'eh goll dys y traa.,mixed,2.07,3.03,asr,,2.07,3.03
-09148-s003,S311,seshoon yn radio bayrn enn,Seshoon yn Radio Bayrn enn,The well-known Irish Radio session,,7.08,9.93,asr,33,7.08,9.93
+09148-s003,Music,,,,,7.08,9.93,asr,,7.08,9.93
 09148-s004,S001,shoh diu,Shoh diu.,Here's to you.,,12.85,13.30,asr,96,12.85,13.30
 09148-s005,S001,abbyr shen reesht as dooyrt toshiaght y ghoaill lesh dellaragh,"Abbyr shen reesht, as dooyrt toshiaght y ghoaill lesh dellaragh.","Say that again, and say begin with a dealer.",,13.42,17.20,asr,85,13.42,17.20
 09148-s006,S001,dooinney quaiyl va chebbal jamys jeheiney fastyr beg jeheiney eddyr queig piyr mysh shey beeym er radio vannin,"Dooinney quaiyl va chebbal Jamys Jeheiney, fastyr beg Jeheiney, eddyr queig piyr mysh shey beeym er Radio Vannin.","A courting man was presenting James on Friday, Friday evening, between five and six o'clock on Manx Radio.",,17.38,25.00,asr,82,17.38,25.00
@@ -18,7 +18,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09148-s017,S002,as shen er yn oyr dy nee shoh yn laa ren aym from,as shen er yn oyr dy nee shoh yn laa ren aym from,and that is because this is the day I had from,,75.57,80.94,asr,90,75.57,80.94
 09148-s018,S002,cur hart da sauron as vannin fainey stroit ayns ny lioaryn chiarn ny fainaghyn,"cur hart da Sauron as Vannin, fainey stroit ayns ny lioaryn Chiarn ny Fainaghyn.","giving a port to Sauron and Mannin, a ruined ring in the Lord of the Rings books.",,81.45,88.32,asr,87,81.45,88.32
 09148-s019,S002,ansherbee lhig dooin cloie feer ny foalsey,"Ansherbee, lhig dooin cloie feer ny foalsey","Anyway, let's play a real trick",,89.16,92.13,asr,97,89.16,92.13
-09148-s020,S002,foast,Foast.,Still.,,97.03,97.24,asr,26,97.03,97.24
+09148-s020,Music,,,,,97.03,97.24,asr,,97.03,97.24
 09148-s021,S002,ta ny lioaryn,Ta ny lioaryn,The books are,,101.06,101.78,asr,92,101.06,101.78
 09148-s022,S002,shoh scruit aeg jeh talking as eshyn ruggit ayns yn affrick yiass as ren eh screeu ny lioaryn chiarn ny fainaghyn as yn hobbit,"shoh scruit aeg jeh talking as eshyn ruggit ayns yn Affrick Yiass, as ren eh screeu ny lioaryn Chiarn, ny fainaghyn as yn hobbit.","This was written by a young man born in South Africa, and he wrote the Lord's books, the chariots and the hobbit.",,102.92,111.71,asr,95,102.92,111.71
 09148-s023,S002,ta mee credjal dy row paart obbyr jeant er chyndaa ny lioaryn shen dys y ghailck vanninagh,Ta mee credjal dy row paart obbyr jeant er chyndaa ny lioaryn shen dys y Ghailck Vanninagh.,I believe that some work was done on translating those books into Manx Gaelic.,,111.71,117.05,asr,96,111.71,117.05
@@ -312,7 +312,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09148-s311,S221,ta,Ta.,"Yes, there is.",,1206.02,1206.41,asr,68,1206.02,1206.41
 09148-s312,S221,oie vie oie vie as lesh donk the,"Oie vie, Oie vie, as lesh donk the,","Good night, good night, and with you,",,1206.56,1209.59,asr,72,1206.56,1209.59
 09148-s313,S221,as lesh y buggane as lesh raa,"as lesh y buggane, as lesh raa","and with the buggane, and with saying",,1210.76,1213.88,asr,57,1210.76,1213.88
-09148-s314,S311,stashoonyn ashoon radio vannin,Stashoonyn ashoon Radio Vannin,Manx Radio's national stations,,1224.60,1228.71,asr,24,1224.60,1228.71
+09148-s314,Music,,,,,1224.60,1228.71,asr,,1224.60,1228.71
 09148-s315,S001,goll as gaccan,Goll as gaccan.,Going and complaining.,,1229.63,1230.62,asr,91,1229.63,1230.62
 09148-s316,S606,keayrt dy row va myr,"Keayrt dy row, va myr","Once upon a time, there was like",,1233.49,1234.81,asr,71,1233.49,1234.81
 09148-s317,S606,cummal ayns ny cre'n cheu elley jeh colby marish y voayl as shey braaraghyn echey,cummal ayns ny cre'n cheu elley jeh Colby marish y voayl as shey braaraghyn echey.,living in the other side of Colby with his wife and six brothers.,,1235.92,1242.91,asr,77,1235.92,1242.91
@@ -333,7 +333,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09148-s332,S606,va chee keayrt dy row va muc shee ayn va cummal ayns ny crink y chell elley er jacob mnr voir as ny shey braghyn echey,"va chee Keayrt dy row, va muc shee ayn va cummal ayns ny crink y chell elley er Jacob Mnr voir, as ny shey braghyn echey","There was once a peace pig that lived in the hills across the road from Jacob's grandmother, and his six shoes.",,1324.95,1334.55,asr,61,1324.95,1334.55
 09148-s333,S606,shayt va'n ennym er as va'n ennym echey ennym's nane jees tree kiare queig as shen hag she shayt,"Shayt va'n ennym er, as va'n ennym echey, ennym's nane, Jees tree kiare, queig as shen, Hag she shayt.","And his name was Satan, and the name of him was Satan, the name of one, two, three, four, five, and that, Hag is Satan.",,1335.23,1344.47,asr,69,1335.23,1344.47
 09148-s334,S606,va'n lught smoo lioar joseph ooilley,Va'n lught smoo lioar Joseph ooilley,The biggest load of Joseph's book was all,,1344.74,1347.80,asr,54,1344.74,1347.80
-09148-s335,S311,stashoonyn ashoon radio vannin,Stashoonyn ashoon Radio Vannin.,Manx Radio's national stations.,,1357.57,1361.68,asr,31,1357.57,1361.68
+09148-s335,Music,,,,,1357.57,1361.68,asr,,1357.57,1361.68
 09148-s336,S001,goll as gaccan,"Goll as gaccan,","Going and complaining,",,1362.59,1363.58,asr,91,1362.59,1363.58
 09148-s337,S001,goll as gaccan,"Goll as gaccan,","Going and complaining,",,1364.49,1365.39,asr,97,1364.49,1365.39
 09148-s338,S001,as cheayll shin recortyssyn jeant goan jeh kuse dy phaitchyn goaill ayrn ayns brastyllyn aundyryn kiaull theay vannin,as cheayll shin recortyssyn jeant goan jeh kuse dy phaitchyn goaill ayrn ayns brastyllyn Aundyryn Kiaull Theay Vannin.,and we heard recordings made of some children taking part in the Manx Folk Awards classes.,,1366.13,1373.30,asr,96,1366.13,1373.30
@@ -452,7 +452,4 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09148-s451,S001,shen eh,Shen eh.,That's it.,,1976.28,1976.82,asr,96,1976.28,1976.82
 09148-s452,S001,eisht cheayrt shoh voish abbyr shen reesht,Eisht cheayrt shoh voish Abbyr shen reesht.,Then this time from Say that again.,,1976.82,1979.10,asr,95,1976.82,1979.10
 09148-s453,S001,slane lhiu,Slane lhiu.,Farewell.,,1979.34,1979.82,asr,97,1979.34,1979.82
-09148-s454,S311,stashoonyn ashoon radio vaynrey,Stashoonyn ashoon Radio Vaynrey.,The national stations of Radio Vaynrey.,,1980.62,1984.12,asr,38,1980.62,1984.12
-09148-s455,Music,,,,,1985.60,2010.65,asr,,1985.60,2010.65
-09148-s462,S311,logh bee ayns shoh,Logh bee ayns shoh.,There will be a lake here.,,2011.96,2013.58,asr,48,2011.96,2013.58
-09148-s463,Music,,,,,2013.94,2014.90,asr,,2013.94,2014.90
+09148-s454,Music,,,,,1980.62,2014.90,asr,,1980.62,2014.90

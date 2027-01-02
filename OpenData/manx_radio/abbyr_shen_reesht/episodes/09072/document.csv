@@ -1,6 +1,6 @@
 Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
 09072-s001,S001,"Manx Radio Podcasts, powered by Shure.","Manx Radio Podcasts, powered by Shure.",,en,0.09,3.00,asr,,0.09,3.00
-09072-s002,S310,adsyn,Adsyn,those,,8.01,8.34,asr,23,8.01,8.34
+09072-s002,Music,,,,,8.01,8.34,asr,,8.01,8.34
 09072-s003,S001,shoh diu pod creeley ta enmyssit abbyr shen reesht as aynsyn ta meeryn sy ghaelg va ry chlashtyn ayns claareyn radio vannin er yn chiaghtin shoh chaie,"Shoh diu pod creeley ta enmyssit Abbyr shen reesht, as aynsyn ta meeryn sy Ghaelg va ry chlashtyn ayns claareyn Radio Vannin er yn chiaghtin shoh chaie,","Here for you is a podcast called Say that again, and in it there are pieces in Manx that were to be heard in Manx Radio's programmes this last week,",,13.11,22.05,asr,91,13.11,22.05
 09072-s004,S001,as dy jarroo paart nagh rou ry chlashtyn,"as dy jarroo, paart nagh rou ry chlashtyn","and indeed, some that were not to be heard",,22.53,24.75,asr,92,22.53,24.75
 09072-s005,S001,ayns shiaght laa ta shin feddyn magh bit beg mychione y daan shapaanagh e hie oo as foddym gra dy vel ad goll dy mie sy ghaelg neesht,"ayns shiaght laa ta shin feddyn magh bit beg mychione y daan shapaanagh e hie oo, as foddym gra dy vel ad goll dy mie sy Ghaelg neesht.","in seven days we find out a little bit about the shoe dance of his house, and I can say that they are going well in Manx too.",,25.87,33.37,asr,96,25.87,33.37
@@ -358,20 +358,12 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09072-s357,S152,my t'ou geearree cheet,My t'ou geearree cheet.,If you wish to come.,,1499.85,1500.78,asr,89,1499.85,1500.78
 09072-s358,S152,as goaill arrane ayns gaelg marin,As goaill arrane ayns Gaelg marin.,And sing in Manx with us.,,1500.84,1502.55,asr,92,1500.84,1502.55
 09072-s359,S152,shoh un coraa jannoo taghys y grian ta,Shoh un coraa jannoo taghys y grian ta,This is one voice making the appearance of the sun that,,1503.42,1506.84,asr,76,1503.42,1506.84
-09072-s360,S195,gys y mirril,Gys y mirril.,To the miracle.,,1509.32,1512.98,asr,47,1509.32,1512.98
-09072-s361,S195,jyndaa shiu gys,Jyndaa shiu gys,Turn to,,1512.98,1514.51,asr,53,1512.98,1514.51
-09072-s362,S195,y mirril,y mirril.,the miracle.,,1519.34,1521.50,asr,48,1519.34,1521.50
-09072-s363,S195,jyndaa shiu,Jyndaa shiu,Turn,,1521.50,1522.58,asr,49,1521.50,1522.58
-09072-s364,S195,gys y ghrian,gys y ghrian.,to the sun.,,1522.84,1525.72,asr,60,1522.84,1525.72
-09072-s365,S195,t'ou,T'ou,you are,,1525.72,1525.84,asr,41,1525.72,1525.84
-09072-s366,S195,uss,uss,you,,1531.81,1532.08,asr,42,1531.81,1532.08
-09072-s367,S195,gys y,"gys y,",to the,,1535.17,1535.35,asr,66,1535.17,1535.35
+09072-s360,Music,,,,,1509.32,1535.35,asr,,1509.32,1535.35
 09072-s368,S195,gys,gys,to,,1556.71,1556.86,asr,66,1556.71,1556.86
 09072-s369,S195,y ghrian,y ghrian.,the sun.,,1563.31,1563.88,asr,50,1563.31,1563.88
 09072-s370,S195,chyndaays shiu gys y ghrian,Chyndaays shiu gys y ghrian.,Turn to the sun.,,1564.21,1566.07,asr,54,1564.21,1566.07
 09072-s371,S195,shiaght ta,Shiaght Ta.,Seven Yes.,,1570.48,1570.75,asr,41,1570.48,1570.75
-09072-s372,S195,Aye.,Aye.,,en,1575.24,1575.54,asr,,1575.24,1575.54
-09072-s373,S310,ta,Ta,yes,,1583.06,1583.30,asr,31,1583.06,1583.30
+09072-s372,Music,,,,,1575.24,1583.30,asr,,1575.24,1583.30
 09072-s374,S006,skeealaght colin jerry,Skeealaght Colin Jerry,The Story of Colin Jerry,mixed,1605.89,1608.29,asr,88,1605.89,1608.29
 09072-s375,S006,riftanyn purt ny hinshey,Riftanyn Purt ny Hinshey.,The wrecks of Peel.,,1608.96,1610.79,asr,92,1608.96,1610.79
 09072-s376,S006,lane bleeantyn er dy henney,Lane bleeantyn er dy henney.,Many years ago.,,1611.90,1613.28,asr,96,1611.90,1613.28
@@ -389,8 +381,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09072-s388,S006,yn laa shoh,"Yn laa shoh,","This day,",,1675.61,1676.63,asr,92,1675.61,1676.63
 09072-s389,S006,hayrn yn dooinney aeg er yn rimlagh derrey ren yn lhoob chionney mygeayrt bun y lhargey feie,hayrn yn dooinney aeg er yn rimlagh derrey ren yn lhoob chionney mygeayrt bun y lhargey feie.,drew the young man on the ledge until the bend narrowed around the base of the wild owl.,,1677.19,1683.55,asr,82,1677.19,1683.55
 09072-s390,S006,eisht cha nee dy doaltattym lesh ooilley e niart as huitt yn shiaulteyr er y thalloo gaelic e hiark mynney mollagh ayns ardchilda,"Eisht cha nee dy doaltattym lesh ooilley e niart, as huitt yn shiaulteyr er y Thalloo Gaelic e hiark mynney mollagh ayns Ardchilda","Then, not suddenly with all his might, and the sailor fell on the Gaelic land his thin, hairy anchor in Ardchilda.",,1685.03,1694.33,asr,87,1685.03,1694.33
-09072-s391,S310,sesshoonyn adsyn radio,Sesshoonyn adsyn Radio,Those Radio sessions,,1700.10,1703.25,asr,23,1700.10,1703.25
-09072-s392,S310,vannin,Vannin.,The Isle of Mann.,,1704.51,1704.75,asr,49,1704.51,1704.75
+09072-s391,Music,,,,,1700.10,1704.75,asr,,1700.10,1704.75
 09072-s393,S001,goll as gaccan skeeal liorish colin y jerree mychioneriftanyn ayns purt ny hinshey,"Goll as Gaccan, skeeal liorish Colin y Jerree mychioneriftanyn ayns Purt ny Hinshey,","Goll as Gaccan, a story by Colin Jerry about pirates in Peel,",,1705.14,1710.57,asr,89,1705.14,1710.57
 09072-s394,S001,as roish shen art liorish paitchyn y vunscoill ghaelgagh mychione y chur un choraa,as roish shen art liorish paitchyn y Vunscoill Ghaelgagh mychione y chur un choraa,and before that an article by the children of Bunscoill Ghaelgagh about putting one voice,,1711.08,1716.51,asr,94,1711.08,1716.51
 09072-s395,S001,ayns claare ny gael,ayns Claare ny Gael.,in the Manx Language.,,1717.92,1719.09,asr,97,1717.92,1719.09
@@ -663,8 +654,4 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09072-s662,S001,shoh neesht myr shoh voish,"Shoh neesht, myr shoh voish.","This too, from like this.",,2739.45,2741.16,asr,97,2739.45,2741.16
 09072-s663,S001,abbyr shen reesht,Abbyr shen reesht.,Say that again.,,2741.16,2742.06,asr,97,2741.16,2742.06
 09072-s664,S001,slane lhiu,Slane lhiu,Farewell,,2742.30,2742.90,asr,96,2742.30,2742.90
-09072-s665,S310,seshtallyn ashoon,Seshtallyn Ashoon.,The Apostles of a Nation.,,2743.69,2744.50,asr,12,2743.69,2744.50
-09072-s666,S310,radio vannin,Radio Vannin.,Manx Radio.,mixed,2746.27,2747.17,asr,53,2746.27,2747.17
-09072-s667,Music,,,,,2748.87,2773.77,asr,,2748.87,2773.77
-09072-s673,S310,logh bee ayns shoh,Logh bee ayns shoh.,There will be a lake here.,,2775.22,2776.39,asr,32,2775.22,2776.39
-09072-s674,Music,,,,,2777.23,2778.46,asr,,2777.23,2778.46
+09072-s665,Music,,,,,2743.69,2778.46,asr,,2743.69,2778.46

@@ -1,7 +1,7 @@
 Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
 09142-s001,S001,Manx Radio Podcasts.,Manx Radio Podcasts.,,en,0.12,1.89,asr,,0.12,1.89
 09142-s002,S001,powered by shure,Powered by Shure.,T'eh goll dys y traa.,mixed,2.07,3.03,asr,,2.07,3.03
-09142-s003,S311,Ah.,Ah.,,en,8.72,8.84,asr,,8.72,8.84
+09142-s003,Music,,,,,8.72,8.84,asr,,8.72,8.84
 09142-s004,S001,shoh abbyr shen reesht,"Shoh, abbyr shen reesht.","This, say that again.",,14.13,15.81,asr,97,14.13,15.81
 09142-s005,S001,chaglym cooidjagh meeryn sy ghaelg va ry chlashtyn ayns claareyn radio vannin er yn chiaghtin shoh chaie,Chaglym cooidjagh meeryn sy Ghaelg va ry chlashtyn ayns claareyn Radio Vannin er yn chiaghtin shoh chaie.,Compilation of Manx language material which was featured on Manx Radio's programming last week.,,16.26,22.14,asr,95,16.26,22.14
 09142-s006,S001,lhig dooin toshiaght y ghoaill lesh shiaght laa,Lhig dooin toshiaght y ghoaill lesh shiaght laa.,Let's start with seven days.,,23.08,25.48,asr,94,23.08,25.48
@@ -34,9 +34,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09142-s033,S001,shoh ny sloo dys dys y raa,Shoh ny sloo dys dys y raa.,This is the lesser of two evils.,,178.03,180.31,asr,84,178.03,180.31
 09142-s034,S001,cur aaght vie as maynrys da,Cur aaght vie as maynrys da.,Give him good lodging and happiness.,,180.61,183.04,asr,95,180.61,183.04
 09142-s035,S001,slaynt as shee as eisht dy ve,"Slaynt as shee, as eisht dy ve.","Health and peace, and then be.",,183.70,186.04,asr,94,183.70,186.04
-09142-s036,S598,oh,"Oh,","Oh,",,191.60,192.53,asr,57,191.60,192.53
-09142-s037,S598,shee,"Shee,","Peace,",,220.50,221.10,asr,77,220.50,221.10
-09142-s038,S598,roll,Roll.,Roll of honour.,,228.55,228.70,asr,36,228.55,228.70
+09142-s036,Music,,,,,191.60,228.70,asr,,191.60,228.70
 09142-s039,S001,parick beg er y cheayn,Parick beg er y cheayn.,Little Patrick on the sea.,,232.42,234.25,asr,89,232.42,234.25
 09142-s040,S001,manninyn beg mac y leirr,Manninyn beg mac y Leirr.,Little Manninyn mac Leirr.,,235.01,236.84,asr,93,235.01,236.84
 09142-s041,S001,bannee orrin as nyn maatyn,Bannee orrin as nyn maatyn,Bless us and our friends,,237.57,239.49,asr,88,237.57,239.49
@@ -48,10 +46,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09142-s047,S001,Blessings on us and our boat.,Blessings on us and our boat.,,en,251.67,253.83,asr,,251.67,253.83
 09142-s048,S001,"Good going out and better coming in, with the living and the dead on board.","Good going out and better coming in, with the living and the dead on board.",,en,254.65,259.00,asr,,254.65,259.00
 09142-s049,S001,"That's the crew all hale and hearty, and a good catch of fish.","That's the crew all hale and hearty, and a good catch of fish.",,en,259.39,262.87,asr,,259.39,262.87
-09142-s050,S311,mie goll magh as ny,Mie goll magh as ny,Good to go out and,,284.69,285.47,asr,41,284.69,285.47
-09142-s051,S311,shailjyn,shailjyn.,skeletal muscles.,,287.63,287.90,asr,18,287.63,287.90
-09142-s052,S311,scrabble,Scrabble,scrabble,,288.62,288.89,asr,7,288.62,288.89
-09142-s053,Music,,,,,313.85,331.58,asr,,313.85,331.58
+09142-s050,Music,,,,,284.69,331.58,asr,,284.69,331.58
 09142-s055,S001,vreeshey,Vreeshey.,Freshman year.,,340.23,340.83,asr,92,340.23,340.83
 09142-s056,S001,tar gys my hie tar gys y thie aym noght,"Tar gys my hie, Tar gys y thie aym noght.","Come to my house, Come to my house tonight.",,341.04,344.58,asr,96,341.04,344.58
 09142-s057,S001,o foshil jee yn dorrys da breeshey lhig da breejey cheet stiagh,"O, foshil Jee yn dorrys da Breeshey, lhig da breejey cheet stiagh.","O, God, open the door for Breeshey, let strength come in.",,345.30,350.43,asr,93,345.30,350.43
@@ -70,10 +65,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09142-s077,S001,bannaght jee nish cur orts nish,Bannaght Jee nish cur orts nish.,God bless you now.,,453.91,456.19,asr,93,453.91,456.19
 09142-s078,S001,ayr as mac as spyrryd noo as moirrey,"Ayr as Mac, as Spyrryd Noo, as Moirrey.","Father, and Son, and Holy Ghost, and Mary.",,456.40,459.64,asr,96,456.40,459.64
 09142-s079,S001,bannit bishee dty vainney my voa,Bannit bishee dty vainney my voa.,Blessed be the increase of your milk my dear.,,459.67,462.19,asr,88,459.67,462.19
-09142-s080,S599,bannaght jee mayd cur roayrtys lesh magher as spyrryd lhieu,Bannaght Jee mayd cur roayrtys lesh magher as spyrryd lhieu.,God bless us bringing abundance with field and spirit with them.,,463.25,469.04,asr,54,463.25,469.04
-09142-s081,S599,caa as moghrey,Caa as moghrey.,Early in the morning.,,469.97,470.99,asr,64,469.97,470.99
-09142-s082,S599,bannaght jee,Bannaght Jee,God's Blessing,,471.86,472.37,asr,58,471.86,472.37
-09142-s083,S599,mayd dy,Mayd dy,we have,,476.06,476.54,asr,48,476.06,476.54
+09142-s080,Music,,,,,463.25,476.54,asr,,463.25,476.54
 09142-s084,S001,shiaght laa ta goll er scaalheaney,Shiaght laa ta goll er scaalheaney.,Seven days in succession.,,480.53,482.78,asr,94,480.53,482.78
 09142-s085,S001,fastyr beg jerdein,Fastyr beg Jerdein.,Thursday evening.,,482.78,484.16,asr,97,482.78,484.16
 09142-s086,S001,ta'n claare jamys jeheiney ry chlashtyn,Ta'n claare Jamys Jeheiney ry chlashtyn.,James's programme is on Friday.,,485.75,488.81,asr,95,485.75,488.81
@@ -724,12 +716,11 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09142-s731,S001,as eisht ta shin clashtyn bit beg elley ass yn lioar gaelg as fishig,As eisht ta shin clashtyn bit beg elley ass yn lioar Gaelg as fishig.,And then we hear another little bit from the Manx and physics book.,,2384.92,2389.24,asr,97,2384.92,2389.24
 09142-s732,S001,skeeal my vea scruit ec brian mac stoyll as shoh mychione shenn shaner,"Skeeal my vea scruit ec Brian Mac Stoyll, as shoh mychione shenn Shaner.","A Story of my Life written by Brian Stowell, and this about an old Shaner.",,2389.42,2394.88,asr,95,2389.42,2394.88
 09142-s733,S001,brian va far enmyssit snouter stowell,Brian va far enmyssit Snouter Stowell.,Brian was nicknamed Snouter Stowell.,mixed,2394.88,2397.94,asr,96,2394.88,2397.94
-09142-s734,S311,goll as gaccan,Goll as gaccan.,Going and complaining.,,2398.92,2399.97,asr,72,2398.92,2399.97
+09142-s734,Music,,,,,2398.92,2399.97,asr,,2398.92,2399.97
 09142-s735,S006,gyn eaishtjee as clashtjee as ta jee ny neir,"Gyn eaishtjee as clashtjee, as ta Jee ny Neir.","Without listening and hearing, and God is the judge.",,2399.68,2405.41,asr,77,2399.68,2405.41
 09142-s736,S006,ta ned as moghrey leggadyn son y vlein shoh,Ta Ned as moghrey leggadyn son y vlein shoh.,Ned and Mowgli are legends for this year.,,2406.18,2409.66,asr,92,2406.18,2409.66
 09142-s737,S006,as ny sodjey my oddys ad coardail,As ny sodjey my oddys ad Coardail,And further if they can agree,,2410.16,2413.26,asr,91,2410.16,2413.26
-09142-s738,S311,sesshoonyn ashoon,Sesshoonyn ashoon.,National sessions.,,2418.71,2419.49,asr,26,2418.71,2419.49
-09142-s739,S311,radio vannin,Radio Vannin.,Manx Radio.,,2421.35,2422.82,asr,25,2421.35,2422.82
+09142-s738,Music,,,,,2418.71,2422.82,asr,,2418.71,2422.82
 09142-s740,S001,goll as gaccan,Goll as gaccan.,Going and complaining.,,2423.72,2424.71,asr,87,2423.72,2424.71
 09142-s741,Music,,,,,2429.10,2455.18,asr,,2429.10,2455.18
 09142-s752,S006,quoi ren row eh queeyl pock quaagh,Quoi ren row eh queeyl pock quaagh?,Who made that queer pocket wheel?,,2459.31,2462.01,asr,73,2459.31,2462.01
@@ -749,7 +740,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09142-s776,S006,va gra dy jagh eh sheese y lhargey dy tappee as hooar eh baase,va gra dy jagh eh sheese y lhargey dy tappee as hooar eh baase.,who said that he went down the slope quickly and he died.,,2535.99,2540.61,asr,94,2535.99,2540.61
 09142-s777,S006,cha daink eh dy ve,Cha daink eh dy ve,He didn't become,,2541.27,2544.63,asr,91,2541.27,2544.63
 09142-s778,S006,boght agh va'n argid ersooyl,"boght, agh va'n argid ersooyl","poor, but the money was gone",,2545.80,2548.17,asr,96,2545.80,2548.17
-09142-s779,S311,stationyn adsyn radio vannin,Stationyn adsyn Radio Vannin.,Manx Radio stations.,,2553.64,2557.75,asr,21,2553.64,2557.75
+09142-s779,Music,,,,,2553.64,2557.75,asr,,2553.64,2557.75
 09142-s780,S001,goll as gaccan,"Goll as Gaccan,","Going and stinking,",,2558.67,2559.66,asr,90,2558.67,2559.66
 09142-s781,S001,goll as gaccan vees goll er chebbal ec phil gawne as simon clarke,Goll as Gaccan vees goll er chebbal ec Phil Gawne as Simon Clarke.,Going on a Gaccan will be presented by Phil Gawne and Simon Clarke.,,2560.26,2564.61,asr,94,2560.26,2564.61
 09142-s782,S001,fastyr jedoonee,"Fastyr Jedoonee,","Sunday afternoon,",,2564.72,2565.74,asr,96,2564.72,2565.74
@@ -863,7 +854,4 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09142-s890,S001,ec jerrey yn chied chabdil as toshiaght nah chabdil y lioar dracula liorish bram stoker sy chyndaays ain fastyr beg jedoonee ayns claare ny gael,"Ec jerrey yn chied chabdil as toshiaght nah chabdil y lioar Dracula liorish Bram Stoker sy chyndaays ain, Fastyr beg Jedoonee ayns Claare ny Gael,","At the end of the first chapter and beginning of the second chapter of the book Dracula by Bram Stoker in our translation, A Little Sunday Afternoon in the Manx Language,",,3157.78,3167.45,asr,91,3157.78,3167.45
 09142-s891,S001,as myr shoh ta shin er jeet gys jerrey phodcast,as myr shoh ta shin er jeet gys jerrey phodcast.,and thus we have come to the end of the podcast.,,3168.86,3171.41,asr,97,3168.86,3171.41
 09142-s892,S001,shoh abbyr shen reesht reesht slane lhiu,"Shoh abbyr shen, reesht, reesht, slane lhiu.","Saying that, again, again, goodbye.",,3171.64,3174.70,asr,95,3171.64,3174.70
-09142-s893,S311,stashoonyn ashoon radio vannin,Stashoonyn ashoon Radio Vannin.,Manx Radio's national stations.,,3175.36,3178.84,asr,44,3175.36,3178.84
-09142-s894,Music,,,,,3180.56,3205.61,asr,,3180.56,3205.61
-09142-s900,S311,logh bee ayns shoh,Logh bee ayns shoh.,There will be a lake here.,,3206.93,3208.55,asr,46,3206.93,3208.55
-09142-s901,Music,,,,,3208.92,3209.88,asr,,3208.92,3209.88
+09142-s893,Music,,,,,3175.36,3209.88,asr,,3175.36,3209.88

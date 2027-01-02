@@ -5,7 +5,6 @@ line,idx,word,start,end,status,confidence
 1,0,powered,2.07,2.43,aligned,
 1,1,by,2.46,2.70,aligned,
 1,2,shure,2.70,3.03,aligned,
-2,0,eh,9.54,9.69,aligned,33
 3,0,shoh,12.97,13.18,aligned,81
 3,1,diu,13.18,13.42,aligned,82
 3,2,abbyr,13.63,13.87,aligned,95
@@ -163,8 +162,6 @@ line,idx,word,start,end,status,confidence
 12,0,she,84.82,85.15,aligned,62
 12,1,she,87.58,87.91,aligned,96
 12,2,eshyn,88.09,88.63,aligned,95
-13,0,ren,89.08,89.35,aligned,27
-13,1,eh,89.35,89.56,aligned,24
 14,0,she,90.09,90.48,aligned,97
 14,1,eshyn,90.75,91.26,aligned,93
 15,0,ren,91.80,92.10,aligned,96
@@ -364,10 +361,6 @@ line,idx,word,start,end,status,confidence
 65,0,ta,238.63,238.75,aligned,98
 65,1,bulladyn,238.75,239.29,aligned,96
 65,2,ayndaue,239.29,239.98,aligned,96
-66,0,stationyn,250.83,251.46,aligned,43
-66,1,adsyn,252.48,252.75,aligned,16
-66,2,radio,253.50,254.01,aligned,58
-66,3,vannin,254.76,254.94,aligned,56
 67,0,goll,255.85,256.06,aligned,74
 67,1,as,256.06,256.25,aligned,82
 67,2,gaccan,256.25,256.85,aligned,71
@@ -975,10 +968,6 @@ line,idx,word,start,end,status,confidence
 132,4,feed,532.68,533.10,aligned,50
 132,5,yn,533.79,533.88,aligned,96
 132,6,jerrey,533.88,534.21,aligned,93
-133,0,stashoonyn,539.93,540.53,aligned,15
-133,1,ashoon,540.53,540.71,aligned,28
-133,2,radio,542.60,543.11,aligned,43
-133,3,vannin,543.86,544.04,aligned,45
 134,0,goll,544.96,545.17,aligned,92
 134,1,as,545.17,545.35,aligned,97
 134,2,gaccan,545.35,545.95,aligned,89
@@ -1123,10 +1112,6 @@ line,idx,word,start,end,status,confidence
 146,6,ayns,617.69,617.96,aligned,96
 146,7,e,617.96,618.02,aligned,97
 146,8,vreetchyn,618.02,618.62,aligned,95
-147,0,stashoonyn,624.02,624.68,aligned,26
-147,1,ashoon,624.68,624.86,aligned,42
-147,2,mario,626.96,627.20,aligned,26
-147,3,vannin,627.95,628.13,aligned,29
 148,0,goll,629.05,629.26,aligned,90
 148,1,as,629.26,629.44,aligned,95
 148,2,gaccan,629.44,630.04,aligned,87
@@ -2382,7 +2367,3 @@ line,idx,word,start,end,status,confidence
 286,2,reesht,1257.24,1257.69,aligned,96
 287,0,slane,1258.08,1258.35,aligned,92
 287,1,lhiu,1258.35,1258.62,aligned,92
-289,0,logh,1290.99,1291.11,aligned,15
-289,1,bee,1291.11,1291.20,aligned,44
-289,2,ayns,1291.77,1292.01,aligned,64
-289,3,shoh,1292.01,1292.16,aligned,64

@@ -1,7 +1,7 @@
 Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
 09211-s001,S001,Manx Radio Podcasts.,Manx Radio Podcasts.,,en,0.12,1.86,asr,,0.12,1.86
 09211-s002,S001,powered by shure,Powered by Shure.,T'eh goll dys y traa.,mixed,2.07,3.03,asr,,2.07,3.03
-09211-s003,S311,seshoon yn ashoon radio bayrney,Seshoon yn Ashoon Radio Bayrney,The Irish Radio Nation's session,,7.08,8.01,asr,34,7.08,8.01
+09211-s003,Music,,,,,7.08,8.01,asr,,7.08,8.01
 09211-s004,S001,shoh diu podcast abbyr shen reesht,Shoh diu Podcast Abbyr shen reesht.,Here's a Podcast for you. Say that again.,,13.00,15.22,asr,95,13.00,15.22
 09211-s005,S001,she maralyn crellin va chebbal shiaght laa fastyr beg jerdein ec shey er y chlag,She Maralyn Crellin va chebbal shiaght laa fastyr beg Jerdein ec shey er y chlag,It was Maralyn Crellin who was offering seven days on Thursday evening at 6 o'clock,,15.83,20.93,asr,95,15.83,20.93
 09211-s006,S015,the cruinnaght ayns y cummey noaemshiragh ny feailley toiggal eary shiaghtin as cuirraghey'n kiaull,"The Cruinnaght ayns y cummey noaemshiragh ny feailley toiggal Eary shiaghtin as cuirraghey'n kiaull,","The gathering in the informal form of a feast, meaning a week's breakfast and singing the music,",,25.73,32.15,asr,80,25.73,32.15
@@ -63,7 +63,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09211-s062,S002,the as foddee shiu er cur cheb urree,"The, as foddee shiu er cur cheb urree.","Yes, and you may have made an offer on it.",,295.37,299.36,asr,90,295.37,299.36
 09211-s063,S002,so loot billey shoh looks billiards mee shoh bwoalley,So loot billey shoh Looks billiards mee shoh bwoalley.,So this tree lot Looks like billiards I'm beating this.,,299.75,303.98,asr,91,299.75,303.98
 09211-s064,S002,as son son myr,"As son, son, myr","And for, for, as",,304.12,307.12,asr,92,304.12,307.12
-09211-s065,S311,ta shiu geaishtagh rish,Ta shiu geaishtagh rish,You are listening to it,,307.91,308.99,asr,81,307.91,308.99
+09211-s065,Music,,,,,307.91,308.99,asr,,307.91,308.99
 09211-s066,S002,kiaull as va shen y boayl lhoob lesh son myr magher,"Kiaull, as va shen y boayl lhoob lesh son, myr magher,","Music, and that was the place he loved for him, like a field,",,309.03,314.13,asr,91,309.03,314.13
 09211-s067,S002,as lhig dooin jeeaghyn bit beg ec stoo ta goll er ayns mannin,as lhig dooin jeeaghyn bit beg ec stoo ta goll er ayns Mannin.,and let's look a little bit at the stuff that's going on in the Isle of Man.,,314.82,320.49,asr,96,314.82,320.49
 09211-s068,S002,well er,"Well, er","Well, er",,320.88,321.81,asr,96,320.88,321.81
@@ -189,7 +189,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09211-s188,S002,shoh missing you,Shoh missing you.,This is missing you.,mixed,908.77,910.00,asr,88,908.77,910.00
 09211-s189,S002,arrane scruit ec creestee mooar as goit aynshoh ec tarad sarjant,Arrane scruit ec Creestee Mooar as goit aynshoh ec tarad Sarjant.,A song written by Christian Moore and taken here by the Sarjant's quartet.,,910.15,916.09,asr,95,910.15,916.09
 09211-s190,S002,gow shiu soylley jehshoh assyl,Gow shiu soylley jehshoh assyl,Take pleasure in this donkey,,916.45,918.85,asr,89,916.45,918.85
-09211-s191,S311,geaishtagh rish kiaull as,Geaishtagh rish kiaull as,Listening to music and,,918.88,920.05,asr,84,918.88,920.05
+09211-s191,Music,,,,,918.88,920.05,asr,,918.88,920.05
 09211-s192,S002,luar blaynt ayn as tayrn sarjant lesh missing you,"Luar, blaynt ayn, as tayrn Sarjant lesh missing you.","A month, a year, and drawing a sargent with a miss you.",,921.40,926.50,asr,83,921.40,926.50
 09211-s193,S002,veih'n albym oc jiu jus ny enmyn oc as,"Veih'n albym oc jiu jus ny enmyn oc, as","From their album today just their names, and",,926.71,930.88,asr,96,926.71,930.88
 09211-s194,S002,yn phossan sjerree er y valley shoh jeh chiaulleyderyn vees cleigh aeg,"yn phossan sjerree er y valley shoh jeh chiaulleyderyn vees cleigh aeg,","the last group of musicians in this town will be a young hedge,",,932.03,938.03,asr,88,932.03,938.03
@@ -392,8 +392,4 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09211-s391,S001,she bee eh mysh shiaght beeym,"She bee eh mysh shiaght beeym,","Yes, it will be about seven I will be,",,1849.40,1850.93,asr,94,1849.40,1850.93
 09211-s392,S001,as shen eh veih abbyr shen reesht,as shen eh veih Abbyr shen reesht.,and that's it from Say that again.,,1851.94,1853.74,asr,96,1851.94,1853.74
 09211-s393,S001,cheayrt shoh slane lhiu,"Cheayrt shoh, slane lhiu","This time, complete with you",,1853.77,1855.39,asr,96,1853.77,1855.39
-09211-s394,S311,seshoonyn ashoon,Seshoonyn ashoon.,National sessions.,,1855.91,1856.75,asr,40,1855.91,1856.75
-09211-s395,S311,radio vannin,Radio Vannin.,Manx Radio.,,1858.46,1859.36,asr,49,1858.46,1859.36
-09211-s396,Music,,,,,1861.09,1886.14,asr,,1861.09,1886.14
-09211-s403,S311,logh bee ayns shoh,Logh bee ayns shoh.,There will be a lake here.,,1887.44,1888.86,asr,48,1887.44,1888.86
-09211-s404,Music,,,,,1889.43,1890.39,asr,,1889.43,1890.39
+09211-s394,Music,,,,,1855.91,1890.39,asr,,1855.91,1890.39

@@ -5,12 +5,6 @@ line,idx,word,start,end,status,confidence
 1,0,powered,2.04,2.40,aligned,
 1,1,by,2.43,2.67,aligned,
 1,2,shure,2.67,3.00,aligned,
-2,0,That's,8.29,8.74,aligned,
-2,1,a,9.88,9.91,aligned,
-2,2,"nice,",9.91,10.09,aligned,
-2,3,nice,10.90,11.02,aligned,
-2,4,radio,11.02,11.47,aligned,
-2,5,banner.,12.25,12.43,aligned,
 3,0,abbyr,13.27,13.57,aligned,96
 3,1,shen,13.57,13.87,aligned,97
 3,2,reesht,13.87,14.29,aligned,96
@@ -106,9 +100,6 @@ line,idx,word,start,end,status,confidence
 12,3,cooishyn,49.41,49.86,aligned,96
 12,4,vec,49.86,50.13,aligned,54
 13,0,dooinneyl,50.13,50.58,aligned,24
-14,0,t'ou,50.92,51.07,aligned,46
-14,1,geaishtagh,51.13,51.73,aligned,94
-14,2,rish,51.73,51.88,aligned,96
 15,0,fastyr,58.50,58.83,aligned,97
 15,1,mie,58.83,59.22,aligned,97
 15,2,failt,59.34,59.64,aligned,97
@@ -1944,7 +1935,6 @@ line,idx,word,start,end,status,confidence
 228,18,toshiaght,1073.04,1073.46,aligned,95
 228,19,arree,1073.55,1073.88,aligned,96
 228,20,aym,1074.42,1075.26,aligned,83
-229,0,bee,1076.17,1076.44,aligned,21
 230,0,cha,1077.90,1077.99,aligned,45
 230,1,toshiaght,1077.99,1078.29,aligned,70
 230,2,arree,1078.29,1078.56,aligned,76
@@ -3894,7 +3884,3 @@ line,idx,word,start,end,status,confidence
 397,4,shoh,1994.66,1995.14,aligned,96
 397,5,slane,1995.47,1995.92,aligned,96
 397,6,ayd,1995.92,1996.10,aligned,90
-399,0,logh,2028.13,2028.31,aligned,25
-399,1,bee,2028.55,2028.64,aligned,38
-399,2,ayns,2028.91,2029.18,aligned,57
-399,3,shoh,2029.18,2029.30,aligned,57

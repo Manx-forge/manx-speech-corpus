@@ -1,7 +1,7 @@
 Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
 09359-s001,S001,Manx Radio Podcasts.,Manx Radio Podcasts.,,en,0.09,1.83,asr,,0.09,1.83
 09359-s002,S001,powered by shure,Powered by Shure.,T'eh goll dys y traa.,mixed,2.04,3.00,asr,,2.04,3.00
-09359-s003,S325,eh,Eh.,Him.,,9.51,9.66,asr,24,9.51,9.66
+09359-s003,Music,,,,,9.51,9.66,asr,,9.51,9.66
 09359-s004,S001,the abbyr shen reesht,The Abbyr shen reesht.,Say that again.,,12.43,13.75,asr,77,12.43,13.75
 09359-s005,S001,ta'n pobble shoh,"Ta'n pobble shoh,","This people,",,13.75,14.80,asr,47,13.75,14.80
 09359-s006,S001,as ta straih noa jeh'n claare vees enmyssit shiaght laa er nghoaill toshiaght reesht as myr shoh hoshiaght shoh meer gyere sy ghaelg ass yn claare shen,"as ta straih noa jeh'n claare vees enmyssit Shiaght Laa er nghoaill toshiaght reesht, as myr shoh hoshiaght shoh meer gyere sy Ghaelg ass yn claare shen","and a new series of the programme that will be called Seven Days has begun again, and thus for the first time a sharp piece in Manx from that programme",,15.51,25.41,asr,94,15.51,25.41
@@ -22,7 +22,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09359-s021,S001,sy phodcast shoh ta shin clashtyn cooishyn deiney quaiyl sy chlaare echey kiaull as cooish,"Sy phodcast shoh ta shin clashtyn cooishyn deiney quaiyl sy chlaare echey, Kiaull as cooish.","In this podcast, we hear the talks of a well-known man in his programme, Music and Discourse.",,142.52,148.52,asr,93,142.52,148.52
 09359-s022,S001,ga nagh vel shin clashtyn kiaull t'eh dy mennick loayrt mychione,"Ga nagh vel shin clashtyn Kiaull, t'eh dy mennick loayrt mychione.","Although we don't hear music, he often talks about it.",,148.94,152.54,asr,93,148.94,152.54
 09359-s023,S001,agh shoh danyal,Agh shoh danyal,But this is Daniel,,153.27,154.41,asr,70,153.27,154.41
-09359-s024,S325,ta shiu geaishtagh rish,Ta shiu geaishtagh rish,You are listening to it,,154.95,156.00,asr,78,154.95,156.00
+09359-s024,Music,,,,,154.95,156.00,asr,,154.95,156.00
 09359-s025,S001,kiaull,Kiaull.,Musical accompaniment.,,156.06,156.36,asr,62,156.06,156.36
 09359-s026,S002,fastyr mie ta shiu geaishtagh rish kiaull as cooish er radio vannin eh aym,"Fastyr mie, ta shiu geaishtagh rish kiaull as cooish er Radio Vannin eh aym","Good evening, you are listening to music and a topic on Manx Radio at me",,162.12,165.78,asr,96,162.12,165.78
 09359-s027,S002,nish ta ny whaiyl as er y claare fastyr jiu kiaull veih feiy ny cruinney,"nish ta ny whaiyl, as er y claare fastyr jiu, Kiaull veih feiy ny cruinney,","now is the court, and on the programme this evening, Music from around the world,",,166.74,170.73,asr,80,166.74,170.73
@@ -324,9 +324,4 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09359-s323,S001,as lesh shen kiart nish shen ooilley veih,"as lesh shen kiart nish, Shen ooilley veih.","and with that just now, That is all from him.",,1647.50,1649.90,asr,96,1647.50,1649.90
 09359-s324,S001,abbyr shen reesht,Abbyr shen reesht.,Say that again.,,1649.93,1650.98,asr,97,1649.93,1650.98
 09359-s325,S001,slane ayd,Slane ayd.,Farewell.,,1651.49,1651.97,asr,97,1651.49,1651.97
-09359-s326,S325,stashoonyn,Stashoonyn.,Stations.,,1652.60,1653.29,asr,22,1652.60,1653.29
-09359-s327,S325,nah shenn rheynn goll,"Nah, shenn rheynn goll","Next, an old division goes",,1653.71,1655.78,asr,50,1653.71,1655.78
-09359-s328,S325,bayrney,bayrney.,capstan.,,1657.19,1657.43,asr,19,1657.19,1657.43
-09359-s329,Music,,,,,1657.66,1682.71,asr,,1657.66,1682.71
-09359-s334,S325,logh bee ayns shoh,Logh bee ayns shoh.,There will be a lake here.,,1684.03,1685.17,asr,48,1684.03,1685.17
-09359-s335,Music,,,,,1686.00,1686.96,asr,,1686.00,1686.96
+09359-s326,Music,,,,,1652.60,1686.96,asr,,1652.60,1686.96

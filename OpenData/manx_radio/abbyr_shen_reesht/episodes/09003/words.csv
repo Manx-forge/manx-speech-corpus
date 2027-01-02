@@ -1481,8 +1481,6 @@ line,idx,word,start,end,status,confidence
 279,5,earroo,820.20,820.44,aligned,27
 279,6,as,820.80,820.86,aligned,77
 280,0,vees,818.53,818.65,aligned,32
-281,0,ta'n,820.41,820.83,aligned,61
-281,1,kiarnys,820.83,821.34,aligned,9
 282,0,va,821.79,821.88,aligned,23
 282,1,cooinaghtyn,821.88,822.60,aligned,48
 282,2,aym,822.69,823.02,aligned,74
@@ -2175,8 +2173,6 @@ line,idx,word,start,end,status,confidence
 444,12,fer,1249.77,1249.94,aligned,81
 444,13,t'ec,1249.94,1250.28,aligned,80
 444,14,cloie,1250.58,1250.88,aligned,76
-445,0,cha,1250.78,1250.87,aligned,20
-445,1,nel,1251.97,1252.07,aligned,20
 446,0,Yeah.,1252.01,1252.18,aligned,
 447,0,well,1252.41,1252.56,aligned,92
 447,1,cha,1252.56,1252.65,aligned,96
@@ -2213,8 +2209,6 @@ line,idx,word,start,end,status,confidence
 454,3,doillee,1278.42,1279.02,aligned,96
 454,4,ve,1279.14,1279.47,aligned,97
 454,5,ben,1279.47,1279.89,aligned,97
-455,0,cha,1282.23,1282.32,aligned,16
-455,1,nel,1282.50,1282.62,aligned,16
 456,0,ny,1283.39,1283.55,aligned,92
 456,1,cheayrtyn,1283.61,1284.06,aligned,83
 456,2,t'eh,1284.14,1284.44,aligned,97
@@ -2446,10 +2440,6 @@ line,idx,word,start,end,status,confidence
 506,1,lhiettal,1423.71,1424.04,aligned,28
 506,2,as,1424.04,1424.16,aligned,44
 506,3,deiney,1424.16,1424.70,aligned,23
-507,0,"No,",1424.39,1424.48,aligned,
-507,1,just,1424.76,1424.96,aligned,
-507,2,Miss,1424.96,1425.14,aligned,
-507,3,Dynamite.,1425.14,1425.57,aligned,
 508,0,Oh,1425.69,1425.87,aligned,
 508,1,yeah.,1425.87,1426.05,aligned,
 509,0,ta,1426.93,1427.08,aligned,96
@@ -2678,7 +2668,6 @@ line,idx,word,start,end,status,confidence
 542,2,as,1549.68,1549.83,aligned,73
 542,3,uss,1550.10,1550.49,aligned,92
 542,4,caineil,1550.64,1551.18,aligned,12
-543,0,bee,1558.54,1558.72,aligned,22
 544,0,moghrey,1562.11,1562.44,aligned,94
 544,1,jedoonee,1562.44,1562.95,aligned,92
 545,0,shenn,1564.46,1564.94,aligned,96
@@ -3382,7 +3371,6 @@ line,idx,word,start,end,status,confidence
 619,17,baase,1917.09,1917.57,aligned,97
 619,18,lesh,1917.84,1918.05,aligned,97
 619,19,screeagh,1918.05,1918.68,aligned,96
-620,0,Pooghit,1918.80,1919.64,aligned,
 621,0,y,1919.32,1919.41,aligned,75
 621,1,cheu,1919.50,1919.80,aligned,66
 621,2,s'teiyjee,1919.80,1920.58,aligned,20
@@ -3920,7 +3908,3 @@ line,idx,word,start,end,status,confidence
 673,10,reesht,2194.68,2195.10,aligned,96
 673,11,son,2195.46,2195.70,aligned,74
 673,12,eu,2195.70,2195.97,aligned,44
-675,0,logh,2242.34,2242.49,aligned,37
-675,1,bee,2242.79,2242.91,aligned,37
-675,2,ayns,2243.12,2243.39,aligned,61
-675,3,shoh,2243.39,2243.51,aligned,64

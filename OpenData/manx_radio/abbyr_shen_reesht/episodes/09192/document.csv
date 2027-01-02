@@ -1,14 +1,12 @@
 Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
 09192-s001,S001,Manx Radio Podcasts.,Manx Radio Podcasts.,,en,0.12,1.86,asr,,0.12,1.86
 09192-s002,S001,powered by shure,Powered by Shure.,T'eh goll dys y traa.,mixed,2.07,3.03,asr,,2.07,3.03
-09192-s003,S002,seshtallyn,Seshtallyn.,Disciples of Christ.,,3.44,4.10,asr,7,3.44,4.10
+09192-s003,Music,,,,,3.44,4.10,asr,,3.44,4.10
 09192-s004,S001,mie dy liooar,Mie dy liooar.,Good enough.,,8.43,9.03,asr,97,8.43,9.03
 09192-s005,S001,shoh diu abbyr shen reesht agh giare dy liooar ta'n podcast cheayrt shoh moddey oddys ayns shen as ooilley,"Shoh diu Abbyr shen reesht, agh giare dy liooar ta'n podcast cheayrt shoh moddey oddys ayns shen as ooilley.","This is for you Say that again, but short enough, the podcast this time is a dog's chance in that and all.",,9.06,15.63,asr,92,9.06,15.63
 09192-s006,S001,hoshiaght shoh dooin dooinney quaiyl vees chebbal jamys jeheiney claare vees goll er jannoo eddyr rugby shee as radio vannin,Hoshiaght shoh dooin dooinney quaiyl vees chebbal Jamys Jeheiney Claare vees goll er jannoo eddyr rugby Shee as Radio Vannin.,First up for us is James Quayle who will present on Friday a programme to be made between Rugby Union and Manx Radio.,,15.66,22.59,asr,93,15.66,22.59
 09192-s007,S001,eh aym veih queig beeym gys she beeym,"Eh aym veih queig, Beeym gys she, Beeym.","I have it from five, I will be to six, I will be.",,24.96,27.36,asr,92,24.96,27.36
-09192-s008,S313,ta shiu geaishtagh,Ta shiu geaishtagh,You are listening,,31.13,31.97,asr,92,31.13,31.97
-09192-s009,S001,vees jirree,Vees jirree.,That will come to pass.,,32.06,32.51,asr,33,32.06,32.51
-09192-s010,S313,kys jeheiney,Kys Jeheiney.,How Friday.,,32.84,33.50,asr,28,32.84,33.50
+09192-s008,Music,,,,,31.13,33.50,asr,,31.13,33.50
 09192-s011,S002,fastyr mie,Fastyr mie.,Good evening.,,34.20,35.10,asr,90,34.20,35.10
 09192-s012,S002,as ta shiu geaishtagh rish jamys jeheiney er radio vannin eh aym,As ta shiu geaishtagh rish Jamys Jeheiney er Radio Vannin eh aym,And you're listening to James on Friday on Manx Radio,,35.13,39.12,asr,97,35.13,39.12
 09192-s013,S002,er y claare,er y claare.,on the plate.,,39.90,40.44,asr,91,39.90,40.44
@@ -38,10 +36,10 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09192-s037,S002,shen eh mie jannoo rishyn veih,Shen eh mie jannoo rishyn veih.,That's a good thing to do for him.,,144.31,147.01,asr,91,144.31,147.01
 09192-s038,S002,Hoo.,Hoo.,,en,147.44,147.79,asr,,147.44,147.79
 09192-s039,S002,as lurg shen cheayll shin ny raaghyn shoh,As lurg shen cheayll shin ny raaghyn shoh.,And after that we heard these sayings.,,148.69,151.03,asr,94,148.69,151.03
-09192-s040,S313,as v'eh ny hoght day as nuy as,"As v'eh ny hoght day as nuy, as","And it was the eighth day and the ninth, and",,153.83,156.11,asr,51,153.83,156.11
+09192-s040,Music,,,,,153.83,156.11,asr,,153.83,156.11
 09192-s041,S002,y hardinge naight,"Y hardinge naight,","The news anchor,",,159.82,161.08,asr,66,159.82,161.08
 09192-s042,S002,as shoh yn arrane sjerree cheayll shin,As shoh yn arrane sjerree cheayll shin.,And this is the last song we heard.,,163.33,165.52,asr,94,163.33,165.52
-09192-s043,S313,Oh.,Oh.,,en,174.05,174.29,asr,,174.05,174.29
+09192-s043,Music,,,,,174.05,174.29,asr,,174.05,174.29
 09192-s044,S002,as erlhiams dy jeanym geddyn earishyn as shen,As erlhiams dy jeanym geddyn earishyn as shen.,And I reckon that I'll get times like that.,,176.91,180.15,asr,62,176.91,180.15
 09192-s045,S002,ga baie yalloo brick royd,Ga baie yalloo Brick Royd.,Although Brick Road is a picturesque bay.,,181.07,182.60,asr,90,181.07,182.60
 09192-s046,S002,va mee aym cloie ny harraneyn echey derrey va,Va mee aym cloie ny harraneyn echey derrey va,I had to play his songs until he was,,183.35,185.81,asr,88,183.35,185.81
@@ -49,9 +47,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09192-s048,S002,erlhiams nagh vel shen taghyrt rish tammylt ayns yn arrane shen,Erlhiams nagh vel shen taghyrt rish tammylt ayns yn arrane shen?,I don't suppose that happens for a while in that song?,,188.40,192.78,asr,97,188.40,192.78
 09192-s049,S002,well lhig dooin cur toshiaght er y ghamman shen reesht son yn chiaghtin shoh,"Well, lhig dooin cur toshiaght er y ghamman shen reesht son yn chiaghtin shoh.","Well, let's start that game again for this week.",,193.76,198.59,asr,93,193.76,198.59
 09192-s050,S002,shoh yn chied arrane everything eh doo eh dooyrt,"Shoh yn chied arrane Everything eh, doo eh, dooyrt","This is the first song Everything he did, he said,",,199.31,202.82,asr,91,199.31,202.82
-09192-s051,S313,I could help,I could help,,en,210.31,210.67,asr,,210.31,210.67
-09192-s052,S313,"it, there's nothing I won't want.","it, there's nothing I won't want.",,en,212.41,214.24,asr,,212.41,214.24
-09192-s053,S313,Do it for you.,Do it for you.,,en,224.47,225.65,asr,,224.47,225.65
+09192-s051,Music,,,,,210.31,225.65,asr,,210.31,225.65
 09192-s054,S002,it's ta shen,It's ta shen.,That's it.,mixed,228.75,229.59,asr,74,228.75,229.59
 09192-s055,S002,brian adams as yn arrane,Brian Adams as yn arrane.,Brian Adams and the song.,,229.76,231.35,asr,73,229.76,231.35
 09192-s056,S002,"Everything I do, I do it for you.","Everything I do, I do it for you.",,en,231.81,234.59,asr,,231.81,234.59
@@ -75,9 +71,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09192-s074,S002,v'ad ooilley va ooilley ny vad orroo enmyssit lurg oc,"v'ad ooilley, Va ooilley ny vad orroo enmyssit lurg oc.","they were all, All that was on them was named after them.",,297.42,302.67,asr,92,297.42,302.67
 09192-s075,S002,shoh yn nah nish ayns y ghamman yn chiaghtin shoh,"Shoh yn nah nish ayns y ghamman yn chiaghtin shoh,","This is the second now in the game this week,",,303.30,306.30,asr,95,303.30,306.30
 09192-s076,S002,belief liorish share,"belief, liorish share.","believe it or not, by far the best.",,307.74,309.39,asr,71,307.74,309.39
-09192-s077,S313,"I can feel something inside me say, I really don't think you're strong enough, no.","I can feel something inside me say, I really don't think you're strong enough, no.",,en,315.60,324.80,asr,,315.60,324.80
-09192-s078,S313,Do you believe in life after love?,Do you believe in life after love?,,en,324.80,329.09,asr,,324.80,329.09
-09192-s079,S313,"I can feel something inside me say, I really...","I can feel something inside me say, I really...",,en,329.09,334.61,asr,,329.09,334.61
+09192-s077,Music,,,,,315.60,334.61,asr,,315.60,334.61
 09192-s080,S002,shen yn toshiaght jeh'n ghamman ain,Shen yn toshiaght jeh'n ghamman ain.,That is the beginning of our game.,,336.34,338.92,asr,96,336.34,338.92
 09192-s081,S002,cre yn chiangley eddyr ny raane,Cre yn chiangley eddyr ny raane?,What's the connection between the collateral?,,340.18,342.79,asr,94,340.18,342.79
 09192-s082,S002,bleeantyn liorish share,Bleeantyn liorish share?,Years by better?,,343.15,344.77,asr,84,343.15,344.77
@@ -99,11 +93,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09192-s098,S002,foddee dy bee shen red beg aitt fakin cre yn er yn arrane ta mee er reih son yn er yn trass er enn shoh,"Foddee dy bee shen red beg aitt fakin cre yn, er yn arrane ta mee er reih son yn, er, yn trass er enn shoh.","Maybe that will be a little funny to see what the, on the song I have chosen for the, on, the third on this.",,405.29,414.23,asr,93,405.29,414.23
 09192-s099,S002,lhig dooin clashtyn shoh nish,Lhig dooin clashtyn shoh nish.,Let's hear this now.,,414.23,415.67,asr,96,414.23,415.67
 09192-s100,S002,shoh my guint veih better veih dy daink eh vieys as,Shoh my guint veih better veih dy daink eh vieys as,This is my wound from better than that he came from goodness and,,416.09,419.72,asr,76,416.09,419.72
-09192-s101,S313,We're going to Ibiza,We're going to Ibiza,,en,420.92,421.88,asr,,420.92,421.88
-09192-s102,S313,to the Island.,to the Island.,,en,425.81,427.31,asr,,425.81,427.31
-09192-s103,S313,We're gonna have a party,We're gonna have a party,,en,429.61,431.71,asr,,429.61,431.71
-09192-s104,S313,merit raaneynsee.,merit raaneynsee.,,en,434.18,434.81,asr,,434.18,434.81
-09192-s105,S313,We're going Twoaie Pizza,We're going Twoaie Pizza,,en,438.80,440.42,asr,,438.80,440.42
+09192-s101,Music,,,,,420.92,440.42,asr,,420.92,440.42
 09192-s106,S002,dy daink eh boy lesh yn arrane sjerree ayns y ghamman ain kianglaghyn kiaullee yn chiaghtin shoh,Dy daink eh boy lesh yn arrane sjerree ayns y ghamman ain kianglaghyn kiaullee yn chiaghtin shoh.,That he came boy with the last song in our game of music bindings this week.,,442.46,447.47,asr,93,442.46,447.47
 09192-s107,S002,so cha nel mish shickyr firrinagh,So cha nel mish shickyr firrinagh.,So I'm not really sure.,,448.43,450.47,asr,96,448.43,450.47
 09192-s108,S002,cha nel mee shickyr,Cha nel mee shickyr.,I am not certain.,,450.53,451.22,asr,97,450.53,451.22
@@ -121,7 +111,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09192-s120,S002,un ynnyd echey,un ynnyd echey.,he has one place.,,487.11,487.86,asr,95,487.11,487.86
 09192-s121,S002,as ta fys aym nagh vel shen aashagh da dy reaghey,As ta fys aym nagh vel shen aashagh da dy reaghey.,And I know that that is not an easy decision for him.,,487.98,491.52,asr,96,487.98,491.52
 09192-s122,S002,so,So,so,,492.42,492.84,asr,97,492.42,492.84
-09192-s123,S313,foddee oo,Foddee oo.,You may.,,496.89,497.22,asr,53,496.89,497.22
+09192-s123,Music,,,,,496.89,497.22,asr,,496.89,497.22
 09192-s124,S002,ta,Ta.,"Yes, there is.",,499.79,499.91,asr,85,499.79,499.91
 09192-s125,S002,as cre yn chiangley vel fys ec peiagh erbee as jeanym geddyn freggyrt,As cre yn chiangley vel fys ec peiagh erbee As jeanym geddyn freggyrt,And what the connection is anyone knows and I will get an answer,,500.12,505.94,asr,96,500.12,505.94
 09192-s126,S002,ta gobbragh son ooilley ny harraneyn roish jerrey caghlaa,ta gobbragh son ooilley ny harraneyn roish jerrey caghlaa?,that works for all the hurricanes before the end of change?,,506.66,510.20,asr,96,506.66,510.20
@@ -277,7 +267,4 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09192-s276,S001,she bee eh mysh shiaght beeym,She bee eh mysh shiaght beeym.,"Yes, it will be about seven I will be.",,1227.83,1229.42,asr,96,1227.83,1229.42
 09192-s277,S001,shen eh kiart nish as veih abbyr shen reesht,Shen eh kiart nish as veih abbyr shen reesht.,That's it right now and from say that again.,,1230.72,1233.42,asr,94,1230.72,1233.42
 09192-s278,S001,slane lhiu,Slane lhiu.,Farewell.,,1233.54,1234.17,asr,94,1233.54,1234.17
-09192-s279,S313,yn,Yn,The,,1251.81,1251.87,asr,20,1251.81,1251.87
-09192-s280,Music,,,,,1254.33,1279.38,asr,,1254.33,1279.38
-09192-s286,S313,logh bee ayns shoh,Logh bee ayns shoh.,There will be a lake here.,,1280.72,1282.31,asr,50,1280.72,1282.31
-09192-s287,Music,,,,,1282.69,1283.65,asr,,1282.69,1283.65
+09192-s279,Music,,,,,1251.81,1283.65,asr,,1251.81,1283.65

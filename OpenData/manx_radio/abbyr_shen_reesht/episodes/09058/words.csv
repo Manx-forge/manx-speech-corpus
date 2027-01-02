@@ -140,9 +140,6 @@ line,idx,word,start,end,status,confidence
 11,12,phil,54.99,55.20,aligned,96
 11,13,ginsh,55.20,55.56,aligned,97
 11,14,dooin,55.56,55.74,aligned,93
-12,0,goll,56.56,56.80,aligned,73
-12,1,as,56.80,56.98,aligned,73
-12,2,gaccan,56.98,57.49,aligned,63
 13,0,y,62.50,62.53,aligned,73
 13,1,garey,62.74,63.13,aligned,93
 13,2,neayrs,63.13,63.52,aligned,77
@@ -299,10 +296,6 @@ line,idx,word,start,end,status,confidence
 36,17,er,148.19,148.34,aligned,97
 36,18,my,148.34,148.46,aligned,97
 36,19,ordaag,148.49,149.15,aligned,97
-37,0,stationyn,154.45,155.08,aligned,17
-37,1,adsyn,156.01,156.34,aligned,15
-37,2,radio,157.09,157.60,aligned,27
-37,3,vannin,158.35,158.56,aligned,39
 38,0,goll,159.47,159.68,aligned,91
 38,1,as,159.68,159.85,aligned,97
 38,2,gaccan,159.85,160.46,aligned,88
@@ -1657,7 +1650,3 @@ line,idx,word,start,end,status,confidence
 174,2,reesht,743.21,743.57,aligned,96
 175,0,slane,743.87,744.14,aligned,96
 175,1,lhiu,744.14,744.32,aligned,96
-177,0,logh,780.17,780.33,aligned,17
-177,1,bee,780.60,780.68,aligned,60
-177,2,ayns,780.96,781.20,aligned,63
-177,3,shoh,781.20,781.35,aligned,63

@@ -5,9 +5,6 @@ line,idx,word,start,end,status,confidence
 1,0,powered,2.04,2.40,aligned,
 1,1,by,2.43,2.67,aligned,
 1,2,shure,2.67,3.00,aligned,
-2,0,Reading,4.08,4.44,aligned,
-2,1,over,4.44,4.56,aligned,
-2,2,the,5.40,5.49,aligned,
 3,0,sy,6.99,7.14,aligned,84
 3,1,phodcast,7.14,7.65,aligned,77
 3,2,shoh,7.65,8.10,aligned,97
@@ -3273,7 +3270,3 @@ line,idx,word,start,end,status,confidence
 332,6,reesht,1613.05,1613.41,aligned,97
 333,0,slane,1613.68,1614.10,aligned,97
 333,1,ayd,1614.10,1614.28,aligned,97
-335,0,logh,1649.83,1649.98,aligned,12
-335,1,bee,1650.25,1650.34,aligned,40
-335,2,ayns,1650.61,1650.85,aligned,55
-335,3,shoh,1650.85,1651.42,aligned,55

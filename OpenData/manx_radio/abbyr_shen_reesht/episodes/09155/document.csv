@@ -1,8 +1,7 @@
 Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
 09155-s001,S001,Manx Radio Podcasts.,Manx Radio Podcasts.,,en,0.12,1.86,asr,,0.12,1.86
 09155-s002,S001,powered by shure,Powered by Shure.,T'eh goll dys y traa.,mixed,2.07,3.03,asr,,2.07,3.03
-09155-s003,S181,seshoon yn radio,Seshoon yn Radio,Radio session,,7.38,7.80,asr,42,7.38,7.80
-09155-s004,S181,bayrn enn,Bayrn Enn.,St. Ann's Way.,,9.21,9.93,asr,20,9.21,9.93
+09155-s003,Music,,,,,7.38,9.93,asr,,7.38,9.93
 09155-s005,S001,ta mee smooinaghtyn dy row yn earroo shoh jeh abbyr shen reesht jeant aym hannah,Ta mee smooinaghtyn dy row yn earroo shoh jeh Abbyr shen reesht jeant aym hannah.,I think that this number of saying that again I had already done.,,12.85,16.87,asr,95,12.85,16.87
 09155-s006,S001,ren mee aarlaghey ny peeshyn myr shoh gowjee my leshtal son yn vurmey roish dou eh y forsdal,"Ren mee aarlaghey ny peeshyn myr shoh, gowjee my leshtal son yn vurmey roish dou eh y Forsdal.","I prepared the pieces like this, take my apologies for the mess before I send it to Foxdale.",,17.57,23.54,asr,92,17.57,23.54
 09155-s007,S001,hoshiaght meeryn sy ghaelg va ry chlashtyn ayns shiaght laa fastyr jerdein as maralyn crellin chebbal yn chied chlaare sy straih noa,Hoshiaght meeryn sy Ghaelg va ry chlashtyn ayns shiaght laa fastyr Jerdein as Maralyn Crellin chebbal yn chied chlaare sy straih noa,First Manx language pieces to be heard in seven days Thursday evening with Maralyn Crellin delivering the first programme in the new series,,24.48,32.82,asr,96,24.48,32.82
@@ -29,7 +28,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09155-s028,S001,marran crellin as shiaght laa,Marran Crellin as shiaght laa.,Crellin's Mist and Seven Days.,,167.08,169.12,asr,91,167.08,169.12
 09155-s029,S001,ta jamys jeheiney ry chlashtyn fastyr jeheiney er radio vannin,Ta Jamys Jeheiney ry chlashtyn Fastyr Jeheiney er Radio Vannin.,James Friday can be heard on Manx Radio on Friday afternoon.,,170.67,174.66,asr,95,170.67,174.66
 09155-s030,S001,am threejeig sheyadhoght shoh claare dy lhieeney boirey,Am threejeig sheyadhoght shoh claare dy lhieeney boirey,On this thirteenth of July a programme to fill,,174.75,178.77,asr,89,174.75,178.77
-09155-s031,S181,yn,Yn,The,,180.48,180.54,asr,26,180.48,180.54
+09155-s031,Music,,,,,180.48,180.54,asr,,180.48,180.54
 09155-s032,S001,fastyr mie as failt erriu,Fastyr mie as failt erriu.,Good evening and welcome.,,189.65,191.12,asr,97,189.65,191.12
 09155-s033,S001,reesht gys yn claare shoh jamys jeheiney,Reesht gys yn claare shoh Jamys Jeheiney.,Back to this programme James on Friday.,,191.12,193.52,asr,97,191.12,193.52
 09155-s034,S001,ta jamys jeheiney goll er jannoo eddyr rugby radio vannin,Ta Jamys Jeheiney goll er jannoo eddyr Rugby Radio Vannin.,Friday's James is being made between Manx Radio Rugby.,,194.15,198.47,asr,96,194.15,198.47
@@ -269,20 +268,14 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09155-s268,S001,lhig dooin clashtyn eh reesht,Lhig dooin clashtyn eh reesht,Let's hear it again,,1346.56,1348.18,asr,97,1346.56,1348.18
 09155-s269,S001,mie dy liooar as nish son y raad vees cochianglt rish claare chellveeish,"mie dy liooar, as nish son y raad vees cochianglt rish claare chellveeish.","good enough, and now for the road that will be connected to a television programme.",,1373.03,1377.62,asr,96,1373.03,1377.62
 09155-s270,S001,cre yn claare chellveeish ta'n arrane shoh cochianglt rish,Cre yn claare chellveeish ta'n arrane shoh cochianglt rish?,What television programme is this song associated with?,,1378.85,1382.30,asr,83,1378.85,1382.30
-09155-s271,S181,ny,Ny,the,,1384.88,1384.97,asr,47,1384.88,1384.97
-09155-s272,S181,"I don't know, can you repeat the question?","I don't know, can you repeat the question?",,en,1387.14,1390.56,asr,,1387.14,1390.56
-09155-s273,S181,"You're not the boss of me now, you're not the boss of me","You're not the boss of me now, you're not the boss of me",,en,1390.56,1396.11,asr,,1390.56,1396.11
-09155-s274,S181,"now You're not the boss of me now, and you're not so big","now You're not the boss of me now, and you're not so big",,en,1396.11,1401.67,asr,,1396.11,1401.67
+09155-s271,Music,,,,,1384.88,1401.67,asr,,1384.88,1401.67
 09155-s275,S001,shen earroo sheyjeig my vees shiu geearree shen y yannoo cosneyder function fre liorish cur ennym yn arrane as yn phossan vees goaill eh neesht,"Shen, Earroo sheyjeig, My vees shiu geearree, shen y yannoo cosneyder function fre liorish, Cur ennym yn arrane as yn phossan vees goaill eh neesht.","That is, Number sixteen, If you desire, that a winner of a prize may do so, by giving the name of the song and the group he will be taking too.",,1403.38,1411.75,asr,89,1403.38,1411.75
 09155-s276,S001,agh shen sharroo earroo sheyjeig,"Agh shen sharroo, Earroo sheyjeig.","But that's bitter, Number Sixteen.",,1412.05,1414.42,asr,96,1412.05,1414.42
 09155-s277,S001,cre va'n chied claare chellveeish,Cre va'n chied claare chellveeish?,What was the first television programme?,,1414.48,1416.97,asr,96,1414.48,1416.97
 09155-s278,S001,as va'n arrane shen cochianglt rish agh my va mee gra cha,"As va'n arrane shen cochianglt rish, Agh my va mee gra, cha","And that song was connected with him, But if I were to say,",,1416.97,1420.36,asr,91,1416.97,1420.36
 09155-s279,S001,son frea cur ennym yn arrane as y phossan vees goaill eh,son frea cur ennym yn arrane as y phossan vees goaill eh.,for refusing to give the name of the song and the group that will take it.,,1421.10,1424.99,asr,92,1421.10,1424.99
 09155-s280,S001,shoh eh reesht,Shoh eh reesht.,Here it is again.,,1424.99,1425.84,asr,97,1424.99,1425.84
-09155-s281,S181,ny,Ny,the,,1428.47,1428.60,asr,35,1428.47,1428.60
-09155-s282,S181,"I don't know, can you repeat the question?","I don't know, can you repeat the question?",,en,1430.74,1434.14,asr,,1430.74,1434.14
-09155-s283,S181,"You're not the boss of me now, you're not the boss of me","You're not the boss of me now, you're not the boss of me",,en,1434.14,1439.66,asr,,1434.14,1439.66
-09155-s284,S181,"now You're not the boss of me now, and you're not so big","now You're not the boss of me now, and you're not so big",,en,1439.66,1445.17,asr,,1439.66,1445.17
+09155-s281,Music,,,,,1428.47,1445.17,asr,,1428.47,1445.17
 09155-s285,S001,as fy yerrey sy whilst whaagh shiauley shiaght queshtanyn jeig ayn agh son nuy pointyn jeig ooilley cooidjagh,"As fy yerrey sy whilst whaagh shiauley shiaght queshtanyn jeig ayn, agh son nuy pointyn jeig ooilley cooidjagh.","And finally in the queer whilst sailing there were seventeen questions, for a total of nineteen points.",,1447.30,1454.32,asr,91,1447.30,1454.32
 09155-s286,S001,shoh paart dy hiaull,Shoh paart dy hiaull.,Here's some sail.,,1454.68,1455.79,asr,93,1454.68,1455.79
 09155-s287,S001,well hoshiaght va ben as ish mie er enn er er coontey yn folt eck,"Well hoshiaght, va ben as ish mie er enn er, er coontey yn folt eck.","Well first, there was a woman who was well known for it, because of her hair.",,1472.24,1477.22,asr,94,1472.24,1477.22
@@ -295,10 +288,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09155-s294,S001,As Shen and Coulson and Ab Downton.,As Shen and Coulson and Ab Downton.,,en,1542.71,1546.31,asr,,1542.71,1546.31
 09155-s295,S001,And Ab Downton.,And Ab Downton.,,en,1547.33,1548.59,asr,,1547.33,1548.59
 09155-s296,S001,as nish ta ny raaghyn shoh,As nish ta ny raaghyn shoh,And now these sayings,,1550.23,1552.09,asr,87,1550.23,1552.09
-09155-s297,S181,ny,Ny,the,,1555.38,1555.47,asr,37,1555.38,1555.47
-09155-s298,S181,"I don't know, can you repeat the question?","I don't know, can you repeat the question?",,en,1557.66,1561.00,asr,,1557.66,1561.00
-09155-s299,S181,"You're not the boss of me now, you're not the boss of me","You're not the boss of me now, you're not the boss of me",,en,1561.00,1566.44,asr,,1561.00,1566.44
-09155-s300,S181,now You're not the boss of me now and you're not so big,now You're not the boss of me now and you're not so big,,en,1566.44,1571.87,asr,,1566.44,1571.87
+09155-s297,Music,,,,,1555.38,1571.87,asr,,1555.38,1571.87
 09155-s301,S001,well ayns shen cheayll shin possan kiaullee enmyssit foddee dy vel ad nyn valor,"Well, ayns shen cheayll shin possan kiaullee enmyssit foddee dy vel ad nyn valor.","Well, there we heard a group of musicians called maybe they are heroes.",,1573.86,1578.60,asr,94,1573.86,1578.60
 09155-s302,S001,te mike bee jeih ayns goaill yn arrane mainshtyr harrym boss y mee as va'n arrane shen goll er ymmydey dy chur enn er malcolm in the middle,"Te Mike Bee jeih ayns goaill yn arrane, Mainshtyr Harrym boss y mee, As va'n arrane shen goll er ymmydey dy chur enn er Malcolm in the Middle,","It's Mike will be ten in singing the song, Master of Ceremonies, boss of the month, And that song was being used to introduce Malcolm in the Middle,",,1578.75,1588.20,asr,86,1578.75,1588.20
 09155-s303,S001,as yn fer sjerree nish,as yn fer sjerree nish.,and the last one now.,,1589.73,1591.05,asr,95,1589.73,1591.05
@@ -464,7 +454,4 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09155-s463,S001,meer elley jeh chyndaays sy ghaelg jeh dracula liorish bram stoker va ry chlashtyn ayns claare ny gael fastyr beg jedoonee,meer elley jeh chyndaays sy Ghaelg jeh Dracula liorish Bram Stoker va ry chlashtyn ayns Claare ny Gael fastyr beg Jedoonee.,Another piece of Bram Stoker's Manx translation of Dracula was heard in the Manx language programme on Sunday evening.,,2341.99,2349.22,asr,95,2341.99,2349.22
 09155-s464,S001,shen eh reesht as myr shoh voish abbyr shen reesht,"Shen eh reesht, as myr shoh voish Abbyr shen reesht.","So again, and thus from Say that again.",,2350.37,2352.98,asr,96,2350.37,2352.98
 09155-s465,S001,slane lhiu,Slane lhiu,Farewell,,2353.25,2353.88,asr,95,2353.25,2353.88
-09155-s466,S181,seshoonyn adsyn radio bayrn aym,Seshoonyn adsyn Radio bayrn aym.,Those radio sessions I had.,,2354.55,2359.50,asr,42,2354.55,2359.50
-09155-s467,Music,,,,,2359.77,2384.79,asr,,2359.77,2384.79
-09155-s473,S181,lob bee ayns shoh,Lob bee ayns shoh.,Lob will be here.,,2386.10,2387.27,asr,40,2386.10,2387.27
-09155-s474,Music,,,,,2388.11,2389.07,asr,,2388.11,2389.07
+09155-s466,Music,,,,,2354.55,2389.07,asr,,2354.55,2389.07

@@ -1,7 +1,7 @@
 Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
 09089-s001,S011,Manx Radio Podcasts.,Manx Radio Podcasts.,,en,0.00,1.83,asr,,0.00,1.83
 09089-s002,S011,powered by shure,Powered by Shure.,T'eh goll dys y traa.,mixed,2.04,3.00,asr,,2.04,3.00
-09089-s003,S311,eh,Eh.,Him.,,9.51,9.66,asr,19,9.51,9.66
+09089-s003,Music,,,,,9.51,9.66,asr,,9.51,9.66
 09089-s004,S001,shoh diu abbyr shen reesht as myr shoh ta meeryn sy ghaelg ry chlashtyn va er nyn scaalheaney hoshiaght ayns claareyn radio vannin er yn chiaghtin,"Shoh diu, Abbyr shen reesht, as myr shoh ta meeryn sy Ghaelg ry chlashtyn va er nyn scaalheaney hoshiaght ayns claareyn Radio Vannin er yn chiaghtin,","This is for you, Say that again, and thus are pieces in Manx to be heard that were first broadcast in Manx Radio's weekly programmes,",,12.99,22.29,asr,95,12.99,22.29
 09089-s005,S001,as myr shoh hoshiaght shoh dooin goll as gaccan lesh daa chabdil elley,as myr shoh hoshiaght shoh dooin goll as gaccan lesh daa chabdil elley.,and thus first of all for us to go and complain with two more chapters.,,23.40,28.11,asr,96,23.40,28.11
 09089-s006,S001,skeeal marrinys feeagh oddin liorish shorys kneale as ta'n skeeal shoh goll er lhaih magh ernynson liorish david fisher,"Skeeal marrinys feeagh oddin liorish Shorys Kneale, as ta'n skeeal shoh goll er lhaih magh ernynson liorish David Fisher.","An Oddy's deer hunting story by George Kneale, and this story is being read out for you by David Fisher.",,28.17,35.85,asr,95,28.17,35.85
@@ -65,8 +65,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09089-s064,S011,as dy chooilley annane oc as gaelg ny halbey,as dy chooilley annane oc as Gaelg ny halbey.,and every one of them with Manx or Scottish Gaelic.,,321.38,324.08,asr,91,321.38,324.08
 09089-s065,S011,neeym gra shoh,"Neeym gra shoh,","I will say this,",,325.04,326.06,asr,89,325.04,326.06
 09089-s066,S011,she moanagh tayrn as nyn jengey dwoaie,She moanagh tayrn as nyn jengey dwoaie.,It is a drawling beard and their hateful tongue.,,327.35,329.81,asr,62,327.35,329.81
-09089-s067,S311,stashoonyn ashoon,Stashoonyn ashoon.,National stations.,,341.12,341.90,asr,39,341.12,341.90
-09089-s068,S311,radio vannin,Radio Vannin.,Manx Radio.,,343.94,345.24,asr,41,343.94,345.24
+09089-s067,Music,,,,,341.12,345.24,asr,,341.12,345.24
 09089-s069,S011,goll as gaccan,Goll as Gaccan.,Going and gagging.,,346.15,347.14,asr,76,346.15,347.14
 09089-s070,S006,ta mee creck,"Ta mee creck,","I am selling,",,353.70,354.72,asr,94,353.70,354.72
 09089-s071,S006,cha nel mee creck,Cha nel mee creck.,I am not selling.,,355.84,357.19,asr,79,355.84,357.19
@@ -78,7 +77,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09089-s077,S006,nagh vel mee kionnaghey,Nagh vel mee kionnaghey?,Am I not buying?,,370.57,371.89,asr,85,370.57,371.89
 09089-s078,S006,cha row ad jannoo eh,Cha row ad jannoo eh,They weren't doing it,,373.34,374.66,asr,94,373.34,374.66
 09089-s079,S006,bree creck hene,bree creck hene.,selling power itself.,,376.53,377.94,asr,49,376.53,377.94
-09089-s080,S311,stashoonyn ashoon radio vannin,Stashoonyn ashoon Radio Vannin.,Manx Radio's national stations.,,391.89,396.00,asr,36,391.89,396.00
+09089-s080,Music,,,,,391.89,396.00,asr,,391.89,396.00
 09089-s081,S001,gaccan,Gaccan.,Scolding.,,397.29,397.92,asr,66,397.29,397.92
 09089-s082,S001,meer elley ass marrinys feeagh oddin liorish shorys kneale as david fisher,Meer elley ass marrinys feeagh oddin liorish Shorys Kneale as David Fisher.,Another excerpt from the bestselling memoir by George Kneale and David Fisher.,,399.11,403.64,asr,92,399.11,403.64
 09089-s083,S001,lhaih magh shen as eisht lessoon liorish phil goal ass yn lioar lessoonyn toshee sy ghaelg,"Lhaih magh shen, as eisht lessoon liorish Phil Goal ass yn lioar lessoonyn toshee sy Ghaelg","Read out that, and then a lesson by Phil Goal from the book Beginning Lessons in Manx",,403.64,409.43,asr,94,403.64,409.43
@@ -221,7 +220,4 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09089-s220,S001,as ayns shen voish,as ayns shen voish.,and from there.,,989.80,990.94,asr,91,989.80,990.94
 09089-s221,S001,abbyr shen reesht,Abbyr shen reesht.,Say that again.,,990.94,991.84,asr,97,990.94,991.84
 09089-s222,S001,slane lhiu,Slane lhiu,Farewell,,992.05,992.62,asr,96,992.05,992.62
-09089-s223,S311,seshoon yn radio fakin,Seshoon yn radio fakin,Watching a radio session,,997.17,999.45,asr,36,997.17,999.45
-09089-s224,Music,,,,,1002.87,1027.92,asr,,1002.87,1027.92
-09089-s230,S311,logh bee ayns shoh,Logh bee ayns shoh.,There will be a lake here.,,1029.22,1030.39,asr,48,1029.22,1030.39
-09089-s231,Music,,,,,1031.20,1032.16,asr,,1031.20,1032.16
+09089-s223,Music,,,,,997.17,1032.16,asr,,997.17,1032.16

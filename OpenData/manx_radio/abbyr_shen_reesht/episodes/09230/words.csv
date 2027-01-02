@@ -650,9 +650,6 @@ line,idx,word,start,end,status,confidence
 72,8,cooishyn,355.81,356.32,aligned,93
 72,9,gyn,356.32,356.68,aligned,97
 72,10,chiaull,356.80,357.22,aligned,92
-73,0,geaishtagh,361.82,362.27,aligned,82
-73,1,rish,362.39,362.60,aligned,92
-73,2,kiaull,362.60,362.93,aligned,63
 74,0,ta,364.03,364.18,aligned,58
 74,1,kiaull,364.33,364.66,aligned,96
 74,2,as,364.66,364.81,aligned,97
@@ -1879,7 +1876,6 @@ line,idx,word,start,end,status,confidence
 217,4,jishag,986.51,986.78,aligned,96
 217,5,y,986.78,986.84,aligned,97
 217,6,nollick,986.84,987.32,aligned,92
-218,0,How,1007.54,1007.87,aligned,
 219,0,vestey,1009.43,1009.97,aligned,45
 219,1,mie,1009.97,1010.69,aligned,74
 219,2,er,1010.69,1010.87,aligned,51
@@ -2635,9 +2631,6 @@ line,idx,word,start,end,status,confidence
 303,4,radio,1442.69,1443.17,aligned,68
 303,5,polt,1443.33,1443.51,aligned,70
 303,6,cummit,1443.71,1444.02,aligned,40
-304,0,kiaull,1453.88,1454.12,aligned,55
-304,1,as,1454.12,1454.17,aligned,62
-304,2,niau,1455.19,1455.32,aligned,18
 305,0,ta,1462.40,1462.46,aligned,37
 305,1,kiaull,1462.49,1462.77,aligned,96
 305,2,as,1462.77,1462.91,aligned,97
@@ -2707,8 +2700,6 @@ line,idx,word,start,end,status,confidence
 309,25,cheet,1489.21,1489.54,aligned,97
 309,26,er,1489.54,1489.84,aligned,97
 310,0,goll,1490.83,1491.10,aligned,71
-311,0,as,1490.89,1491.22,aligned,70
-311,1,gaccan,1491.22,1491.88,aligned,63
 312,0,ta,1492.56,1492.68,aligned,81
 312,1,nollick,1492.68,1493.04,aligned,96
 312,2,veg,1493.04,1493.34,aligned,92
@@ -2762,10 +2753,6 @@ line,idx,word,start,end,status,confidence
 318,4,shenn,1522.30,1522.99,aligned,92
 318,5,ghooinney,1523.14,1523.62,aligned,95
 318,6,bio,1523.62,1524.04,aligned,97
-319,0,stationyn,1529.53,1530.13,aligned,9
-319,1,ashoon,1530.13,1530.31,aligned,34
-319,2,radio,1532.20,1532.71,aligned,46
-319,3,vannin,1533.46,1533.64,aligned,44
 320,0,goll,1534.56,1534.77,aligned,92
 320,1,as,1534.77,1534.95,aligned,96
 320,2,gaccan,1534.95,1535.55,aligned,90
@@ -4234,11 +4221,3 @@ line,idx,word,start,end,status,confidence
 435,2,slane,2148.31,2148.76,aligned,96
 435,3,lhiu,2148.76,2149.06,aligned,94
 435,4,slane,2149.51,2149.87,aligned,63
-436,0,seshoonyn,2149.54,2150.11,aligned,11
-436,1,ashoon,2150.11,2150.32,aligned,53
-437,0,radio,2152.18,2152.69,aligned,50
-437,1,vannin,2152.69,2152.99,aligned,53
-439,0,logh,2180.93,2181.05,aligned,16
-439,1,bee,2181.05,2181.14,aligned,33
-439,2,ayns,2181.68,2181.95,aligned,57
-439,3,shoh,2181.95,2182.07,aligned,57

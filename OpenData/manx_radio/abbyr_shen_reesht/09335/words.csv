@@ -5,7 +5,6 @@ line,idx,word,start,end,status,confidence
 0,3,powered,2.04,2.40,aligned,
 0,4,by,2.43,2.67,aligned,
 0,5,Shure.,2.67,3.00,aligned,
-1,0,radio,20.08,20.56,aligned,35
 2,0,sy,23.30,23.45,aligned,96
 2,1,phodcast,23.45,23.93,aligned,94
 2,2,shoh,23.93,24.41,aligned,96
@@ -363,9 +362,6 @@ line,idx,word,start,end,status,confidence
 45,2,dy,230.03,230.12,aligned,97
 45,3,vel,230.12,230.33,aligned,97
 45,4,shen,230.33,230.72,aligned,97
-46,0,feer,230.81,231.28,aligned,82
-46,1,vie,231.50,232.06,aligned,95
-46,2,aym,232.19,232.57,aligned,80
 47,0,as,234.00,234.27,aligned,97
 47,1,red,234.33,234.51,aligned,85
 47,2,ennagh,234.51,234.93,aligned,81
@@ -1341,7 +1337,6 @@ line,idx,word,start,end,status,confidence
 159,12,yn,741.40,741.49,aligned,97
 159,13,phossan,741.49,741.79,aligned,96
 159,14,noa,741.79,742.30,aligned,85
-160,0,nagh,744.05,744.38,aligned,94
 161,0,cha,744.49,744.58,aligned,83
 161,1,row,744.58,744.82,aligned,97
 161,2,shen,744.91,745.15,aligned,97
@@ -4840,14 +4835,3 @@ line,idx,word,start,end,status,confidence
 534,5,slane,2433.44,2433.95,aligned,96
 534,6,ayd,2433.95,2434.13,aligned,97
 535,0,so,2434.58,2434.73,aligned,34
-536,0,Shouldn't,2434.72,2435.05,aligned,
-536,1,"I,",2435.05,2435.09,aligned,
-536,2,shouldn't,2436.70,2437.03,aligned,
-536,3,I,2437.03,2437.07,aligned,
-536,4,go,2437.07,2437.12,aligned,
-536,5,butting,2437.12,2437.34,aligned,
-537,0,in?,2439.32,2439.38,aligned,
-539,0,logh,2466.05,2466.17,aligned,14
-539,1,bee,2466.17,2466.26,aligned,33
-539,2,ayns,2466.83,2467.07,aligned,64
-539,3,shoh,2467.07,2467.67,aligned,64

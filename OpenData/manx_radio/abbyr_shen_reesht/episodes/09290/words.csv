@@ -5,10 +5,6 @@ line,idx,word,start,end,status,confidence
 1,0,powered,2.04,2.40,aligned,
 1,1,by,2.43,2.67,aligned,
 1,2,shure,2.67,3.00,aligned,
-2,0,seshoon,5.14,5.53,aligned,32
-2,1,ashoon,5.53,5.71,aligned,61
-2,2,radio,5.71,6.58,aligned,62
-2,3,vannin,6.58,6.91,aligned,38
 3,0,shoh,8.20,8.50,aligned,81
 3,1,dhyt,8.50,8.71,aligned,81
 3,2,abbyr,8.71,9.01,aligned,96
@@ -56,10 +52,6 @@ line,idx,word,start,end,status,confidence
 5,17,claare,22.84,23.14,aligned,96
 5,18,ny,23.20,23.26,aligned,97
 5,19,gael,23.26,23.56,aligned,97
-6,0,seshanyn,24.57,25.17,aligned,12
-6,1,shenn,26.31,26.58,aligned,41
-6,2,radio,27.24,27.51,aligned,63
-6,3,vannin,27.51,27.72,aligned,61
 7,0,fastyr,29.71,30.04,aligned,96
 7,1,jeheiney,30.16,30.76,aligned,95
 7,2,eddyr,30.76,31.00,aligned,96
@@ -103,8 +95,6 @@ line,idx,word,start,end,status,confidence
 11,1,shiu,46.16,46.34,aligned,45
 11,2,geaishtagh,46.34,46.98,aligned,93
 11,3,rish,46.98,47.16,aligned,96
-12,0,skiaull,46.93,47.47,aligned,14
-12,1,as,47.47,47.53,aligned,22
 13,0,fastyr,52.34,52.76,aligned,96
 13,1,mie,52.76,53.18,aligned,97
 13,2,failt,53.57,53.78,aligned,77
@@ -3387,14 +3377,3 @@ line,idx,word,start,end,status,confidence
 374,0,slane,1698.17,1698.51,aligned,97
 374,1,lhiu,1698.51,1698.78,aligned,96
 374,2,seyr,1699.35,1699.64,aligned,80
-375,0,Sooner,1699.68,1699.92,aligned,
-375,1,than,1699.92,1700.04,aligned,
-375,2,"not,",1700.46,1700.64,aligned,
-375,3,"soon,",1701.63,1701.75,aligned,
-376,0,right,1703.73,1703.88,aligned,
-376,1,over,1703.88,1704.06,aligned,
-376,2,and...,1704.06,1704.15,aligned,
-378,0,logh,1730.82,1730.94,aligned,14
-378,1,bee,1730.94,1731.03,aligned,43
-378,2,ayns,1731.60,1731.84,aligned,61
-378,3,shoh,1731.84,1732.44,aligned,64

@@ -5,11 +5,6 @@ line,idx,word,start,end,status,confidence
 1,0,powered,2.04,2.40,aligned,
 1,1,by,2.43,2.67,aligned,
 1,2,shure,2.67,3.00,aligned,
-2,0,Session,7.35,7.56,aligned,
-2,1,in,7.56,7.71,aligned,
-2,2,national,9.96,10.32,aligned,
-2,3,radio,11.61,11.85,aligned,
-2,4,fan-in,11.85,12.03,aligned,
 3,0,abbyr,12.88,13.12,aligned,96
 3,1,shen,13.24,13.51,aligned,97
 3,2,reesht,13.51,13.90,aligned,96
@@ -3090,11 +3085,3 @@ line,idx,word,start,end,status,confidence
 283,10,shoh,1486.84,1487.20,aligned,97
 283,11,slane,1487.44,1487.98,aligned,97
 283,12,ayd,1487.98,1488.16,aligned,97
-284,0,sessalyn,1488.75,1489.41,aligned,8
-284,1,adsyn,1490.16,1490.64,aligned,16
-284,2,radio,1491.30,1491.90,aligned,49
-284,3,vannin,1491.90,1492.20,aligned,33
-286,0,logh,1519.92,1520.04,aligned,24
-286,1,bee,1520.04,1520.13,aligned,36
-286,2,ayns,1520.70,1520.94,aligned,61
-286,3,shoh,1520.94,1521.54,aligned,64

@@ -5,11 +5,6 @@ line,idx,word,start,end,status,confidence
 1,0,powered,2.07,2.46,aligned,
 1,1,by,2.49,2.73,aligned,
 1,2,shure,2.73,3.03,aligned,
-2,0,seshoon,5.21,5.45,aligned,42
-2,1,yn,5.45,5.57,aligned,49
-2,2,ashoon,5.57,5.75,aligned,48
-2,3,radio,5.75,6.64,aligned,62
-2,4,vannin,6.64,6.97,aligned,54
 3,0,abbyr,8.33,8.57,aligned,95
 3,1,shen,8.57,8.81,aligned,96
 3,2,reesht,8.90,9.29,aligned,70
@@ -34,10 +29,6 @@ line,idx,word,start,end,status,confidence
 4,15,er,15.44,15.53,aligned,76
 4,16,yn,15.53,15.65,aligned,76
 4,17,chiaghtin,15.65,16.07,aligned,65
-5,0,seshanyn,16.52,17.09,aligned,10
-5,1,ashoon,17.09,17.27,aligned,52
-5,2,radio,19.16,19.43,aligned,22
-5,3,vannin,19.43,19.67,aligned,55
 6,0,ayns,22.02,22.20,aligned,87
 6,1,jamys,22.20,22.59,aligned,96
 6,2,jeheiney,22.59,23.19,aligned,95
@@ -641,7 +632,6 @@ line,idx,word,start,end,status,confidence
 120,3,sy,365.63,365.78,aligned,13
 120,4,sniaghtey,365.78,366.35,aligned,63
 120,5,hene,366.35,366.71,aligned,57
-121,0,v'eh,367.19,367.31,aligned,16
 122,0,foddee,367.73,368.00,aligned,95
 122,1,yn,368.00,368.12,aligned,96
 122,2,aer,368.12,368.36,aligned,86
@@ -1259,10 +1249,6 @@ line,idx,word,start,end,status,confidence
 255,1,y,713.75,713.81,aligned,83
 255,2,nah,713.81,714.11,aligned,87
 255,3,linney,714.11,714.47,aligned,95
-256,0,cheet,715.08,715.50,aligned,61
-256,1,dys,715.50,715.65,aligned,44
-256,2,y,715.65,715.71,aligned,47
-256,3,pian,715.71,716.01,aligned,49
 257,0,yn,715.86,715.95,aligned,30
 257,1,heer,716.07,716.43,aligned,41
 257,2,dy,716.43,716.61,aligned,37
@@ -2026,8 +2012,6 @@ line,idx,word,start,end,status,confidence
 414,0,dy,1118.71,1118.80,aligned,97
 414,1,baghtal,1118.80,1119.43,aligned,96
 414,2,noaemshiragh,1120.48,1121.50,aligned,78
-415,0,cha,1121.86,1121.95,aligned,14
-415,1,nel,1121.95,1122.04,aligned,14
 416,0,You,1122.14,1122.23,aligned,
 416,1,"know,",1122.23,1122.44,aligned,
 416,2,"like,",1122.56,1122.80,aligned,
@@ -5349,7 +5333,3 @@ line,idx,word,start,end,status,confidence
 922,2,reesht,2780.85,2781.24,aligned,96
 922,3,slane,2781.30,2781.69,aligned,96
 922,4,lhiu,2781.69,2781.93,aligned,94
-924,0,lob,2817.51,2817.60,aligned,11
-924,1,bee,2818.20,2818.41,aligned,46
-924,2,ayns,2818.56,2818.80,aligned,61
-924,3,shoh,2818.80,2819.40,aligned,64

@@ -1,7 +1,7 @@
 Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
 09294-s001,S001,Manx Radio Podcasts.,Manx Radio Podcasts.,,en,0.00,1.83,asr,,0.00,1.83
 09294-s002,S001,powered by shure,Powered by Shure.,T'eh goll dys y traa.,mixed,2.04,3.00,asr,,2.04,3.00
-09294-s003,S315,sesshoonyn ashoon radio vannin,Sesshoonyn Ashoon Radio Vannin.,Manx Radio's Ashoon sessions.,,8.36,12.41,asr,33,8.36,12.41
+09294-s003,Music,,,,,8.36,12.41,asr,,8.36,12.41
 09294-s004,S001,shoh dhyt abbyr shen reesht lesh meeryn sy ghaelg ass shiartanse dy chlaareyn radio vannin,"Shoh dhyt, abbyr shen reesht lesh meeryn sy Ghaelg ass shiartanse dy chlaareyn Radio Vannin.","This is for you, say that again with pieces in Manx from several Manx Radio programmes.",,13.43,18.53,asr,90,13.43,18.53
 09294-s005,S001,hoshiaght shoh dooin meeryn ass shiaght laa as she maralyn crellin va chebbal chlaare cheayrt shoh agh cha row ee ny lomarcan,"Hoshiaght shoh dooin meeryn ass shiaght laa, as she Maralyn Crellin va chebbal chlaare cheayrt shoh, agh cha row ee ny lomarcan.","This was the first of seven days for us, and it was Maralyn Crellin who was offering a programme this time, but she wasn't alone.",,19.34,26.36,asr,93,19.34,26.36
 09294-s006,S001,jeheiney chaisht,Jeheiney Chaisht.,Good Friday.,,34.64,35.84,asr,94,34.64,35.84
@@ -34,7 +34,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09294-s033,S001,ve smooinit nagh row eh aigh vie,Ve smooinit nagh row eh aigh vie.,It was thought to be bad luck.,,145.61,148.01,asr,94,145.61,148.01
 09294-s034,S001,maralyn crellin as shiaght laa,Maralyn Crellin as shiaght laa,Marals Crellin and seven days,,150.76,152.65,asr,93,150.76,152.65
 09294-s035,S001,shoh nish dooinney quaiyl as ny cooishyn ruegys sy chlaare kiaull as cooish vees goll er jannoo eddyr rugby shee as radio vannin,"shoh nish, dooinney quaiyl as ny cooishyn ruegys sy chlaare Kiaull as cooish vees goll er jannoo eddyr Rugby Shee as Radio Vannin.","This is now, a court man with the issues of corruption in the Music programme and a matter that will be made between Rugby Peace and Manx Radio.",,153.91,161.68,asr,90,153.91,161.68
-09294-s036,S315,ta shiu geaishtagh rish kiaull,Ta shiu geaishtagh rish Kiaull.,You are listening to music.,,162.17,163.64,asr,58,162.17,163.64
+09294-s036,Music,,,,,162.17,163.64,asr,,162.17,163.64
 09294-s037,S001,kiaull,Kiaull.,Musical accompaniment.,,163.28,163.56,asr,48,163.28,163.56
 09294-s038,S002,s'mie yn fastyr failt erriu dys kiaull as cooish maryms beginnal quayle,"S'mie yn fastyr failt erriu dys Kiaull as cooish maryms, beginnal Quayle,","Good evening welcome to music and talk with me, Quayle Begin,",,168.63,174.45,asr,96,168.63,174.45
 09294-s039,S002,er yn hoghtoo laa jeig mee averil daa housane as queig as feed,er yn hoghtoo laa jeig Mee Averil daa housane as Queig as Feed,on the eighteenth day of April two thousand and twenty-five,,174.51,179.10,asr,97,174.51,179.10
@@ -198,63 +198,9 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09294-s197,S001,as tra v'ad loayrt mychione feailley cohirreydagh kiaull loayrtys daunse vannin y ghaelg,"as tra v'ad loayrt mychione feailley cohirreydagh kiaull, loayrtys daunse Vannin, y Ghaelg,","and when they were talking about a music competitive festival, Manx dance speaking, Manx,",,853.82,859.64,asr,96,853.82,859.64
 09294-s198,S001,ren fill ymmyd jeh recortys jeh'n choyr un choraa ren cosney aundyr sy ghaelg nurree lesh yn strane shoh dy arraneyn ta ginsh skeeal vannin,ren fill ymmyd jeh recortys jeh'n choyr un choraa ren cosney aundyr sy Ghaelg nurree lesh yn strane shoh dy arraneyn ta ginsh skeeal Vannin,the film used a recording of the one voice choir that won an award in the Manx language last year with this series of songs that tell the story of the Isle of Man,,860.03,869.48,asr,91,860.03,869.48
 09294-s199,S001,goll as gaccan,goll as Gaccan.,like a wretch.,,870.23,871.31,asr,67,870.23,871.31
-09294-s200,S315,With,With,,en,871.64,871.85,asr,,871.64,871.85
-09294-s201,S315,"Behind me, Matt, the pressure in line.","Behind me, Matt, the pressure in line.",,en,895.08,897.90,asr,,895.08,897.90
-09294-s202,S315,"Behind me, Harris, the sledge.","Behind me, Harris, the sledge.",,en,897.90,899.92,asr,,897.90,899.92
-09294-s203,S315,"Behind me, Anna, take echey and down.","Behind me, Anna, take echey and down.",,en,899.92,902.74,asr,,899.92,902.74
-09294-s204,S315,as,as,and,,903.06,903.18,asr,64,903.06,903.18
-09294-s205,Music,,,,,905.36,905.66,asr,,905.36,905.66
-09294-s206,S315,hie mee gollrish my hie mee gollrish yn,"Hie mee gollrish, my, hie mee gollrish yn","I went like, if, I went like the",,907.00,909.85,asr,30,907.00,909.85
-09294-s207,S015,sailjyn my hie mee magh ta brishey'n laa,"Sailjyn, my hie mee magh ta brishey'n laa.","Desires, if I go out that break the day.",,910.23,912.29,asr,55,910.23,912.29
-09294-s208,S015,Oh,Oh,,en,916.79,916.91,asr,,916.79,916.91
-09294-s209,S315,vel,Vel?,Is it?,,949.81,950.02,asr,20,949.81,950.02
-09294-s210,S315,"Behind me, back at Brishawinda Behind me, Irish Miss Legend","Behind me, back at Brishawinda Behind me, Irish Miss Legend",,en,954.50,958.31,asr,,954.50,958.31
-09294-s211,S315,skeayl dy,Skeayl dy,spread of,,985.89,986.22,asr,31,985.89,986.22
-09294-s212,S315,"Long do, long do, every chance, every","Long do, long do, every chance, every",,en,994.33,996.49,asr,,994.33,996.49
-09294-s213,S315,"chance, talk of you.","chance, talk of you.",,en,999.55,1003.09,asr,,999.55,1003.09
-09294-s214,S315,skeayr diu lhig dou,"Skeayr diu, lhig dou.","A scare for you, let me.",,1010.93,1015.74,asr,29,1010.93,1015.74
-09294-s215,S315,oh,Oh,Oh,,1039.11,1039.29,asr,26,1039.11,1039.29
-09294-s216,S315,vel oo jeh,vel oo jeh?,are you of?,,1073.90,1074.83,asr,47,1073.90,1074.83
-09294-s217,S315,ta-da-poo ta-da-poo ski-poo,"Ta-da-poo, ta-da-poo, ski-poo,","Ta-da-poo, ta-da-poo, ski-poo,",,1079.32,1080.43,asr,,1079.32,1080.43
-09294-s218,S315,ski-poo la-la-doo,"ski-poo, la-la-doo.","ski-poo, la-la-doo.",mixed,1085.44,1086.28,asr,,1085.44,1086.28
-09294-s219,S315,hie eh hene,Hie eh hene,He went himself.,,1094.42,1096.29,asr,32,1094.42,1096.29
-09294-s220,S315,fo cloie ny,fo cloie ny,under the elbow of the,,1097.82,1098.30,asr,50,1097.82,1098.30
-09294-s221,S315,biljyn,biljyn.,trees.,,1099.80,1100.07,asr,61,1099.80,1100.07
-09294-s222,S315,glass er y dorrys as,Glass er y dorrys as,Green on the door and,,1102.70,1103.24,asr,61,1102.70,1103.24
-09294-s223,S315,hug er er e ghamman,hug er er e ghamman.,that put him on his game.,,1104.47,1106.15,asr,65,1104.47,1106.15
-09294-s224,S315,oie,Oie.,On the night.,,1108.97,1109.24,asr,23,1108.97,1109.24
-09294-s225,S315,hie eh ve fo cloie ny biljyn,Hie eh ve fo cloie ny biljyn.,He went to be playing under the trees.,,1121.64,1124.98,asr,30,1121.64,1124.98
-09294-s226,S315,row roo dy loo roo,Row roo dy loo roo?,Were they to swear to them?,,1124.98,1127.37,asr,29,1124.98,1127.37
-09294-s227,S315,gless er y dorrys as oc er y ghamman,Gless er y dorrys as oc er y ghamman.,Glass on the door and them on the game.,,1127.37,1131.66,asr,29,1127.37,1131.66
-09294-s228,S315,row roo dy loo roo,Row roo dy loo roo?,Were they to swear to them?,,1131.66,1134.04,asr,28,1131.66,1134.04
-09294-s229,S315,hie eh gys ny sleityn c'red v'eh jannoo,Hie eh gys ny sleityn c'red v'eh jannoo.,He went to the mountains what was he doing?,,1134.04,1137.86,asr,23,1134.04,1137.86
-09294-s230,S315,hie eh gys ny sleityn,Hie eh gys ny sleityn,He went to the mountains.,,1137.86,1140.24,asr,29,1137.86,1140.24
-09294-s231,S315,roo,roo.,to them.,,1141.19,1141.49,asr,30,1141.19,1141.49
-09294-s232,S315,hie gys ny sleityn c'red v'eh,Hie gys ny sleityn c'red v'eh,"He went to the mountains, what was it?",,1142.03,1143.38,asr,64,1142.03,1143.38
-09294-s233,S315,jannoo,jannoo?,do?,,1144.85,1145.06,asr,61,1144.85,1145.06
-09294-s234,S315,hie gys ny sleityn,Hie gys ny sleityn,He went to the mountains.,,1145.33,1146.65,asr,67,1145.33,1146.65
-09294-s235,S315,roo roo,roo roo.,to them to them.,,1160.60,1160.96,asr,39,1160.60,1160.96
-09294-s236,S315,oie,Oie.,On the night.,,1162.70,1163.03,asr,69,1162.70,1163.03
-09294-s237,S315,hie eh gys ny sleityn c'red v'eh,Hie eh gys ny sleityn c'red v'eh,"He went to the mountains, what was it?",,1175.14,1176.52,asr,68,1175.14,1176.52
-09294-s238,S315,jannoo,jannoo.,making.,,1177.84,1178.05,asr,9,1177.84,1178.05
-09294-s239,S315,hie eh gys ny sleityn towl,Hie eh gys ny sleityn towl.,He went to the hollow mountains.,,1178.32,1180.12,asr,69,1178.32,1180.12
-09294-s240,S315,row,Row?,Was?,,1180.75,1180.84,asr,49,1180.75,1180.84
-09294-s241,S315,row,Row?,Was?,,1180.84,1181.14,asr,53,1180.84,1181.14
-09294-s242,S315,hie eh gys ny sleityn c'red v'eh jannoo,Hie eh gys ny sleityn c'red v'eh jannoo.,He went to the mountains what was he doing?,,1181.53,1183.30,asr,58,1181.53,1183.30
-09294-s243,S315,hie eh gys ny sleityn towl,Hie eh gys ny sleityn towl.,He went to the hollow mountains.,,1184.77,1186.78,asr,65,1184.77,1186.78
-09294-s244,S315,row,Row?,Was?,,1186.78,1187.02,asr,49,1186.78,1187.02
-09294-s245,S315,row,Row,was,,1188.46,1188.67,asr,53,1188.46,1188.67
-09294-s246,S315,blass,blass,taste,,1194.67,1194.94,asr,28,1194.67,1194.94
-09294-s247,S315,as oc er y chanadey loo,as oc er y Chanadey loo,and they swear on Canada,,1198.05,1200.60,asr,71,1198.05,1200.60
-09294-s248,S315,ny,ny,or,,1209.51,1209.66,asr,42,1209.51,1209.66
-09294-s249,S315,thalloo keayney as baljeyr,thalloo Keayney as baljeyr.,a land of weeping and mourning.,,1230.21,1230.96,asr,39,1230.21,1230.96
-09294-s250,S315,ta,Ta,yes,,1233.15,1233.21,asr,16,1233.15,1233.21
-09294-s251,S315,ram,ram,ram,,1237.22,1237.49,asr,25,1237.22,1237.49
-09294-s252,S315,shiar houney yn gheurey,Shiar Houney yn gheurey,East Mona's winter,,1273.12,1274.71,asr,32,1273.12,1274.71
-09294-s253,S315,cheet,cheet,coming,,1288.61,1288.76,asr,26,1288.61,1288.76
+09294-s200,Music,,,,,871.64,1288.76,asr,,871.64,1288.76
 09294-s254,S002,lhiggey seshtyndyn,Lhiggey seshtyndyn,Shooting shadows,,1292.52,1293.21,asr,48,1292.52,1293.21
-09294-s255,S315,lheid y gheurey lheid y gheurey,"Lheid y gheurey, lheid y gheurey","Such a winter, such a winter",,1300.16,1304.60,asr,50,1300.16,1304.60
-09294-s256,S315,stationyn adsyn radio vannin,stationyn Adsyn Radio Vannin.,Manx Radio stations.,,1347.12,1351.22,asr,39,1347.12,1351.22
+09294-s255,Music,,,,,1300.16,1351.22,asr,,1300.16,1351.22
 09294-s257,S001,goll as gaccan,Goll as Gaccan,Going and stinking,,1352.14,1353.13,asr,88,1352.14,1353.13
 09294-s258,S001,yn un choraa as va recortys shen jeh'n ghaelg ry chlashtyn ayns goll as gaccan,"yn un choraa, as va recortys shen jeh'n Ghaelg ry chlashtyn ayns goll as Gaccan.","the same voice, and there was that recording of Manx to be heard in the style of a Gaccan.",,1353.70,1359.73,asr,95,1353.70,1359.73
 09294-s259,S001,fastyr jedoonee marish phil gawne as y keayrtagh echey roost keggin gell,"Fastyr Jedoonee marish Phil Gawne as y keayrtagh echey Roost Keggin Gell,","Sunday afternoon with Phil Gawne and his turn Roost Keggin Gell,",,1359.73,1364.47,asr,93,1359.73,1364.47
@@ -401,7 +347,4 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09294-s400,S001,mie dy liooar,mie dy liooar.,good enough.,,2025.79,2026.33,asr,95,2025.79,2026.33
 09294-s401,S001,shen eh veih abbyr shen reesht,Shen eh veih Abbyr shen reesht.,That's it from Say that again.,,2026.36,2027.86,asr,97,2026.36,2027.86
 09294-s402,S001,myr shoh nish slane lhiat,"Myr shoh nish, Slane lhiat","Like this now, Farewell",,2027.86,2029.57,asr,96,2027.86,2029.57
-09294-s403,S315,seshoon ashoon radio vannin,Seshoon Ashoon Radio Vannin.,Manx Radio's Ashoon session.,,2030.04,2033.13,asr,40,2030.04,2033.13
-09294-s404,Music,,,,,2035.21,2060.26,asr,,2035.21,2060.26
-09294-s410,S315,logh bee ayns shoh,Logh bee ayns shoh.,There will be a lake here.,,2061.56,2063.15,asr,40,2061.56,2063.15
-09294-s411,Music,,,,,2063.53,2064.49,asr,,2063.53,2064.49
+09294-s403,Music,,,,,2030.04,2064.49,asr,,2030.04,2064.49

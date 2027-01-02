@@ -1,7 +1,7 @@
 Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
 09171-s001,S001,Manx Radio Podcasts.,Manx Radio Podcasts.,,en,0.12,1.86,asr,,0.12,1.86
 09171-s002,S001,powered by shure,Powered by Shure.,T'eh goll dys y traa.,mixed,2.07,3.03,asr,,2.07,3.03
-09171-s003,S311,eh,Eh.,Him.,,9.52,9.67,asr,30,9.52,9.67
+09171-s003,Music,,,,,9.52,9.67,asr,,9.52,9.67
 09171-s004,S001,shoh diu abbyr shen reesht,"Shoh diu, abbyr shen reesht.","Here's to you, say that again.",,12.85,14.20,asr,82,12.85,14.20
 09171-s005,S001,hoshiaght shoh diu meer ass shiaght laa,Hoshiaght shoh diu meer ass shiaght laa.,First this you eat one piece every seven days.,,14.86,17.41,asr,96,14.86,17.41
 09171-s006,S001,as ta shin clashtyn juan y kring yn gaaue,"As ta shin clashtyn Juan y Kring, yn Gaaue,","And we hear John Kneen, the Gaaue,",,17.65,20.83,asr,97,17.65,20.83
@@ -153,8 +153,4 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09171-s152,S001,she bee eh mysh shiaght beeym,She bee eh mysh shiaght beeym,Yes it will be about seven I'll be,,746.08,747.64,asr,93,746.08,747.64
 09171-s153,S001,as shen eh voish abbyr shen reesht,as shen eh voish Abbyr shen reesht.,and that's it from Say that again.,,748.71,751.14,asr,96,748.71,751.14
 09171-s154,S001,myr shoh slane lhiu,Myr shoh slane lhiu,"Thus, goodbye",,751.14,752.46,asr,96,751.14,752.46
-09171-s155,S311,seshoon yn ashoon,Seshoon yn Ashoon,The Nation's Session,,752.78,753.71,asr,29,752.78,753.71
-09171-s156,S311,radio vannin,Radio Vannin.,Manx Radio.,,755.45,756.35,asr,38,755.45,756.35
-09171-s157,Music,,,,,757.78,782.83,asr,,757.78,782.83
-09171-s163,S311,logh bee ayns shoh,Logh bee ayns shoh.,There will be a lake here.,,784.12,785.77,asr,47,784.12,785.77
-09171-s164,Music,,,,,786.11,787.07,asr,,786.11,787.07
+09171-s155,Music,,,,,752.78,787.07,asr,,752.78,787.07

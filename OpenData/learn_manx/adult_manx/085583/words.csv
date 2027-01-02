@@ -438,11 +438,6 @@ line,idx,word,start,end,status,confidence
 64,2,oo,312.01,312.10,aligned,96
 64,3,goaill,312.10,312.40,aligned,95
 64,4,arrane,312.40,312.91,aligned,95
-65,0,nagh,313.72,313.93,aligned,85
-65,1,nod,313.93,314.11,aligned,95
-65,2,oo,314.11,314.23,aligned,97
-65,3,goaill,314.23,314.47,aligned,95
-65,4,arrane,314.47,314.98,aligned,95
 66,0,How,316.52,316.64,aligned,
 66,1,would,316.64,316.82,aligned,
 66,2,you,316.82,316.92,aligned,
@@ -1044,7 +1039,6 @@ line,idx,word,start,end,status,confidence
 147,2,you,697.21,697.30,aligned,
 147,3,answer,697.33,697.60,aligned,
 147,4,yes?,697.63,698.08,aligned,
-148,0,nuy,701.03,701.36,aligned,72
 149,0,nuy,702.64,702.97,aligned,73
 150,0,How,705.05,705.21,aligned,
 150,1,would,705.21,705.36,aligned,
@@ -1287,7 +1281,6 @@ line,idx,word,start,end,status,confidence
 182,2,you,856.75,856.84,aligned,
 182,3,answer,856.90,857.41,aligned,
 182,4,yes?,857.71,857.92,aligned,
-183,0,Yes.,857.72,858.29,aligned,
 184,0,nuy,860.28,860.61,aligned,73
 185,0,nuy,861.80,862.19,aligned,54
 186,0,How,863.33,863.41,aligned,
@@ -1923,7 +1916,6 @@ line,idx,word,start,end,status,confidence
 269,2,you,1291.49,1291.58,aligned,
 269,3,answer,1291.61,1292.06,aligned,
 269,4,yes?,1292.45,1292.99,aligned,
-270,0,va,1295.71,1296.01,aligned,75
 271,0,va,1296.96,1297.41,aligned,62
 272,0,How,1298.11,1298.23,aligned,
 272,1,would,1298.23,1298.38,aligned,
@@ -2075,7 +2067,6 @@ line,idx,word,start,end,status,confidence
 301,1,would,1408.81,1409.02,aligned,
 301,2,you,1409.02,1409.11,aligned,
 301,3,say?,1409.11,1409.50,aligned,
-302,0,Yes.,1410.13,1410.67,aligned,
 303,0,hie,1410.99,1411.11,aligned,59
 303,1,mee,1411.11,1411.23,aligned,55
 303,2,goll,1411.23,1411.50,aligned,27

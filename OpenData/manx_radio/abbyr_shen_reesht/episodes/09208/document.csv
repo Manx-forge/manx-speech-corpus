@@ -1,7 +1,7 @@
 Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
 09208-s001,S001,Manx Radio Podcasts.,Manx Radio Podcasts.,,en,0.12,1.89,asr,,0.12,1.89
 09208-s002,S001,powered by shure,Powered by Shure.,T'eh goll dys y traa.,mixed,2.07,3.03,asr,,2.07,3.03
-09208-s003,S311,seshtion radio vannin,Seshtion Radio Vannin.,Manx Radio station.,mixed,3.48,6.54,asr,38,3.48,6.54
+09208-s003,Music,,,,,3.48,6.54,asr,,3.48,6.54
 09208-s004,S001,shoh diu abbyr shen reesht lesh meeryn sy ghaelg ass kiaull as cooish as ass claare ny gael,"Shoh diu Abbyr shen reesht lesh meeryn sy Ghaelg, ass kiaull as cooish as ass claare ny Gael.","Say that again with pieces in Manx, from music and subject and from the program of Manx.",,9.49,15.34,asr,97,9.49,15.34
 09208-s005,S001,cheayrt shoh,Cheayrt shoh,this time,,15.34,16.15,asr,96,15.34,16.15
 09208-s006,S001,bree son y chooid smoo cha nel mee er yiarey magh yn kiaull as kiaull as cooish,"bree son y chooid smoo, cha nel mee er yiarey magh yn kiaull as kiaull as cooish,","for the most part, I haven't cut out the music and the music and the subject,",,17.26,22.33,asr,95,17.26,22.33
@@ -170,7 +170,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09208-s169,S002,jannoo yn claare fastyr jiu,jannoo yn claare fastyr jiu.,doing the programme this afternoon.,,808.83,810.54,asr,96,808.83,810.54
 09208-s170,S002,neemayd erash ec y traa cheddin yn chiaghtin shoh cheet bwooise da being in skeilley hilgagh son yn argid as,"Neemayd erash ec y traa cheddin yn chiaghtin shoh cheet, bwooise da, being in skeilley hilgagh son yn argid, as","We'll be back at the same time next week, thank heavens, being in a throwaway for the money, and",,811.68,819.48,asr,94,811.68,819.48
 09208-s171,S002,t'adsyn kerraghyn veih'n as eisht da radio vannin son ny tonnyn erash diuish credjalannyn,t'adsyn kerraghyn veih'n as eisht da Radio Vannin son ny tonnyn erash diuish credjalannyn,they are penalties from the and then to Manx Radio for the waves back to you believers,,820.59,829.41,asr,79,820.59,829.41
-09208-s172,S311,seshoon nashoon radio vannin,Seshoon nashoon Radio Vannin.,Manx Radio's national session.,mixed,830.24,833.30,asr,36,830.24,833.30
+09208-s172,Music,,,,,830.24,833.30,asr,,830.24,833.30
 09208-s173,S001,vel oo quaiyl as yn chooish as kiaull as cooish vees ry chlashtyn fastyr jeheiney eddyr queig,Vel oo quaiyl as yn chooish as kiaull as cooish vees ry chlashtyn fastyr Jeheiney Eddyr queig?,Are you courting the subject and the music and the subject that will be heard on Friday evening between five?,,836.28,842.34,asr,93,836.28,842.34
 09208-s174,S001,beeym as she beeym er am threejeig sheyadhoght as vees goll er jannoo eddyr rugby shee as radio vannin,"Beeym, as she beeym er, am threejeig sheyadhoght as vees goll er jannoo eddyr rugby Shee as Radio Vannin.","I will be, and will be on, the 13th of July and it will be being done between Rugby Union and Manx Radio.",,842.34,848.67,asr,91,842.34,848.67
 09208-s175,S001,va simon clarke ny lomarcan sy teyrlann son goll as gaccan er y chione shiaghtin shoh er-yn-oyr dy row goan ching,"Va Simon Clarke ny lomarcan sy Teyrlann son goll as gaccan er y chione shiaghtin shoh, er-yn-oyr dy row goan ching.","Simon Clarke was alone in the Island for going and complaining about it this week, because the words were sick.",,849.99,857.22,asr,94,849.99,857.22
@@ -302,8 +302,4 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09208-s301,S001,she bee eh mysh shiaght beeym,She bee eh mysh shiaght beeym.,"Yes, it will be about seven I will be.",,1479.10,1480.66,asr,94,1479.10,1480.66
 09208-s302,S001,as nish shen eh voish,As nish shen eh voish.,And now that's it from him.,,1481.40,1482.57,asr,96,1481.40,1482.57
 09208-s303,S001,abbyr shen reesht cheayrt shoh as myr shoh slane oo,"Abbyr shen reesht cheayrt shoh, as myr shoh slane oo","Say that again this time, and thus you will be whole",,1482.57,1485.63,asr,93,1482.57,1485.63
-09208-s304,S311,seshoon yn radio,Seshoon yn radio.,Radio session.,,1489.97,1490.39,asr,45,1489.97,1490.39
-09208-s305,S311,bayrn enn,Bayrn enn.,Sign of recognition.,,1491.77,1492.52,asr,28,1491.77,1492.52
-09208-s306,Music,,,,,1495.08,1520.13,asr,,1495.08,1520.13
-09208-s312,S311,logh bee ayns shoh,Logh bee ayns shoh.,There will be a lake here.,,1521.44,1522.58,asr,45,1521.44,1522.58
-09208-s313,Music,,,,,1523.40,1524.39,asr,,1523.40,1524.39
+09208-s304,Music,,,,,1489.97,1524.39,asr,,1489.97,1524.39

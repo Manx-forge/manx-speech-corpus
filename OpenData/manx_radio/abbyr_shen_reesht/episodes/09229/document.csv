@@ -1,8 +1,7 @@
 Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
 09229-s001,S001,Manx Radio Podcasts.,Manx Radio Podcasts.,,en,0.12,1.86,asr,,0.12,1.86
 09229-s002,S001,powered by shure,Powered by Shure.,T'eh goll dys y traa.,mixed,2.07,3.03,asr,,2.07,3.03
-09229-s003,S002,seshoon nashoon,Seshoon Nashoon,National Session,mixed,3.44,5.36,asr,18,3.44,5.36
-09229-s004,S311,radio vainney,Radio vainney.,Milking radio.,,5.59,6.01,asr,38,5.59,6.01
+09229-s003,Music,,,,,3.44,6.01,asr,,3.44,6.01
 09229-s005,S001,lhig dooin goaill toshiaght er abbyr shen reesht cheayrt shoh lesh meeryn giarey ass shiaght laa,"Lhig dooin goaill toshiaght er abbyr shen reesht cheayrt shoh lesh meeryn giarey ass shiaght laa,","Let's begin saying that again this time with pieces cut out of seven days,",,8.81,14.21,asr,94,8.81,14.21
 09229-s006,S001,as she maralyn crellin ta chebbal yn claare shoh,as she maralyn crellin ta chebbal yn claare shoh.,and it is Kneen's beams that offer this dish.,,14.89,17.71,asr,95,14.89,17.71
 09229-s007,S015,ta'n chengoaylleeaght ta pohlldey as yn eddyrvoggyl,Ta'n chengoaylleeaght ta pohlldey as yn Eddyrvoggyl.,The technology that supports the Enterprise.,,23.67,27.39,asr,87,23.67,27.39
@@ -34,7 +33,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09229-s033,S001,as ta shin clashtyn eshyn loayrt mychione kiaull as kiaulleyderyn ga nagh vel shin clashtyn y kiaull shen hene,"as ta shin clashtyn eshyn loayrt mychione kiaull as kiaulleyderyn, ga nagh vel shin clashtyn y kiaull shen hene.","and we hear him speaking about music and musicians, although we don't hear that music itself.",,180.73,186.70,asr,95,180.73,186.70
 09229-s034,S001,shoh diu y chooish loayrit ass yn claare kiaull as cooish vees goll er jannoo eddyr rugby shee as radio vannin,"Shoh diu y chooish loayrit ass yn claare Kiaull as cooish vees goll er jannoo eddyr rugby, Shee as Radio Vannin.","This is the spoken word for you from the Music programme and it will be a topic that will be made between rugby, Peace and Manx Radio.",,187.53,195.00,asr,92,187.53,195.00
 09229-s035,S001,fastyr jeheiney,Fastyr Jeheiney.,Friday evening.,,195.09,196.17,asr,96,195.09,196.17
-09229-s036,S311,t'ou geaishtagh rish kiaull as,"T'ou geaishtagh rish kiaull, as","You listen to music, and",,200.45,201.80,asr,61,200.45,201.80
+09229-s036,Music,,,,,200.45,201.80,asr,,200.45,201.80
 09229-s037,S002,ta kiaull as cooish mish dooinney quaiyl as nish traa son paart dy hiaull noa,"Ta Kiaull as cooish mish dooinney quaiyl, as nish traa son paart dy hiaull noa,","Music and the subject of I am a courting man, and now time for some new sail,",,202.20,208.50,asr,94,202.20,208.50
 09229-s038,S002,shen eh shen valtagh as ee,shen eh shen valtagh as ee.,"that's it, that's crazy and she ate it.",,208.98,212.55,asr,93,208.98,212.55
 09229-s039,S002,enmyssit nuy cheead jeig as kiare feed as jeih,Enmyssit nuy cheead jeig as kiare feed as jeih.,Numbered nineteen hundred and ninety-nine.,,214.29,217.71,asr,97,214.29,217.71
@@ -110,7 +109,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09229-s109,S002,cre elley vees goll,Cre elley vees goll?,What else will be going?,,525.38,527.03,asr,97,525.38,527.03
 09229-s110,S002,well ta stoo ymmodee reddyn goll ec ooilley ny thieyn-tashtee,"Well, ta stoo ymmodee reddyn goll ec ooilley ny thieyn-tashtee.","Well, there's a lot of stuff going at all the museums.",,527.03,532.70,asr,90,527.03,532.70
 09229-s111,S002,myr dy cliaghtagh aym bee aym,"Myr dy cliaghtagh aym, bee aym","As usual, I'll have",,532.70,536.78,asr,96,532.70,536.78
-09229-s112,S311,curjee,Curjee,put,,539.19,539.82,asr,38,539.19,539.82
+09229-s112,Music,,,,,539.19,539.82,asr,,539.19,539.82
 09229-s113,S002,cheb,Cheb,offer,,539.89,540.25,asr,57,539.89,540.25
 09229-s114,S002,the nobles park rhym,The Nobles Park rhym.,The Nobles Park to me.,mixed,541.44,542.55,asr,86,541.44,542.55
 09229-s115,S002,goll veih lieh lurg hoght as jeih er y chlag ayns pairk noble ta shiu er,"Goll veih lieh lurg hoght, as jeih er y chlag ayns Pairk Noble ta shiu er.","Going from half past eight, and ten o'clock in Noble's Park you are on.",,542.64,548.52,asr,96,542.64,548.52
@@ -379,9 +378,4 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09229-s378,S001,as shen ry chlashtyn ayns claare ny gael,as shen ry chlashtyn ayns claare ny Gael.,and that to be heard in the Manx language programme.,,1914.67,1916.68,asr,95,1914.67,1916.68
 09229-s379,S001,fastyr beg jedoonee ec shey er y chlag,"Fastyr beg Jedoonee ec shey er y chlag,","A Sunday evening at six o'clock,",,1916.68,1919.20,asr,97,1916.68,1919.20
 09229-s380,S001,as shen eh veih abbyr shen reesht as myr shoh slane lhiu,"as shen eh veih Abbyr shen reesht, as myr shoh slane lhiu.","and that is it from Say that again, and thus you will be whole.",,1920.18,1923.87,asr,96,1920.18,1923.87
-09229-s381,S311,seshoon yn nah,Seshoon yn nah,Second session,,1928.13,1928.67,asr,41,1928.13,1928.67
-09229-s382,S311,ashoon,ashoon.,nation.,,1931.04,1931.22,asr,49,1931.04,1931.22
-09229-s383,S311,radio bayrnane,Radio Bayrnane,Broadcasting Bayrnane,,1931.22,1933.08,asr,31,1931.22,1933.08
-09229-s384,Music,,,,,1933.46,1958.51,asr,,1933.46,1958.51
-09229-s390,S311,lob bee ayns shoh,Lob bee ayns shoh.,Lob will be here.,,1959.54,1960.97,asr,43,1959.54,1960.97
-09229-s391,Music,,,,,1961.81,1962.77,asr,,1961.81,1962.77
+09229-s381,Music,,,,,1928.13,1962.77,asr,,1928.13,1962.77

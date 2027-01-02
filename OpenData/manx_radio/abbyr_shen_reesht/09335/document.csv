@@ -1,6 +1,6 @@
 Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
 09335-s001,S001,"Manx Radio Podcasts, powered by Shure.","Manx Radio Podcasts, powered by Shure.",,en,0.00,3.00,asr,,0.00,3.00
-09335-s002,S325,radio,Radio,radio,,20.08,20.56,asr,35,20.08,20.56
+09335-s002,Music,,,,,20.08,20.56,asr,,20.08,20.56
 09335-s003,S001,sy phodcast shoh,Sy phodcast shoh.,In this podcast.,,23.30,24.41,asr,95,23.30,24.41
 09335-s004,S001,abbyr shen reesht,Abbyr shen reesht.,Say that again.,,24.50,25.58,asr,96,24.50,25.58
 09335-s005,S001,shoh dooinney quaiyl as dy ghra sy chlaare echey kiaull as cooish,"Shoh dooinney quaiyl as dy ghra sy chlaare echey, Kiaull as cooish.","This is a courting man and to say in his programme, Music and Theme.",,25.82,30.71,asr,94,25.82,30.71
@@ -45,7 +45,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09335-s044,S002,ren shin clashtyn,ren shin clashtyn,we heard,,224.58,225.63,asr,96,224.58,225.63
 09335-s045,S002,as dy vel eh ayns yernish neesht,as dy vel eh ayns Yernish neesht.,and that it is in Irish too.,,227.09,229.34,asr,96,227.09,229.34
 09335-s046,S002,er lhiam's dy vel shen,Er lhiam's dy vel shen,I reckon that that is,,229.46,230.72,asr,84,229.46,230.72
-09335-s047,S325,feer vie aym,Feer vie aym.,I like it very much.,,230.81,232.57,asr,86,230.81,232.57
+09335-s047,Music,,,,,230.81,232.57,asr,,230.81,232.57
 09335-s048,S002,as red ennagh by vie lhiam fakin tooilley jeh shen arraneyn ayns chengaghyn celtiagh,As red ennagh by vie lhiam fakin tooilley jeh shen arraneyn ayns chengaghyn Celtiagh.,And something I would like to see more of that songs in Celtic languages.,,234.00,238.98,asr,89,234.00,238.98
 09335-s049,S002,er mie dy liooar,"Er mie dy liooar,","Well enough,",,239.67,240.42,asr,86,239.67,240.42
 09335-s050,S002,dooyrt mee dy jeanmayd jeeaghyn er cre vees taghyrt ayns blein ny ghaelgey aym trooid yn chlaare,dooyrt mee dy jeanmayd jeeaghyn er cre vees taghyrt ayns blein ny Ghaelgey aym trooid yn chlaare.,I said that we will look at what will happen in the year of my Manx through the programme.,,241.70,249.68,asr,92,241.70,249.68
@@ -159,7 +159,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09335-s158,S002,ta ram stoo aynshen shoh diu nish veign er staain goll ennagh veih scadoo,"Ta ram stoo aynshen shoh diu nish veign er staain goll ennagh veih scadoo,","There's a lot of stuff here for you now that I would have been able to go something from a shadow,",,722.83,728.65,asr,85,722.83,728.65
 09335-s159,S002,as eisht neeym ginsh diu bit beg mychione eeastee ayns taggyrt ayns yn estaan,as eisht neeym ginsh diu bit beg mychione eeastee ayns taggyrt ayns yn estaan,and then I'll tell you a little bit about fishing in a pastor in the pond,,729.07,734.92,asr,84,729.07,734.92
 09335-s160,S002,shoh veih kiaulleyderyn tradishoonagh ta prowal red ennagh red beg anchasley lesh yn phossan noa,"shoh veih kiaulleyderyn tradishoonagh, ta prowal red ennagh red beg anchasley lesh yn phossan noa.","this from traditional musicians, who are trying something a little different to the new group.",,735.76,742.30,asr,95,735.76,742.30
-09335-s161,S325,nagh,Nagh,don't,,744.05,744.38,asr,94,744.05,744.38
+09335-s161,Music,,,,,744.05,744.38,asr,,744.05,744.38
 09335-s162,S002,cha row shen yindyssagh scadoo lesh goll er raad ayns chengey estaanish,Cha row shen yindyssagh scadoo lesh goll er raad ayns chengey estaanish.,That wasn't a wonderful reflection of him going on in the Estonian language.,,744.49,750.37,asr,88,744.49,750.37
 09335-s163,S002,nish dooyrt mee dy jinnin cur diu tooilley fysseree mychione venter noa vees taghyrt,"Nish, dooyrt mee dy jinnin Cur diu tooilley fysseree mychione venter noa vees taghyrt","Now, I said that I would give you more information about a new venture that will happen",,750.70,757.06,asr,95,750.70,757.06
 09335-s164,S002,mleeaney ayns yn estaan shen greim da staanish eaystee ayns,mleeaney ayns yn estaan shen greim da staanish eaystee ayns,this year in that estate grabbed hold of a moonbeam in,,758.01,763.29,asr,82,758.01,763.29
@@ -535,8 +535,4 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09335-s534,S001,abbyr shen reesht,Abbyr shen reesht.,Say that again.,,2429.99,2430.92,asr,96,2429.99,2430.92
 09335-s535,S001,cheayrt shoh as myr shoh slane ayd,"Cheayrt shoh, as myr shoh slane ayd.","This time, and thus you are whole.",,2431.01,2434.13,asr,96,2431.01,2434.13
 09335-s536,S001,so,So,so,,2434.58,2434.73,asr,34,2434.58,2434.73
-09335-s537,S325,"Shouldn't I, shouldn't I go butting","Shouldn't I, shouldn't I go butting",,en,2434.72,2437.34,asr,,2434.72,2437.34
-09335-s538,S325,in?,in?,,en,2439.32,2439.38,asr,,2439.32,2439.38
-09335-s539,Music,,,,,2439.68,2464.73,asr,,2439.68,2464.73
-09335-s545,S325,logh bee ayns shoh,Logh bee ayns shoh.,There will be a lake here.,,2466.05,2467.67,asr,44,2466.05,2467.67
-09335-s546,Music,,,,,2468.03,2468.99,asr,,2468.03,2468.99
+09335-s537,Music,,,,,2434.72,2468.99,asr,,2434.72,2468.99

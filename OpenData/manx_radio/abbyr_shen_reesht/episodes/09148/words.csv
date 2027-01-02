@@ -5,11 +5,6 @@ line,idx,word,start,end,status,confidence
 1,0,powered,2.07,2.43,aligned,
 1,1,by,2.46,2.70,aligned,
 1,2,shure,2.70,3.03,aligned,
-2,0,seshoon,7.08,7.35,aligned,47
-2,1,yn,7.35,7.41,aligned,56
-2,2,radio,7.56,7.71,aligned,23
-2,3,bayrn,7.71,7.86,aligned,23
-2,4,enn,9.78,9.93,aligned,17
 3,0,shoh,12.85,13.06,aligned,94
 3,1,diu,13.06,13.30,aligned,97
 4,0,abbyr,13.42,13.75,aligned,97
@@ -175,7 +170,6 @@ line,idx,word,start,end,status,confidence
 18,4,feer,91.29,91.56,aligned,97
 18,5,ny,91.56,91.68,aligned,97
 18,6,foalsey,91.68,92.13,aligned,96
-19,0,foast,97.03,97.24,aligned,26
 20,0,ta,101.06,101.15,aligned,83
 20,1,ny,101.15,101.24,aligned,97
 20,2,lioaryn,101.24,101.78,aligned,96
@@ -2494,10 +2488,6 @@ line,idx,word,start,end,status,confidence
 312,4,as,1212.98,1213.19,aligned,68
 312,5,lesh,1213.19,1213.43,aligned,64
 312,6,raa,1213.73,1213.88,aligned,53
-313,0,stashoonyn,1224.60,1225.26,aligned,27
-313,1,ashoon,1225.26,1225.44,aligned,46
-313,2,radio,1227.24,1227.75,aligned,12
-313,3,vannin,1228.50,1228.71,aligned,11
 314,0,goll,1229.63,1229.84,aligned,90
 314,1,as,1229.84,1230.02,aligned,93
 314,2,gaccan,1230.02,1230.62,aligned,89
@@ -2697,10 +2687,6 @@ line,idx,word,start,end,status,confidence
 333,3,lioar,1346.15,1346.54,aligned,59
 333,4,joseph,1346.63,1346.99,aligned,51
 333,5,ooilley,1347.35,1347.80,aligned,55
-334,0,stashoonyn,1357.57,1358.23,aligned,39
-334,1,ashoon,1358.23,1358.41,aligned,39
-334,2,radio,1360.24,1360.72,aligned,17
-334,3,vannin,1361.47,1361.68,aligned,29
 335,0,goll,1362.59,1362.80,aligned,90
 335,1,as,1362.80,1362.97,aligned,96
 335,2,gaccan,1362.97,1363.58,aligned,88
@@ -4116,11 +4102,3 @@ line,idx,word,start,end,status,confidence
 451,6,reesht,1978.65,1979.10,aligned,97
 452,0,slane,1979.34,1979.61,aligned,97
 452,1,lhiu,1979.61,1979.82,aligned,97
-453,0,stashoonyn,1980.62,1981.21,aligned,33
-453,1,ashoon,1981.21,1981.39,aligned,46
-453,2,radio,1983.16,1983.77,aligned,49
-453,3,vaynrey,1983.77,1984.12,aligned,22
-455,0,logh,2011.96,2012.08,aligned,15
-455,1,bee,2012.08,2012.17,aligned,54
-455,2,ayns,2012.74,2012.98,aligned,61
-455,3,shoh,2012.98,2013.58,aligned,64

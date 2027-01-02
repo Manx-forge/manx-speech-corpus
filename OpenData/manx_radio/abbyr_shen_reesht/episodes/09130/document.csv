@@ -1,7 +1,7 @@
 Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
 09130-s001,S001,Manx Radio Podcasts.,Manx Radio Podcasts.,,en,0.12,1.89,asr,,0.12,1.89
 09130-s002,S001,powered by shure,Powered by Shure.,T'eh goll dys y traa.,mixed,2.07,3.03,asr,,2.07,3.03
-09130-s003,S311,eh,Eh.,Him.,,9.53,9.68,asr,30,9.53,9.68
+09130-s003,Music,,,,,9.53,9.68,asr,,9.53,9.68
 09130-s004,S001,abbyr shen reesht,Abbyr shen reesht.,Say that again.,,13.22,13.97,asr,81,13.22,13.97
 09130-s005,S001,cheayrt shoh ta meeryn ass three claareyn er yn chiaghtin va ry chlashtyn er radio vannin agh ny jarrood jeh dy vel traa dy liooar goll neesht,"Cheayrt shoh, ta meeryn ass three claareyn er yn chiaghtin va ry chlashtyn er Radio Vannin, Agh ny jarrood jeh dy vel traa dy liooar goll neesht.","This time there are extracts from three weekly broadcasts on Manx Radio, but don't forget there's plenty of time to go too.",,14.12,23.42,asr,95,14.12,23.42
 09130-s006,S001,fastyr jelune er radio vannin am threejeig sheyadhoght,"Fastyr Jelune er Radio Vannin, Am threejeig sheyadhoght","Monday evening on Manx Radio, 13th July",,23.51,27.86,asr,96,23.51,27.86
@@ -351,12 +351,10 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09130-s350,S003,baatyn jannoo siyr nish,Baatyn jannoo siyr nish?,Boats making a rush now?,,1309.72,1311.64,asr,96,1309.72,1311.64
 09130-s351,S003,y quoi yn choraa,Y quoi yn choraa?,Whose voice is it?,,1312.38,1313.63,asr,91,1312.38,1313.63
 09130-s352,S003,so hie yn choraa ta shoh,So hie yn choraa ta shoh.,So went this voice.,,1315.02,1317.87,asr,92,1315.02,1317.87
-09130-s353,S590,Thousands men all dead in one day They would not renounce their heathen ways,Thousands men all dead in one day They would not renounce their heathen ways,,en,1318.90,1327.24,asr,,1318.90,1327.24
+09130-s353,Music,,,,,1318.90,1327.24,asr,,1318.90,1327.24
 09130-s354,S003,she,She,yes,,1318.91,1319.15,asr,71,1318.91,1319.15
 09130-s355,S003,kiart dy liooar reesht she,"Kiart dy liooar reesht, she","Right enough again, yes.",,1329.27,1331.15,asr,83,1329.27,1331.15
-09130-s356,S590,A thousand men all dead in one day.,A thousand men all dead in one day.,,en,1331.10,1334.79,asr,,1331.10,1334.79
-09130-s357,S590,They would not renounce their heathen,They would not renounce their heathen,,en,1335.72,1338.42,asr,,1335.72,1338.42
-09130-s358,S590,ways.,ways.,,en,1339.56,1339.92,asr,,1339.56,1339.92
+09130-s356,Music,,,,,1331.10,1339.92,asr,,1331.10,1339.92
 09130-s359,S003,veih queshtan,Veih queshtan.,From a question.,,1340.73,1342.50,asr,80,1340.73,1342.50
 09130-s360,S003,shiaght my my t'ou cleigh,"Shiaght my, my t'ou cleigh.",Seven if you're a hedgehog.,,1343.16,1345.08,asr,87,1343.16,1345.08
 09130-s361,S591,hoght,Hoght.,Eight in number.,,1346.36,1346.92,asr,55,1346.36,1346.92
@@ -365,9 +363,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09130-s364,S591,"I have to confess, when me and my friends sort of used to run through the fields of wheat, the farmers weren't too pleased about that.","I have to confess, when me and my friends sort of used to run through the fields of wheat, the farmers weren't too pleased about that.",,en,1356.48,1362.63,asr,,1356.48,1362.63
 09130-s365,S003,nuy,Nuy.,Nine o'clock.,,1364.49,1364.88,asr,58,1364.49,1364.88
 09130-s366,S003,queshtan sjerree,Queshtan sjerree.,Last question.,,1365.30,1366.23,asr,92,1365.30,1366.23
-09130-s367,S242,Ain't you kind of clean and ain't you kind of gay when you hear me say I love you?,Ain't you kind of clean and ain't you kind of gay when you hear me say I love you?,,en,1366.23,1374.12,asr,,1366.23,1374.12
-09130-s368,S242,"Oh, tell me, baby, oh, ain't you?","Oh, tell me, baby, oh, ain't you?",,en,1374.12,1377.03,asr,,1374.12,1377.03
-09130-s369,S006,fud fud feedoo,"Fud, fud, feedoo","Throughout, throughout, twenty",,1377.22,1378.87,asr,20,1377.22,1378.87
+09130-s367,Music,,,,,1366.23,1378.87,asr,,1366.23,1378.87
 09130-s370,S003,hie as reesht son ta mee er chloie ad ooilley daa cheayrt,"Hie as reesht, son ta mee er chloie ad ooilley daa cheayrt.","Yes and no, because I've played them all twice.",,1379.91,1383.12,asr,91,1379.91,1383.12
 09130-s371,S006,Ain't you kind?,Ain't you kind?,,en,1383.38,1384.11,asr,,1383.38,1384.11
 09130-s372,S242,You're kinda clean and ain't you kinda gay When you hear,You're kinda clean and ain't you kinda gay When you hear,,en,1383.87,1389.65,asr,,1383.87,1389.65
@@ -376,7 +372,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09130-s375,S003,quoi yn choraa eisht,Quoi yn choraa eisht?,Whose voice is it then?,,1400.05,1401.55,asr,96,1400.05,1401.55
 09130-s376,S003,va shoh,Va shoh?,Was this?,,1401.79,1402.87,asr,76,1401.79,1402.87
 09130-s377,S003,she,She,yes,,1403.17,1403.29,asr,64,1403.17,1403.29
-09130-s378,S590,A thousand men all dead in one day They would not renounce their heathen ways,A thousand men all dead in one day They would not renounce their heathen ways,,en,1403.58,1412.04,asr,,1403.58,1412.04
+09130-s378,Music,,,,,1403.58,1412.04,asr,,1403.58,1412.04
 09130-s379,S003,baillym dy beagh coraa berchagh shen ayms,Baillym dy beagh coraa berchagh shen ayms.,I wish I had that rich voice.,,1412.46,1415.97,asr,83,1412.46,1415.97
 09130-s380,S003,Christopher Lee.,Christopher Lee.,,en,1417.43,1418.60,asr,,1417.43,1418.60
 09130-s381,S003,vayns ymmodee fillymyn as chleiy,Vayns ymmodee fillymyn as chleiy,I was in many films and playing,,1419.78,1422.71,asr,90,1419.78,1422.71
@@ -400,11 +396,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09130-s399,S003,c'red ta'n fockle shin,C'red ta'n fockle shin?,What's the word 'us'?,,1477.75,1479.01,asr,96,1477.75,1479.01
 09130-s400,S003,t'eh t'eh voym t'eh jarroodit aym,"T'eh, t'eh voym, t'eh jarroodit aym.","It is, it is from me, I have forgotten it.",,1481.00,1484.48,asr,94,1481.00,1484.48
 09130-s401,S003,erriu eh roie trooid ny magheryn as nuy quoi va shoh,"Erriu eh roie trooid ny magheryn, as nuy quoi va shoh?","Have you run him through the fields, and who was this nine?",,1485.23,1489.67,asr,93,1485.23,1489.67
-09130-s402,S242,Not,Not,,en,1492.02,1492.32,asr,,1492.02,1492.32
-09130-s403,S242,When you hear me say,When you hear me say,,en,1493.12,1494.56,asr,,1493.12,1494.56
-09130-s404,S242,"I love ya, I tell me, baby,","I love ya, I tell me, baby,",,en,1495.94,1497.35,asr,,1495.94,1497.35
-09130-s405,S242,I ain't ya.,I ain't ya.,,en,1499.21,1500.23,asr,,1499.21,1500.23
-09130-s406,S242,eisht,eisht.,then.,,1500.23,1500.38,asr,29,1500.23,1500.38
+09130-s402,Music,,,,,1492.02,1500.38,asr,,1492.02,1500.38
 09130-s407,S003,Kernagh tweet now.,Kernagh tweet now.,,en,1503.02,1504.34,asr,,1503.02,1504.34
 09130-s408,S003,agh shen my ta,Agh shen my ta.,But that is if.,,1505.42,1506.95,asr,93,1505.42,1506.95
 09130-s409,S003,Betty Boop.,Betty Boop.,,en,1508.32,1509.04,asr,,1508.32,1509.04
@@ -445,7 +437,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09130-s444,S016,as cha row ad,as cha row ad.,and they weren't.,,1642.87,1644.04,asr,88,1642.87,1644.04
 09130-s445,S016,cha row monney jeu,Cha row monney jeu,There weren't many of them.,,1644.28,1645.60,asr,96,1644.28,1645.60
 09130-s446,S016,goll magh ass y cheer,goll magh ass y cheer.,going abroad.,,1646.53,1648.09,asr,94,1646.53,1648.09
-09130-s447,S016,v'ad ceau ooilley ny laghyn oc er,V'ad ceau ooilley ny laghyn oc er,They were spending all their days on,,1648.80,1652.85,asr,89,1648.80,1652.85
+09130-s447,Music,,,,,1648.80,1652.85,asr,,1648.80,1652.85
 09130-s448,S016,gobbragh marish ny cabbil as ny booaghyn as dagh ooilley nhee bentyn rish eirinys,"gobbragh marish ny cabbil as ny booaghyn, as dagh ooilley nhee bentyn rish eirinys.","working with the horses and the cows, and everything to do with farming.",,1653.46,1659.07,asr,85,1653.46,1659.07
 09130-s449,S006,she,She.,"Yes, it is.",,1659.41,1659.80,asr,67,1659.41,1659.80
 09130-s450,S006,she,She.,"Yes, it is.",,1659.80,1659.98,asr,67,1659.80,1659.98
@@ -456,7 +448,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09130-s455,S016,as,As,and,,1670.89,1671.31,asr,97,1670.89,1671.31
 09130-s456,S016,ta mee coontey mooar jeh shen as jannoo my chooid share dy yannoo ad yn ynsaghey,ta mee coontey mooar jeh shen as jannoo my chooid share dy yannoo ad yn ynsaghey.,I value that and do my best to make them learn.,,1673.18,1679.51,asr,93,1673.18,1679.51
 09130-s457,S016,shen yn aght va mee gynsaghey yn ghaelg,Shen yn aght va mee gynsaghey yn Ghaelg.,That is how I was learning Manx.,,1680.20,1682.42,asr,75,1680.20,1682.42
-09130-s458,S311,stationyn ashoon radio vannin,"Stationyn Ashoon, Radio Vannin.","Ashoon Stations, Manx Radio.",,1688.46,1692.57,asr,32,1688.46,1692.57
+09130-s458,Music,,,,,1688.46,1692.57,asr,,1688.46,1692.57
 09130-s459,S016,goll as gaccan,"Goll as Gaccan,","Going and stinking,",,1693.46,1694.48,asr,87,1693.46,1694.48
 09130-s460,S016,hie v'ee smooinaghtyn dy row shin nyn yoarreeyn ghooinney,Hie v'ee smooinaghtyn dy row shin nyn yoarreeyn ghooinney.,She went thinking that we were strangers man.,,1695.62,1698.92,asr,59,1695.62,1698.92
 09130-s461,S006,she,She.,"Yes, it is.",,1699.02,1699.35,asr,81,1699.02,1699.35
@@ -472,7 +464,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09130-s471,S006,gyn ourys shassoo,"Gyn ourys shassoo,","No doubt standing,",,1744.19,1744.85,asr,46,1744.19,1744.85
 09130-s472,S006,Get out of here.,Get out of here.,,en,1745.58,1746.12,asr,,1745.58,1746.12
 09130-s473,S006,How the hell do you want it?,How the hell do you want it?,,en,1746.12,1747.11,asr,,1746.12,1747.11
-09130-s474,S311,stationyn adsyn radio vannin,Stationyn Adsyn Radio Vannin.,Manx Radio stations.,,1754.11,1758.22,asr,20,1754.11,1758.22
+09130-s474,Music,,,,,1754.11,1758.22,asr,,1754.11,1758.22
 09130-s475,S001,goll as gaccan,Goll as Gaccan.,Going and gagging.,,1759.13,1760.12,asr,90,1759.13,1760.12
 09130-s476,S001,juan mac yn ellan,Juan Mac yn Ellan.,John the Son of the Island.,,1761.28,1762.36,asr,92,1761.28,1762.36
 09130-s477,S001,dy jarroo juan y christeen mac yn ellan er-yn-oyr dy row yn lughtthie echey cochianglt rish yn cloieyn christeen ass milntown,"Dy jarroo, Juan y Christeen, mac yn Ellan, er-yn-oyr dy row yn lughtthie echey cochianglt rish yn cloieyn Christeen ass Milntown,","Indeed, John Christian, the son of the Island, because his family was connected to the Christian theatre from Milntown,",,1762.84,1770.25,asr,95,1762.84,1770.25
@@ -611,7 +603,4 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09130-s610,S001,ansherbee va shen ry chlashtyn ayns chyndaays sy ghaelg ayns claare ny gael,"Ansherbee, va shen ry chlashtyn ayns chyndaays sy Ghaelg ayns Claare ny Gael,","Anyway, that was to be heard in a translation in Manx into the Manx Language,",,2433.62,2438.09,asr,95,2433.62,2438.09
 09130-s611,S001,as nish shen ooilley voish y focklioar shoh,as nish shen ooilley voish y focklioar shoh.,and now that is all from this dictionary.,,2438.96,2441.21,asr,95,2438.96,2441.21
 09130-s612,S001,abbyr shen reesht slane lhiu,"Abbyr shen reesht, slane lhiu","Say that again, goodbye",,2441.24,2442.95,asr,85,2441.24,2442.95
-09130-s613,S311,er,Er.,On him.,,2445.38,2445.44,asr,25,2445.38,2445.44
-09130-s614,Music,,,,,2449.10,2474.15,asr,,2449.10,2474.15
-09130-s621,S311,logh bee ayns shoh,Logh bee ayns shoh.,There will be a lake here.,,2475.47,2476.64,asr,46,2475.47,2476.64
-09130-s622,Music,,,,,2477.44,2478.40,asr,,2477.44,2478.40
+09130-s613,Music,,,,,2445.38,2478.40,asr,,2445.38,2478.40

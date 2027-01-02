@@ -1,7 +1,7 @@
 Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
 09127-s001,S001,Manx Radio Podcasts.,Manx Radio Podcasts.,,en,0.00,1.86,asr,,0.00,1.86
 09127-s002,S001,powered by shure,Powered by Shure.,T'eh goll dys y traa.,mixed,2.07,3.03,asr,,2.07,3.03
-09127-s003,S311,eh,Eh,him,,9.53,9.68,asr,24,9.53,9.68
+09127-s003,Music,,,,,9.53,9.68,asr,,9.53,9.68
 09127-s004,S001,shoh diu,Shoh diu.,Here's to you.,,12.74,13.16,asr,74,12.74,13.16
 09127-s005,S001,abbyr shen reesht,Abbyr shen reesht.,Say that again.,,14.72,15.68,asr,96,14.72,15.68
 09127-s006,S001,as my vees shiu shirrey meeryn sy ghaelg va ry chlashtyn ayns claareyn radio vannin er yn chiaghtin well ta shiu er jeet gys y voayl kiart,"As my vees shiu shirrey meeryn sy Ghaelg va ry chlashtyn ayns claareyn Radio Vannin er yn chiaghtin, Well, ta shiu er jeet gys y voayl kiart.","And if you are looking for pieces in Manx that were to be heard in Manx Radio's weekly programmes, Well, you have come to the right place.",,16.07,23.36,asr,96,16.07,23.36
@@ -569,21 +569,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09127-s568,S001,agh cheayll shin sarey handy goaill ronney shoh jeh erraghyn y ghaunsin,Agh cheayll shin sarey handy goaill ronney shoh jeh erraghyn y ghaunsin.,But we heard a command to take this portion of the burdens of the dance.,,2114.18,2118.47,asr,88,2114.18,2118.47
 09127-s569,S001,eh,Eh.,Him.,,2119.10,2119.34,asr,67,2119.10,2119.34
 09127-s570,S001,well as gaccan,"Well, as Gaccan","Well, and a Pigeon",,2120.29,2121.28,asr,44,2120.29,2121.28
-09127-s571,S584,shinney hannah,Shinney hannah.,We know already.,,2121.42,2122.65,asr,64,2121.42,2122.65
-09127-s572,S584,hop,Hop.,Hopefully.,,2122.68,2122.98,asr,94,2122.68,2122.98
-09127-s573,S584,jinnair,Jinnair.,Dinner service.,,2122.98,2123.49,asr,92,2122.98,2123.49
-09127-s574,S584,ta'n eh soilshean,Ta'n eh soilshean.,It's glowing.,,2123.49,2124.69,asr,66,2123.49,2124.69
-09127-s575,S584,troggal eh,Troggal eh.,Picking it up.,,2124.69,2125.50,asr,68,2124.69,2125.50
-09127-s576,S584,ta shen houney,Ta shen Houney.,That is the Isle of Man.,,2125.68,2126.85,asr,59,2125.68,2126.85
-09127-s577,S584,hop,Hop.,Hopefully.,,2126.85,2127.15,asr,58,2126.85,2127.15
-09127-s578,S584,jinnair da'n eh soilshean,Jinnair da'n eh soilshean.,Lights out for dinner.,,2127.15,2128.98,asr,56,2127.15,2128.98
-09127-s579,S584,troggal eh,Troggal eh.,Picking it up.,,2128.98,2129.73,asr,70,2128.98,2129.73
-09127-s580,S584,hop,Hop.,Hopefully.,,2130.06,2130.30,asr,72,2130.06,2130.30
-09127-s581,S584,jinnair as troggal eh,Jinnair as troggal eh.,Dinner and getting up.,,2130.30,2131.86,asr,74,2130.30,2131.86
-09127-s582,S584,she share mee houney,She share Mee Houney.,November is the best.,,2131.86,2133.21,asr,66,2131.86,2133.21
-09127-s583,S584,hop,Hop.,Hopefully.,,2134.02,2134.29,asr,67,2134.02,2134.29
-09127-s584,S584,jinnair,Jinnair.,Dinner service.,,2134.29,2138.07,asr,50,2134.29,2138.07
-09127-s585,S311,steshoonyn ashoon marry overnane,"Steshoonyn Ashoon Marry, Overnane","Ashoon Marry stations, Overnane",mixed,2143.30,2146.45,asr,21,2143.30,2146.45
+09127-s571,Music,,,,,2121.42,2146.45,asr,,2121.42,2146.45
 09127-s586,S001,goll as gaccan,Goll as Gaccan.,Going and gagging.,,2148.30,2149.29,asr,92,2148.30,2149.29
 09127-s587,S001,handy ayns goll as gaccan goaill y bannag shen,"Handy ayns goll as Gaccan, goaill y bannag shen.","Handy in going and gagging, taking that blessing.",,2150.49,2153.85,asr,96,2150.49,2153.85
 09127-s588,S001,son hop,Son Hop.,For Hop.,,2153.85,2154.36,asr,97,2153.85,2154.36
@@ -712,7 +698,4 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09127-s711,S001,she'n traa ta'n chooish as va ry chlashtyn ayns claare ny gael,"She'n traa ta'n chooish as va ry chlashtyn ayns claare ny Gael,","It's the time the matter is and it was to be heard in the programme of Manx,",,2699.26,2702.80,asr,96,2699.26,2702.80
 09127-s712,S001,as nish ta shin er jeet gys jerrey y phodcast shoh as myr shoh voish abbyr shen reesht,"as nish ta shin er jeet gys jerrey y phodcast shoh, as myr shoh voish Abbyr shen reesht.","and now we have come to the end of this podcast, and thus from Say that again.",,2704.42,2709.19,asr,95,2704.42,2709.19
 09127-s713,S001,slane lhiu,Slane lhiu.,Farewell.,,2709.37,2709.97,asr,96,2709.37,2709.97
-09127-s714,S311,stashoonyn ashoon radio vannin,Stashoonyn ashoon Radio Vannin.,Manx Radio's national stations.,,2710.51,2713.99,asr,42,2710.51,2713.99
-09127-s715,Music,,,,,2715.52,2740.57,asr,,2715.52,2740.57
-09127-s719,S311,oh,Oh,Oh,,2743.42,2743.48,asr,17,2743.42,2743.48
-09127-s720,Music,,,,,2743.86,2744.82,asr,,2743.86,2744.82
+09127-s714,Music,,,,,2710.51,2744.82,asr,,2710.51,2744.82

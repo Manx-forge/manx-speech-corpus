@@ -1,7 +1,7 @@
 Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
 09103-s001,S001,Manx Radio Podcasts.,Manx Radio Podcasts.,,en,0.00,1.86,asr,,0.00,1.86
 09103-s002,S001,powered by shure,Powered by Shure.,T'eh goll dys y traa.,mixed,2.07,3.03,asr,,2.07,3.03
-09103-s003,S001,reading over,Reading over,I don't know,,20.11,20.59,asr,21,20.11,20.59
+09103-s003,Music,,,,,20.11,20.59,asr,,20.11,20.59
 09103-s004,S001,shoh abbyr shen reesht,"Shoh, abbyr shen reesht.","This, say that again.",,24.07,25.45,asr,97,24.07,25.45
 09103-s005,S001,cheayrt shoh ta shin goaill toshiaght lesh traa dy liooar,Cheayrt shoh ta shin goaill toshiaght lesh traa dy liooar.,This time we start with plenty of time.,,25.51,28.72,asr,96,25.51,28.72
 09103-s006,S001,aynjee ta shin clashtyn recortys jeh pargys caillt,Aynjee ta shin clashtyn recortys jeh Pargys Caillt.,In it we hear a recording of Pargys Ca Lost.,,29.14,32.53,asr,96,29.14,32.53
@@ -204,7 +204,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09103-s203,S006,monney,monney.,a great deal.,,900.80,901.34,asr,33,900.80,901.34
 09103-s204,S006,fastyr,Fastyr,afternoon,,903.59,904.25,asr,55,903.59,904.25
 09103-s205,S006,grian,Grian.,Sunny day.,,906.54,906.96,asr,82,906.54,906.96
-09103-s206,S311,stationyn ashoon marry overnane,"Stationyn Ashoon Marry, Overnane.","Ashoon Marry stations, Overnane.",mixed,916.16,919.34,asr,9,916.16,919.34
+09103-s206,Music,,,,,916.16,919.34,asr,,916.16,919.34
 09103-s207,S001,goll as gaccan,"Goll as Gaccan,","Going and stinking,",,921.20,922.19,asr,93,921.20,922.19
 09103-s208,S001,lessoon va ry chlashtyn ayns goll as gaccan as phil gawne sy teyrlann marish simon clarke,"Lessoon va ry chlashtyn ayns Goll as Gaccan, as Phil Gawne sy Teyrlann marish Simon Clarke","A lesson to be heard in Goll as Gaccan, with Phil Gawne in Teirlann with Simon Clarke",,922.86,928.68,asr,92,922.86,928.68
 09103-s209,S001,ayns claare ny gael,ayns Claare ny Gael.,in the Manx Language.,,930.26,931.52,asr,97,930.26,931.52
@@ -335,8 +335,4 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09103-s334,S001,obbyr jeant ec neddy beg hom ruy chyndaays sy ghaelg jeh skeealyn aesop as aydsyn ry chlashtyn ayns claare ny gael,"Obbyr jeant ec Neddy Beg Hom Ruy, chyndaays sy Ghaelg jeh skeealyn Aesop as aydsyn ry chlashtyn ayns Claare ny Gael.","A work by Neddy Beg Hom Ruy, a Manx translation of Aesop's fables available in the Manx language.",,1523.79,1530.87,asr,94,1523.79,1530.87
 09103-s335,S001,as ta shin er jeet gys jerrey phodcast shoh as myr shoh cha noddym agh cur kione er,"As ta shin er jeet gys jerrey phodcast shoh, as myr shoh cha noddym agh cur kione er.","And we have come to the end of this podcast, and thus I cannot but finish it.",,1531.73,1537.58,asr,95,1531.73,1537.58
 09103-s336,S001,abbyr shen reesht reesht slane lhiu,"Abbyr shen, reesht, Reesht, Slane lhiu.","Say that, again, Again, Farewell.",,1537.58,1539.95,asr,96,1537.58,1539.95
-09103-s337,S311,stashoonyn,Stashoonyn.,Stations.,,1540.43,1541.12,asr,46,1540.43,1541.12
-09103-s338,S311,adsyn,Adsyn,those,,1545.26,1545.44,asr,39,1545.26,1545.44
-09103-s339,Music,,,,,1545.36,1570.41,asr,,1545.36,1570.41
-09103-s345,S311,logh bee ayns shoh,Logh bee ayns shoh.,There will be a lake here.,,1571.73,1572.87,asr,38,1571.73,1572.87
-09103-s346,Music,,,,,1573.68,1574.64,asr,,1573.68,1574.64
+09103-s337,Music,,,,,1540.43,1574.64,asr,,1540.43,1574.64

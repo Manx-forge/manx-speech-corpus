@@ -38,6 +38,7 @@ REPO = Path(__file__).resolve().parents[1]
 OUT = REPO / "OpenData"
 TURNS = Path("/store/store3/data/Manx_Resources/manx_speech_corpus/turns")  # segments/: turns.py cut, confidence/: confidence.py words
 SPEAKERS = TURNS.parent / "speakers"  # speakers.py; private
+MUSIC_SCORES = TURNS.parent / "music"  # music.py
 MUSIC = "Music"  # the Speaker of singing and jingles
 PUNCTUATION = TURNS.with_name("models") / "punctuation/punctuator.json"
 ENGLISH = REPO / "loayr/full_eng_translations.tsv"
@@ -89,6 +90,23 @@ def spoken(rid):
         assert len(out[-1]["confs"]) == len(s["words"]), f"{s['turn']}: its words and confidences differ in number"
     assert all(len(conf[t]) == n for t, n in used.items()), f"{rid}: words without a segment"
     return sorted(out, key=lambda s: s["start"]), version
+
+
+def sung(rid, segs):
+    """The turns of an AI recording that are singing or a jingle, from music.py's scores (D183). Speech over music stays; so does a turn under
+    4 s whose words are confident, as short replies fool the tagger. A voice that is nearly all music is music throughout"""
+    turns = {t["id"]: t for t in map(json.loads, open(TURNS / "turns" / f"{rid}.jsonl", encoding="utf-8"))}
+    confs, length, music, out = collections.defaultdict(list), collections.Counter(), collections.Counter(), set()
+    for s in segs:
+        confs[s["turn"]] += [c for c in s["confs"] if c != ""]
+    for r in table(MUSIC_SCORES / f"{rid}.tsv"):
+        t, speech, heard = turns[r["turn"]], float(r["speech"]), float(r["music"])
+        seconds, sure = t["end"] - t["start"], confs[r["turn"]]
+        length[t["speaker"]] += seconds
+        if speech < 0.2 and heard > 0.3 and (seconds >= 4 or not sure or sum(sure) / len(sure) < 60) or speech < 0.05 and seconds >= 4:  # unaccompanied
+            music[t["speaker"]] += seconds
+            out.add(t["id"])
+    return out | {i for i, t in turns.items() if music[t["speaker"]] > 0.8 * length[t["speaker"]]}
 
 
 def unmarked(punctuated):
@@ -240,9 +258,9 @@ def export():
                 assert i == len(words), f"{rid}: {len(words)} words, {i} in its segments"
         elif (TURNS / "segments" / f"{rid}.jsonl").exists() and rid not in unfit:
             origin, (segs, conf_model) = "asr", spoken(rid)
-            words, confs, lines, spans, cuts, who = [], [], [], [], [], speakers(rid, segs)
+            words, confs, lines, spans, cuts, who, songs = [], [], [], [], [], speakers(rid, segs), sung(rid, segs)
             for k, s in enumerate(segs, 1):
-                if who[s["speaker"]] == MUSIC:  # no text: one empty line for all of it, until someone speaks (D181)
+                if who[s["speaker"]] == MUSIC or s["turn"] in songs:  # no text: one empty line for all of it, until someone speaks (D181)
                     if lines and lines[-1][0] == MUSIC:
                         spans[-1], cuts[-1] = (spans[-1][0], max(spans[-1][1], s["end"])), (*cuts[-1][:2], max(cuts[-1][2], s["end"]))
                     else:

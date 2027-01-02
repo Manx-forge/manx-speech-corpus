@@ -195,8 +195,6 @@ line,idx,word,start,end,status,confidence
 33,10,ghamman,118.81,119.17,aligned,96
 33,11,ain,119.17,119.38,aligned,95
 33,12,nish,119.38,119.74,aligned,96
-34,0,cre'n,120.13,120.37,aligned,32
-34,1,fillym,120.46,120.79,aligned,46
 35,0,lhig,121.46,121.64,aligned,79
 35,1,dou,121.64,121.91,aligned,89
 35,2,jus,121.91,122.18,aligned,92
@@ -276,8 +274,6 @@ line,idx,word,start,end,status,confidence
 48,4,sleih,161.45,161.72,aligned,96
 48,5,elley,161.72,162.17,aligned,96
 48,6,lesh,163.79,163.97,aligned,94
-49,0,as,163.92,164.40,aligned,67
-49,1,ta,164.40,164.55,aligned,51
 50,0,cheet,165.44,165.69,aligned,12
 51,0,cha,165.71,165.89,aligned,24
 51,1,nel,166.28,166.43,aligned,21
@@ -2947,7 +2943,3 @@ line,idx,word,start,end,status,confidence
 509,7,shoh,1619.61,1619.97,aligned,97
 509,8,slane,1620.06,1620.42,aligned,97
 509,9,lhiu,1620.42,1620.66,aligned,95
-511,0,logh,1652.94,1653.06,aligned,19
-511,1,bee,1653.57,1653.66,aligned,26
-511,2,ayns,1653.66,1653.78,aligned,57
-511,3,shoh,1654.08,1654.32,aligned,57

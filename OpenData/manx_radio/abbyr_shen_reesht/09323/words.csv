@@ -5,10 +5,6 @@ line,idx,word,start,end,status,confidence
 1,0,powered,2.04,2.40,aligned,
 1,1,by,2.43,2.67,aligned,
 1,2,shure,2.67,3.00,aligned,
-2,0,seshoonyn,8.36,8.93,aligned,48
-2,1,ashoon,8.93,9.11,aligned,53
-2,2,radio,11.00,11.48,aligned,14
-2,3,vannin,12.23,12.44,aligned,44
 3,0,abbyr,13.44,13.68,aligned,96
 3,1,shen,13.68,13.95,aligned,97
 3,2,reesht,13.95,14.22,aligned,97
@@ -64,7 +60,6 @@ line,idx,word,start,end,status,confidence
 7,15,veg,35.41,35.66,aligned,26
 7,16,jeh'n,35.66,35.95,aligned,80
 7,17,chiaull,35.95,36.41,aligned,23
-8,0,radio,37.97,38.45,aligned,45
 9,0,t'ou,41.25,41.37,aligned,29
 9,1,geaishtagh,41.46,42.03,aligned,91
 9,2,rish,42.03,42.18,aligned,95
@@ -2863,11 +2858,3 @@ line,idx,word,start,end,status,confidence
 388,11,shoh,1500.24,1500.66,aligned,97
 388,12,slane,1500.90,1501.35,aligned,97
 388,13,lhiat,1501.35,1501.65,aligned,93
-389,0,seshoon,1502.21,1502.84,aligned,37
-389,1,ashoon,1503.83,1504.13,aligned,14
-389,2,radio,1504.52,1504.88,aligned,53
-389,3,vannin,1505.03,1505.27,aligned,51
-391,0,logh,1534.13,1534.25,aligned,14
-391,1,bee,1534.25,1534.34,aligned,45
-391,2,ayns,1534.91,1535.15,aligned,56
-391,3,shoh,1535.15,1535.78,aligned,56
