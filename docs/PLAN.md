@@ -4,6 +4,7 @@
 **Done:** P0–P7, and Steps 1, 2 and 3 of the upgrade. speech.gaelg.im is live, and corpus.gaelg.im links to it (deployed 2026-10-08).
 **Next:** the upgrade in [UPGRADE.md](UPGRADE.md) (D41–D76). Step 1 (CHR-159) was accepted, merged and published on 2026-12-29.
 **No gold set (D113):** nobody transcribes or checks by hand. Step 3 tests confidence on the human transcripts we already have.
+**Agreed on 2027-01-02:** the improvements from the audit, in [UPGRADE.md](UPGRADE.md). Not started: they need a spec and tickets.
 Step 2 (punctuation) was accepted and merged on 2026-12-30 (D116, D117).
 Step 3 (confidence) was accepted and merged on 2026-12-30 (D118–D133): results in `reports/confidence.md`. Still open: the Manx text
 of the site's note on confidence (`confidenceText.ts` in the fork), and whether pairs such as *cabbyl*/*cabbil* are spelling variants.

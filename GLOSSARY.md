@@ -24,6 +24,10 @@ One person, with the same ID in every recording, as "S027". Who they are is kept
 **Language**:
 What is spoken in a segment: Manx, English or mixed. Spoken English is part of the transcript, not a translation.
 
+**Kind of Manx**:
+Whose Manx a recording holds: `native speaker`, `revived` or `not known`. It never says who the speaker is.
+_Avoid_: Dialect, traditional Manx
+
 **Machine text**:
 The words the speech recogniser produced for a segment. It is kept even when a person has corrected the segment.
 _Avoid_: Raw text, pseudo-label, hypothesis
@@ -40,7 +44,7 @@ _Avoid_: Source (that is where the audio comes from), type
 
 **Status**:
 Whether a segment has been checked: `unchecked` or `checked`. It is separate from origin, so a human segment can be unchecked.
-_Avoid_: Approved, corrected, verified
+_Avoid_: Approved, corrected, verified, trusted
 
 **Checked**:
 A person compared the segment with its audio, and a reviewer accepted the result.
