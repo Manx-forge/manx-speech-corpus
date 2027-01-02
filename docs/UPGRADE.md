@@ -129,6 +129,34 @@ there is a second reviewer, a monthly issue lists the corrections waiting.
 
 **Done when:** no translation is shown for text it was not made from.
 
+## Improvements from the audit (2027-01-02)
+Agreed with Chris on 2027-01-02. They do not depend on Step 5. The main user is the separate learning platform, which will never be commercial, so it
+may use the machine English. Lessons and exercises stay there.
+
+**Small fixes, straight to tickets**
+- Fix known bad translations, such as "Powered by Shure" and "Podkeyryn". Doubtful lines keep their translations (D168).
+- Link duplicate recordings to each other.
+- Make recording pages findable: today they answer "404" to search engines and link previews.
+- Tidy `HANDOVER.md` and `PLAN.md`, and correct `LICENSE`, which points to files that don't exist.
+- Protect `main` (see "Before the first unattended ticket").
+
+**To specify first**
+- **Lines for teachers:** a filter over the whole corpus (complete sentences, length, confidence), not a fixed list. It starts with human lines plus AI
+  lines from 90, and the cut-off can be changed or set to human only ([ADR 0001](adr/0001-no-verified-level.md)). A teacher's own changes stay in their
+  lesson and do not come back to the corpus.
+- **Spellings and names:** correct AI text automatically only where the dictionary's spelling differs by a hyphen, an apostrophe or a capital, and
+  only where there is one possible spelling. The machine text is kept, and human lines never change.
+- **Kind of Manx:** each recording is marked native speaker, revived Manx or not known, without names. Claude drafts the marks by collection, and
+  Chris confirms them.
+- **Other labels:** speaking speed, from the word timings. Dates and topics only where the source gives them, never guessed.
+- **Recording pages:** mark which text is Manx, for screen readers, and move the technical details to the bottom. A Manx interface waits for Chris's text.
+- **Data feed:** a dated release each month, after the new episodes: one file with every line's permanent ID, labels and confidence. Each
+  line also gets a permanent web link. The learning platform reads the release, not the site's own data files, which are numbered by position.
+- **Audio:** the learning platform plays it from its source and stores no clips. Recordings without a working link, Common Voice included, are text only.
+- **Reuse rights:** a licence field for each recording, "not known" until its source's published terms are found. Those stay in the feed, so labelled.
+
+**Parked:** flagging unknown words, search across mutations, and simplifying the pipeline.
+
 ## Out of scope
 Contributing recordings or whole transcripts, learner pages, user accounts, and moving the site off GitHub Pages.
 
