@@ -1,38 +1,38 @@
-Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-07530-s001,Speaker 1,Ta Kirree ginsh tooilley da Ealee as Juan.,6.19,9.31,human,,6.19,9.31
-07530-s002,Speaker 2,"Ben ta jeeaghyn goll rhym pene, haink ee gys scrudeyr yn Çheshaght Vanninagh ayns Cleveland.",10.48,16.15,human,,10.48,16.15
-07530-s003,Speaker 3,Vel sheshaght Vanninagh ayns shen?,17.11,19.00,human,,17.11,19.00
-07530-s004,Speaker 2,Son shickyrys.,19.69,20.71,human,,19.69,20.71
-07530-s005,Speaker 2,"Ansherbee, t’eh jeeaghyn dy row y ven shoh sleetçhal mygeayrt.",21.13,25.21,human,,21.13,25.21
-07530-s006,Speaker 2,Hooar ee magh ram my-my-chione.,25.93,27.70,human,,25.93,27.70
-07530-s007,Speaker 4,Vel shoh bentyn rish y kied-troailt?,28.96,31.25,human,,28.96,31.25
-07530-s008,Speaker 2,Er lhiam dy vel.,32.03,32.81,human,,32.03,32.81
-07530-s009,Speaker 2,Ta’n Scruteyr Jones smooinaghtyn dy dooar ee magh mychione y gowaltys ta mee shirrey.,33.77,39.08,human,,33.77,39.08
-07530-s010,Speaker 2,"V’eh kiarit dy jinnagh ee çheet dys shoh lesh kied-troailt foalsey, jannoo arrish orrym.",39.95,45.20,human,,39.95,45.20
-07530-s011,Speaker 2,Agh cre’n fa?,46.22,47.15,human,,46.22,47.15
-07530-s012,Speaker 2,Cha nel fys kiart oc.,48.56,50.12,human,,48.56,50.12
-07530-s013,Speaker 2,Ta ny meoiryn-shee feyshtey ee.,50.84,52.64,human,,50.84,52.64
-07530-s014,Speaker 2,Foddee dy vel possan ennagh prowal geddyn gowaltys myr ynnyd-loght.,53.48,57.18,human,,53.48,57.18
-07530-s015,Speaker 4,"Gyn ourys, t’ou jeant bwooiagh dy vel ee goit oc.",57.99,60.81,human,,57.99,60.81
-07530-s016,Speaker 2,"Ta, dy jarroo.",61.32,62.31,human,,61.32,62.31
-07530-s017,Speaker 3,"Nish, cre mysh Oik ny Recortyssyn?",63.69,65.88,human,,63.69,65.88
-07530-s018,Speaker 3,Yn Eiraght Americaanagh 12.1.2,65.88,66.57,human,,65.88,66.57
-07530-s019,Speaker 1,"Ga dy vel Juan smooinaghtyn dy lhisagh Kirree goaill fea, t’ad goll gys Oik ny Recortyssyn.",68.52,74.76,human,,68.52,74.76
-07530-s020,Speaker 5,Ta naight mie aym diu.,76.95,78.57,human,,76.95,78.57
-07530-s021,Speaker 5,Ta mee bunnys shickyr dy vel mee er ngeddyn y gowaltys va lesh y sleih-mooinjerey ayd Yindyssagh!,78.57,87.22,human,,78.57,87.22
-07530-s022,Speaker 2,C’raad t’eh as cre’n ennym t’er?,87.97,90.13,human,,87.97,90.13
-07530-s023,Speaker 5,"Ballabuggane, ayns Balley ny Loghey.",91.87,94.33,human,,91.87,94.33
-07530-s024,Speaker 1,Ta shoh cur er Ealee as Juan gearey.,95.59,97.99,human,,95.59,97.99
-07530-s025,Speaker 2,Ballabuggane?,99.34,100.39,human,,99.34,100.39
-07530-s026,Speaker 2,Shen aitt!,100.42,101.23,human,,100.42,101.23
-07530-s027,Speaker 2,"Y sleih t’ayns shen nish, vel y gowaltys lhieu?",102.92,105.56,human,,102.92,105.56
-07530-s028,Speaker 5,"Cha nel shoh ayrn jeh my chiartey, agh er lhiam dy vel eh oc er mayl.",107.18,111.86,human,,107.18,111.86
-07530-s029,Speaker 2,Feer vie.,113.12,113.72,human,,113.12,113.72
-07530-s030,Speaker 2,Cre’n aght foddym feddyn magh quoi s’lesh y gowaltys rere yn leigh?,114.74,118.49,human,,114.74,118.49
-07530-s031,Speaker 5,Foddee dy bee shen doillee.,120.26,121.97,human,,120.26,121.97
-07530-s032,Speaker 5,Vel shiu laccal goll er lesh shoh?,122.63,124.49,human,,122.63,124.49
-07530-s033,Speaker 2,"Ta, gyn ourys.",125.27,126.68,human,,125.27,126.68
-07530-s034,Speaker 2,Vel oo lane shickyr?,127.76,128.81,human,,127.76,128.81
-07530-s035,Speaker 2,Oddagh eh costal ram argid.,129.08,130.79,human,,129.08,130.79
-07530-s036,Speaker 2,Ta’n aigney aym soit er.,131.54,133.10,human,,131.54,133.10
-07530-s037,Speaker 1,"Ta Kirree cur bwooise da’n fer-oik as ta Ealee, Juan as Kirree faagail y troggal.",134.63,141.00,human,,134.63,141.00
+Segment,Speaker,Manx,MachineEnglish,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+07530-s001,Speaker 1,Ta Kirree ginsh tooilley da Ealee as Juan.,Kirree tells more to Ealee and Juan.,6.19,9.31,human,,6.19,9.31
+07530-s002,Speaker 2,"Ben ta jeeaghyn goll rhym pene, haink ee gys scrudeyr yn Çheshaght Vanninagh ayns Cleveland.","A woman who looks like me, she came to the secretary of the Manx Society in Cleveland.",10.48,16.15,human,,10.48,16.15
+07530-s003,Speaker 3,Vel sheshaght Vanninagh ayns shen?,Is there a Manx society there?,17.11,19.00,human,,17.11,19.00
+07530-s004,Speaker 2,Son shickyrys.,Of course.,19.69,20.71,human,,19.69,20.71
+07530-s005,Speaker 2,"Ansherbee, t’eh jeeaghyn dy row y ven shoh sleetçhal mygeayrt.","Anyway, it seems that this woman was sneaking around.",21.13,25.21,human,,21.13,25.21
+07530-s006,Speaker 2,Hooar ee magh ram my-my-chione.,She found out a lot about me.,25.93,27.70,human,,25.93,27.70
+07530-s007,Speaker 4,Vel shoh bentyn rish y kied-troailt?,Is this to do with the passport?,28.96,31.25,human,,28.96,31.25
+07530-s008,Speaker 2,Er lhiam dy vel.,I think so.,32.03,32.81,human,,32.03,32.81
+07530-s009,Speaker 2,Ta’n Scruteyr Jones smooinaghtyn dy dooar ee magh mychione y gowaltys ta mee shirrey.,Inspector Jones thinks she found out about the farm I'm looking for.,33.77,39.08,human,,33.77,39.08
+07530-s010,Speaker 2,"V’eh kiarit dy jinnagh ee çheet dys shoh lesh kied-troailt foalsey, jannoo arrish orrym.","It was intended that she would come here on a false passport, impersonating me.",39.95,45.20,human,,39.95,45.20
+07530-s011,Speaker 2,Agh cre’n fa?,But why?,46.22,47.15,human,,46.22,47.15
+07530-s012,Speaker 2,Cha nel fys kiart oc.,They don't have the right information.,48.56,50.12,human,,48.56,50.12
+07530-s013,Speaker 2,Ta ny meoiryn-shee feyshtey ee.,The police are questioning her.,50.84,52.64,human,,50.84,52.64
+07530-s014,Speaker 2,Foddee dy vel possan ennagh prowal geddyn gowaltys myr ynnyd-loght.,Maybe some group is trying to get a farm as a crime base.,53.48,57.18,human,,53.48,57.18
+07530-s015,Speaker 4,"Gyn ourys, t’ou jeant bwooiagh dy vel ee goit oc.","No doubt, you are pleased that they have it.",57.99,60.81,human,,57.99,60.81
+07530-s016,Speaker 2,"Ta, dy jarroo.","Yes, indeed.",61.32,62.31,human,,61.32,62.31
+07530-s017,Speaker 3,"Nish, cre mysh Oik ny Recortyssyn?","Now, what about the Records Office?",63.69,65.88,human,,63.69,65.88
+07530-s018,Speaker 3,Yn Eiraght Americaanagh 12.1.2,The American Legacy 12.1.2,65.88,66.57,human,,65.88,66.57
+07530-s019,Speaker 1,"Ga dy vel Juan smooinaghtyn dy lhisagh Kirree goaill fea, t’ad goll gys Oik ny Recortyssyn.","Although Juan thinks Kirree should rest, they go to the Records Office.",68.52,74.76,human,,68.52,74.76
+07530-s020,Speaker 5,Ta naight mie aym diu.,I have good news for you.,76.95,78.57,human,,76.95,78.57
+07530-s021,Speaker 5,Ta mee bunnys shickyr dy vel mee er ngeddyn y gowaltys va lesh y sleih-mooinjerey ayd Yindyssagh!,I am almost sure that I have found the farm that belonged to your relatives. Wonderful!,78.57,87.22,human,,78.57,87.22
+07530-s022,Speaker 2,C’raad t’eh as cre’n ennym t’er?,Where is he and what is his name?,87.97,90.13,human,,87.97,90.13
+07530-s023,Speaker 5,"Ballabuggane, ayns Balley ny Loghey.","Ballabuggane, in Ballaugh.",91.87,94.33,human,,91.87,94.33
+07530-s024,Speaker 1,Ta shoh cur er Ealee as Juan gearey.,This makes Ealee and Juan laugh.,95.59,97.99,human,,95.59,97.99
+07530-s025,Speaker 2,Ballabuggane?,Ballabuggane?,99.34,100.39,human,,99.34,100.39
+07530-s026,Speaker 2,Shen aitt!,That's funny!,100.42,101.23,human,,100.42,101.23
+07530-s027,Speaker 2,"Y sleih t’ayns shen nish, vel y gowaltys lhieu?","The people who are there now, do they own the farm?",102.92,105.56,human,,102.92,105.56
+07530-s028,Speaker 5,"Cha nel shoh ayrn jeh my chiartey, agh er lhiam dy vel eh oc er mayl.","This isn't part of my job, but I reckon that they have it for rent.",107.18,111.86,human,,107.18,111.86
+07530-s029,Speaker 2,Feer vie.,Very well.,113.12,113.72,human,,113.12,113.72
+07530-s030,Speaker 2,Cre’n aght foddym feddyn magh quoi s’lesh y gowaltys rere yn leigh?,How can I find out who owns the farm legally?,114.74,118.49,human,,114.74,118.49
+07530-s031,Speaker 5,Foddee dy bee shen doillee.,That may be difficult.,120.26,121.97,human,,120.26,121.97
+07530-s032,Speaker 5,Vel shiu laccal goll er lesh shoh?,Do you want to go on with this?,122.63,124.49,human,,122.63,124.49
+07530-s033,Speaker 2,"Ta, gyn ourys.","Yes, no doubt.",125.27,126.68,human,,125.27,126.68
+07530-s034,Speaker 2,Vel oo lane shickyr?,Are you absolutely certain?,127.76,128.81,human,,127.76,128.81
+07530-s035,Speaker 2,Oddagh eh costal ram argid.,It could cost a lot of money.,129.08,130.79,human,,129.08,130.79
+07530-s036,Speaker 2,Ta’n aigney aym soit er.,My mind is set on it.,131.54,133.10,human,,131.54,133.10
+07530-s037,Speaker 1,"Ta Kirree cur bwooise da’n fer-oik as ta Ealee, Juan as Kirree faagail y troggal.","Kirree thanks the officer and Ealee, Juan and Kirree leave the building.",134.63,141.00,human,,134.63,141.00

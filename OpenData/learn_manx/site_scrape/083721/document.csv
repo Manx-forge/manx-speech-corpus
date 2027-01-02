@@ -1,17 +1,17 @@
-Segment,Speaker,Manx,Punctuated,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-083721-s001,,nee fer-ynsee uss,Nee fer-ynsee uss.,,0.89,2.78,asr,80,0.89,2.78
-083721-s002,,Are you a teacher?,Are you a teacher?,en,4.18,5.17,asr,,4.18,5.17
-083721-s003,,A male teacher?,A male teacher?,en,5.38,6.31,asr,,5.38,6.31
-083721-s004,,nee fer-ynsee uss,Nee fer-ynsee uss.,,7.62,9.57,asr,62,7.62,9.57
-083721-s005,,nee ben ynsee uss,Nee ben ynsee uss.,,10.42,12.58,asr,80,10.42,12.58
-083721-s006,,"Are you a teacher, a female teacher?","Are you a teacher, a female teacher?",en,13.51,15.76,asr,,13.51,15.76
-083721-s007,,nuy ben ynsee uss,Nuy ben ynsee uss.,,16.99,18.91,asr,72,16.99,18.91
-083721-s008,,"She, yes, she,","She, yes, she,",en,20.60,23.96,asr,,20.60,23.96
-083721-s009,,cha nee,"Cha nee,",,25.70,26.36,asr,90,25.70,26.36
-083721-s010,,now cha nee,"now, cha nee,",,27.39,29.25,asr,59,27.39,29.25
-083721-s011,,nee boandyr uss,nee boandyr uss.,,31.16,32.60,asr,91,31.16,32.60
-083721-s012,,ainlyn neayrs,Ainlyn neayrs.,,33.74,34.73,asr,32,33.74,34.73
-083721-s013,,nee boandyr uss,Nee boandyr uss?,,36.12,37.44,asr,89,36.12,37.44
-083721-s014,,cha nee she obbrinagh mish,"Cha nee, she obbrinagh mish.",,39.21,42.09,asr,96,39.21,42.09
-083721-s015,,"No, I'm a mechanic.","No, I'm a mechanic.",en,43.63,45.62,asr,,43.63,45.62
-083721-s016,,cha nee she obbrinagh mish,"Cha nee, She obbrinagh mish.",,46.74,49.38,asr,96,46.74,49.38
+Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+083721-s001,,nee fer-ynsee uss,Nee fer-ynsee uss.,You are a teacher.,,0.89,2.78,asr,80,0.89,2.78
+083721-s002,,Are you a teacher?,Are you a teacher?,,en,4.18,5.17,asr,,4.18,5.17
+083721-s003,,A male teacher?,A male teacher?,,en,5.38,6.31,asr,,5.38,6.31
+083721-s004,,nee fer-ynsee uss,Nee fer-ynsee uss.,You are a teacher.,,7.62,9.57,asr,62,7.62,9.57
+083721-s005,,nee ben ynsee uss,Nee ben ynsee uss.,You are a teacher.,,10.42,12.58,asr,80,10.42,12.58
+083721-s006,,"Are you a teacher, a female teacher?","Are you a teacher, a female teacher?",,en,13.51,15.76,asr,,13.51,15.76
+083721-s007,,nuy ben ynsee uss,Nuy ben ynsee uss.,You are a female teacher.,,16.99,18.91,asr,72,16.99,18.91
+083721-s008,,"She, yes, she,","She, yes, she,",,en,20.60,23.96,asr,,20.60,23.96
+083721-s009,,cha nee,"Cha nee,","No, it isn't,",,25.70,26.36,asr,90,25.70,26.36
+083721-s010,,now cha nee,"now, cha nee,","now, no,",,27.39,29.25,asr,59,27.39,29.25
+083721-s011,,nee boandyr uss,nee boandyr uss.,you're a nurse.,,31.16,32.60,asr,91,31.16,32.60
+083721-s012,,ainlyn neayrs,Ainlyn neayrs.,Fallen angels.,,33.74,34.73,asr,32,33.74,34.73
+083721-s013,,nee boandyr uss,Nee boandyr uss?,Are you a nurse?,,36.12,37.44,asr,89,36.12,37.44
+083721-s014,,cha nee she obbrinagh mish,"Cha nee, she obbrinagh mish.","No, I'm a professional.",,39.21,42.09,asr,96,39.21,42.09
+083721-s015,,"No, I'm a mechanic.","No, I'm a mechanic.",,en,43.63,45.62,asr,,43.63,45.62
+083721-s016,,cha nee she obbrinagh mish,"Cha nee, She obbrinagh mish.","No, I'm a worker.",,46.74,49.38,asr,96,46.74,49.38

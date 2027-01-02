@@ -1,7 +1,7 @@
-Segment,Speaker,Manx,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
-067464-s001,,Vel oo cummal ayns Doolish?,0.24,1.41,human,,0.24,1.41
-067464-s002,,(ta / cha nel),2.01,3.18,human,,2.01,3.18
-067464-s003,,Nod oo snaue?,4.29,5.10,human,,4.29,5.10
-067464-s004,,(foddym / cha noddym) Ren oo shappal jea?,5.58,9.06,human,,5.58,9.06
-067464-s005,,(ren / cha,9.57,11.91,human,,9.57,11.91
-067464-s006,,ren),20.64,21.06,human,,20.64,21.06
+Segment,Speaker,Manx,MachineEnglish,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
+067464-s001,,Vel oo cummal ayns Doolish?,Do you live in Douglas?,0.24,1.41,human,,0.24,1.41
+067464-s002,,(ta / cha nel),(yes / no),2.01,3.18,human,,2.01,3.18
+067464-s003,,Nod oo snaue?,Can you swim?,4.29,5.10,human,,4.29,5.10
+067464-s004,,(foddym / cha noddym) Ren oo shappal jea?,Did you shop yesterday?,5.58,9.06,human,,5.58,9.06
+067464-s005,,(ren / cha,(did / didn't),9.57,11.91,human,,9.57,11.91
+067464-s006,,ren),did),20.64,21.06,human,,20.64,21.06
