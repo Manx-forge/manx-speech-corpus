@@ -29,7 +29,10 @@
         e.preventDefault()
         e.stopImmediatePropagation()
         // Browse All: its speech side, saved from the server (scripts/demo.py); the rest is the live site's
-        location.href = /^\/browse\/?$/i.test(path) ? BASE + "browse/" : LIVE + path + url.search
+        const collection = url.searchParams.get("collection")
+        location.href = /^\/browse\/?$/i.test(path)
+            ? BASE + "browse/" + (collection ? collection.replaceAll("/", "--") + "/" : "")
+            : LIVE + path + url.search
     }, true)
 
     const cache = new Map()

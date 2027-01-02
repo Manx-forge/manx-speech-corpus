@@ -120,8 +120,8 @@ def show_punctuated(f):
         write(f.with_name("words.csv"), list(words[0]), words)
 
 
-def newest(n=10):
-    """The recordings published last, one to a line as in the text corpus's newdocs.txt (D182): when, and its document.csv. Of
+def newest():
+    """The recordings, the last published first, one to a line as in the text corpus's newdocs.txt (D182): when, and its document.csv. Of
     those published on one day, the latest recorded first. Nothing without the repository's history (a shallow clone, or a download)"""
     def git(*args):
         r = subprocess.run(["git", "-c", "core.quotepath=off", *args], cwd=REPO, capture_output=True, text=True, encoding="utf-8")
@@ -137,7 +137,7 @@ def newest(n=10):
             added[line.split("/")[-2]] = when  # the newest commit comes first, so a recording that moved keeps its first date
     found = [(added[m.parent.name], json.loads(m.read_text(encoding="utf-8")).get("createdCircaStart") or "", m.parent.relative_to(REPO).as_posix())
              for m in DATA.rglob("manifest.json.txt") if m.parent.name in added]
-    return [f"{when} {folder}/document.csv" for when, _, folder in sorted(found, key=lambda x: (x[0][:10], *x[1:]), reverse=True)[:n]]
+    return [f"{when} {folder}/document.csv" for when, _, folder in sorted(found, key=lambda x: (x[0][:10], *x[1:]), reverse=True)]
 
 
 def apply(out):

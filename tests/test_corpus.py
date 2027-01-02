@@ -698,6 +698,10 @@ class StaticSite(CorrectionCase):
         self.assertEqual(self.ask("Latest", "Contributions", server=f"http://127.0.0.1:{server.server_port}"),
                          [["/api/Speech/latest"], ["/api/Speech/contributions"]])
 
+    def test_browse_links_open_the_saved_pages(self):
+        self.assertEqual(self.ask("/Browse?corpus=speech", "/Browse?corpus=speech&collection=manx_radio%2Fabbyr_shen_reesht"),
+                         ["https://speech.example/browse/", "https://speech.example/browse/manx_radio--abbyr_shen_reesht/"])
+
     def idents(self, result):
         return [r["ident"] for r in result["recordings"]]
 
