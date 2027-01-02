@@ -19,6 +19,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
+      - run: pip install numpy # speakers.py
       - run: python -m unittest discover tests
       - run: python scripts/corrections.py check
       - run: python scripts/export.py check ${{ github.ref == 'refs/heads/main' && github.event.before || 'origin/main' }}

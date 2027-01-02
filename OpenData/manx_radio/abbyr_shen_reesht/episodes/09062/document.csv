@@ -1,7 +1,7 @@
 Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
 09062-s001,Speaker 1,Manx Radio Podcasts.,Manx Radio Podcasts.,,en,0.09,1.86,asr,,0.09,1.86
 09062-s002,Speaker 1,powered by shure,Powered by Shure.,T'eh goll dys y traa.,mixed,2.04,3.00,asr,,2.04,3.00
-09062-s003,Speaker 2,sa shun na shun la li yo ba ne,Sa shun na shun la li yo ba ne,In this or that day you were,mixed,6.98,9.02,asr,,6.98,9.02
+09062-s003,Unknown speaker,sa shun na shun la li yo ba ne,Sa shun na shun la li yo ba ne,In this or that day you were,mixed,6.98,9.02,asr,,6.98,9.02
 09062-s004,Speaker 1,abbyr shen reesht,Abbyr shen reesht.,Say that again.,,12.47,13.25,asr,96,12.47,13.25
 09062-s005,Speaker 1,bob freaylley shoh,Bob freaylley shoh.,Bob keeping this.,,13.49,14.39,asr,64,13.49,14.39
 09062-s006,Speaker 1,s'mie lhiam gra dy row jamys kinry cur feyshtyn orrin reesht ayns quiz elley jeant echey son jamys jeheiney,S'mie lhiam gra dy row Jamys Kinry cur feyshtyn orrin reesht ayns quiz elley jeant echey son Jamys Jeheiney.,I am glad to say that James Kinry was putting questions on us again in another quiz he did for James on Friday.,,15.46,21.37,asr,93,15.46,21.37
@@ -186,7 +186,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09062-s185,Speaker 3,peintalyn echey soit er,Peintalyn echey soit er,His paintings focused on,,743.66,746.54,asr,95,743.66,746.54
 09062-s186,Speaker 3,ve ayns ard ghoo son my peintalyn echey,ve ayns ard ghoo son my peintalyn echey.,to be famous for his paintings of me.,,748.19,751.13,asr,94,748.19,751.13
 09062-s187,Speaker 3,er y chooish shoh ta mee laccal as,Er y chooish shoh ta mee laccal as,On this subject I want and,,751.13,753.98,asr,96,751.13,753.98
-09062-s188,Speaker 3,shey,shey.,six (6),,755.51,755.87,asr,93,755.51,755.87
+09062-s188,Speaker 3,shey,shey.,six,,755.51,755.87,asr,93,755.51,755.87
 09062-s189,Speaker 3,ta shoh red beg,Ta shoh red beg,this is a small thing,,762.59,763.49,asr,95,762.59,763.49
 09062-s190,Speaker 3,folliaghtagh,folliaghtagh.,secret.,,765.50,766.46,asr,72,765.50,766.46
 09062-s191,Speaker 3,cha nel ennym y voayl shoh ayns lunnin,Cha nel ennym y voayl shoh ayns Lunnin,The name of this place isn't in London,,766.88,769.76,asr,97,766.88,769.76
@@ -242,7 +242,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09062-s241,Speaker 3,farrane,farrane.,fountain.,,989.18,989.93,asr,96,989.18,989.93
 09062-s242,Speaker 3,ta,Ta.,"Yes, there is.",,991.69,991.75,asr,72,991.69,991.75
 09062-s243,Speaker 3,so shen yn oyr t'eh enmyssit malebeeyn as cha nee son dy vel eh,"So shen yn oyr t'eh enmyssit Malebeeyn, as cha nee son dy vel eh","So that is the reason it is called Maleweyn, and not because it is",,992.74,998.26,asr,83,992.74,998.26
-09062-s244,Speaker 3,moghrey yn mie yn oo eh,Moghrey yn mie yn oo eh,"Good morning, you (pl)",,999.43,1002.04,asr,87,999.43,1002.04
+09062-s244,Speaker 3,moghrey yn mie yn oo eh,Moghrey yn mie yn oo eh,"Good morning, you",,999.43,1002.04,asr,87,999.43,1002.04
 09062-s245,Speaker 3,veih,veih.,from.,,1004.11,1004.47,asr,79,1004.11,1004.47
 09062-s246,Speaker 3,verrym doo jeant dy mie,Verrym doo jeant dy mie.,I'll get it done right.,,1005.73,1007.26,asr,96,1005.73,1007.26
 09062-s247,Speaker 3,my hooar shen,"My hooar shen,","If that were to happen,",,1007.26,1008.07,asr,84,1007.26,1008.07
@@ -388,19 +388,19 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09062-s387,Speaker 1,as cre'n aght oddagh eh ceau e hraa,As cre'n aght oddagh eh ceau e hraa?,And how could he spend his time?,,1646.64,1648.86,asr,95,1646.64,1648.86
 09062-s388,Speaker 1,as shoh eh,As shoh eh,And this is it,,1649.22,1650.09,asr,97,1649.22,1650.09
 09062-s389,Speaker 3,goll as gaccan,Goll as gaccan.,Going and complaining.,,1650.96,1651.86,asr,61,1650.96,1651.86
-09062-s390,Speaker 4,laa braew grianagh reesht,Laa braew grianagh reesht.,Fine sunny day again.,,1653.80,1655.93,asr,96,1653.80,1655.93
-09062-s391,Speaker 4,she laa braew grianagh t'ayn reesht,She laa braew grianagh t'ayn reesht.,It's a fine sunny day again.,,1656.96,1659.72,asr,96,1656.96,1659.72
-09062-s392,Speaker 4,it's a fine sunny day again she laa braew grianagh t'ayn reesht,"It's a fine Sunny day again, She laa braew grianagh t'ayn reesht.",It's a fine sunny day again.,mixed,1660.20,1666.86,asr,96,1660.20,1666.86
-09062-s393,Speaker 4,and because it's a fine sunny day this end again ta mee goll magh shooyl,"And because it's a fine sunny day this end again, Ta mee goll magh shooyl.","And because it's a fine sunny day this end again, I'm going out for a walk.",mixed,1667.57,1672.25,asr,96,1667.57,1672.25
-09062-s394,Speaker 4,er ny sleityn,er ny sleityn,on the mountains,,1673.34,1674.33,asr,88,1673.34,1674.33
-09062-s395,Speaker 4,er yn cheer er slyst ny marrey,er yn cheer er slyst ny marrey.,on the land by the sea.,,1675.43,1678.61,asr,94,1675.43,1678.61
-09062-s396,Speaker 4,ta mee goll magh shooyl er ny sleityn ta mee goll magh shooyl er y cheer,"Ta mee goll magh shooyl er ny sleityn, Ta mee goll magh shooyl er y cheer.","I go out to walk upon the mountains, I go out to walk in the country.",,1679.68,1684.87,asr,96,1679.68,1684.87
-09062-s397,Speaker 4,ta mee goll magh shooyl er slyst ny marrey,Ta mee goll magh shooyl er slyst ny marrey.,I am going for a walk on the sea coast.,,1686.01,1689.19,asr,96,1686.01,1689.19
-09062-s398,Speaker 4,bee eh blaa fastyr jiu nar jarrood dy chooat,"Bee eh blaa fastyr jiu, Nar jarrood dy chooat.","It will be flowering this afternoon, Don't forget your coat.",,1690.18,1694.71,asr,91,1690.18,1694.71
-09062-s399,Speaker 4,hig frass ny ghaa ny sanmey,Hig frass ny ghaa ny sanmey.,A shower or two will come sooner.,,1695.40,1697.47,asr,88,1695.40,1697.47
-09062-s400,Speaker 4,bee eh blaa fastyr jiu agh nar jarrood dy chooat hig frass ny ghaa ny sanmey,"Bee eh blaa fastyr jiu, agh nar jarrood dy chooat, Hig frass ny ghaa ny sanmey.","It will be flowering this evening, but if you forget your coat, a shower or two will come sooner.",,1698.07,1704.76,asr,90,1698.07,1704.76
-09062-s401,Speaker 2,seshtallyn ashoon marry,Seshtallyn Ashoon Marry.,The Apostles of the Sea.,mixed,1715.43,1718.19,asr,23,1715.43,1718.19
-09062-s402,Speaker 2,overnane,Overnane.,Overnight meal.,,1718.34,1718.64,asr,18,1718.34,1718.64
+09062-s390,Speaker 6,laa braew grianagh reesht,Laa braew grianagh reesht.,Fine sunny day again.,,1653.80,1655.93,asr,96,1653.80,1655.93
+09062-s391,Speaker 6,she laa braew grianagh t'ayn reesht,She laa braew grianagh t'ayn reesht.,It's a fine sunny day again.,,1656.96,1659.72,asr,96,1656.96,1659.72
+09062-s392,Speaker 6,it's a fine sunny day again she laa braew grianagh t'ayn reesht,"It's a fine Sunny day again, She laa braew grianagh t'ayn reesht.",It's a fine sunny day again.,mixed,1660.20,1666.86,asr,96,1660.20,1666.86
+09062-s393,Speaker 6,and because it's a fine sunny day this end again ta mee goll magh shooyl,"And because it's a fine sunny day this end again, Ta mee goll magh shooyl.","And because it's a fine sunny day this end again, I'm going out for a walk.",mixed,1667.57,1672.25,asr,96,1667.57,1672.25
+09062-s394,Speaker 6,er ny sleityn,er ny sleityn,on the mountains,,1673.34,1674.33,asr,88,1673.34,1674.33
+09062-s395,Speaker 6,er yn cheer er slyst ny marrey,er yn cheer er slyst ny marrey.,on the land by the sea.,,1675.43,1678.61,asr,94,1675.43,1678.61
+09062-s396,Speaker 6,ta mee goll magh shooyl er ny sleityn ta mee goll magh shooyl er y cheer,"Ta mee goll magh shooyl er ny sleityn, Ta mee goll magh shooyl er y cheer.","I go out to walk upon the mountains, I go out to walk in the country.",,1679.68,1684.87,asr,96,1679.68,1684.87
+09062-s397,Speaker 6,ta mee goll magh shooyl er slyst ny marrey,Ta mee goll magh shooyl er slyst ny marrey.,I am going for a walk on the sea coast.,,1686.01,1689.19,asr,96,1686.01,1689.19
+09062-s398,Speaker 6,bee eh blaa fastyr jiu nar jarrood dy chooat,"Bee eh blaa fastyr jiu, Nar jarrood dy chooat.","It will be flowering this afternoon, Don't forget your coat.",,1690.18,1694.71,asr,91,1690.18,1694.71
+09062-s399,Speaker 6,hig frass ny ghaa ny sanmey,Hig frass ny ghaa ny sanmey.,A shower or two will come sooner.,,1695.40,1697.47,asr,88,1695.40,1697.47
+09062-s400,Speaker 6,bee eh blaa fastyr jiu agh nar jarrood dy chooat hig frass ny ghaa ny sanmey,"Bee eh blaa fastyr jiu, agh nar jarrood dy chooat, Hig frass ny ghaa ny sanmey.","It will be flowering this evening, but if you forget your coat, a shower or two will come sooner.",,1698.07,1704.76,asr,90,1698.07,1704.76
+09062-s401,Unknown speaker,seshtallyn ashoon marry,Seshtallyn Ashoon Marry.,The Apostles of the Sea.,mixed,1715.43,1718.19,asr,23,1715.43,1718.19
+09062-s402,Unknown speaker,overnane,Overnane.,Overnight meal.,,1718.34,1718.64,asr,18,1718.34,1718.64
 09062-s403,Speaker 1,goll as gaccan,Goll as gaccan.,Going and complaining.,,1720.50,1721.49,asr,64,1720.50,1721.49
 09062-s404,Speaker 1,lessoon va ry chlashtyn ayns goll as gaccan as va'n lessoon shen jeant liorish fill goan,"Lessoon va ry chlashtyn ayns goll as Gaccan, as va'n lessoon shen jeant liorish fill goan","A lesson was to be heard in the style of a Gaccan, and that lesson was made by using a few words",,1722.19,1728.19,asr,92,1722.19,1728.19
 09062-s405,Speaker 1,ayns claare ny gael lurg three shiaghteeyn ny skeeallyn falleaysagh as queig daa chlaare,ayns Claare ny Gael lurg three shiaghteeyn ny skeeallyn falleaysagh as queig daa chlaare.,in the Manx Language Programme after three weeks of the fictional stories and five two-part programmes.,,1729.65,1734.87,asr,87,1729.65,1734.87
@@ -547,12 +547,12 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09062-s546,Speaker 1,vod freaylley shoh myr shoh voish,Vod freaylley shoh myr shoh voish.,This can be prevented from this.,,2345.53,2347.15,asr,94,2345.53,2347.15
 09062-s547,Speaker 1,abbyr shen reesht,Abbyr shen reesht.,Say that again.,,2347.15,2347.96,asr,97,2347.15,2347.96
 09062-s548,Speaker 1,slane lhiu,Slane lhiu,Farewell,,2348.20,2348.86,asr,96,2348.20,2348.86
-09062-s549,Speaker 2,Special and national radio fun and...,Special and national radio fun and...,,en,2351.06,2352.59,asr,,2351.06,2352.59
-09062-s550,Speaker 5,Don't sit in the slow lane.,Don't sit in the slow lane.,,en,2354.92,2356.30,asr,,2354.92,2356.30
-09062-s551,Speaker 5,Join the fast lane right now with Shure's all-new Superfast Plus Broadband.,Join the fast lane right now with Shure's all-new Superfast Plus Broadband.,,en,2356.51,2361.52,asr,,2356.51,2361.52
-09062-s552,Speaker 5,"Enjoy more bandwidth, amazing speeds, and the best value on the island from just mee dy.","Enjoy more bandwidth, amazing speeds, and the best value on the island from just mee dy.",,en,2362.00,2366.47,asr,,2362.00,2366.47
-09062-s553,Speaker 5,So don't be left behind.,So don't be left behind.,,en,2366.71,2369.95,asr,,2366.71,2369.95
-09062-s554,Speaker 5,Get a piece of the high-speed action with Superfast Plus Broadband from Shure.,Get a piece of the high-speed action with Superfast Plus Broadband from Shure.,,en,2370.16,2374.69,asr,,2370.16,2374.69
-09062-s555,Speaker 5,"For details, visit our stores in Douglas, Ramsey, and Port Erin, or click shure.com.","For details, visit our stores in Douglas, Ramsey, and Port Erin, or click shure.com.",,en,2375.23,2379.97,asr,,2375.23,2379.97
-09062-s556,Speaker 2,logh bee ayns shoh,Logh bee ayns shoh.,There will be a lake here.,,2381.26,2382.43,asr,39,2381.26,2382.43
-09062-s557,Speaker 5,Terms and conditions apply.,Terms and conditions apply.,,en,2383.24,2384.20,asr,,2383.24,2384.20
+09062-s549,Unknown speaker,Special and national radio fun and...,Special and national radio fun and...,,en,2351.06,2352.59,asr,,2351.06,2352.59
+09062-s550,Music,Don't sit in the slow lane.,Don't sit in the slow lane.,,en,2354.92,2356.30,asr,,2354.92,2356.30
+09062-s551,Music,Join the fast lane right now with Shure's all-new Superfast Plus Broadband.,Join the fast lane right now with Shure's all-new Superfast Plus Broadband.,,en,2356.51,2361.52,asr,,2356.51,2361.52
+09062-s552,Music,"Enjoy more bandwidth, amazing speeds, and the best value on the island from just mee dy.","Enjoy more bandwidth, amazing speeds, and the best value on the island from just mee dy.",,en,2362.00,2366.47,asr,,2362.00,2366.47
+09062-s553,Music,So don't be left behind.,So don't be left behind.,,en,2366.71,2369.95,asr,,2366.71,2369.95
+09062-s554,Music,Get a piece of the high-speed action with Superfast Plus Broadband from Shure.,Get a piece of the high-speed action with Superfast Plus Broadband from Shure.,,en,2370.16,2374.69,asr,,2370.16,2374.69
+09062-s555,Music,"For details, visit our stores in Douglas, Ramsey, and Port Erin, or click shure.com.","For details, visit our stores in Douglas, Ramsey, and Port Erin, or click shure.com.",,en,2375.23,2379.97,asr,,2375.23,2379.97
+09062-s556,Unknown speaker,logh bee ayns shoh,Logh bee ayns shoh.,There will be a lake here.,,2381.26,2382.43,asr,39,2381.26,2382.43
+09062-s557,Music,Terms and conditions apply.,Terms and conditions apply.,,en,2383.24,2384.20,asr,,2383.24,2384.20

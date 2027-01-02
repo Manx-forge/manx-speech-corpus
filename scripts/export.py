@@ -37,6 +37,7 @@ from remove import PODCAST, removed, table, traces
 REPO = Path(__file__).resolve().parents[1]
 OUT = REPO / "OpenData"
 TURNS = Path("/store/store3/data/Manx_Resources/manx_speech_corpus/turns")  # segments/: turns.py cut, confidence/: confidence.py words
+SPEAKERS = TURNS.parent / "speakers"  # speakers.py; private
 PUNCTUATION = TURNS.with_name("models") / "punctuation/punctuator.json"
 ENGLISH = REPO / "loayr/full_eng_translations.tsv"
 ASR_MODEL = "Whisper large-v3 fine-tuned (unfreeze_top12), n-best rescored with TDNN + KenLM; spoken English by Whisper large-v3; speakers by pyannote"
@@ -52,6 +53,32 @@ def wrong_audio():
 def is_wrong(segment, wrong):
     rid, _, k = segment.rpartition("-")
     return rid in wrong and k.isdigit() and int(k) <= wrong[rid]
+
+
+def speakers(rid, segs):
+    """The published name of each speaker number in segs: the same for a person in every recording (speakers.py, D163). In a recording left out
+    of that, letters, which mean nothing in another one"""
+    numbers = list(dict.fromkeys(s["speaker"] for s in segs))
+    if not hasattr(speakers, "known"):
+        label = {r["person"]: r["label"] for r in table(SPEAKERS / "people.tsv")}
+        speakers.known = collections.defaultdict(dict)
+        for r in table(SPEAKERS / "voices.tsv"):
+            speakers.known[r["recording"]][int(r["voice"])] = label.get(r["person"], "Unknown speaker")
+    known = speakers.known.get(rid)
+    if not known:
+        return {n: f"Speaker {chr(65 + k)}" if len(numbers) > 1 else "" for k, n in enumerate(numbers)}
+    if "words" in segs[0] and isinstance(segs[0]["words"], list):  # AI text has the voices' own numbers
+        return {n: known.get(n, "Unknown speaker") for n in numbers}
+    turns = [t for t in map(json.loads, open(TURNS / "turns" / f"{rid}.jsonl", encoding="utf-8")) if t["kind"] == "turn"]
+    out = {}
+    for n in numbers:  # a human transcript: whoever speaks during most of their lines
+        heard = collections.Counter()
+        for s in segs:
+            for t in turns if s["speaker"] == n else ():
+                heard[t["speaker"]] += max(0.0, min(s["end"], t["end"]) - max(s["start"], t["start"]))
+        voice, most = heard.most_common(1)[0] if heard else (None, 0)
+        out[n] = known.get(voice, "Unknown speaker") if most >= 0.8 * sum(heard.values()) > 0 else "Unknown speaker" if len(numbers) > 1 else ""
+    return out
 
 
 def spoken(rid):
@@ -209,18 +236,19 @@ def export():
             cuts = [(f"{rid}-{k:03d}", a, b) for k, (a, b) in enumerate(spans, 1)]
             if (again := TURNS / "human" / f"{rid}.jsonl").exists():  # cut again by speaker and sentence (D148)
                 segs, lines, spans, cuts, i = [json.loads(l) for l in open(again, encoding="utf-8")], [], [], [], 0
+                who = speakers(rid, segs)
                 for k, s in enumerate(segs, 1):
-                    lines.append((f"Speaker {s['speaker']}" if len({s["speaker"] for s in segs}) > 1 else "", "", list(range(i, i + s["words"])), "human", "", s["text"], ""))
+                    lines.append((who[s["speaker"]], "", list(range(i, i + s["words"])), "human", "", s["text"], ""))
                     spans.append((s["start"], s["end"]))
                     cuts.append((f"{rid}-s{k:03d}", s["start"], s["end"]))
                     i += s["words"]
                 assert i == len(words), f"{rid}: {len(words)} words, {i} in its segments"
         elif (TURNS / "segments" / f"{rid}.jsonl").exists() and rid not in unfit:
             origin, (segs, conf_model) = "asr", spoken(rid)
-            words, confs, lines, spans, cuts, several = [], [], [], [], [], len({s["speaker"] for s in segs}) > 1
+            words, confs, lines, spans, cuts, who = [], [], [], [], [], speakers(rid, segs)
             for k, s in enumerate(segs, 1):
                 said = s["text"] if s["lang"] == "en" else unmarked(s["text"])
-                lines.append((f"Speaker {s['speaker']}" if several else "", "", list(range(len(words), len(words) + len(s["words"]))), "asr",
+                lines.append((who[s["speaker"]], "", list(range(len(words), len(words) + len(s["words"]))), "asr",
                               mean(s["confs"]), s["text"], "" if s["lang"] == "gv" else s["lang"]))
                 words += [dict(word=w, start=a, end=b) for w, (_, a, b) in zip(said.split(), s["words"], strict=True)]
                 confs += s["confs"]

@@ -1,4 +1,4 @@
-"""Machine English for the Manx that has no human English (D162-D171): run on titan, on a GPU, after every export and punctuate.py.
+"""Machine English for the Manx that has no human English (D164-D171, D176-D178): run on titan, on a GPU, after every export and punctuate.py.
 
   /exp/exp3/acp24csb/envs/gvmt/bin/python scripts/translate.py [MODEL]   adds the column MachineEnglish to document.csv
   ... scripts/translate.py score    BLEU and TER on the lines whose human English the model was not trained on

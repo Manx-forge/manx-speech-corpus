@@ -404,7 +404,7 @@ class Punctuation(CorrectionCase):
 
 
 class Translation(CorrectionCase):
-    """Machine English (D162-D171), with a made-up model that writes each line in capitals and keeps a list of what it was given."""
+    """Machine English (D164-D171, D176-D178), with a made-up model that writes each line in capitals and keeps a list of what it was given."""
 
     def setUp(self):
         super().setUp()
@@ -581,6 +581,27 @@ class Confidence(CorpusCase):
         del m["confidence_model"]
         manifest.write_text(json.dumps(m), encoding="utf-8")
         self.assertRefused(self.check(), "0001", "confidence_model")
+
+
+class SpeakerNumbers(unittest.TestCase):
+    """One number for a person across recordings (D163)"""
+
+    def test_new_voices_join_who_they_sound_like(self):
+        import numpy as np
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp, axis = Path(tmp), np.eye(4)
+            (tmp / "prints").mkdir()
+            def recording(rid, *voices):
+                np.savez(tmp / "prints" / f"{rid}.npz", E=np.array([v for v, _ in voices]), voice=np.arange(1, len(voices) + 1),
+                         start=np.zeros(len(voices)), length=np.array([s for _, s in voices]))
+            recording("old", (axis[0], 20.0), (axis[1], 20.0))
+            recording("new", (axis[1] * 0.9 + axis[2] * 0.436, 20.0), (axis[3], 20.0), (axis[2], 3.0))
+            (tmp / "people.tsv").write_text("person\tlabel\tname\n4\tSpeaker 4\tA Name\n9\tChild\t\n")
+            (tmp / "voices.tsv").write_text("recording\tvoice\tperson\nold\t1\t4\nold\t2\t9\n")
+            subprocess.run([sys.executable, "-B", str(SCRIPTS / "speakers.py"), "assign"], env={**os.environ, "SPEAKERS_WORK": str(tmp)}, check=True, capture_output=True)
+            self.assertEqual([(v["recording"], v["voice"], v["person"]) for v in read(tmp / "voices.tsv", "\t")],
+                             [("old", "1", "4"), ("old", "2", "9"), ("new", "1", "9"), ("new", "2", "10"), ("new", "3", "")])
+            self.assertEqual([(p["label"], p["name"]) for p in read(tmp / "people.tsv", "\t")], [("Speaker 4", "A Name"), ("Child", ""), ("Speaker 10", "")])
 
 
 class StaticSite(CorrectionCase):

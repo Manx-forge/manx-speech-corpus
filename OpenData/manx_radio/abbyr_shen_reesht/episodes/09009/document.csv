@@ -1,7 +1,7 @@
 Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
 09009-s001,Speaker 1,Manx Radio Podcasts.,Manx Radio Podcasts.,,en,0.15,1.89,asr,,0.15,1.89
 09009-s002,Speaker 1,powered by shure,Powered by Shure.,T'eh goll dys y traa.,mixed,2.07,3.03,asr,,2.07,3.03
-09009-s003,Speaker 2,eh,Eh.,Him.,,9.55,9.70,asr,29,9.55,9.70
+09009-s003,Unknown speaker,eh,Eh.,Him.,,9.55,9.70,asr,29,9.55,9.70
 09009-s004,Speaker 1,abbyr shen reesht,Abbyr shen reesht,Say that again.,,13.33,14.29,asr,62,13.33,14.29
 09009-s005,Speaker 3,rish,Rish.,With him.,,14.77,14.98,asr,71,14.77,14.98
 09009-s006,Speaker 1,abbyr shen reesht shen eh,"Abbyr shen reesht, Shen eh.","Say that again, That's it.",,15.45,16.98,asr,97,15.45,16.98
@@ -209,7 +209,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09009-s208,Speaker 3,well dy voc mayd mayd erbee son speaks daa housane as nuy,"Well, dy voc mayd mayd erbee son speaks daa housane as nuy.","Well, that we will be at all for speaks two thousand and nine.",,885.12,890.94,asr,57,885.12,890.94
 09009-s209,Speaker 3,row shen ayns firrinys jeant,Row shen ayns firrinys jeant?,Was that actually done?,,891.18,893.40,asr,91,891.18,893.40
 09009-s210,Speaker 3,as un fillym y laa ryheet,As un fillym y laa ryheet.,And one film a day to come.,,895.39,898.03,asr,74,895.39,898.03
-09009-s211,Speaker 3,ta kayt aafeyshtey keayrtee,Ta kayt aafeyshtey keayrtee,A cat wakes visitors (see Animals).,,900.36,902.07,asr,90,900.36,902.07
+09009-s211,Speaker 3,ta kayt aafeyshtey keayrtee,Ta kayt aafeyshtey keayrtee,A cat wakes visitors.,,900.36,902.07,asr,90,900.36,902.07
 09009-s212,Speaker 3,as gerrymagh,as gerrymagh.,and responsible.,,903.09,903.81,asr,73,903.09,903.81
 09009-s213,Speaker 3,cheayrtee t'ou dy vel aeg,Cheayrtee t'ou dy vel aeg.,It's funny how young you are.,,903.99,905.85,asr,94,903.99,905.85
 09009-s214,Speaker 3,t'ee gra dy vel simeon er mac eck soiaghey mooar jeh'n skeeal peddyr park as y lheid shen,T'ee gra dy vel Simeon er mac eck soiaghey mooar jeh'n skeeal Peddyr Park as y lheid shen.,She says her son Simeon is very impressed with the story of Peter Park and the like.,,907.40,912.56,asr,94,907.40,912.56
@@ -349,9 +349,9 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09009-s348,Speaker 3,my ta ta chris gra dy row er nagh row yn nah jeant,"My ta, ta Chris gra dy row er, Nagh row yn nah jeant.","If it is, Chris says it was on, Wasn't the second done.",,1422.45,1427.49,asr,93,1422.45,1427.49
 09009-s349,Speaker 3,ta katy gra nagh row yn yn chied fillym jeant,"Ta Katy gra nagh row yn, yn chied fillym jeant.","Katy says that the, the first film wasn't made.",,1427.49,1430.40,asr,75,1427.49,1430.40
 09009-s350,Speaker 3,quoi diu ta kiart my ta,Quoi diu ta kiart my ta?,Which of you is right then?,,1430.49,1432.47,asr,92,1430.49,1432.47
-09009-s351,Speaker 2,Dan Aykroyd.,Dan Aykroyd.,,en,1433.98,1434.67,asr,,1433.98,1434.67
-09009-s352,Speaker 2,Earth vs.,Earth vs.,,en,1436.08,1436.47,asr,,1436.08,1436.47
-09009-s353,Speaker 2,the Spider.,the Spider.,,en,1436.53,1437.13,asr,,1436.53,1437.13
+09009-s351,Unknown speaker,Dan Aykroyd.,Dan Aykroyd.,,en,1433.98,1434.67,asr,,1433.98,1434.67
+09009-s352,Unknown speaker,Earth vs.,Earth vs.,,en,1436.08,1436.47,asr,,1436.08,1436.47
+09009-s353,Unknown speaker,the Spider.,the Spider.,,en,1436.53,1437.13,asr,,1436.53,1437.13
 09009-s354,Speaker 3,Oh,Oh,,en,1436.72,1436.90,asr,,1436.72,1436.90
 09009-s355,Speaker 3,yes cheayll shiu shen dy kiart,"yes, cheayll shiu shen dy kiart.","yes, you heard that correctly.",,1440.23,1441.82,asr,93,1440.23,1441.82
 09009-s356,Speaker 3,dannaght roie ayns as dty speiyder,Dannaght roie ayns as dty speiyder.,A curse running in and out of your sight.,,1442.24,1445.66,asr,70,1442.24,1445.66
@@ -489,11 +489,11 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09009-s488,Speaker 1,as shen eh voish y fockleyder shoh,as shen eh voish y fockleyder shoh.,and that is it from this dictionary.,,2079.27,2080.92,asr,88,2079.27,2080.92
 09009-s489,Speaker 1,abbyr shen reesht,Abbyr shen reesht.,Say that again.,,2080.98,2081.79,asr,96,2080.98,2081.79
 09009-s490,Speaker 1,cheayrt shoh sliennoo,Cheayrt shoh Sliennoo.,This time Slienno.,,2081.94,2083.65,asr,85,2081.94,2083.65
-09009-s491,Speaker 4,Don't sit in the slow lane.,Don't sit in the slow lane.,,en,2089.66,2091.04,asr,,2089.66,2091.04
-09009-s492,Speaker 4,Join the fast lane right now with Shure's all-new Superfast Plus Broadband.,Join the fast lane right now with Shure's all-new Superfast Plus Broadband.,,en,2091.25,2096.26,asr,,2091.25,2096.26
-09009-s493,Speaker 4,"Enjoy more bandwidth, amazing speeds, and the best value on the island from just mee dy.","Enjoy more bandwidth, amazing speeds, and the best value on the island from just mee dy.",,en,2096.74,2102.44,asr,,2096.74,2102.44
-09009-s494,Speaker 4,So don't be left behind.,So don't be left behind.,,en,2103.34,2104.69,asr,,2103.34,2104.69
-09009-s495,Speaker 4,Get a piece of the high-speed action with Superfast Plus Broadband from Shure.,Get a piece of the high-speed action with Superfast Plus Broadband from Shure.,,en,2104.90,2109.40,asr,,2104.90,2109.40
-09009-s496,Speaker 4,"For details, visit our stores in Douglas, Ramsey, and Port Erin, or click shure.com.","For details, visit our stores in Douglas, Ramsey, and Port Erin, or click shure.com.",,en,2109.97,2114.68,asr,,2109.97,2114.68
-09009-s497,Speaker 2,logh bee ayns shoh,Logh bee ayns shoh.,There will be a lake here.,,2116.00,2117.17,asr,44,2116.00,2117.17
-09009-s498,Speaker 4,Terms and conditions apply.,Terms and conditions apply.,,en,2117.99,2118.95,asr,,2117.99,2118.95
+09009-s491,Music,Don't sit in the slow lane.,Don't sit in the slow lane.,,en,2089.66,2091.04,asr,,2089.66,2091.04
+09009-s492,Music,Join the fast lane right now with Shure's all-new Superfast Plus Broadband.,Join the fast lane right now with Shure's all-new Superfast Plus Broadband.,,en,2091.25,2096.26,asr,,2091.25,2096.26
+09009-s493,Music,"Enjoy more bandwidth, amazing speeds, and the best value on the island from just mee dy.","Enjoy more bandwidth, amazing speeds, and the best value on the island from just mee dy.",,en,2096.74,2102.44,asr,,2096.74,2102.44
+09009-s494,Music,So don't be left behind.,So don't be left behind.,,en,2103.34,2104.69,asr,,2103.34,2104.69
+09009-s495,Music,Get a piece of the high-speed action with Superfast Plus Broadband from Shure.,Get a piece of the high-speed action with Superfast Plus Broadband from Shure.,,en,2104.90,2109.40,asr,,2104.90,2109.40
+09009-s496,Music,"For details, visit our stores in Douglas, Ramsey, and Port Erin, or click shure.com.","For details, visit our stores in Douglas, Ramsey, and Port Erin, or click shure.com.",,en,2109.97,2114.68,asr,,2109.97,2114.68
+09009-s497,Unknown speaker,logh bee ayns shoh,Logh bee ayns shoh.,There will be a lake here.,,2116.00,2117.17,asr,44,2116.00,2117.17
+09009-s498,Music,Terms and conditions apply.,Terms and conditions apply.,,en,2117.99,2118.95,asr,,2117.99,2118.95

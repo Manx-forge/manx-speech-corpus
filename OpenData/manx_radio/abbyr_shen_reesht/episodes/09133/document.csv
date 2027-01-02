@@ -1,7 +1,7 @@
 Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
 09133-s001,Speaker 1,Manx Radio Podcasts.,Manx Radio Podcasts.,,en,0.00,1.86,asr,,0.00,1.86
 09133-s002,Speaker 1,powered by shure,Powered by Shure.,T'eh goll dys y traa.,mixed,2.07,3.03,asr,,2.07,3.03
-09133-s003,Speaker 2,stashoonyn ashoon radio vannin,Stashoonyn Ashoon Radio Vannin,Manx Radio's National Stations,,8.38,12.46,asr,38,8.38,12.46
+09133-s003,Unknown speaker,stashoonyn ashoon radio vannin,Stashoonyn Ashoon Radio Vannin,Manx Radio's National Stations,,8.38,12.46,asr,38,8.38,12.46
 09133-s004,Speaker 1,sy phodcast shoh,Sy phodcast shoh.,In this podcast.,,13.53,14.64,asr,72,13.53,14.64
 09133-s005,Speaker 1,abbyr shen reesht syn aght cadjin ta meeryn sy ghaelg va ry chlashtyn ayns claareyn radio vannin er yn chiaghtin as ta shin goaill toshiaght fastyr jeheiney er radio vannin,Abbyr shen reesht syn aght cadjin ta meeryn sy Ghaelg va ry chlashtyn ayns claareyn Radio Vannin er yn chiaghtin as ta shin goaill toshiaght Fastyr Jeheiney er Radio Vannin.,Say that again in the usual way there are pieces in Manx that were to be heard in Manx Radio's programmes during the week and we are starting Friday afternoon on Manx Radio.,,14.70,24.60,asr,97,14.70,24.60
 09133-s006,Speaker 1,am threejeig sheyadhoght voish claare jeant eddrym,Am threejeig sheyadhoght voish claare jeant eddrym.,The seventeenth from a lightly finished programme.,,24.93,27.90,asr,90,24.93,27.90
@@ -14,7 +14,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09133-s013,Speaker 3,ta paart dy leih gra rish,Ta paart dy leih gra rish.,Some people call it.,,48.33,50.67,asr,96,48.33,50.67
 09133-s014,Speaker 3,cha nel mee shickyr cre ve haink yn ennym shen,Cha nel mee shickyr cre ve haink yn ennym shen.,I'm not sure where that name came from.,,51.39,54.21,asr,92,51.39,54.21
 09133-s015,Speaker 3,erlhiam voish kring voish aym jeh jeh kring ec toshiaght yn eedoo cheead cha nel fys aym,"Erlhiam voish Kring, voish aym jeh jeh Kring ec toshiaght yn eedoo cheead, cha nel fys aym.","I think from Kneen, from having of Kneen at the beginning of the twentieth century, I don't know.",,55.02,62.76,asr,92,55.02,62.76
-09133-s016,Speaker 2,so,So,so,,64.44,65.01,asr,74,64.44,65.01
+09133-s016,Unknown speaker,so,So,so,,64.44,65.01,asr,74,64.44,65.01
 09133-s017,Speaker 3,ta mee ayns shamyr elley,Ta mee ayns shamyr elley.,I am in another room.,,65.88,68.22,asr,95,65.88,68.22
 09133-s018,Speaker 3,yn chiaghtin shoh va sleih jannoo red ennagh sy chamyr elley,"Yn chiaghtin shoh, va sleih jannoo red ennagh sy chamyr elley.","This week, people were doing something in the other room.",,68.25,72.90,asr,91,68.25,72.90
 09133-s019,Speaker 3,cha nel yn shilley shoh kiart cha mie,Cha nel yn shilley shoh kiart cha mie.,This view isn't quite as good.,,74.58,77.04,asr,90,74.58,77.04
@@ -190,7 +190,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09133-s189,Speaker 3,as ta shoh fysseree feer scanshoil,As ta shoh fysseree feer scanshoil.,And this is a very important piece of information.,,652.71,655.11,asr,96,652.71,655.11
 09133-s190,Speaker 3,lhisagh ta mee smooinaght lhisagh,"Lhisagh ta mee smooinaght lhisagh,","Should I think I should,",,656.22,658.05,asr,95,656.22,658.05
 09133-s191,Speaker 3,as mysh shen soilshee-ym eh doo neesht,as mysh shen soilshee-ym eh doo neesht.,and about that I will explain it to you too.,,659.61,662.55,asr,94,659.61,662.55
-09133-s192,Speaker 3,son tan,Son tan,For you (pl),,663.81,665.73,asr,88,663.81,665.73
+09133-s192,Speaker 3,son tan,Son tan,For you,,663.81,665.73,asr,88,663.81,665.73
 09133-s193,Speaker 3,tayrn shey ta'n cheshaght ashoonagh,tayrn shey ta'n Cheshaght Ashoonagh,drawing six is the National League,,668.06,673.91,asr,79,668.06,673.91
 09133-s194,Speaker 3,y tastey italianagh,y Tastey Italianagh,Italian Taste,,675.73,678.34,asr,57,675.73,678.34
 09133-s195,Speaker 3,gra dy vel y chellee yn fer s'jerree,"gra dy vel y chellee, yn fer s'jerree,","saying that the second, the last,",,679.64,684.05,asr,94,679.64,684.05
@@ -391,44 +391,44 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09133-s390,Speaker 3,jeig as feed dy eash,jeig as feed dy eash.,thirty years of age.,,1407.62,1409.15,asr,77,1407.62,1409.15
 09133-s391,Speaker 3,foddee daeed blein dy eash,Foddee daeed blein dy eash.,Perhaps forty years of age.,,1410.65,1412.45,asr,75,1410.65,1412.45
 09133-s392,Speaker 3,t'eh liklee dy bee enney ayd er y chiarail shoh agh eash,T'eh liklee dy bee enney ayd er y chiarail shoh agh eash.,It's likely that you will be acquainted with this provision but age.,,1414.61,1420.16,asr,93,1414.61,1420.16
-09133-s393,Speaker 5,"So this is the way to Saffron City, huh, Misty?","So this is the way to Saffron City, huh, Misty?",,en,1420.62,1423.62,asr,,1420.62,1423.62
-09133-s394,Speaker 5,I knew we shouldn't have listened to you.,I knew we shouldn't have listened to you.,,en,1423.71,1425.51,asr,,1423.71,1425.51
-09133-s395,Speaker 5,Now we'll never get out of here!,Now we'll never get out of here!,,en,1425.51,1427.19,asr,,1425.51,1427.19
+09133-s393,Unknown speaker,"So this is the way to Saffron City, huh, Misty?","So this is the way to Saffron City, huh, Misty?",,en,1420.62,1423.62,asr,,1420.62,1423.62
+09133-s394,Unknown speaker,I knew we shouldn't have listened to you.,I knew we shouldn't have listened to you.,,en,1423.71,1425.51,asr,,1423.71,1425.51
+09133-s395,Unknown speaker,Now we'll never get out of here!,Now we'll never get out of here!,,en,1425.51,1427.19,asr,,1425.51,1427.19
 09133-s396,Speaker 3,All right.,All right.,,en,1428.07,1428.46,asr,,1428.07,1428.46
 09133-s397,Speaker 3,as reesht,As reesht.,And again.,,1431.65,1432.34,asr,93,1431.65,1432.34
-09133-s398,Speaker 5,"So this is the way to Saffron City, huh, Misty?","So this is the way to Saffron City, huh, Misty?",,en,1432.28,1435.16,asr,,1432.28,1435.16
-09133-s399,Speaker 5,I knew we shouldn't have listened to you.,I knew we shouldn't have listened to you.,,en,1435.40,1436.90,asr,,1435.40,1436.90
-09133-s400,Speaker 5,Now we'll never get out of here!,Now we'll never get out of here!,,en,1436.90,1438.76,asr,,1436.90,1438.76
+09133-s398,Unknown speaker,"So this is the way to Saffron City, huh, Misty?","So this is the way to Saffron City, huh, Misty?",,en,1432.28,1435.16,asr,,1432.28,1435.16
+09133-s399,Unknown speaker,I knew we shouldn't have listened to you.,I knew we shouldn't have listened to you.,,en,1435.40,1436.90,asr,,1435.40,1436.90
+09133-s400,Unknown speaker,Now we'll never get out of here!,Now we'll never get out of here!,,en,1436.90,1438.76,asr,,1436.90,1438.76
 09133-s401,Speaker 3,so van problem shoh ennoil ennoil dy liooar,So van problem shoh ennoil ennoil dy liooar.,So this famous problem was famous enough.,,1440.64,1445.44,asr,91,1440.64,1445.44
 09133-s402,Speaker 3,what mysh,What mysh,What about,,1447.90,1448.77,asr,96,1447.90,1448.77
 09133-s403,Speaker 3,feed ny smoo na shen,feed ny smoo na shen?,twenty more than that?,,1450.12,1452.11,asr,97,1450.12,1452.11
 09133-s404,Speaker 3,smoo na shen foddee jeih bleeaney as feed er dy henney haink eh magh,"Smoo na shen, foddee jeih bleeaney as feed er dy henney, haink eh magh","More than that, maybe thirty years ago, he came out",,1452.83,1456.88,asr,96,1452.83,1456.88
 09133-s405,Speaker 3,my t'ou red beg shinney,my t'ou red beg shinney.,if you are a little older.,,1458.72,1460.79,asr,92,1458.72,1460.79
 09133-s406,Speaker 3,t'eh licklee dy bee aym er derrey choraa shoh,T'eh licklee dy bee aym er derrey choraa shoh.,It's likely that I will have until this voice.,,1462.64,1466.09,asr,89,1462.64,1466.09
-09133-s407,Speaker 6,"Still, never mind.","Still, never mind.",,en,1466.94,1468.50,asr,,1466.94,1468.50
-09133-s408,Speaker 6,I still got Harold.,I still got Harold.,,en,1468.80,1469.73,asr,,1468.80,1469.73
-09133-s409,Speaker 6,He always spends Christmas with me.,He always spends Christmas with me.,,en,1470.46,1472.41,asr,,1470.46,1472.41
-09133-s410,Speaker 6,He's a good boy that way.,He's a good boy that way.,,en,1472.41,1473.67,asr,,1472.41,1473.67
-09133-s411,Speaker 6,"I couldn't bear Christmas on my own, not at my age.","I couldn't bear Christmas on my own, not at my age.",,en,1474.78,1477.66,asr,,1474.78,1477.66
+09133-s407,Speaker 267,"Still, never mind.","Still, never mind.",,en,1466.94,1468.50,asr,,1466.94,1468.50
+09133-s408,Speaker 267,I still got Harold.,I still got Harold.,,en,1468.80,1469.73,asr,,1468.80,1469.73
+09133-s409,Speaker 267,He always spends Christmas with me.,He always spends Christmas with me.,,en,1470.46,1472.41,asr,,1470.46,1472.41
+09133-s410,Speaker 267,He's a good boy that way.,He's a good boy that way.,,en,1472.41,1473.67,asr,,1472.41,1473.67
+09133-s411,Speaker 267,"I couldn't bear Christmas on my own, not at my age.","I couldn't bear Christmas on my own, not at my age.",,en,1474.78,1477.66,asr,,1474.78,1477.66
 09133-s412,Speaker 3,cre reesht,Cre reesht?,What again?,,1478.79,1479.90,asr,62,1478.79,1479.90
-09133-s413,Speaker 6,"Still, never mind.","Still, never mind.",,en,1480.24,1481.80,asr,,1480.24,1481.80
-09133-s414,Speaker 6,I still got Harold.,I still got Harold.,,en,1482.10,1483.03,asr,,1482.10,1483.03
-09133-s415,Speaker 6,He always spends Christmas with me.,He always spends Christmas with me.,,en,1483.78,1485.76,asr,,1483.78,1485.76
-09133-s416,Speaker 6,He's a good boy that way.,He's a good boy that way.,,en,1485.76,1486.99,asr,,1485.76,1486.99
-09133-s417,Speaker 6,"I couldn't bear Christmas on my own, not at my age.","I couldn't bear Christmas on my own, not at my age.",,en,1488.10,1490.98,asr,,1488.10,1490.98
+09133-s413,Speaker 267,"Still, never mind.","Still, never mind.",,en,1480.24,1481.80,asr,,1480.24,1481.80
+09133-s414,Speaker 267,I still got Harold.,I still got Harold.,,en,1482.10,1483.03,asr,,1482.10,1483.03
+09133-s415,Speaker 267,He always spends Christmas with me.,He always spends Christmas with me.,,en,1483.78,1485.76,asr,,1483.78,1485.76
+09133-s416,Speaker 267,He's a good boy that way.,He's a good boy that way.,,en,1485.76,1486.99,asr,,1485.76,1486.99
+09133-s417,Speaker 267,"I couldn't bear Christmas on my own, not at my age.","I couldn't bear Christmas on my own, not at my age.",,en,1488.10,1490.98,asr,,1488.10,1490.98
 09133-s418,Speaker 3,as yn choraa sjerree,As yn choraa sjerree.,And the last voice.,,1492.00,1494.10,asr,85,1492.00,1494.10
-09133-s419,Speaker 7,How dare you!,How dare you!,,en,1495.24,1496.20,asr,,1495.24,1496.20
-09133-s420,Speaker 7,You have stolen my dreams and my childhood with your empty words.,You have stolen my dreams and my childhood with your empty words.,,en,1497.92,1502.54,asr,,1497.92,1502.54
-09133-s421,Speaker 7,"And yet, I'm one of the lucky ones.","And yet, I'm one of the lucky ones.",,en,1503.24,1505.46,asr,,1503.24,1505.46
+09133-s419,Speaker 276,How dare you!,How dare you!,,en,1495.24,1496.20,asr,,1495.24,1496.20
+09133-s420,Speaker 276,You have stolen my dreams and my childhood with your empty words.,You have stolen my dreams and my childhood with your empty words.,,en,1497.92,1502.54,asr,,1497.92,1502.54
+09133-s421,Speaker 276,"And yet, I'm one of the lucky ones.","And yet, I'm one of the lucky ones.",,en,1503.24,1505.46,asr,,1503.24,1505.46
 09133-s422,Speaker 3,quoi ish va shin,Quoi ish va shin?,Who was we?,,1506.46,1507.27,asr,42,1506.46,1507.27
-09133-s423,Speaker 7,How dare you?,How dare you?,,en,1507.69,1508.62,asr,,1507.69,1508.62
-09133-s424,Speaker 7,You have stolen my dreams and my childhood with your empty words.,You have stolen my dreams and my childhood with your empty words.,,en,1510.34,1514.96,asr,,1510.34,1514.96
-09133-s425,Speaker 7,"And yet, I'm one of the lucky ones.","And yet, I'm one of the lucky ones.",,en,1515.68,1517.90,asr,,1515.68,1517.90
+09133-s423,Speaker 276,How dare you?,How dare you?,,en,1507.69,1508.62,asr,,1507.69,1508.62
+09133-s424,Speaker 276,You have stolen my dreams and my childhood with your empty words.,You have stolen my dreams and my childhood with your empty words.,,en,1510.34,1514.96,asr,,1510.34,1514.96
+09133-s425,Speaker 276,"And yet, I'm one of the lucky ones.","And yet, I'm one of the lucky ones.",,en,1515.68,1517.90,asr,,1515.68,1517.90
 09133-s426,Speaker 3,insh dou quoi v'ad quoi yn choraa,"Insh dou, quoi v'ad, Quoi yn Choraa","Tell me, who were they, who was the voice",,1519.73,1522.40,asr,94,1519.73,1522.40
 09133-s427,Speaker 3,myr shoh,myr shoh?,like this?,,1524.03,1524.63,asr,87,1524.03,1524.63
-09133-s428,Speaker 5,"So this is the way to Saffron City, huh, Misty?","So this is the way to Saffron City, huh, Misty?",,en,1524.75,1527.69,asr,,1524.75,1527.69
-09133-s429,Speaker 5,I knew we shouldn't have listened to you.,I knew we shouldn't have listened to you.,,en,1527.93,1529.40,asr,,1527.93,1529.40
-09133-s430,Speaker 5,Now we'll never get out of here!,Now we'll never get out of here!,,en,1529.40,1531.29,asr,,1529.40,1531.29
+09133-s428,Unknown speaker,"So this is the way to Saffron City, huh, Misty?","So this is the way to Saffron City, huh, Misty?",,en,1524.75,1527.69,asr,,1524.75,1527.69
+09133-s429,Unknown speaker,I knew we shouldn't have listened to you.,I knew we shouldn't have listened to you.,,en,1527.93,1529.40,asr,,1527.93,1529.40
+09133-s430,Unknown speaker,Now we'll never get out of here!,Now we'll never get out of here!,,en,1529.40,1531.29,asr,,1529.40,1531.29
 09133-s431,Speaker 3,cha dooyrt mee my t'ou fo foddee queig-jeig as feed,"Cha dooyrt mee, my t'ou fo, foddee queig-jeig as feed.","I didn't say, if you're under, maybe thirty-five.",,1532.88,1535.46,asr,86,1532.88,1535.46
 09133-s432,Speaker 3,bee fys ayd er ny hensey my jeeaghyn er my ta,"Bee fys ayd er ny hensey, my jeeaghyn er, my ta.","You'll know more, if you look at it, though.",,1535.46,1538.70,asr,85,1535.46,1538.70
 09133-s433,Speaker 3,cha row mee honnick mee eh ny jees ass agh cha row mee rieau feer ghraihagh er y er y laa shoh gimman,"Cha row mee, Honnick mee eh ny jees ass, agh cha row mee rieau feer ghraihagh er y, er y laa shoh gimman.","I wasn't, I saw it a couple of times, but I was never very fond of it, on this day of driving.",,1540.29,1546.20,asr,94,1540.29,1546.20
@@ -438,19 +438,19 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09133-s437,Speaker 3,ta mee loayrt rish ny studeyryn ayns ny schoillyn y laa tayn jiu as t'ad ooilley foast,"Ta mee loayrt rish ny studeyryn ayns ny schoillyn y laa tayn jiu, as t'ad ooilley foast","I speak to the students in the schools today, and they are still",,1556.81,1561.04,asr,88,1556.81,1561.04
 09133-s438,Speaker 3,graihagh er,graihagh er.,fond of.,,1561.77,1562.43,asr,92,1561.77,1562.43
 09133-s439,Speaker 3,as lurg shen,As lurg shen.,And after that.,,1565.37,1566.30,asr,69,1565.37,1566.30
-09133-s440,Speaker 6,"Still, never mind.","Still, never mind.",,en,1566.94,1568.50,asr,,1566.94,1568.50
-09133-s441,Speaker 6,I still got Harold.,I still got Harold.,,en,1568.80,1569.73,asr,,1568.80,1569.73
-09133-s442,Speaker 6,He always spends Christmas with me.,He always spends Christmas with me.,,en,1570.48,1572.43,asr,,1570.48,1572.43
-09133-s443,Speaker 6,He's a good boy that way.,He's a good boy that way.,,en,1572.43,1573.69,asr,,1572.43,1573.69
-09133-s444,Speaker 6,"I couldn't bear Christmas on my own, not at my age.","I couldn't bear Christmas on my own, not at my age.",,en,1574.80,1577.65,asr,,1574.80,1577.65
+09133-s440,Speaker 267,"Still, never mind.","Still, never mind.",,en,1566.94,1568.50,asr,,1566.94,1568.50
+09133-s441,Speaker 267,I still got Harold.,I still got Harold.,,en,1568.80,1569.73,asr,,1568.80,1569.73
+09133-s442,Speaker 267,He always spends Christmas with me.,He always spends Christmas with me.,,en,1570.48,1572.43,asr,,1570.48,1572.43
+09133-s443,Speaker 267,He's a good boy that way.,He's a good boy that way.,,en,1572.43,1573.69,asr,,1572.43,1573.69
+09133-s444,Speaker 267,"I couldn't bear Christmas on my own, not at my age.","I couldn't bear Christmas on my own, not at my age.",,en,1574.80,1577.65,asr,,1574.80,1577.65
 09133-s445,Speaker 3,t'eh albert as hooar mee e hooar er,T'eh Albert as hooar mee e hooar er,It's Albert and I got it from him,,1578.81,1582.83,asr,83,1578.81,1582.83
 09133-s446,Speaker 3,palcheil er,palcheil er.,plenty of it.,,1583.90,1585.16,asr,51,1583.90,1585.16
 09133-s447,Speaker 3,ta shen ta fys aym quoi shen edyr agh,"Ta shen, ta fys aym quoi shen edyr, agh","That is, I know who that is at all, but",,1585.37,1588.16,asr,94,1585.37,1588.16
 09133-s448,Speaker 3,feer vie dy chlashtyn y dooinney ny ben,feer vie dy chlashtyn y dooinney ny ben.,very good to hear the man or the woman.,,1588.84,1591.63,asr,93,1588.84,1591.63
 09133-s449,Speaker 3,queig ta fys as hooar eh yn oie shoh neesht,"Queig ta fys, as hooar eh yn oie shoh neesht.","Five are known, and he got this night too.",,1592.45,1597.01,asr,70,1592.45,1597.01
-09133-s450,Speaker 7,How dare you!,How dare you!,,en,1597.52,1598.48,asr,,1597.52,1598.48
-09133-s451,Speaker 7,You have stolen my dreams and my childhood with your empty words.,You have stolen my dreams and my childhood with your empty words.,,en,1600.17,1604.82,asr,,1600.17,1604.82
-09133-s452,Speaker 7,"And yet, I'm one of the lucky ones.","And yet, I'm one of the lucky ones.",,en,1605.52,1607.74,asr,,1605.52,1607.74
+09133-s450,Speaker 276,How dare you!,How dare you!,,en,1597.52,1598.48,asr,,1597.52,1598.48
+09133-s451,Speaker 276,You have stolen my dreams and my childhood with your empty words.,You have stolen my dreams and my childhood with your empty words.,,en,1600.17,1604.82,asr,,1600.17,1604.82
+09133-s452,Speaker 276,"And yet, I'm one of the lucky ones.","And yet, I'm one of the lucky ones.",,en,1605.52,1607.74,asr,,1605.52,1607.74
 09133-s453,Speaker 3,she gra,She gra.,It is to say.,,1608.40,1609.06,asr,78,1608.40,1609.06
 09133-s454,Speaker 3,ta dunver loayrt ayns daa housane as nuy jeig ec yn aym,Ta Dunver loayrt ayns daa housane as nuy jeig ec yn aym,Murder speaks in two thousand and nineteen at the mine.,,1609.06,1612.87,asr,63,1609.06,1612.87
 09133-s455,Speaker 3,"UN Climate Action Summit, New York.","UN Climate Action Summit, New York.",,en,1613.86,1616.53,asr,,1613.86,1616.53
@@ -501,26 +501,26 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09133-s500,Speaker 1,as lurg shen ta shin clashtyn ny fockleyn jeh ronney as ta phil cur er crustee as goaill goaill ny fockleyn shen lesh bingys as shen yn doolane,"as lurg shen ta shin clashtyn ny fockleyn jeh ronney, as ta Phil cur er crustee as goaill goaill ny fockleyn shen lesh bingys, as shen yn doolane.","and after that we hear the words of a rhyme, and Phil makes a crust and takes those words with a merriment, and that's the challenge.",,1813.59,1822.35,asr,95,1813.59,1822.35
 09133-s501,Speaker 1,ta phil y simon ayns goll as gaccan cur,"Ta Phil y Simon ayns goll as Gaccan, cur","Phil Simon is in going and raving, giving",,1822.35,1824.81,asr,92,1822.35,1824.81
 09133-s502,Speaker 1,cur anmagh,cur anmagh.,be late.,,1826.40,1827.84,asr,76,1826.40,1827.84
-09133-s503,Speaker 4,goll as gaccan,Goll as Gaccan.,Going and gagging.,,1829.05,1829.95,asr,92,1829.05,1829.95
-09133-s504,Speaker 4,roie ben juan,Roie ben Juan.,John's wife ran.,,1830.75,1831.74,asr,93,1830.75,1831.74
-09133-s505,Speaker 4,ta mee,Ta mee,I am,,1831.74,1832.25,asr,84,1831.74,1832.25
-09133-s506,Speaker 4,rea,rea.,level.,,1833.23,1833.77,asr,28,1833.23,1833.77
-09133-s507,Speaker 4,benjamin,Benjamin.,Benjamin the elder.,,1833.77,1834.28,asr,90,1833.77,1834.28
-09133-s508,Speaker 4,ta mee roie ben jeh'n ayr erlheh as baillag beg as shen ny reddyn baarey car y wardal,Ta mee roie ben jeh'n Ayr erlheh as baillag beg as shen ny reddyn baarey car y wardal.,I run a woman of the particular type with a small beard and those are the best things throughout the ward.,,1834.28,1840.79,asr,45,1834.28,1840.79
-09133-s509,Speaker 4,rim erriu,Rim erriu.,I'll get on with you.,,1840.79,1841.06,asr,16,1840.79,1841.06
-09133-s510,Speaker 4,wardal rea as baillig beg as shen ny reddyn baarey,"Wardal rea, as baillig beg as shen ny reddyn baarey.","A flat ward, and a small fort, and those are the chief things.",,1841.06,1846.31,asr,34,1841.06,1846.31
-09133-s511,Speaker 4,drimm ard-ardle drimm adam,"Drimm Ard-ardle, Drimm Adam.","Baldrym Ard-ardle, Baldrym Adam.",mixed,1846.40,1849.49,asr,12,1846.40,1849.49
-09133-s512,Speaker 4,ard-addollil,Ard-addollil,High-flying,,1849.49,1850.24,asr,4,1849.49,1850.24
-09133-s513,Speaker 2,"Session and action, radio fun and","Session and action, radio fun and",,en,1856.77,1859.92,asr,,1856.77,1859.92
-09133-s514,Speaker 4,goll as gaccan,Goll as Gaccan.,Going and gagging.,,1861.78,1862.80,asr,93,1861.78,1862.80
-09133-s515,Speaker 4,she shoh yn laa rug creest nyn jiarn,She shoh yn laa rug Creest nyn Jiarn,This is the day on which Christ our Lord was born,,1863.65,1866.50,asr,89,1863.65,1866.50
-09133-s516,Speaker 4,ard gloyr da jee syn yrjid heose,Ard gloyr da Jee syn yrjid heose.,Great glory to God in the heights above.,,1867.60,1869.70,asr,86,1867.60,1869.70
-09133-s517,Speaker 4,goll as gaccan ayns manjoor yn ollee,"Goll as Gaccan, ayns manjoor yn ollee.","Going like a gecko, in the midst of the cattle.",,1870.35,1873.59,asr,94,1870.35,1873.59
-09133-s518,Speaker 4,ayns ynnyd jeh'n chlean hug nyn jiarn beg as meinn,"Ayns ynnyd jeh'n chlean, hug nyn Jiarn beg as meinn.","Instead of the thistle, our Lord gave a little piece of bread.",,1873.98,1880.01,asr,91,1873.98,1880.01
-09133-s519,Speaker 4,jeeagh,Jeeagh,look,,1880.16,1880.79,asr,96,1880.16,1880.79
-09133-s520,Speaker 4,rollageyn soilshey er y voayl v'eh ny lhie chaddil chiarn yeesey er y choonlagh dy mie,rollageyn soilshey er y voayl v'eh ny lhie chaddil Chiarn Yeesey er y choonlagh dy mie.,stars shining on the place where he was lying sleeping the Lord Jesus on the canopy well.,,1882.47,1891.47,asr,90,1882.47,1891.47
-09133-s521,Speaker 2,stashoonyn ashoon marry,Stashoonyn ashoon Marry.,Stations of the Sea.,,1897.32,1900.02,asr,34,1897.32,1900.02
-09133-s522,Speaker 2,overnane,Overnane,Overnight,,1900.14,1900.47,asr,10,1900.14,1900.47
+09133-s503,Speaker 6,goll as gaccan,Goll as Gaccan.,Going and gagging.,,1829.05,1829.95,asr,92,1829.05,1829.95
+09133-s504,Speaker 6,roie ben juan,Roie ben Juan.,John's wife ran.,,1830.75,1831.74,asr,93,1830.75,1831.74
+09133-s505,Speaker 6,ta mee,Ta mee,I am,,1831.74,1832.25,asr,84,1831.74,1832.25
+09133-s506,Speaker 6,rea,rea.,level.,,1833.23,1833.77,asr,28,1833.23,1833.77
+09133-s507,Speaker 6,benjamin,Benjamin.,Benjamin the elder.,,1833.77,1834.28,asr,90,1833.77,1834.28
+09133-s508,Speaker 6,ta mee roie ben jeh'n ayr erlheh as baillag beg as shen ny reddyn baarey car y wardal,Ta mee roie ben jeh'n Ayr erlheh as baillag beg as shen ny reddyn baarey car y wardal.,I run a woman of the particular type with a small beard and those are the best things throughout the ward.,,1834.28,1840.79,asr,45,1834.28,1840.79
+09133-s509,Speaker 6,rim erriu,Rim erriu.,I'll get on with you.,,1840.79,1841.06,asr,16,1840.79,1841.06
+09133-s510,Speaker 6,wardal rea as baillig beg as shen ny reddyn baarey,"Wardal rea, as baillig beg as shen ny reddyn baarey.","A flat ward, and a small fort, and those are the chief things.",,1841.06,1846.31,asr,34,1841.06,1846.31
+09133-s511,Speaker 6,drimm ard-ardle drimm adam,"Drimm Ard-ardle, Drimm Adam.","Baldrym Ard-ardle, Baldrym Adam.",mixed,1846.40,1849.49,asr,12,1846.40,1849.49
+09133-s512,Speaker 6,ard-addollil,Ard-addollil,High-flying,,1849.49,1850.24,asr,4,1849.49,1850.24
+09133-s513,Unknown speaker,"Session and action, radio fun and","Session and action, radio fun and",,en,1856.77,1859.92,asr,,1856.77,1859.92
+09133-s514,Speaker 6,goll as gaccan,Goll as Gaccan.,Going and gagging.,,1861.78,1862.80,asr,93,1861.78,1862.80
+09133-s515,Speaker 6,she shoh yn laa rug creest nyn jiarn,She shoh yn laa rug Creest nyn Jiarn,This is the day on which Christ our Lord was born,,1863.65,1866.50,asr,89,1863.65,1866.50
+09133-s516,Speaker 6,ard gloyr da jee syn yrjid heose,Ard gloyr da Jee syn yrjid heose.,Great glory to God in the heights above.,,1867.60,1869.70,asr,86,1867.60,1869.70
+09133-s517,Speaker 6,goll as gaccan ayns manjoor yn ollee,"Goll as Gaccan, ayns manjoor yn ollee.","Going like a gecko, in the midst of the cattle.",,1870.35,1873.59,asr,94,1870.35,1873.59
+09133-s518,Speaker 6,ayns ynnyd jeh'n chlean hug nyn jiarn beg as meinn,"Ayns ynnyd jeh'n chlean, hug nyn Jiarn beg as meinn.","Instead of the thistle, our Lord gave a little piece of bread.",,1873.98,1880.01,asr,91,1873.98,1880.01
+09133-s519,Speaker 6,jeeagh,Jeeagh,look,,1880.16,1880.79,asr,96,1880.16,1880.79
+09133-s520,Speaker 6,rollageyn soilshey er y voayl v'eh ny lhie chaddil chiarn yeesey er y choonlagh dy mie,rollageyn soilshey er y voayl v'eh ny lhie chaddil Chiarn Yeesey er y choonlagh dy mie.,stars shining on the place where he was lying sleeping the Lord Jesus on the canopy well.,,1882.47,1891.47,asr,90,1882.47,1891.47
+09133-s521,Unknown speaker,stashoonyn ashoon marry,Stashoonyn ashoon Marry.,Stations of the Sea.,,1897.32,1900.02,asr,34,1897.32,1900.02
+09133-s522,Unknown speaker,overnane,Overnane,Overnight,,1900.14,1900.47,asr,10,1900.14,1900.47
 09133-s523,Speaker 1,goll as gaccan goin va ry chlashtyn ayns goll as gaccan,Goll as Gaccan goin va ry chlashtyn ayns goll as Gaccan.,A Going and a Gaping sound was to be heard in a Going and a Gap.,,1902.35,1906.21,asr,92,1902.35,1906.21
 09133-s524,Speaker 1,fastyr jedoonee,Fastyr Jedoonee,Sunday afternoon,,1906.21,1907.30,asr,96,1906.21,1907.30
 09133-s525,Speaker 1,ayns claare ny gael fastyr beg yn doonee,"ayns Claare ny Gael, fastyr beg yn Doonee.","in the Manx Language Programme, on Sunday evening.",,1908.86,1911.14,asr,97,1908.86,1911.14
@@ -673,13 +673,13 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09133-s672,Speaker 1,as neemayd clashtyn yn nah ayrn jeh'n skeeal shen ayns claare ny gael yn nah cheayrt skeayley va scruit ec richmal crompton,"as neemayd clashtyn yn nah ayrn jeh'n skeeal shen ayns Claare ny Gael, yn nah cheayrt skeayley va scruit ec Richmal Crompton,","and we will hear the second part of that story in Manx, the second time broadcast that was written by Richmal Crompton,",,2522.98,2530.30,asr,94,2522.98,2530.30
 09133-s673,Speaker 1,as er shen ta shin er jeet gys jerrey phodcast,as er shen ta shin er jeet gys jerrey phodcast.,and on that we have come to the end of the podcast.,,2531.31,2533.89,asr,95,2531.31,2533.89
 09133-s674,Speaker 1,shoh abbyr shen reesht myr shoh slane lhiu,"Shoh, abbyr shen reesht, myr shoh slane lhiu.","This, say that again, thus complete with you.",,2534.16,2537.16,asr,95,2534.16,2537.16
-09133-s675,Speaker 2,stashoon yn radio fakin,Stashoon yn radio fakin,Seeing the radio station,,2537.93,2540.78,asr,42,2537.93,2540.78
-09133-s676,Speaker 8,Don't sit in the slow lane.,Don't sit in the slow lane.,,en,2543.36,2544.74,asr,,2543.36,2544.74
-09133-s677,Speaker 8,Join the fast lane right now with va shoh Superfast Plus Broadband.,Join the fast lane right now with va shoh Superfast Plus Broadband.,,en,2544.95,2549.96,asr,,2544.95,2549.96
-09133-s678,Speaker 8,"Enjoy more bandwidth, amazing speeds and the best value on the island from just mee","Enjoy more bandwidth, amazing speeds and the best value on the island from just mee",,en,2550.44,2555.69,asr,,2550.44,2555.69
-09133-s679,Speaker 8,dy,dy.,to.,,2557.07,2557.13,asr,52,2557.07,2557.13
-09133-s680,Speaker 8,So don't be left behind.,So don't be left behind.,,en,2557.13,2558.39,asr,,2557.13,2558.39
-09133-s681,Speaker 8,Get a piece of the high-speed action with Superfast Plus Broadband from Shure.,Get a piece of the high-speed action with Superfast Plus Broadband from Shure.,,en,2558.60,2563.10,asr,,2558.60,2563.10
-09133-s682,Speaker 8,"For details, visit our stores in Douglas, Ramsey and Port Erin or click shure.com.","For details, visit our stores in Douglas, Ramsey and Port Erin or click shure.com.",,en,2563.67,2568.38,asr,,2563.67,2568.38
-09133-s683,Speaker 2,logh bee ayns shoh,Logh bee ayns shoh.,There will be a lake here.,,2569.70,2570.87,asr,45,2569.70,2570.87
-09133-s684,Speaker 8,Terms and conditions apply.,Terms and conditions apply.,,en,2571.69,2572.65,asr,,2571.69,2572.65
+09133-s675,Unknown speaker,stashoon yn radio fakin,Stashoon yn radio fakin,Seeing the radio station,,2537.93,2540.78,asr,42,2537.93,2540.78
+09133-s676,Music,Don't sit in the slow lane.,Don't sit in the slow lane.,,en,2543.36,2544.74,asr,,2543.36,2544.74
+09133-s677,Music,Join the fast lane right now with va shoh Superfast Plus Broadband.,Join the fast lane right now with va shoh Superfast Plus Broadband.,,en,2544.95,2549.96,asr,,2544.95,2549.96
+09133-s678,Music,"Enjoy more bandwidth, amazing speeds and the best value on the island from just mee","Enjoy more bandwidth, amazing speeds and the best value on the island from just mee",,en,2550.44,2555.69,asr,,2550.44,2555.69
+09133-s679,Music,dy,dy.,to.,,2557.07,2557.13,asr,52,2557.07,2557.13
+09133-s680,Music,So don't be left behind.,So don't be left behind.,,en,2557.13,2558.39,asr,,2557.13,2558.39
+09133-s681,Music,Get a piece of the high-speed action with Superfast Plus Broadband from Shure.,Get a piece of the high-speed action with Superfast Plus Broadband from Shure.,,en,2558.60,2563.10,asr,,2558.60,2563.10
+09133-s682,Music,"For details, visit our stores in Douglas, Ramsey and Port Erin or click shure.com.","For details, visit our stores in Douglas, Ramsey and Port Erin or click shure.com.",,en,2563.67,2568.38,asr,,2563.67,2568.38
+09133-s683,Unknown speaker,logh bee ayns shoh,Logh bee ayns shoh.,There will be a lake here.,,2569.70,2570.87,asr,45,2569.70,2570.87
+09133-s684,Music,Terms and conditions apply.,Terms and conditions apply.,,en,2571.69,2572.65,asr,,2571.69,2572.65

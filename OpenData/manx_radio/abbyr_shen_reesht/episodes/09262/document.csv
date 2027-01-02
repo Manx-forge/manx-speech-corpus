@@ -1,11 +1,11 @@
 Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
 09262-s001,Speaker 1,Manx Radio Podcasts,Manx Radio Podcasts,,en,0.00,1.86,asr,,0.00,1.86
-09262-s002,Speaker 2,Wood by Shaw.,Wood by Shaw.,,en,2.11,3.01,asr,,2.11,3.01
-09262-s003,Speaker 3,hooar,Hooar.,Did get.,,4.39,4.54,asr,14,4.39,4.54
+09262-s002,Music,Wood by Shaw.,Wood by Shaw.,,en,2.11,3.01,asr,,2.11,3.01
+09262-s003,Unknown speaker,hooar,Hooar.,Did get.,,4.39,4.54,asr,14,4.39,4.54
 09262-s004,Speaker 1,lhig dooin goaill toshiaght er phodcast shoh abbyr shen reesht lesh meeryn ass kiaull as cooish va ry chlashtyn fastyr jeheiney,"Lhig dooin goaill toshiaght er phodcast shoh, Abbyr shen reesht lesh meeryn ass kiaull as cooish va ry chlashtyn, fastyr Jeheiney.","Let's start with this podcast, Say That Again with extracts from music and material that was heard on Friday evening.",,6.98,13.73,asr,96,6.98,13.73
 09262-s005,Speaker 1,cha row dooinney quaiylyn shen dy yannoo eh agh va claare ry chlashtyn as syn aght cadjin ain ta shin clashtyn ny cooishyn agh gyn veg dy chiaull,"Cha row dooinney quaiylyn shen dy yannoo eh, agh va claare ry chlashtyn, as syn aght cadjin ain ta shin clashtyn ny cooishyn agh gyn veg dy chiaull.","There wasn't a man courting that to do it, but there was a programme to be heard, and in our usual way we hear the topics but without any music.",,14.40,22.38,asr,95,14.40,22.38
 09262-s006,Speaker 1,nyyeih dy vel enmey dy chiaull ry gheddyn heese,Nyyeih dy vel enmey dy chiaull ry gheddyn heese,"Nevertheless, a list of music to be found below",,22.62,24.93,asr,85,22.62,24.93
-09262-s007,Speaker 3,geaishtagh rish,Geaishtagh rish,Listening to,,27.24,28.02,asr,95,27.24,28.02
+09262-s007,Unknown speaker,geaishtagh rish,Geaishtagh rish,Listening to,,27.24,28.02,asr,95,27.24,28.02
 09262-s008,Speaker 1,kiaull as,"Kiaull, as,","Music, and,",,28.06,28.69,asr,21,28.06,28.69
 09262-s009,Speaker 1,as fastyr mie diuish eh goll dy vinnid lurg queig er y chlag jeheiney,as fastyr mie diuish eh goll dy vinnid lurg queig er y chlag Jeheiney.,"and good evening to you, it's going to be a minute after five o'clock on Friday.",,38.32,42.31,asr,93,38.32,42.31
 09262-s010,Speaker 1,yn jeihoo laa as feed mee luanistyn as s'mie lhiam shiuish oltaghey gys yn claare shoh kiaull as cooish ayns shoh er radio vannin,"Yn jeihoo laa as feed Mee Luanistyn, as s'mie lhiam shiuish oltaghey gys yn claare shoh, Kiaull as cooish ayns shoh er Radio Vannin.","The thirtieth of August, and I am pleased to welcome you to this programme, Music and Discourse here on Manx Radio.",,42.64,50.02,asr,97,42.64,50.02
@@ -93,7 +93,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09262-s092,Speaker 1,agh ren alan piyr geay goan cloie cair carson gy vod son yn doctor as ooilley as shoh ad,"Agh ren Alan piyr geay goan cloie cair Carson, gy vod son yn doctor as ooilley, as shoh ad","But Alan paired up Carson's fair playful words, so that for the doctor and all, and here they are",,477.05,484.61,asr,91,477.05,484.61
 09262-s093,Speaker 1,talibagh dy ghra cloieder bombarde vritaanagh,"talibagh dy ghra, cloieder bombarde Vritaanagh.","a Talib, to say, a British bomber.",,485.81,489.59,asr,83,485.81,489.59
 09262-s094,Speaker 1,alan kiare geaylin myr va recortys jeant jeh ayns paris yn trass laa jeig jerrey souree nuy cheead jeig,"Alan kiare Geaylin, myr va recortys jeant jeh ayns Paris, yn trass laa jeig, Jerrey Souree, nuy cheead jeig.","Alan Foorth Geayllyn, as it was recorded in Paris, the thirteenth day of July, nineteen hundred.",,489.95,496.67,asr,90,489.95,496.67
-09262-s095,Speaker 3,ta shiu geaishtagh rish kione,Ta shiu geaishtagh rish Kione,You are listening to Kione,,497.42,498.80,asr,63,497.42,498.80
+09262-s095,Unknown speaker,ta shiu geaishtagh rish kione,Ta shiu geaishtagh rish Kione,You are listening to Kione,,497.42,498.80,asr,63,497.42,498.80
 09262-s096,Speaker 1,kiaull,Kiaull,music,,498.56,498.89,asr,51,498.56,498.89
 09262-s097,Speaker 1,ayns lorient mleeaney asslieh asturias,"ayns Lorient, Mleeaney Asslieh Asturias.","in Lorient, the year of the Asslieh of Asturias.",,500.49,502.89,asr,96,500.49,502.89
 09262-s098,Speaker 1,va daa vraar pablo as david alonso as t'ad jannoo ymmyd jeh'n ennym lhieu oo skimmee chooyl,"Va daa vraar Pablo as David Alonso, as t'ad jannoo ymmyd jeh'n ennym lhieu oo skimmee chooyl.","There were two brothers, Pablo and David Alonso, and they use the name of you behind the team.",,502.89,510.60,asr,93,502.89,510.60
@@ -263,12 +263,12 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09262-s262,Speaker 1,she bee eh mysh shiaght beeym fastyr beg yn doonee,She bee eh mysh shiaght beeym fastyr beg yn Doonee.,"Yes, it will be about seven o'clock on the Sunday afternoon.",,1386.89,1389.68,asr,94,1386.89,1389.68
 09262-s263,Speaker 1,shen eh eisht veih abbyr shen reesht,Shen eh eisht veih Abbyr shen reesht.,That's it then from Say that again.,,1390.87,1392.70,asr,94,1390.87,1392.70
 09262-s264,Speaker 1,cheayrt shoh myr shoh slane lhiu,Cheayrt shoh myr shoh slane lhiu,"This time like this, complete with you",,1392.79,1394.71,asr,95,1392.79,1394.71
-09262-s265,Speaker 3,seshoon nashoon radio vannin,Seshoon nashoon Radio Vannin.,Manx Radio's national session.,mixed,1395.15,1398.21,asr,39,1395.15,1398.21
-09262-s266,Speaker 2,Don't sit in the slow lane.,Don't sit in the slow lane.,,en,1400.24,1401.65,asr,,1400.24,1401.65
-09262-s267,Speaker 2,Join the fast lane right now with Shure's all-new Superfast Plus Broadband.,Join the fast lane right now with Shure's all-new Superfast Plus Broadband.,,en,1401.86,1406.84,asr,,1401.86,1406.84
-09262-s268,Speaker 2,"Enjoy more bandwidth, amazing speeds and the best value on the island from just mee dy.","Enjoy more bandwidth, amazing speeds and the best value on the island from just mee dy.",,en,1407.35,1413.02,asr,,1407.35,1413.02
-09262-s269,Speaker 2,So don't be left behind.,So don't be left behind.,,en,1413.95,1415.30,asr,,1413.95,1415.30
-09262-s270,Speaker 2,Get a piece of the high-speed action with Superfast Plus Broadband from Shure.,Get a piece of the high-speed action with Superfast Plus Broadband from Shure.,,en,1415.51,1420.01,asr,,1415.51,1420.01
-09262-s271,Speaker 2,"For details, visit our stores in Douglas, Ramsey and Port Erin or click shure.com.","For details, visit our stores in Douglas, Ramsey and Port Erin or click shure.com.",,en,1420.58,1425.14,asr,,1420.58,1425.14
-09262-s272,Speaker 3,oh,Oh,Oh,,1428.13,1428.19,asr,17,1428.13,1428.19
-09262-s273,Speaker 2,Terms and conditions apply.,Terms and conditions apply.,,en,1428.58,1429.54,asr,,1428.58,1429.54
+09262-s265,Unknown speaker,seshoon nashoon radio vannin,Seshoon nashoon Radio Vannin.,Manx Radio's national session.,mixed,1395.15,1398.21,asr,39,1395.15,1398.21
+09262-s266,Music,Don't sit in the slow lane.,Don't sit in the slow lane.,,en,1400.24,1401.65,asr,,1400.24,1401.65
+09262-s267,Music,Join the fast lane right now with Shure's all-new Superfast Plus Broadband.,Join the fast lane right now with Shure's all-new Superfast Plus Broadband.,,en,1401.86,1406.84,asr,,1401.86,1406.84
+09262-s268,Music,"Enjoy more bandwidth, amazing speeds and the best value on the island from just mee dy.","Enjoy more bandwidth, amazing speeds and the best value on the island from just mee dy.",,en,1407.35,1413.02,asr,,1407.35,1413.02
+09262-s269,Music,So don't be left behind.,So don't be left behind.,,en,1413.95,1415.30,asr,,1413.95,1415.30
+09262-s270,Music,Get a piece of the high-speed action with Superfast Plus Broadband from Shure.,Get a piece of the high-speed action with Superfast Plus Broadband from Shure.,,en,1415.51,1420.01,asr,,1415.51,1420.01
+09262-s271,Music,"For details, visit our stores in Douglas, Ramsey and Port Erin or click shure.com.","For details, visit our stores in Douglas, Ramsey and Port Erin or click shure.com.",,en,1420.58,1425.14,asr,,1420.58,1425.14
+09262-s272,Unknown speaker,oh,Oh,Oh,,1428.13,1428.19,asr,17,1428.13,1428.19
+09262-s273,Music,Terms and conditions apply.,Terms and conditions apply.,,en,1428.58,1429.54,asr,,1428.58,1429.54

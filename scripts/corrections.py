@@ -40,7 +40,7 @@ def write(f, cols, rows):
 
 
 def needs_english(r):
-    """Whether a line of document.csv gets a machine translation (D163): it has Manx in it and no human English"""
+    """Whether a line of document.csv gets a machine translation (D177): it has Manx in it and no human English"""
     return not (r.get("English") or "").strip() and r.get("ManxColumnLanguage") != "en" and re.search(r"[^\W\d_]", r["Manx"]) is not None
 
 
