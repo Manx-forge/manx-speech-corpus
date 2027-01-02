@@ -26,8 +26,9 @@ python scripts/corrections.py apply corrected/
 AI transcripts, and human ones that came without punctuation, have a `Punctuated` column in `document.csv`: the same words as
 `Manx`, with punctuation and capitals added by a machine. The corrected copy shows that text as `Manx`.
 
-AI transcripts are cut into lines of one speaker. `Speaker` has the same number for a person in every recording, matched by voice, so it can be wrong;
-who they are is not published. Lettered speakers (`Speaker A`) are numbered within one recording only. Spoken English is kept, in the same column as the
+AI transcripts are cut into lines of one speaker. `Speaker` is an ID such as `S027`, the same for a person in every recording. It is matched by voice, so it
+can be wrong, and who they are is not published. Children, very short voices and Common Voice have another ID in each recording.
+Singing and jingles are one line with the speaker `Music` and no text. Spoken English is kept, in the same column as the
 Manx. `ManxColumnLanguage` is `en` for a line in English and `mixed` for one in both languages, and empty for Manx: skip those to have Manx only.
 English words have no confidence.
 

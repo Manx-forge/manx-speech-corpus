@@ -116,11 +116,12 @@ def show_punctuated(f):
     for r in doc:
         r["Manx"] = r.pop("Punctuated")
     write(f, list(doc[0]), doc)
-    write(f.with_name("words.csv"), list(words[0]), words)
+    if words:  # music has none
+        write(f.with_name("words.csv"), list(words[0]), words)
 
 
 def newest(n=10):
-    """The recordings published last, one to a line as in the text corpus's newdocs.txt (D179): when, and its document.csv. Of
+    """The recordings published last, one to a line as in the text corpus's newdocs.txt (D182): when, and its document.csv. Of
     those published on one day, the latest recorded first. Nothing without the repository's history (a shallow clone, or a download)"""
     def git(*args):
         r = subprocess.run(["git", "-c", "core.quotepath=off", *args], cwd=REPO, capture_output=True, text=True, encoding="utf-8")

@@ -93,6 +93,11 @@ def main():
         doc = read(mf.parent / "document.csv")
         if any(map(needs_english, doc)):
             works.append((mf, doc))
+        elif "translation_model" in (m := json.loads(mf.read_text(encoding="utf-8"))):  # it has no Manx left to translate
+            del m["translation_model"]
+            mf.write_text(json.dumps(m, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+            write(mf.parent / "document.csv", [c for c in doc[0] if c != "MachineEnglish"],
+                  [{c: v for c, v in r.items() if c != "MachineEnglish"} for r in doc])
     CACHE.parent.mkdir(exist_ok=True)
     have = {}
     if CACHE.exists():

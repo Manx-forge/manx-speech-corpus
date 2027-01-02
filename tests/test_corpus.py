@@ -314,6 +314,17 @@ class SpokenEnglish(CorrectionCase):
     def check(self):
         return self.run_script("export", "check")
 
+    def test_lines_found_to_be_music_lose_their_text(self):
+        commit(self.root)
+        head, one, two, three = self.DOC.splitlines()
+        words = self.WORDS.splitlines()
+        music = "0001-s001,Music,,,,1.00,2.90,asr,,1.00,2.90"
+        self.publish("\n".join([head, music, three]) + "\n", "\n".join([words[0], *(w.replace("2,", "1,", 1) for w in words[5:])]) + "\n")
+        code, out = self.check()
+        self.assertEqual(code, 0, out)
+        self.publish("\n".join([head, music.replace("Music", "S001"), three]) + "\n", "\n".join([words[0], *(w.replace("2,", "1,", 1) for w in words[5:])]) + "\n")
+        self.assertRefused(self.check(), "0001")
+
     def test_ai_text_may_be_cut_anew_once_and_is_then_frozen(self):
         code, out = self.check()
         self.assertEqual(code, 0, out)
@@ -475,6 +486,18 @@ class Translator:
                                      cwd=self.root / "scripts", env={**os.environ, "GV": gv, "EN": en}, capture_output=True, text=True)
                 self.assertEqual(out.stdout.strip(), kept or en, out.stderr)
 
+    def test_a_recording_that_is_now_only_music_has_no_translation_and_can_be_built(self):
+        self.translate()
+        rewrite(self.ai / "document.csv", lambda rows: (rows.__delitem__(slice(1, None)), rows[0].update(Speaker="Music", Manx="", Confidence="")))
+        words = self.ai / "words.csv"
+        words.write_text(words.read_text().split("\n")[0] + "\n", encoding="utf-8")
+        add_column(self.ai, "Punctuated", [""])
+        self.translate()
+        self.assertNotIn("MachineEnglish", read(self.ai / "document.csv")[0])
+        self.assertNotIn("translation_model", json.loads((self.ai / "manifest.json.txt").read_text()))
+        code, out = self.run_script("corrections", "apply", "built")
+        self.assertEqual(code, 0, out)
+
     def test_a_second_run_translates_only_what_changed(self):
         self.translate()
         first = self.given()
@@ -588,7 +611,7 @@ class Confidence(CorpusCase):
 
 
 class SpeakerNumbers(unittest.TestCase):
-    """One number for a person across recordings (D163)"""
+    """One number for a person across recordings (D179)"""
 
     def test_new_voices_join_who_they_sound_like(self):
         import numpy as np
@@ -599,17 +622,23 @@ class SpeakerNumbers(unittest.TestCase):
                 np.savez(tmp / "prints" / f"{rid}.npz", E=np.array([v for v, _ in voices]), voice=np.arange(1, len(voices) + 1),
                          start=np.zeros(len(voices)), length=np.array([s for _, s in voices]))
             recording("old", (axis[0], 20.0), (axis[1], 20.0))
-            recording("new", (axis[1] * 0.9 + axis[2] * 0.436, 20.0), (axis[3], 20.0), (axis[2], 3.0))
-            (tmp / "people.tsv").write_text("person\tlabel\tname\n4\tSpeaker 4\tA Name\n9\tChild\t\n")
-            (tmp / "voices.tsv").write_text("recording\tvoice\tperson\nold\t1\t4\nold\t2\t9\n")
-            subprocess.run([sys.executable, "-B", str(SCRIPTS / "speakers.py"), "assign"], env={**os.environ, "SPEAKERS_WORK": str(tmp)}, check=True, capture_output=True)
-            self.assertEqual([(v["recording"], v["voice"], v["person"]) for v in read(tmp / "voices.tsv", "\t")],
-                             [("old", "1", "4"), ("old", "2", "9"), ("new", "1", "9"), ("new", "2", "10"), ("new", "3", "")])
-            self.assertEqual([(p["label"], p["name"]) for p in read(tmp / "people.tsv", "\t")], [("Speaker 4", "A Name"), ("Child", ""), ("Speaker 10", "")])
+            recording("new", (axis[1] * 0.9 + axis[2] * 0.436, 20.0), (axis[0], 20.0), (axis[3], 20.0), (axis[2], 3.0))
+            (tmp / "turns").mkdir()
+            for rid, n in (("old", 2), ("new", 4), ("sps-1", 1)):
+                (tmp / "turns" / f"{rid}.jsonl").write_text("".join(json.dumps({"speaker": k + 1, "kind": "turn"}) + "\n" for k in range(n)))
+            (tmp / "people.tsv").write_text("person\tkind\tname\n4\t\tA Name\n9\tchild\t\n")
+            (tmp / "voices.tsv").write_text("recording\tvoice\tperson\tid\nold\t1\t4\tS004\nold\t2\t9\tS010\n")
+            subprocess.run([sys.executable, "-B", str(SCRIPTS / "speakers.py"), "assign"], env={**os.environ, "SPEAKERS_WORK": str(tmp), "TURNS_WORK": str(tmp)}, check=True, capture_output=True)
+            self.assertEqual([tuple(v.values()) for v in read(tmp / "voices.tsv", "\t")],
+                             [("old", "1", "4", "S004"), ("old", "2", "9", "S010"),
+                              ("new", "1", "9", "S011"),  # a child: another ID in each recording
+                              ("new", "2", "4", "S004"), ("new", "3", "12", "S012"), ("new", "4", "", "S013"),
+                              ("sps-1", "1", "", "S014")])
+            self.assertEqual([(p["person"], p["name"]) for p in read(tmp / "people.tsv", "\t")], [("4", "A Name"), ("9", ""), ("12", "")])
 
 
 class Newest(CorpusCase):
-    """newdocs.txt: the recordings published last, for the site's "Recently added" (D179)"""
+    """newdocs.txt: the recordings published last, for the site's "Recently added" (D182)"""
 
     def newest(self, name, n=None):
         code, out = self.run_script("corrections", "apply", name)

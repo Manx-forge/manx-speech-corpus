@@ -1,21 +1,19 @@
 # Manx Speech Corpus: plan
 
-## Current state (2027-01-01)
+## Current state (2027-01-02)
 **Done:** P0–P7, and Steps 1, 2 and 3 of the upgrade. speech.gaelg.im is live, and corpus.gaelg.im links to it (deployed 2026-10-08).
 **Next:** the upgrade in [UPGRADE.md](UPGRADE.md) (D41–D76). Step 1 (CHR-159) was accepted, merged and published on 2026-12-29.
 **No gold set (D113):** nobody transcribes or checks by hand. Step 3 tests confidence on the human transcripts we already have.
 Step 2 (punctuation) was accepted and merged on 2026-12-30 (D116, D117).
 Step 3 (confidence) was accepted and merged on 2026-12-30 (D118–D133): results in `reports/confidence.md`. Still open: the Manx text
 of the site's note on confidence (`confidenceText.ts` in the fork), and whether pairs such as *cabbyl*/*cabbil* are spelling variants.
-**Now:** Step 7, machine translation, built before Step 5 (D164–D171, D173–D179; spec in `work/upgrade_step7_spec.md` in the data folder; branches
-`claude/step-7-translation` here and `claude/step-7-site` in the fork). R7 passed its test: BLEU 56.3, TER 30.5 on 4,119 lines. The full run finished on 2027-01-01:
-249,150 lines in 10,294 recordings have `MachineEnglish`, and no other column changed. The translations are committed and the site runs on titan at `localhost:5185`
-(`work/step7/server`, with `Speech__OpenDataPath` set to `work/step7/corrected`). The static index grows from 87 to 128 MB (30 to 44 MB compressed). Chris accepted how
-the site looks on 2027-01-02; merging and publishing both branches waits for his word. Known limit: a spoken-English line corrected to Manx gets no machine English, because a correction cannot change a line's language (for Step 5).
+Step 7 (machine translation, built before Step 5: D164–D171, D173–D178, D182; spec in `work/upgrade_step7_spec.md` in the data folder) was accepted
+and published on 2027-01-02 (Chris), with the Speech page's new labels, colours, Recently added and Contributions. R7 passed its test: BLEU 56.3, TER 30.5 on
+4,119 lines. The local site runs on titan at `localhost:5185`. Still open: place names translated as words (Regaby became "fridge"). Known limit: a spoken-English line corrected to Manx gets no machine English, because a correction cannot change a line's language (for Step 5).
 Step 4, better transcripts (D134–D159). The AI transcripts of all 1,541 recordings were accepted and published on 2027-01-01 (Chris),
 with the site and the monthly job, which now uses `turns.py`. The 280 human transcripts of several lines without English beside them were cut again the same day (D160). Step 4 is closed: the Claude pass is dropped (D162). `turns/` in the data folder holds every stage; don't change `turns/segments/` or `turns/human/`, whose lines have published IDs.
-Speakers have one number across recordings (D163): `scripts/speakers.py`, with the private list in `speakers/` in the data folder.
-The correction tool is Step 5.
+Speakers have one ID across recordings (D179, D180): `scripts/speakers.py`, with the private list in `speakers/` in the data folder.
+**Next:** the correction tool, Step 5.
 `scripts/punctuate.py` (for human text) and then `scripts/translate.py` must run after every export; the monthly job does both. The model is in `models/punctuation/` in the data folder.
 **Waiting on the licence:** PR #3's converted corrections are in `work/step1/corrections/` in the data folder. They stay out of
 Git until its author and Culture Vannin agree (D73). To publish them then, copy the file to `corrections/` and push.
@@ -295,7 +293,6 @@ phrase). The site hosts no audio, because of storage and licensing.
 | D160 | Human transcripts of several lines (Chris, 2027-01-01, without sample pages; carries out D148) | `turns.py human` cuts them by speaker and sentence, and no word changes. No speaker labels in recordings under 30 s, in plays whose text names the speakers, or where the lesser of two voices has under a tenth of the words (a reader playing a part). |
 | D161 | AI text not to publish (Chris, 2027-01-01) | `registers/no_transcript.tsv` lists recordings whose AI text is too wrong; the export skips them. |
 | D162 | Claude pass dropped (Chris, 2027-01-01) | It lowered the error rate (interviews 58.0% to 55.3%, Loayr-v2 15.2% to 12.6%), but all 78,000 doubtful lines would take about a week of the Claude allowance. Corrections to 95 recordings are kept, unpublished, in `work/step4/claude/full/`. Ends D144–D146. |
-| D163 | One number for a person (Chris, 2027-01-02; replaces D139 and the second half of D140) | `speakers.py` matches voices across recordings and gives each person one number, shown in one-speaker recordings too. Names, confirmed by Chris, stay private in `speakers/` in the data folder, because this repo is public. Children are all "Child", singing and jingles "Music", mixed or very short voices "Unknown speaker". Common Voice is left out, as its terms forbid identifying speakers; its AI transcripts use letters. A recording's title can still give a speaker away. Numbers given never change by themselves; the monthly job matches new episodes. |
 | D164 | Unit of translation (Chris, 2027-01-01) | Each line alone, so the English belongs to its own Manx and only an edited line goes stale. |
 | D165 | Judging the translations (Chris, 2027-01-01) | Scores decide, with no reading test. The full run goes ahead only at BLEU 50 or more on the 4,119 lines with human English that R7 was not trained on. |
 | D166 | Machine English in the files (Chris, 2027-01-01) | Its own column, apart from `English`, which stays human only. |
@@ -310,7 +307,10 @@ phrase). The site hosts no audio, because of storage and licensing.
 | D176 | Step 7 before Step 5 (Chris, 2027-01-01) | Machine translation is built before the correction tool. Its main use is finding Manx speech by searching in English; reading comes second. |
 | D177 | Lines to translate (Chris, 2027-01-01) | All Manx and mixed lines without human English, short and low-confidence ones included. Not spoken English. |
 | D178 | Dictionary notes in translations (Chris, 2027-01-02) | `translate.py` leaves out the notes the model learned from dictionaries: "(see Animals)", "(pl)", "eight (years)", "six (6)", and a word repeated in brackets. Brackets that add to the English, such as "(The Manx Language Society)", stay. The saved translations keep what the model wrote. |
-| D179 | Recently added and All contributions (Chris, 2027-01-02) | The Speech page looks like the Text page: the ten recordings published last, and a link to `/speech/contributions`, which lists where the recordings come from, by number. The date is when a recording first entered this repository's history; `corrections.py apply` writes the list to `newdocs.txt`, as for texts. Speakers are not listed there (D163). |
+| D179 | One number for a person (its look is changed by D180) (Chris, 2027-01-02; replaces D139 and the second half of D140) | `speakers.py` matches voices across recordings and gives each person one number, shown in one-speaker recordings too. Names, confirmed by Chris, stay private in `speakers/` in the data folder, because this repo is public. Children are all "Child", singing and jingles "Music", mixed or very short voices "Unknown speaker". Common Voice is left out, as its terms forbid identifying speakers; its AI transcripts use letters. A recording's title can still give a speaker away. Numbers given never change by themselves; the monthly job matches new episodes. |
+| D180 | Speaker IDs (Chris, 2027-01-02) | Shown as "S027" in place of "Speaker 27", and every voice has one, those in mixed groups, very short ones and Common Voice (never matched) included. Children have one too, but another in each recording, so that nobody can follow a child. Only singing and jingles have none: "Music". |
+| D181 | Music has no text (Chris, 2027-01-02) | In an AI transcript, each stretch of singing or jingle is one line with the speaker "Music" and no words, so it is neither searched nor translated. The check lets published segments inside such a line go. Lyrics in a human transcript stay, labelled "Music". |
+| D182 | Recently added and All contributions (Chris, 2027-01-02) | The Speech page looks like the Text page: the ten recordings published last, and a link to `/speech/contributions`, which lists where the recordings come from, by number. The date is when a recording first entered this repository's history; `corrections.py apply` writes the list to `newdocs.txt`, as for texts. Speakers are not listed there (D180). |
 
 ## Design
 
