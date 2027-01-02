@@ -1,6 +1,6 @@
 Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
 09127-s001,S001,Manx Radio Podcasts.,Manx Radio Podcasts.,,en,0.00,1.86,asr,,0.00,1.86
-09127-s002,S001,powered by shure,Powered by Shure.,T'eh goll dys y traa.,mixed,2.07,3.03,asr,,2.07,3.03
+09127-s002,S001,powered by shure,Powered by Shure.,Powered by Shure.,mixed,2.07,3.03,asr,,2.07,3.03
 09127-s003,Music,,,,,9.53,9.68,asr,,9.53,9.68
 09127-s004,S001,shoh diu,Shoh diu.,Here's to you.,,12.74,13.16,asr,74,12.74,13.16
 09127-s005,S001,abbyr shen reesht,Abbyr shen reesht.,Say that again.,,14.72,15.68,asr,96,14.72,15.68
@@ -180,7 +180,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09127-s179,S003,my ta shiu toiggal,My ta shiu toiggal,If you understand,,754.45,755.38,asr,95,754.45,755.38
 09127-s180,S003,ny ta mee trial dy ghra,ny ta mee trial dy ghra.,what I am trying to say.,,756.40,757.96,asr,97,756.40,757.96
 09127-s181,S003,Okay.,Okay.,,en,758.97,759.21,asr,,758.97,759.21
-09127-s182,S003,jees,Jees.,Two people.,,760.39,760.84,asr,95,760.39,760.84
+09127-s182,S003,jees,Jees.,Two.,,760.39,760.84,asr,95,760.39,760.84
 09127-s183,S003,cre ta,Cre ta,what is,,761.60,762.53,asr,45,761.60,762.53
 09127-s184,S003,ny queig blassyn,ny queig blassyn,the five senses,,763.30,765.16,asr,92,763.30,765.16
 09127-s185,S003,oddys chengey dooinney blashtyn,oddys chengey dooinney blashtyn?,that a man's tongue can taste?,,766.01,768.83,asr,94,766.01,768.83
@@ -292,7 +292,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09127-s291,S003,fakin eh syn aigney eu,fakin eh syn aigney eu.,seeing it in your mind.,,1118.16,1121.25,asr,95,1118.16,1121.25
 09127-s292,S003,t'eh ceau mast nagh vel,T'eh ceau mast nagh vel?,It's raining isn't it?,,1122.23,1124.03,asr,87,1122.23,1124.03
 09127-s293,S003,agh cre'n ennym t'er y charreyder echey,Agh cre'n ennym t'er y charreyder echey?,But what's his friend's name?,,1124.99,1127.84,asr,82,1124.99,1127.84
-09127-s294,S003,queig,Queig,five,,1130.10,1130.42,asr,95,1130.10,1130.42
+09127-s294,S003,queig,Queig,Five,,1130.10,1130.42,asr,95,1130.10,1130.42
 09127-s295,S003,vagher cliaghtey ayns mannin keayrt dy row,Vagher cliaghtey ayns Mannin keayrt dy row,A plain used in the Isle of Man once upon a time,,1132.39,1135.33,asr,90,1132.39,1135.33
 09127-s296,S003,mraane aegey dy eaishtagh,mraane aegey dy eaishtagh,young women to listen,,1136.30,1138.49,asr,91,1136.30,1138.49
 09127-s297,S003,ec dorrys,ec dorrys,at the door,,1139.13,1140.48,asr,88,1139.13,1140.48
@@ -392,7 +392,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09127-s391,S003,Michael Myers.,Michael Myers.,,en,1452.31,1453.39,asr,,1452.31,1453.39
 09127-s392,S003,er ny stiurey liorish john carpenter fillym shen as va jamie lee curtys ayn neesht,"Er ny stiurey liorish John Carpenter fillym shen, as va Jamie Lee curtys ayn neesht.","Directed by John Carpenter, the film also starred Jamie Lee.",,1454.55,1460.52,asr,88,1454.55,1460.52
 09127-s393,S003,foddee dy vel shiu cooinaghtyn eshyn,Foddee dy vel shiu cooinaghtyn eshyn.,Perhaps you remember him.,,1461.36,1462.89,asr,93,1461.36,1462.89
-09127-s394,S003,queig,Queig,five,,1463.73,1464.09,asr,96,1463.73,1464.09
+09127-s394,S003,queig,Queig,Five,,1463.73,1464.09,asr,96,1463.73,1464.09
 09127-s395,S003,va cliaghtey ayns mannin,va cliaghtey ayns Mannin,that was customary in the Isle of Man,,1464.91,1466.23,asr,94,1464.91,1466.23
 09127-s396,S003,keayrt dy row,"keayrt dy row,","once upon a time,",,1467.56,1468.16,asr,97,1467.56,1468.16
 09127-s397,S003,as va mraane aegey geaishtagh ec dorrys son ennym creestee gilley,"as va mraane aegey geaishtagh ec dorrys son ennym Creestee Gilley,","and there were young women listening at the door for the name of Christian Gilley,",,1470.21,1476.96,asr,96,1470.21,1476.96
@@ -422,7 +422,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09127-s421,S003,as dy row ny h-inneenyn shen cummal seose yn shenn chliaghtey myr va nyn moiraghyn ayns laghyn nyn aegid,as dy row ny h-inneenyn shen cummal seose yn shenn chliaghtey myr va nyn moiraghyn ayns laghyn nyn aegid.,and that those daughters were keeping up the old custom as their mothers were in the days of their youth.,,1572.53,1580.18,asr,94,1572.53,1580.18
 09127-s422,S003,Yeah.,Yeah.,,en,1581.77,1582.01,asr,,1581.77,1582.01
 09127-s423,S003,feer symoil shen,Feer symoil shen.,That's very interesting.,,1582.81,1583.80,asr,92,1582.81,1583.80
-09127-s424,S003,hannah,Hannah.,Hannah.,,1583.98,1584.22,asr,39,1583.98,1584.22
+09127-s424,S003,hannah,Hannah.,Already.,,1583.98,1584.22,asr,39,1583.98,1584.22
 09127-s425,S003,laa,Laa.,On a certain day.,,1584.25,1584.73,asr,96,1584.25,1584.73
 09127-s426,S003,ta fys ain foddee aaron soddag valloo,"Ta fys ain, foddee Aaron Soddag valloo.","We know, Aaron Soddag may be dumb.",,1585.94,1589.96,asr,90,1585.94,1589.96
 09127-s427,S003,agh ta,"Agh ta,","But yes,",,1591.98,1592.67,asr,54,1591.98,1592.67
@@ -509,7 +509,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09127-s508,S003,jiu dy insh dou crea,jiu dy insh dou crea,today to tell me what,,1872.97,1876.18,asr,93,1872.97,1876.18
 09127-s509,S003,ny arraneyn,ny arraneyn.,the songs.,,1876.94,1877.63,asr,74,1876.94,1877.63
 09127-s510,S003,t'ad shoh ad ish,T'ad shoh ad ish.,These are they.,,1878.14,1880.48,asr,56,1878.14,1880.48
-09127-s511,S003,shey,Shey,six,,1900.66,1901.12,asr,80,1900.66,1901.12
+09127-s511,S003,shey,Shey,Six,,1900.66,1901.12,asr,80,1900.66,1901.12
 09127-s512,S003,I want candy.,I want candy.,,en,1902.16,1903.45,asr,,1902.16,1903.45
 09127-s513,S003,Turn.,Turn.,,en,1903.93,1904.44,asr,,1903.93,1904.44
 09127-s514,S003,as dooyrt mee dy vel ooilley ny harraneyn bentyn da,As dooyrt mee dy vel ooilley ny harraneyn bentyn da.,And I said that all the songs belong to him.,,1905.62,1908.89,asr,95,1905.62,1908.89
@@ -570,7 +570,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09127-s569,S001,eh,Eh.,Him.,,2119.10,2119.34,asr,67,2119.10,2119.34
 09127-s570,S001,well as gaccan,"Well, as Gaccan","Well, and a Pigeon",,2120.29,2121.28,asr,44,2120.29,2121.28
 09127-s571,Music,,,,,2121.42,2146.45,asr,,2121.42,2146.45
-09127-s586,S001,goll as gaccan,Goll as Gaccan.,Going and gagging.,,2148.30,2149.29,asr,92,2148.30,2149.29
+09127-s586,S001,goll as gaccan,Goll as Gaccan.,Going and complaining.,,2148.30,2149.29,asr,92,2148.30,2149.29
 09127-s587,S001,handy ayns goll as gaccan goaill y bannag shen,"Handy ayns goll as Gaccan, goaill y bannag shen.","Handy in going and gagging, taking that blessing.",,2150.49,2153.85,asr,96,2150.49,2153.85
 09127-s588,S001,son hop,Son Hop.,For Hop.,,2153.85,2154.36,asr,97,2153.85,2154.36
 09127-s589,S001,tu naa,Tu naa,you are,,2154.36,2154.93,asr,96,2154.36,2154.93

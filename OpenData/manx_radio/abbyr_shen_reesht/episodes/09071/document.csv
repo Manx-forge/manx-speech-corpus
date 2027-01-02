@@ -1,6 +1,6 @@
 Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
 09071-s001,S001,Manx Radio Podcasts.,Manx Radio Podcasts.,,en,0.09,1.86,asr,,0.09,1.86
-09071-s002,S001,powered by shure,Powered by Shure.,T'eh goll dys y traa.,mixed,2.04,3.00,asr,,2.04,3.00
+09071-s002,S001,powered by shure,Powered by Shure.,Powered by Shure.,mixed,2.04,3.00,asr,,2.04,3.00
 09071-s003,Music,,,,,4.38,7.92,asr,,4.38,7.92
 09071-s004,S001,shoh diu abbyr shen reesht son y reayll as caa diu clashtyn reesht meeryn sy ghaelg ayns claare radio vannin er yn chiaghtin shoh chaie,"Shoh diu, abbyr shen reesht son y reayll as caa diu clashtyn reesht meeryn sy Ghaelg ayns claare Radio Vannin er yn chiaghtin shoh chaie.","This is for you, say that again for preservation and an opportunity for you to hear again pieces in Manx in Manx Radio's programme this last week.",,8.62,16.81,asr,93,8.62,16.81
 09071-s005,S001,ayns shiaght laa va maralyn crellin loayrt beggan mychione undinys eiraght vannin myr ve as mychione toshiaght undinys reeoil ny baatyn sauaillagh,"Ayns shiaght laa va maralyn Crellin loayrt beggan mychione Undinys Eiraght Vannin myr ve, as mychione toshiaght Undinys Reeoil ny baatyn Sauaillagh,","In seven days Crellin's remarks were a little talk about the Manx Heritage Foundation as it was, and about the beginning of the Royal Society of Lifeboats,",,18.19,27.40,asr,96,18.19,27.40
@@ -278,7 +278,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09071-s277,S003,ooilley ayns baarle,Ooilley ayns Baarle.,All in English.,,1139.86,1140.58,asr,96,1139.86,1140.58
 09071-s278,S003,cre'n cosoylagh stop,Cre'n cosoylagh stop?,What's the likeliest stop?,mixed,1143.49,1145.68,asr,96,1143.49,1145.68
 09071-s279,S003,bailliu,Bailliu?,Would you?,,1145.77,1146.16,asr,49,1145.77,1146.16
-09071-s280,S003,hoght,Hoght,eight,,1147.42,1147.82,asr,57,1147.42,1147.82
+09071-s280,S003,hoght,Hoght,Eight,,1147.42,1147.82,asr,57,1147.42,1147.82
 09071-s281,S003,captan cosoylagh eddyr ny reddyn shoh,Captan cosoylagh eddyr ny reddyn shoh?,A captain comparable between these things?,,1150.00,1152.40,asr,89,1150.00,1152.40
 09071-s282,S003,moal rea oash,Moal rea oash.,Smooth smooth curve.,,1153.49,1156.61,asr,66,1153.49,1156.61
 09071-s283,S003,moal rea oasht,Moal rea oasht.,Smooth smooth of an octave.,,1158.13,1161.04,asr,76,1158.13,1161.04
@@ -323,7 +323,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09071-s322,S003,bwooise ushtey,Bwooise ushtey.,Thank you for the water.,,1287.71,1289.15,asr,64,1287.71,1289.15
 09071-s323,S003,as heill magher ta accrys gra cooat,As heill magher ta accrys gra cooat.,And a field of hay that hunger calls a coat.,,1289.45,1294.10,asr,89,1289.45,1294.10
 09071-s324,S003,t'ad ooilley cooatyn,T'ad ooilley cooatyn.,They are all coats.,,1294.52,1295.48,asr,92,1294.52,1295.48
-09071-s325,S015,hoght,Hoght.,Eight in number.,,1297.27,1297.57,asr,64,1297.27,1297.57
+09071-s325,S015,hoght,Hoght.,Eight.,,1297.27,1297.57,asr,64,1297.27,1297.57
 09071-s326,S003,captan cosoylagh eddyr ny reddyn shoh malt rea oash attey gys gra whisky,Captan cosoylagh eddyr ny reddyn shoh Malt rea oash Attey gys gra whisky.,A captain comparing between these things is a Maltese raiding Attey's whiskey to say whisky.,,1299.15,1308.72,asr,94,1299.15,1308.72
 09071-s327,S003,agh t'eh eer ny sassey na shen t'ad ooilley kirree sorchyn dy chee,"Agh t'eh eer ny sassey na shen, t'ad ooilley kirree sorchyn dy chee.","But it's even easier than that, they are all sheep of different breeds.",,1308.75,1315.71,asr,89,1308.75,1315.71
 09071-s328,S003,ta malt ny shen ayns baarle eddyr ny rea t'er ve speiyt,Ta Malt ny shen ayns Baarle eddyr ny rea t'er ve speiyt,Malt or that in English between the lines that have been spoken,,1317.46,1325.26,asr,81,1317.46,1325.26
@@ -441,7 +441,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09071-s440,S003,as gow shiu kiarail,As gow shiu kiarail,And take care,,1781.50,1782.52,asr,96,1781.50,1782.52
 09071-s441,S001,quiz liorish jamys kinry,Quiz liorish Jamys Kinry.,A quiz by James Kinry.,mixed,1788.97,1790.68,asr,82,1788.97,1790.68
 09071-s442,S001,hug daa eysht jeig orrin ayns jamys jeheiney spoyrt mie,"Hug daa eysht jeig orrin ayns Jamys Jeheiney, Spoyrt mie","We had twelve questions in James on Friday, Good sport",,1790.71,1794.85,asr,95,1790.71,1794.85
-09071-s443,S001,ayns goll as gaccan,ayns goll as Gaccan.,like a rooster.,,1796.27,1797.74,asr,97,1796.27,1797.74
+09071-s443,S001,ayns goll as gaccan,ayns goll as Gaccan.,in going and complaining.,,1796.27,1797.74,asr,97,1796.27,1797.74
 09071-s444,S001,va phil gawne loayrt mychione lioar edmund goodwin lessoonyn toshee sy ghaelg as haink eh er ny enmyn mee oo eh,"Va Phil Gawne loayrt mychione lioar Edmund Goodwin lessoonyn toshee sy Ghaelg, as haink eh er ny enmyn mee oo eh.","Phil Gawne was talking about Edmund Goodwin's book beginner lessons in Manx, and he came up with the titles of it.",,1797.74,1806.35,asr,96,1797.74,1806.35
 09071-s445,S001,ee shin shiu as ad agh cha row meer slhiurey sy ghaelg erlhimmey jeh faaishnys ny hemshyr,"Ee shin shiu as ad, agh cha row meer slhiurey sy Ghaelg erlhimmey jeh faaishnys ny hemshyr.","We ate you and them, but there was no slur in Manx except for the weather forecast.",,1806.47,1812.77,asr,95,1806.47,1812.77
 09071-s446,S001,myr shoh lhig dooin goll dy jeeragh gys claare ny gael,Myr shoh lhig dooin goll dy jeeragh gys Claare ny Gael.,So let's go straight to the Manx Language Programme.,,1813.46,1816.22,asr,95,1813.46,1816.22

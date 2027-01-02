@@ -1,6 +1,6 @@
 Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
 09167-s001,S001,Manx Radio Podcasts.,Manx Radio Podcasts.,,en,0.12,1.86,asr,,0.12,1.86
-09167-s002,S001,powered by shure,Powered by Shure.,T'eh goll dys y traa.,mixed,2.07,3.03,asr,,2.07,3.03
+09167-s002,S001,powered by shure,Powered by Shure.,Powered by Shure.,mixed,2.07,3.03,asr,,2.07,3.03
 09167-s003,Music,,,,,3.46,6.94,asr,,3.46,6.94
 09167-s004,S001,shoh diu abbyr shen reesht lesh meeryn sy ghaelg va ry chlashtyn ayns shiartanse dy chlaareyn radio vannin er yn chiaghtin shoh chaie,"Shoh diu, Abbyr shen reesht lesh meeryn sy Ghaelg va ry chlashtyn ayns shiartanse dy chlaareyn Radio Vannin er yn chiaghtin shoh chaie","This is for you, Say that again with pieces in Manx that were heard in several Manx Radio programmes last week",,8.47,16.66,asr,96,8.47,16.66
 09167-s005,Music,,,,,17.29,21.07,asr,,17.29,21.07
@@ -28,7 +28,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09167-s028,S002,shen yn as aym er,"shen yn, as aym er","that's it, and I have it",,108.97,109.93,asr,20,108.97,109.93
 09167-s029,S022,fys aym er y,"Fys aym er y,","I know of the,",,110.06,111.17,asr,12,110.06,111.17
 09167-s030,S022,as ushagys gollrish,as ushagys gollrish,and a bird like,,112.19,113.42,asr,83,112.19,113.42
-09167-s031,S022,kiaull,Kiaull.,Musical accompaniment.,,115.07,115.64,asr,96,115.07,115.64
+09167-s031,S022,kiaull,Kiaull.,Music.,,115.07,115.64,asr,96,115.07,115.64
 09167-s032,S022,hop,Hop.,Hopefully.,,115.85,116.33,asr,42,115.85,116.33
 09167-s033,S022,mie ny noidyn agh,"Mie ny noidyn, agh","The good of the enemies, but",,116.72,118.28,asr,94,116.72,118.28
 09167-s034,S002,agh ram dy leih as stoo myr shen,Agh ram dy leih as stoo myr shen.,But a lot of people and stuff like that.,,119.00,121.13,asr,90,119.00,121.13
@@ -98,7 +98,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09167-s098,S002,as shegin dhyt ginsh dou cre'n cheer mychione ta mee loayrt,As shegin dhyt ginsh dou cre'n cheer mychione ta mee loayrt,And you must tell me what country I'm talking about,,302.39,305.42,asr,96,302.39,305.42
 09167-s099,S002,ayns y cheer shoh,ayns y cheer shoh.,in this country.,,306.41,307.28,asr,97,306.41,307.28
 09167-s100,S002,cha nel geid bee noi yn lhie my vees accyrys ort,Cha nel geid bee noi yn lhie my vees accyrys ort.,There's no stealing food against the bed if you're hungry.,,307.82,311.15,asr,94,307.82,311.15
-09167-s101,S022,moddey,Moddey,dog,,312.20,312.47,asr,10,312.20,312.47
+09167-s101,S022,moddey,Moddey,Dog,,312.20,312.47,asr,10,312.20,312.47
 09167-s102,S002,the,The.,The.,,312.52,312.64,asr,58,312.52,312.64
 09167-s103,S002,as ayns y cheer shoh t'eh noi yn leigh troggal thie fegooish eh ayn,As ayns y cheer shoh t'eh noi yn leigh troggal thie fegooish eh ayn.,And in this country it is against the law to build a house without it.,,313.21,317.56,asr,96,313.21,317.56
 09167-s104,S022,vel,Vel?,Is it?,,318.68,318.86,asr,66,318.68,318.86
@@ -548,7 +548,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09167-s550,S001,cha nhegin dou gra dy vel yn stiureyder marroo er ny scughey dy arrymagh veih'n ynnyd ayn,Cha nhegin dou gra dy vel yn stiureyder marroo er ny scughey dy arrymagh veih'n ynnyd ayn.,I must not say that the dead conductor has been solemnly removed from his place.,,1995.43,2000.54,asr,94,1995.43,2000.54
 09167-s551,S001,ren eh freayll arrey as coadey dy onnoroil derrey haink baase er shassoo agh oo wishal as shen ec cass y bianca eh,"Ren eh freayll arrey as coadey dy onnoroil derrey haink baase er shassoo agh oo wishal as shen ec cass y Bianca eh,","He kept watch and guard honourably until death came upon him, standing but you wish, and that at Bianca's foot,",,2000.74,2008.58,asr,93,2000.74,2008.58
 09167-s552,S001,as currit ayns thie ny merriu dy fieau er bing vaaish,as currit ayns thie ny merriu dy fieau er bing Vaaish.,and put in the house of the dead to wait on Death's jury.,,2009.31,2012.43,asr,89,2009.31,2012.43
-09167-s553,S001,hannah,Hannah.,Hannah.,,2014.08,2014.56,asr,75,2014.08,2014.56
+09167-s553,S001,hannah,Hannah.,Already.,,2014.08,2014.56,asr,75,2014.08,2014.56
 09167-s554,S001,ta'n sterrym doaltattym goll shiar,"Ta'n sterrym doaltattym goll shiar,","The sudden storm goes east,",,2014.71,2016.69,asr,85,2014.71,2016.69
 09167-s555,S001,as ta'n eunys echey lhaggaghey,as ta'n eunys echey lhaggaghey,and his delight is waning,,2017.30,2019.46,asr,90,2017.30,2019.46
 09167-s556,S001,ta chionnal ayns skeaylley dy valley,"ta chionnal ayns skeaylley dy valley,","that dwells in the scattering of a town,",,2020.42,2022.61,asr,70,2020.42,2022.61

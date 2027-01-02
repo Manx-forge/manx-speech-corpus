@@ -1,6 +1,6 @@
 Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
 09111-s001,S001,Manx Radio Podcasts.,Manx Radio Podcasts.,,en,0.12,1.89,asr,,0.12,1.89
-09111-s002,S001,powered by shure,Powered by Shure.,T'eh goll dys y traa.,mixed,2.07,3.03,asr,,2.07,3.03
+09111-s002,S001,powered by shure,Powered by Shure.,Powered by Shure.,mixed,2.07,3.03,asr,,2.07,3.03
 09111-s003,Music,,,,,9.53,9.68,asr,,9.53,9.68
 09111-s004,S001,shoh diu pod creeley,Shoh diu pod creeley.,Here's a creel pod for you.,,12.53,13.67,asr,39,12.53,13.67
 09111-s005,S001,abbyr shen reesht,Abbyr shen reesht.,Say that again.,,13.79,14.75,asr,96,13.79,14.75
@@ -139,7 +139,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09111-s138,S003,son sorch dy cheeak sorch dy verreen neesht,"Son sorch dy cheeak, sorch dy verreen neesht.","For a sort of cheese, a sort of cake too.",,476.22,481.98,asr,91,476.22,481.98
 09111-s139,S003,phynodderee albinagh,Phynodderee Albinagh.,Scottish spy.,,482.85,484.14,asr,94,482.85,484.14
 09111-s140,S003,phynodderee shoh ta'n ennym echey,Phynodderee shoh ta'n ennym echey.,This detective is his name.,,484.44,486.84,asr,95,484.44,486.84
-09111-s141,S003,queig,Queig.,Five people.,,487.95,488.34,asr,96,487.95,488.34
+09111-s141,S003,queig,Queig.,Five.,,487.95,488.34,asr,96,487.95,488.34
 09111-s142,S003,cre oddys scaa phynodderee ta skellal roish,Cre oddys scaa Phynodderee ta skellal roish,What can the shadow of Phynodderee that vanishes,,489.09,492.81,asr,82,489.09,492.81
 09111-s143,S003,ayns paart jeh ny skeealyn mychione echey ayns mannin as ayns cheeraghyn elley neesht,Ayns paart jeh ny skeealyn mychione echey ayns Mannin as ayns cheeraghyn elley neesht.,In some of the stories about him in the Isle of Man and in other countries too.,,494.12,500.78,asr,95,494.12,500.78
 09111-s144,S003,ta red ayn oddys oo jannoo dy gheddyn rea rish yn phynodderee,Ta red ayn oddys oo jannoo dy gheddyn rea rish yn Phynodderee.,There is one thing you can do to get rid of the Pinoderee.,,501.26,506.30,asr,94,501.26,506.30
@@ -233,7 +233,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09111-s232,S215,loght,Loght.,Crime committed.,,836.75,837.08,asr,14,836.75,837.08
 09111-s233,S215,lus dty voidyn as lus dy nollick,"Lus dty voidyn, as lus dy Nollick.","A wreath of thy maiden, and a wreath of Christmas.",,838.05,840.21,asr,64,838.05,840.21
 09111-s234,S215,sheese ayms fo ooilley dty vac,Sheese ayms fo ooilley dty vac,Down with me under all thy son,,840.84,842.79,asr,17,840.84,842.79
-09111-s235,S215,boght,boght.,poor person.,,844.55,844.83,asr,14,844.55,844.83
+09111-s235,S215,boght,boght.,poor.,,844.55,844.83,asr,14,844.55,844.83
 09111-s236,S215,dys,Dys,to,,848.47,848.59,asr,16,848.47,848.59
 09111-s237,S215,hug eh lhien dy dorree hon,hug eh lhien dy dorree hon.,he brought us to torment for it.,,849.90,851.37,asr,31,849.90,851.37
 09111-s238,S215,agh ta my ennym,Agh ta my ennym,But my name is,,852.10,853.30,asr,30,852.10,853.30
@@ -340,7 +340,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09111-s353,S006,dooyrt rannag lhiettit rish moddey,Dooyrt Rannag lhiettit rish moddey.,Said Rannag restrained to a dog.,,1275.48,1278.12,asr,87,1275.48,1278.12
 09111-s354,S006,ren rannag yannoo moddey,Ren Rannag yannoo moddey.,Rannag made a dog.,,1278.51,1280.91,asr,82,1278.51,1280.91
 09111-s355,Music,,,,,1287.40,1341.86,asr,,1287.40,1341.86
-09111-s371,S001,goll as gaccan,Goll as Gaccan.,Going and gagging.,,1343.72,1344.71,asr,91,1343.72,1344.71
+09111-s371,S001,goll as gaccan,Goll as Gaccan.,Going and complaining.,,1343.72,1344.71,asr,91,1343.72,1344.71
 09111-s372,S006,ta mee goll shappal,Ta mee goll shappal.,I am going shopping.,,1353.97,1355.86,asr,96,1353.97,1355.86
 09111-s373,S006,ta mee goll shappal,Ta mee goll shappal.,I am going shopping.,,1356.19,1357.66,asr,96,1356.19,1357.66
 09111-s374,S006,ta mee goll stiagh sy chapp,Ta mee goll stiagh sy chapp.,I am going into the shop.,,1358.87,1361.54,asr,96,1358.87,1361.54
@@ -379,7 +379,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09111-s407,S006,nastee,Nastee.,Free of charge.,,1418.19,1418.73,asr,29,1418.19,1418.73
 09111-s408,S006,Bastag Chwilach.,Bastag Chwilach.,,en,1419.12,1421.58,asr,,1419.12,1421.58
 09111-s409,Music,,,,,1432.18,1436.29,asr,,1432.18,1436.29
-09111-s411,S001,goll as gaccan,"Goll as Gaccan,","Going and stinking,",,1437.21,1438.20,asr,74,1437.21,1438.20
+09111-s411,S001,goll as gaccan,"Goll as Gaccan,","Going and complaining,",,1437.21,1438.20,asr,74,1437.21,1438.20
 09111-s412,S001,phil goal lesh son mooinjer veggey as lessoon sy ghaelg va ry chlashtyn ayns goll as gaccan,"Phil Goal, lesh son Mooinjer Veggey as lessoon sy Ghaelg va ry chlashtyn ayns Goll as Gaccan,","Phil Goal, with for Mooinjer Veggey and a lesson in Manx that was to be heard in Goll and Gaccan,",,1438.89,1444.86,asr,90,1438.89,1444.86
 09111-s413,S001,as nish gys clare ne gael,As nish gys Clare Ne Gael.,And now to Clare Ne Gael.,mixed,1446.26,1447.79,asr,97,1446.26,1447.79
 09111-s414,S001,ta shin foast jeeaghyn er cooinaghtyn neddy beg hom ruy as yn traa echey ec yn eeastagh,ta shin foast jeeaghyn er cooinaghtyn Neddy Beg Hom Ruy as yn traa echey ec yn eeastagh,we are still looking at the memories of Neddy Beg Hom Ruy and his time at the fishing,,1448.68,1453.00,asr,96,1448.68,1453.00

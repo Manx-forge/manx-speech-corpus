@@ -5,7 +5,7 @@
 
 MODEL holds gv-mt's nllb_infer.py and its models (R7, as live on gaelgai.im). Each line is translated alone, in its punctuated text if it has one.
 Spoken English is left out. The manifest's translation_model names the model. CACHE keeps each translation under the exact Manx it was made
-from, as the model wrote it, so a line whose Manx changes is done again, a stopped run carries on, and a repeated line is done once.
+from, as the model wrote it, so a fix needs no GPU, a line whose Manx changes is done again, a stopped run carries on, and a repeated line is done once.
 """
 import json
 import os
@@ -15,13 +15,14 @@ import sys
 import time
 from pathlib import Path
 
-from corrections import DATA, TRANSLATED, load, needs_english, read, write
+from corrections import DATA, REPO, TRANSLATED, load, needs_english, read, write
 
 GVMT = Path("/exp/exp3/acp24csb/gv-mt")
 SCORE = sys.argv[1:] == ["score"]
 MODEL = Path(sys.argv[1] if sys.argv[1:] and not SCORE else GVMT / "deploy").resolve()
 CACHE = Path(os.environ.get("TRANSLATION_CACHE", "/store/store3/data/Manx_Resources/manx_speech_corpus/translated/R7.jsonl"))
 VERSION = "gv-mt R7"
+FIXES = REPO / "registers/translation_fixes.tsv"  # manx, english: whole lines that the model is known to get wrong
 CHUNK = 1024
 
 
@@ -67,6 +68,13 @@ def without_notes(gv, en):
         dictionary = re.fullmatch(r"see [A-Z].*|pl|plural|years|person|beginning|\d{1,2}", m[1])
         return "" if dictionary or f" {before}".endswith(f" {note}") else m[0]
     return re.sub(r"\s*\(([^()]+)\)", keep, en).strip() or en
+
+
+def finished(gv, en, fixes):
+    """The English to show: the fix for a line the model is known to get wrong, with the line's own capital and last mark, or the model's."""
+    if fix := fixes.get(bare(gv)):
+        return (fix[0].upper() + fix[1:] if gv[0].isupper() else fix) + re.search(r"[.,?!]?$", gv)[0]
+    return without_notes(gv, en)
 
 
 def score():
@@ -117,18 +125,19 @@ def main():
             for gv, en in translate(todo):
                 f.write(json.dumps({"gv": gv, "en": en}, ensure_ascii=False) + "\n")
                 have[gv] = en
+    fixes = {bare(r[0]): r[1] for r in (x.split("\t") for x in FIXES.read_text(encoding="utf-8").split("\n")[1:-1])} if FIXES.exists() else {}
     for mf, doc in works:
         cols = [c for c in doc[0] if c != "MachineEnglish"]
         cols.insert(max(cols.index(c) for c in ("Manx", "Punctuated", "English") if c in cols) + 1, "MachineEnglish")
         for r in doc:
-            r["MachineEnglish"] = without_notes(shown(r), have[shown(r)]) if needs_english(r) else ""
+            r["MachineEnglish"] = finished(shown(r), have[shown(r)], fixes) if needs_english(r) else ""
         write(mf.parent / "document.csv", cols, doc)
         m = json.loads(mf.read_text(encoding="utf-8"))
         m["translation_model"] = VERSION
         mf.write_text(json.dumps(m, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     if corrected or TRANSLATED.exists():
         TRANSLATED.parent.mkdir(exist_ok=True)
-        TRANSLATED.write_text("id\tmanx\tenglish\n" + "".join(f"{rid}\t{gv}\t{without_notes(gv, have[gv])}\n" for rid, gv in corrected), encoding="utf-8")
+        TRANSLATED.write_text("id\tmanx\tenglish\n" + "".join(f"{rid}\t{gv}\t{finished(gv, have[gv], fixes)}\n" for rid, gv in corrected), encoding="utf-8")
     print(f"translate: {len(works)} recordings have machine English")
 
 

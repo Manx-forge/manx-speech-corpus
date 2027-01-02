@@ -1,6 +1,6 @@
 Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
 09246-s001,S001,Manx Radio Podcasts.,Manx Radio Podcasts.,,en,0.12,1.86,asr,,0.12,1.86
-09246-s002,S001,powered by shure,Powered by Shure.,T'eh goll dys y traa.,mixed,2.07,3.03,asr,,2.07,3.03
+09246-s002,S001,powered by shure,Powered by Shure.,Powered by Shure.,mixed,2.07,3.03,asr,,2.07,3.03
 09246-s003,Music,,,,,7.11,7.41,asr,,7.11,7.41
 09246-s004,S001,shoh,shoh.,here.,,13.38,13.80,asr,97,13.38,13.80
 09246-s005,S001,abbyr shen reesht ta shin clashtyn meeryn sy ghaelg ass claareyn radio vannin er yn chiaghtin as hoshiaght ta shin clashtyn shiaght laa,"Abbyr shen reesht, ta shin clashtyn meeryn sy Ghaelg ass claareyn Radio Vannin er yn chiaghtin as hoshiaght ta shin clashtyn shiaght laa.","Say that again, we hear pieces in Manx from Manx Radio's weekly programmes and first we hear seven days.",,13.86,22.20,asr,96,13.86,22.20
@@ -37,7 +37,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09246-s036,S006,fastyr mie as failt erriu dys kiaull as cooish ny meoiryn,Fastyr mie as failt erriu dys kiaull as cooish ny meoiryn.,Good evening and welcome to music and the police matter.,,203.29,208.09,asr,90,203.29,208.09
 09246-s037,S006,phillie gawne as,"Phillie Gawne, as.","Philly Gawne, and.",mixed,208.39,209.83,asr,82,208.39,209.83
 09246-s038,S022,as maryms son williams,As maryms son Williams,And with me for Williams,,210.09,211.59,asr,54,210.09,211.59
-09246-s039,S006,yindyssagh,Yindyssagh.,Wonderful person.,,211.86,212.37,asr,94,211.86,212.37
+09246-s039,S006,yindyssagh,Yindyssagh.,Wonderful.,,211.86,212.37,asr,94,211.86,212.37
 09246-s040,S006,well ta dooinney er ny laghyn seyrey as t'eh er n'aagail,"Well, ta dooinney er ny laghyn seyrey as t'eh er n'aagail.","Well, a man is on holiday and he has left.",,212.79,218.28,asr,74,212.79,218.28
 09246-s041,S006,shinyn dy stiurey,Shinyn dy stiurey,Us to steer,,219.39,221.16,asr,60,219.39,221.16
 09246-s042,S006,yn kuse yn chiaghtin shoh as sy toshiaght ta shin son geaishtagh rish,"yn kuse yn chiaghtin shoh, as sy toshiaght ta shin son geaishtagh rish","some of this week, and in the beginning we can listen to",,222.69,227.64,asr,63,222.69,227.64
@@ -46,7 +46,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09246-s045,S022,ta shen kiart,"Ta, shen kiart.","Yes, that's right.",,231.32,232.13,asr,62,231.32,232.13
 09246-s046,S022,latter never ish yn arraneyder ta cur stiagh ayns eurovision mleeaney son nheeghyn,Latter never ish yn arraneyder ta cur stiagh ayns Eurovision mleeaney son nheeghyn.,Latter is the youngest singer to enter this year's Eurovision Song Contest.,,232.22,237.86,asr,92,232.22,237.86
 09246-s047,S022,my she jacko ennym yn arrane son,My she Jacko ennym yn arrane son,If Jacko is the name of the song for,,238.31,240.41,asr,81,238.31,240.41
-09246-s048,S006,yindyssagh,Yindyssagh.,Wonderful person.,,240.50,241.04,asr,73,240.50,241.04
+09246-s048,S006,yindyssagh,Yindyssagh.,Wonderful.,,240.50,241.04,asr,73,240.50,241.04
 09246-s049,S006,ny lhig dooin geaishtagh rish shen yindyssagh ec,Ny lhig dooin geaishtagh rish shen yindyssagh ec.,Let's not listen to that wonder at him.,,241.04,244.37,asr,92,241.04,244.37
 09246-s050,S006,well va mee er chee gra cre'n fa v'ou er reih yn ardane shen,"Well, va mee er chee gra cre'n fa v'ou er reih yn ardane shen?","Well, I was about to say why you had chosen that avenue?",,244.58,249.50,asr,90,244.58,249.50
 09246-s051,S006,agh v'eh just yindyssagh nagh row,Agh v'eh just yindyssagh nagh row,But it was just wonderful that,,249.56,251.57,asr,94,249.56,251.57
@@ -350,7 +350,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09246-s349,S001,ayns goll as gaccan fastyr beg yn doonee,"ayns Goll as Gaccan, fastyr beg yn Doonee.","in Goll as Gaccan, on the evening of the Sabbath.",,1231.79,1234.19,asr,97,1231.79,1234.19
 09246-s350,S001,va phil gawne marish simon clarke as va'n nah ayrn jeh skeeal ernynson,"Va Phil Gawne marish Simon Clarke, as va'n nah ayrn jeh skeeal Ernynson.","Phil Gawne was with Simon Clarke, and the second part was Ernynson's story.",,1234.61,1239.32,asr,93,1234.61,1239.32
 09246-s351,S001,myr shoh shoh phil goanlys dinsh dooin mychione yn lioar ennym y skeeal as eisht yn nah ayrnjee,"Myr shoh shoh Phil goanlys, dinsh dooin mychione yn lioar ennym y skeeal as eisht yn nah ayrnjee.","Thus Phil Maughold, told us about the book the name of the story and then the second part.",,1239.53,1245.92,asr,91,1239.53,1245.92
-09246-s352,S006,goll as gaccan,"Goll as Gaccan,","Going and stinking,",,1247.09,1248.14,asr,67,1247.09,1248.14
+09246-s352,S006,goll as gaccan,"Goll as Gaccan,","Going and complaining,",,1247.09,1248.14,asr,67,1247.09,1248.14
 09246-s353,S006,skeealyn ferrish ass mannin liorish joarey brieym currit ayns gaelg ec brian stowell,skeealyn ferrish ass Mannin liorish joarey brieym currit ayns Gaelg ec Brian Stowell.,Manx fairy tales by a foreign author translated into Manx by Brian Stowell.,,1249.12,1255.12,asr,95,1249.12,1255.12
 09246-s354,S006,ta'n cabbyl jinja,Ta'n cabbyl Jinja.,The horse is a Jinja.,,1255.77,1257.33,asr,64,1255.77,1257.33
 09246-s355,S006,ta reddyn quaagh ayn dooyrt eh agh son shen as ooilley yarroodee ta kionnaghey cabbyl arran jinshar yn fer beg,"Ta reddyn quaagh ayn, dooyrt eh, Agh son shen as ooilley yarroodee ta kionnaghey cabbyl arran jinshar yn fer beg","There are strange things, he said, But for that and all the forgetfulness that buy a horse the little people's dinner.",,1258.83,1267.80,asr,90,1258.83,1267.80
@@ -383,7 +383,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09246-s382,S006,as ghow ny lhie dy leah as red erbee vees taghyrt cha nhegin dhyt troggal loayrt dy yeeaghyn,"As ghow ny lhie dy leah as red erbee vees taghyrt, Cha nhegin dhyt troggal loayrt dy yeeaghyn","And lying down early and anything will happen, you don't have to raise talking to look",,1407.71,1413.83,asr,94,1407.71,1413.83
 09246-s383,S006,tree oie shegin dhyt jannoo shoh as mannagh vel red erbee taghyrt yn trassee bee aigh vie lhiat,"tree oie shegin dhyt jannoo shoh, as mannagh vel red erbee taghyrt yn trassee, bee aigh vie lhiat","three nights you must do this, and if nothing happens to the thieves, you will have good luck",,1414.83,1424.79,asr,89,1414.83,1424.79
 09246-s384,Music,,,,,1430.66,1434.77,asr,,1430.66,1434.77
-09246-s385,S001,goll as gaccan,Goll as Gaccan.,Going and gagging.,,1435.66,1436.68,asr,90,1435.66,1436.68
+09246-s385,S001,goll as gaccan,Goll as Gaccan.,Going and complaining.,,1435.66,1436.68,asr,90,1435.66,1436.68
 09246-s386,S001,ta'n nah ayrn jeh skeeal mychione yn cabbyl arran jinshar,"Ta'n nah ayrn jeh skeeal mychione yn cabbyl arran jinshar,","The second part of a story about the horse is Gingerbread,",,1437.92,1442.00,asr,89,1437.92,1442.00
 09246-s387,S001,as cheayll shin phil gawne lhaih magh shen ayns goll as gaccan,as cheayll shin Phil Gawne lhaih magh shen ayns Goll as Gaccan.,and we heard Phil Gawne read out that in Goll as Gaccan.,,1442.61,1446.00,asr,87,1442.61,1446.00
 09246-s388,S001,ta shin clashtyn veih lioarlaa jonathan harker reesht,Ta shin clashtyn veih lioarlaa Jonathan Harker reesht.,We are hearing from Jonathan Harker's diary again.,,1448.01,1450.95,asr,92,1448.01,1450.95

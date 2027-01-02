@@ -1,7 +1,7 @@
 Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
 09092-s001,S011,Manx Radio Podcast.,Manx Radio Podcast.,,en,0.12,1.26,asr,,0.12,1.26
 09092-s002,S001,Podcasts.,Podcasts.,,en,0.96,1.89,asr,,0.96,1.89
-09092-s003,S001,powered by shure,Powered by Shure.,T'eh goll dys y traa.,mixed,2.07,3.03,asr,,2.07,3.03
+09092-s003,S001,powered by shure,Powered by Shure.,Powered by Shure.,mixed,2.07,3.03,asr,,2.07,3.03
 09092-s004,Music,,,,,8.36,12.44,asr,,8.36,12.44
 09092-s005,S001,abbyr shen reesht,Abbyr shen reesht.,Say that again.,,13.88,14.76,asr,97,13.88,14.76
 09092-s006,S001,ta'n boayl shoh as caa diu clashtyn aynsyn meer ny ghaa sy ghaelg va ry chlashtyn ayns claareyn radio vannin er yn chiaghtin,Ta'n boayl shoh as caa diu clashtyn aynsyn meer ny ghaa sy Ghaelg va ry chlashtyn ayns claareyn Radio Vannin er yn chiaghtin,This is the place and opportunity for you to hear in the piece or two in Manx that was to be heard in Manx Radio's programmes during the week.,,14.76,22.46,asr,94,14.76,22.46
@@ -27,7 +27,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09092-s026,S001,paart dy hiaull reesht t'eh loayrt mychione yn aght dy chur sarey liorish jannoo ymmyd jeh jin,paart dy hiaull reesht t'eh loayrt mychione yn aght dy chur sarey liorish jannoo ymmyd jeh jin.,part of sailing again he talks about the way to give a command by making use of us.,,128.95,134.41,asr,93,128.95,134.41
 09092-s027,S001,ta daa chiark dy leih neayr's ass marrinys feeagh oddin yn coontey shen,Ta daa chiark dy leih neayr's ass marrinys feeagh oddin yn coontey shen.,There are two laying hens since out of a cow's penny can I get that bill.,,136.28,140.51,asr,94,136.28,140.51
 09092-s028,S001,scruit ec oltey skimmee joshua craayl as ta goll er lhaih magh ec david fisher,"Scruit ec oltey skimmee Joshua Craayl, as ta goll er lhaih magh ec David Fisher.",Written by team member Joshua Craayl and read by David Fisher.,,140.51,146.12,asr,96,140.51,146.12
-09092-s029,S011,goll as gaccan,Goll as Gaccan.,Going and gagging.,,147.03,148.11,asr,77,147.03,148.11
+09092-s029,S011,goll as gaccan,Goll as Gaccan.,Going and complaining.,,147.03,148.11,asr,77,147.03,148.11
 09092-s030,S006,jannoo drean,Jannoo drean.,Making a wren.,,156.88,159.04,asr,70,156.88,159.04
 09092-s031,S006,goll cheet gra fakin,"Goll cheet gra, Fakin","Going on saying, Seeing",,160.95,164.70,asr,92,160.95,164.70
 09092-s032,S006,ren mee fakin,ren mee fakin?,did I see?,,165.72,167.01,asr,79,165.72,167.01
@@ -47,10 +47,10 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09092-s046,S006,ren eh mish y akin,Ren eh mish y akin.,He came to see me.,,208.18,210.22,asr,83,208.18,210.22
 09092-s047,S006,ren eh fakin mee,Ren eh fakin mee.,He saw me.,,211.91,213.23,asr,80,211.91,213.23
 09092-s048,S006,ren eh mish y akin,Ren eh mish y akin,He saw me,,214.33,216.28,asr,86,214.33,216.28
-09092-s049,S006,jannoo,jannoo.,making.,,226.68,227.10,asr,90,226.68,227.10
+09092-s049,S006,jannoo,jannoo.,doing.,,226.68,227.10,asr,90,226.68,227.10
 09092-s050,S006,jean jean goll jean cheet,"Jean jean goll, Jean cheet.","Do do go, Do come.",,228.00,231.90,asr,93,228.00,231.90
 09092-s051,Music,,,,,241.56,245.64,asr,,241.56,245.64
-09092-s052,S011,goll as gaccan,"Goll as Gaccan,","Going and stinking,",,246.56,247.55,asr,93,246.56,247.55
+09092-s052,S011,goll as gaccan,"Goll as Gaccan,","Going and complaining,",,246.56,247.55,asr,93,246.56,247.55
 09092-s053,S011,cantoon nuy jeig,Cantoon nuy jeig.,Canton nineteen.,,248.26,249.37,asr,39,248.26,249.37
 09092-s054,S011,tobermory ayns yn ellan myl,Tobermory ayns yn Ellan myl.,Tobermory in the Isle of Mann.,,250.59,252.66,asr,74,250.59,252.66
 09092-s055,S011,cha row monney ry-akin er y jurnaa gys chibbyr woirrey ayns yn ellan muilley,Cha row monney ry-akin er y jurnaa gys Chibbyr Woirrey ayns yn Ellan Muilley.,There wasn't much to see on the journey to St Mary's Well in the Isle of Mull.,,253.88,258.56,asr,89,253.88,258.56
@@ -151,7 +151,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09092-s150,S001,mee houney,Mee Houney.,The month of November.,,752.61,753.33,asr,96,752.61,753.33
 09092-s151,S001,hoght cheead jeig three feed as kiare jeig hug henry jenner screeuyn da saggyrtyn as va she feyshtyn echey,"Hoght cheead jeig three feed as kiare jeig, Hug Henry Jenner screeuyn da saggyrtyn, as va, she feyshtyn echey.","Eighteen hundred and ninety-four, Henry Jenner sent a letter to clergymen, and it was, it was questions.",,753.48,760.01,asr,96,753.48,760.01
 09092-s152,S001,ta nane nee'n na'n ghaelg da'n ghlare smoo sy skeerey,"Ta nane, nee'n na'n Ghaelg da'n ghlare smoo sy skeerey","There is one, the second is Manx for the largest language in the parish",,760.56,765.24,asr,92,760.56,765.24
-09092-s153,S001,jees,Jees.,Two people.,,766.53,767.01,asr,59,766.53,767.01
+09092-s153,S001,jees,Jees.,Two.,,766.53,767.01,asr,59,766.53,767.01
 09092-s154,S001,my she'n vaarle ta ny glare smoo mysh quoid dy leih ta loayrt y ghaelg myr chengey ny mayrey,My she'n Vaarle ta ny glare smoo mysh quoid dy leih ta loayrt y Ghaelg myr chengey ny Mayrey,If English is the main language of how many people there are who speak Manx as their mother tongue,,767.96,773.54,asr,87,767.96,773.54
 09092-s155,S001,tree,Tree?,Three?,,774.73,775.09,asr,87,774.73,775.09
 09092-s156,S001,quoid dy leih t'ayn,Quoid dy leih t'ayn?,How many people are there?,,775.99,777.13,asr,94,775.99,777.13

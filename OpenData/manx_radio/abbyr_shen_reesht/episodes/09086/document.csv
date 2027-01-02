@@ -1,6 +1,6 @@
 Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
 09086-s001,S001,Manx Radio Podcasts.,Manx Radio Podcasts.,,en,0.00,1.83,asr,,0.00,1.83
-09086-s002,S001,powered by shure,Powered by Shure.,T'eh goll dys y traa.,mixed,2.04,3.00,asr,,2.04,3.00
+09086-s002,S001,powered by shure,Powered by Shure.,Powered by Shure.,mixed,2.04,3.00,asr,,2.04,3.00
 09086-s003,Music,,,,,9.50,9.65,asr,,9.50,9.65
 09086-s004,S001,shoh diu abbyr shen reesht as caa diu dy chlashtyn dy chlashtyn reesht,"Shoh diu, abbyr shen reesht, as caa diu dy chlashtyn dy chlashtyn reesht.","This is for you, say that again, and an opportunity for you to hear to hear again.",,12.48,16.95,asr,88,12.48,16.95
 09086-s005,S001,meeryn sy ghaelg va ry chlashtyn ayns claareyn radio vannin er y gherrid,Meeryn sy Ghaelg va ry chlashtyn ayns claareyn Radio Vannin er y gherrid.,Manx language pieces featured on Manx Radio's recent programmes.,,17.19,20.82,asr,95,17.19,20.82
@@ -8,7 +8,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09086-s007,S001,ta phil gawne jeeaghyn er shenn raaghyn creeney cochianglt rish yn emshyr as rish shiartanse dy laghyn,"Ta Phil Gawne jeeaghyn er shenn raaghyn creeney cochianglt rish yn emshyr as rish shiartanse dy laghyn,","Phil Gawne looks at old weather and date wise sayings,",,24.18,29.57,asr,88,24.18,29.57
 09086-s008,S001,as ta meer elley ass lessoonyn toshee sy ghaelg,"as ta meer elley ass lessoonyn toshee sy Ghaelg,","and there's another bit of introductory lessons in Manx,",,30.29,32.93,asr,96,30.29,32.93
 09086-s009,S001,as eisht ta shin clashtyn daa champ doo ass turrys feeagh ooryn scruit ec shorys kneale as goll er lhaih liorish david fisher,"as eisht ta shin clashtyn daa Champ Doo ass turrys feeagh ooryn scruit ec Shorys Kneale, as goll er lhaih liorish David Fisher.","and then we hear two Camp Doo from a journey of twelve hours written by George Kneale, and read by David Fisher.",,33.73,41.41,asr,88,33.73,41.41
-09086-s010,S011,goll as gaccan,Goll as Gaccan,Going and stinking,,42.45,43.52,asr,87,42.45,43.52
+09086-s010,S011,goll as gaccan,Goll as Gaccan,Going and complaining,,42.45,43.52,asr,87,42.45,43.52
 09086-s011,S006,arragh chayeeagh,"Arragh, chayeeagh,","In the morning, in the evening,",,44.21,45.77,asr,44,44.21,45.77
 09086-s012,S006,sourey ouyragh,"Sourey ouyragh,","A roaring Summer,",,46.49,48.26,asr,47,46.49,48.26
 09086-s013,S006,fa grianagh as geurey rioeeagh,"fa grianagh as geurey rioeeagh,","for sunny and freezing winter,",,49.03,53.95,asr,82,49.03,53.95
@@ -19,7 +19,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09086-s018,S006,arree,Arree,Spring,,79.13,79.64,asr,82,79.13,79.64
 09086-s019,S006,ny shiaght cadlaghan,ny shiaght cadlaghan.,the seven trumpets.,,82.42,84.22,asr,93,82.42,84.22
 09086-s020,S006,craitnag,Craitnag.,Mock Turtle.,,84.91,85.63,asr,95,84.91,85.63
-09086-s021,S006,queig,Queig.,Five people.,,86.23,86.77,asr,29,86.23,86.77
+09086-s021,S006,queig,Queig.,Five.,,86.23,86.77,asr,29,86.23,86.77
 09086-s022,S006,claghyn my cleigh,Claghyn my cleigh.,The stones of my hedge.,,87.40,88.69,asr,92,87.40,88.69
 09086-s023,S006,gellyn gee,Gellyn gee.,Snacking gills.,,89.71,90.61,asr,68,89.71,90.61
 09086-s024,S006,crammag doallag feaillaghyn shellan,"Crammag, doallag, feaillaghyn, shellan,","Snails, dolphins, seagulls,",mixed,91.72,96.08,asr,77,91.72,96.08
@@ -63,7 +63,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09086-s062,S006,va thie beg ain,Va thie beg ain.,We had a little house.,,229.16,230.47,asr,93,229.16,230.47
 09086-s063,S006,cha row moddey oc agh va cabbyl oc,"Cha row moddey oc, agh va cabbyl oc.","They didn't have a dog, but they had a horse.",,232.08,235.71,asr,67,232.08,235.71
 09086-s064,Music,,,,,246.95,251.06,asr,,246.95,251.06
-09086-s065,S011,goll as gaccan,"Goll as Gaccan,","Going and stinking,",,251.99,252.98,asr,93,251.99,252.98
+09086-s065,S011,goll as gaccan,"Goll as Gaccan,","Going and complaining,",,251.99,252.98,asr,93,251.99,252.98
 09086-s066,S011,campal queig,campal queig,camp five,,254.16,255.18,asr,30,254.16,255.18
 09086-s067,S011,yn costal scammyltagh cummal v'eh ayns norlann,yn costal scammyltagh cummal v'eh ayns Norlann.,the scandalous cost of living he had in Norway.,,256.10,259.51,asr,89,256.10,259.51
 09086-s068,S011,cha row ny lurg shen ro vie dooin eddyr er y fa dy row feed punt currit da dy chooilley jeh'n skimmee,"Cha row ny lurg shen ro vie dooin eddyr, er y fa dy row feed punt currit da dy chooilley jeh'n skimmee,","After that it wasn't too good for us at all, because twenty pounds was given to each of the crew,",,261.36,268.68,asr,95,261.36,268.68
@@ -109,7 +109,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09086-s108,S011,beign dooin goaill neose ny shleiyaghyn as beiyn dooin coodaghey yn kione dragan lesh poagey,Beign dooin goaill neose ny shleiyaghyn as beiyn dooin coodaghey yn kione dragan lesh poagey.,We had to take down the spears and we had to cover the dragon's head with a bag.,,463.69,469.60,asr,90,463.69,469.60
 09086-s109,S011,eisht va shin lhiggit dy gholl er y varrinys ain ayns shee,Eisht va shin lhiggit dy gholl er y varrinys ain ayns Shee,Then we were let go on our voyage in peace,,470.47,474.55,asr,92,470.47,474.55
 09086-s110,Music,,,,,480.52,484.61,asr,,480.52,484.61
-09086-s111,S001,goll as gaccan,"Goll as Gaccan,","Going and stinking,",,485.52,486.51,asr,76,485.52,486.51
+09086-s111,S001,goll as gaccan,"Goll as Gaccan,","Going and complaining,",,485.52,486.51,asr,76,485.52,486.51
 09086-s112,S001,goin as david fisher va ry chlashtyn ayns goll as gaccan,Goin as David Fisher va ry chlashtyn ayns Goll as Gaccan.,David Fisher's voice was heard in Goll as Gaccan.,,487.61,491.69,asr,91,487.61,491.69
 09086-s113,S001,ta shin er chlashtyn skeeal elley roish nish,Ta shin er chlashtyn skeeal elley roish nish.,We have heard another story before now.,,493.54,495.70,asr,96,493.54,495.70
 09086-s114,S001,scrutag simon jeh words,Scrutag Simon jeh Words.,Simon's review of Words.,mixed,495.70,497.65,asr,89,495.70,497.65

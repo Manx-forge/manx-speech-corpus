@@ -1,6 +1,6 @@
 Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
 09026-s001,S001,Manx Radio Podcasts.,Manx Radio Podcasts.,,en,0.15,1.89,asr,,0.15,1.89
-09026-s002,S001,powered by shure,Powered by Shure.,T'eh goll dys y traa.,mixed,2.07,3.03,asr,,2.07,3.03
+09026-s002,S001,powered by shure,Powered by Shure.,Powered by Shure.,mixed,2.07,3.03,asr,,2.07,3.03
 09026-s003,Music,,,,,5.21,6.97,asr,,5.21,6.97
 09026-s004,S001,abbyr shen reesht shen ennym shoh,"Abbyr shen reesht, Shen ennym shoh.","Say that again, That's the name of it.",,8.33,11.06,asr,84,8.33,11.06
 09026-s005,S001,as ta shin cur cleaysh da'n ghaelg myr ve ry chlashtyn ayns claare radio vannin er yn chiaghtin,As ta shin cur cleaysh da'n Ghaelg myr ve ry chlashtyn ayns claare Radio Vannin er yn chiaghtin,And we listen to Manx as it is heard in Manx Radio's weekly programme,,11.21,16.07,asr,86,11.21,16.07
@@ -25,7 +25,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09026-s024,S003,ny goll daeed dy chooilley voayl,Ny goll daeed dy chooilley voayl.,Or go forty every where.,,83.49,85.14,asr,74,83.49,85.14
 09026-s025,S003,"Anyway, kiss toe.","Anyway, kiss toe.",,en,86.61,87.45,asr,,86.61,87.45
 09026-s026,S014,ta mee braew red beg feayr,Ta mee braew red beg feayr,I'm a little bit cold,,87.88,89.32,asr,62,87.88,89.32
-09026-s027,S003,feayr,Feayr.,Cold weather.,,89.80,90.34,asr,81,89.80,90.34
+09026-s027,S003,feayr,Feayr.,Cold.,,89.80,90.34,asr,81,89.80,90.34
 09026-s028,S003,t'eh cheh dy liooar ayns shoh,T'eh cheh dy liooar ayns shoh.,It's quite hot in here.,,90.34,91.60,asr,93,90.34,91.60
 09026-s029,S014,ta,Ta.,"Yes, there is.",,92.04,92.40,asr,78,92.04,92.40
 09026-s030,S014,ta mee cheet stiagh shen,Ta mee cheet stiagh shen.,I am getting into that.,,92.82,95.85,asr,89,92.82,95.85
@@ -89,7 +89,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09026-s088,S003,ta'n geurey ayns mannin feer dorraghey,Ta'n geurey ayns Mannin feer dorraghey.,The winter in the Isle of Man is very dark.,,245.39,248.93,asr,97,245.39,248.93
 09026-s089,S014,t'ad,T'ad,they are,,249.07,249.44,asr,20,249.07,249.44
 09026-s090,S014,ec y traa t'ayn,Ec y traa t'ayn.,At the present time.,,249.70,251.26,asr,95,249.70,251.26
-09026-s091,S003,feer,Feer,very,,250.06,250.18,asr,55,250.06,250.18
+09026-s091,S003,feer,Feer,Very,,250.06,250.18,asr,55,250.06,250.18
 09026-s092,S003,t'eh dorraghey feer foddey feer feayr yn,"T'eh dorraghey feer foddey, feer feayr Yn,","It's dark very long, very cold,",,251.44,254.11,asr,74,251.44,254.11
 09026-s093,S003,as ta shin jus laccal red ennagh dy yannoo giu as gee,"As ta shin jus laccal red ennagh dy yannoo giu as gee,","And we are just wanting something to do drink and eat,",,254.46,259.35,asr,97,254.46,259.35
 09026-s094,S003,as smooinaghtyn er reddyn elley,as smooinaghtyn er reddyn elley,and thinking about other things,,260.09,262.64,asr,95,260.09,262.64
@@ -234,7 +234,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09026-s233,S003,saualtys,Saualtys.,Salvation by fire.,,653.75,654.20,asr,57,653.75,654.20
 09026-s234,S003,t'ad gimraa dou,"T'ad gimraa dou,","They are mentioning to me,",,654.20,655.79,asr,95,654.20,655.79
 09026-s235,S003,but keayn t'ad t'ad cur teksyn,"but keayn t'ad, t'ad cur teksyn.","but sea they are, they give texts.",,656.87,659.15,asr,90,656.87,659.15
-09026-s236,S003,but,But,but,,659.45,659.54,asr,28,659.45,659.54
+09026-s236,S003,but,But,But,,659.45,659.54,asr,28,659.45,659.54
 09026-s237,S003,anyway,anyway,,en,661.20,661.65,asr,,661.20,661.65
 09026-s238,S003,veih nah linney,veih nah Linney.,from the second Line.,,663.58,665.32,asr,41,663.58,665.32
 09026-s239,S003,cre dy beagh jee unnane jin,Cre dy beagh Jee unnane jin?,What if God were one of us?,,666.04,668.71,asr,95,666.04,668.71
@@ -339,7 +339,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09026-s338,S003,Yeah.,Yeah.,,en,920.13,920.46,asr,,920.13,920.46
 09026-s339,S003,yn osher slobbagh,Yn Osher slobbagh.,The sober Osher.,mixed,920.44,922.12,asr,61,920.44,922.12
 09026-s340,S003,as ta shen sorch dy osher,As ta shen sorch dy osher.,And that is a sort of charm.,,922.36,923.86,asr,84,922.36,923.86
-09026-s341,S003,un,Un.,One person.,,925.12,925.36,asr,37,925.12,925.36
+09026-s341,S003,un,Un.,One.,,925.12,925.36,asr,37,925.12,925.36
 09026-s342,S003,ta,Ta.,"Yes, there is.",,925.36,925.84,asr,94,925.36,925.84
 09026-s343,S003,ta red goll fo yn goll fo yn voin,"Ta red goll fo yn, goll fo yn voin.","There is a thing going under the, going under the weft.",,926.91,929.82,asr,84,926.91,929.82
 09026-s344,S003,t'ad goll fo bun y coshey,T'ad goll fo bun y coshey.,They are going under the foot.,,931.05,932.79,asr,60,931.05,932.79
@@ -423,7 +423,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09026-s422,S003,t'ou t'ou sheiltyn oddagh ve ayns ny ayns ny fockleyryn,"T'ou, t'ou sheiltyn oddagh ve ayns ny, ayns ny fockleyryn.","You, you imagine it could be in the, in the dictionaries.",,1138.02,1142.61,asr,93,1138.02,1142.61
 09026-s423,S003,"Anyway, so it's a...","Anyway, so it's a...",,en,1143.49,1145.09,asr,,1143.49,1145.09
 09026-s424,S003,ta slobbin ayn,Ta slobbin ayn.,There is a snag.,,1145.79,1146.89,asr,53,1145.79,1146.89
-09026-s425,S014,feayr,Feayr,cold,,1147.85,1148.18,asr,16,1147.85,1148.18
+09026-s425,S014,feayr,Feayr,Cold,,1147.85,1148.18,asr,16,1147.85,1148.18
 09026-s426,S003,slavann,Slavann.,Slavic language.,,1148.28,1148.97,asr,12,1148.28,1148.97
 09026-s427,S003,fockle feer vie ayns baarle,Fockle feer vie ayns Baarle.,A very good word in English.,,1149.78,1150.98,asr,93,1149.78,1150.98
 09026-s428,S003,nagh,Nagh,don't,,1150.98,1151.19,asr,84,1150.98,1151.19
@@ -589,7 +589,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09026-s588,S003,as well,"As well,","As well,",,1575.42,1575.96,asr,84,1575.42,1575.96
 09026-s589,S003,phaart ayn t'eh sy vible paart dy cheayrtyn as teksyn elley,"phaart ayn, t'eh sy Vible paart dy cheayrtyn as teksyn elley.","part in it, it is in the Bible some times and other texts.",,1577.08,1579.51,asr,85,1577.08,1579.51
 09026-s590,S003,sy ta shen symoil,Sy ta shen symoil.,In that is interesting.,,1580.08,1581.55,asr,92,1580.08,1581.55
-09026-s591,S003,but,But,but,,1581.55,1581.70,asr,95,1581.55,1581.70
+09026-s591,S003,but,But,But,,1581.55,1581.70,asr,95,1581.55,1581.70
 09026-s592,S003,t'ou kiart t'ou er lhiam,"t'ou kiart, t'ou er lhiam.","you're right, I think you are.",,1582.62,1583.76,asr,91,1582.62,1583.76
 09026-s593,S003,shegin da sleih er gynsagh tra t'ou gynsagh glare,Shegin da sleih er gynsagh tra t'ou gynsagh glare.,People have to learn when you learn a language.,,1584.27,1587.36,asr,95,1584.27,1587.36
 09026-s594,S003,nagh vel,Nagh vel,Isn't,,1587.62,1588.35,asr,97,1587.62,1588.35

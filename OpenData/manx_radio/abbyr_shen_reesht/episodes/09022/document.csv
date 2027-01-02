@@ -1,6 +1,6 @@
 Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
 09022-s001,S001,Manx Radio Podcasts.,Manx Radio Podcasts.,,en,0.15,1.92,asr,,0.15,1.92
-09022-s002,S001,powered by shure,Powered by Shure.,T'eh goll dys y traa.,mixed,2.10,3.06,asr,,2.10,3.06
+09022-s002,S001,powered by shure,Powered by Shure.,Powered by Shure.,mixed,2.10,3.06,asr,,2.10,3.06
 09022-s003,S001,abbyr shen reesht,Abbyr shen reesht.,Say that again.,,12.09,13.05,asr,97,12.09,13.05
 09022-s004,S001,shen er y focklioar shoh lesh caa dy chlashtyn meeryn sy ghaelg ass claare radio vannin er yn chiaghtin,Shen er y focklioar shoh lesh caa dy chlashtyn meeryn sy Ghaelg ass claare Radio Vannin er yn chiaghtin,That's on this dictionary with an opportunity to hear pieces in Manx from Manx Radio's weekly programme,,13.20,19.47,asr,90,13.20,19.47
 09022-s005,S001,claare vees goll er jannoo eddyr yn bee bee shee as radio vannin shen ry chlashtyn,claare vees goll er jannoo eddyr yn bee bee Shee as Radio Vannin shen ry chlashtyn.,A programme that will be made between the meal will be heard by Shee and Manx Radio.,,20.84,24.92,asr,90,20.84,24.92
@@ -42,7 +42,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09022-s041,S068,gura mie,Gura mie.,Good quality.,,130.25,130.64,asr,62,130.25,130.64
 09022-s042,S003,feer vie,Feer vie.,Very well.,,130.91,131.45,asr,96,130.91,131.45
 09022-s043,S068,ta mee maynrey dy ve ayns mannin,Ta mee maynrey dy ve ayns Mannin,I am happy to be in the Isle of Man,,131.65,133.84,asr,95,131.65,133.84
-09022-s044,S003,yindyssagh,Yindyssagh.,Wonderful person.,,134.10,134.76,asr,94,134.10,134.76
+09022-s044,S003,yindyssagh,Yindyssagh.,Wonderful.,,134.10,134.76,asr,94,134.10,134.76
 09022-s045,S003,ta shin ooilliu er chlashtyn,Ta shin ooilliu er chlashtyn,We have all heard,,135.24,137.61,asr,93,135.24,137.61
 09022-s046,S003,mychione ayds ta dy chooilliu gaelgeyr er chlashtyn mychione yn na,"mychione ayds ta dy chooilliu Gaelgeyr er chlashtyn mychione yn, na","about you every Manx speaker has heard about the, or",,138.62,146.03,asr,89,138.62,146.03
 09022-s047,S003,yn dooinney shoh ayns chassaghstaan ta gynsagh gaelg as,yn dooinney shoh ayns chassaghstaan ta gynsagh Gaelg as,this man in Castletown who is learning Manx and,,147.22,153.49,asr,94,147.22,153.49
@@ -65,7 +65,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09022-s064,S003,Mice.,Mice.,,en,192.80,193.07,asr,,192.80,193.07
 09022-s065,S068,as ta mee gobbragh ec y traa ayns chassaghstaan,As ta mee gobbragh ec y traa ayns chassaghstaan,And I work at the time in a chat room,,193.54,196.81,asr,90,193.54,196.81
 09022-s066,S068,as ta mee ayns chassaghstaan jeih bleeaney'n,as ta mee ayns chassaghstaan jeih bleeaney'n,and I am in custody ten years,,198.03,200.43,asr,73,198.03,200.43
-09022-s067,S003,tree,Tree,three,,200.72,200.94,asr,33,200.72,200.94
+09022-s067,S003,tree,Tree,Three,,200.72,200.94,asr,33,200.72,200.94
 09022-s068,S068,bleeaney gobbragh ayns shoh ayns shen as simon pederson,"Bleeaney gobbragh ayns shoh ayns shen, as Simon Pederson.","A year working here and there, with Simon Pederson.",,200.97,207.51,asr,82,200.97,207.51
 09022-s069,S068,t'eh yindyssagh,T'eh yindyssagh,it's wonderful,,207.51,208.20,asr,95,207.51,208.20
 09022-s070,S003,feer vie,Feer vie.,Very well.,,208.29,208.77,asr,90,208.29,208.77
@@ -145,7 +145,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09022-s144,S003,chris triggit mysh,Chris triggit mysh.,Chris raised about him.,mixed,380.38,381.62,asr,62,380.38,381.62
 09022-s145,S003,well dooyrt oo dy row ruggit ayns croo,"Well, dooyrt oo dy row, ruggit ayns croo","Well, you said that, born in creation",,381.74,385.19,asr,94,381.74,385.19
 09022-s146,S068,faggys da cur,Faggys da cur,Near to give,,386.26,387.07,asr,84,386.26,387.07
-09022-s147,S003,kiare,Kiare.,Four in number.,,387.33,387.66,asr,28,387.33,387.66
+09022-s147,S003,kiare,Kiare.,Four.,,387.33,387.66,asr,28,387.33,387.66
 09022-s148,S003,as ren oo,As ren oo,And you did,,388.14,389.31,asr,96,388.14,389.31
 09022-s149,S003,scughey eisht dys chassaghstaan son obbyr,scughey eisht dys chassaghstaan son obbyr.,moving then to a bus station for work.,,390.60,394.59,asr,96,390.60,394.59
 09022-s150,S003,sy c'red,Sy c'red?,In what?,,397.10,397.55,asr,88,397.10,397.55
@@ -168,9 +168,9 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09022-s167,S068,lesh cairys,Lesh cairys.,By rights.,,426.01,426.82,asr,38,426.01,426.82
 09022-s168,S003,t'ou goaill stiagh,T'ou goaill stiagh,You're taking in,,427.02,427.89,asr,96,427.02,427.89
 09022-s169,S003,studeyryn price,studeyryn Price,Price students,,428.38,429.37,asr,68,428.38,429.37
-09022-s170,S068,shiaght,Shiaght.,Seven in number.,,429.49,430.06,asr,47,429.49,430.06
+09022-s170,S068,shiaght,Shiaght.,Seven.,,429.49,430.06,asr,47,429.49,430.06
 09022-s171,S068,shen eh,Shen eh,that's it,,430.78,431.11,asr,75,430.78,431.11
-09022-s172,S003,yindyssagh,Yindyssagh.,Wonderful person.,,431.28,431.91,asr,94,431.28,431.91
+09022-s172,S003,yindyssagh,Yindyssagh.,Wonderful.,,431.28,431.91,asr,94,431.28,431.91
 09022-s173,S003,cre'n fa,Cre'n fa?,Why?,,433.77,434.52,asr,96,433.77,434.52
 09022-s174,S003,as ren oo,As ren oo,And you did,,434.52,435.87,asr,90,434.52,435.87
 09022-s175,S003,goaill ort hene gynsagh gaelg,goaill ort hene gynsagh Gaelg,undertaking to learn Manx,,437.13,440.01,asr,93,437.13,440.01
@@ -359,7 +359,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09022-s358,S519,vel,Vel?,Is it?,,958.07,958.22,asr,84,958.07,958.22
 09022-s359,S519,so va daa phoagey veg,So va daa phoagey veg.,So there were two little bags.,,958.97,961.55,asr,84,958.97,961.55
 09022-s360,S519,un fer son matilda as un fer son mee,Un fer son Matilda as un fer son mee,One for Matilda and one for me,,962.00,965.12,asr,70,962.00,965.12
-09022-s361,S003,yindyssagh,Yindyssagh.,Wonderful person.,,967.56,968.28,asr,93,967.56,968.28
+09022-s361,S003,yindyssagh,Yindyssagh.,Wonderful.,,967.56,968.28,asr,93,967.56,968.28
 09022-s362,S003,foddee bagoon geddyn partee beg,Foddee bagoon geddyn partee beg.,Maybe a bacon will get a little party.,,968.84,971.21,asr,84,968.84,971.21
 09022-s363,S003,ren,Ren?,Did?,,971.21,971.54,asr,94,971.21,971.54
 09022-s364,S003,as cre v'ayndoo,As cre v'ayndoo?,And what was in them?,,972.32,973.22,asr,91,972.32,973.22
@@ -386,7 +386,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09022-s385,S014,haink ooilley ny paitchyn stiagh as ren ad goaill er y raad vershoon purt ny hinshey ass yn arrane gaelg,Haink ooilley ny paitchyn stiagh as ren ad goaill er y raad Vershoon Purt ny Hinshey ass yn arrane Gaelg.,All the children came in and they sang on the way the Peel version of the Manx song.,,1040.01,1048.40,asr,91,1040.01,1048.40
 09022-s386,S014,as,As,and,,1049.10,1049.37,asr,82,1049.10,1049.37
 09022-s387,S014,ta'n,ta'n,the,,1052.82,1052.99,asr,19,1052.82,1052.99
-09022-s388,S518,hoght,Hoght,eight,,1055.43,1055.82,asr,14,1055.43,1055.82
+09022-s388,S518,hoght,Hoght,Eight,,1055.43,1055.82,asr,14,1055.43,1055.82
 09022-s389,S518,shen yn lurg ren shin goll mygeayrt ny thie-yn,"shen yn, Lurg ren shin goll mygeayrt ny thie-yn","that's it, after we went around the houses",,1057.90,1062.25,asr,93,1057.90,1062.25
 09022-s390,S518,yn ren shin goll dys yn thie frank,"yn, ren shin goll dys yn thie Frank","the, we did go to the Frank's house",,1062.33,1065.71,asr,86,1062.33,1065.71
 09022-s391,S003,ooilley,Ooilley,all,,1065.89,1066.28,asr,25,1065.89,1066.28
@@ -577,7 +577,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09022-s576,S003,ta mee toiggal eh feer vie but da,Ta mee toiggal eh feer vie but da.,I understand it very well but.,,1524.81,1527.90,asr,44,1524.81,1527.90
 09022-s577,S068,cha nel eh feer scanshoil ayns mannin as ta,"Cha nel eh feer scanshoil ayns Mannin, as ta.","It's not very important in the Isle of Man, though.",,1527.93,1530.84,asr,93,1527.93,1530.84
 09022-s578,S068,s'liklee dy vel eh beggan smoo,S'liklee dy vel eh beggan smoo,It's likely that it's a little larger,,1531.91,1533.77,asr,81,1531.91,1533.77
-09022-s579,S003,yindyssagh,Yindyssagh.,Wonderful person.,,1534.91,1535.42,asr,93,1534.91,1535.42
+09022-s579,S003,yindyssagh,Yindyssagh.,Wonderful.,,1534.91,1535.42,asr,93,1534.91,1535.42
 09022-s580,S003,well gura mie mooar ayd son shen,"Well, gura mie mooar ayd, son shen.","Well, thank you very much, for that.",,1535.42,1536.92,asr,96,1535.42,1536.92
 09022-s581,S003,gura mie ayd gura mie ayd,"Gura mie ayd, Gura mie ayd.","Thank you, Thank you.",,1537.04,1538.84,asr,96,1537.04,1538.84
 09022-s582,S003,chris son cheet er y claare ain as,Chris son cheet er y claare ain as,Chris for appearing on our programme and,,1538.84,1540.49,asr,81,1538.84,1540.49

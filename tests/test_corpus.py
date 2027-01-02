@@ -486,6 +486,25 @@ class Translator:
                                      cwd=self.root / "scripts", env={**os.environ, "GV": gv, "EN": en}, capture_output=True, text=True)
                 self.assertEqual(out.stdout.strip(), kept or en, out.stderr)
 
+    def test_a_known_bad_translation_is_replaced_without_translating_again(self):
+        write_work(self.root, "learn_manx/talk/0006", "asr", [("atreih", [1.0], 90), ("atreih atreih", [2.0, 2.5], 90), ("atreih", [4.0], 90)])
+        d = self.ai.with_name("0006")
+        add_column(d, "Punctuated", ["Atreih!", "Atreih, atreih.", "atreih,"])
+        self.translate()
+        first = self.given()
+        self.assertEqual([r["MachineEnglish"] for r in read(d / "document.csv")], ["ATREIH!", "ATREIH, ATREIH.", "ATREIH,"])
+        fixes = self.root / "registers/translation_fixes.tsv"
+        fixes.parent.mkdir(exist_ok=True)
+        fixes.write_text("manx\tenglish\natreih\talas\nmoghrey mie\tnever shown\n", encoding="utf-8")
+        self.translate()
+        # the line's own capital and last mark; only whole lines; human English stays
+        self.assertEqual([r["MachineEnglish"] for r in read(d / "document.csv")], ["Alas!", "ATREIH, ATREIH.", "alas,"])
+        self.assertEqual(read(self.human / "document.csv")[0]["English"], "good morning")
+        self.assertEqual(self.given(), first)
+        self.correct(self.row("0004-001", text="Atreih.", seen="ta mee ayns shoh"), rid="0004")
+        self.translate()
+        self.assertEqual(self.machine("fixed")[0], "Alas.")
+
     def test_a_recording_that_is_now_only_music_has_no_translation_and_can_be_built(self):
         self.translate()
         rewrite(self.ai / "document.csv", lambda rows: (rows.__delitem__(slice(1, None)), rows[0].update(Speaker="Music", Manx="", Confidence="")))

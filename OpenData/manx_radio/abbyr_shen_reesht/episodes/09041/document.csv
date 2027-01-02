@@ -1,6 +1,6 @@
 Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEnd,Origin,Confidence,CutStart,CutEnd
 09041-s001,S001,Manx Radio Podcasts.,Manx Radio Podcasts.,,en,0.09,1.86,asr,,0.09,1.86
-09041-s002,S001,powered by shure,Powered by Shure.,T'eh goll dys y traa.,mixed,2.04,3.00,asr,,2.04,3.00
+09041-s002,S001,powered by shure,Powered by Shure.,Powered by Shure.,mixed,2.04,3.00,asr,,2.04,3.00
 09041-s003,Music,,,,,9.51,9.66,asr,,9.51,9.66
 09041-s004,S001,keayrt elley hooin roin shoh diu,"Keayrt elley, Hooin roin shoh diu.","Once more, we shall make this known to you.",,12.95,14.96,asr,66,12.95,14.96
 09041-s005,S001,abbyr shen reesht,Abbyr shen reesht.,Say that again.,,15.05,16.01,asr,96,15.05,16.01
@@ -240,11 +240,11 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09041-s239,S003,ve ny best seihll er yn lioar shoh,ve ny best seihll er yn lioar shoh.,to be the best world on this book.,,781.85,783.74,asr,80,781.85,783.74
 09041-s240,S003,as va daa lioar elley scruit na ny jeh mychione bea y vennick,As va daa lioar elley scruit na ny jeh mychione bea y vennick.,And there were two other books written before him about the life of the common.,,783.77,788.33,asr,93,783.77,788.33
 09041-s241,S003,lhong rampey,Lhong rampey.,Ship ramping up.,,788.78,789.98,asr,32,788.78,789.98
-09041-s242,S014,ram,Ram,Ram,,791.73,792.09,asr,83,791.73,792.09
+09041-s242,S014,ram,Ram,A lot,,791.73,792.09,asr,83,791.73,792.09
 09041-s243,S003,noght lhong saying,"Noght, lhong saying","Tonight, a ship saying",,792.63,794.88,asr,69,792.63,794.88
 09041-s244,S014,laksaa,Laksaa,Laxey,,795.08,795.77,asr,10,795.08,795.77
 09041-s245,S003,Prampey.,Prampey.,,en,795.88,796.30,asr,,795.88,796.30
-09041-s246,S014,ram,Ram,Ram,,796.48,796.78,asr,65,796.48,796.78
+09041-s246,S014,ram,Ram,A lot,,796.48,796.78,asr,65,796.48,796.78
 09041-s247,S003,agh lhong rampey,Agh lhong rampey.,But a ramping ship.,,796.79,798.53,asr,38,796.79,798.53
 09041-s248,Music,,,,,798.74,799.54,asr,,798.74,799.54
 09041-s249,S003,manninagh,Manninagh.,Manxman.,,799.42,800.05,asr,43,799.42,800.05
@@ -618,7 +618,7 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09041-s618,S003,failley speeikear seyr dy ronsaghey yn scrudeyr,Failley speeikear seyr dy ronsaghey yn scrudeyr.,Hiring a free spy to investigate the secretary.,,1963.22,1966.91,asr,97,1963.22,1966.91
 09041-s619,S003,as hooar eh magh dy row eh ayns firrinys my vac da plumeyr va ruggit ayns plantyn devil's,"As hooar eh magh dy row eh ayns firrinys, my vac da plumeyr va ruggit ayns Plantyn Devil's","And he found out that he was in truth, my son to a plumber who was born in Devil's Plantation",,1967.51,1973.33,asr,95,1967.51,1973.33
 09041-s620,S003,enmyssit symoil gyn,enmyssit symoil gyn,so-called interesting,,1974.14,1975.73,asr,64,1974.14,1975.73
-09041-s621,S014,yindyssagh,Yindyssagh.,Wonderful person.,,1975.85,1976.75,asr,84,1975.85,1976.75
+09041-s621,S014,yindyssagh,Yindyssagh.,Wonderful.,,1975.85,1976.75,asr,84,1975.85,1976.75
 09041-s622,S003,as ren goaill rish dy ren eshyn screeu yn lioar,"As ren goaill rish dy ren eshyn screeu yn lioar,","And who admitted that he wrote the book,",,1977.33,1980.54,asr,92,1977.33,1980.54
 09041-s623,S003,agh dooyrt eh nagh nee huc v'ayn,"agh dooyrt eh, Nagh nee huc v'ayn.","but he said, It wasn't for them.",,1982.10,1984.17,asr,93,1982.10,1984.17
 09041-s624,S003,dooyrt eh dy row yn corp echey er ny ghoaill harrish liorish spyrryd lab saying ram,"Dooyrt eh dy row yn corp echey er ny ghoaill harrish liorish Spyrryd Lab Saying, Ram.","He said that his body was taken over by the spirit of Lab Saying, Ram.",,1985.10,1992.42,asr,88,1985.10,1992.42
@@ -672,16 +672,16 @@ Segment,Speaker,Manx,Punctuated,MachineEnglish,ManxColumnLanguage,SubStart,SubEn
 09041-s672,S003,slane lhiu,Slane lhiu,Farewell,,2140.80,2141.40,asr,97,2140.80,2141.40
 09041-s673,S014,ned,Ned,Ned,mixed,2141.79,2142.06,asr,54,2141.79,2142.06
 09041-s674,S001,jamys jeheiney as va jamys kinry chebbal chlaare lesh y ghamman shen feer ny foalsey as ort sy teyrlann rish michael atoms,"Jamys Jeheiney, As va Jamys Kinry chebbal chlaare lesh y ghamman shen feer ny foalsey as ort sy Teyrlann rish Michael Atoms","James on Friday, and James Kinry was offering a programme with that game very fake and on in the theatre with Michael Atoms",,2148.68,2156.69,asr,94,2148.68,2156.69
-09041-s675,S001,ayns goll as gaccan,ayns Goll as Gaccan.,in Gould and Gaccan.,,2157.99,2159.13,asr,97,2157.99,2159.13
+09041-s675,S001,ayns goll as gaccan,ayns Goll as Gaccan.,in going and complaining.,,2157.99,2159.13,asr,97,2157.99,2159.13
 09041-s676,S001,ta phil gawne ginsh dooin shenn raa chreeney cochianglt rish noo pharick,Ta Phil Gawne ginsh dooin shenn raa chreeney cochianglt rish Noo Pharick.,Phil Gawne tells us an old wise saying connected with Saint Patrick.,,2159.46,2163.78,asr,95,2159.46,2163.78
 09041-s677,S001,hoshiaght,"Hoshiaght,","first,",,2163.78,2164.26,asr,89,2163.78,2164.26
 09041-s678,S001,lurg shen teh lhaih magh skeeal elley voish scrutag lewis crellin,"lurg shen, teh lhaih magh skeeal elley voish Scrutag Lewis Crellin,","after that, he reads out another story from Inspector Lewis Crellin,",,2164.76,2168.68,asr,89,2164.76,2168.68
 09041-s679,S001,as ta ry gheddyn uss skeealaght y lioar shen va clouit ec yn cheshaght ghailckagh sy vlein nuy cheead jeig tree feed as shey-jeig,as ta ry gheddyn uss skeealaght y lioar shen va clouit ec Yn Cheshaght Ghailckagh sy vlein nuy cheead jeig tree feed as shey-jeig.,and you can find the story of that book that was printed by Yn Cheshaght Ghailckagh (The Manx Language Society) in the year nineteen ninety-nine.,,2169.05,2176.51,asr,95,2169.05,2176.51
 09041-s680,S001,ta phil gimraa lewis as skeealaght as eisht ennym y skeeal shoh,"Ta Phil gimraa Lewis as Skeealaght, as eisht ennym y skeeal shoh","Phil mentions Lewis and Skyealaght, and then the name of this story",,2177.31,2181.51,asr,92,2177.31,2181.51
 09041-s681,Music,,,,,2186.97,2191.08,asr,,2186.97,2191.08
-09041-s682,S001,goll as gaccan,Goll as Gaccan.,Going and gagging.,,2192.01,2192.99,asr,94,2192.01,2192.99
+09041-s682,S001,goll as gaccan,Goll as Gaccan.,Going and complaining.,,2192.01,2192.99,asr,94,2192.01,2192.99
 09041-s683,S006,laa'l parick arree yn dow gys e staik as yn dooinney gys e lhiabbee,"Laa'l Parick Arree, Yn Dow gys e staik as yn dooinney gys e lhiabbee.","St. Patrick's Day in Spring, The ox to his stake and the man to his bed.",,2193.56,2198.69,asr,91,2193.56,2198.69
-09041-s684,S001,goll as gaccan,Goll as Gaccan.,Going and gagging.,,2199.43,2200.42,asr,94,2199.43,2200.42
+09041-s684,S001,goll as gaccan,Goll as Gaccan.,Going and complaining.,,2199.43,2200.42,asr,94,2199.43,2200.42
 09041-s685,S006,lewis crellin,"Lewis Crellin,","Lewis Crellin,",mixed,2201.44,2202.34,asr,96,2201.44,2202.34
 09041-s686,S006,skeealaght,"Skeealaght,",storytelling,,2203.51,2204.11,asr,36,2203.51,2204.11
 09041-s687,S006,gleashtan as ny ferrishyn,gleashtan as ny ferrishyn.,car and the fairies.,,2205.15,2207.13,asr,82,2205.15,2207.13
