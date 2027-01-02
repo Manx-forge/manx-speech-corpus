@@ -19,7 +19,7 @@ A stretch of a recording in which one person speaks. From Step 4 of the upgrade 
 _Avoid_: Paragraph, speaker segment
 
 **Speaker**:
-One voice within one recording, as "Speaker 1". The same number in two recordings does not mean the same person. A name is given only if the recording's published details give it.
+One person, with the same number in every recording, as "Speaker 27". Who they are is kept private. Children are all "Child", singing and jingles "Music", and a voice too short or mixed to tell "Unknown speaker". In a recording left out of the matching the voices have letters, as "Speaker A", which mean nothing in another recording.
 
 **Language**:
 What is spoken in a segment: Manx, English or mixed. Spoken English is part of the transcript, not a translation.
