@@ -8,14 +8,12 @@ Step 2 (punctuation) was accepted and merged on 2026-12-30 (D116, D117).
 Step 3 (confidence) was accepted and merged on 2026-12-30 (D118–D133): results in `reports/confidence.md`. Still open: the Manx text
 of the site's note on confidence (`confidenceText.ts` in the fork), and whether pairs such as *cabbyl*/*cabbil* are spelling variants.
 **Now:** Step 7, machine translation, built before Step 5 (D162–D171; spec in `work/upgrade_step7_spec.md` in the data folder; branches
-`claude/step-7-translation` here and `claude/step-7-site` in the fork). R7 passed its test: BLEU 56.3, TER 30.5 on 4,119 lines. The full run is
-gpusched job 605 (log `work/logs/step7_translate_oom_retry.log`; job 604 ran out of GPU memory; running `scripts/translate.py` again carries on a
-stopped run). It writes `MachineEnglish` into this branch's worktree, `da_worktrees/manx-step-7`. Then: `export.py check`, confirm that no other column changed, commit the
-translations on their own, `corrections.py apply work/step7/corrected`, start `work/step7/server` (built) on port 5185 with `Speech__OpenDataPath` set to that folder, measure the static index, and **Chris accepts** before
-anything is merged. Known limit: a spoken-English line corrected to Manx gets no machine English, because a correction cannot change a line's language (for Step 5).
+`claude/step-7-translation` here and `claude/step-7-site` in the fork). R7 passed its test: BLEU 56.3, TER 30.5 on 4,119 lines. The full run finished on 2027-01-01:
+249,150 lines in 10,294 recordings have `MachineEnglish`, and no other column changed. The translations are committed and the site runs on titan at `localhost:5185`
+(`work/step7/server`, with `Speech__OpenDataPath` set to `work/step7/corrected`). The static index grows from 87 to 128 MB (30 to 44 MB compressed). **Chris accepts** before
+anything is merged. To settle first: 733 translations have a bracketed note that is not in the Manx, such as "(pl)" or "(see animals)". Known limit: a spoken-English line corrected to Manx gets no machine English, because a correction cannot change a line's language (for Step 5).
 Step 4, better transcripts (D134–D159). The AI transcripts of all 1,541 recordings were accepted and published on 2027-01-01 (Chris),
-with the site and the monthly job, which now uses `turns.py`. The 280 human transcripts of several lines without English beside them were cut again the same day (D160). Left in Step 4: whether to run the
-Claude pass (D144). `turns/` in the data folder holds every stage; don't change `turns/segments/` or `turns/human/`, whose lines have published IDs.
+with the site and the monthly job, which now uses `turns.py`. The 280 human transcripts of several lines without English beside them were cut again the same day (D160). Step 4 is closed: the Claude pass is dropped (D172). `turns/` in the data folder holds every stage; don't change `turns/segments/` or `turns/human/`, whose lines have published IDs.
 The correction tool is Step 5.
 `scripts/punctuate.py` (for human text) and then `scripts/translate.py` must run after every export; the monthly job does both. The model is in `models/punctuation/` in the data folder.
 **Waiting on the licence:** PR #3's converted corrections are in `work/step1/corrections/` in the data folder. They stay out of
@@ -305,6 +303,7 @@ phrase). The site hosts no audio, because of storage and licensing.
 | D169 | Label (Chris, 2027-01-01) | "Machine translation", with no percentage. |
 | D170 | Monthly translation (Chris, 2027-01-01) | A stage after punctuation translates new episodes and lines whose Manx has changed. A failure stops the job. |
 | D171 | Model licence (Chris, 2027-01-01) | The README names R7 and its NLLB licence (CC BY-NC 4.0) beside the new column. |
+| D172 | Claude pass dropped (Chris, 2027-01-01) | It lowered the error rate (interviews 58.0% to 55.3%, Loayr-v2 15.2% to 12.6%), but all 78,000 doubtful lines would take about a week of the Claude allowance. Corrections to 95 recordings are kept, unpublished, in `work/step4/claude/full/`. Ends D144–D146. |
 
 ## Design
 
