@@ -9,6 +9,7 @@ DATA is the corpus to serve: OpenData with the corrections applied (corrections.
 
 With SERVER (the site running on the speech corpus), Browse All's speech side, a page the server renders, is saved
 from it as OUT/browse/ (the collections) and OUT/browse/<collection>/ (each one's recordings), links made local.
+So are the home page's newest recordings and the Contributions page's sources: OUT/data/latest.json, OUT/data/contributions.json.
 
 OUT/data/works.json        [[ident, name, platform, origin, source, deep_link, link_status, date, alt_urls, duration]]
 OUT/data/lines/<w>.json    {meta: {...}, lines: [[start, end, manx, english, confidence, speaker, [word start cs],
@@ -89,7 +90,7 @@ def main(out, client, base, data, server=None):
     # the API script runs first (module scripts are deferred); deep links and the two pages load the same shell
     page = (out / "index.html").read_text(encoding="utf-8")
     page = page.replace("<script type=\"module\"", f"<script src=\"{base}speech-api.js\"></script>\n    <script type=\"module\"", 1)
-    for path in ["index.html", "404.html", "speech/index.html", "contribute/index.html"]:
+    for path in ["index.html", "404.html", "speech/index.html", "speech/contributions/index.html", "contribute/index.html"]:
         (out / path).parent.mkdir(parents=True, exist_ok=True)
         (out / path).write_text(page, encoding="utf-8")
 
@@ -134,6 +135,9 @@ def main(out, client, base, data, server=None):
     print(f"demo: {len(works)} works, {sum(len(t) for t in index.values())} terms -> {out}")
     if server:
         browse(server, out, base)
+        for name in ("latest", "contributions"):
+            with urllib.request.urlopen(f"{server}/api/Speech/{name}", timeout=120) as f:
+                dump(out / f"data/{name}.json", json.load(f))
 
 
 if __name__ == "__main__":

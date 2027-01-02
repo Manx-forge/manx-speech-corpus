@@ -1,7 +1,7 @@
 """Corrections: accepted edits and confirmations, applied to a copy of OpenData when the site is built (D43, D59).
 
   python scripts/corrections.py check      the correction files are well-formed and name published segments
-  python scripts/corrections.py apply OUT  OpenData with the corrections on top -> OUT, a new folder
+  python scripts/corrections.py apply OUT  OpenData with the corrections on top -> OUT, a new folder, with the newest recordings in newdocs.txt
 
 In OUT, Manx is the punctuated text (punctuate.py's column Punctuated) where there is one, and a correction replaces that.
 
@@ -13,8 +13,10 @@ It has the correction's text and no confidence, nor have its words. Its unchange
 """
 import csv
 import difflib
+import json
 import re
 import shutil
+import subprocess
 import sys
 import unicodedata
 from datetime import date
@@ -117,6 +119,26 @@ def show_punctuated(f):
     write(f.with_name("words.csv"), list(words[0]), words)
 
 
+def newest(n=10):
+    """The recordings published last, one to a line as in the text corpus's newdocs.txt (D179): when, and its document.csv. Of
+    those published on one day, the latest recorded first. Nothing without the repository's history (a shallow clone, or a download)"""
+    def git(*args):
+        r = subprocess.run(["git", "-c", "core.quotepath=off", *args], cwd=REPO, capture_output=True, text=True, encoding="utf-8")
+        return r.stdout if r.returncode == 0 else ""
+    if git("rev-parse", "--is-shallow-repository").strip() != "false":
+        return []
+    added, when = {}, ""
+    for line in git("log", "--no-renames", "--diff-filter=A", "--name-only", "--format=@%cd", "--date=format:%Y-%m-%d %H:%M:%S",
+                    "--", ":(glob)OpenData/**/manifest.json.txt").split("\n"):
+        if line.startswith("@"):
+            when = line[1:]
+        elif line:
+            added[line.split("/")[-2]] = when  # the newest commit comes first, so a recording that moved keeps its first date
+    found = [(added[m.parent.name], json.loads(m.read_text(encoding="utf-8")).get("createdCircaStart") or "", m.parent.relative_to(REPO).as_posix())
+             for m in DATA.rglob("manifest.json.txt") if m.parent.name in added]
+    return [f"{when} {folder}/document.csv" for when, _, folder in sorted(found, key=lambda x: (x[0][:10], *x[1:]), reverse=True)[:n]]
+
+
 def apply(out):
     out = Path(out)
     corrections = load()
@@ -144,6 +166,7 @@ def apply(out):
             new_doc.append(line)
         write(out / folder / "document.csv", cols, new_doc)
         write(out / folder / "words.csv", list(words[0]), new_words)
+    (out / "newdocs.txt").write_text("".join(x + "\n" for x in newest()), encoding="utf-8")
     print(f"corrections: {sum(map(len, corrections.values()))} segments in {len(corrections)} recordings applied -> {out}")
 
 

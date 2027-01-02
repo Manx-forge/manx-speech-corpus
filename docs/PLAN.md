@@ -7,7 +7,7 @@
 Step 2 (punctuation) was accepted and merged on 2026-12-30 (D116, D117).
 Step 3 (confidence) was accepted and merged on 2026-12-30 (D118–D133): results in `reports/confidence.md`. Still open: the Manx text
 of the site's note on confidence (`confidenceText.ts` in the fork), and whether pairs such as *cabbyl*/*cabbil* are spelling variants.
-**Now:** Step 7, machine translation, built before Step 5 (D164–D171, D173–D178; spec in `work/upgrade_step7_spec.md` in the data folder; branches
+**Now:** Step 7, machine translation, built before Step 5 (D164–D171, D173–D179; spec in `work/upgrade_step7_spec.md` in the data folder; branches
 `claude/step-7-translation` here and `claude/step-7-site` in the fork). R7 passed its test: BLEU 56.3, TER 30.5 on 4,119 lines. The full run finished on 2027-01-01:
 249,150 lines in 10,294 recordings have `MachineEnglish`, and no other column changed. The translations are committed and the site runs on titan at `localhost:5185`
 (`work/step7/server`, with `Speech__OpenDataPath` set to `work/step7/corrected`). The static index grows from 87 to 128 MB (30 to 44 MB compressed). Chris accepted how
@@ -310,6 +310,7 @@ phrase). The site hosts no audio, because of storage and licensing.
 | D176 | Step 7 before Step 5 (Chris, 2027-01-01) | Machine translation is built before the correction tool. Its main use is finding Manx speech by searching in English; reading comes second. |
 | D177 | Lines to translate (Chris, 2027-01-01) | All Manx and mixed lines without human English, short and low-confidence ones included. Not spoken English. |
 | D178 | Dictionary notes in translations (Chris, 2027-01-02) | `translate.py` leaves out the notes the model learned from dictionaries: "(see Animals)", "(pl)", "eight (years)", "six (6)", and a word repeated in brackets. Brackets that add to the English, such as "(The Manx Language Society)", stay. The saved translations keep what the model wrote. |
+| D179 | Recently added and All contributions (Chris, 2027-01-02) | The Speech page looks like the Text page: the ten recordings published last, and a link to `/speech/contributions`, which lists where the recordings come from, by number. The date is when a recording first entered this repository's history; `corrections.py apply` writes the list to `newdocs.txt`, as for texts. Speakers are not listed there (D163). |
 
 ## Design
 

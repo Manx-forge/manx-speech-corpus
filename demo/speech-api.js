@@ -1,5 +1,5 @@
 // The demo's server: the site's own client runs unchanged on GitHub Pages, and this answers its api/Speech calls
-// (Search, Work, Lookup, Statistics) from the static index scripts/demo.py builds, in the shapes SpeechService returns.
+// (Search, Work, Lookup, Statistics, Latest, Contributions) from the static index scripts/demo.py builds, in the shapes SpeechService returns.
 // Its search is phrase search over normalised words, not the site's query language. Browse All opens its speech side,
 // saved from the server; every other page outside Speech and Contribute (Text, Dictionary, documents) opens on
 // corpus.gaelg.im.
@@ -173,11 +173,15 @@
         return { recordings: all.length, human, asr: all.length - human, hours: Math.round(hours * 10) / 10 }
     }
 
-    const handlers = { search, work, lookup, statistics }
+    // saved from the server (scripts/demo.py)
+    const latest = () => getJSON("latest.json")
+    const contributions = () => getJSON("contributions.json")
+
+    const handlers = { search, work, lookup, statistics, latest, contributions }
     const realFetch = window.fetch.bind(window)
     window.fetch = async (input, init) => {
         const url = new URL(typeof input == "string" ? input : input.url, location.href)
-        const m = url.pathname.match(/\/api\/Speech\/(Search|Work|Lookup|Statistics)(?:\/(.+))?$/i)
+        const m = url.pathname.match(/\/api\/Speech\/(Search|Work|Lookup|Statistics|Latest|Contributions)(?:\/(.+))?$/i)
         if (!m) {
             // the text corpus's API needs the server: answer "not found" rather than ask Pages
             return /\/api\//i.test(url.pathname) && url.origin == location.origin

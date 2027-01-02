@@ -6,7 +6,9 @@ import shutil
 import subprocess
 import sys
 import tempfile
+import threading
 import unittest
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
 SCRIPTS = Path(__file__).resolve().parents[1] / "scripts"
@@ -250,7 +252,9 @@ class Corrections(CorrectionCase):
 
     def test_without_corrections_the_copy_is_the_corpus(self):
         self.apply()
-        self.assertEqual(self.tree("built"), self.tree("OpenData"))
+        built = self.tree("built")
+        built.pop(Path("newdocs.txt"))
+        self.assertEqual(built, self.tree("OpenData"))
 
     def test_good_corrections_pass_the_check(self):
         self.correct(self.row(nickname="Juan", random="yes"), self.row(segment="0001-003", text="", seen="kiaull kiaull"))
@@ -604,19 +608,65 @@ class SpeakerNumbers(unittest.TestCase):
             self.assertEqual([(p["label"], p["name"]) for p in read(tmp / "people.tsv", "\t")], [("Speaker 4", "A Name"), ("Child", ""), ("Speaker 10", "")])
 
 
+class Newest(CorpusCase):
+    """newdocs.txt: the recordings published last, for the site's "Recently added" (D179)"""
+
+    def newest(self, name, n=None):
+        code, out = self.run_script("corrections", "apply", name)
+        self.assertEqual(code, 0, out)
+        lines = (self.root / name / "newdocs.txt").read_text().split("\n")[:-1]
+        for line in lines:
+            self.assertRegex(line, r"^\d{4}-\d\d-\d\d \d\d:\d\d:\d\d OpenData/.+/document\.csv$")
+        return [line.split("/")[-2] for line in lines]
+
+    def test_the_last_published_come_first_and_a_move_or_an_edit_is_not_new(self):
+        old = {**os.environ, "GIT_COMMITTER_DATE": "2026-01-01T12:00:00"}
+        subprocess.run(["git", "-c", "user.name=t", "-c", "user.email=t@example.org", "commit", "--amend", "-qm", "first"], cwd=self.root, env=old, check=True)
+        write_work(self.root, "youtube/demo/0005", "human", [("moghrey mie", [1.0, 1.5], "")], createdCircaStart="2026-12-06")
+        write_work(self.root, "youtube/demo/0006", "human", [("fastyr mie", [1.0, 1.5], "")], createdCircaStart="2026-12-27")
+        shutil.move(self.root / "OpenData/manx_radio/show/0002", self.root / "OpenData/manx_radio/0002")
+        rewrite(self.asr / "document.csv", lambda rows: rows[0].update(Speaker="Speaker 1"))
+        commit(self.root)
+        self.assertEqual(self.newest("built"), ["0006", "0005", "0001", "0002"])
+
+    def test_a_shallow_clone_has_no_list(self):
+        write_work(self.root, "youtube/demo/0005", "human", [("moghrey mie", [1.0, 1.5], "")])
+        commit(self.root)
+        shallow = self.root / "shallow"
+        git(self.root, "clone", "-q", "--depth", "1", self.root.as_uri(), shallow)
+        subprocess.run([sys.executable, "-B", "scripts/corrections.py", "apply", "built"], cwd=shallow, check=True, capture_output=True)
+        self.assertEqual((shallow / "built/newdocs.txt").read_text(), "")
+
+
 class StaticSite(CorrectionCase):
     """speech.gaelg.im: demo.py's index, searched by the page's own code"""
 
-    def ask(self, *paths):
+    def ask(self, *paths, server=None):
         client, built, site = (self.root / d for d in ("client", "built", "site"))
         client.mkdir()
         (client / "index.html").write_text('<script type="module" src="x.js"></script>', encoding="utf-8")
-        for script, *args in (("corrections", "apply", built), ("demo", site, client, "/", built)):
+        for script, *args in (("corrections", "apply", built), ("demo", site, client, "/", built, *([server] if server else []))):
             code, out = self.run_script(script, *args)
             self.assertEqual(code, 0, out)
         r = subprocess.run(["node", Path(__file__).with_name("speech_api.mjs"), site, *paths], capture_output=True, text=True)
         self.assertEqual(r.returncode, 0, r.stderr)
         return json.loads(r.stdout)
+
+    def test_the_newest_recordings_and_the_sources_are_saved_from_the_server(self):
+        class Server(BaseHTTPRequestHandler):
+            def do_GET(self):
+                self.send_response(200)
+                self.end_headers()
+                self.wfile.write(json.dumps([self.path]).encode())
+
+            def log_message(self, *args):
+                pass
+        server = ThreadingHTTPServer(("127.0.0.1", 0), Server)
+        threading.Thread(target=server.serve_forever, daemon=True).start()
+        self.addCleanup(server.server_close)
+        self.addCleanup(server.shutdown)
+        self.assertEqual(self.ask("Latest", "Contributions", server=f"http://127.0.0.1:{server.server_port}"),
+                         [["/api/Speech/latest"], ["/api/Speech/contributions"]])
 
     def idents(self, result):
         return [r["ident"] for r in result["recordings"]]

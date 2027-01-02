@@ -22,6 +22,9 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0 # corrections.py finds the newest recordings in the history
+          filter: blob:none
       # the base path: /manx-speech-corpus/ on manx-forge.github.io, / on a custom domain (speech.gaelg.im, D40)
       - id: pages
         uses: actions/configure-pages@v5
